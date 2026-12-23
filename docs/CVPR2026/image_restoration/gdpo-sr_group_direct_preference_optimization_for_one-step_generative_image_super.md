@@ -13,8 +13,12 @@ tags:
   - "奖励函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/gdpo-sr_group_direct_preference_optimization_for_one-step_generative_image_super/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDPO-SR: Group Direct Preference Optimization for One-Step Generative Image Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/gdpo-sr_group_direct_preference_optimization_for_one-step_generative_image_super/](https://papernotes.org/CVPR2026/image_restoration/gdpo-sr_group_direct_preference_optimization_for_one-step_generative_image_super/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yi_GDPO-SR_Group_Direct_Preference_Optimization_for_One-Step_Generative_Image_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://github.com/Joyies/GDPO  

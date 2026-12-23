@@ -12,8 +12,12 @@ tags:
   - "exponential tail"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/fixing_the_loose_brake_exponential-tailed_stopping_time_in_best_arm_identificati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fixing the Loose Brake: Exponential-Tailed Stopping Time in Best Arm Identification
 
+**网页版**: [https://papernotes.org/ICML2025/others/fixing_the_loose_brake_exponential-tailed_stopping_time_in_best_arm_identificati/](https://papernotes.org/ICML2025/others/fixing_the_loose_brake_exponential-tailed_stopping_time_in_best_arm_identificati/)  
 **会议**: ICML2025  
 **arXiv**: [2411.01808](https://arxiv.org/abs/2411.01808)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "交叉注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/addressing_text_embedding_leakage_in_diffusion-based_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Addressing Text Embedding Leakage in Diffusion-Based Image Editing
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/addressing_text_embedding_leakage_in_diffusion-based_image_editing/](https://papernotes.org/ICCV2025/image_generation/addressing_text_embedding_leakage_in_diffusion-based_image_editing/)  
 **会议**: ICCV 2025  
 **代码**: [https://mtablo.github.io/ALE_Edit_page/](https://mtablo.github.io/ALE_Edit_page/)  
 **领域**: 图像生成  

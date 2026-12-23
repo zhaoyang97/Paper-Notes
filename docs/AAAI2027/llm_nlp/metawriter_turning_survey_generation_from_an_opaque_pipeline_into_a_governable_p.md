@@ -13,8 +13,12 @@ tags:
   - "人工审阅"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaWriter: Turning Survey Generation from an Opaque Pipeline into a Governable Process
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/](https://papernotes.org/AAAI2027/llm_nlp/metawriter_turning_survey_generation_from_an_opaque_pipeline_into_a_governable_p/)  
 **会议**: AAAI2027（录用为作者自报，未独立核验）  
 **arXiv**: [2612.10703](https://arxiv.org/abs/2612.10703)  
 **代码**: [https://github.com/xuyuezoe/Meta-Writer](https://github.com/xuyuezoe/Meta-Writer)  

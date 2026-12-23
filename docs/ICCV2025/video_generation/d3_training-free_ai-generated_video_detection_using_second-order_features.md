@@ -14,8 +14,12 @@ tags:
   - "光流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/d3_training-free_ai-generated_video_detection_using_second-order_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D3: Training-Free AI-Generated Video Detection Using Second-Order Features
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/d3_training-free_ai-generated_video_detection_using_second-order_features/](https://papernotes.org/ICCV2025/video_generation/d3_training-free_ai-generated_video_detection_using_second-order_features/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00701](https://arxiv.org/abs/2508.00701)  
 **代码**: [https://github.com/Zig-HS/D3](https://github.com/Zig-HS/D3)  

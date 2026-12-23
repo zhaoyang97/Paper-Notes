@@ -13,8 +13,12 @@ tags:
   - "动态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/smv-ear_bring_spatiotemporal_multi-view_representation_learning_into_efficient_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMV-EAR: Bring Spatiotemporal Multi-View Representation Learning into Efficient Event-Based Action Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/smv-ear_bring_spatiotemporal_multi-view_representation_learning_into_efficient_e/](https://papernotes.org/CVPR2026/video_understanding/smv-ear_bring_spatiotemporal_multi-view_representation_learning_into_efficient_e/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_SMV-EAR_Bring_Spatiotemporal_Multi-View_Representation_Learning_into_Efficient_Event-Based_Action_CVPR_2026_paper.html)  
 **代码**: https://github.com/Fineshawray/SMV-EAR  

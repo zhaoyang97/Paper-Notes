@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/prefm_online_audio-visual_event_parsing_via_predictive_future_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PreFM: Online Audio-Visual Event Parsing via Predictive Future Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/prefm_online_audio-visual_event_parsing_via_predictive_future_modeling/](https://papernotes.org/NeurIPS2025/video_understanding/prefm_online_audio-visual_event_parsing_via_predictive_future_modeling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23155](https://arxiv.org/abs/2505.23155)  
 **代码**: [GitHub](https://github.com/XiaoYu-1123/PreFM)  

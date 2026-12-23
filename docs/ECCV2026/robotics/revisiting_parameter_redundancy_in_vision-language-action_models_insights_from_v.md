@@ -14,8 +14,12 @@ tags:
   - "无需恢复剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/revisiting_parameter_redundancy_in_vision-language-action_models_insights_from_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Parameter Redundancy in Vision-Language-Action Models: Insights from VLM-to-VLA Adaptation
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/revisiting_parameter_redundancy_in_vision-language-action_models_insights_from_v/](https://papernotes.org/ECCV2026/robotics/revisiting_parameter_redundancy_in_vision-language-action_models_insights_from_v/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31382](https://arxiv.org/abs/2606.31382)  
 **代码**: [https://github.com/Niannnnnn/VLA_Parameter_Redundancy_VLM2VLA](https://github.com/Niannnnnn/VLA_Parameter_Redundancy_VLM2VLA)  

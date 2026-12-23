@@ -14,8 +14,12 @@ tags:
   - "Reproducibility"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/holistic_agent_leaderboard_the_missing_infrastructure_for_ai_agent_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/holistic_agent_leaderboard_the_missing_infrastructure_for_ai_agent_evaluation/](https://papernotes.org/ICLR2026/llm_evaluation/holistic_agent_leaderboard_the_missing_infrastructure_for_ai_agent_evaluation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vUaY1t64ZZ](https://openreview.net/forum?id=vUaY1t64ZZ)  
 **代码**: [hal.cs.princeton.edu](https://hal.cs.princeton.edu)  

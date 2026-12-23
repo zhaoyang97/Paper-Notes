@@ -13,8 +13,12 @@ tags:
   - "无超参数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/angle_k-means/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Angle k-means：用角度关系加速精确 k-means
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/angle_k-means/](https://papernotes.org/ICLR2026/optimization/angle_k-means/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BdhQWT0y9s](https://openreview.net/forum?id=BdhQWT0y9s)  
 **代码**: 论文补充材料提供 C/C++ 实现 + Python 接口  

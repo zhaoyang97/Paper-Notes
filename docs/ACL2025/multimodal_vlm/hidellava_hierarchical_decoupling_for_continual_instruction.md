@@ -14,8 +14,12 @@ tags:
   - "LoRA fusion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/hidellava_hierarchical_decoupling_for_continual_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiDe-LLaVA: Hierarchical Decoupling for Continual Instruction Tuning of Multimodal Large Language Model
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/hidellava_hierarchical_decoupling_for_continual_instruction/](https://papernotes.org/ACL2025/multimodal_vlm/hidellava_hierarchical_decoupling_for_continual_instruction/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.12941](https://arxiv.org/abs/2503.12941)  
 **代码**: [https://github.com/Ghy0501/HiDe-LLaVA](https://github.com/Ghy0501/HiDe-LLaVA)  

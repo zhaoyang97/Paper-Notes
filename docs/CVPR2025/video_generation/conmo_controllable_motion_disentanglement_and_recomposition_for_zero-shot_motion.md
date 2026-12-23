@@ -13,8 +13,12 @@ tags:
   - "多主体运动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/conmo_controllable_motion_disentanglement_and_recomposition_for_zero-shot_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConMo: Controllable Motion Disentanglement and Recomposition for Zero-Shot Motion Transfer
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/conmo_controllable_motion_disentanglement_and_recomposition_for_zero-shot_motion/](https://papernotes.org/CVPR2025/video_generation/conmo_controllable_motion_disentanglement_and_recomposition_for_zero-shot_motion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.02451](https://arxiv.org/abs/2504.02451)  
 **代码**: [GitHub](https://github.com/Andyplus1/ConMo)  

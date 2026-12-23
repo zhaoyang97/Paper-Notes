@@ -14,8 +14,12 @@ tags:
   - "自反思生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/lavida-o_elastic_large_masked_diffusion_models_for_unified_multimodal_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lavida-O: Elastic Large Masked Diffusion Models for Unified Multimodal Understanding and Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/lavida-o_elastic_large_masked_diffusion_models_for_unified_multimodal_understand/](https://papernotes.org/ICLR2026/multimodal_vlm/lavida-o_elastic_large_masked_diffusion_models_for_unified_multimodal_understand/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/adobe-research/LaVida-O](https://github.com/adobe-research/LaVida-O)  
 **领域**: 统一多模态模型 / 掩码扩散模型  

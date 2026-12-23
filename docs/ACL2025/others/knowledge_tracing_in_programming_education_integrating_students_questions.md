@@ -12,8 +12,12 @@ tags:
   - "自适应学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/knowledge_tracing_in_programming_education_integrating_students_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Tracing in Programming Education Integrating Students' Questions
 
+**网页版**: [https://papernotes.org/ACL2025/others/knowledge_tracing_in_programming_education_integrating_students_questions/](https://papernotes.org/ACL2025/others/knowledge_tracing_in_programming_education_integrating_students_questions/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.10408](https://arxiv.org/abs/2502.10408)  
 **代码**: 无（论文发表后公开）  

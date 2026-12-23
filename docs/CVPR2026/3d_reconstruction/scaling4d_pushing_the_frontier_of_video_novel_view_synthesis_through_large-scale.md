@@ -13,8 +13,12 @@ tags:
   - "可扩展训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/scaling4d_pushing_the_frontier_of_video_novel_view_synthesis_through_large-scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling4D: Pushing the Frontier of Video Novel View Synthesis through Large-Scale Monocular Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/scaling4d_pushing_the_frontier_of_video_novel_view_synthesis_through_large-scale/](https://papernotes.org/CVPR2026/3d_reconstruction/scaling4d_pushing_the_frontier_of_video_novel_view_synthesis_through_large-scale/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Scaling4D_Pushing_the_Frontier_of_Video_Novel_View_Synthesis_through_CVPR_2026_paper.html)  
 **代码**: 项目页 https://rainbowrui.github.io/scaling4d/  

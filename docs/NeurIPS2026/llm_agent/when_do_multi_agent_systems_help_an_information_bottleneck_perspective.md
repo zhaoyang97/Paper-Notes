@@ -13,8 +13,12 @@ tags:
   - "中继通信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/when_do_multi_agent_systems_help_an_information_bottleneck_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Do Multi-Agent Systems Help? An Information Bottleneck Perspective
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/when_do_multi_agent_systems_help_an_information_bottleneck_perspective/](https://papernotes.org/NeurIPS2026/llm_agent/when_do_multi_agent_systems_help_an_information_bottleneck_perspective/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.16133](https://arxiv.org/abs/2607.16133)  
 **代码**: [https://github.com/divelab/MAS-SAS](https://github.com/divelab/MAS-SAS)  

@@ -13,8 +13,12 @@ tags:
   - "距离失真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/canonical_tree_cover_neural_networks_for_expressive_and_invariant_graph_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Canonical Tree Cover Neural Networks for Expressive and Invariant Graph Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/canonical_tree_cover_neural_networks_for_expressive_and_invariant_graph_learning/](https://papernotes.org/ICLR2026/graph_learning/canonical_tree_cover_neural_networks_for_expressive_and_invariant_graph_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yumDmlGCc9](https://openreview.net/forum?id=yumDmlGCc9)  
 **代码**: https://github.com/MLD3/CanonicalTreeNNs  

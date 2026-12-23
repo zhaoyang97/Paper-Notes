@@ -14,8 +14,12 @@ tags:
   - "negative examples"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/autonomous_driving/dont_be_so_negative_score-based_generative_modeling_with_oracle-assisted_guidanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't be so Negative! Score-based Generative Modeling with Oracle-assisted Guidance
 
+**网页版**: [https://papernotes.org/ICML2025/autonomous_driving/dont_be_so_negative_score-based_generative_modeling_with_oracle-assisted_guidanc/](https://papernotes.org/ICML2025/autonomous_driving/dont_be_so_negative_score-based_generative_modeling_with_oracle-assisted_guidanc/)  
 **会议**: ICML 2025  
 **arXiv**: [2307.16463](https://arxiv.org/abs/2307.16463)  
 **代码**: [GitHub](https://github.com/plai-group/gen-neg)  

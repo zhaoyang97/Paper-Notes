@@ -13,8 +13,12 @@ tags:
   - "非自回归文本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/loopholing_discrete_diffusion_deterministic_bypass_of_the_sampling_wall/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Loopholing Discrete Diffusion: Deterministic Bypass of the Sampling Wall
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/loopholing_discrete_diffusion_deterministic_bypass_of_the_sampling_wall/](https://papernotes.org/ICLR2026/image_generation/loopholing_discrete_diffusion_deterministic_bypass_of_the_sampling_wall/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.19304](https://arxiv.org/abs/2510.19304)  
 **代码**: [GitHub](https://github.com/ahn-ml/lddm)  

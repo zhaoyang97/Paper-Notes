@@ -13,8 +13,12 @@ tags:
   - "方差缩减"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/driftlite_lightweight_drift_control_for_inference-time_scaling_of_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriftLite: Lightweight Drift Control for Inference-Time Scaling of Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/driftlite_lightweight_drift_control_for_inference-time_scaling_of_diffusion_mode/](https://papernotes.org/ICLR2026/computational_biology/driftlite_lightweight_drift_control_for_inference-time_scaling_of_diffusion_mode/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21655](https://arxiv.org/abs/2509.21655)  
 **代码**: [https://github.com/yinuoren/DriftLite](https://github.com/yinuoren/DriftLite)  

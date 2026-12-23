@@ -13,8 +13,12 @@ tags:
   - "自回归惯性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/](https://papernotes.org/NeurIPS2026/llm_alignment/steering_externalities_benign_activation_steering_unin/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.04896](https://arxiv.org/abs/2602.04896)  
 **代码**: [https://anonymous.4open.science/r/SteeringExternality](https://anonymous.4open.science/r/SteeringExternality)  

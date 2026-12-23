@@ -16,8 +16,12 @@ tags:
   - "神经数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/inputdsa_demixing_then_comparing_recurrent_and_externally_driven_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InputDSA: Demixing, then comparing recurrent and externally driven dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/inputdsa_demixing_then_comparing_recurrent_and_externally_driven_dynamics/](https://papernotes.org/ICLR2026/interpretability/inputdsa_demixing_then_comparing_recurrent_and_externally_driven_dynamics/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2FrAvRz1E7](https://openreview.net/forum?id=2FrAvRz1E7)  
 **代码**: 待确认  

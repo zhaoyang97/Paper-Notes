@@ -12,8 +12,12 @@ tags:
   - "benchmark效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/position_ai_evaluation_should_learn_from_how_we_test_humans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: AI Evaluation Should Learn from How We Test Humans
 
+**网页版**: [https://papernotes.org/ICML2025/others/position_ai_evaluation_should_learn_from_how_we_test_humans/](https://papernotes.org/ICML2025/others/position_ai_evaluation_should_learn_from_how_we_test_humans/)  
 **会议**: ICML 2025  
 **arXiv**: [2306.10512](https://arxiv.org/abs/2306.10512)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "无训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/efficient_reasoning_with_balanced_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Reasoning with Balanced Thinking
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/efficient_reasoning_with_balanced_thinking/](https://papernotes.org/ICLR2026/model_compression/efficient_reasoning_with_balanced_thinking/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.12372](https://arxiv.org/abs/2603.12372)  
 **代码**: [GitHub](https://github.com/yu-lin-li/ReBalance)  

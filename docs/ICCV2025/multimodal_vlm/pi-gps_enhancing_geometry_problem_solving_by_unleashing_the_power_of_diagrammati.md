@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/pi-gps_enhancing_geometry_problem_solving_by_unleashing_the_power_of_diagrammati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pi-GPS: Enhancing Geometry Problem Solving by Unleashing the Power of Diagrammatic Information
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/pi-gps_enhancing_geometry_problem_solving_by_unleashing_the_power_of_diagrammati/](https://papernotes.org/ICCV2025/multimodal_vlm/pi-gps_enhancing_geometry_problem_solving_by_unleashing_the_power_of_diagrammati/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.05543](https://arxiv.org/abs/2503.05543)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "子空间投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/towards_reasoning-preserving_unlearning_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reasoning-Preserving Unlearning in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/towards_reasoning-preserving_unlearning_in_multimodal_large_language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/towards_reasoning-preserving_unlearning_in_multimodal_large_language_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Reasoning-Preserving_Unlearning_in_Multimodal_Large_Language_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  

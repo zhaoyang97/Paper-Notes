@@ -13,8 +13,12 @@ tags:
   - "VLM评估器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/stable_cinemetrics_structured_taxonomy_and_evaluation_for_professional_video_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Cinemetrics: Structured Taxonomy and Evaluation for Professional Video Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/stable_cinemetrics_structured_taxonomy_and_evaluation_for_professional_video_gen/](https://papernotes.org/NeurIPS2025/video_generation/stable_cinemetrics_structured_taxonomy_and_evaluation_for_professional_video_gen/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26555](https://arxiv.org/abs/2509.26555)  
 **代码**: [项目主页](https://stable-cinemetrics.github.io/)  

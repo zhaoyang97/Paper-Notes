@@ -13,8 +13,12 @@ tags:
   - "knowledge graph"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilinear Representation Mitigates Reversal Curse and Enables Consistent Model Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/](https://papernotes.org/ICLR2026/llm_nlp/bilinear_representation_mitigates_reversal_curse_and_enables_consistent_model_ed/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21993](https://arxiv.org/abs/2509.21993)  
 **代码**: 有（GPT-NeoX 框架）  

@@ -13,8 +13,12 @@ tags:
   - "个性化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/timem_temporal-hierarchical_memory_consolidation_for_long-horizon_conversational/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TiMem: Temporal-Hierarchical Memory Consolidation for Long-Horizon Conversational Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/timem_temporal-hierarchical_memory_consolidation_for_long-horizon_conversational/](https://papernotes.org/ACL2026/llm_agent/timem_temporal-hierarchical_memory_consolidation_for_long-horizon_conversational/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2601.02845](https://arxiv.org/abs/2601.02845)  
 **代码**: https://github.com/TiMEM-AI/timem  

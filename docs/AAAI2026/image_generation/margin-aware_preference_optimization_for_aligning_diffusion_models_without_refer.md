@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/margin-aware_preference_optimization_for_aligning_diffusion_models_without_refer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Margin-aware Preference Optimization for Aligning Diffusion Models without Reference
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/margin-aware_preference_optimization_for_aligning_diffusion_models_without_refer/](https://papernotes.org/AAAI2026/image_generation/margin-aware_preference_optimization_for_aligning_diffusion_models_without_refer/)  
 **会议**: AAAI 2026  
 **arXiv**: [2406.06424](https://arxiv.org/abs/2406.06424)  
 **代码**: [https://github.com/mapo-t2i/mapo](https://github.com/mapo-t2i/mapo)  

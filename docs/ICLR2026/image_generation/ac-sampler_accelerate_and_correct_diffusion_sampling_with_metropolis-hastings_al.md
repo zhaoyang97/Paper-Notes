@@ -13,8 +13,12 @@ tags:
   - "分布校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/ac-sampler_accelerate_and_correct_diffusion_sampling_with_metropolis-hastings_al/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AC-Sampler: Accelerate and Correct Diffusion Sampling with Metropolis-Hastings Algorithm
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/ac-sampler_accelerate_and_correct_diffusion_sampling_with_metropolis-hastings_al/](https://papernotes.org/ICLR2026/image_generation/ac-sampler_accelerate_and_correct_diffusion_sampling_with_metropolis-hastings_al/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kWl13kRJTQ](https://openreview.net/forum?id=kWl13kRJTQ)  
 **代码**: https://github.com/aailab-kaist/AC-Sampler  

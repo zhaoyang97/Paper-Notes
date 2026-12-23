@@ -14,8 +14,12 @@ tags:
   - "软标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/accelerated_learning_with_linear_temporal_logic_using_differentiable_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerated Learning with Linear Temporal Logic using Differentiable Simulation
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/accelerated_learning_with_linear_temporal_logic_using_differentiable_simulation/](https://papernotes.org/ICLR2026/reinforcement_learning/accelerated_learning_with_linear_temporal_logic_using_differentiable_simulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zbdhhlIy8o](https://openreview.net/forum?id=zbdhhlIy8o)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "分类体系"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Responsible Evaluation of AI for Mental Health
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/](https://papernotes.org/ACL2026/medical_nlp/responsible_evaluation_of_ai_for_mental_health/)  
 **会议**: ACL 2026  
 **arXiv**: [2602.00065](https://arxiv.org/abs/2602.00065)  
 **代码**: [https://ukplab.github.io/nlp-mh-evals/](https://ukplab.github.io/nlp-mh-evals/)  

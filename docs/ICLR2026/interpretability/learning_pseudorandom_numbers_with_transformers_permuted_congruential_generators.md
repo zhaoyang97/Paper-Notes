@@ -14,8 +14,12 @@ tags:
   - "嵌入可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_pseudorandom_numbers_with_transformers_permuted_congruential_generators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Pseudorandom Numbers with Transformers: Permuted Congruential Generators, Curricula, and Interpretability
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_pseudorandom_numbers_with_transformers_permuted_congruential_generators/](https://papernotes.org/ICLR2026/interpretability/learning_pseudorandom_numbers_with_transformers_permuted_congruential_generators/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m5KplPzCzM](https://openreview.net/forum?id=m5KplPzCzM)  
 **代码**: 待确认  

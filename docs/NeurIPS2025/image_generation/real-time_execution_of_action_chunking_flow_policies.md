@@ -13,8 +13,12 @@ tags:
   - "VLA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/real-time_execution_of_action_chunking_flow_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Execution of Action Chunking Flow Policies
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/real-time_execution_of_action_chunking_flow_policies/](https://papernotes.org/NeurIPS2025/image_generation/real-time_execution_of_action_chunking_flow_policies/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07339](https://arxiv.org/abs/2506.07339)  
 **代码**: [项目页面](https://pi.website/research/real_time_chunking)  

@@ -15,8 +15,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/reasonmap_towards_fine-grained_visual_reasoning_from_transit_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReasonMap: Towards Fine-Grained Visual Reasoning from Transit Maps
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/reasonmap_towards_fine-grained_visual_reasoning_from_transit_maps/](https://papernotes.org/CVPR2026/vlm_reasoning/reasonmap_towards_fine-grained_visual_reasoning_from_transit_maps/)  
 **会议**: CVPR2026  
 **arXiv**: [2505.18675](https://arxiv.org/abs/2505.18675)  
 **代码**: [fscdc/ReasonMap](https://fscdc.github.io/ReasonMap)  

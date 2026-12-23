@@ -13,8 +13,12 @@ tags:
   - "内存开销"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/efficoder_enhancing_code_generation_in_large_language_models_through_efficiency-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EffiCoder: Enhancing Code Generation in Large Language Models through Efficiency-Aware Fine-tuning
 
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/efficoder_enhancing_code_generation_in_large_language_models_through_efficiency-/](https://papernotes.org/ICML2025/code_intelligence/efficoder_enhancing_code_generation_in_large_language_models_through_efficiency-/)  
 **会议**: ICML2025  
 **arXiv**: [2410.10209](https://arxiv.org/abs/2410.10209)  
 **代码**: [GitHub - EffiCoder](https://github.com/huangd1999/EffiCoder)  

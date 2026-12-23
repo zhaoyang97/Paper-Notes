@@ -14,8 +14,12 @@ tags:
   - "字体描述"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/font-agent_enhancing_font_understanding_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Font-Agent: Enhancing Font Understanding with Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/font-agent_enhancing_font_understanding_with_large_language_models/](https://papernotes.org/CVPR2025/image_generation/font-agent_enhancing_font_understanding_with_large_language_models/)  
 **会议**: CVPR 2025  
 **代码**: 待确认  
 **领域**: 图像生成  

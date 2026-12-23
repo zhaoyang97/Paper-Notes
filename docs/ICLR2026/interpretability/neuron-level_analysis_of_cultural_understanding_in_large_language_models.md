@@ -13,8 +13,12 @@ tags:
   - "文化偏见"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/neuron-level_analysis_of_cultural_understanding_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neuron-Level Analysis of Cultural Understanding in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/neuron-level_analysis_of_cultural_understanding_in_large_language_models/](https://papernotes.org/ICLR2026/interpretability/neuron-level_analysis_of_cultural_understanding_in_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HZMmM3Dmri](https://openreview.net/forum?id=HZMmM3Dmri)  
 **代码**: [https://github.com/ynklab/CULNIG](https://github.com/ynklab/CULNIG)  

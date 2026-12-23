@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/softmax_is_not_enough_for_sharp_size_generalisation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Softmax is not Enough (for Sharp Size Generalisation)
 
+**网页版**: [https://papernotes.org/ICML2025/others/softmax_is_not_enough_for_sharp_size_generalisation/](https://papernotes.org/ICML2025/others/softmax_is_not_enough_for_sharp_size_generalisation/)  
 **会议**: ICML2025  
 **arXiv**: [2410.01104](https://arxiv.org/abs/2410.01104)  
 **代码**: 无官方开源（论文提供了 JAX 实现片段）  

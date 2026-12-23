@@ -13,8 +13,12 @@ tags:
   - "批量优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/mobo-osd_batch_multi-objective_bayesian_optimization_via_orthogonal_search_direc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOBO-OSD: Batch Multi-Objective Bayesian Optimization via Orthogonal Search Directions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/mobo-osd_batch_multi-objective_bayesian_optimization_via_orthogonal_search_direc/](https://papernotes.org/NeurIPS2025/optimization/mobo-osd_batch_multi-objective_bayesian_optimization_via_orthogonal_search_direc/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20872](https://arxiv.org/abs/2510.20872)  
 **代码**: [GitHub](https://github.com/LamNgo1/mobo-osd)  

@@ -13,8 +13,12 @@ tags:
   - "归一化层"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/mixtta_low-rank_cross-channel_mixing_for_reliable_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixTTA: Low-Rank Cross-Channel Mixing for Reliable Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/mixtta_low-rank_cross-channel_mixing_for_reliable_test-time_adaptation/](https://papernotes.org/ECCV2026/model_compression/mixtta_low-rank_cross-channel_mixing_for_reliable_test-time_adaptation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28142](https://arxiv.org/abs/2606.28142)  
 **代码**: [https://github.com/delta6189/MixTTA](https://github.com/delta6189/MixTTA)  

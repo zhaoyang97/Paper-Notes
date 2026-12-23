@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/computational_biology/ladder_language-driven_slice_discovery_and_error_rectification_in_vision_classif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LADDER: Language Driven Slice Discovery and Error Rectification in Vision Classifiers
 
+**网页版**: [https://papernotes.org/ACL2025/computational_biology/ladder_language-driven_slice_discovery_and_error_rectification_in_vision_classif/](https://papernotes.org/ACL2025/computational_biology/ladder_language-driven_slice_discovery_and_error_rectification_in_vision_classif/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.07832](https://arxiv.org/abs/2408.07832)  
 **代码**: https://github.com/batmanlab/Ladder  

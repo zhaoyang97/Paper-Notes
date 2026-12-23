@@ -13,8 +13,12 @@ tags:
   - "多尺度特征融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IAM-VFI: Interpolate Any Motion for Video Frame Interpolation with Motion Complexity Map
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/](https://papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 视频理解  

@@ -13,8 +13,12 @@ tags:
   - "对比解释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/additive_models_explained_a_computational_complexity_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Additive Models Explained: A Computational Complexity Approach
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/additive_models_explained_a_computational_complexity_approach/](https://papernotes.org/NeurIPS2025/interpretability/additive_models_explained_a_computational_complexity_approach/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21292](https://arxiv.org/abs/2510.21292)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/es-dllm_efficient_inference_for_diffusion_large_language_models_by_early-skippin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ES-dLLM: Efficient Inference for Diffusion Large Language Models by Early-Skipping
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/es-dllm_efficient_inference_for_diffusion_large_language_models_by_early-skippin/](https://papernotes.org/ICLR2026/model_compression/es-dllm_efficient_inference_for_diffusion_large_language_models_by_early-skippin/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.10088](https://arxiv.org/abs/2603.10088)  
 **代码**: [zhuzj19/ES-dLLM](https://github.com/zhuzj19/ES-dLLM)  

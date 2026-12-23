@@ -13,8 +13,12 @@ tags:
   - "去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/metric_convolutions_a_unifying_theory_to_adaptive_image_convolutions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metric Convolutions: A Unifying Theory to Adaptive Image Convolutions
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/metric_convolutions_a_unifying_theory_to_adaptive_image_convolutions/](https://papernotes.org/ICCV2025/image_restoration/metric_convolutions_a_unifying_theory_to_adaptive_image_convolutions/)  
 **会议**: ICCV 2025  
 **arXiv**: [2406.05400](https://arxiv.org/abs/2406.05400)  
 **代码**: [GitHub](https://github.com/Tommoo/MetricConvolutions)  

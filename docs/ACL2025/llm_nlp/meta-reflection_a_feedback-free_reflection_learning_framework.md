@@ -13,8 +13,12 @@ tags:
   - "电商意图检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/meta-reflection_a_feedback-free_reflection_learning_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Reflection: A Feedback-Free Reflection Learning Framework
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/meta-reflection_a_feedback-free_reflection_learning_framework/](https://papernotes.org/ACL2025/llm_nlp/meta-reflection_a_feedback-free_reflection_learning_framework/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.13781](https://arxiv.org/abs/2412.13781)  
 **代码**: 无  

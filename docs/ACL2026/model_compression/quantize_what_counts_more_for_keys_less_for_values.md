@@ -13,8 +13,12 @@ tags:
   - "LLM推理优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantize What Counts: More for Keys, Less for Values
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/](https://papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/)  
 **会议**: ACL 2026  
 **arXiv**: [2502.15075](https://arxiv.org/abs/2502.15075)  
 **代码**: [https://github.com/mohsenhariri/spectral-kv](https://github.com/mohsenhariri/spectral-kv)  

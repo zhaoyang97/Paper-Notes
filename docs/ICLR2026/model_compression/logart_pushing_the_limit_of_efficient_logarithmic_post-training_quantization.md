@@ -13,8 +13,12 @@ tags:
   - "硬件友好"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/logart_pushing_the_limit_of_efficient_logarithmic_post-training_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogART: Pushing the Limit of Efficient Logarithmic Post-Training Quantization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/logart_pushing_the_limit_of_efficient_logarithmic_post-training_quantization/](https://papernotes.org/ICLR2026/model_compression/logart_pushing_the_limit_of_efficient_logarithmic_post-training_quantization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V85HbymBLW](https://openreview.net/forum?id=V85HbymBLW)  
 **代码**: https://github.com/logart-lab/logart  

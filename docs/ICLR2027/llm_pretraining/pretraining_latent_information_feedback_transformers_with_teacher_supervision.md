@@ -13,8 +13,12 @@ tags:
   - "分布状态传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/pretraining_latent_information_feedback_transformers_with_teacher_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pretraining Latent Information Feedback Transformers with Teacher Supervision
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/pretraining_latent_information_feedback_transformers_with_teacher_supervision/](https://papernotes.org/ICLR2027/llm_pretraining/pretraining_latent_information_feedback_transformers_with_teacher_supervision/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38149](https://arxiv.org/abs/2609.38149)  
 **OpenReview**: [https://openreview.net/forum?id=gv7mtzOYrY](https://openreview.net/forum?id=gv7mtzOYrY)  

@@ -13,8 +13,12 @@ tags:
   - "图谱分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/graphchain_large_language_models_for_large-scale_graph_analysis_via_tool_chainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphChain: Large Language Models for Large-scale Graph Analysis via Tool Chaining
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/graphchain_large_language_models_for_large-scale_graph_analysis_via_tool_chainin/](https://papernotes.org/NeurIPS2025/reinforcement_learning/graphchain_large_language_models_for_large-scale_graph_analysis_via_tool_chainin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00457](https://arxiv.org/abs/2511.00457)  
 **代码**: [GitHub](https://github.com/wuanjunruc/GraphChain)  

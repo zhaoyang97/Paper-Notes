@@ -13,8 +13,12 @@ tags:
   - "免训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PISA: Piecewise Sparse Attention Is Wiser for Efficient Diffusion Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/](https://papernotes.org/NeurIPS2026/image_generation/pisa_piecewise_sparse_attention_is_wiser_for_efficient_diffusion_transformers/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.01077](https://arxiv.org/abs/2602.01077)  
 **代码**: [https://github.com/xie-lab-ml/piecewise-sparse-attention](https://github.com/xie-lab-ml/piecewise-sparse-attention)  

@@ -13,8 +13,12 @@ tags:
   - "大规模训练数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Monocular Scene Flow Estimation in the Wild
 
+**网页版**: [https://papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/](https://papernotes.org/CVPR2025/others/zero-shot_monocular_scene_flow_estimation_in_the_wild/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.10357](https://arxiv.org/abs/2501.10357)  
 **代码**: [项目页面](https://research.nvidia.com/labs/lpr/zero_msf/)  

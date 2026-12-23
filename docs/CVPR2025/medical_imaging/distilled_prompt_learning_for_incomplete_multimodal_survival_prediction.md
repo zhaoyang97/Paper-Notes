@@ -15,8 +15,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/distilled_prompt_learning_for_incomplete_multimodal_survival_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilled Prompt Learning for Incomplete Multimodal Survival Prediction
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/distilled_prompt_learning_for_incomplete_multimodal_survival_prediction/](https://papernotes.org/CVPR2025/medical_imaging/distilled_prompt_learning_for_incomplete_multimodal_survival_prediction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01653](https://arxiv.org/abs/2503.01653)  
 **代码**: [Innse/DisPro](https://github.com/Innse/DisPro)  

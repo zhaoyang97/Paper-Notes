@@ -13,8 +13,12 @@ tags:
   - "非自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/sdflow_similarity-driven_flow_matching_for_time_series_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDFlow: Similarity-Driven Flow Matching for Time Series Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/sdflow_similarity-driven_flow_matching_for_time_series_generation/](https://papernotes.org/NeurIPS2026/time_series/sdflow_similarity-driven_flow_matching_for_time_series_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05736](https://arxiv.org/abs/2605.05736)  
 **代码**: [https://github.com/William-Liwei/SDFlow](https://github.com/William-Liwei/SDFlow)  

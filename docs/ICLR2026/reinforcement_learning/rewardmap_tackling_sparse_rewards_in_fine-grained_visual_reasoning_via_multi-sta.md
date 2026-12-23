@@ -13,8 +13,12 @@ tags:
   - "地铁路线规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rewardmap_tackling_sparse_rewards_in_fine-grained_visual_reasoning_via_multi-sta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RewardMap: Tackling Sparse Rewards in Fine-grained Visual Reasoning via Multi-Stage Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rewardmap_tackling_sparse_rewards_in_fine-grained_visual_reasoning_via_multi-sta/](https://papernotes.org/ICLR2026/reinforcement_learning/rewardmap_tackling_sparse_rewards_in_fine-grained_visual_reasoning_via_multi-sta/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.02240](https://arxiv.org/abs/2510.02240)  
 **代码**: [项目页面](https://fscdc.github.io/RewardMap)  

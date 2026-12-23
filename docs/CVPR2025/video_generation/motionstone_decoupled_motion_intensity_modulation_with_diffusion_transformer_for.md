@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/motionstone_decoupled_motion_intensity_modulation_with_diffusion_transformer_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionStone: Decoupled Motion Intensity Modulation with Diffusion Transformer for Image-to-Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/motionstone_decoupled_motion_intensity_modulation_with_diffusion_transformer_for/](https://papernotes.org/CVPR2025/video_generation/motionstone_decoupled_motion_intensity_modulation_with_diffusion_transformer_for/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.05848](https://arxiv.org/abs/2412.05848)  
 **代码**: 无  

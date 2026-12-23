@@ -13,8 +13,12 @@ tags:
   - "多场景TTS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/comprehensive_benchmarking_of_long-form_speech_generation_in_diverse_scenarios/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comprehensive Benchmarking of Long-Form Speech Generation in Diverse Scenarios
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/comprehensive_benchmarking_of_long-form_speech_generation_in_diverse_scenarios/](https://papernotes.org/ACL2026/audio_speech/comprehensive_benchmarking_of_long-form_speech_generation_in_diverse_scenarios/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.28618](https://arxiv.org/abs/2605.28618)  
 **代码**: https://swanaigc.github.io/#bench  

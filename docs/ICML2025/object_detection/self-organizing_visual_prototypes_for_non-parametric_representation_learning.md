@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/object_detection/self-organizing_visual_prototypes_for_non-parametric_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Organizing Visual Prototypes for Non-Parametric Representation Learning
 
+**网页版**: [https://papernotes.org/ICML2025/object_detection/self-organizing_visual_prototypes_for_non-parametric_representation_learning/](https://papernotes.org/ICML2025/object_detection/self-organizing_visual_prototypes_for_non-parametric_representation_learning/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.21533](https://arxiv.org/abs/2505.21533)  
 **领域**: 目标检测  

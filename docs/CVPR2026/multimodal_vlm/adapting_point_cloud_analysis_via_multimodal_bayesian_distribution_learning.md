@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/adapting_point_cloud_analysis_via_multimodal_bayesian_distribution_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting Point Cloud Analysis via Multimodal Bayesian Distribution Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/adapting_point_cloud_analysis_via_multimodal_bayesian_distribution_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/adapting_point_cloud_analysis_via_multimodal_bayesian_distribution_learning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22070](https://arxiv.org/abs/2603.22070)  
 **代码**: 无  

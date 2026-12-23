@@ -13,8 +13,12 @@ tags:
   - "鸟瞰图重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/ross3d_reconstructive_visual_instruction_tuning_with_3d-awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ross3D: Reconstructive Visual Instruction Tuning with 3D-Awareness
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/ross3d_reconstructive_visual_instruction_tuning_with_3d-awareness/](https://papernotes.org/ICCV2025/3d_understanding/ross3d_reconstructive_visual_instruction_tuning_with_3d-awareness/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.01901](https://arxiv.org/abs/2504.01901)  
 **代码**: [https://haochen-wang409.github.io/ross3d](https://haochen-wang409.github.io/ross3d) (项目主页)  

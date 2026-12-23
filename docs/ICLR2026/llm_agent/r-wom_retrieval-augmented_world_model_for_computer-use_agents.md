@@ -13,8 +13,12 @@ tags:
   - "列表式奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/r-wom_retrieval-augmented_world_model_for_computer-use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R-WoM: Retrieval-augmented World Model for Computer-use Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/r-wom_retrieval-augmented_world_model_for_computer-use_agents/](https://papernotes.org/ICLR2026/llm_agent/r-wom_retrieval-augmented_world_model_for_computer-use_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5ZaoXB3MdP](https://openreview.net/forum?id=5ZaoXB3MdP)  
 **代码**: 待确认  

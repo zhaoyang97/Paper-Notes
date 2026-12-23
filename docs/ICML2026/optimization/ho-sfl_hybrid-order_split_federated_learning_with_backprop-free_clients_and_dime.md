@@ -13,8 +13,12 @@ tags:
   - "边端微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/ho-sfl_hybrid-order_split_federated_learning_with_backprop-free_clients_and_dime/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HO-SFL: Hybrid-Order Split Federated Learning with Backprop-Free Clients and Dimension-Free Aggregation
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/ho-sfl_hybrid-order_split_federated_learning_with_backprop-free_clients_and_dime/](https://papernotes.org/ICML2026/optimization/ho-sfl_hybrid-order_split_federated_learning_with_backprop-free_clients_and_dime/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.14773](https://arxiv.org/abs/2603.14773)  
 **代码**: 未公开  

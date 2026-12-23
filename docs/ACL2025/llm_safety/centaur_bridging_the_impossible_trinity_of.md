@@ -13,8 +13,12 @@ tags:
   - "impossible trinity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CENTAUR: Bridging the Impossible Trinity of Privacy, Efficiency, and Performance in Privacy-Preserving Transformer Inference
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/](https://papernotes.org/ACL2025/llm_safety/centaur_bridging_the_impossible_trinity_of/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.10652](https://arxiv.org/abs/2412.10652)  
 **代码**: 无  

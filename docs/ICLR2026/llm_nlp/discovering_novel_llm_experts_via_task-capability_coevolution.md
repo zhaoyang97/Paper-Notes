@@ -14,8 +14,12 @@ tags:
   - "LLM discovery"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/discovering_novel_llm_experts_via_task-capability_coevolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Novel LLM Experts via Task-Capability Coevolution
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/discovering_novel_llm_experts_via_task-capability_coevolution/](https://papernotes.org/ICLR2026/llm_nlp/discovering_novel_llm_experts_via_task-capability_coevolution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=efNINVs2So](https://openreview.net/forum?id=efNINVs2So)  
 **代码**: 待确认  

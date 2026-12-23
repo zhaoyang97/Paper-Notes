@@ -13,8 +13,12 @@ tags:
   - "弹性动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiate the Solver, Not the Equation: Reverse-Sweep Adjoints for Block Implicit Simulation
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/](https://papernotes.org/ICLR2027/physics/differentiate_the_solver_not_the_equation_reverse-sweep_adjoints_for_block_impli/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.08559](https://arxiv.org/abs/2608.08559)  
 **OpenReview**: [https://openreview.net/forum?id=QSQXQsIZLO](https://openreview.net/forum?id=QSQXQsIZLO)  

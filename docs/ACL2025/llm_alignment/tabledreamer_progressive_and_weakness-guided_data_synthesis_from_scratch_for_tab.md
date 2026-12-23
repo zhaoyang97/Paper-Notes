@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/tabledreamer_progressive_and_weakness-guided_data_synthesis_from_scratch_for_tab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TableDreamer: Progressive and Weakness-Guided Data Synthesis from Scratch for Table Instruction Tuning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/tabledreamer_progressive_and_weakness-guided_data_synthesis_from_scratch_for_tab/](https://papernotes.org/ACL2025/llm_alignment/tabledreamer_progressive_and_weakness-guided_data_synthesis_from_scratch_for_tab/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.08646](https://arxiv.org/abs/2506.08646)  
 **代码**: [https://github.com/SpursGoZmy/TableDreamer](https://github.com/SpursGoZmy/TableDreamer)  

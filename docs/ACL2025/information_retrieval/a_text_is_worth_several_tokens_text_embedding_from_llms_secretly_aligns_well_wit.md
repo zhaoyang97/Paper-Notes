@@ -13,8 +13,12 @@ tags:
   - "Spectral Analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/a_text_is_worth_several_tokens_text_embedding_from_llms_secretly_aligns_well_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Text is Worth Several Tokens: Text Embedding from LLMs Secretly Aligns Well with The Key Tokens
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/a_text_is_worth_several_tokens_text_embedding_from_llms_secretly_aligns_well_wit/](https://papernotes.org/ACL2025/information_retrieval/a_text_is_worth_several_tokens_text_embedding_from_llms_secretly_aligns_well_wit/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.17378](https://arxiv.org/abs/2406.17378)  
 **代码**: [https://github.com/Arthurizijar/Text_aligns_tokens](https://github.com/Arthurizijar/Text_aligns_tokens)  

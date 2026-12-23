@@ -13,8 +13,12 @@ tags:
   - "结构化数据生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/difflm_controllable_synthetic_data_generation_via_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffLM: Controllable Synthetic Data Generation via Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/difflm_controllable_synthetic_data_generation_via_diffusion_language_models/](https://papernotes.org/ACL2025/llm_nlp/difflm_controllable_synthetic_data_generation_via_diffusion_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.03250](https://arxiv.org/abs/2411.03250)  
 **代码**: [bytedance/DiffLM](https://github.com/bytedance/DiffLM)  

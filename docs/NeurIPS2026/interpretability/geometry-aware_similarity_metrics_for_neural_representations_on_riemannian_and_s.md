@@ -14,8 +14,12 @@ tags:
   - "谱比率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/geometry-aware_similarity_metrics_for_neural_representations_on_riemannian_and_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/geometry-aware_similarity_metrics_for_neural_representations_on_riemannian_and_s/](https://papernotes.org/NeurIPS2026/interpretability/geometry-aware_similarity_metrics_for_neural_representations_on_riemannian_and_s/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.28764](https://arxiv.org/abs/2603.28764)  
 **OpenReview**: [https://openreview.net/forum?id=evbVz4WWXN](https://openreview.net/forum?id=evbVz4WWXN)  

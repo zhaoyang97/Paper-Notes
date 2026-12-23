@@ -13,8 +13,12 @@ tags:
   - "组合生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_semantically_degraded_conditions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding Diffusion Models with Semantically Degraded Conditions
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_semantically_degraded_conditions/](https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_semantically_degraded_conditions/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.10780](https://arxiv.org/abs/2603.10780)  
 **代码**: [Ming-321/Classifier-Degradation-Guidance](https://github.com/Ming-321/Classifier-Degradation-Guidance)  

@@ -13,8 +13,12 @@ tags:
   - "认知建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/clozing_the_gap_exploring_why_language_model_surprisal_outperforms_cloze_surpris/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clozing the Gap: Exploring Why Language Model Surprisal Outperforms Cloze Surprisal
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/clozing_the_gap_exploring_why_language_model_surprisal_outperforms_cloze_surpris/](https://papernotes.org/ACL2026/llm_nlp/clozing_the_gap_exploring_why_language_model_surprisal_outperforms_cloze_surpris/)  
 **会议**: ACL2026  
 **arXiv**: [2601.09886](https://arxiv.org/abs/2601.09886)  
 **代码**: https://github.com/sathvikn/cloze-surprisal  

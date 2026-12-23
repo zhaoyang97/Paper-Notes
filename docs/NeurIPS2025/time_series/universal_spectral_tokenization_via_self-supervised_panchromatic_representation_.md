@@ -13,8 +13,12 @@ tags:
   - "天文学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/universal_spectral_tokenization_via_self-supervised_panchromatic_representation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Spectral Tokenization via Self-Supervised Panchromatic Representation Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/universal_spectral_tokenization_via_self-supervised_panchromatic_representation_/](https://papernotes.org/NeurIPS2025/time_series/universal_spectral_tokenization_via_self-supervised_panchromatic_representation_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17959](https://arxiv.org/abs/2510.17959)  
 **代码**: 无  

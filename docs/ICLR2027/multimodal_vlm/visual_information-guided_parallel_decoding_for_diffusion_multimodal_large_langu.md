@@ -13,8 +13,12 @@ tags:
   - "信息增益"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Information-Guided Parallel Decoding for Diffusion Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/](https://papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.26580](https://arxiv.org/abs/2608.26580)  
 **OpenReview**: [https://openreview.net/forum?id=xWeKOH2FKS](https://openreview.net/forum?id=xWeKOH2FKS)  

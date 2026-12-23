@@ -13,8 +13,12 @@ tags:
   - "免数据迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/update_your_transformer_to_the_latest_release_re-basin_of_task_vectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Update Your Transformer to the Latest Release: Re-Basin of Task Vectors
 
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/update_your_transformer_to_the_latest_release_re-basin_of_task_vectors/](https://papernotes.org/ICML2025/self_supervised/update_your_transformer_to_the_latest_release_re-basin_of_task_vectors/)  
 **会议**: ICML2025  
 **arXiv**: [2505.22697](https://arxiv.org/abs/2505.22697)  
 **代码**: [TransFusion](https://github.com/aimagelab/TransFusion)  

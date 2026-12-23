@@ -13,8 +13,12 @@ tags:
   - "测试期计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/boosting_inference_with_guided_reasoning_stochastic_exploration_for_recursive_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Inference with Guided Reasoning: Stochastic Exploration for Recursive Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/boosting_inference_with_guided_reasoning_stochastic_exploration_for_recursive_mo/](https://papernotes.org/NeurIPS2026/llm_reasoning/boosting_inference_with_guided_reasoning_stochastic_exploration_for_recursive_mo/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.25230](https://arxiv.org/abs/2605.25230)  
 **OpenReview**: [https://openreview.net/forum?id=nZD0FHMUmR](https://openreview.net/forum?id=nZD0FHMUmR)  

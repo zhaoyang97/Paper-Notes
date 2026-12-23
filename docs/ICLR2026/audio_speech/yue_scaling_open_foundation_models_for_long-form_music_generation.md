@@ -13,8 +13,12 @@ tags:
   - "X-Codec"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/yue_scaling_open_foundation_models_for_long-form_music_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YuE: Scaling Open Foundation Models for Long-Form Music Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/yue_scaling_open_foundation_models_for_long-form_music_generation/](https://papernotes.org/ICLR2026/audio_speech/yue_scaling_open_foundation_models_for_long-form_music_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hZy6YG2Ij8](https://openreview.net/forum?id=hZy6YG2Ij8)  
 **项目页**: [map-yue.github.io](https://map-yue.github.io/)  

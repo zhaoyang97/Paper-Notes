@@ -14,8 +14,12 @@ tags:
   - "大语言模型推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradients Know What Outcomes Don’t: Unlocking Reinforcement Learning for LLM Reasoning with Gradient-Aligned Rewards
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/](https://papernotes.org/EMNLP2026/llm_reasoning/gradients_know_what_outcomes_dont_unlocking_reinforcement_learning_for_llm_reaso/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.594/)  
 **代码**: [https://github.com/LQgdwind/GAR](https://github.com/LQgdwind/GAR)  

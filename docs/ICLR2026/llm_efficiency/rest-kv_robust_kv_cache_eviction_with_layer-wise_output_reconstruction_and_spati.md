@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/rest-kv_robust_kv_cache_eviction_with_layer-wise_output_reconstruction_and_spati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReST-KV: Robust KV Cache Eviction with Layer-wise Output Reconstruction and Spatial-Temporal Smoothing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/rest-kv_robust_kv_cache_eviction_with_layer-wise_output_reconstruction_and_spati/](https://papernotes.org/ICLR2026/llm_efficiency/rest-kv_robust_kv_cache_eviction_with_layer-wise_output_reconstruction_and_spati/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PhEHuo7oMm](https://openreview.net/forum?id=PhEHuo7oMm)  
 **代码**: 随附补充材料（论文称便于复现）  

@@ -13,8 +13,12 @@ tags:
   - "偏见缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dissecting_and_mitigating_diffusion_bias_via_mechanistic_interpretability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dissecting and Mitigating Diffusion Bias via Mechanistic Interpretability
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dissecting_and_mitigating_diffusion_bias_via_mechanistic_interpretability/](https://papernotes.org/CVPR2025/image_generation/dissecting_and_mitigating_diffusion_bias_via_mechanistic_interpretability/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20483](https://arxiv.org/abs/2503.20483)  
 **代码**: [项目页](https://foundation-model-research.github.io/difflens)  

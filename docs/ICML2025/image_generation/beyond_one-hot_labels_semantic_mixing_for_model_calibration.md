@@ -13,8 +13,12 @@ tags:
   - "置信度标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/beyond_one-hot_labels_semantic_mixing_for_model_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond One-Hot Labels: Semantic Mixing for Model Calibration
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/beyond_one-hot_labels_semantic_mixing_for_model_calibration/](https://papernotes.org/ICML2025/image_generation/beyond_one-hot_labels_semantic_mixing_for_model_calibration/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.13548](https://arxiv.org/abs/2504.13548)  
 **代码**: 有（GitHub）  

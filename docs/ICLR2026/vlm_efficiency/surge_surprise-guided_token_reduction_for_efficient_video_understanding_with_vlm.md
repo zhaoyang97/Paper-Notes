@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/surge_surprise-guided_token_reduction_for_efficient_video_understanding_with_vlm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SURGE: Surprise-Guided Token Reduction for Efficient Video Understanding with VLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/surge_surprise-guided_token_reduction_for_efficient_video_understanding_with_vlm/](https://papernotes.org/ICLR2026/vlm_efficiency/surge_surprise-guided_token_reduction_for_efficient_video_understanding_with_vlm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rCFPSIjqMf](https://openreview.net/forum?id=rCFPSIjqMf)  
 **代码**: https://github.com/BarryTang22/SURGE  

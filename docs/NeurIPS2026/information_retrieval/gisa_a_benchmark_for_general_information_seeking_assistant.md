@@ -13,8 +13,12 @@ tags:
   - "人类搜索轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GISA: A Benchmark for General Information Seeking Assistant
 
+**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/](https://papernotes.org/NeurIPS2026/information_retrieval/gisa_a_benchmark_for_general_information_seeking_assistant/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08543](https://arxiv.org/abs/2602.08543)  
 **代码**: [https://github.com/RUC-NLPIR/GISA](https://github.com/RUC-NLPIR/GISA)  

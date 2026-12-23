@@ -13,7 +13,12 @@ tags:
   - "parameter-efficient finetuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/rocoft_efficient_finetuning_of_large_language_models_with_row-column_updates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoCoFT: Efficient Finetuning of Large Language Models with Row-Column Updates
+
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/rocoft_efficient_finetuning_of_large_language_models_with_row-column_updates/](https://papernotes.org/ACL2025/llm_nlp/rocoft_efficient_finetuning_of_large_language_models_with_row-column_updates/)  
 
 ## 基本信息
 

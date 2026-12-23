@@ -13,8 +13,12 @@ tags:
   - "选择性执行"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Selective Acting: Anytime-Valid Risk Control for RLVR-Trained LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/](https://papernotes.org/NeurIPS2026/reinforcement_learning/conformal_selective_acting_anytime-valid_risk_control_for_rlvr-trained_llms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20270](https://arxiv.org/abs/2605.20270)  
 **代码**: [https://github.com/HamedKhosravi99/CSA-RLVR](https://github.com/HamedKhosravi99/CSA-RLVR)  

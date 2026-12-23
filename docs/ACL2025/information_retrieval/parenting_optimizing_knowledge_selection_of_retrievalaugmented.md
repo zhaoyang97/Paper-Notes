@@ -13,8 +13,12 @@ tags:
   - "噪声鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/parenting_optimizing_knowledge_selection_of_retrievalaugmented/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parenting: Optimizing Knowledge Selection of Retrieval-Augmented Language Models with Parameter Decoupling and Tailored Tuning
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/parenting_optimizing_knowledge_selection_of_retrievalaugmented/](https://papernotes.org/ACL2025/information_retrieval/parenting_optimizing_knowledge_selection_of_retrievalaugmented/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.10360](https://arxiv.org/abs/2410.10360)  
 **代码**: [GitHub](https://github.com/Nostradamus4869/Parenting)  

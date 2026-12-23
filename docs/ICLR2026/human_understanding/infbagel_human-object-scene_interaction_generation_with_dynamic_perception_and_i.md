@@ -14,8 +14,12 @@ tags:
   - "SMPL-X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/infbagel_human-object-scene_interaction_generation_with_dynamic_perception_and_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfBaGel: Human-Object-Scene Interaction Generation with Dynamic Perception and Iterative Refinement
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/infbagel_human-object-scene_interaction_generation_with_dynamic_perception_and_i/](https://papernotes.org/ICLR2026/human_understanding/infbagel_human-object-scene_interaction_generation_with_dynamic_perception_and_i/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TeyHNq4WlI](https://openreview.net/forum?id=TeyHNq4WlI)  
 **代码/主页**: [yudezou.github.io/InfBaGel-page](https://yudezou.github.io/InfBaGel-page)  

@@ -13,8 +13,12 @@ tags:
   - "multi-view fusion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/benchmarks_and_challenges_in_pose_estimation_for_egocentric_hand_interactions_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarks and Challenges in Pose Estimation for Egocentric Hand Interactions with Objects
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/benchmarks_and_challenges_in_pose_estimation_for_egocentric_hand_interactions_wi/](https://papernotes.org/ECCV2024/video_understanding/benchmarks_and_challenges_in_pose_estimation_for_egocentric_hand_interactions_wi/)  
 **会议**: ECCV2024  
 **arXiv**: [2403.16428](https://arxiv.org/abs/2403.16428)  
 **代码**: 待确认  

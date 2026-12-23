@@ -13,8 +13,12 @@ tags:
   - "数据效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/guirlvg_incentivize_gui_visual_grounding_via_empirical_exploration_on_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuirlVG: Incentivize GUI Visual Grounding via Empirical Exploration on Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/guirlvg_incentivize_gui_visual_grounding_via_empirical_exploration_on_reinforcem/](https://papernotes.org/ICLR2026/multimodal_vlm/guirlvg_incentivize_gui_visual_grounding_via_empirical_exploration_on_reinforcem/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zrH2A1upAo](https://openreview.net/forum?id=zrH2A1upAo)  
 **代码**: 待确认  

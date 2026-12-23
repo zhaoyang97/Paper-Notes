@@ -13,8 +13,12 @@ tags:
   - "多维评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/aggregate_vs_personalized_judges_in_business_idea_evaluation_evidence_from_exper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aggregate vs. Personalized Judges in Business Idea Evaluation: Evidence from Expert Disagreement
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/aggregate_vs_personalized_judges_in_business_idea_evaluation_evidence_from_exper/](https://papernotes.org/ACL2026/llm_evaluation/aggregate_vs_personalized_judges_in_business_idea_evaluation_evidence_from_exper/)  
 **会议**: ACL 2026 Oral  
 **arXiv**: [2604.22517](https://arxiv.org/abs/2604.22517)  
 **代码**: 无  

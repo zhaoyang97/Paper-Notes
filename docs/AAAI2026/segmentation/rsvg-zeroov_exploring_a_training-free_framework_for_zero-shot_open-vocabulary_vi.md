@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/rsvg-zeroov_exploring_a_training-free_framework_for_zero-shot_open-vocabulary_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RSVG-ZeroOV: Exploring a Training-Free Framework for Zero-Shot Open-Vocabulary Visual Grounding in Remote Sensing Images
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/rsvg-zeroov_exploring_a_training-free_framework_for_zero-shot_open-vocabulary_vi/](https://papernotes.org/AAAI2026/segmentation/rsvg-zeroov_exploring_a_training-free_framework_for_zero-shot_open-vocabulary_vi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.18711](https://arxiv.org/abs/2509.18711)  
 **代码**: 无  

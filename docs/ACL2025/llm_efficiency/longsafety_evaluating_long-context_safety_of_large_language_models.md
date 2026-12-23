@@ -13,8 +13,12 @@ tags:
   - "长文本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/longsafety_evaluating_long-context_safety_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongSafety: Evaluating Long-Context Safety of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/longsafety_evaluating_long-context_safety_of_large_language_models/](https://papernotes.org/ACL2025/llm_efficiency/longsafety_evaluating_long-context_safety_of_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.16971](https://arxiv.org/abs/2502.16971)  
 **代码**: [github.com/thu-coai/LongSafety](https://github.com/thu-coai/LongSafety)  

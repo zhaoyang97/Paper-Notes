@@ -13,8 +13,12 @@ tags:
   - "价值涂抹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/investigating_memory_in_model-free_rl_with_popgym_arcade/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Memory in Model-Free RL with POPGym Arcade
 
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/investigating_memory_in_model-free_rl_with_popgym_arcade/](https://papernotes.org/ICML2026/causal_inference/investigating_memory_in_model-free_rl_with_popgym_arcade/)  
 **会议**: ICML2026 Spotlight  
 **arXiv**: [2503.01450](https://arxiv.org/abs/2503.01450)  
 **代码**: https://github.com/bolt-research/popgym-arcade  

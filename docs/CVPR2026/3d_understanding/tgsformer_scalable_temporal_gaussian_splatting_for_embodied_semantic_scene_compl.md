@@ -13,8 +13,12 @@ tags:
   - "在线建图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/tgsformer_scalable_temporal_gaussian_splatting_for_embodied_semantic_scene_compl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGSFormer: Scalable Temporal Gaussian Splatting for Embodied Semantic Scene Completion
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/tgsformer_scalable_temporal_gaussian_splatting_for_embodied_semantic_scene_compl/](https://papernotes.org/CVPR2026/3d_understanding/tgsformer_scalable_temporal_gaussian_splatting_for_embodied_semantic_scene_compl/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_TGSFormer_Scalable_Temporal_Gaussian_Splatting_for_Embodied_Semantic_Scene_Completion_CVPR_2026_paper.html)  
 **代码**: https://github.com/Made-Gpt/TGSFormer （论文标注 "Code will be released"，发稿时未必可用）  

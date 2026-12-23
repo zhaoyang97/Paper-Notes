@@ -13,8 +13,12 @@ tags:
   - "sim-to-real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/towards_robust_sequential_decomposition_for_complex_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Sequential Decomposition for Complex Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/towards_robust_sequential_decomposition_for_complex_image_editing/](https://papernotes.org/CVPR2026/image_generation/towards_robust_sequential_decomposition_for_complex_image_editing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.09233](https://arxiv.org/abs/2605.09233)  
 **代码**: 待确认  

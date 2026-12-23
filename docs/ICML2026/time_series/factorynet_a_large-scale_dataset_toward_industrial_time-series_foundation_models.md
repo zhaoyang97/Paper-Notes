@@ -13,8 +13,12 @@ tags:
   - "预测维护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/factorynet_a_large-scale_dataset_toward_industrial_time-series_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FactoryNet: A Large-Scale Dataset toward Industrial Time-Series Foundation Models
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/factorynet_a_large-scale_dataset_toward_industrial_time-series_foundation_models/](https://papernotes.org/ICML2026/time_series/factorynet_a_large-scale_dataset_toward_industrial_time-series_foundation_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09081](https://arxiv.org/abs/2605.09081)  
 **代码**: https://github.com/Forgis-Labs/FactoryNet  

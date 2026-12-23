@@ -13,8 +13,12 @@ tags:
   - "功率谱密度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/psdnorm_temporal_normalization_for_deep_learning_in_sleep_staging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSDNorm: Temporal Normalization for Deep Learning in Sleep Staging
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/psdnorm_temporal_normalization_for_deep_learning_in_sleep_staging/](https://papernotes.org/ICLR2026/computational_biology/psdnorm_temporal_normalization_for_deep_learning_in_sleep_staging/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BZMQotjBwW](https://openreview.net/forum?id=BZMQotjBwW)  
 **代码**: https://github.com/tgnassou/PSDNorm  

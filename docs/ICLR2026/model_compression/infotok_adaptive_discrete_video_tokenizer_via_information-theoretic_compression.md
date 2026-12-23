@@ -14,8 +14,12 @@ tags:
   - "source coding theorem"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/infotok_adaptive_discrete_video_tokenizer_via_information-theoretic_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoTok: Adaptive Discrete Video Tokenizer via Information-Theoretic Compression
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/infotok_adaptive_discrete_video_tokenizer_via_information-theoretic_compression/](https://papernotes.org/ICLR2026/model_compression/infotok_adaptive_discrete_video_tokenizer_via_information-theoretic_compression/)  
 **会议**: ICLR 2026 (Oral)  
 **OpenReview**: [https://openreview.net/forum?id=JEYWpFGzvn](https://openreview.net/forum?id=JEYWpFGzvn)  
 **代码**: [https://research.nvidia.com/labs/dir/infotok/](https://research.nvidia.com/labs/dir/infotok/)  

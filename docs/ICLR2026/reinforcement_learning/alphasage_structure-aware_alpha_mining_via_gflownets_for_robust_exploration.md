@@ -13,8 +13,12 @@ tags:
   - "多样性奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/alphasage_structure-aware_alpha_mining_via_gflownets_for_robust_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlphaSAGE: Structure-Aware Alpha Mining via GFlowNets for Robust Exploration
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/alphasage_structure-aware_alpha_mining_via_gflownets_for_robust_exploration/](https://papernotes.org/ICLR2026/reinforcement_learning/alphasage_structure-aware_alpha_mining_via_gflownets_for_robust_exploration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zRKF4ln2VE](https://openreview.net/forum?id=zRKF4ln2VE)  
 **代码**: https://github.com/BerkinChen/AlphaSAGE  

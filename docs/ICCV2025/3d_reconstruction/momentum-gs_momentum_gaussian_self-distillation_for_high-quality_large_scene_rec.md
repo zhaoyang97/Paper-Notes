@@ -13,8 +13,12 @@ tags:
   - "分块并行训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Momentum-GS: Momentum Gaussian Self-Distillation for High-Quality Large Scene Reconstruction
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/](https://papernotes.org/ICCV2025/3d_reconstruction/momentum-gs_momentum_gaussian_self-distillation_for_high-quality_large_scene_rec/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.04887](https://arxiv.org/abs/2412.04887)  
 **代码**: [https://jixuan-fan.github.io/Momentum-GS_Page/](https://jixuan-fan.github.io/Momentum-GS_Page/)  

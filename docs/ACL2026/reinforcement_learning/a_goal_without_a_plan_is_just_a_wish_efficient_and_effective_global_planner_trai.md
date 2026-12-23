@@ -13,8 +13,12 @@ tags:
   - "executor capability gain reward"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/a_goal_without_a_plan_is_just_a_wish_efficient_and_effective_global_planner_trai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Goal Without a Plan Is Just a Wish: Efficient and Effective Global Planner Training for Long-Horizon Agent Tasks (EAGLET)
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/a_goal_without_a_plan_is_just_a_wish_efficient_and_effective_global_planner_trai/](https://papernotes.org/ACL2026/reinforcement_learning/a_goal_without_a_plan_is_just_a_wish_efficient_and_effective_global_planner_trai/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.05608](https://arxiv.org/abs/2510.05608)  
 **代码**: 论文未在 abstract 中给出公开链接  

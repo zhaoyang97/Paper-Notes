@@ -13,8 +13,12 @@ tags:
   - "逆向强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/learning_to_reason_from_reference_samples_alone_reinforced_adversarial_learning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason from Reference Samples Alone: Reinforced Adversarial Learning for Modern LLM Post-Training
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/learning_to_reason_from_reference_samples_alone_reinforced_adversarial_learning_/](https://papernotes.org/ICLR2027/llm_reasoning/learning_to_reason_from_reference_samples_alone_reinforced_adversarial_learning_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.38851](https://arxiv.org/abs/2610.38851)  
 **OpenReview**: [https://openreview.net/forum?id=IkNhrhBFe1](https://openreview.net/forum?id=IkNhrhBFe1)  

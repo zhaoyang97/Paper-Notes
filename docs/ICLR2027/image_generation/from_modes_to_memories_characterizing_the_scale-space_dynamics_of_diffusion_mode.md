@@ -13,8 +13,12 @@ tags:
   - "临界尺度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Modes to Memories: Characterizing the Scale-Space Dynamics of Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/](https://papernotes.org/ICLR2027/image_generation/from_modes_to_memories_characterizing_the_scale-space_dynamics_of_diffusion_mode/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39648](https://arxiv.org/abs/2609.39648)  
 **OpenReview**: [https://openreview.net/forum?id=w54AHTqSLe](https://openreview.net/forum?id=w54AHTqSLe)  

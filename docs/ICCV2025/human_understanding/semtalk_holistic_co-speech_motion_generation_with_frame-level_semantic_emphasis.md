@@ -7,8 +7,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/semtalk_holistic_co-speech_motion_generation_with_frame-level_semantic_emphasis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemTalk: Holistic Co-speech Motion Generation with Frame-level Semantic Emphasis
 
+- **网页版**: [https://papernotes.org/ICCV2025/human_understanding/semtalk_holistic_co-speech_motion_generation_with_frame-level_semantic_emphasis/](https://papernotes.org/ICCV2025/human_understanding/semtalk_holistic_co-speech_motion_generation_with_frame-level_semantic_emphasis/)
 - **会议**: ICCV 2025
 - **arXiv**: 2412.16563
 - **代码**: https://xiangyue-zhang.github.io/SemTalk

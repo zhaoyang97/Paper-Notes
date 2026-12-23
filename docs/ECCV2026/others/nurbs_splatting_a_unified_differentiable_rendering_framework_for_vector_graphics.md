@@ -12,8 +12,12 @@ tags:
   - "参数曲线拟合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/nurbs_splatting_a_unified_differentiable_rendering_framework_for_vector_graphics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NURBS Splatting: A Unified Differentiable Rendering Framework for Vector Graphics
 
+**网页版**: [https://papernotes.org/ECCV2026/others/nurbs_splatting_a_unified_differentiable_rendering_framework_for_vector_graphics/](https://papernotes.org/ECCV2026/others/nurbs_splatting_a_unified_differentiable_rendering_framework_for_vector_graphics/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.31764](https://arxiv.org/abs/2606.31764)  
 **代码**: [https://github.com/AnicoderAndy/nurbs-splatting](https://github.com/AnicoderAndy/nurbs-splatting)  

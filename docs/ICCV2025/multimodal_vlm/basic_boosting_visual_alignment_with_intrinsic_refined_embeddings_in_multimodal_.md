@@ -13,8 +13,12 @@ tags:
   - "LLM Interpretability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/basic_boosting_visual_alignment_with_intrinsic_refined_embeddings_in_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BASIC: Boosting Visual Alignment with Intrinsic Refined Embeddings in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/basic_boosting_visual_alignment_with_intrinsic_refined_embeddings_in_multimodal_/](https://papernotes.org/ICCV2025/multimodal_vlm/basic_boosting_visual_alignment_with_intrinsic_refined_embeddings_in_multimodal_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.06895](https://arxiv.org/abs/2508.06895)  
 **代码**: 无  

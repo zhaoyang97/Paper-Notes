@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/lpo_towards_accurate_gui_agent_interaction_via_location_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LPO: Towards Accurate GUI Agent Interaction via Location Preference Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/lpo_towards_accurate_gui_agent_interaction_via_location_preference_optimization/](https://papernotes.org/ACL2026/llm_agent/lpo_towards_accurate_gui_agent_interaction_via_location_preference_optimization/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2506.09373](https://arxiv.org/abs/2506.09373)  
 **代码**: [GitHub](https://github.com/jqtangust/LPO)  

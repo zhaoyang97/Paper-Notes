@@ -13,8 +13,12 @@ tags:
   - "医学影像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/dual_distillation_for_few-shot_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Distillation for Few-Shot Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/dual_distillation_for_few-shot_anomaly_detection/](https://papernotes.org/ICLR2026/object_detection/dual_distillation_for_few-shot_anomaly_detection/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01713](https://arxiv.org/abs/2603.01713)  
 **代码**: [https://github.com/ttttqz/D24FAD](https://github.com/ttttqz/D24FAD)  

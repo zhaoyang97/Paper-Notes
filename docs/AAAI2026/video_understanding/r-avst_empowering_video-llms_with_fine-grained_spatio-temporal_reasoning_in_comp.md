@@ -13,8 +13,12 @@ tags:
   - "Video-LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/r-avst_empowering_video-llms_with_fine-grained_spatio-temporal_reasoning_in_comp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R-AVST: Empowering Video-LLMs with Fine-Grained Spatio-Temporal Reasoning in Complex Audio-Visual Scenarios
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/r-avst_empowering_video-llms_with_fine-grained_spatio-temporal_reasoning_in_comp/](https://papernotes.org/AAAI2026/video_understanding/r-avst_empowering_video-llms_with_fine-grained_spatio-temporal_reasoning_in_comp/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16901](https://arxiv.org/abs/2511.16901)  
 **代码**: 无  

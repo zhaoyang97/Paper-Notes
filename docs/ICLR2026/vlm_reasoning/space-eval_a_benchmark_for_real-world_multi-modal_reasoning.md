@@ -13,8 +13,12 @@ tags:
   - "环境交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/space-eval_a_benchmark_for_real-world_multi-modal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaCE-Eval: A Benchmark for Real-World Multi-Modal Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/space-eval_a_benchmark_for_real-world_multi-modal_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/space-eval_a_benchmark_for_real-world_multi-modal_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VAEkLS9VBr](https://openreview.net/forum?id=VAEkLS9VBr)  
 **代码**: https://github.com/xuyou-yang/SpaCE-Eval  

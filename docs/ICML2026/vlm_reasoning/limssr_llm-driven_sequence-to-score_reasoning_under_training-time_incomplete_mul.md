@@ -13,8 +13,12 @@ tags:
   - "Token-level Regularization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/limssr_llm-driven_sequence-to-score_reasoning_under_training-time_incomplete_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIMSSR: LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/limssr_llm-driven_sequence-to-score_reasoning_under_training-time_incomplete_mul/](https://papernotes.org/ICML2026/vlm_reasoning/limssr_llm-driven_sequence-to-score_reasoning_under_training-time_incomplete_mul/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.00434](https://arxiv.org/abs/2605.00434)  
 **代码**: https://github.com/XuHuangbiao/LIMSSR  

@@ -13,8 +13,12 @@ tags:
   - "信息论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/generalization_in_federated_learning_a_conditional_mutual_information_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization in Federated Learning: A Conditional Mutual Information Framework
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/generalization_in_federated_learning_a_conditional_mutual_information_framework/](https://papernotes.org/ICML2025/llm_safety/generalization_in_federated_learning_a_conditional_mutual_information_framework/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.04091](https://arxiv.org/abs/2503.04091)  
 **代码**: 无  

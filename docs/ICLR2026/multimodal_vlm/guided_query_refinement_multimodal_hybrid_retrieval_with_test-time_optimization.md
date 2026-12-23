@@ -14,8 +14,12 @@ tags:
   - "Late Interaction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/guided_query_refinement_multimodal_hybrid_retrieval_with_test-time_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guided Query Refinement: Multimodal Hybrid Retrieval with Test-Time Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/guided_query_refinement_multimodal_hybrid_retrieval_with_test-time_optimization/](https://papernotes.org/ICLR2026/multimodal_vlm/guided_query_refinement_multimodal_hybrid_retrieval_with_test-time_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4GRsedu43K](https://openreview.net/forum?id=4GRsedu43K)  
 **代码**: 已开源（论文 "We release our code here"）  

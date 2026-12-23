@@ -13,8 +13,12 @@ tags:
   - "用户草图交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mofa-vton_more_fashion_possibilities_with_fine-grained_adaptations_in_virtual_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOFA-VTON: More Fashion Possibilities with Fine-Grained Adaptations in Virtual Try-On
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mofa-vton_more_fashion_possibilities_with_fine-grained_adaptations_in_virtual_tr/](https://papernotes.org/CVPR2026/human_understanding/mofa-vton_more_fashion_possibilities_with_fine-grained_adaptations_in_virtual_tr/)  
 **会议**: CVPR2026  
 **arXiv**: [2606.11148](https://arxiv.org/abs/2606.11148)  
 **代码**: 待确认  

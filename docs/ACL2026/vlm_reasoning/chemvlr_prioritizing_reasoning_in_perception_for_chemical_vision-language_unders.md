@@ -13,8 +13,12 @@ tags:
   - "分子识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/chemvlr_prioritizing_reasoning_in_perception_for_chemical_vision-language_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChemVLR: Prioritizing Reasoning in Perception for Chemical Vision-Language Understanding
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/chemvlr_prioritizing_reasoning_in_perception_for_chemical_vision-language_unders/](https://papernotes.org/ACL2026/vlm_reasoning/chemvlr_prioritizing_reasoning_in_perception_for_chemical_vision-language_unders/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.06685](https://arxiv.org/abs/2604.06685)  
 **代码**: [https://github.com/xxlllz/ChemVLR](https://github.com/xxlllz/ChemVLR)  

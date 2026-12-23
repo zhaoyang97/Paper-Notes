@@ -13,8 +13,12 @@ tags:
   - "rollout 多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/n-grpo_embedding-level_neighbor_mixing_for_enhanced_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # N-GRPO: Embedding-Level Neighbor Mixing for Enhanced Policy Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/n-grpo_embedding-level_neighbor_mixing_for_enhanced_policy_optimization/](https://papernotes.org/ACL2026/llm_reasoning/n-grpo_embedding-level_neighbor_mixing_for_enhanced_policy_optimization/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.10768](https://arxiv.org/abs/2606.10768)  
 **代码**: 待确认  

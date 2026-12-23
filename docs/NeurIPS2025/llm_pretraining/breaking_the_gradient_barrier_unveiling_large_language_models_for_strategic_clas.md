@@ -13,8 +13,12 @@ tags:
   - "Gradient-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_gradient_barrier_unveiling_large_language_models_for_strategic_clas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Gradient Barrier: Unveiling Large Language Models for Strategic Classification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_gradient_barrier_unveiling_large_language_models_for_strategic_clas/](https://papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_gradient_barrier_unveiling_large_language_models_for_strategic_clas/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2511.06979](https://arxiv.org/abs/2511.06979)  
 **代码**: 待确认  

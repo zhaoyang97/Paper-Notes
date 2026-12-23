@@ -13,8 +13,12 @@ tags:
   - "人在回路"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/debugging_concept_bottleneck_models_through_removal_and_retraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debugging Concept Bottleneck Models through Removal and Retraining
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/debugging_concept_bottleneck_models_through_removal_and_retraining/](https://papernotes.org/ICLR2026/interpretability/debugging_concept_bottleneck_models_through_removal_and_retraining/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zZNYUkBS77](https://openreview.net/forum?id=zZNYUkBS77)  
 **代码**: https://github.com/ericenouen/cbdebug  

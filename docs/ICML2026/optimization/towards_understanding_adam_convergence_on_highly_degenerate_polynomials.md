@@ -13,8 +13,12 @@ tags:
   - "自适应步长"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/towards_understanding_adam_convergence_on_highly_degenerate_polynomials/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding Adam Convergence on Highly Degenerate Polynomials
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/towards_understanding_adam_convergence_on_highly_degenerate_polynomials/](https://papernotes.org/ICML2026/optimization/towards_understanding_adam_convergence_on_highly_degenerate_polynomials/)  
 **会议**: ICML2026  
 **arXiv**: [2603.09581](https://arxiv.org/abs/2603.09581)  
 **代码**: 论文未给出公开链接  

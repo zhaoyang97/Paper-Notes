@@ -13,8 +13,12 @@ tags:
   - "QLoRA 微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/medarabench_large-scale_arabic_medical_question_answering_dataset_and_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedAraBench: Large-scale Arabic Medical Question Answering Dataset and Benchmark
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/medarabench_large-scale_arabic_medical_question_answering_dataset_and_benchmark/](https://papernotes.org/ICLR2026/medical_nlp/medarabench_large-scale_arabic_medical_question_answering_dataset_and_benchmark/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1BXojAgNrg](https://openreview.net/forum?id=1BXojAgNrg)  
 **代码**: 待确认（作者声明随论文一同发布数据集与评测脚本）  

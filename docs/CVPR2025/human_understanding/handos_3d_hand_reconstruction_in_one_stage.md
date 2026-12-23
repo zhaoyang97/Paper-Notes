@@ -13,8 +13,12 @@ tags:
   - "DETR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HandOS: 3D Hand Reconstruction in One Stage
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/](https://papernotes.org/CVPR2025/human_understanding/handos_3d_hand_reconstruction_in_one_stage/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01537](https://arxiv.org/abs/2412.01537)  
 **代码**: [https://github.com/idea-research/HandOS](https://github.com/idea-research/HandOS)  

@@ -14,8 +14,12 @@ tags:
   - "cancer subtype classification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/disentangling_hyperedges_through_the_lens_of_category_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Hyperedges through the Lens of Category Theory
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/disentangling_hyperedges_through_the_lens_of_category_theory/](https://papernotes.org/NeurIPS2025/self_supervised/disentangling_hyperedges_through_the_lens_of_category_theory/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16289](https://arxiv.org/abs/2510.16289)  
 **代码**: [Natural-HNN](https://github.com/Yoonho-Lee-AI4Science/Natural-HNN)  

@@ -12,8 +12,12 @@ tags:
   - "LLM对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/sparserm_a_lightweight_preference_modeling_with_sparse_autoencoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseRM: A Lightweight Preference Modeling with Sparse Autoencoder
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/sparserm_a_lightweight_preference_modeling_with_sparse_autoencoder/](https://papernotes.org/AAAI2026/interpretability/sparserm_a_lightweight_preference_modeling_with_sparse_autoencoder/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07896](https://arxiv.org/abs/2511.07896)  
 **代码**: [github.com/ldc111521/SparseRM](https://github.com/ldc111521/SparseRM)  

@@ -13,8 +13,12 @@ tags:
   - "表示几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/viral_proteins_reveal_geometry_of_protein_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Viral Proteins Reveal Geometry of Protein Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/viral_proteins_reveal_geometry_of_protein_language_models/](https://papernotes.org/ICML2026/computational_biology/viral_proteins_reveal_geometry_of_protein_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.12609](https://arxiv.org/abs/2606.12609)  
 **代码**: 有（作者承诺开源，含 embedding 提取与复现脚本）  

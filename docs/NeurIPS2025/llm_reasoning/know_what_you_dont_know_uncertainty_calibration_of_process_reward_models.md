@@ -13,8 +13,12 @@ tags:
   - "自适应采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/know_what_you_dont_know_uncertainty_calibration_of_process_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Know What You Don't Know: Uncertainty Calibration of Process Reward Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/know_what_you_dont_know_uncertainty_calibration_of_process_reward_models/](https://papernotes.org/NeurIPS2025/llm_reasoning/know_what_you_dont_know_uncertainty_calibration_of_process_reward_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09338](https://arxiv.org/abs/2506.09338)  
 **代码**: [http://young-j-park.github.io/know-what-you-dont-know](http://young-j-park.github.io/know-what-you-dont-know)  

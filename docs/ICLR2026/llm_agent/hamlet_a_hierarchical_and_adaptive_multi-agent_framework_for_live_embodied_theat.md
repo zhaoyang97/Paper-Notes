@@ -13,8 +13,12 @@ tags:
   - "交互叙事"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAMLET: A Hierarchical and Adaptive Multi-Agent Framework for Live Embodied Theatre
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/](https://papernotes.org/ICLR2026/llm_agent/hamlet_a_hierarchical_and_adaptive_multi-agent_framework_for_live_embodied_theat/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.15518](https://arxiv.org/abs/2507.15518)  
 **代码**: [https://github.com/HAMLET-2025/HAMLET](https://github.com/HAMLET-2025/HAMLET)  

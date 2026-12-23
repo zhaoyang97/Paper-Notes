@@ -14,8 +14,12 @@ tags:
   - "MMMU-Pro"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/mrmr_a_realistic_and_expert-level_multidisciplinary_benchmark_for_reasoning-inte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MRMR: A Realistic and Expert-Level Multidisciplinary Benchmark for Reasoning-Intensive Multimodal Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/mrmr_a_realistic_and_expert-level_multidisciplinary_benchmark_for_reasoning-inte/](https://papernotes.org/ICLR2026/information_retrieval/mrmr_a_realistic_and_expert-level_multidisciplinary_benchmark_for_reasoning-inte/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XZNXSM4rHG](https://openreview.net/forum?id=XZNXSM4rHG)  
 **代码**: [https://github.com/rebeccaz4/MRMR](https://github.com/rebeccaz4/MRMR) · [数据集](https://huggingface.co/datasets/MRMRbenchmark)  

@@ -12,8 +12,12 @@ tags:
   - "大模型微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/dp-fedadamw_an_efficient_optimizer_for_differentially_private_federated_large_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DP-FedAdamW: An Efficient Optimizer for Differentially Private Federated Large Models
 
+**网页版**: [https://papernotes.org/CVPR2026/others/dp-fedadamw_an_efficient_optimizer_for_differentially_private_federated_large_mo/](https://papernotes.org/CVPR2026/others/dp-fedadamw_an_efficient_optimizer_for_differentially_private_federated_large_mo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DP-FedAdamW_An_Efficient_Optimizer_for_Differentially_Private_Federated_Large_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/junkangLiu0/DP-FedAdamW  

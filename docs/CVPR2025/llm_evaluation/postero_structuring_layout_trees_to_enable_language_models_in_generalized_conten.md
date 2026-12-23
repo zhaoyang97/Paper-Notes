@@ -13,8 +13,12 @@ tags:
   - "海报设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_evaluation/postero_structuring_layout_trees_to_enable_language_models_in_generalized_conten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PosterO: Structuring Layout Trees to Enable Language Models in Generalized Content-Aware Layout Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_evaluation/postero_structuring_layout_trees_to_enable_language_models_in_generalized_conten/](https://papernotes.org/CVPR2025/llm_evaluation/postero_structuring_layout_trees_to_enable_language_models_in_generalized_conten/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.07843](https://arxiv.org/abs/2505.07843)  
 **代码**: [https://thekinsley.github.io/PosterO/](https://thekinsley.github.io/PosterO/)  

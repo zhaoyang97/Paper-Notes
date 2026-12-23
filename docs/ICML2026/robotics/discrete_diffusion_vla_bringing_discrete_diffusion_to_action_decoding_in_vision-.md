@@ -13,8 +13,12 @@ tags:
   - "视觉语言保留"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/discrete_diffusion_vla_bringing_discrete_diffusion_to_action_decoding_in_vision-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/discrete_diffusion_vla_bringing_discrete_diffusion_to_action_decoding_in_vision-/](https://papernotes.org/ICML2026/robotics/discrete_diffusion_vla_bringing_discrete_diffusion_to_action_decoding_in_vision-/)  
 **会议**: ICML 2026  
 **arXiv**: [2508.20072](https://arxiv.org/abs/2508.20072)  
 **代码**: 待确认  

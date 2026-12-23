@@ -13,8 +13,12 @@ tags:
   - "指令风格转换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/towards_open_environments_and_instructions_general_vision-language_navigation_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Open Environments and Instructions: General Vision-Language Navigation via Fast-Slow Interactive Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/towards_open_environments_and_instructions_general_vision-language_navigation_vi/](https://papernotes.org/CVPR2026/robotics/towards_open_environments_and_instructions_general_vision-language_navigation_vi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.09111](https://arxiv.org/abs/2601.09111)  
 **代码**: 无  

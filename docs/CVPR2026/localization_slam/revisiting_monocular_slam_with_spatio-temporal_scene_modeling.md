@@ -13,8 +13,12 @@ tags:
   - "实时定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Monocular SLAM with Spatio-Temporal Scene Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/](https://papernotes.org/CVPR2026/localization_slam/revisiting_monocular_slam_with_spatio-temporal_scene_modeling/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Piedade_Revisiting_Monocular_SLAM_with_Spatio-Temporal_Scene_Modeling_CVPR_2026_paper.html)  
 **代码**: 将开源（项目页 merl.com/research/highlights/slam-mer）  

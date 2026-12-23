@@ -13,8 +13,12 @@ tags:
   - "测试时增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/towards_generalized_representations_for_low-light_understanding_when_signal_cons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Generalized Representations for Low-Light Understanding: When Signal Constancy Meets Semantic Enrichment
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/towards_generalized_representations_for_low-light_understanding_when_signal_cons/](https://papernotes.org/CVPR2026/image_restoration/towards_generalized_representations_for_low-light_understanding_when_signal_cons/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Generalized_Representations_for_Low-Light_Understanding_When_Signal_Constancy_Meets_CVPR_2026_paper.html)  
 **代码**: https://lyf1212.github.io/UniPrior (项目页)  

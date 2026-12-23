@@ -13,8 +13,12 @@ tags:
   - "多模态嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/solar_self-supervised_joint_learning_for_symmetric_multimodal_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOLAR: Self-supervised Joint Learning for Symmetric Multimodal Retrieval
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/solar_self-supervised_joint_learning_for_symmetric_multimodal_retrieval/](https://papernotes.org/ICML2026/multimodal_vlm/solar_self-supervised_joint_learning_for_symmetric_multimodal_retrieval/)  
 **会议**: ICML2026  
 **arXiv**: [2605.15868](https://arxiv.org/abs/2605.15868)  
 **代码**: 论文称"Code and benchmark will be available soon"，暂未正式开源  

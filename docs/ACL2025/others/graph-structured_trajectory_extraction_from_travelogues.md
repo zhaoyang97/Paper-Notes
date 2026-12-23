@@ -12,8 +12,12 @@ tags:
   - "geographic inclusion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/graph-structured_trajectory_extraction_from_travelogues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-Structured Trajectory Extraction from Travelogues
 
+**网页版**: [https://papernotes.org/ACL2025/others/graph-structured_trajectory_extraction_from_travelogues/](https://papernotes.org/ACL2025/others/graph-structured_trajectory_extraction_from_travelogues/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.16633](https://arxiv.org/abs/2410.16633)  
 **代码**: 待公开  

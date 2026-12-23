@@ -14,8 +14,12 @@ tags:
   - "knowing-doing gap"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/llms_are_greedy_agents_effects_of_rl_fine-tuning_on_decision-making_abilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs are Greedy Agents: Effects of RL Fine-tuning on Decision-Making Abilities
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/llms_are_greedy_agents_effects_of_rl_fine-tuning_on_decision-making_abilities/](https://papernotes.org/ICLR2026/llm_agent/llms_are_greedy_agents_effects_of_rl_fine-tuning_on_decision-making_abilities/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=weUP6H5Ko9](https://openreview.net/forum?id=weUP6H5Ko9)  
 **代码**: BanditBench 环境基于 Nie et al. (2024) 开源实现  

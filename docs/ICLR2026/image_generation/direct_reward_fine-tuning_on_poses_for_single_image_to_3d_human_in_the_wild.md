@@ -13,8 +13,12 @@ tags:
   - "PoseScore"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/direct_reward_fine-tuning_on_poses_for_single_image_to_3d_human_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direct Reward Fine-Tuning on Poses for Single Image to 3D Human in the Wild
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/direct_reward_fine-tuning_on_poses_for_single_image_to_3d_human_in_the_wild/](https://papernotes.org/ICLR2026/image_generation/direct_reward_fine-tuning_on_poses_for_single_image_to_3d_human_in_the_wild/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.02619](https://arxiv.org/abs/2603.02619)  
 **代码**: [项目页](https://seunguk-do.github.io/drpose)  

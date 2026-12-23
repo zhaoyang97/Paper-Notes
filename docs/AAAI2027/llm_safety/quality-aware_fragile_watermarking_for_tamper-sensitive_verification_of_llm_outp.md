@@ -13,8 +13,12 @@ tags:
   - "递推状态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/quality-aware_fragile_watermarking_for_tamper-sensitive_verification_of_llm_outp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quality-Aware Fragile Watermarking for Tamper-Sensitive Verification of LLM Outputs
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/quality-aware_fragile_watermarking_for_tamper-sensitive_verification_of_llm_outp/](https://papernotes.org/AAAI2027/llm_safety/quality-aware_fragile_watermarking_for_tamper-sensitive_verification_of_llm_outp/)  
 **会议**: AAAI2027（录用为作者自报，未获独立核实）  
 **arXiv**: [2612.09855](https://arxiv.org/abs/2612.09855)  
 **领域**: 安全  

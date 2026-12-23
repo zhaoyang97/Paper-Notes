@@ -14,8 +14,12 @@ tags:
   - "financial evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/time_travel_is_cheating_going_live_with_deepfund_for_real-time_fund_investment_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time Travel is Cheating: Going Live with DeepFund for Real-Time Fund Investment Benchmarking
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/time_travel_is_cheating_going_live_with_deepfund_for_real-time_fund_investment_b/](https://papernotes.org/NeurIPS2025/llm_evaluation/time_travel_is_cheating_going_live_with_deepfund_for_real-time_fund_investment_b/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11065](https://arxiv.org/abs/2505.11065)  
 **代码**: [GitHub](https://github.com/HKUSTDial/DeepFund)  

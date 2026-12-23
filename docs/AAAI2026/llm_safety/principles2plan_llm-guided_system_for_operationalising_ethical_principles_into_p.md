@@ -13,8 +13,12 @@ tags:
   - "人机协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/principles2plan_llm-guided_system_for_operationalising_ethical_principles_into_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principles2Plan: LLM-Guided System for Operationalising Ethical Principles into Plans
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/principles2plan_llm-guided_system_for_operationalising_ethical_principles_into_p/](https://papernotes.org/AAAI2026/llm_safety/principles2plan_llm-guided_system_for_operationalising_ethical_principles_into_p/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.08536](https://arxiv.org/abs/2512.08536)  
 **代码**: 无  

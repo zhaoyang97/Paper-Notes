@@ -13,8 +13,12 @@ tags:
   - "可靠性感知检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OptiSkill: A Hierarchical and Evolving SkillBank for LLM-Based Optimization Modeling
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/](https://papernotes.org/EMNLP2026/llm_reasoning/optiskill_a_hierarchical_and_evolving_skillbank_for_llm-based_optimization_model/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1316/)  
 **代码**: [https://github.com/rachhhhing/OptiSkill](https://github.com/rachhhhing/OptiSkill)  

@@ -13,8 +13,12 @@ tags:
   - "神经科学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/position_hippocampal_explicit_memory_is_the_cornerstone_for_agi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Hippocampal Explicit Memory Is the Cornerstone for AGI
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/position_hippocampal_explicit_memory_is_the_cornerstone_for_agi/](https://papernotes.org/ICML2026/llm_nlp/position_hippocampal_explicit_memory_is_the_cornerstone_for_agi/)  
 **会议**: ICML2026  
 **arXiv**: [2606.11245](https://arxiv.org/abs/2606.11245)  
 **代码**: 无（立场文，无代码）  

@@ -13,8 +13,12 @@ tags:
   - "星露谷物语"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/stardojo_benchmarking_open-ended_behaviors_of_agentic_multimodal_llms_in_product/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StarDojo: Benchmarking Open-Ended Behaviors of Agentic Multimodal LLMs in Production–Living Simulations with Stardew Valley
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/stardojo_benchmarking_open-ended_behaviors_of_agentic_multimodal_llms_in_product/](https://papernotes.org/ECCV2026/multimodal_vlm/stardojo_benchmarking_open-ended_behaviors_of_agentic_multimodal_llms_in_product/)  
 **会议**: ECCV 2026  
 **arXiv**: [2507.07445](https://arxiv.org/abs/2507.07445)  
 **代码**: [https://weihaotan.github.io/StarDojo](https://weihaotan.github.io/StarDojo)  

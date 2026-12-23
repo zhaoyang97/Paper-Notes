@@ -13,8 +13,12 @@ tags:
   - "分布式 Critic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/xqc_well-conditioned_optimization_accelerates_deep_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XQC: Well-Conditioned Optimization Accelerates Deep Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/xqc_well-conditioned_optimization_accelerates_deep_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/xqc_well-conditioned_optimization_accelerates_deep_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=xqc)（⚠️ 链接以原文为准）  
 **代码**: https://danielpalenicek.github.io/projects/xqc  

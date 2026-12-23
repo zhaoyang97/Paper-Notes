@@ -13,8 +13,12 @@ tags:
   - "模态绑定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/continual_multimodal_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Multimodal Contrastive Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/continual_multimodal_contrastive_learning/](https://papernotes.org/NeurIPS2025/multimodal_vlm/continual_multimodal_contrastive_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.14963](https://arxiv.org/abs/2503.14963)  
 **代码**: [https://github.com/Xiaohao-Liu/CMCL](https://github.com/Xiaohao-Liu/CMCL)  

@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/unicompress_token_compression_for_unified_vision-language_understanding_and_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCompress: Token Compression for Unified Vision-Language Understanding and Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/unicompress_token_compression_for_unified_vision-language_understanding_and_gene/](https://papernotes.org/CVPR2026/vlm_efficiency/unicompress_token_compression_for_unified_vision-language_understanding_and_gene/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_UniCompress_Token_Compression_for_Unified_Vision-Language_Understanding_and_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  

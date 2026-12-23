@@ -13,8 +13,12 @@ tags:
   - "时空 mask 控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/easyv2v_a_high-quality_instruction-based_video_editing_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EasyV2V: A High-quality Instruction-based Video Editing Framework
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/easyv2v_a_high-quality_instruction-based_video_editing_framework/](https://papernotes.org/CVPR2026/video_generation/easyv2v_a_high-quality_instruction-based_video_editing_framework/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mai_EasyV2V_A_High-quality_Instruction-based_Video_Editing_Framework_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://snap-research.github.io/easy-v2v/)  

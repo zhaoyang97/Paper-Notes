@@ -12,8 +12,12 @@ tags:
   - "evidence synthesis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/completing_a_systematic_review_in_hours/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Completing A Systematic Review in Hours instead of Months with Interactive AI Agents
 
+**网页版**: [https://papernotes.org/ACL2025/others/completing_a_systematic_review_in_hours/](https://papernotes.org/ACL2025/others/completing_a_systematic_review_in_hours/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.14822](https://arxiv.org/abs/2504.14822)  
 **代码**: [https://github.com/OSU-NLP-Group/InsightAgent](https://github.com/OSU-NLP-Group/InsightAgent)  

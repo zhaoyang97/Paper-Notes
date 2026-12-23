@@ -13,8 +13,12 @@ tags:
   - "生成式奖励模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/text2grad_reinforcement_learning_from_natural_language_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text2Grad: Reinforcement Learning from Natural Language Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/text2grad_reinforcement_learning_from_natural_language_feedback/](https://papernotes.org/ICLR2026/llm_alignment/text2grad_reinforcement_learning_from_natural_language_feedback/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SIE9fNq8lk](https://openreview.net/forum?id=SIE9fNq8lk)  
 **代码**: https://github.com/microsoft/Text2Grad (有)  

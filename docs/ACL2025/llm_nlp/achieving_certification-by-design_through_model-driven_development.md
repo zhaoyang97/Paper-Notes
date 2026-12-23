@@ -13,8 +13,12 @@ tags:
   - "软件工程与NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/achieving_certification-by-design_through_model-driven_development/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Achieving Certification-by-Design Through Model-Driven Development
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/achieving_certification-by-design_through_model-driven_development/](https://papernotes.org/ACL2025/llm_nlp/achieving_certification-by-design_through_model-driven_development/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 其他  

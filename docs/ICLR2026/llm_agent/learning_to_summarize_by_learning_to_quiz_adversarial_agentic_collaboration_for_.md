@@ -12,8 +12,12 @@ tags:
   - "出题验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/learning_to_summarize_by_learning_to_quiz_adversarial_agentic_collaboration_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Summarize by Learning to Quiz: Adversarial Agentic Collaboration for Long Document Summarization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/learning_to_summarize_by_learning_to_quiz_adversarial_agentic_collaboration_for_/](https://papernotes.org/ICLR2026/llm_agent/learning_to_summarize_by_learning_to_quiz_adversarial_agentic_collaboration_for_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WAQhCifBSb](https://openreview.net/forum?id=WAQhCifBSb)  
 **代码**: [https://github.com/weixuan-wang123/SummQ](https://github.com/weixuan-wang123/SummQ)  

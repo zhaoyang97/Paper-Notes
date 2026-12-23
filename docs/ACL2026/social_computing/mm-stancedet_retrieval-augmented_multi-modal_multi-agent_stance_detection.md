@@ -13,8 +13,12 @@ tags:
   - "跨模态冲突"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/mm-stancedet_retrieval-augmented_multi-modal_multi-agent_stance_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-StanceDet: Retrieval-Augmented Multi-modal Multi-agent Stance Detection
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/mm-stancedet_retrieval-augmented_multi-modal_multi-agent_stance_detection/](https://papernotes.org/ACL2026/social_computing/mm-stancedet_retrieval-augmented_multi-modal_multi-agent_stance_detection/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.27934](https://arxiv.org/abs/2604.27934)  
 **代码**: https://github.com/luweihai/MM-StanceDet  

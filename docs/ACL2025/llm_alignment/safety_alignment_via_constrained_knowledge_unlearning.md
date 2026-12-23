@@ -13,8 +13,12 @@ tags:
   - "模型编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/safety_alignment_via_constrained_knowledge_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety Alignment via Constrained Knowledge Unlearning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/safety_alignment_via_constrained_knowledge_unlearning/](https://papernotes.org/ACL2025/llm_alignment/safety_alignment_via_constrained_knowledge_unlearning/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.18588](https://arxiv.org/abs/2505.18588)  
 **代码**: 无  

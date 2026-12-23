@@ -13,8 +13,12 @@ tags:
   - "知识图谱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/openscan_a_benchmark_for_generalized_open-vocabulary_3d_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenScan: A Benchmark for Generalized Open-Vocabulary 3D Scene Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/openscan_a_benchmark_for_generalized_open-vocabulary_3d_scene_understanding/](https://papernotes.org/AAAI2026/3d_understanding/openscan_a_benchmark_for_generalized_open-vocabulary_3d_scene_understanding/)  
 **会议**: AAAI 2026  
 **arXiv**: [2408.11030](https://arxiv.org/abs/2408.11030)  
 **代码**: [https://youjunzhao.github.io/OpenScan/](https://youjunzhao.github.io/OpenScan/)  

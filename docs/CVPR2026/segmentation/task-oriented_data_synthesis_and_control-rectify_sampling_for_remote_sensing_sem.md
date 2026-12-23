@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/task-oriented_data_synthesis_and_control-rectify_sampling_for_remote_sensing_sem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Oriented Data Synthesis and Control-Rectify Sampling for Remote Sensing Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/task-oriented_data_synthesis_and_control-rectify_sampling_for_remote_sensing_sem/](https://papernotes.org/CVPR2026/segmentation/task-oriented_data_synthesis_and_control-rectify_sampling_for_remote_sensing_sem/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.16740](https://arxiv.org/abs/2512.16740)  
 **代码**: [GitHub](https://github.com/Yunkai-Yang/crfm)  

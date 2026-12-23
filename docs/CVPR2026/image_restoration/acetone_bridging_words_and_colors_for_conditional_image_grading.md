@@ -13,8 +13,12 @@ tags:
   - "GRPO强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/acetone_bridging_words_and_colors_for_conditional_image_grading/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AceTone: Bridging Words and Colors for Conditional Image Grading
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/acetone_bridging_words_and_colors_for_conditional_image_grading/](https://papernotes.org/CVPR2026/image_restoration/acetone_bridging_words_and_colors_for_conditional_image_grading/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.00530](https://arxiv.org/abs/2604.00530)  
 **代码**: [https://github.com/martian422/AceTone](https://github.com/martian422/AceTone)  

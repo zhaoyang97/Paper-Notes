@@ -13,8 +13,12 @@ tags:
   - "多目标攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Flow: Transferable Multi-Target, Instance-Agnostic Attacks via In-the-wild Cascading Flow Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/](https://papernotes.org/NeurIPS2025/llm_safety/dual-flow_transferable_multi-target_instance-agnostic_attacks_via_in-the-wild_ca/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.02096](https://arxiv.org/abs/2502.02096)  
 **代码**: [github.com/Chyxx/Dual-Flow](https://github.com/Chyxx/Dual-Flow)  

@@ -13,8 +13,12 @@ tags:
   - "不确定性感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/comapgs_covisibility_map-based_gaussian_splatting_for_sparse_novel_view_synthesi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMapGS: Covisibility Map-based Gaussian Splatting for Sparse Novel View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/comapgs_covisibility_map-based_gaussian_splatting_for_sparse_novel_view_synthesi/](https://papernotes.org/CVPR2025/3d_reconstruction/comapgs_covisibility_map-based_gaussian_splatting_for_sparse_novel_view_synthesi/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20998](https://arxiv.org/abs/2503.20998)  
 **代码**: [youngkyoonjang.github.io/projects/comapgs](https://youngkyoonjang.github.io/projects/comapgs)  

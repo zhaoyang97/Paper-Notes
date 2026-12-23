@@ -13,8 +13,12 @@ tags:
   - "空间几何变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/crft_consistent-recurrent_feature_flow_transformer_for_cross-modal_image_registr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRFT: Consistent-Recurrent Feature Flow Transformer for Cross-Modal Image Registration
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/crft_consistent-recurrent_feature_flow_transformer_for_cross-modal_image_registr/](https://papernotes.org/CVPR2026/medical_imaging/crft_consistent-recurrent_feature_flow_transformer_for_cross-modal_image_registr/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.05689](https://arxiv.org/abs/2604.05689)  
 **代码**: [https://github.com/NEU-Liuxuecong/CRFT](https://github.com/NEU-Liuxuecong/CRFT)  

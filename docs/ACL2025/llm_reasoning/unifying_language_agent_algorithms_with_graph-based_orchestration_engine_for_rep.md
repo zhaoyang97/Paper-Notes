@@ -13,8 +13,12 @@ tags:
   - "模块化架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/unifying_language_agent_algorithms_with_graph-based_orchestration_engine_for_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Language Agent Algorithms with Graph-based Orchestration Engine for Reproducible Agent Research
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/unifying_language_agent_algorithms_with_graph-based_orchestration_engine_for_rep/](https://papernotes.org/ACL2025/llm_reasoning/unifying_language_agent_algorithms_with_graph-based_orchestration_engine_for_rep/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24354](https://arxiv.org/abs/2505.24354)  
 **代码**: 有 ([https://github.com/om-ai-lab/OmAgent](https://github.com/om-ai-lab/OmAgent))  

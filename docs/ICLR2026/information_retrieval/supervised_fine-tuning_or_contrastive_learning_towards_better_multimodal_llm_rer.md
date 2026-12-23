@@ -13,8 +13,12 @@ tags:
   - "损失分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/supervised_fine-tuning_or_contrastive_learning_towards_better_multimodal_llm_rer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supervised Fine-Tuning or Contrastive Learning? Towards Better Multimodal LLM Reranking
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/supervised_fine-tuning_or_contrastive_learning_towards_better_multimodal_llm_rer/](https://papernotes.org/ICLR2026/information_retrieval/supervised_fine-tuning_or_contrastive_learning_towards_better_multimodal_llm_rer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1Mh2q7L0eY](https://openreview.net/forum?id=1Mh2q7L0eY)  
 **代码**: https://hf.co/vec-ai/lychee-rerank-mm (模型已开源)  

@@ -13,8 +13,12 @@ tags:
   - "推荐系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/exploring_large_action_sets_with_hyperspherical_embeddings_using_von_mises-fishe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Large Action Sets with Hyperspherical Embeddings using von Mises-Fisher Sampling
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/exploring_large_action_sets_with_hyperspherical_embeddings_using_von_mises-fishe/](https://papernotes.org/ICML2025/reinforcement_learning/exploring_large_action_sets_with_hyperspherical_embeddings_using_von_mises-fishe/)  
 **会议**: ICML2025  
 **arXiv**: [2507.00518](https://arxiv.org/abs/2507.00518)  
 **代码**: [deezer/vMF-exploration](https://github.com/deezer/vMF-exploration)  

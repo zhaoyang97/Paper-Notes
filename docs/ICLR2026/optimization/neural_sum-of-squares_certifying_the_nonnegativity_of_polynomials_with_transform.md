@@ -13,8 +13,12 @@ tags:
   - "Algorithms with Predictions"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/neural_sum-of-squares_certifying_the_nonnegativity_of_polynomials_with_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Sum-of-Squares: Certifying the Nonnegativity of Polynomials with Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/neural_sum-of-squares_certifying_the_nonnegativity_of_polynomials_with_transform/](https://papernotes.org/ICLR2026/optimization/neural_sum-of-squares_certifying_the_nonnegativity_of_polynomials_with_transform/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PAV5zYn0Hn](https://openreview.net/forum?id=PAV5zYn0Hn)  
 **代码**: [https://github.com/ZIB-IOL/Neural-Sum-of-Squares](https://github.com/ZIB-IOL/Neural-Sum-of-Squares)  

@@ -13,8 +13,12 @@ tags:
   - "共识发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/beyond_true_or_false_retrieval-augmented_hierarchical_analysis_of_nuanced_claims/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond True or False: Retrieval-Augmented Hierarchical Analysis of Nuanced Claims
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/beyond_true_or_false_retrieval-augmented_hierarchical_analysis_of_nuanced_claims/](https://papernotes.org/ACL2025/information_retrieval/beyond_true_or_false_retrieval-augmented_hierarchical_analysis_of_nuanced_claims/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.10728](https://arxiv.org/abs/2506.10728)  
 **代码**: [有](https://github.com/pkargupta/claimspect)  

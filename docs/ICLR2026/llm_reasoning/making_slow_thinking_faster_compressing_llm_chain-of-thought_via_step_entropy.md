@@ -13,8 +13,12 @@ tags:
   - "SKIP] token"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/making_slow_thinking_faster_compressing_llm_chain-of-thought_via_step_entropy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making Slow Thinking Faster: Compressing LLM Chain-of-Thought via Step Entropy
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/making_slow_thinking_faster_compressing_llm_chain-of-thought_via_step_entropy/](https://papernotes.org/ICLR2026/llm_reasoning/making_slow_thinking_faster_compressing_llm_chain-of-thought_via_step_entropy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cGLqQfS5wH](https://openreview.net/forum?id=cGLqQfS5wH)  
 **代码**: [https://github.com/staymylove/COT_Compresstion_via_Step_entropy](https://github.com/staymylove/COT_Compresstion_via_Step_entropy)  

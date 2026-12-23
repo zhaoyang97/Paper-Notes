@@ -13,8 +13,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mobile-GS: Real-time Gaussian Splatting for Mobile Devices
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/](https://papernotes.org/ICLR2026/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vRegY0pgvQ](https://openreview.net/forum?id=vRegY0pgvQ)  
 **代码**: [https://xiaobiaodu.github.io/mobile-gs-project/](https://xiaobiaodu.github.io/mobile-gs-project/)  

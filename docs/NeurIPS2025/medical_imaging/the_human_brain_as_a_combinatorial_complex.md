@@ -14,8 +14,12 @@ tags:
   - "fMRI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/the_human_brain_as_a_combinatorial_complex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Human Brain as a Combinatorial Complex
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/the_human_brain_as_a_combinatorial_complex/](https://papernotes.org/NeurIPS2025/medical_imaging/the_human_brain_as_a_combinatorial_complex/)  
 **会议**: NeurIPS 2025 (Workshop: NeurReps)  
 **arXiv**: [2511.20692](https://arxiv.org/abs/2511.20692)  
 **代码**: [TopoBrainX](https://github.com/)  

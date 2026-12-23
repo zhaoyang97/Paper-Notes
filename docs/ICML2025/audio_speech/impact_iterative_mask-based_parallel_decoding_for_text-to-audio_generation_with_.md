@@ -13,8 +13,12 @@ tags:
   - "连续潜在空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/impact_iterative_mask-based_parallel_decoding_for_text-to-audio_generation_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMPACT: Iterative Mask-based Parallel Decoding for Text-to-Audio Generation with Diffusion Modeling
 
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/impact_iterative_mask-based_parallel_decoding_for_text-to-audio_generation_with_/](https://papernotes.org/ICML2025/audio_speech/impact_iterative_mask-based_parallel_decoding_for_text-to-audio_generation_with_/)  
 **会议**: ICML2025  
 **arXiv**: [2506.00736](https://arxiv.org/abs/2506.00736)  
 **代码**: [audio-impact.github.io](https://audio-impact.github.io/)  

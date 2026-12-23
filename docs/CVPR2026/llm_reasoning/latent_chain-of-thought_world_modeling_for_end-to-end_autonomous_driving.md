@@ -13,8 +13,12 @@ tags:
   - "VLA模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/latent_chain-of-thought_world_modeling_for_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Chain-of-Thought World Modeling for End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/latent_chain-of-thought_world_modeling_for_end-to-end_autonomous_driving/](https://papernotes.org/CVPR2026/llm_reasoning/latent_chain-of-thought_world_modeling_for_end-to-end_autonomous_driving/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.10226](https://arxiv.org/abs/2512.10226)  
 **代码**: 无  

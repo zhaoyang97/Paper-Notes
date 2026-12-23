@@ -13,8 +13,12 @@ tags:
   - "深度感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/positional_encoding_field/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Positional Encoding Field
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/positional_encoding_field/](https://papernotes.org/ICLR2026/3d_reconstruction/positional_encoding_field/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=STPO8onj9d](https://openreview.net/forum?id=STPO8onj9d)  
 **代码**: 待确认  

@@ -14,8 +14,12 @@ tags:
   - "指令进化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mobileipl_enhancing_mobile_agents_thinking_process_via_iterative_preference_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileIPL: Enhancing Mobile Agents Thinking Process via Iterative Preference Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mobileipl_enhancing_mobile_agents_thinking_process_via_iterative_preference_lear/](https://papernotes.org/ICLR2026/llm_agent/mobileipl_enhancing_mobile_agents_thinking_process_via_iterative_preference_lear/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PS8iu4PxKz](https://openreview.net/forum?id=PS8iu4PxKz)  
 **代码/数据**: [MobileIPL-dataset (HuggingFace)](https://huggingface.co/datasets/xwk123/MobileIPL-dataset)  

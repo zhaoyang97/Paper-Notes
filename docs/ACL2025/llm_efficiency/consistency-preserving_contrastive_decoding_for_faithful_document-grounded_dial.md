@@ -13,8 +13,12 @@ tags:
   - "知识对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/consistency-preserving_contrastive_decoding_for_faithful_document-grounded_dial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistency-Preserving Contrastive Decoding for Faithful Document-Grounded Dialogue
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/consistency-preserving_contrastive_decoding_for_faithful_document-grounded_dial/](https://papernotes.org/ACL2025/llm_efficiency/consistency-preserving_contrastive_decoding_for_faithful_document-grounded_dial/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM效率  

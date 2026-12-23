@@ -13,8 +13,12 @@ tags:
   - "OD 条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/trajflow_nation-wide_pseudo_gps_trajectory_generation_with_flow_matching_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrajFlow: Nationwide Pseudo GPS Trajectory Generation with Flow Matching Models
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/trajflow_nation-wide_pseudo_gps_trajectory_generation_with_flow_matching_models/](https://papernotes.org/ICLR2026/time_series/trajflow_nation-wide_pseudo_gps_trajectory_generation_with_flow_matching_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BDOldEjwCE](https://openreview.net/forum?id=BDOldEjwCE)  
 **代码**: https://github.com/ZeroCSIS/TrajFlow  

@@ -13,8 +13,12 @@ tags:
   - "模型集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/tcd-arena_assessing_robustness_of_time_series_causal_discovery_methods_against_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TCD-Arena: Assessing Robustness of Time Series Causal Discovery Methods Against Assumption Violations
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/tcd-arena_assessing_robustness_of_time_series_causal_discovery_methods_against_a/](https://papernotes.org/ICLR2026/causal_inference/tcd-arena_assessing_robustness_of_time_series_causal_discovery_methods_against_a/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MtdrOCLAGY](https://openreview.net/forum?id=MtdrOCLAGY)  
 **代码**: https://github.com/TCD-Arena  

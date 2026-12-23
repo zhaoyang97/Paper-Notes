@@ -14,8 +14,12 @@ tags:
   - "字符级噪声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/small_data_big_noise_adversarial_training_for_robust_parameter-efficient_fine-tu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Data, Big Noise: Adversarial Training for Robust Parameter-Efficient Fine-Tuning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/small_data_big_noise_adversarial_training_for_robust_parameter-efficient_fine-tu/](https://papernotes.org/ACL2026/llm_efficiency/small_data_big_noise_adversarial_training_for_robust_parameter-efficient_fine-tu/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.10610](https://arxiv.org/abs/2606.10610)  
 **代码**: https://github.com/shaham-lab/SDBN  

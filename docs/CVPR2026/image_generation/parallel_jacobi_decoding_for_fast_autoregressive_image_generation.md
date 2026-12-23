@@ -13,8 +13,12 @@ tags:
   - "自回归图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/parallel_jacobi_decoding_for_fast_autoregressive_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallel Jacobi Decoding for Fast Autoregressive Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/parallel_jacobi_decoding_for_fast_autoregressive_image_generation/](https://papernotes.org/CVPR2026/image_generation/parallel_jacobi_decoding_for_fast_autoregressive_image_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.05703](https://arxiv.org/abs/2606.05703)  
 **代码**: https://boyaliao.github.io/PJD/ (项目页)  

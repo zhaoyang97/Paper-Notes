@@ -14,8 +14,12 @@ tags:
   - "压缩感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/learning_single_index_models_with_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Single Index Models with Diffusion Priors
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/learning_single_index_models_with_diffusion_priors/](https://papernotes.org/ICML2025/image_generation/learning_single_index_models_with_diffusion_priors/)  
 **会议**: ICML2025  
 **arXiv**: [2505.21135](https://arxiv.org/abs/2505.21135)  
 **代码**: 待确认  

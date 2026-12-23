@@ -14,8 +14,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastVGGT: Fast Visual Geometry Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/](https://papernotes.org/ICLR2026/others/fastvggt_fast_visual_geometry_transformer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=asl8NJlIMe](https://openreview.net/forum?id=asl8NJlIMe)  
 **代码**: [https://mystorm16.github.io/fastvggt/](https://mystorm16.github.io/fastvggt/)  

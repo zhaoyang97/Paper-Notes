@@ -14,8 +14,12 @@ tags:
   - "局部精细定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RepoNav: From Snippet Retrieval to File-Centered Repository Navigation for Code Agents
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/](https://papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1474/)  
 **代码**: [https://github.com/CCChz233/reponav](https://github.com/CCChz233/reponav)  

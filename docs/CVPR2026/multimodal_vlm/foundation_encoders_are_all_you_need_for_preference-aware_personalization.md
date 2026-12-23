@@ -13,8 +13,12 @@ tags:
   - "免微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/foundation_encoders_are_all_you_need_for_preference-aware_personalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Encoders Are All You Need for Preference-Aware Personalization
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/foundation_encoders_are_all_you_need_for_preference-aware_personalization/](https://papernotes.org/CVPR2026/multimodal_vlm/foundation_encoders_are_all_you_need_for_preference-aware_personalization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Foundation_Encoders_Are_All_You_Need_for_Preference-Aware_Personalization_CVPR_2026_paper.html)  
 **代码**: https://github.com/Burf/FAN  

@@ -13,8 +13,12 @@ tags:
   - "Sinkhorn"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/optimal_and_scalable_mapf_via_multi-marginal_optimal_transport_and_schrödinger_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal and Scalable MAPF via Multi-Marginal Optimal Transport and Schrödinger Bridges
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/optimal_and_scalable_mapf_via_multi-marginal_optimal_transport_and_schrödinger_b/](https://papernotes.org/ICML2026/robotics/optimal_and_scalable_mapf_via_multi-marginal_optimal_transport_and_schrödinger_b/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.10917](https://arxiv.org/abs/2605.10917)  
 **代码**: 未公开  

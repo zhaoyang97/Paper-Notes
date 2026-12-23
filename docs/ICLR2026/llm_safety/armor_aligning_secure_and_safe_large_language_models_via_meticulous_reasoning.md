@@ -14,8 +14,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/armor_aligning_secure_and_safe_large_language_models_via_meticulous_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARMOR: Aligning Secure and Safe Large Language Models via Meticulous Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/armor_aligning_secure_and_safe_large_language_models_via_meticulous_reasoning/](https://papernotes.org/ICLR2026/llm_safety/armor_aligning_secure_and_safe_large_language_models_via_meticulous_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Wx5xG7FPXK](https://openreview.net/forum?id=Wx5xG7FPXK)  
 **代码**: [https://github.com/SaFo-Lab/armor](https://github.com/SaFo-Lab/armor)  

@@ -13,8 +13,12 @@ tags:
   - "图像分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CF³: Compact and Fast 3D Feature Fields
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/](https://papernotes.org/ICCV2025/3d_understanding/cf3_compact_and_fast_3d_feature_fields/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.05254](https://arxiv.org/abs/2508.05254)  
 **代码**: 无  

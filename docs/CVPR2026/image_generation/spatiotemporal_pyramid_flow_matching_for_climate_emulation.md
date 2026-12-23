@@ -13,8 +13,12 @@ tags:
   - "多时间尺度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/spatiotemporal_pyramid_flow_matching_for_climate_emulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatiotemporal Pyramid Flow Matching for Climate Emulation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/spatiotemporal_pyramid_flow_matching_for_climate_emulation/](https://papernotes.org/CVPR2026/image_generation/spatiotemporal_pyramid_flow_matching_for_climate_emulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Irvin_Spatiotemporal_Pyramid_Flow_Matching_for_Climate_Emulation_CVPR_2026_paper.html)  
 **代码**: https://github.com/stanfordmlgroup/spf  

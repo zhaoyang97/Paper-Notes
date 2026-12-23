@@ -12,8 +12,12 @@ tags:
   - "GPU显存优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Momentum Auxiliary Network for Supervised Local Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/](https://papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/)  
 **会议**: ECCV 2024 (Oral)  
 **arXiv**: [2407.05623](https://arxiv.org/abs/2407.05623)  
 **代码**: [https://github.com/JunhaoSu0/MAN](https://github.com/JunhaoSu0/MAN)  

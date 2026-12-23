@@ -14,8 +14,12 @@ tags:
   - "机器遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/information-theoretic_membership_inference_for_granular_quantification_of_memori/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information-Theoretic Membership Inference for Granular Quantification of Memorization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/information-theoretic_membership_inference_for_granular_quantification_of_memori/](https://papernotes.org/ICLR2026/llm_safety/information-theoretic_membership_inference_for_granular_quantification_of_memori/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4KVeb0Vv13](https://openreview.net/forum?id=4KVeb0Vv13)  
 **代码**: 将合入 ML Privacy Meter (privacytrustlab/ml_privacy_meter)  

@@ -12,8 +12,12 @@ tags:
   - "LLM辅助发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/iris_interactive_research_ideation_system_for_accelerating_scientific_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IRIS: Interactive Research Ideation System for Accelerating Scientific Discovery
 
+**网页版**: [https://papernotes.org/ACL2025/others/iris_interactive_research_ideation_system_for_accelerating_scientific_discovery/](https://papernotes.org/ACL2025/others/iris_interactive_research_ideation_system_for_accelerating_scientific_discovery/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.16728](https://arxiv.org/abs/2504.16728)  
 **代码**: 有（开源平台）  

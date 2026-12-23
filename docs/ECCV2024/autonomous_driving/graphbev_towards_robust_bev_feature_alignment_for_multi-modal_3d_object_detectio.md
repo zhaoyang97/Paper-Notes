@@ -13,8 +13,12 @@ tags:
   - "图匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphBEV: Towards Robust BEV Feature Alignment for Multi-Modal 3D Object Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/](https://papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.11848](https://arxiv.org/abs/2403.11848)  
 **代码**: [https://github.com/adept-thu/GraphBEV](https://github.com/adept-thu/GraphBEV)  

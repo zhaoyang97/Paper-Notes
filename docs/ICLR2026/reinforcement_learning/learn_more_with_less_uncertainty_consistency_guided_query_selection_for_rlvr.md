@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learn_more_with_less_uncertainty_consistency_guided_query_selection_for_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn More with Less: Uncertainty Consistency Guided Query Selection for RLVR
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learn_more_with_less_uncertainty_consistency_guided_query_selection_for_rlvr/](https://papernotes.org/ICLR2026/reinforcement_learning/learn_more_with_less_uncertainty_consistency_guided_query_selection_for_rlvr/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OOTokVgBY6](https://openreview.net/forum?id=OOTokVgBY6)  
 **代码**: https://github.com/yihao-123/uncertainty-consistency  

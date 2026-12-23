@@ -13,8 +13,12 @@ tags:
   - "特征对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/rethinking_multimodal_point_cloud_completion_a_completion-by-correction_perspect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Multimodal Point Cloud Completion: A Completion-by-Correction Perspective
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/rethinking_multimodal_point_cloud_completion_a_completion-by-correction_perspect/](https://papernotes.org/AAAI2026/3d_reconstruction/rethinking_multimodal_point_cloud_completion_a_completion-by-correction_perspect/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12170](https://arxiv.org/abs/2511.12170)  
 **代码**: [https://github.com/RobWonn/PGNet](https://github.com/RobWonn/PGNet)  

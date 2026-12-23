@@ -13,8 +13,12 @@ tags:
   - "物理约束优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionAnyMesh: Physics-Grounded Articulation for Simulation-Ready Digital Twins
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/](https://papernotes.org/CVPR2025/3d_understanding/motionanymesh_physics-grounded_articulation_for_simulation-ready_digital_twins/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12936](https://arxiv.org/abs/2603.12936)  
 **代码**: 待确认  

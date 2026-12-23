@@ -13,8 +13,12 @@ tags:
   - "covariance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/realviformer_investigating_attention_for_real-world_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealViformer: Investigating Attention for Real-World Video Super-Resolution
 
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/realviformer_investigating_attention_for_real-world_video_super-resolution/](https://papernotes.org/ECCV2024/video_generation/realviformer_investigating_attention_for_real-world_video_super-resolution/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13987](https://arxiv.org/abs/2407.13987)  
 **代码**: [https://github.com/Yuehan717/RealViformer](https://github.com/Yuehan717/RealViformer)  

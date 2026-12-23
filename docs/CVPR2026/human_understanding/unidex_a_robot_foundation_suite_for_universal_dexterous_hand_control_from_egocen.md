@@ -13,8 +13,12 @@ tags:
   - "跨手迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unidex_a_robot_foundation_suite_for_universal_dexterous_hand_control_from_egocen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniDex: A Robot Foundation Suite for Universal Dexterous Hand Control from Egocentric Human Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unidex_a_robot_foundation_suite_for_universal_dexterous_hand_control_from_egocen/](https://papernotes.org/CVPR2026/human_understanding/unidex_a_robot_foundation_suite_for_universal_dexterous_hand_control_from_egocen/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22264](https://arxiv.org/abs/2603.22264)  
 **代码**: [https://unidex-ai.github.io/](https://unidex-ai.github.io/)  

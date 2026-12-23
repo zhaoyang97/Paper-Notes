@@ -13,8 +13,12 @@ tags:
   - "知识冲突"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/c2prompt_class-aware_client_knowledge_interaction_for_federated_continual_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C²Prompt: Class-aware Client Knowledge Interaction for Federated Continual Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/c2prompt_class-aware_client_knowledge_interaction_for_federated_continual_learni/](https://papernotes.org/NeurIPS2025/llm_nlp/c2prompt_class-aware_client_knowledge_interaction_for_federated_continual_learni/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19674](https://arxiv.org/abs/2509.19674)  
 **代码**: [https://github.com/zhoujiahuan1991/NeurIPS2025-C2Prompt](https://github.com/zhoujiahuan1991/NeurIPS2025-C2Prompt)  

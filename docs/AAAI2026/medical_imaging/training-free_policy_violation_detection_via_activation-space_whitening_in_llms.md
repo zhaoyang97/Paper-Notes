@@ -13,8 +13,12 @@ tags:
   - "无需训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/training-free_policy_violation_detection_via_activation-space_whitening_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Policy Violation Detection via Activation-Space Whitening in LLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/training-free_policy_violation_detection_via_activation-space_whitening_in_llms/](https://papernotes.org/AAAI2026/medical_imaging/training-free_policy_violation_detection_via_activation-space_whitening_in_llms/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.03994](https://arxiv.org/abs/2512.03994)  
 **代码**: [GitHub](https://github.com/orgs/FujitsuResearch/repositories)  

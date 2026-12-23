@@ -13,8 +13,12 @@ tags:
   - "无监督度量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JLD: Perceptual Distance through a Jacobian Lens
 
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/](https://papernotes.org/ICLR2027/image_restoration/jld_perceptual_distance_through_a_jacobian_lens/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.05967](https://arxiv.org/abs/2610.05967)  
 **领域**: 图像恢复  

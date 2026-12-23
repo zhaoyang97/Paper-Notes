@@ -13,8 +13,12 @@ tags:
   - "语义-细节分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/dlf_extreme_image_compression_with_dual-generative_latent_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DLF: Extreme Image Compression with Dual-generative Latent Fusion
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/dlf_extreme_image_compression_with_dual-generative_latent_fusion/](https://papernotes.org/ICCV2025/model_compression/dlf_extreme_image_compression_with_dual-generative_latent_fusion/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.01428](https://arxiv.org/abs/2503.01428)  
 **代码**: [dlfcodec.github.io](https://dlfcodec.github.io/)  

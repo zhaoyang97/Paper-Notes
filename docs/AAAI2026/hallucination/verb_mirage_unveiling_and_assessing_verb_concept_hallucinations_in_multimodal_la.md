@@ -13,8 +13,12 @@ tags:
   - "细粒度评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/verb_mirage_unveiling_and_assessing_verb_concept_hallucinations_in_multimodal_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verb Mirage: Unveiling and Assessing Verb Concept Hallucinations in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/verb_mirage_unveiling_and_assessing_verb_concept_hallucinations_in_multimodal_la/](https://papernotes.org/AAAI2026/hallucination/verb_mirage_unveiling_and_assessing_verb_concept_hallucinations_in_multimodal_la/)  
 **会议**: AAAI 2026  
 **arXiv**: [2412.04939](https://arxiv.org/abs/2412.04939)  
 **代码**: [github](https://github.com/davidwang200099/Verb_Mirage)  

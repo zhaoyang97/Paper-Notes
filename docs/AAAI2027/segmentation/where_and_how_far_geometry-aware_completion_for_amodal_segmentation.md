@@ -13,8 +13,12 @@ tags:
   - "潜空间扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/segmentation/where_and_how_far_geometry-aware_completion_for_amodal_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where and How Far: Geometry-Aware Completion for Amodal Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2027/segmentation/where_and_how_far_geometry-aware_completion_for_amodal_segmentation/](https://papernotes.org/AAAI2027/segmentation/where_and_how_far_geometry-aware_completion_for_amodal_segmentation/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.01731](https://arxiv.org/abs/2612.01731)  
 **领域**: 语义分割  

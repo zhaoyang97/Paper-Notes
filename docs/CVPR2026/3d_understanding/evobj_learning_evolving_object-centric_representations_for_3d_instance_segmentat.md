@@ -13,8 +13,12 @@ tags:
   - "点云补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvObj: Learning Evolving Object-centric Representations for 3D Instance Segmentation without Scene Supervision
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/](https://papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.13152](https://arxiv.org/abs/2605.13152)  
 **代码**: https://github.com/vLAR-group/EvObj (有)  

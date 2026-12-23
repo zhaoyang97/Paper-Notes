@@ -13,8 +13,12 @@ tags:
   - "责任式AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/responsible_federated_llms_via_safety_filtering_and_constitutional_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Responsible Federated LLMs via Safety Filtering and Constitutional AI
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/responsible_federated_llms_via_safety_filtering_and_constitutional_ai/](https://papernotes.org/ACL2026/llm_safety/responsible_federated_llms_via_safety_filtering_and_constitutional_ai/)  
 **会议**: ACL2026  
 **arXiv**: [2502.16691](https://arxiv.org/abs/2502.16691)  
 **代码**: 无  

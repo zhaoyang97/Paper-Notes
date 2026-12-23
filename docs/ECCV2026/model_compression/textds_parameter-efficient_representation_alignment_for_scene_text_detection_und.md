@@ -13,8 +13,12 @@ tags:
   - "特征对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/textds_parameter-efficient_representation_alignment_for_scene_text_detection_und/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TextDS: Parameter-Efficient Representation Alignment for Scene Text Detection under Distribution Shifts
 
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/textds_parameter-efficient_representation_alignment_for_scene_text_detection_und/](https://papernotes.org/ECCV2026/model_compression/textds_parameter-efficient_representation_alignment_for_scene_text_detection_und/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.28077](https://arxiv.org/abs/2606.28077)  
 **代码**: [https://github.com/ZChenDang/TextDS](https://github.com/ZChenDang/TextDS)  

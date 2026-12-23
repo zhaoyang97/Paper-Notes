@@ -13,8 +13,12 @@ tags:
   - "终身学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/robocasa365_a_large-scale_simulation_framework_for_training_and_benchmarking_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/robocasa365_a_large-scale_simulation_framework_for_training_and_benchmarking_gen/](https://papernotes.org/ICLR2026/robotics/robocasa365_a_large-scale_simulation_framework_for_training_and_benchmarking_gen/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.04356](https://arxiv.org/abs/2603.04356)  
 **代码**: [https://robocasa.ai](https://robocasa.ai) (项目主页，含开源代码和模型)  

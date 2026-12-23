@@ -13,8 +13,12 @@ tags:
   - "真实噪声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/next-scale_prediction_a_self-supervised_approach_for_real-world_image_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Next-Scale Prediction: A Self-Supervised Approach for Real-World Image Denoising
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/next-scale_prediction_a_self-supervised_approach_for_real-world_image_denoising/](https://papernotes.org/CVPR2026/image_restoration/next-scale_prediction_a_self-supervised_approach_for_real-world_image_denoising/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shan_Next-Scale_Prediction_A_Self-Supervised_Approach_for_Real-World_Image_Denoising_CVPR_2026_paper.html)  
 **代码**: https://github.com/XLearning-SCU/2026-CVPR-NSP  

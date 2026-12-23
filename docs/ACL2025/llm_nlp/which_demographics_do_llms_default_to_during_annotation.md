@@ -14,8 +14,12 @@ tags:
   - "politeness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/which_demographics_do_llms_default_to_during_annotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Demographics Do LLMs Default to During Annotation?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/which_demographics_do_llms_default_to_during_annotation/](https://papernotes.org/ACL2025/llm_nlp/which_demographics_do_llms_default_to_during_annotation/)  
 **会议**: ACL2025  
 **arXiv**: [2410.08820](https://arxiv.org/abs/2410.08820)  
 **代码**: [uni-bamberg.de/nlproc/resources/llms-default-demographics](https://www.uni-bamberg.de/en/nlproc/resources/llms-default-demographics/)  

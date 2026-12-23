@@ -13,8 +13,12 @@ tags:
   - "随机SVD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/beyond_generative_priors_minority_sampling_with_jepa-guided_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Generative Priors: Minority Sampling with JEPA-Guided Diffusion
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/beyond_generative_priors_minority_sampling_with_jepa-guided_diffusion/](https://papernotes.org/ICML2026/image_generation/beyond_generative_priors_minority_sampling_with_jepa-guided_diffusion/)  
 **会议**: ICML2026  
 **arXiv**: [2605.24631](https://arxiv.org/abs/2605.24631)  
 **代码**: https://github.com/soobin-um/jepa-guidance  

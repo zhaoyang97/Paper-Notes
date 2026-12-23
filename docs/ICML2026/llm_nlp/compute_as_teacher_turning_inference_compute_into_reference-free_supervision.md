@@ -13,8 +13,12 @@ tags:
   - "HealthBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/compute_as_teacher_turning_inference_compute_into_reference-free_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compute as Teacher: Turning Inference Compute Into Reference-Free Supervision
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/compute_as_teacher_turning_inference_compute_into_reference-free_supervision/](https://papernotes.org/ICML2026/llm_nlp/compute_as_teacher_turning_inference_compute_into_reference-free_supervision/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.14234](https://arxiv.org/abs/2509.14234)  
 **代码**: 无（论文中未给出公开仓库）  

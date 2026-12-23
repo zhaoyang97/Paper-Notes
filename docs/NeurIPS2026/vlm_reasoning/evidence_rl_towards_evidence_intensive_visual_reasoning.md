@@ -13,8 +13,12 @@ tags:
   - "幻觉消除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/evidence_rl_towards_evidence_intensive_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evidence-RL: Towards Evidence-Intensive Visual Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/evidence_rl_towards_evidence_intensive_visual_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/evidence_rl_towards_evidence_intensive_visual_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.08021](https://arxiv.org/abs/2608.08021)  
 **代码**: [https://evidencerl.github.io](https://evidencerl.github.io)  

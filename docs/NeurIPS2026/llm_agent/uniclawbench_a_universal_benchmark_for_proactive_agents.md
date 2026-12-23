@@ -11,8 +11,12 @@ description: '[NeurIPS 2026][LLM Agent][智能体评测] 针对现有智能体�
   提出了首个涵盖技能使用、开放探索、长上下文推理、多模态理解与跨平台协调五大核心能力的动态真实环境基准，通过三角色信息隔离防火墙与细粒度检查点机制实现了高可信的多轮交互式评测。'
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/uniclawbench_a_universal_benchmark_for_proactive_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniClawBench: A Universal Benchmark for Proactive Agents on Real-World Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/uniclawbench_a_universal_benchmark_for_proactive_agents/](https://papernotes.org/NeurIPS2026/llm_agent/uniclawbench_a_universal_benchmark_for_proactive_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.08768](https://arxiv.org/abs/2607.08768)  
 **代码**: [https://github.com/HKU-MMLab/UniClawBench](https://github.com/HKU-MMLab/UniClawBench)  

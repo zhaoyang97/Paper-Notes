@@ -13,8 +13,12 @@ tags:
   - "注意力剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/d2cache_accelerating_diffusion-based_llms_via_dual_adaptive_caching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # d²Cache: Accelerating Diffusion-Based LLMs via Dual Adaptive Caching
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/d2cache_accelerating_diffusion-based_llms_via_dual_adaptive_caching/](https://papernotes.org/ICLR2026/llm_nlp/d2cache_accelerating_diffusion-based_llms_via_dual_adaptive_caching/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23094](https://arxiv.org/abs/2509.23094)  
 **代码**: [https://github.com/Kamichanw/d2Cache](https://github.com/Kamichanw/d2Cache)  

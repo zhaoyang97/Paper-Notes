@@ -13,8 +13,12 @@ tags:
   - "风格迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEDiff: Structure Extraction for Domain Adaptive Depth Estimation via Denoising Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/](https://papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 深度、法线与立体  

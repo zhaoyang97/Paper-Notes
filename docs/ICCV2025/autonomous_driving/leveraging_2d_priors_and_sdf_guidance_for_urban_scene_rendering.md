@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/leveraging_2d_priors_and_sdf_guidance_for_urban_scene_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging 2D Priors and SDF Guidance for Dynamic Urban Scene Rendering
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/leveraging_2d_priors_and_sdf_guidance_for_urban_scene_rendering/](https://papernotes.org/ICCV2025/autonomous_driving/leveraging_2d_priors_and_sdf_guidance_for_urban_scene_rendering/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.13381](https://arxiv.org/abs/2510.13381)  
 **代码**: [GitHub](https://dynamic-ugsdf.github.io/)  

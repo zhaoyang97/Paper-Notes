@@ -14,8 +14,12 @@ tags:
   - "提升式规划 (lifted planning)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/natural_language_pddl_nl-pddl_for_open-world_goal-oriented_commonsense_regressio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Natural Language PDDL (NL-PDDL): Open-world Goal-oriented Commonsense Regression Planning in Embodied AI
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/natural_language_pddl_nl-pddl_for_open-world_goal-oriented_commonsense_regressio/](https://papernotes.org/ICLR2026/llm_agent/natural_language_pddl_nl-pddl_for_open-world_goal-oriented_commonsense_regressio/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/D3Mlab/NL-PDDL](https://github.com/D3Mlab/NL-PDDL)  
 **领域**: LLM Agent / 具身规划  

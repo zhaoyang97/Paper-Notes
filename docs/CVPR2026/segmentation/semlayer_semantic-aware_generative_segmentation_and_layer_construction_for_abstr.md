@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/semlayer_semantic-aware_generative_segmentation_and_layer_construction_for_abstr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemLayer: Semantic-aware Generative Segmentation and Layer Construction for Abstract Icons
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/semlayer_semantic-aware_generative_segmentation_and_layer_construction_for_abstr/](https://papernotes.org/CVPR2026/segmentation/semlayer_semantic-aware_generative_segmentation_and_layer_construction_for_abstr/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24039](https://arxiv.org/abs/2603.24039)  
 **代码**: [https://xxuhaiyang.github.io/SemLayer/](https://xxuhaiyang.github.io/SemLayer/)  

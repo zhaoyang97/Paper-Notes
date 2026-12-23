@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/context_is_key_a_benchmark_for_forecasting_with_essential_textual_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context is Key: A Benchmark for Forecasting with Essential Textual Information
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/context_is_key_a_benchmark_for_forecasting_with_essential_textual_information/](https://papernotes.org/ICML2025/multimodal_vlm/context_is_key_a_benchmark_for_forecasting_with_essential_textual_information/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.18959](https://arxiv.org/abs/2410.18959)  
 **代码**: [GitHub](https://github.com/ServiceNow/context-is-key-forecasting)  

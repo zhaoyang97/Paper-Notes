@@ -13,8 +13,12 @@ tags:
   - "无回放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/turning_back_without_forgetting_selective_backward_refinement_for_parameter-effi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turning Back Without Forgetting: Selective Backward Refinement for Parameter-Efficient Continual Learning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/turning_back_without_forgetting_selective_backward_refinement_for_parameter-effi/](https://papernotes.org/ICML2026/llm_efficiency/turning_back_without_forgetting_selective_backward_refinement_for_parameter-effi/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01379](https://arxiv.org/abs/2606.01379)  
 **代码**: https://github.com/OptMN-Lab/SABER-ICML-2026/  

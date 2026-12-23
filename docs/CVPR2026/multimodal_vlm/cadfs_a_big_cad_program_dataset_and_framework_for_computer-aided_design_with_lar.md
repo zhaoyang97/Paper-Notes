@@ -13,8 +13,12 @@ tags:
   - "多模态标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/cadfs_a_big_cad_program_dataset_and_framework_for_computer-aided_design_with_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CADFS: A Big CAD Program Dataset and Framework for Computer-Aided Design with Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/cadfs_a_big_cad_program_dataset_and_framework_for_computer-aided_design_with_lar/](https://papernotes.org/CVPR2026/multimodal_vlm/cadfs_a_big_cad_program_dataset_and_framework_for_computer-aided_design_with_lar/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.01925](https://arxiv.org/abs/2605.01925)  
 **代码**: https://voyleg.github.io/cadfs (项目页)  

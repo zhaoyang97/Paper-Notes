@@ -13,8 +13,12 @@ tags:
   - "OOD 鲁棒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/reasoning_is_not_free_robust_adaptive_cost-efficient_routing_for_llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Is Not Free: Robust Adaptive Cost-Efficient Routing for LLM-as-a-Judge
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/reasoning_is_not_free_robust_adaptive_cost-efficient_routing_for_llm-as-a-judge/](https://papernotes.org/ICML2026/llm_evaluation/reasoning_is_not_free_robust_adaptive_cost-efficient_routing_for_llm-as-a-judge/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.10805](https://arxiv.org/abs/2605.10805)  
 **代码**: 无  

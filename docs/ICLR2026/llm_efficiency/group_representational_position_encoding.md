@@ -15,8 +15,12 @@ tags:
   - "长上下文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/group_representational_position_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group Representational Position Encoding (GRAPE)
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/group_representational_position_encoding/](https://papernotes.org/ICLR2026/llm_efficiency/group_representational_position_encoding/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.07805](https://arxiv.org/abs/2512.07805)  
 **代码**: [github.com/model-architectures/GRAPE](https://github.com/model-architectures/GRAPE)  

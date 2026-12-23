@@ -13,8 +13,12 @@ tags:
   - "视频目标分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GMOS: Grounding Moving Object Segmentation in 3D Space and Time
 
+**网页版**: [https://papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/](https://papernotes.org/NeurIPS2026/segmentation/gmos_grounding_moving_object_segmentation_in_3d_space_and_time/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30352](https://arxiv.org/abs/2605.30352)  
 **代码**: [https://www.robots.ox.ac.uk/vgg/research/gmos/](https://www.robots.ox.ac.uk/vgg/research/gmos/)  

@@ -13,8 +13,12 @@ tags:
   - "隐藏层"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/enhancing_uncertainty_estimation_in_llms_with_expectation_of_aggregated_internal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Uncertainty Estimation in LLMs with Expectation of Aggregated Internal States
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/enhancing_uncertainty_estimation_in_llms_with_expectation_of_aggregated_internal/](https://papernotes.org/AAAI2026/llm_alignment/enhancing_uncertainty_estimation_in_llms_with_expectation_of_aggregated_internal/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.01564](https://arxiv.org/abs/2509.01564)  
 **代码**: 无  

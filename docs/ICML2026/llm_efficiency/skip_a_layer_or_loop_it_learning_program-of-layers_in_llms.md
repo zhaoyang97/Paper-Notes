@@ -13,8 +13,12 @@ tags:
   - "潜在推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/skip_a_layer_or_loop_it_learning_program-of-layers_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skip a Layer or Loop It? Learning Program-of-Layers in LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/skip_a_layer_or_loop_it_learning_program-of-layers_in_llms/](https://papernotes.org/ICML2026/llm_efficiency/skip_a_layer_or_loop_it_learning_program-of-layers_in_llms/)  
 **会议**: ICML2026  
 **arXiv**: [2606.06574](https://arxiv.org/abs/2606.06574)  
 **代码**: https://github.com/tianyi-lab/PoLar  

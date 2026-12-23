@@ -13,8 +13,12 @@ tags:
   - "变分量子电路"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/aqer_a_scalable_and_efficient_data_loader_for_digital_quantum_computers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AQER: A Scalable and Efficient Data Loader for Digital Quantum Computers
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/aqer_a_scalable_and_efficient_data_loader_for_digital_quantum_computers/](https://papernotes.org/ICLR2026/physics/aqer_a_scalable_and_efficient_data_loader_for_digital_quantum_computers/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0zKfU1rsXd](https://openreview.net/forum?id=0zKfU1rsXd)  
 **代码**: 有（论文称已开源于 GitHub，⚠️ 具体仓库地址以原文为准）  

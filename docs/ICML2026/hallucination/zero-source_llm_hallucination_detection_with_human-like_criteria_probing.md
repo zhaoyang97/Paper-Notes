@@ -12,8 +12,12 @@ tags:
   - "弱监督对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/zero-source_llm_hallucination_detection_with_human-like_criteria_probing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-source LLM Hallucination Detection with Human-like Criteria Probing
 
+**网页版**: [https://papernotes.org/ICML2026/hallucination/zero-source_llm_hallucination_detection_with_human-like_criteria_probing/](https://papernotes.org/ICML2026/hallucination/zero-source_llm_hallucination_detection_with_human-like_criteria_probing/)  
 **会议**: ICML2026  
 **arXiv**: [2606.12900](https://arxiv.org/abs/2606.12900)  
 **代码**: https://github.com/TRISKEL10N/HCPD  

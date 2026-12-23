@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/renoise_real_image_inversion_through_iterative_noising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReNoise: Real Image Inversion Through Iterative Noising
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/renoise_real_image_inversion_through_iterative_noising/](https://papernotes.org/ECCV2024/image_generation/renoise_real_image_inversion_through_iterative_noising/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14602](https://arxiv.org/abs/2403.14602)  
 **领域**: 图像生成

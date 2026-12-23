@@ -14,8 +14,12 @@ tags:
   - "噪声鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/robust_3d_object_detection_using_probabilistic_point_clouds_from_single-photon_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust 3D Object Detection using Probabilistic Point Clouds from Single-Photon LiDARs
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/robust_3d_object_detection_using_probabilistic_point_clouds_from_single-photon_l/](https://papernotes.org/ICCV2025/autonomous_driving/robust_3d_object_detection_using_probabilistic_point_clouds_from_single-photon_l/)  
 **会议**: ICCV2025  
 **arXiv**: [2508.00169](https://arxiv.org/abs/2508.00169)  
 **代码**: [项目页面](https://bhavyagoyal.github.io/ppc)  

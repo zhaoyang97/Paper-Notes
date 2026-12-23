@@ -12,8 +12,12 @@ tags:
   - "Token剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/match-any-events_zero-shot_motion-robust_feature_matching_across_wide_baselines_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Match-Any-Events: Zero-Shot Motion-Robust Feature Matching Across Wide Baselines for Event Cameras
 
+**网页版**: [https://papernotes.org/ECCV2026/others/match-any-events_zero-shot_motion-robust_feature_matching_across_wide_baselines_/](https://papernotes.org/ECCV2026/others/match-any-events_zero-shot_motion-robust_feature_matching_across_wide_baselines_/)  
 **会议**: ECCV2026  
 **arXiv**: [2604.18744](https://arxiv.org/abs/2604.18744)  
 **代码**: [https://github.com/spikelab-jhu/Match-Any-Events](https://github.com/spikelab-jhu/Match-Any-Events)  

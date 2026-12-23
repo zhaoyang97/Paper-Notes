@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/genbreak_red_teaming_text-to-image_generation_using_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenBreak: Red Teaming Text-to-Image Generation Using Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/genbreak_red_teaming_text-to-image_generation_using_large_language_models/](https://papernotes.org/CVPR2026/llm_safety/genbreak_red_teaming_text-to-image_generation_using_large_language_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_GenBreak_Red_Teaming_Text-to-Image_Generation_Using_Large_Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/wangdandan567/RT-diffuser  

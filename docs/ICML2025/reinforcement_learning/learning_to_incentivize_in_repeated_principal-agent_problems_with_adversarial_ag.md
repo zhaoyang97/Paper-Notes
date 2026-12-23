@@ -13,8 +13,12 @@ tags:
   - "mechanism design"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/learning_to_incentivize_in_repeated_principal-agent_problems_with_adversarial_ag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Incentivize in Repeated Principal-Agent Problems with Adversarial Agent Arrivals
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/learning_to_incentivize_in_repeated_principal-agent_problems_with_adversarial_ag/](https://papernotes.org/ICML2025/reinforcement_learning/learning_to_incentivize_in_repeated_principal-agent_problems_with_adversarial_ag/)  
 **会议**: ICML2025  
 **arXiv**: [2505.23124](https://arxiv.org/abs/2505.23124)  
 **代码**: 无  

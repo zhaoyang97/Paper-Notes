@@ -15,8 +15,12 @@ tags:
   - "信息增益"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/on_regret_bounds_of_thompson_sampling_for_bayesian_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Regret Bounds of Thompson Sampling for Bayesian Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/on_regret_bounds_of_thompson_sampling_for_bayesian_optimization/](https://papernotes.org/ICML2026/learning_theory/on_regret_bounds_of_thompson_sampling_for_bayesian_optimization/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.09276](https://arxiv.org/abs/2603.09276)  
 **代码**: 无（纯理论）  

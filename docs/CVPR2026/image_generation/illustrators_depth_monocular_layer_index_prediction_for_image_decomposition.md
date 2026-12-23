@@ -13,8 +13,12 @@ tags:
   - "单目深度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/illustrators_depth_monocular_layer_index_prediction_for_image_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Illustrator's Depth: Monocular Layer Index Prediction for Image Decomposition
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/illustrators_depth_monocular_layer_index_prediction_for_image_decomposition/](https://papernotes.org/CVPR2026/image_generation/illustrators_depth_monocular_layer_index_prediction_for_image_decomposition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Maruani_Illustrators_Depth_Monocular_Layer_Index_Prediction_for_Image_Decomposition_CVPR_2026_paper.html)  
 **代码**: 无  

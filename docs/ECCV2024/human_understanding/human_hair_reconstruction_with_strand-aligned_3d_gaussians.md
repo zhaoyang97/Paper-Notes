@@ -13,8 +13,12 @@ tags:
   - "粗到细优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/human_hair_reconstruction_with_strand-aligned_3d_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Hair Reconstruction with Strand-Aligned 3D Gaussians
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/human_hair_reconstruction_with_strand-aligned_3d_gaussians/](https://papernotes.org/ECCV2024/human_understanding/human_hair_reconstruction_with_strand-aligned_3d_gaussians/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.14778](https://arxiv.org/abs/2409.14778)  
 **代码**: [https://eth-ait.github.io/GaussianHaircut](https://eth-ait.github.io/GaussianHaircut)  

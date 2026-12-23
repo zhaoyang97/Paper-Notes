@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point-UQ：面向点云小样本类增量学习的不确定性量化范式
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/](https://papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fhVfyiiAqt](https://openreview.net/forum?id=fhVfyiiAqt)  
 **领域**: 3D表示与场景理解  

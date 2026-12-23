@@ -13,8 +13,12 @@ tags:
   - "根轨迹分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Road Taken: The Role of Optimizers at the Edge of Stability
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/](https://papernotes.org/ICLR2027/optimization/the_road_taken_the_role_of_optimizers_at_the_edge_of_stability/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.18415](https://arxiv.org/abs/2608.18415)  
 **OpenReview**: [https://openreview.net/forum?id=jEb5mFuMoP](https://openreview.net/forum?id=jEb5mFuMoP)  

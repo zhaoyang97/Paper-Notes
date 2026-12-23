@@ -13,8 +13,12 @@ tags:
   - "知识图谱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/docmedit_towards_document-level_model_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DocMEdit: Towards Document-Level Model Editing
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/docmedit_towards_document-level_model_editing/](https://papernotes.org/ACL2025/llm_nlp/docmedit_towards_document-level_model_editing/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19572](https://arxiv.org/abs/2505.19572)  
 **代码**: [有](https://github.com/BITHLP/DocMEdit)  

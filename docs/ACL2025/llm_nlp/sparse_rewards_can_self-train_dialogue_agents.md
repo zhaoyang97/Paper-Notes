@@ -13,8 +13,12 @@ tags:
   - "模拟环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sparse_rewards_can_self-train_dialogue_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Rewards Can Self-Train Dialogue Agents
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sparse_rewards_can_self-train_dialogue_agents/](https://papernotes.org/ACL2025/llm_nlp/sparse_rewards_can_self-train_dialogue_agents/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2409.04617](https://arxiv.org/abs/2409.04617)  
 **代码**: [GitHub](https://github.com/asappresearch/josh-llm-simulation-training)  

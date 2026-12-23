@@ -13,8 +13,12 @@ tags:
   - "数据高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/can_you_learn_to_see_without_images_procedural_warm-up_for_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can You Learn to See Without Images? Procedural Warm-Up for Vision Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/can_you_learn_to_see_without_images_procedural_warm-up_for_vision_transformers/](https://papernotes.org/CVPR2026/self_supervised/can_you_learn_to_see_without_images_procedural_warm-up_for_vision_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shinnick_Can_You_Learn_to_See_Without_Images_Procedural_Warm-Up_for_CVPR_2026_paper.html)  
 **代码**: https://zlshinnick.github.io/procedural-pretraining-page/  

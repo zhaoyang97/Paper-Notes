@@ -13,8 +13,12 @@ tags:
   - "length generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/computation_mechanism_behind_llm_position_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computation Mechanism Behind LLM Position Generalization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/computation_mechanism_behind_llm_position_generalization/](https://papernotes.org/ACL2025/llm_nlp/computation_mechanism_behind_llm_position_generalization/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.13305](https://arxiv.org/abs/2503.13305)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "推荐系统去混淆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALM-MTA: Front-Door Causal Multi-Touch Attribution Method for Creator-Ecosystem Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o/](https://papernotes.org/ICLR2026/causal_inference/alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3r68a6GOpg](https://openreview.net/forum?id=3r68a6GOpg)  
 **代码**: 待确认  

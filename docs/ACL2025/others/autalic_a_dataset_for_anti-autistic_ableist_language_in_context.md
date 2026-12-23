@@ -13,8 +13,12 @@ tags:
   - "LLM偏见"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autalic: A Dataset for Anti-Autistic Ableist Language In Context
 
+**网页版**: [https://papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/](https://papernotes.org/ACL2025/others/autalic_a_dataset_for_anti-autistic_ableist_language_in_context/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.16520](https://arxiv.org/abs/2410.16520)  
 **代码**: [https://nrizvi.github.io/AUTALIC.html](https://nrizvi.github.io/AUTALIC.html)  

@@ -13,8 +13,12 @@ tags:
   - "切向分量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/tcfg_tangential_damping_classifier-free_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TCFG: Tangential Damping Classifier-Free Guidance
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/tcfg_tangential_damping_classifier-free_guidance/](https://papernotes.org/CVPR2025/image_generation/tcfg_tangential_damping_classifier-free_guidance/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18137](https://arxiv.org/abs/2503.18137)  
 **代码**: 无  

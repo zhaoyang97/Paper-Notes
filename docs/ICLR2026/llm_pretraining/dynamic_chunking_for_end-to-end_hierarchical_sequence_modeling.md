@@ -13,8 +13,12 @@ tags:
   - "端到端"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/dynamic_chunking_for_end-to-end_hierarchical_sequence_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Chunking for End-to-End Hierarchical Sequence Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/dynamic_chunking_for_end-to-end_hierarchical_sequence_modeling/](https://papernotes.org/ICLR2026/llm_pretraining/dynamic_chunking_for_end-to-end_hierarchical_sequence_modeling/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZbfLR9NbNF](https://openreview.net/forum?id=ZbfLR9NbNF)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Justification Production"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/fact_audit_factcheck/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FACT-AUDIT: An Adaptive Multi-Agent Framework for Dynamic Fact-Checking Evaluation of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/fact_audit_factcheck/](https://papernotes.org/ACL2025/llm_agent/fact_audit_factcheck/)  
 **会议**: ACL 2025 (Long Paper, acl-long.17)  
 **arXiv**: [2502.17924](https://arxiv.org/abs/2502.17924)  
 **代码**: 无  

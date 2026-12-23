@@ -13,8 +13,12 @@ tags:
   - "域迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/cloudfixer_test-time_adaptation_for_3d_point_clouds_via_diffusion-guided_geometr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CloudFixer: Test-Time Adaptation for 3D Point Clouds via Diffusion-Guided Geometric Transformation
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/cloudfixer_test-time_adaptation_for_3d_point_clouds_via_diffusion-guided_geometr/](https://papernotes.org/ECCV2024/3d_understanding/cloudfixer_test-time_adaptation_for_3d_point_clouds_via_diffusion-guided_geometr/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.16193](https://arxiv.org/abs/2407.16193)  
 **代码**: [https://github.com/shimazing/CloudFixer](https://github.com/shimazing/CloudFixer)  

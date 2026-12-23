@@ -13,8 +13,12 @@ tags:
   - "概率估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Diffusion Models to Rare Events with Sequential Monte Carlo
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/](https://papernotes.org/ICLR2027/optimization/steering_diffusion_models_to_rare_events_with_sequential_monte_carlo/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.08652](https://arxiv.org/abs/2610.08652)  
 **OpenReview**: [https://openreview.net/forum?id=8k8TDJiXMj](https://openreview.net/forum?id=8k8TDJiXMj)  

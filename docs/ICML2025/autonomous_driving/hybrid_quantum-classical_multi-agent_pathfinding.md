@@ -13,8 +13,12 @@ tags:
   - "Branch-and-Cut-and-Price"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/autonomous_driving/hybrid_quantum-classical_multi-agent_pathfinding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Quantum-Classical Multi-Agent Pathfinding
 
+**网页版**: [https://papernotes.org/ICML2025/autonomous_driving/hybrid_quantum-classical_multi-agent_pathfinding/](https://papernotes.org/ICML2025/autonomous_driving/hybrid_quantum-classical_multi-agent_pathfinding/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.14568](https://arxiv.org/abs/2501.14568)  
 **领域**: 自动驾驶  

@@ -13,8 +13,12 @@ tags:
   - "brain-computer interface"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/shrinking_the_teacher_an_adaptive_teaching_paradigm_for_asymmetric_eeg-vision_al/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shrinking the Teacher: An Adaptive Teaching Paradigm for Asymmetric EEG-Vision Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/shrinking_the_teacher_an_adaptive_teaching_paradigm_for_asymmetric_eeg-vision_al/](https://papernotes.org/AAAI2026/medical_imaging/shrinking_the_teacher_an_adaptive_teaching_paradigm_for_asymmetric_eeg-vision_al/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11422](https://arxiv.org/abs/2511.11422)  
 **代码**: [https://github.com/LukunWuXDU/ATS](https://github.com/LukunWuXDU/ATS)  

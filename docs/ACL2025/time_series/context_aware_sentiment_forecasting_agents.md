@@ -13,8 +13,12 @@ tags:
   - "行为心理学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/time_series/context_aware_sentiment_forecasting_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Aware Sentiment Forecasting via LLM-based Multi-Perspective Role-Playing Agents
 
+**网页版**: [https://papernotes.org/ACL2025/time_series/context_aware_sentiment_forecasting_agents/](https://papernotes.org/ACL2025/time_series/context_aware_sentiment_forecasting_agents/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24331](https://arxiv.org/abs/2505.24331)  
 **代码**: [https://github.com/ManFanhang/Context-Aware-Sentiment-Forecasting-via-LLM-based-Multi-Perspective-Role-Playing-Agents](https://github.com/ManFanhang/Context-Aware-Sentiment-Forecasting-via-LLM-based-Multi-Perspective-Role-Playing-Agents)  

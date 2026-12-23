@@ -14,8 +14,12 @@ tags:
   - "视频大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoExo-Con: 探索视角不变性的视频时序理解  
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2510.26113](https://arxiv.org/abs/2510.26113)  
 **代码**: 有（项目主页已放出）  

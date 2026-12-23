@@ -13,8 +13,12 @@ tags:
   - "egocentric video"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/2handedafforder_learning_precise_actionable_bimanual_affordances_from_human_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 2HandedAfforder: Learning Precise Actionable Bimanual Affordances from Human Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/2handedafforder_learning_precise_actionable_bimanual_affordances_from_human_vide/](https://papernotes.org/ICCV2025/segmentation/2handedafforder_learning_precise_actionable_bimanual_affordances_from_human_vide/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.09320](https://arxiv.org/abs/2503.09320)  
 **代码**: [https://sites.google.com/view/2handedafforder](https://sites.google.com/view/2handedafforder)  

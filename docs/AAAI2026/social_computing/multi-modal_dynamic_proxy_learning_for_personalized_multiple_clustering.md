@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/social_computing/multi-modal_dynamic_proxy_learning_for_personalized_multiple_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-modal Dynamic Proxy Learning for Personalized Multiple Clustering
 
+**网页版**: [https://papernotes.org/AAAI2026/social_computing/multi-modal_dynamic_proxy_learning_for_personalized_multiple_clustering/](https://papernotes.org/AAAI2026/social_computing/multi-modal_dynamic_proxy_learning_for_personalized_multiple_clustering/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07274](https://arxiv.org/abs/2511.07274)  
 **代码**: 无（论文提到Supplementary Material中有匿名代码仓库）  

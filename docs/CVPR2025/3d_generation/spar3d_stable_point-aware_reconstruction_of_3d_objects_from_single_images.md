@@ -13,8 +13,12 @@ tags:
   - "PBR材质"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/spar3d_stable_point-aware_reconstruction_of_3d_objects_from_single_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPAR3D: Stable Point-Aware Reconstruction of 3D Objects from Single Images
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/spar3d_stable_point-aware_reconstruction_of_3d_objects_from_single_images/](https://papernotes.org/CVPR2025/3d_generation/spar3d_stable_point-aware_reconstruction_of_3d_objects_from_single_images/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.04689](https://arxiv.org/abs/2501.04689)  
 **代码**: [https://spar3d.github.io](https://spar3d.github.io)  

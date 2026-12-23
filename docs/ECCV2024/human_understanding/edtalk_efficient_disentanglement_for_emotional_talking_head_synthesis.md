@@ -13,8 +13,12 @@ tags:
   - "audio-driven"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/edtalk_efficient_disentanglement_for_emotional_talking_head_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDTalk: Efficient Disentanglement for Emotional Talking Head Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/edtalk_efficient_disentanglement_for_emotional_talking_head_synthesis/](https://papernotes.org/ECCV2024/human_understanding/edtalk_efficient_disentanglement_for_emotional_talking_head_synthesis/)  
 **会议**: ECCV2024  
 **arXiv**: [2404.01647](https://arxiv.org/abs/2404.01647)  
 **代码**: [tanshuai0219/EDTalk](https://github.com/tanshuai0219/EDTalk)  

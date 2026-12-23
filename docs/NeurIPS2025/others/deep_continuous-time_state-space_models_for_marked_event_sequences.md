@@ -12,8 +12,12 @@ tags:
   - "连续时间建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/deep_continuous-time_state-space_models_for_marked_event_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Continuous-Time State-Space Models for Marked Event Sequences
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/deep_continuous-time_state-space_models_for_marked_event_sequences/](https://papernotes.org/NeurIPS2025/others/deep_continuous-time_state-space_models_for_marked_event_sequences/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2412.19634](https://arxiv.org/abs/2412.19634)  
 **代码**: 集成于 [EasyTPP](https://github.com/ant-research/EasyTPP)  

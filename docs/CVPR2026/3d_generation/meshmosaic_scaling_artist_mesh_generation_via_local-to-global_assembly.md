@@ -13,8 +13,12 @@ tags:
   - "局部量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/meshmosaic_scaling_artist_mesh_generation_via_local-to-global_assembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshMosaic: Scaling Artist Mesh Generation via Local-to-Global Assembly
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/meshmosaic_scaling_artist_mesh_generation_via_local-to-global_assembly/](https://papernotes.org/CVPR2026/3d_generation/meshmosaic_scaling_artist_mesh_generation_via_local-to-global_assembly/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_MeshMosaic_Scaling_Artist_Mesh_Generation_via_Local-to-Global_Assembly_CVPR_2026_paper.html)  
 **代码**: [项目页](https://xrvitd.github.io/MeshMosaic/index.html)  

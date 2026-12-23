@@ -14,8 +14,12 @@ tags:
   - "test-time scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mini-o3_scaling_up_reasoning_patterns_and_interaction_turns_for_visual_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mini-o3: Scaling Up Reasoning Patterns and Interaction Turns for Visual Search
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mini-o3_scaling_up_reasoning_patterns_and_interaction_turns_for_visual_search/](https://papernotes.org/ICLR2026/vlm_reasoning/mini-o3_scaling_up_reasoning_patterns_and_interaction_turns_for_visual_search/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Zp2y9O3wEj](https://openreview.net/forum?id=Zp2y9O3wEj)  
 **代码**: 将开源（论文承诺释放 code/data/model）  

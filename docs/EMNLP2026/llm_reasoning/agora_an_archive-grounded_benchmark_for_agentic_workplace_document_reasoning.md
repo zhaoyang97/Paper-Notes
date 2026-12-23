@@ -14,8 +14,12 @@ tags:
   - "确定性评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/agora_an_archive-grounded_benchmark_for_agentic_workplace_document_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGORA: An Archive-Grounded Benchmark for Agentic Workplace Document Reasoning
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/agora_an_archive-grounded_benchmark_for_agentic_workplace_document_reasoning/](https://papernotes.org/EMNLP2026/llm_reasoning/agora_an_archive-grounded_benchmark_for_agentic_workplace_document_reasoning/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1237/)  
 **代码**: [https://github.com/KYLN24/Agora](https://github.com/KYLN24/Agora)  

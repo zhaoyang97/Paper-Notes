@@ -12,8 +12,12 @@ tags:
   - "架构表达力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/sequential_group_composition_a_window_into_the_mechanics_of_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequential Group Composition: A Window into the Mechanics of Deep Learning
 
+**网页版**: [https://papernotes.org/ICML2026/others/sequential_group_composition_a_window_into_the_mechanics_of_deep_learning/](https://papernotes.org/ICML2026/others/sequential_group_composition_a_window_into_the_mechanics_of_deep_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.03655](https://arxiv.org/abs/2602.03655)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "自适应推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/beyond_detection_a_structure-aware_framework_for_scene_text_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Detection: A Structure-Aware Framework for Scene Text Tracking
 
+**网页版**: [https://papernotes.org/ICML2026/segmentation/beyond_detection_a_structure-aware_framework_for_scene_text_tracking/](https://papernotes.org/ICML2026/segmentation/beyond_detection_a_structure-aware_framework_for_scene_text_tracking/)  
 **会议**: ICML2026  
 **arXiv**: [2605.17270](https://arxiv.org/abs/2605.17270)  
 **代码**: https://github.com/EdisonYCM/SymTrack  

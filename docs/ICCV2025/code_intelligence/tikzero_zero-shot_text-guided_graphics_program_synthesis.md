@@ -14,8 +14,12 @@ tags:
   - "图像桥接"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/code_intelligence/tikzero_zero-shot_text-guided_graphics_program_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TikZero: Zero-Shot Text-Guided Graphics Program Synthesis
 
+**网页版**: [https://papernotes.org/ICCV2025/code_intelligence/tikzero_zero-shot_text-guided_graphics_program_synthesis/](https://papernotes.org/ICCV2025/code_intelligence/tikzero_zero-shot_text-guided_graphics_program_synthesis/)  
 **会议**: ICCV 2025 (Highlight)  
 **arXiv**: [2503.11509](https://arxiv.org/abs/2503.11509)  
 **代码**: [potamides/DeTikZify](https://github.com/potamides/DeTikZify)  

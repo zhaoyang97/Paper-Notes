@@ -12,8 +12,12 @@ tags:
   - "低预算标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/diffusion-driven_two-stage_active_learning_for_low-budget_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Driven Two-Stage Active Learning for Low-Budget Semantic Segmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/diffusion-driven_two-stage_active_learning_for_low-budget_semantic_segmentation/](https://papernotes.org/NeurIPS2025/segmentation/diffusion-driven_two-stage_active_learning_for_low-budget_semantic_segmentation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22229](https://arxiv.org/abs/2510.22229)  
 **代码**: [有](https://github.com/jn-kim/two-stage-edald)  

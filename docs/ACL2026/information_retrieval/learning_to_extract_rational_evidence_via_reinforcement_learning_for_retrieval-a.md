@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/learning_to_extract_rational_evidence_via_reinforcement_learning_for_retrieval-a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Extract Rational Evidence via Reinforcement Learning for Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/learning_to_extract_rational_evidence_via_reinforcement_learning_for_retrieval-a/](https://papernotes.org/ACL2026/information_retrieval/learning_to_extract_rational_evidence_via_reinforcement_learning_for_retrieval-a/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2507.15586](https://arxiv.org/abs/2507.15586)  
 **代码**: [GitHub](https://github.com/HITsz-TMG/EviOmni)  

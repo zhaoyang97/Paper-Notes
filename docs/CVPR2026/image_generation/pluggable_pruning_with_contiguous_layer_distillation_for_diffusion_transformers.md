@@ -13,8 +13,12 @@ tags:
   - "结构化剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/pluggable_pruning_with_contiguous_layer_distillation_for_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pluggable Pruning with Contiguous Layer Distillation for Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/pluggable_pruning_with_contiguous_layer_distillation_for_diffusion_transformers/](https://papernotes.org/CVPR2026/image_generation/pluggable_pruning_with_contiguous_layer_distillation_for_diffusion_transformers/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.16156](https://arxiv.org/abs/2511.16156)  
 **代码**: [https://github.com/OPPO-Mente-Lab/Qwen-Image-Pruning](https://github.com/OPPO-Mente-Lab/Qwen-Image-Pruning)  

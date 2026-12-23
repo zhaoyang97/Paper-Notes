@@ -12,8 +12,12 @@ tags:
   - "冲突感知正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/evidential_deep_partial_label_learning_to_quantify_disambiguation_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evidential Deep Partial Label Learning to Quantify Disambiguation Uncertainty
 
+**网页版**: [https://papernotes.org/CVPR2026/others/evidential_deep_partial_label_learning_to_quantify_disambiguation_uncertainty/](https://papernotes.org/CVPR2026/others/evidential_deep_partial_label_learning_to_quantify_disambiguation_uncertainty/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Evidential_Deep_Partial_Label_Learning_to_Quantify_Disambiguation_Uncertainty_CVPR_2026_paper.html)  
 **代码**: 待确认  

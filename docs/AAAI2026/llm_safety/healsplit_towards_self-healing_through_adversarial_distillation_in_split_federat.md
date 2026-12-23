@@ -13,8 +13,12 @@ tags:
   - "自愈防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/healsplit_towards_self-healing_through_adversarial_distillation_in_split_federat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HealSplit: Towards Self-Healing through Adversarial Distillation in Split Federated Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/healsplit_towards_self-healing_through_adversarial_distillation_in_split_federat/](https://papernotes.org/AAAI2026/llm_safety/healsplit_towards_self-healing_through_adversarial_distillation_in_split_federat/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11240](https://arxiv.org/abs/2511.11240)  
 **代码**: 无  

@@ -16,8 +16,12 @@ tags:
   - "缩放规律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fantastic_pretraining_optimizers_and_where_to_find_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fantastic Pretraining Optimizers and Where to Find Them
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fantastic_pretraining_optimizers_and_where_to_find_them/](https://papernotes.org/ICLR2026/optimization/fantastic_pretraining_optimizers_and_where_to_find_them/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2J51qUZ0iG](https://openreview.net/forum?id=2J51qUZ0iG)  
 **代码**: 待确认  

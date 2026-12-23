@@ -12,8 +12,12 @@ tags:
   - "平衡鲁棒性指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/taet_two-stage_adversarial_equalization_training_on_long-tailed_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAET: Two-Stage Adversarial Equalization Training on Long-Tailed Distributions
 
+**网页版**: [https://papernotes.org/CVPR2025/others/taet_two-stage_adversarial_equalization_training_on_long-tailed_distributions/](https://papernotes.org/CVPR2025/others/taet_two-stage_adversarial_equalization_training_on_long-tailed_distributions/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01924](https://arxiv.org/abs/2503.01924)  
 **代码**: [GitHub](https://github.com/BuhuiOK/TAET-Two-Stage-Adversarial-Equalization-Training-on-Long-Tailed-Distributions)  

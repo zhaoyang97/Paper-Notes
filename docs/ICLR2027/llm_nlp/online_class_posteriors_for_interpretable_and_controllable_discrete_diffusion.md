@@ -13,8 +13,12 @@ tags:
   - "可解释生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Class Posteriors for Interpretable and Controllable Discrete Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion/](https://papernotes.org/ICLR2027/llm_nlp/online_class_posteriors_for_interpretable_and_controllable_discrete_diffusion/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.03454](https://arxiv.org/abs/2611.03454)  
 **OpenReview**: [https://openreview.net/forum?id=UKXQRoxbh5](https://openreview.net/forum?id=UKXQRoxbh5)  

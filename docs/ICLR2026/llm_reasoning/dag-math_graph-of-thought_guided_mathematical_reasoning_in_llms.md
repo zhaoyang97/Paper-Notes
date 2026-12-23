@@ -13,8 +13,12 @@ tags:
   - "evaluation metric"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/dag-math_graph-of-thought_guided_mathematical_reasoning_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAG-Math: Graph-of-Thought Guided Mathematical Reasoning in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/dag-math_graph-of-thought_guided_mathematical_reasoning_in_llms/](https://papernotes.org/ICLR2026/llm_reasoning/dag-math_graph-of-thought_guided_mathematical_reasoning_in_llms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.19842](https://arxiv.org/abs/2510.19842)  
 **代码**: [https://github.com/YuanheZ/DAG-MATH](https://github.com/YuanheZ/DAG-MATH)  

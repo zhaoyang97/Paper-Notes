@@ -13,8 +13,12 @@ tags:
   - "Sample Complexity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/distributionally_robust_online_markov_game_with_linear_function_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributionally Robust Online Markov Game with Linear Function Approximation
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/distributionally_robust_online_markov_game_with_linear_function_approximation/](https://papernotes.org/AAAI2026/robotics/distributionally_robust_online_markov_game_with_linear_function_approximation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07831](https://arxiv.org/abs/2511.07831)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "人际近距离交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mamma_markerless_accurate_multi-person_motion_acquisition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAMMA: Markerless Accurate Multi-person Motion Acquisition
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mamma_markerless_accurate_multi-person_motion_acquisition/](https://papernotes.org/CVPR2026/human_understanding/mamma_markerless_accurate_multi-person_motion_acquisition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Velasquez_MAMMA_Markerless_Accurate_Multi-person_Motion_Acquisition_CVPR_2026_paper.html)  
 **代码**: https://mamma.is.tue.mpg.de/ （项目主页）  

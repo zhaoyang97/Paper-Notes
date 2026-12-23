@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/defect_spectrum_a_granular_look_of_large-scale_defect_datasets_with_rich_semanti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Defect Spectrum: A Granular Look of Large-Scale Defect Datasets with Rich Semantics
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/defect_spectrum_a_granular_look_of_large-scale_defect_datasets_with_rich_semanti/](https://papernotes.org/ECCV2024/image_restoration/defect_spectrum_a_granular_look_of_large-scale_defect_datasets_with_rich_semanti/)  
 **会议**: ECCV 2024  
 **arXiv**: [2310.17316](https://arxiv.org/abs/2310.17316)  
 **代码**: [https://envision-research.github.io/Defect_Spectrum/](https://envision-research.github.io/Defect_Spectrum/)  

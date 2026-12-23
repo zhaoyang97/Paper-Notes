@@ -14,8 +14,12 @@ tags:
   - "监督微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_debiasing_and_detoxification_in_multilingual_llms_an_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Lingual Transfer of Debiasing and Detoxification in Multilingual LLMs: An Extensive Investigation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_debiasing_and_detoxification_in_multilingual_llms_an_e/](https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_debiasing_and_detoxification_in_multilingual_llms_an_e/)  
 **会议**: ACL2025  
 **arXiv**: [2412.14050](https://arxiv.org/abs/2412.14050)  
 **代码**: [GitHub](https://github.com/Veranep/crosslingualdetoxdebias)  

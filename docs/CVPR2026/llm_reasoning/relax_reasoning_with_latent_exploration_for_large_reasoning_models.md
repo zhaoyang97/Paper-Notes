@@ -13,8 +13,12 @@ tags:
   - "隐空间动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/relax_reasoning_with_latent_exploration_for_large_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReLaX: Reasoning with Latent Exploration for Large Reasoning Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/relax_reasoning_with_latent_exploration_for_large_reasoning_models/](https://papernotes.org/CVPR2026/llm_reasoning/relax_reasoning_with_latent_exploration_for_large_reasoning_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ReLaX_Reasoning_with_Latent_Exploration_for_Large_Reasoning_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZhangShimin1/ReLaX  

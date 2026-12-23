@@ -13,8 +13,12 @@ tags:
   - "RoBERTa classifier"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/empathy_applicability_modeling_for_general_health_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empathy Applicability Modeling for General Health Queries
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/empathy_applicability_modeling_for_general_health_queries/](https://papernotes.org/ACL2026/medical_nlp/empathy_applicability_modeling_for_general_health_queries/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2601.09696](https://arxiv.org/abs/2601.09696)  
 **代码**: https://github.com/shanmrandhawa/Empathy-Applicability-Framework  

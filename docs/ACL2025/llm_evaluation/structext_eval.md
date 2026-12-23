@@ -13,8 +13,12 @@ tags:
   - "LLM能力边界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/structext_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StrucText-Eval: Evaluating LLM's Reasoning on Structure-Rich Text
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/structext_eval/](https://papernotes.org/ACL2025/llm_evaluation/structext_eval/)  
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2406.10621](https://arxiv.org/abs/2406.10621)  
 **代码**: [MikeGu721/StrucText-Eval](https://github.com/MikeGu721/StrucText-Eval)  

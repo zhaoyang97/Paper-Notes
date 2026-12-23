@@ -12,8 +12,12 @@ tags:
   - "图像修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/beyond_uniformity_regularizing_implicit_neural_representations_through_a_lipschi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Uniformity: Regularizing Implicit Neural Representations through a Lipschitz Lens
 
+**网页版**: [https://papernotes.org/ICLR2026/others/beyond_uniformity_regularizing_implicit_neural_representations_through_a_lipschi/](https://papernotes.org/ICLR2026/others/beyond_uniformity_regularizing_implicit_neural_representations_through_a_lipschi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=REEdaR0zqj](https://openreview.net/forum?id=REEdaR0zqj)  
 **代码**: [https://lipschitz-inrs.github.io](https://lipschitz-inrs.github.io)  

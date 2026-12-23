@@ -13,8 +13,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/magicfuse_single_image_fusion_for_visual_and_semantic_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagicFuse: Single Image Fusion for Visual and Semantic Reinforcement
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/magicfuse_single_image_fusion_for_visual_and_semantic_reinforcement/](https://papernotes.org/CVPR2026/image_generation/magicfuse_single_image_fusion_for_visual_and_semantic_reinforcement/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.01760](https://arxiv.org/abs/2602.01760)  
 **代码**: https://github.com/zhayanping/MagicFuse (有)  

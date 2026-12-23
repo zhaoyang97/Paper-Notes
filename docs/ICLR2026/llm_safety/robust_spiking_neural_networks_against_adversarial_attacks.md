@@ -13,8 +13,12 @@ tags:
   - "噪声LIF模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robust_spiking_neural_networks_against_adversarial_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Spiking Neural Networks Against Adversarial Attacks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robust_spiking_neural_networks_against_adversarial_attacks/](https://papernotes.org/ICLR2026/llm_safety/robust_spiking_neural_networks_against_adversarial_attacks/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.20548](https://arxiv.org/abs/2602.20548)  
 **代码**: 待确认  

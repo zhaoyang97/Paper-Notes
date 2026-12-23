@@ -13,8 +13,12 @@ tags:
   - "人类对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/finevau_a_novel_human-aligned_benchmark_for_fine-grained_video_anomaly_understan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineVAU: A Novel Human-Aligned Benchmark for Fine-Grained Video Anomaly Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/finevau_a_novel_human-aligned_benchmark_for_fine-grained_video_anomaly_understan/](https://papernotes.org/AAAI2026/video_understanding/finevau_a_novel_human-aligned_benchmark_for_fine-grained_video_anomaly_understan/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.17258](https://arxiv.org/abs/2601.17258)  
 **代码**: [https://finevau.github.io](https://finevau.github.io)  

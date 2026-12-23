@@ -13,8 +13,12 @@ tags:
   - "非IID数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/a_simple_data_augmentation_for_feature_distribution_skewed_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Simple Data Augmentation for Feature Distribution Skewed Federated Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/a_simple_data_augmentation_for_feature_distribution_skewed_federated_learning/](https://papernotes.org/CVPR2025/llm_safety/a_simple_data_augmentation_for_feature_distribution_skewed_federated_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2306.09363](https://arxiv.org/abs/2306.09363)  
 **代码**: 即将发布  

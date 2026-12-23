@@ -13,8 +13,12 @@ tags:
   - "潜在结果"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/gst-unet_a_neural_framework_for_spatiotemporal_causal_inference_with_time-varyin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GST-UNet: A Neural Framework for Spatiotemporal Causal Inference with Time-Varying Confounding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/gst-unet_a_neural_framework_for_spatiotemporal_causal_inference_with_time-varyin/](https://papernotes.org/NeurIPS2025/causal_inference/gst-unet_a_neural_framework_for_spatiotemporal_causal_inference_with_time-varyin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.05295](https://arxiv.org/abs/2502.05295)  
 **代码**: [moprescu/GSTUNet](https://github.com/moprescu/GSTUNet)  

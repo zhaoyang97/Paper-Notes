@@ -13,8 +13,12 @@ tags:
   - "统一token空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/aligning_text_images_and_3d_structure_token-by-token/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Text, Images and 3D Structure Token-by-Token
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/aligning_text_images_and_3d_structure_token-by-token/](https://papernotes.org/CVPR2026/multimodal_vlm/aligning_text_images_and_3d_structure_token-by-token/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sahoo_Aligning_Text_Images_and_3D_Structure_Token-by-Token_CVPR_2026_paper.html)  
 **代码**: https://glab-caltech.github.io/kyvo （项目页，承诺开源代码与数据）  

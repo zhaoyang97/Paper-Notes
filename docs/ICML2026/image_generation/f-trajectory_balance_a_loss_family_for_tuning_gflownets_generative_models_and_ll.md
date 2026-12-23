@@ -13,8 +13,12 @@ tags:
   - "LLM RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/f-trajectory_balance_a_loss_family_for_tuning_gflownets_generative_models_and_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $f$-Trajectory Balance: A Loss Family for Tuning GFlowNets, Generative Models, and LLMs with Off- and On-Policy Data
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/f-trajectory_balance_a_loss_family_for_tuning_gflownets_generative_models_and_ll/](https://papernotes.org/ICML2026/image_generation/f-trajectory_balance_a_loss_family_for_tuning_gflownets_generative_models_and_ll/)  
 **会议**: ICML2026  
 **arXiv**: [2605.15417](https://arxiv.org/abs/2605.15417)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/multi-view_hierarchical_alignment_learning_for_spatial_transcriptomics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-View Hierarchical Alignment Learning for Spatial Transcriptomics
 
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/multi-view_hierarchical_alignment_learning_for_spatial_transcriptomics/](https://papernotes.org/CVPR2026/computational_biology/multi-view_hierarchical_alignment_learning_for_spatial_transcriptomics/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Multi-View_Hierarchical_Alignment_Learning_for_Spatial_Transcriptomics_CVPR_2026_paper.html)  
 **代码**: 无  

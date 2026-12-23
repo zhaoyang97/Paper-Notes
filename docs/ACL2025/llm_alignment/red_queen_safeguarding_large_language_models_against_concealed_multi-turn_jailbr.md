@@ -13,8 +13,12 @@ tags:
   - "DPO防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/red_queen_safeguarding_large_language_models_against_concealed_multi-turn_jailbr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Red Queen: Safeguarding Large Language Models against Concealed Multi-Turn Jailbreaking
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/red_queen_safeguarding_large_language_models_against_concealed_multi-turn_jailbr/](https://papernotes.org/ACL2025/llm_alignment/red_queen_safeguarding_large_language_models_against_concealed_multi-turn_jailbr/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.17458](https://arxiv.org/abs/2409.17458)  
 **代码**: [https://github.com/kriti-hippo/red_queen](https://github.com/kriti-hippo/red_queen)  

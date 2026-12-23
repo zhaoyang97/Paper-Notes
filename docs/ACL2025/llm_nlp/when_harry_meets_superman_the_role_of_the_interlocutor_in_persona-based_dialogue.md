@@ -13,8 +13,12 @@ tags:
   - "对话评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/when_harry_meets_superman_the_role_of_the_interlocutor_in_persona-based_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Harry Meets Superman: The Role of The Interlocutor in Persona-Based Dialogue Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/when_harry_meets_superman_the_role_of_the_interlocutor_in_persona-based_dialogue/](https://papernotes.org/ACL2025/llm_nlp/when_harry_meets_superman_the_role_of_the_interlocutor_in_persona-based_dialogue/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24613](https://arxiv.org/abs/2505.24613)  
 **代码**: 无  

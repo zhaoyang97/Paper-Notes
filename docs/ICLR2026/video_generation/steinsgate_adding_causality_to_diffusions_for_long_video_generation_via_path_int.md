@@ -13,8 +13,12 @@ tags:
   - "推理时引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/steinsgate_adding_causality_to_diffusions_for_long_video_generation_via_path_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SteinsGate: 用路径积分为扩散模型注入因果性以生成长视频
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/steinsgate_adding_causality_to_diffusions_for_long_video_generation_via_path_int/](https://papernotes.org/ICLR2026/video_generation/steinsgate_adding_causality_to_diffusions_for_long_video_generation_via_path_int/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8WS5nDWIWE](https://openreview.net/forum?id=8WS5nDWIWE)  
 **代码**: 无  

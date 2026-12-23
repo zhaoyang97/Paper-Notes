@@ -13,8 +13,12 @@ tags:
   - "概率流守恒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/energy_waveify_and_redistribution_for_test-time_adaptation_a_control_system_pers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy Waveify and Redistribution for Test-Time Adaptation: A Control System Perspective
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/energy_waveify_and_redistribution_for_test-time_adaptation_a_control_system_pers/](https://papernotes.org/CVPR2026/self_supervised/energy_waveify_and_redistribution_for_test-time_adaptation_a_control_system_pers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Energy_Waveify_and_Redistribution_for_Test-Time_Adaptation_A_Control_System_CVPR_2026_paper.html)  
 **代码**: https://github.com/wongzbb/APT  

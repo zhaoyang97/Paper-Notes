@@ -13,8 +13,12 @@ tags:
   - "多层级建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/quantifying_the_salience_of_geo-cultural_values_for_pluralistic_safety_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying the Salience of Geo-Cultural Values for Pluralistic Safety Alignment
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/quantifying_the_salience_of_geo-cultural_values_for_pluralistic_safety_alignment/](https://papernotes.org/ICML2026/llm_alignment/quantifying_the_salience_of_geo-cultural_values_for_pluralistic_safety_alignment/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00369](https://arxiv.org/abs/2606.00369)  
 **代码**: https://github.com/asaakyan/culture-safety  

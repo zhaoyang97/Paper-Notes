@@ -13,8 +13,12 @@ tags:
   - "神经渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/monte_carlo_energy_aggregation_for_mobile_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monte Carlo Energy Aggregation for Mobile 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/monte_carlo_energy_aggregation_for_mobile_3d_gaussian_splatting/](https://papernotes.org/ECCV2026/3d_reconstruction/monte_carlo_energy_aggregation_for_mobile_3d_gaussian_splatting/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30017](https://arxiv.org/abs/2606.30017)  
 **代码**: [https://xiaobiaodu.github.io/flux-gs-project/](https://xiaobiaodu.github.io/flux-gs-project/)  

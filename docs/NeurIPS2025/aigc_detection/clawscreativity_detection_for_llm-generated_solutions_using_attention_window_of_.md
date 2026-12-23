@@ -13,8 +13,12 @@ tags:
   - "白盒方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/clawscreativity_detection_for_llm-generated_solutions_using_attention_window_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLAWS: Creativity Detection for LLM-Generated Solutions Using Attention Window of Sections
 
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/clawscreativity_detection_for_llm-generated_solutions_using_attention_window_of_/](https://papernotes.org/NeurIPS2025/aigc_detection/clawscreativity_detection_for_llm-generated_solutions_using_attention_window_of_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17921](https://arxiv.org/abs/2510.17921)  
 **代码**: [GitHub](https://github.com/kkt94/CLAWS)  

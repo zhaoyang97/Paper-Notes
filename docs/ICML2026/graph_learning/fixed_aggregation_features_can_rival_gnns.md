@@ -13,8 +13,12 @@ tags:
   - "节点分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/fixed_aggregation_features_can_rival_gnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fixed Aggregation Features Can Rival GNNs
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/fixed_aggregation_features_can_rival_gnns/](https://papernotes.org/ICML2026/graph_learning/fixed_aggregation_features_can_rival_gnns/)  
 **会议**: ICML2026  
 **arXiv**: [2601.19449](https://arxiv.org/abs/2601.19449)  
 **代码**: 未公开  

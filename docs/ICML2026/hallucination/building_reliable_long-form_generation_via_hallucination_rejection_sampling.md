@@ -13,8 +13,12 @@ tags:
   - "长文本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/building_reliable_long-form_generation_via_hallucination_rejection_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building Reliable Long-Form Generation via Hallucination Rejection Sampling
 
+**网页版**: [https://papernotes.org/ICML2026/hallucination/building_reliable_long-form_generation_via_hallucination_rejection_sampling/](https://papernotes.org/ICML2026/hallucination/building_reliable_long-form_generation_via_hallucination_rejection_sampling/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.03628](https://arxiv.org/abs/2606.03628)  
 **代码**: https://github.com/TreeLLi/hallucination-rejection-sampling  

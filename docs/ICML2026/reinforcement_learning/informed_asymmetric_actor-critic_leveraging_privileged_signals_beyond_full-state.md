@@ -13,8 +13,12 @@ tags:
   - "信息量准则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/informed_asymmetric_actor-critic_leveraging_privileged_signals_beyond_full-state/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Informed Asymmetric Actor-Critic: Leveraging Privileged Signals Beyond Full-State Access
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/informed_asymmetric_actor-critic_leveraging_privileged_signals_beyond_full-state/](https://papernotes.org/ICML2026/reinforcement_learning/informed_asymmetric_actor-critic_leveraging_privileged_signals_beyond_full-state/)  
 **会议**: ICML2026  
 **arXiv**: [2509.26000](https://arxiv.org/abs/2509.26000)  
 **代码**: https://github.com/EbiDa/informed-asymmetric-a2c  

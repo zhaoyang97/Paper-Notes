@@ -13,8 +13,12 @@ tags:
   - "层丢弃"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/rep_resource-efficient_prompting_for_rehearsal-free_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REP: Resource-Efficient Prompting for Rehearsal-Free Continual Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/rep_resource-efficient_prompting_for_rehearsal-free_continual_learning/](https://papernotes.org/NeurIPS2025/model_compression/rep_resource-efficient_prompting_for_rehearsal-free_continual_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2406.04772](https://arxiv.org/abs/2406.04772)  
 **代码**: 无  

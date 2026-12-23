@@ -13,8 +13,12 @@ tags:
   - "controllable speech synthesis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/spark-tts_an_efficient_llm-based_text-to-speech_model_with_single-stream_decoupl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spark-TTS: An Efficient LLM-Based Text-to-Speech Model with Single-Stream Decoupled Speech Tokens
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/spark-tts_an_efficient_llm-based_text-to-speech_model_with_single-stream_decoupl/](https://papernotes.org/ACL2025/audio_speech/spark-tts_an_efficient_llm-based_text-to-speech_model_with_single-stream_decoupl/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.01710](https://arxiv.org/abs/2503.01710)  
 **代码**: [GitHub](https://github.com/SparkAudio/Spark-TTS)  

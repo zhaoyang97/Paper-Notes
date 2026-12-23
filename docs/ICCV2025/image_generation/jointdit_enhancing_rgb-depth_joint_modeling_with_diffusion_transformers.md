@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JointDiT: Enhancing RGB-Depth Joint Modeling with Diffusion Transformers
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/](https://papernotes.org/ICCV2025/image_generation/jointdit_enhancing_rgb-depth_joint_modeling_with_diffusion_transformers/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

@@ -13,8 +13,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCoGaussian: Leveraging Circle of Confusion for Gaussian Splatting from Defocused Images
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/](https://papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.16028](https://arxiv.org/abs/2412.16028)  
 **代码**: [https://Jho-Yonsei.github.io/CoCoGaussian](https://Jho-Yonsei.github.io/CoCoGaussian)  

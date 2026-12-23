@@ -12,8 +12,12 @@ tags:
   - "LoRA域适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/depth_stereo/aerialmetric_benchmarking_and_adapting_uav_monocular_metric_depth_estimation_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AerialMetric: Benchmarking and Adapting UAV Monocular Metric Depth Estimation in the Real World
 
+**网页版**: [https://papernotes.org/ECCV2026/depth_stereo/aerialmetric_benchmarking_and_adapting_uav_monocular_metric_depth_estimation_in_/](https://papernotes.org/ECCV2026/depth_stereo/aerialmetric_benchmarking_and_adapting_uav_monocular_metric_depth_estimation_in_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29716](https://arxiv.org/abs/2606.29716)  
 **代码**: [https://kuieless.github.io/AerialMetric-ECCV2026-page/](https://kuieless.github.io/AerialMetric-ECCV2026-page/) (有)  

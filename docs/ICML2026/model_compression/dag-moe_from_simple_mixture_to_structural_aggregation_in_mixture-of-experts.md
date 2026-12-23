@@ -13,8 +13,12 @@ tags:
   - "稀疏路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/dag-moe_from_simple_mixture_to_structural_aggregation_in_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAG-MoE: From Simple Mixture to Structural Aggregation in Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/dag-moe_from_simple_mixture_to_structural_aggregation_in_mixture-of-experts/](https://papernotes.org/ICML2026/model_compression/dag-moe_from_simple_mixture_to_structural_aggregation_in_mixture-of-experts/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01062](https://arxiv.org/abs/2606.01062)  
 **代码**: https://github.com/JiaruiFeng/DAG-MoE  

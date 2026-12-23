@@ -12,8 +12,12 @@ tags:
   - "教育技术"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/others/qayyem_a_real-time_platform_for_scoring_proficiency_of_arabic_essays/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Qayyem: A Real-time Platform for Scoring Proficiency of Arabic Essays
 
+**网页版**: [https://papernotes.org/ACL2026/others/qayyem_a_real-time_platform_for_scoring_proficiency_of_arabic_essays/](https://papernotes.org/ACL2026/others/qayyem_a_real-time_platform_for_scoring_proficiency_of_arabic_essays/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.01009](https://arxiv.org/abs/2603.01009)  
 **代码**: [https://qayyem.qu.edu.qa/](https://qayyem.qu.edu.qa/)  

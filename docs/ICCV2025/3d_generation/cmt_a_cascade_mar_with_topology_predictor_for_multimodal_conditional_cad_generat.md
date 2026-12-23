@@ -13,8 +13,12 @@ tags:
   - "多模态条件生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMT: A Cascade MAR with Topology Predictor for Multimodal Conditional CAD Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/](https://papernotes.org/ICCV2025/3d_generation/cmt_a_cascade_mar_with_topology_predictor_for_multimodal_conditional_cad_generat/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.20830](https://arxiv.org/abs/2504.20830)  
 **代码**: 无（数据集 mmABC 开放）  

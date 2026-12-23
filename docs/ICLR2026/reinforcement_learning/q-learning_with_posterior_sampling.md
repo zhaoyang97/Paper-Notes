@@ -13,8 +13,12 @@ tags:
   - "表格型 MDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_posterior_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-learning with Posterior Sampling
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_posterior_sampling/](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_posterior_sampling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a4z7OlgSxC](https://openreview.net/forum?id=a4z7OlgSxC)  
 **代码**: 待确认  

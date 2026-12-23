@@ -14,8 +14,12 @@ tags:
   - "生成模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/towards_trustworthy_multi-turn_llm_agents_via_behavioral_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Trustworthy Multi-Turn LLM Agents via Behavioral Guidance
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/towards_trustworthy_multi-turn_llm_agents_via_behavioral_guidance/](https://papernotes.org/AAAI2026/llm_agent/towards_trustworthy_multi-turn_llm_agents_via_behavioral_guidance/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.11421](https://arxiv.org/abs/2512.11421)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "双向交叉注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/savax_egotoexo_imitation_error_detection_via_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAVA-X: Ego-to-Exo Imitation Error Detection via Scene-Adaptive View Alignment and Bidirectional Cross View Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/savax_egotoexo_imitation_error_detection_via_scene/](https://papernotes.org/CVPR2026/video_understanding/savax_egotoexo_imitation_error_detection_via_scene/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12764](https://arxiv.org/abs/2603.12764)  
 **代码**: [GitHub](https://github.com/jack1ee/SAVAX)  

@@ -13,8 +13,12 @@ tags:
   - "离散化联合似然"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Loss to Rule Them All: Marked Time-to-Event for Structured EHR Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/](https://papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00541](https://arxiv.org/abs/2602.00541)  
 **OpenReview**: [https://openreview.net/forum?id=lNy0GEHZYE](https://openreview.net/forum?id=lNy0GEHZYE)  

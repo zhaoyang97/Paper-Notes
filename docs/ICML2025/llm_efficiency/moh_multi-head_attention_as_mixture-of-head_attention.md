@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/moh_multi-head_attention_as_mixture-of-head_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoH: Multi-Head Attention as Mixture-of-Head Attention
 
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/moh_multi-head_attention_as_mixture-of-head_attention/](https://papernotes.org/ICML2025/llm_efficiency/moh_multi-head_attention_as_mixture-of-head_attention/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.11842](https://arxiv.org/abs/2410.11842)  
 **代码**: [https://github.com/SkyworkAI/MoH](https://github.com/SkyworkAI/MoH)  

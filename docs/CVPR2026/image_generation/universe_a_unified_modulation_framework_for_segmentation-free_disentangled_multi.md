@@ -13,8 +13,12 @@ tags:
   - "免分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/universe_a_unified_modulation_framework_for_segmentation-free_disentangled_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniVerse: A Unified Modulation Framework for Segmentation-Free, Disentangled Multi-Concept Personalization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/universe_a_unified_modulation_framework_for_segmentation-free_disentangled_multi/](https://papernotes.org/CVPR2026/image_generation/universe_a_unified_modulation_framework_for_segmentation-free_disentangled_multi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Phung_UniVerse_A_Unified_Modulation_Framework_for_Segmentation-Free_Disentangled_Multi-Concept_Personalization_CVPR_2026_paper.html)  
 **代码**: 待确认（作者承诺开源代码与预训练模型）  

@@ -12,8 +12,12 @@ tags:
   - "worst-group accuracy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/neurontune_towards_self-guided_spurious_bias_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuronTune: Towards Self-Guided Spurious Bias Mitigation
 
+**网页版**: [https://papernotes.org/ICML2025/others/neurontune_towards_self-guided_spurious_bias_mitigation/](https://papernotes.org/ICML2025/others/neurontune_towards_self-guided_spurious_bias_mitigation/)  
 **会议**: ICML2025  
 **arXiv**: [2505.24048](https://arxiv.org/abs/2505.24048)  
 **代码**: [GitHub](https://github.com/gtzheng/NeuronTune)  

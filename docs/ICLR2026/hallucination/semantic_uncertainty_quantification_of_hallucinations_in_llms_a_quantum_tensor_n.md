@@ -12,8 +12,12 @@ tags:
   - "熵最大化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/semantic_uncertainty_quantification_of_hallucinations_in_llms_a_quantum_tensor_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Uncertainty Quantification of Hallucinations in LLMs: A Quantum Tensor Network Based Method
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/semantic_uncertainty_quantification_of_hallucinations_in_llms_a_quantum_tensor_n/](https://papernotes.org/ICLR2026/hallucination/semantic_uncertainty_quantification_of_hallucinations_in_llms_a_quantum_tensor_n/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=11kPIEkj75](https://openreview.net/forum?id=11kPIEkj75)  
 **代码**: https://github.com/pragasv/semantic-entropy-UQ-  

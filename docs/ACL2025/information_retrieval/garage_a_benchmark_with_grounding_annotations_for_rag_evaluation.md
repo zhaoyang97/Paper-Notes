@@ -13,8 +13,12 @@ tags:
   - "attribution"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/garage_a_benchmark_with_grounding_annotations_for_rag_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaRAGe: A Benchmark with Grounding Annotations for RAG Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/garage_a_benchmark_with_grounding_annotations_for_rag_evaluation/](https://papernotes.org/ACL2025/information_retrieval/garage_a_benchmark_with_grounding_annotations_for_rag_evaluation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.07671](https://arxiv.org/abs/2506.07671)  
 **代码**: [有](https://github.com/amazon-science/GaRAGe)  

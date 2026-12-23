@@ -13,8 +13,12 @@ tags:
   - "Pass@k"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/internalizing_agency_from_reflective_experience/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Internalizing Agency from Reflective Experience
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/internalizing_agency_from_reflective_experience/](https://papernotes.org/ICML2026/llm_agent/internalizing_agency_from_reflective_experience/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.16843](https://arxiv.org/abs/2603.16843)  
 **代码**: 未公开  

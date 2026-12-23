@@ -12,8 +12,12 @@ tags:
   - "卷积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/vit3_unlocking_test_time_training_in_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViT3: Unlocking Test-Time Training in Vision
 
+**网页版**: [https://papernotes.org/CVPR2026/others/vit3_unlocking_test_time_training_in_vision/](https://papernotes.org/CVPR2026/others/vit3_unlocking_test_time_training_in_vision/)  
 **会议**: CVPR 2026 Oral  
 **arXiv**: [2512.01643](https://arxiv.org/abs/2512.01643)  
 **代码**: [GitHub](https://github.com/LeapLabTHU/ViTTT)  

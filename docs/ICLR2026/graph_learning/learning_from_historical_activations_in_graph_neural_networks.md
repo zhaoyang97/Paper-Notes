@@ -14,8 +14,12 @@ tags:
   - "自反思"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/learning_from_historical_activations_in_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Historical Activations in Graph Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/learning_from_historical_activations_in_graph_neural_networks/](https://papernotes.org/ICLR2026/graph_learning/learning_from_historical_activations_in_graph_neural_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8SnAGYf2wM](https://openreview.net/forum?id=8SnAGYf2wM)  
 **代码**: [https://github.com/YanivDorGalron/HISTOGRAPH](https://github.com/YanivDorGalron/HISTOGRAPH)  

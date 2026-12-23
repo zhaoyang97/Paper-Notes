@@ -13,8 +13,12 @@ tags:
   - "优化误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Gradient Descent with Stochastic Rounding on Fixed-Point Grids for Quadratic Objectives
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/](https://papernotes.org/ICLR2027/optimization/on_gradient_descent_with_stochastic_rounding_on_fixed-point_grids_for_quadratic_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2612.06845](https://arxiv.org/abs/2612.06845)  
 **OpenReview**: [https://openreview.net/forum?id=G7oo8Xl4y4](https://openreview.net/forum?id=G7oo8Xl4y4)  

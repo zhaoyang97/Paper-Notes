@@ -13,8 +13,12 @@ tags:
   - "自回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/non-markovian_discrete_diffusion_with_causal_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Markovian Discrete Diffusion with Causal Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/non-markovian_discrete_diffusion_with_causal_language_models/](https://papernotes.org/NeurIPS2025/image_generation/non-markovian_discrete_diffusion_with_causal_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.09767](https://arxiv.org/abs/2502.09767)  
 **代码**: [https://github.com/](https://github.com/) (未提供)  

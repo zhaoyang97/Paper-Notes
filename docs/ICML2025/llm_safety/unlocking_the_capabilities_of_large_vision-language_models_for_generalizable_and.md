@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/unlocking_the_capabilities_of_large_vision-language_models_for_generalizable_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking the Capabilities of Large Vision-Language Models for Generalizable and Explainable Deepfake Detection
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/unlocking_the_capabilities_of_large_vision-language_models_for_generalizable_and/](https://papernotes.org/ICML2025/llm_safety/unlocking_the_capabilities_of_large_vision-language_models_for_generalizable_and/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.14853](https://arxiv.org/abs/2503.14853)  
 **代码**: 待确认  

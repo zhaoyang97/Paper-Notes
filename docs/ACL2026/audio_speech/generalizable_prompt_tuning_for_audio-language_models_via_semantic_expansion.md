@@ -13,8 +13,12 @@ tags:
   - "泛化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/generalizable_prompt_tuning_for_audio-language_models_via_semantic_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEPT: Semantically Expanded Prompt Tuning for Audio-Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/generalizable_prompt_tuning_for_audio-language_models_via_semantic_expansion/](https://papernotes.org/ACL2026/audio_speech/generalizable_prompt_tuning_for_audio-language_models_via_semantic_expansion/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.20867](https://arxiv.org/abs/2601.20867)  
 **代码**: 无  

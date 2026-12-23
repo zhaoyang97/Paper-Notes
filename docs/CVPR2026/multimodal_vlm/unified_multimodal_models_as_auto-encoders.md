@@ -13,8 +13,12 @@ tags:
   - "理解-生成协同"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/unified_multimodal_models_as_auto-encoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Multimodal Models as Auto-Encoders
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/unified_multimodal_models_as_auto-encoders/](https://papernotes.org/CVPR2026/multimodal_vlm/unified_multimodal_models_as_auto-encoders/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Unified_Multimodal_Models_as_Auto-Encoders_CVPR_2026_paper.html)  
 **代码**: 待确认  

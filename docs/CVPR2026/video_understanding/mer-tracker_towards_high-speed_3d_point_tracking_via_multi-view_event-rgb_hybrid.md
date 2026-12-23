@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/mer-tracker_towards_high-speed_3d_point_tracking_via_multi-view_event-rgb_hybrid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MER-Tracker: Towards High-Speed 3D Point Tracking via Multi-View Event-RGB Hybrid Cameras
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/mer-tracker_towards_high-speed_3d_point_tracking_via_multi-view_event-rgb_hybrid/](https://papernotes.org/CVPR2026/video_understanding/mer-tracker_towards_high-speed_3d_point_tracking_via_multi-view_event-rgb_hybrid/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_MER-Tracker_Towards_High-Speed_3D_Point_Tracking_via_Multi-View_Event-RGB_Hybrid_CVPR_2026_paper.html)  
 **领域**: 视频理解 / 3D视觉  

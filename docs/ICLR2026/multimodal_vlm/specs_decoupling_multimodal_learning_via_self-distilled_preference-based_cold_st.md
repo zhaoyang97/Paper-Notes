@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/specs_decoupling_multimodal_learning_via_self-distilled_preference-based_cold_st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPECS: Decoupling Multimodal Learning via Self-distilled Preference-based Cold Start
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/specs_decoupling_multimodal_learning_via_self-distilled_preference-based_cold_st/](https://papernotes.org/ICLR2026/multimodal_vlm/specs_decoupling_multimodal_learning_via_self-distilled_preference-based_cold_st/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oNmMv7Lcj5](https://openreview.net/forum?id=oNmMv7Lcj5)  
 **代码**: 待确认  

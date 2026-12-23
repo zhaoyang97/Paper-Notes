@@ -13,8 +13,12 @@ tags:
   - "实体-关系建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/a_mutual_information_perspective_on_knowledge_graph_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Mutual Information Perspective on Knowledge Graph Embedding
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/a_mutual_information_perspective_on_knowledge_graph_embedding/](https://papernotes.org/ACL2025/graph_learning/a_mutual_information_perspective_on_knowledge_graph_embedding/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 图学习 / 知识图谱  

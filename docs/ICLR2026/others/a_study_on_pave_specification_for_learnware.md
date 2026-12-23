@@ -12,8 +12,12 @@ tags:
   - "低秩近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/a_study_on_pave_specification_for_learnware/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Study on PAVE Specification for Learnware
 
+**网页版**: [https://papernotes.org/ICLR2026/others/a_study_on_pave_specification_for_learnware/](https://papernotes.org/ICLR2026/others/a_study_on_pave_specification_for_learnware/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JkKkquv5lw](https://openreview.net/forum?id=JkKkquv5lw)  
 **代码**: 待确认  

@@ -12,8 +12,12 @@ tags:
   - "发展轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/how_do_transformers_learn_variable_binding_in_symbolic_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Do Transformers Learn Variable Binding in Symbolic Programs?
 
+**网页版**: [https://papernotes.org/ICML2025/others/how_do_transformers_learn_variable_binding_in_symbolic_programs/](https://papernotes.org/ICML2025/others/how_do_transformers_learn_variable_binding_in_symbolic_programs/)  
 **会议**: ICML2025  
 **arXiv**: [2505.20896](https://arxiv.org/abs/2505.20896)  
 **代码**: [variablescope.org](https://variablescope.org)  

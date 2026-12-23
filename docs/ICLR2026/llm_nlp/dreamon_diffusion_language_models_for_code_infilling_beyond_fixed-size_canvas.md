@@ -12,8 +12,12 @@ tags:
   - "DLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/dreamon_diffusion_language_models_for_code_infilling_beyond_fixed-size_canvas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamOn: Diffusion Language Models For Code Infilling Beyond Fixed-size Canvas
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/dreamon_diffusion_language_models_for_code_infilling_beyond_fixed-size_canvas/](https://papernotes.org/ICLR2026/llm_nlp/dreamon_diffusion_language_models_for_code_infilling_beyond_fixed-size_canvas/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01326](https://arxiv.org/abs/2602.01326)  
 **代码**: [https://github.com/DreamLM/DreamOn](https://github.com/DreamLM/DreamOn)  

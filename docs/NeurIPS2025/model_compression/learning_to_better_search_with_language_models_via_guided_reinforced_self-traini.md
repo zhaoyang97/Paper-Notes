@@ -13,8 +13,12 @@ tags:
   - "语言模型推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/learning_to_better_search_with_language_models_via_guided_reinforced_self-traini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Better Search with Language Models via Guided Reinforced Self-Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/learning_to_better_search_with_language_models_via_guided_reinforced_self-traini/](https://papernotes.org/NeurIPS2025/model_compression/learning_to_better_search_with_language_models_via_guided_reinforced_self-traini/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.02992](https://arxiv.org/abs/2410.02992)  
 **代码**: [GitHub](https://github.com/snu-mllab/guided-rest)  

@@ -13,8 +13,12 @@ tags:
   - "向量量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/universal_actions_for_enhanced_embodied_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniAct: Universal Actions for Enhanced Embodied Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/universal_actions_for_enhanced_embodied_foundation_models/](https://papernotes.org/CVPR2025/robotics/universal_actions_for_enhanced_embodied_foundation_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.10105](https://arxiv.org/abs/2501.10105)  
 **代码**: [项目页面](https://2toinf.github.io/UniAct/)  

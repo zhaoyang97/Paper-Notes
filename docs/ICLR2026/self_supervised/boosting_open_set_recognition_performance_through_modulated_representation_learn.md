@@ -13,8 +13,12 @@ tags:
   - "负余弦调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/boosting_open_set_recognition_performance_through_modulated_representation_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Open Set Recognition Performance through Modulated Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/boosting_open_set_recognition_performance_through_modulated_representation_learn/](https://papernotes.org/ICLR2026/self_supervised/boosting_open_set_recognition_performance_through_modulated_representation_learn/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vpBKry7kL5](https://openreview.net/forum?id=vpBKry7kL5)  
 **代码**: https://github.com/amit31416/NegCosSch/  

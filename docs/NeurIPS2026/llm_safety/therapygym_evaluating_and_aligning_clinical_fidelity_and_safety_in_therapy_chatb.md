@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TherapyGym: Evaluating and Aligning Clinical Fidelity and Safety in Therapy Chatbots
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/](https://papernotes.org/NeurIPS2026/llm_safety/therapygym_evaluating_and_aligning_clinical_fidelity_and_safety_in_therapy_chatb/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.18008](https://arxiv.org/abs/2603.18008)  
 **代码**: [https://therapygym.stanford.edu/](https://therapygym.stanford.edu/)  

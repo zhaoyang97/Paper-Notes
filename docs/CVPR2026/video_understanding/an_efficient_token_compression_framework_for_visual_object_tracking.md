@@ -13,8 +13,12 @@ tags:
   - "注意力交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/an_efficient_token_compression_framework_for_visual_object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Efficient Token Compression Framework for Visual Object Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/an_efficient_token_compression_framework_for_visual_object_tracking/](https://papernotes.org/CVPR2026/video_understanding/an_efficient_token_compression_framework_for_visual_object_tracking/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_An_Efficient_Token_Compression_Framework_for_Visual_Object_Tracking_CVPR_2026_paper.html)  
 **代码**: https://github.com/PJD-WJ/ETCTrack  

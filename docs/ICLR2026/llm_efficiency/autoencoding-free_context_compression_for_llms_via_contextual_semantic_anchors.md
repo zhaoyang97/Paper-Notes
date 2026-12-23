@@ -13,8 +13,12 @@ tags:
   - "自编码-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/autoencoding-free_context_compression_for_llms_via_contextual_semantic_anchors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoencoding-Free Context Compression for LLMs via Contextual Semantic Anchors
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/autoencoding-free_context_compression_for_llms_via_contextual_semantic_anchors/](https://papernotes.org/ICLR2026/llm_efficiency/autoencoding-free_context_compression_for_llms_via_contextual_semantic_anchors/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8Pi6Du0n7F](https://openreview.net/forum?id=8Pi6Du0n7F)  
 **代码**: https://github.com/lx-Meteors/SAC  

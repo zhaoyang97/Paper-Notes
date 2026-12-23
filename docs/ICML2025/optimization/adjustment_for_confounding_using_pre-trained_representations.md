@@ -13,8 +13,12 @@ tags:
   - "内在维度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/adjustment_for_confounding_using_pre-trained_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adjustment for Confounding using Pre-Trained Representations
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/adjustment_for_confounding_using_pre-trained_representations/](https://papernotes.org/ICML2025/optimization/adjustment_for_confounding_using_pre-trained_representations/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.14329](https://arxiv.org/abs/2506.14329)  
 **代码**: 无  

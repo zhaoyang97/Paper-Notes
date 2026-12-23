@@ -13,8 +13,12 @@ tags:
   - "多尺度建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/generalized_spherical_neural_operators_greens_function_formulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Spherical Neural Operators: Green's Function Formulation
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/generalized_spherical_neural_operators_greens_function_formulation/](https://papernotes.org/ICLR2026/physics/generalized_spherical_neural_operators_greens_function_formulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XkGjzSDTnm](https://openreview.net/forum?id=XkGjzSDTnm)  
 **代码**: [https://github.com/haot2025/GSNO](https://github.com/haot2025/GSNO)  

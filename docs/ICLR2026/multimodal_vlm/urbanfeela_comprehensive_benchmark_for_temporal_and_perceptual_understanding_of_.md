@@ -13,8 +13,12 @@ tags:
   - "主观环境评价"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/urbanfeela_comprehensive_benchmark_for_temporal_and_perceptual_understanding_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UrbanFeel：A Comprehensive Benchmark for Temporal and Perceptual Understanding of City Scenes through Human Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/urbanfeela_comprehensive_benchmark_for_temporal_and_perceptual_understanding_of_/](https://papernotes.org/ICLR2026/multimodal_vlm/urbanfeela_comprehensive_benchmark_for_temporal_and_perceptual_understanding_of_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OtLC2JNGZf](https://openreview.net/forum?id=OtLC2JNGZf)  
 **代码**: https://github.com/Hejun0915/UrbanFeel  

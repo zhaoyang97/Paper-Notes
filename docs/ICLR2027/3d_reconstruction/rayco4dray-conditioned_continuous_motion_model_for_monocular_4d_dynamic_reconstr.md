@@ -13,8 +13,12 @@ tags:
   - "射线约束测量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RayCo4D: Ray-Conditioned Continuous Motion Model for Monocular 4D Dynamic Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr/](https://papernotes.org/ICLR2027/3d_reconstruction/rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.28351](https://arxiv.org/abs/2610.28351)  
 **OpenReview**: [https://openreview.net/forum?id=4GHQGXqnsa](https://openreview.net/forum?id=4GHQGXqnsa)  

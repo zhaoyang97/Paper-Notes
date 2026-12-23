@@ -14,8 +14,12 @@ tags:
   - "Edge Inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/neo_no-optimization_test-time_adaptation_through_latent_re-centering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NEO — No-Optimization Test-Time Adaptation through Latent Re-Centering
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/neo_no-optimization_test-time_adaptation_through_latent_re-centering/](https://papernotes.org/ICLR2026/self_supervised/neo_no-optimization_test-time_adaptation_through_latent_re-centering/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mVlIKLiizr](https://openreview.net/forum?id=mVlIKLiizr)  
 **代码**: 公开（论文声明已开源，替换 `nn.Linear` 为自定义 NEO 层）  

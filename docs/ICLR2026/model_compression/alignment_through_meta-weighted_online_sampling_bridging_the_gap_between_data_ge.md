@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/alignment_through_meta-weighted_online_sampling_bridging_the_gap_between_data_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment through Meta-Weighted Online Sampling: Bridging the Gap between Data Generation and Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/alignment_through_meta-weighted_online_sampling_bridging_the_gap_between_data_ge/](https://papernotes.org/ICLR2026/model_compression/alignment_through_meta-weighted_online_sampling_bridging_the_gap_between_data_ge/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23371](https://arxiv.org/abs/2509.23371)  
 **代码**: [https://github.com/junming-yang/MetaAPO](https://github.com/junming-yang/MetaAPO)  

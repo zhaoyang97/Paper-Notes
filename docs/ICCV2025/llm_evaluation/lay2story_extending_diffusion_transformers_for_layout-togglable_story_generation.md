@@ -13,8 +13,12 @@ tags:
   - "大规模数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lay2Story: Extending Diffusion Transformers for Layout-Togglable Story Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation/](https://papernotes.org/ICCV2025/llm_evaluation/lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.08949](https://arxiv.org/abs/2508.08949)  
 **代码**: 无  

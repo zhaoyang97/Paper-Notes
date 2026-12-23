@@ -13,8 +13,12 @@ tags:
   - "缺失响应插补"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/whom_to_query_for_what_adaptive_group_elicitation_via_multi-turn_llm_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Whom to Query for What: Adaptive Group Elicitation via Multi-Turn LLM Interactions
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/whom_to_query_for_what_adaptive_group_elicitation_via_multi-turn_llm_interaction/](https://papernotes.org/ICML2026/graph_learning/whom_to_query_for_what_adaptive_group_elicitation_via_multi-turn_llm_interaction/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.14279](https://arxiv.org/abs/2602.14279)  
 **代码**: https://github.com/ZDCSlab/Group-Adaptive-Elicitation  

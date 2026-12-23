@@ -13,8 +13,12 @@ tags:
   - "大图超分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Image Super-Resolution Networks with Pixel-Level Classification
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/](https://papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.21448](https://arxiv.org/abs/2407.21448)  
 **代码**: [https://github.com/3587jjh/PCSR](https://github.com/3587jjh/PCSR)  

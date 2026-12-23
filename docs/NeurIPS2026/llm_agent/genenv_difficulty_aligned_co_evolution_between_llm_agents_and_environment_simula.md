@@ -13,8 +13,12 @@ tags:
   - "动态数据演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/genenv_difficulty_aligned_co_evolution_between_llm_agents_and_environment_simula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenEnv: Difficulty-Aligned Co-Evolution Between LLM Agents and Environment Simulators
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/genenv_difficulty_aligned_co_evolution_between_llm_agents_and_environment_simula/](https://papernotes.org/NeurIPS2026/llm_agent/genenv_difficulty_aligned_co_evolution_between_llm_agents_and_environment_simula/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.19682](https://arxiv.org/abs/2512.19682)  
 **代码**: [https://github.com/Gen-Verse/GenEnv](https://github.com/Gen-Verse/GenEnv)  

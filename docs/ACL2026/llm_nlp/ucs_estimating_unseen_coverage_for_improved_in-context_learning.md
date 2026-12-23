@@ -13,8 +13,12 @@ tags:
   - "聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/ucs_estimating_unseen_coverage_for_improved_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UCS: Estimating Unseen Coverage for Improved In-Context Learning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/ucs_estimating_unseen_coverage_for_improved_in-context_learning/](https://papernotes.org/ACL2026/llm_nlp/ucs_estimating_unseen_coverage_for_improved_in-context_learning/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12015](https://arxiv.org/abs/2604.12015)  
 **代码**: [https://github.com/Raina-Xin/UCS](https://github.com/Raina-Xin/UCS)  

@@ -14,8 +14,12 @@ tags:
   - "细胞追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/multi-marginal_flow_matching_with_adversarially_learnt_interpolants/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Marginal Flow Matching with Adversarially Learnt Interpolants
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/multi-marginal_flow_matching_with_adversarially_learnt_interpolants/](https://papernotes.org/ICLR2026/computational_biology/multi-marginal_flow_matching_with_adversarially_learnt_interpolants/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AJls43yje7](https://openreview.net/forum?id=AJls43yje7)  
 **代码**: [github.com/mmacosha/adversarially-learned-interpolants](https://github.com/mmacosha/adversarially-learned-interpolants)  

@@ -13,8 +13,12 @@ tags:
   - "信息不规则性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/wise_a_framework_for_gigapixel_whole-slide-image_lossless_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WISE: A Framework for Gigapixel Whole-Slide-Image Lossless Compression
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/wise_a_framework_for_gigapixel_whole-slide-image_lossless_compression/](https://papernotes.org/CVPR2025/medical_imaging/wise_a_framework_for_gigapixel_whole-slide-image_lossless_compression/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18074](https://arxiv.org/abs/2503.18074)  
 **代码**: 无  

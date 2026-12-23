@@ -13,8 +13,12 @@ tags:
   - "视觉基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/implicit_modeling_for_transferability_estimation_of_vision_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Modeling for Transferability Estimation of Vision Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/implicit_modeling_for_transferability_estimation_of_vision_foundation_models/](https://papernotes.org/NeurIPS2025/self_supervised/implicit_modeling_for_transferability_estimation_of_vision_foundation_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23145](https://arxiv.org/abs/2510.23145)  
 **作者**: Yaoyan Zheng, Huiqun Wang, Nan Zhou, Di Huang (北京航空航天大学)  

@@ -13,8 +13,12 @@ tags:
   - "文本驱动生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/simavatar_simulation-ready_avatars_with_layered_hair_and_clothing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimAvatar: Simulation-Ready Avatars with Layered Hair and Clothing
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/simavatar_simulation-ready_avatars_with_layered_hair_and_clothing/](https://papernotes.org/CVPR2025/human_understanding/simavatar_simulation-ready_avatars_with_layered_hair_and_clothing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09545](https://arxiv.org/abs/2412.09545)  
 **代码**: [项目页面](https://nvlabs.github.io/SimAvatar)  

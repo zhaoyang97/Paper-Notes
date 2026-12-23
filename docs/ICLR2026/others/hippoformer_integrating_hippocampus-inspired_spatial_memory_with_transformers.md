@@ -14,8 +14,12 @@ tags:
   - "测试时记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/hippoformer_integrating_hippocampus-inspired_spatial_memory_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hippoformer: Integrating Hippocampus-inspired Spatial Memory with Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/others/hippoformer_integrating_hippocampus-inspired_spatial_memory_with_transformers/](https://papernotes.org/ICLR2026/others/hippoformer_integrating_hippocampus-inspired_spatial_memory_with_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hxwV5EubAw](https://openreview.net/forum?id=hxwV5EubAw)  
 **代码**: 待确认  

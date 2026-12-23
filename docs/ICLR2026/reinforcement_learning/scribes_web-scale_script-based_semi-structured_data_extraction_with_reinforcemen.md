@@ -13,8 +13,12 @@ tags:
   - "CommonCrawl"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/scribes_web-scale_script-based_semi-structured_data_extraction_with_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCRIBES：用强化学习做 Web 规模的脚本式半结构化数据抽取
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/scribes_web-scale_script-based_semi-structured_data_extraction_with_reinforcemen/](https://papernotes.org/ICLR2026/reinforcement_learning/scribes_web-scale_script-based_semi-structured_data_extraction_with_reinforcemen/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gQSnEIA3Z3](https://openreview.net/forum?id=gQSnEIA3Z3)  
 **代码**: https://github.com/facebookresearch/SCRIBES (待发布)  

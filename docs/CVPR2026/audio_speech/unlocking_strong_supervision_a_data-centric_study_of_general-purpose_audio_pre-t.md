@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Strong Supervision: A Data-Centric Study of General-Purpose Audio Pre-Training Methods
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t/](https://papernotes.org/CVPR2026/audio_speech/unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25767](https://arxiv.org/abs/2603.25767)  
 **代码**: [https://github.com/AudenAI/Auden/tree/main/examples/uts](https://github.com/AudenAI/Auden/tree/main/examples/uts)  

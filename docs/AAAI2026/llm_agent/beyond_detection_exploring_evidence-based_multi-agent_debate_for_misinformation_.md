@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Detection: Exploring Evidence-based Multi-Agent Debate for Misinformation Intervention and Persuasion
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/](https://papernotes.org/AAAI2026/llm_agent/beyond_detection_exploring_evidence-based_multi-agent_debate_for_misinformation_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07267](https://arxiv.org/abs/2511.07267)  
 **代码**: [https://github.com/hanshenmesen/Debate-to-Detect](https://github.com/hanshenmesen/Debate-to-Detect)  

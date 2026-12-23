@@ -13,8 +13,12 @@ tags:
   - "失效模式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Injection Paradox: Brand-Level Suppression in Safety-Trained LLM Recommendations via RAG Context Injection
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/](https://papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/)  
 **会议**: ICML2026  
 **arXiv**: [2606.09204](https://arxiv.org/abs/2606.09204)  
 **代码**: 待确认（作者承诺后续公开 corpus / 逐次记录 / 复现脚本）  

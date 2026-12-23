@@ -13,8 +13,12 @@ tags:
   - "RGB推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/spectrally_distilled_representations_aligned_with_instruction-augmented_llms_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectrally Distilled Representations Aligned with Instruction-Augmented LLMs for Satellite Imagery
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/spectrally_distilled_representations_aligned_with_instruction-augmented_llms_for/](https://papernotes.org/CVPR2026/remote_sensing/spectrally_distilled_representations_aligned_with_instruction-augmented_llms_for/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kha_Spectrally_Distilled_Representations_Aligned_with_Instruction-Augmented_LLMs_for_Satellite_Imagery_CVPR_2026_paper.html)  
 **代码**: https://ikhado.github.io/sattxt/ (项目页)  

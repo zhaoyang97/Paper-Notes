@@ -13,8 +13,12 @@ tags:
   - "决策边界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_hubness_in_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Modality Gap Reduction Fails: Prediction-Level Hubness in CLIP
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_hubness_in_clip/](https://papernotes.org/EMNLP2026/multimodal_vlm/when_modality_gap_reduction_fails_prediction_level_hubness_in_clip/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1002/)  
 **领域**: 多模态VLM  

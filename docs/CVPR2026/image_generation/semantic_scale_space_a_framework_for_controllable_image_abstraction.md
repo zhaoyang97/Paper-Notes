@@ -13,8 +13,12 @@ tags:
   - "风格化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/semantic_scale_space_a_framework_for_controllable_image_abstraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Scale Space: A Framework for Controllable Image Abstraction
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/semantic_scale_space_a_framework_for_controllable_image_abstraction/](https://papernotes.org/CVPR2026/image_generation/semantic_scale_space_a_framework_for_controllable_image_abstraction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mishiba_Semantic_Scale_Space_A_Framework_for_Controllable_Image_Abstraction_CVPR_2026_paper.html)  
 **代码**: 无  

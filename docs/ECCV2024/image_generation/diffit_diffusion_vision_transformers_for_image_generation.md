@@ -12,8 +12,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/diffit_diffusion_vision_transformers_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffiT: Diffusion Vision Transformers for Image Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/diffit_diffusion_vision_transformers_for_image_generation/](https://papernotes.org/ECCV2024/image_generation/diffit_diffusion_vision_transformers_for_image_generation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.02139](https://arxiv.org/abs/2312.02139)  
 **代码**: [https://github.com/NVlabs/DiffiT](https://github.com/NVlabs/DiffiT)  

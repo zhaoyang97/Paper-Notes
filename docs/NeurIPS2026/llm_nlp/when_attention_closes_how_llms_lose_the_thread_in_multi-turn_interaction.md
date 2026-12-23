@@ -13,8 +13,12 @@ tags:
   - "滑动窗口消融"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Attention Closes: How LLMs Lose the Thread in Multi-Turn Interaction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/](https://papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12922](https://arxiv.org/abs/2605.12922)  
 **OpenReview**: [https://openreview.net/forum?id=apVR4ALp2m](https://openreview.net/forum?id=apVR4ALp2m)  

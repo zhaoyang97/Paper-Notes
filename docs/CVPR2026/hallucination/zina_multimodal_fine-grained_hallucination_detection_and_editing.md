@@ -13,8 +13,12 @@ tags:
   - "标签分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/zina_multimodal_fine-grained_hallucination_detection_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zina: Multimodal Fine-grained Hallucination Detection and Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/zina_multimodal_fine-grained_hallucination_detection_and_editing/](https://papernotes.org/CVPR2026/hallucination/zina_multimodal_fine-grained_hallucination_detection_and_editing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.13130](https://arxiv.org/abs/2506.13130)  
 **代码**: [https://yuiga.dev/zina](https://yuiga.dev/zina)  

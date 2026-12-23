@@ -13,8 +13,12 @@ tags:
   - "RGB-X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/xtrack_multimodal_training_boosts_rgb-x_video_object_trackers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XTrack: Multimodal Training Boosts RGB-X Video Object Trackers
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/xtrack_multimodal_training_boosts_rgb-x_video_object_trackers/](https://papernotes.org/ICCV2025/video_understanding/xtrack_multimodal_training_boosts_rgb-x_video_object_trackers/)  
 **会议**: ICCV 2025  
 **arXiv**: [2405.17773](https://arxiv.org/abs/2405.17773)  
 **代码**: [公开](https://arxiv.org/abs/2405.17773)  

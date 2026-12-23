@@ -13,8 +13,12 @@ tags:
   - "多模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/community-aware_assessment_of_social_textual_engagement_and_resonance_a_human-ce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Community-Aware Assessment of Social Textual Engagement and Resonance: A Human-Centric Perspective on User-Generated Content Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/community-aware_assessment_of_social_textual_engagement_and_resonance_a_human-ce/](https://papernotes.org/ACL2026/reinforcement_learning/community-aware_assessment_of_social_textual_engagement_and_resonance_a_human-ce/)  
 **会议**: ACL2026  
 **arXiv**: [2606.01897](https://arxiv.org/abs/2606.01897)  
 **代码**: 待确认  

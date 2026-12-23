@@ -12,8 +12,12 @@ tags:
   - "迭代精修"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/bridging_creative_intent_and_visual_quality_creator-driven_recurrent_video_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Creative Intent and Visual Quality: Creator-Driven Recurrent Video Generation with Agentic Feedback Loops
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/bridging_creative_intent_and_visual_quality_creator-driven_recurrent_video_gener/](https://papernotes.org/ICML2026/video_generation/bridging_creative_intent_and_visual_quality_creator-driven_recurrent_video_gener/)  
 **会议**: ICML 2026（Workshop on Human-AI Co-Creativity）  
 **arXiv**: [2606.18591](https://arxiv.org/abs/2606.18591)  
 **代码**: 待确认  

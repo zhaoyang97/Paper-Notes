@@ -13,8 +13,12 @@ tags:
   - "EDA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/graph_learning/r2g_multi_view_circuit_graph_benchmark_suite_from_rtl_to_gdsii/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R2G: A Multi-View Circuit Graph Benchmark Suite from RTL to GDSII
 
+**网页版**: [https://papernotes.org/CVPR2026/graph_learning/r2g_multi_view_circuit_graph_benchmark_suite_from_rtl_to_gdsii/](https://papernotes.org/CVPR2026/graph_learning/r2g_multi_view_circuit_graph_benchmark_suite_from_rtl_to_gdsii/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.08810](https://arxiv.org/abs/2604.08810)  
 **代码**: [https://github.com/ShenShan123/R2G](https://github.com/ShenShan123/R2G)  

@@ -13,8 +13,12 @@ tags:
   - "政策评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/auditing_and_fixing_economic_validity_in_tabular_foundation_models_for_discrete_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auditing and Fixing Economic Validity in Tabular Foundation Models for Discrete Choice
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/auditing_and_fixing_economic_validity_in_tabular_foundation_models_for_discrete_/](https://papernotes.org/ICML2026/model_compression/auditing_and_fixing_economic_validity_in_tabular_foundation_models_for_discrete_/)  
 **会议**: ICML2026  
 **arXiv**: [2605.26559](https://arxiv.org/abs/2605.26559)  
 **代码**: 未公开  

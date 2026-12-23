@@ -13,8 +13,12 @@ tags:
   - "轻量 planner"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Early Decisions Matter: Proximity Bias and Initial Trajectory Shaping in Non-Autoregressive Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto/](https://papernotes.org/ICML2026/image_restoration/early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.10567](https://arxiv.org/abs/2604.10567)  
 **代码**: 无  

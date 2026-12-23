@@ -13,8 +13,12 @@ tags:
   - "多尺度图像条件化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f/](https://papernotes.org/ICLR2027/3d_reconstruction/t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.03308](https://arxiv.org/abs/2610.03308)  
 **OpenReview**: [https://openreview.net/forum?id=LZfkjrtKUq](https://openreview.net/forum?id=LZfkjrtKUq)  

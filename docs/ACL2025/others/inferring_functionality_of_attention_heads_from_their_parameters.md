@@ -12,8 +12,12 @@ tags:
   - "词汇空间投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/inferring_functionality_of_attention_heads_from_their_parameters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inferring Functionality of Attention Heads from their Parameters
 
+**网页版**: [https://papernotes.org/ACL2025/others/inferring_functionality_of_attention_heads_from_their_parameters/](https://papernotes.org/ACL2025/others/inferring_functionality_of_attention_heads_from_their_parameters/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.11965](https://arxiv.org/abs/2412.11965)  
 **作者**: Amit Elhelo, Mor Geva (Tel Aviv University)  

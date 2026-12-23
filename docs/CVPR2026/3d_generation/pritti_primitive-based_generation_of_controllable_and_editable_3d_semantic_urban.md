@@ -13,8 +13,12 @@ tags:
   - "自动驾驶仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/pritti_primitive-based_generation_of_controllable_and_editable_3d_semantic_urban/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrITTI: Primitive-based Generation of Controllable and Editable 3D Semantic Urban Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/pritti_primitive-based_generation_of_controllable_and_editable_3d_semantic_urban/](https://papernotes.org/CVPR2026/3d_generation/pritti_primitive-based_generation_of_controllable_and_editable_3d_semantic_urban/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.19117](https://arxiv.org/abs/2506.19117)  
 **代码**: https://raniatze.github.io/pritti/ (有，项目主页含源码)  

@@ -12,8 +12,12 @@ tags:
   - "Euler-Lagrange 方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/lagrangian_neural_odes_measuring_the_existence_of_a_lagrangian_with_helmholtz_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lagrangian neural ODEs: Measuring the existence of a Lagrangian with Helmholtz metrics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/lagrangian_neural_odes_measuring_the_existence_of_a_lagrangian_with_helmholtz_me/](https://papernotes.org/NeurIPS2025/others/lagrangian_neural_odes_measuring_the_existence_of_a_lagrangian_with_helmholtz_me/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.06367](https://arxiv.org/abs/2510.06367)  
 **代码**: [GitHub](https://github.com/luwo9/LagrangianNeuralODEs)  

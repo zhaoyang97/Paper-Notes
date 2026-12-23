@@ -13,8 +13,12 @@ tags:
   - "视觉任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/olympus_a_universal_task_router_for_computer_vision_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Olympus: A Universal Task Router for Computer Vision Tasks
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/olympus_a_universal_task_router_for_computer_vision_tasks/](https://papernotes.org/CVPR2025/multimodal_vlm/olympus_a_universal_task_router_for_computer_vision_tasks/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09612](https://arxiv.org/abs/2412.09612)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "合成转场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniShotCut: Holistic Relational Shot Boundary Detection with Shot-Query Transformer
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/](https://papernotes.org/NeurIPS2026/video_understanding/omnishotcut_holistic_relational_shot_boundary_detection_with_shot_query_tra/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.24762](https://arxiv.org/abs/2604.24762)  
 **项目页**: [https://Omni-Shot-Cut.github.io](https://Omni-Shot-Cut.github.io)  

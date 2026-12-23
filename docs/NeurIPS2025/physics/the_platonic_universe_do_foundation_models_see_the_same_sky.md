@@ -13,8 +13,12 @@ tags:
   - "跨模态收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/the_platonic_universe_do_foundation_models_see_the_same_sky/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Platonic Universe: Do Foundation Models See the Same Sky?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/the_platonic_universe_do_foundation_models_see_the_same_sky/](https://papernotes.org/NeurIPS2025/physics/the_platonic_universe_do_foundation_models_see_the_same_sky/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19453](https://arxiv.org/abs/2509.19453)  
 **代码**: 无（使用公开模型和Multimodal Universe数据集）  

@@ -13,8 +13,12 @@ tags:
   - "自监督辅助学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Encoding Perturbation and Synthesis for Set Representation Auxiliary Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary/](https://papernotes.org/ICLR2026/self_supervised/adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=13r06yROEZ](https://openreview.net/forum?id=13r06yROEZ)  
 **代码**: 待确认  

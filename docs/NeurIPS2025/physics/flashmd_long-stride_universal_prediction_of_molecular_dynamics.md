@@ -14,8 +14,12 @@ tags:
   - "energy conservation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/flashmd_long-stride_universal_prediction_of_molecular_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashMD: Long-Stride, Universal Prediction of Molecular Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/flashmd_long-stride_universal_prediction_of_molecular_dynamics/](https://papernotes.org/NeurIPS2025/physics/flashmd_long-stride_universal_prediction_of_molecular_dynamics/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.19350](https://arxiv.org/abs/2505.19350)  
 **作者**: Filippo Bigi*, Sanggyu Chong* (EPFL), Agustinus Kristiadi (Western/Vector), Michele Ceriotti (EPFL)

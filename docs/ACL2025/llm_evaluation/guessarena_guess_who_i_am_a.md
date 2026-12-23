@@ -13,8 +13,12 @@ tags:
   - "博弈交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/guessarena_guess_who_i_am_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuessArena: Guess Who I Am? A Self-Adaptive Framework for Evaluating LLMs in Domain-Specific Knowledge and Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/guessarena_guess_who_i_am_a/](https://papernotes.org/ACL2025/llm_evaluation/guessarena_guess_who_i_am_a/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.22661](https://arxiv.org/abs/2505.22661)  
 **代码**: [https://github.com/IAAR-Shanghai/GuessArena](https://github.com/IAAR-Shanghai/GuessArena)  

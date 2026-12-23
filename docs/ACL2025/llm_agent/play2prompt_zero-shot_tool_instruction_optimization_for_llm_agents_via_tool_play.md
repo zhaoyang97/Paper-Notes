@@ -13,8 +13,12 @@ tags:
   - "自我反思"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/play2prompt_zero-shot_tool_instruction_optimization_for_llm_agents_via_tool_play/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Play2Prompt: Zero-shot Tool Instruction Optimization for LLM Agents via Tool Play
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/play2prompt_zero-shot_tool_instruction_optimization_for_llm_agents_via_tool_play/](https://papernotes.org/ACL2025/llm_agent/play2prompt_zero-shot_tool_instruction_optimization_for_llm_agents_via_tool_play/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.14432](https://arxiv.org/abs/2503.14432)  
 **代码**: [GitHub](https://github.com/wfangtw/play2prompt)  

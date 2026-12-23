@@ -15,8 +15,12 @@ tags:
   - "LayerNorm"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/mint_a_simple_testtime_adaptation_of_visionlanguage_models_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mint: A Simple Test-Time Adaptation of Vision-Language Models against Common Corruptions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/mint_a_simple_testtime_adaptation_of_visionlanguage_models_a/](https://papernotes.org/NeurIPS2025/multimodal_vlm/mint_a_simple_testtime_adaptation_of_visionlanguage_models_a/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22127](https://arxiv.org/abs/2510.22127)  
 **代码**: [https://github.com/baowenxuan/Mint](https://github.com/baowenxuan/Mint)  

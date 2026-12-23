@@ -13,8 +13,12 @@ tags:
   - "多步推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/once_upon_an_input_reasoning_via_per-instance_program_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Once Upon an Input: Reasoning via Per-Instance Program Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/once_upon_an_input_reasoning_via_per-instance_program_synthesis/](https://papernotes.org/NeurIPS2025/code_intelligence/once_upon_an_input_reasoning_via_per-instance_program_synthesis/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22849](https://arxiv.org/abs/2510.22849)  
 **代码**: [https://github.com/adaminsky/pips](https://github.com/adaminsky/pips)  

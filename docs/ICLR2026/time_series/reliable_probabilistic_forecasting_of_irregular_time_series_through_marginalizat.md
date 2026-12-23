@@ -13,8 +13,12 @@ tags:
   - "混合模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/reliable_probabilistic_forecasting_of_irregular_time_series_through_marginalizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 通过边缘一致流实现不规则时间序列的可靠概率预测
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/reliable_probabilistic_forecasting_of_irregular_time_series_through_marginalizat/](https://papernotes.org/ICLR2026/time_series/reliable_probabilistic_forecasting_of_irregular_time_series_through_marginalizat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=awWi4hJI7O](https://openreview.net/forum?id=awWi4hJI7O)  
 **代码**: https://github.com/yalavarthivk/separable_flows  

@@ -15,8 +15,12 @@ tags:
   - "anti-concentration bounds"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/connecting_thompson_sampling_and_ucb_towards_more_efficient_trade-offs_between_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Connecting Thompson Sampling and UCB: Towards More Efficient Trade-offs Between Privacy and Regret
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/connecting_thompson_sampling_and_ucb_towards_more_efficient_trade-offs_between_p/](https://papernotes.org/ICML2025/llm_safety/connecting_thompson_sampling_and_ucb_towards_more_efficient_trade-offs_between_p/)  
 **会议**: ICML2025  
 **arXiv**: [2505.02383](https://arxiv.org/abs/2505.02383)  
 **代码**: 无  

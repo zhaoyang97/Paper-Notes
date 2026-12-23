@@ -14,8 +14,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/spectralgcd_spectral_concept_selection_and_cross-modal_representation_learning_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpectralGCD: Spectral Concept Selection and Cross-modal Representation Learning for Generalized Category Discovery
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/spectralgcd_spectral_concept_selection_and_cross-modal_representation_learning_f/](https://papernotes.org/ICLR2026/multimodal_vlm/spectralgcd_spectral_concept_selection_and_cross-modal_representation_learning_f/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.17395](https://arxiv.org/abs/2602.17395)
 

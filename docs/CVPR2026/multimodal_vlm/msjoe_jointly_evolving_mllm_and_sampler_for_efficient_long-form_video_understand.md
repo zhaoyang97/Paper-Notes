@@ -13,8 +13,12 @@ tags:
   - "联合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/msjoe_jointly_evolving_mllm_and_sampler_for_efficient_long-form_video_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSJoE: Jointly Evolving MLLM and Sampler for Efficient Long-Form Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/msjoe_jointly_evolving_mllm_and_sampler_for_efficient_long-form_video_understand/](https://papernotes.org/CVPR2026/multimodal_vlm/msjoe_jointly_evolving_mllm_and_sampler_for_efficient_long-form_video_understand/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22932](https://arxiv.org/abs/2602.22932)  
 **代码**: 待确认  

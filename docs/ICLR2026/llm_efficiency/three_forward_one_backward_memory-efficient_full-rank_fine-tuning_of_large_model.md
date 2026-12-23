@@ -13,8 +13,12 @@ tags:
   - "交替优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/three_forward_one_backward_memory-efficient_full-rank_fine-tuning_of_large_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Three Forward, One Backward: Memory-Efficient Full-Rank Fine-Tuning of Large Models via Extra Forward Passes
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/three_forward_one_backward_memory-efficient_full-rank_fine-tuning_of_large_model/](https://papernotes.org/ICLR2026/llm_efficiency/three_forward_one_backward_memory-efficient_full-rank_fine-tuning_of_large_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=373rsDQsq4](https://openreview.net/forum?id=373rsDQsq4)  
 **代码**: https://github.com/workelaina/LMAO  

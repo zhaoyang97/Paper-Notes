@@ -13,8 +13,12 @@ tags:
   - "提示词对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/freeinpaint_tuning-free_prompt_alignment_and_visual_rationality_enhancement_in_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeInpaint: Tuning-free Prompt Alignment and Visual Rationality Enhancement in Image Inpainting
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/freeinpaint_tuning-free_prompt_alignment_and_visual_rationality_enhancement_in_i/](https://papernotes.org/AAAI2026/image_generation/freeinpaint_tuning-free_prompt_alignment_and_visual_rationality_enhancement_in_i/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.21104](https://arxiv.org/abs/2512.21104)  
 **代码**: [https://github.com/CharlesGong12/FreeInpaint](https://github.com/CharlesGong12/FreeInpaint)  

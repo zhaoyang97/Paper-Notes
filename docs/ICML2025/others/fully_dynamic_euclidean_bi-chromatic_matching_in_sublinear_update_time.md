@@ -12,8 +12,12 @@ tags:
   - "geometric optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/fully_dynamic_euclidean_bi-chromatic_matching_in_sublinear_update_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fully Dynamic Euclidean Bi-Chromatic Matching in Sublinear Update Time
 
+**网页版**: [https://papernotes.org/ICML2025/others/fully_dynamic_euclidean_bi-chromatic_matching_in_sublinear_update_time/](https://papernotes.org/ICML2025/others/fully_dynamic_euclidean_bi-chromatic_matching_in_sublinear_update_time/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.09010](https://arxiv.org/abs/2505.09010)  
 **代码**: 无  

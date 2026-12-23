@@ -13,8 +13,12 @@ tags:
   - "角色扮演Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/towards_enhanced_immersion_and_agency_for_llm-based_interactive_drama/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Enhanced Immersion and Agency for LLM-based Interactive Drama
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/towards_enhanced_immersion_and_agency_for_llm-based_interactive_drama/](https://papernotes.org/ACL2025/llm_nlp/towards_enhanced_immersion_and_agency_for_llm-based_interactive_drama/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.17878](https://arxiv.org/abs/2502.17878)  
 **代码**: [GitHub](https://github.com/gingasan/interactive-drama)  

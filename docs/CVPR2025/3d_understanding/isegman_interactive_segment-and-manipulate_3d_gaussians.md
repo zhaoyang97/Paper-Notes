@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/isegman_interactive_segment-and-manipulate_3d_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iSegMan: Interactive Segment-and-Manipulate 3D Gaussians
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/isegman_interactive_segment-and-manipulate_3d_gaussians/](https://papernotes.org/CVPR2025/3d_understanding/isegman_interactive_segment-and-manipulate_3d_gaussians/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.11934](https://arxiv.org/abs/2505.11934)  
 **代码**: [https://zhao-yian.github.io/iSegMan](https://zhao-yian.github.io/iSegMan)  

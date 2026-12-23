@@ -7,7 +7,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/world4drive_end-to-end_autonomous_driving_via_intention-aware_physical_latent_wo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World4Drive: End-to-End Autonomous Driving via Intention-aware Physical Latent World Model
+
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/world4drive_end-to-end_autonomous_driving_via_intention-aware_physical_latent_wo/](https://papernotes.org/ICCV2025/autonomous_driving/world4drive_end-to-end_autonomous_driving_via_intention-aware_physical_latent_wo/)  
 
 ## 元信息
 - **会议**: ICCV 2025

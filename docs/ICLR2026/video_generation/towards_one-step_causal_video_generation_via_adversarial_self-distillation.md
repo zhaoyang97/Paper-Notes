@@ -13,8 +13,12 @@ tags:
   - "首帧增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/towards_one-step_causal_video_generation_via_adversarial_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards One-Step Causal Video Generation via Adversarial Self-Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/towards_one-step_causal_video_generation_via_adversarial_self-distillation/](https://papernotes.org/ICLR2026/video_generation/towards_one-step_causal_video_generation_via_adversarial_self-distillation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P3O0fNmnWa](https://openreview.net/forum?id=P3O0fNmnWa)  
 **代码**: https://github.com/BigAandSmallq/SAD.git (有)  

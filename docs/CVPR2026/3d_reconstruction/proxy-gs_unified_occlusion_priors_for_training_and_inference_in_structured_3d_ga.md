@@ -13,8 +13,12 @@ tags:
   - "大场景渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/proxy-gs_unified_occlusion_priors_for_training_and_inference_in_structured_3d_ga/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proxy-GS: Unified Occlusion Priors for Training and Inference in Structured 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/proxy-gs_unified_occlusion_priors_for_training_and_inference_in_structured_3d_ga/](https://papernotes.org/CVPR2026/3d_reconstruction/proxy-gs_unified_occlusion_priors_for_training_and_inference_in_structured_3d_ga/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Proxy-GS_Unified_Occlusion_Priors_for_Training_and_Inference_in_Structured_CVPR_2026_paper.html)  
 **代码**: 待确认  

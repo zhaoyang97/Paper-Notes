@@ -13,8 +13,12 @@ tags:
   - "小模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/downscaling_intelligence_exploring_perception_and_reasoning_bottlenecks_in_small/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Downscaling Intelligence: Exploring Perception and Reasoning Bottlenecks in Small VLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/downscaling_intelligence_exploring_perception_and_reasoning_bottlenecks_in_small/](https://papernotes.org/CVPR2026/vlm_reasoning/downscaling_intelligence_exploring_perception_and_reasoning_bottlenecks_in_small/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.17487](https://arxiv.org/abs/2511.17487)  
 **代码**: [https://web.stanford.edu/~markendo/projects/downscaling_intelligence](https://web.stanford.edu/~markendo/projects/downscaling_intelligence) (有项目页面)  

@@ -13,8 +13,12 @@ tags:
   - "金融量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/multi-trajectory_physics-informed_neural_networks_for_hjb_equations_with_hard-ze/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Trajectory Physics-Informed Neural Networks for HJB Equations with Hard-Zero Terminal Inventory: Optimal Execution on Synthetic & SPY Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/multi-trajectory_physics-informed_neural_networks_for_hjb_equations_with_hard-ze/](https://papernotes.org/NeurIPS2025/physics/multi-trajectory_physics-informed_neural_networks_for_hjb_equations_with_hard-ze/)  
 **会议**: NeurIPS 2025 (Workshop on Generative AI in Finance)  
 **arXiv**: [2512.12708](https://arxiv.org/abs/2512.12708)  
 **代码**: [GitHub](https://github.com/anthimevalin/Multi-Trajectory-PINNs-Zero-Terminal-HJB)  

@@ -13,8 +13,12 @@ tags:
   - "二阶剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/mosaicdiff_training-free_structural_pruning_for_diffusion_model_acceleration_ref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MosaicDiff: Training-free Structural Pruning for Diffusion Model Acceleration Reflecting Pretraining Dynamics
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/mosaicdiff_training-free_structural_pruning_for_diffusion_model_acceleration_ref/](https://papernotes.org/ICCV2025/image_generation/mosaicdiff_training-free_structural_pruning_for_diffusion_model_acceleration_ref/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.11962](https://arxiv.org/abs/2510.11962)  
 **代码**: [https://github.com/bwguo105/MosaicDiff](https://github.com/bwguo105/MosaicDiff)  

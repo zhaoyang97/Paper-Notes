@@ -13,8 +13,12 @@ tags:
   - "FTRL 正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Muon with Finite Newton–Schulz: The Smoothing Benefit in Nonsmooth Nonconvex Optimization
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/](https://papernotes.org/ICLR2027/optimization/muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.26288](https://arxiv.org/abs/2608.26288)  
 **OpenReview**: [https://openreview.net/forum?id=afc0DiW11W](https://openreview.net/forum?id=afc0DiW11W)  

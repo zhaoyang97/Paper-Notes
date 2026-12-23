@@ -13,8 +13,12 @@ tags:
   - "Cue-Tag-Content"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/memory_is_reconstructed_not_retrieved_graph_memory_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory is Reconstructed, Not Retrieved: Graph Memory for LLM Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/memory_is_reconstructed_not_retrieved_graph_memory_for_llm_agents/](https://papernotes.org/ICML2026/llm_agent/memory_is_reconstructed_not_retrieved_graph_memory_for_llm_agents/)  
 **会议**: ICML2026  
 **arXiv**: [2606.06036](https://arxiv.org/abs/2606.06036)  
 **代码**: https://github.com/Ji-shuo/MRAgent  

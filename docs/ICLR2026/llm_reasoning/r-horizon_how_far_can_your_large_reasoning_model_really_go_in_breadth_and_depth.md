@@ -13,8 +13,12 @@ tags:
   - "有效推理长度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/r-horizon_how_far_can_your_large_reasoning_model_really_go_in_breadth_and_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R-HORIZON: How Far Can Your Large Reasoning Model Really Go in Breadth and Depth?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/r-horizon_how_far_can_your_large_reasoning_model_really_go_in_breadth_and_depth/](https://papernotes.org/ICLR2026/llm_reasoning/r-horizon_how_far_can_your_large_reasoning_model_really_go_in_breadth_and_depth/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rRB1bYErbL](https://openreview.net/forum?id=rRB1bYErbL)  
 **代码**: https://github.com/meituan-longcat/R-HORIZON  

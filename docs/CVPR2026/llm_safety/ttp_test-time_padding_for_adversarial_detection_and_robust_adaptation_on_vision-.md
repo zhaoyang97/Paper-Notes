@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/ttp_test-time_padding_for_adversarial_detection_and_robust_adaptation_on_vision-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTP: Test-Time Padding for Adversarial Detection and Robust Adaptation on Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/ttp_test-time_padding_for_adversarial_detection_and_robust_adaptation_on_vision-/](https://papernotes.org/CVPR2026/llm_safety/ttp_test-time_padding_for_adversarial_detection_and_robust_adaptation_on_vision-/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_TTP_Test-Time_Padding_for_Adversarial_Detection_and_Robust_Adaptation_on_CVPR_2026_paper.html)  
 **代码**: https://github.com/lizhiwei23/TTP  

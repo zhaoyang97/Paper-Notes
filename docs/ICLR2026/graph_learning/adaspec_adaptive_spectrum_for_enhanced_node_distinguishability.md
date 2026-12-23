@@ -13,8 +13,12 @@ tags:
   - "置换等变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/adaspec_adaptive_spectrum_for_enhanced_node_distinguishability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaSpec: Adaptive Spectrum for Enhanced Node Distinguishability
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/adaspec_adaptive_spectrum_for_enhanced_node_distinguishability/](https://papernotes.org/ICLR2026/graph_learning/adaspec_adaptive_spectrum_for_enhanced_node_distinguishability/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eHhUYoZwWs](https://openreview.net/forum?id=eHhUYoZwWs)  
 **代码**: [https://github.com/Mia-321/AdaSpec](https://github.com/Mia-321/AdaSpec)  

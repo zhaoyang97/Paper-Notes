@@ -13,8 +13,12 @@ tags:
   - "学习曲线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/position_adopting_ai_in_practice_does_not_guarantee_the_productivity_boost/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Adopting AI in Practice Does Not Guarantee the Productivity Boost
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/position_adopting_ai_in_practice_does_not_guarantee_the_productivity_boost/](https://papernotes.org/ICML2026/image_generation/position_adopting_ai_in_practice_does_not_guarantee_the_productivity_boost/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24688](https://arxiv.org/abs/2605.24688)  
 **代码**: 无  

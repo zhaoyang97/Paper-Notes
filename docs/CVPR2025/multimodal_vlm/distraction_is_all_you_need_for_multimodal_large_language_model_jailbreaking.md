@@ -13,8 +13,12 @@ tags:
   - "黑盒攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/distraction_is_all_you_need_for_multimodal_large_language_model_jailbreaking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distraction is All You Need for Multimodal Large Language Model Jailbreaking
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/distraction_is_all_you_need_for_multimodal_large_language_model_jailbreaking/](https://papernotes.org/CVPR2025/multimodal_vlm/distraction_is_all_you_need_for_multimodal_large_language_model_jailbreaking/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.10794](https://arxiv.org/abs/2502.10794)  
 **代码**: [https://github.com/TeamPigeonLab/CS-DJ](https://github.com/TeamPigeonLab/CS-DJ)  

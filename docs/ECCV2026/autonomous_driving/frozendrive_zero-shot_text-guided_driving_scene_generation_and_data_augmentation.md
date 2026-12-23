@@ -13,8 +13,12 @@ tags:
   - "长尾数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/frozendrive_zero-shot_text-guided_driving_scene_generation_and_data_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FrozenDrive: Zero-Shot Text-Guided Driving Scene Generation and Data Augmentation
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/frozendrive_zero-shot_text-guided_driving_scene_generation_and_data_augmentation/](https://papernotes.org/ECCV2026/autonomous_driving/frozendrive_zero-shot_text-guided_driving_scene_generation_and_data_augmentation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.20110](https://arxiv.org/abs/2606.20110)    
 **代码**: 无（论文提及补充材料，未给出仓库链接）  

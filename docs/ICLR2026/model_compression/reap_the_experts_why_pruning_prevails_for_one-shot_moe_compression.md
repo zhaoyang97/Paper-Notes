@@ -13,8 +13,12 @@ tags:
   - "一次性压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/reap_the_experts_why_pruning_prevails_for_one-shot_moe_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REAP the Experts: Why Pruning Prevails for One-Shot MoE Compression
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/reap_the_experts_why_pruning_prevails_for_one-shot_moe_compression/](https://papernotes.org/ICLR2026/model_compression/reap_the_experts_why_pruning_prevails_for_one-shot_moe_compression/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ukGxWd2aDG](https://openreview.net/forum?id=ukGxWd2aDG)  
 **代码**: https://github.com/CerebrasResearch/reap  

@@ -13,8 +13,12 @@ tags:
   - "音视频对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/improving_sound_source_localization_with_joint_slot_attention_on_image_and_audio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Sound Source Localization with Joint Slot Attention on Image and Audio
 
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/improving_sound_source_localization_with_joint_slot_attention_on_image_and_audio/](https://papernotes.org/CVPR2025/audio_speech/improving_sound_source_localization_with_joint_slot_attention_on_image_and_audio/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.15118](https://arxiv.org/abs/2504.15118)  
 **代码**: 有  

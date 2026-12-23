@@ -13,8 +13,12 @@ tags:
   - "ControlNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/generative_zoo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Zoo
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/generative_zoo/](https://papernotes.org/ICCV2025/llm_evaluation/generative_zoo/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.08101](https://arxiv.org/abs/2412.08101)  
 **代码**: [https://genzoo.is.tue.mpg.de](https://genzoo.is.tue.mpg.de)  

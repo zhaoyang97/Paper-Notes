@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/lr2bench_evaluating_long-chain_reflective_reasoning_capabilities_of_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LR²Bench: Evaluating Long-chain Reflective Reasoning Capabilities of Large Language Models via Constraint Satisfaction Problems
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/lr2bench_evaluating_long-chain_reflective_reasoning_capabilities_of_large_langua/](https://papernotes.org/ACL2025/llm_nlp/lr2bench_evaluating_long-chain_reflective_reasoning_capabilities_of_large_langua/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.17848](https://arxiv.org/abs/2502.17848)  
 **代码**: 有（论文附带）  

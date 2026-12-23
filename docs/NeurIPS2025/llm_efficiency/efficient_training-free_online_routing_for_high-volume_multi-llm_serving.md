@@ -13,8 +13,12 @@ tags:
   - "多模型服务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/efficient_training-free_online_routing_for_high-volume_multi-llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Training-Free Online Routing for High-Volume Multi-LLM Serving
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/efficient_training-free_online_routing_for_high-volume_multi-llm_serving/](https://papernotes.org/NeurIPS2025/llm_efficiency/efficient_training-free_online_routing_for_high-volume_multi-llm_serving/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.02718](https://arxiv.org/abs/2509.02718)  
 **代码**: [https://github.com/fzwark/PORT](https://github.com/fzwark/PORT)  

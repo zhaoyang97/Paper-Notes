@@ -13,8 +13,12 @@ tags:
   - "投票选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/test-time_domain_generalization_for_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Domain Generalization for Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/test-time_domain_generalization_for_image_super-resolution/](https://papernotes.org/ICLR2026/image_restoration/test-time_domain_generalization_for_image_super-resolution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jBuMH3DOPQ](https://openreview.net/forum?id=jBuMH3DOPQ)  
 **代码**: https://github.com/ZaizuoTang/MC-TTDG  

@@ -13,8 +13,12 @@ tags:
   - "泛化分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/where_did_this_sentence_come_from_tracing_provenance_in_llm_reasoning_distillati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Did This Sentence Come From? Tracing Provenance in LLM Reasoning Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/where_did_this_sentence_come_from_tracing_provenance_in_llm_reasoning_distillati/](https://papernotes.org/ICLR2026/llm_reasoning/where_did_this_sentence_come_from_tracing_provenance_in_llm_reasoning_distillati/)  
 **会议**: ICLR 2026  
 **论文**: ICLR 2026 Conference Paper  
 **代码**: 无  

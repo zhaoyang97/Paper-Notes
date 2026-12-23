@@ -13,8 +13,12 @@ tags:
   - "特征平滑性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Registers Matter for Pixel-Space Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/](https://papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.16147](https://arxiv.org/abs/2605.16147)  
 **OpenReview**: [https://openreview.net/forum?id=D4LqhTwVzh](https://openreview.net/forum?id=D4LqhTwVzh)  

@@ -13,8 +13,12 @@ tags:
   - "上下文元数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/time-aware_auto_white_balance_in_mobile_photography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-Aware Auto White Balance in Mobile Photography
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/time-aware_auto_white_balance_in_mobile_photography/](https://papernotes.org/ICCV2025/model_compression/time-aware_auto_white_balance_in_mobile_photography/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.05623](https://arxiv.org/abs/2504.05623)  
 **代码**: 无  

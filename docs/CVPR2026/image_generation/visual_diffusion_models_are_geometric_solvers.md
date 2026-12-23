@@ -13,8 +13,12 @@ tags:
   - "Steiner树"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/visual_diffusion_models_are_geometric_solvers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Diffusion Models are Geometric Solvers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/visual_diffusion_models_are_geometric_solvers/](https://papernotes.org/CVPR2026/image_generation/visual_diffusion_models_are_geometric_solvers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Goren_Visual_Diffusion_Models_are_Geometric_Solvers_CVPR_2026_paper.html)  
 **代码**: 待确认  

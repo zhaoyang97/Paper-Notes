@@ -13,8 +13,12 @@ tags:
   - "DDIM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/optimizing_for_the_shortest_path_in_denoising_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing for the Shortest Path in Denoising Diffusion Model
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/optimizing_for_the_shortest_path_in_denoising_diffusion_model/](https://papernotes.org/CVPR2025/image_generation/optimizing_for_the_shortest_path_in_denoising_diffusion_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.03265](https://arxiv.org/abs/2503.03265)  
 **代码**: [GitHub](https://github.com/UnicomAI/ShortDF)  

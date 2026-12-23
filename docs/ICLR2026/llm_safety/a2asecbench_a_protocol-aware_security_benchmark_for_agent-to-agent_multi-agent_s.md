@@ -13,8 +13,12 @@ tags:
   - "协议感知攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a2asecbench_a_protocol-aware_security_benchmark_for_agent-to-agent_multi-agent_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A2ASecBench: A Protocol-Aware Security Benchmark for Agent-to-Agent Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a2asecbench_a_protocol-aware_security_benchmark_for_agent-to-agent_multi-agent_s/](https://papernotes.org/ICLR2026/llm_safety/a2asecbench_a_protocol-aware_security_benchmark_for_agent-to-agent_multi-agent_s/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LfdFnakqGJ](https://openreview.net/forum?id=LfdFnakqGJ)  
 **代码**: https://safo-lab.github.io/A2ASecBench/  

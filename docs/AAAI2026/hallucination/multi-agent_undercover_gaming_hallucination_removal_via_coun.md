@@ -12,8 +12,12 @@ tags:
   - "主动推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/multi-agent_undercover_gaming_hallucination_removal_via_coun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUG: Multi-agent Undercover Gaming — Hallucination Removal via Counterfactual Test for Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/multi-agent_undercover_gaming_hallucination_removal_via_coun/](https://papernotes.org/AAAI2026/hallucination/multi-agent_undercover_gaming_hallucination_removal_via_coun/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11182](https://arxiv.org/abs/2511.11182)  
 **代码**: [https://github.com/YongLD/MUG.git](https://github.com/YongLD/MUG.git)  

@@ -13,8 +13,12 @@ tags:
   - "评测对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking LLM-as-a-Judge for Long-Form Output Evaluation
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/](https://papernotes.org/EMNLP2026/llm_evaluation/benchmarking_llm_as_a_judge_for_long_form_output_evaluation/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.473/)  
 **代码**: [https://github.com/cjj826/LongJudgeBench](https://github.com/cjj826/LongJudgeBench)  

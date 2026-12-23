@@ -14,8 +14,12 @@ tags:
   - "tokenizer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/exposing_numeracy_gaps_a_benchmark_to_evaluate_fundamental_numerical_abilities_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing Numeracy Gaps: A Benchmark to Evaluate Fundamental Numerical Abilities in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/exposing_numeracy_gaps_a_benchmark_to_evaluate_fundamental_numerical_abilities_i/](https://papernotes.org/ACL2025/llm_evaluation/exposing_numeracy_gaps_a_benchmark_to_evaluate_fundamental_numerical_abilities_i/)  
 **会议**: ACL2025  
 **arXiv**: [2502.11075](https://arxiv.org/abs/2502.11075)  
 **代码**: [TreeAI-Lab/NumericBench](https://github.com/TreeAI-Lab/NumericBench)  

@@ -13,8 +13,12 @@ tags:
   - "counting benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/capture_evaluating_spatial_reasoning_in_vision_language_models_via_occluded_obje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAPTURe: Evaluating Spatial Reasoning in Vision Language Models via Occluded Object Counting
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/capture_evaluating_spatial_reasoning_in_vision_language_models_via_occluded_obje/](https://papernotes.org/ICCV2025/multimodal_vlm/capture_evaluating_spatial_reasoning_in_vision_language_models_via_occluded_obje/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.15485](https://arxiv.org/abs/2504.15485)  
 **代码**: [https://github.com/atinpothiraj/CAPTURe](https://github.com/atinpothiraj/CAPTURe)  

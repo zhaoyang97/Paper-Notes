@@ -13,8 +13,12 @@ tags:
   - "Hyperbolic Tangent Similarity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/magnitude_matters_a_superior_class_of_similarity_metrics_for_holistic_semantic_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Magnitude Matters: A Superior Class of Similarity Metrics for Holistic Semantic Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/magnitude_matters_a_superior_class_of_similarity_metrics_for_holistic_semantic_u/](https://papernotes.org/AAAI2026/information_retrieval/magnitude_matters_a_superior_class_of_similarity_metrics_for_holistic_semantic_u/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.19323](https://arxiv.org/abs/2509.19323)  
 **代码**: 待发布 (MIT License)  

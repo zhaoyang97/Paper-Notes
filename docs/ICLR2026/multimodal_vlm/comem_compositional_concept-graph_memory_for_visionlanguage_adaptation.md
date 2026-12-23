@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/comem_compositional_concept-graph_memory_for_visionlanguage_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMem: Compositional Concept-Graph Memory for Vision-Language Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/comem_compositional_concept-graph_memory_for_visionlanguage_adaptation/](https://papernotes.org/ICLR2026/multimodal_vlm/comem_compositional_concept-graph_memory_for_visionlanguage_adaptation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xp7wDU9JBW](https://openreview.net/forum?id=xp7wDU9JBW)  
 **代码**: 无  

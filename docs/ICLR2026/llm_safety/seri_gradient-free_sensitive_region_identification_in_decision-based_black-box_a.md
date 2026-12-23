@@ -13,8 +13,12 @@ tags:
   - "扰动优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/seri_gradient-free_sensitive_region_identification_in_decision-based_black-box_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeRI: Gradient-Free Sensitive Region Identification in Decision-Based Black-Box Attacks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/seri_gradient-free_sensitive_region_identification_in_decision-based_black-box_a/](https://papernotes.org/ICLR2026/llm_safety/seri_gradient-free_sensitive_region_identification_in_decision-based_black-box_a/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OQOmOIIX9F](https://openreview.net/forum?id=OQOmOIIX9F)  
 **代码**: https://github.com/BUPTAIOC/SeRI  

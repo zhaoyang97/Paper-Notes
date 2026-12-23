@@ -13,8 +13,12 @@ tags:
   - "不确定度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/representing_local_protein_environments_with_machine_learning_force_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representing Local Protein Environments with Machine Learning Force Fields
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/representing_local_protein_environments_with_machine_learning_force_fields/](https://papernotes.org/ICLR2026/computational_biology/representing_local_protein_environments_with_machine_learning_force_fields/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9ZogcRkhoG](https://openreview.net/forum?id=9ZogcRkhoG)  
 **代码**: https://github.com/mb012/MLFF_representation  

@@ -13,8 +13,12 @@ tags:
   - "跨模态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/asynchronous_matching_with_dynamic_sampling_for_multimodal_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asynchronous Matching with Dynamic Sampling for Multimodal Dataset Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/asynchronous_matching_with_dynamic_sampling_for_multimodal_dataset_distillation/](https://papernotes.org/ICLR2026/multimodal_vlm/asynchronous_matching_with_dynamic_sampling_for_multimodal_dataset_distillation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7SgSMKM2KF](https://openreview.net/forum?id=7SgSMKM2KF)  
 **代码**: 待确认  

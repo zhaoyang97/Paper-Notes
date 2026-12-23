@@ -13,8 +13,12 @@ tags:
   - "训练免费"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/cachequant_comprehensively_accelerated_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CacheQuant: Comprehensively Accelerated Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/cachequant_comprehensively_accelerated_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/cachequant_comprehensively_accelerated_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01323](https://arxiv.org/abs/2503.01323)  
 **代码**: 已开源（论文中提到）  

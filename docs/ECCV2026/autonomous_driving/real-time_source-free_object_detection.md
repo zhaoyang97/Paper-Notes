@@ -13,8 +13,12 @@ tags:
   - "伪标签融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/real-time_source-free_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Source-Free Object Detection
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/real-time_source-free_object_detection/](https://papernotes.org/ECCV2026/autonomous_driving/real-time_source-free_object_detection/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31834](https://arxiv.org/abs/2606.31834)  
 **代码**: [https://github.com/Sairam13001/RT-SFOD/](https://github.com/Sairam13001/RT-SFOD/)  

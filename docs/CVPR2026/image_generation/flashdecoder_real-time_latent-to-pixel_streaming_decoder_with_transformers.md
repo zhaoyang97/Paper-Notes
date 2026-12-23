@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flashdecoder_real-time_latent-to-pixel_streaming_decoder_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashDecoder: Real-Time Latent-to-Pixel Streaming Decoder with Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flashdecoder_real-time_latent-to-pixel_streaming_decoder_with_transformers/](https://papernotes.org/CVPR2026/image_generation/flashdecoder_real-time_latent-to-pixel_streaming_decoder_with_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_FlashDecoder_Real-Time_Latent-to-Pixel_Streaming_Decoder_with_Transformers_CVPR_2026_paper.html)  
 **代码**: 无  

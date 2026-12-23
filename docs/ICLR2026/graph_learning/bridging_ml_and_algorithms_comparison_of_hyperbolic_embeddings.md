@@ -14,8 +14,12 @@ tags:
   - "贪婪路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/bridging_ml_and_algorithms_comparison_of_hyperbolic_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging ML and Algorithms: Comparison of Hyperbolic Embeddings
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/bridging_ml_and_algorithms_comparison_of_hyperbolic_embeddings/](https://papernotes.org/ICLR2026/graph_learning/bridging_ml_and_algorithms_comparison_of_hyperbolic_embeddings/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vxiyM9HJw4](https://openreview.net/forum?id=vxiyM9HJw4)  
 **代码**: 待确认  

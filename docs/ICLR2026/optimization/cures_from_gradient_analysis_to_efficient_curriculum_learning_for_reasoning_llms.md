@@ -13,8 +13,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/cures_from_gradient_analysis_to_efficient_curriculum_learning_for_reasoning_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CurES: From Gradient Analysis to Efficient Curriculum Learning for Reasoning LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/cures_from_gradient_analysis_to_efficient_curriculum_learning_for_reasoning_llms/](https://papernotes.org/ICLR2026/optimization/cures_from_gradient_analysis_to_efficient_curriculum_learning_for_reasoning_llms/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QXrZ0Y3yGJ](https://openreview.net/forum?id=QXrZ0Y3yGJ)  
 **代码**: https://github.com/ZexuSun/CurES  

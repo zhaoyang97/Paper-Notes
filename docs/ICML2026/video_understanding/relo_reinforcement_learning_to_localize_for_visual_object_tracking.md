@@ -13,8 +13,12 @@ tags:
   - "时序 token 传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/relo_reinforcement_learning_to_localize_for_visual_object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RELO: Reinforcement Learning to Localize for Visual Object Tracking
 
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/relo_reinforcement_learning_to_localize_for_visual_object_tracking/](https://papernotes.org/ICML2026/video_understanding/relo_reinforcement_learning_to_localize_for_visual_object_tracking/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.07379](https://arxiv.org/abs/2605.07379)  
 **代码**: https://github.com/Multimedia-Analytics-Laboratory/RELO (有)  

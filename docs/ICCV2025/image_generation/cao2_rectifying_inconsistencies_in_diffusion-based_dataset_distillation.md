@@ -13,8 +13,12 @@ tags:
   - "隐空间优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/cao2_rectifying_inconsistencies_in_diffusion-based_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaO2: Rectifying Inconsistencies in Diffusion-Based Dataset Distillation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/cao2_rectifying_inconsistencies_in_diffusion-based_dataset_distillation/](https://papernotes.org/ICCV2025/image_generation/cao2_rectifying_inconsistencies_in_diffusion-based_dataset_distillation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.22637](https://arxiv.org/abs/2506.22637)  
 **代码**: [GitHub](https://github.com/hatchetProject/CaO2)  

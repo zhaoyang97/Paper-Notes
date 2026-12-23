@@ -13,8 +13,12 @@ tags:
   - "稀疏维度调优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/parameter-efficient_fine-tuning_of_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-Efficient Fine-Tuning of State Space Models
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/parameter-efficient_fine-tuning_of_state_space_models/](https://papernotes.org/ICML2025/model_compression/parameter-efficient_fine-tuning_of_state_space_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.09016](https://arxiv.org/abs/2410.09016)  
 **代码**: [GitHub](https://github.com/furiosa-ai/ssm-peft)  

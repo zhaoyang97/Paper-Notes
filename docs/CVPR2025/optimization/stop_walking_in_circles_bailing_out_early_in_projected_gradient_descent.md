@@ -13,8 +13,12 @@ tags:
   - "L∞约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/stop_walking_in_circles_bailing_out_early_in_projected_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Walking in Circles! Bailing Out Early in Projected Gradient Descent
 
+**网页版**: [https://papernotes.org/CVPR2025/optimization/stop_walking_in_circles_bailing_out_early_in_projected_gradient_descent/](https://papernotes.org/CVPR2025/optimization/stop_walking_in_circles_bailing_out_early_in_projected_gradient_descent/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19347](https://arxiv.org/abs/2503.19347)  
 **代码**: 无  

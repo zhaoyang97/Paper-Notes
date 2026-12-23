@@ -13,8 +13,12 @@ tags:
   - "可变形卷积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/gyro-based_deep_video_deblurring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gyro-based Deep Video Deblurring
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/gyro-based_deep_video_deblurring/](https://papernotes.org/CVPR2026/image_restoration/gyro-based_deep_video_deblurring/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rim_Gyro-based_Deep_Video_Deblurring_CVPR_2026_paper.html)  
 **代码**: http://cg.postech.ac.kr/research/GyroDVD （项目页，代码待确认）  

@@ -13,8 +13,12 @@ tags:
   - "材质编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/uni-renderer_unifying_rendering_and_inverse_rendering_via_dual_stream_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-Renderer: Unifying Rendering and Inverse Rendering via Dual Stream Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/uni-renderer_unifying_rendering_and_inverse_rendering_via_dual_stream_diffusion/](https://papernotes.org/CVPR2025/image_generation/uni-renderer_unifying_rendering_and_inverse_rendering_via_dual_stream_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.15050](https://arxiv.org/abs/2412.15050)  
 **代码**: 即将开源（论文承诺）  

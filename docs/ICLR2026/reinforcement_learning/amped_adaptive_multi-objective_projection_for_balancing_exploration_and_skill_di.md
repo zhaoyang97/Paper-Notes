@@ -13,8 +13,12 @@ tags:
   - "多目标RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMPED: Adaptive Multi-objective Projection for balancing Exploration and skill Diversification
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di/](https://papernotes.org/ICLR2026/reinforcement_learning/amped_adaptive_multi-objective_projection_for_balancing_exploration_and_skill_di/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.05980](https://arxiv.org/abs/2506.05980)  
 **代码**: [https://github.com/Cho-Geonwoo/amped](https://github.com/Cho-Geonwoo/amped)  

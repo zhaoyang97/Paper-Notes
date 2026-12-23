@@ -13,8 +13,12 @@ tags:
   - "社交博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/breaking_the_impasse_dual-scale_evolutionary_policy_training_for_social_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Impasse: Dual-Scale Evolutionary Policy Training for Social Language Agents
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/breaking_the_impasse_dual-scale_evolutionary_policy_training_for_social_language/](https://papernotes.org/ACL2026/reinforcement_learning/breaking_the_impasse_dual-scale_evolutionary_policy_training_for_social_language/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.08721](https://arxiv.org/abs/2605.08721)  
 **代码**: 待确认  

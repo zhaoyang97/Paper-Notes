@@ -13,8 +13,12 @@ tags:
   - "幻觉检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/simplevqa_multimodal_factuality_evaluation_for_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimpleVQA: Multimodal Factuality Evaluation for Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/simplevqa_multimodal_factuality_evaluation_for_multimodal_large_language_models/](https://papernotes.org/ICCV2025/multimodal_vlm/simplevqa_multimodal_factuality_evaluation_for_multimodal_large_language_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.13059](https://arxiv.org/abs/2502.13059)  
 **代码**: 无  

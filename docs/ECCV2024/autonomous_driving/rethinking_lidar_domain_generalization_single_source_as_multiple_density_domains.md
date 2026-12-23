@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/rethinking_lidar_domain_generalization_single_source_as_multiple_density_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking LiDAR Domain Generalization: Single Source as Multiple Density Domains
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/rethinking_lidar_domain_generalization_single_source_as_multiple_density_domains/](https://papernotes.org/ECCV2024/autonomous_driving/rethinking_lidar_domain_generalization_single_source_as_multiple_density_domains/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.12098](https://arxiv.org/abs/2312.12098)  
 **代码**: 有 ([https://github.com/dgist-cvlab/MultiDensityDG](https://github.com/dgist-cvlab/MultiDensityDG))  

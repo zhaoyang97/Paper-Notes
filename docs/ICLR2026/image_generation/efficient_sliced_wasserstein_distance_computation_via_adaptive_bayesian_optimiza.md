@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/efficient_sliced_wasserstein_distance_computation_via_adaptive_bayesian_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Sliced Wasserstein Distance Computation via Adaptive Bayesian Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/efficient_sliced_wasserstein_distance_computation_via_adaptive_bayesian_optimiza/](https://papernotes.org/ICLR2026/image_generation/efficient_sliced_wasserstein_distance_computation_via_adaptive_bayesian_optimiza/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6IZAOTfXUT](https://openreview.net/forum?id=6IZAOTfXUT)  
 **代码**: 论文称已提供可复现代码与固定随机种子（具体仓库链接见补充材料）  

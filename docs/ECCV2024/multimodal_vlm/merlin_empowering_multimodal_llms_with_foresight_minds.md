@@ -13,8 +13,12 @@ tags:
   - "视觉理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/merlin_empowering_multimodal_llms_with_foresight_minds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Merlin: Empowering Multimodal LLMs with Foresight Minds
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/merlin_empowering_multimodal_llms_with_foresight_minds/](https://papernotes.org/ECCV2024/multimodal_vlm/merlin_empowering_multimodal_llms_with_foresight_minds/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.00589](https://arxiv.org/abs/2312.00589)  
 **代码**: [GitHub](https://ahnsun.github.io/merlin)  

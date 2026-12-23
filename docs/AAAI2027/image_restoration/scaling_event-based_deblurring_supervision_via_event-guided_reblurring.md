@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_restoration/scaling_event-based_deblurring_supervision_via_event-guided_reblurring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Event-Based Deblurring Supervision via Event-Guided Reblurring
 
+**网页版**: [https://papernotes.org/AAAI2027/image_restoration/scaling_event-based_deblurring_supervision_via_event-guided_reblurring/](https://papernotes.org/AAAI2027/image_restoration/scaling_event-based_deblurring_supervision_via_event-guided_reblurring/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.10575](https://arxiv.org/abs/2612.10575)  
 **领域**: 图像恢复  

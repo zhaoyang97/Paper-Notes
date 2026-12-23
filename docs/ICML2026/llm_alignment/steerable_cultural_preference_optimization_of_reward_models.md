@@ -13,8 +13,12 @@ tags:
   - "偏好加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/steerable_cultural_preference_optimization_of_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steerable Cultural Preference Optimization of Reward Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/steerable_cultural_preference_optimization_of_reward_models/](https://papernotes.org/ICML2026/llm_alignment/steerable_cultural_preference_optimization_of_reward_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.18606](https://arxiv.org/abs/2606.18606)  
 **代码**: https://github.com/minsik-ai/Steerable-Cultural-Preference  

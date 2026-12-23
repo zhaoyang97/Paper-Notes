@@ -13,8 +13,12 @@ tags:
   - "语言条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/equact_an_se3-equivariant_multi-task_transformer_for_3d_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EquAct: An SE(3)-Equivariant Multi-Task Transformer for 3D Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/equact_an_se3-equivariant_multi-task_transformer_for_3d_robotic_manipulation/](https://papernotes.org/ICLR2026/robotics/equact_an_se3-equivariant_multi-task_transformer_for_3d_robotic_manipulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d1wuA8oIH0](https://openreview.net/forum?id=d1wuA8oIH0)  
 **代码**: [github.com/ZXP-S-works/EquAct](https://github.com/ZXP-S-works/EquAct)  

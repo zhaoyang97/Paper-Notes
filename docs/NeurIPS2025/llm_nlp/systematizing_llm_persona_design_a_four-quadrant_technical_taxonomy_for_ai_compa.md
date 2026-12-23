@@ -13,8 +13,12 @@ tags:
   - "Embodied Intelligence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Systematizing LLM Persona Design: A Four-Quadrant Technical Taxonomy for AI Companions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/](https://papernotes.org/NeurIPS2025/llm_nlp/systematizing_llm_persona_design_a_four-quadrant_technical_taxonomy_for_ai_compa/)  
 **会议**: NeurIPS 2025 (LLM Persona Workshop)  
 **arXiv**: [2511.02979](https://arxiv.org/abs/2511.02979)  
 **代码**: 无  

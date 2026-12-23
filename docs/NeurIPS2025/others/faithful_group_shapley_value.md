@@ -13,8 +13,12 @@ tags:
   - "可解释AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/faithful_group_shapley_value/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faithful Group Shapley Value
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/faithful_group_shapley_value/](https://papernotes.org/NeurIPS2025/others/faithful_group_shapley_value/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19013](https://arxiv.org/abs/2505.19013)  
 **代码**: [KiljaeL/Faithful_GSV](https://github.com/KiljaeL/Faithful_GSV)  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型去遮挡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/unihope_a_unified_approach_for_hand-only_and_hand-object_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniHOPE: A Unified Approach for Hand-Only and Hand-Object Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/unihope_a_unified_approach_for_hand-only_and_hand-object_pose_estimation/](https://papernotes.org/CVPR2025/human_understanding/unihope_a_unified_approach_for_hand-only_and_hand-object_pose_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.13303](https://arxiv.org/abs/2503.13303)  
 **代码**: [GitHub](https://github.com/JoyboyWang/UniHOPE_Pytorch)  

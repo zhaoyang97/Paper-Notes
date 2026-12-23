@@ -13,8 +13,12 @@ tags:
   - "临床试验预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/computational_biology/retrieve_to_explain_drug_target_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieve to Explain: Evidence-driven Predictions for Explainable Drug Target Identification
 
+**网页版**: [https://papernotes.org/ACL2025/computational_biology/retrieve_to_explain_drug_target_identification/](https://papernotes.org/ACL2025/computational_biology/retrieve_to_explain_drug_target_identification/)  
 **会议**: ACL 2025  
 **arXiv**: [2402.04068](https://arxiv.org/abs/2402.04068)  
 **领域**: 计算生物  

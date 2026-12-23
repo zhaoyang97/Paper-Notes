@@ -14,8 +14,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/e-vla_event-augmented_vision-language-action_model_for_dark_and_blurred_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-VLA: Event-Augmented Vision-Language-Action Model for Dark and Blurred Scenes
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/e-vla_event-augmented_vision-language-action_model_for_dark_and_blurred_scenes/](https://papernotes.org/ECCV2026/robotics/e-vla_event-augmented_vision-language-action_model_for_dark_and_blurred_scenes/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.04834](https://arxiv.org/abs/2604.04834)  
 **代码**: 待公开  

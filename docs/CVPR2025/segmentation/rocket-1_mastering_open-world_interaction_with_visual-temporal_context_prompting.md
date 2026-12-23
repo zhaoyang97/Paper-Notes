@@ -13,8 +13,12 @@ tags:
   - "层级智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/rocket-1_mastering_open-world_interaction_with_visual-temporal_context_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROCKET-1: Mastering Open-World Interaction with Visual-Temporal Context Prompting
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/rocket-1_mastering_open-world_interaction_with_visual-temporal_context_prompting/](https://papernotes.org/CVPR2025/segmentation/rocket-1_mastering_open-world_interaction_with_visual-temporal_context_prompting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.17856](https://arxiv.org/abs/2410.17856)  
 **代码**: [https://github.com/craftjarvis/ROCKET-1](https://github.com/craftjarvis/ROCKET-1)  

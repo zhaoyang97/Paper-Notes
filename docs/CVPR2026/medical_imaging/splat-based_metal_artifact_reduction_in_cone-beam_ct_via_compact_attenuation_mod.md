@@ -13,8 +13,12 @@ tags:
   - "可微重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/splat-based_metal_artifact_reduction_in_cone-beam_ct_via_compact_attenuation_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splat-Based Metal Artifact Reduction in Cone-Beam CT via Compact Attenuation Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/splat-based_metal_artifact_reduction_in_cone-beam_ct_via_compact_attenuation_mod/](https://papernotes.org/CVPR2026/medical_imaging/splat-based_metal_artifact_reduction_in_cone-beam_ct_via_compact_attenuation_mod/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Splat-Based_Metal_Artifact_Reduction_in_Cone-Beam_CT_via_Compact_Attenuation_CVPR_2026_paper.html)  
 **代码**: 无  

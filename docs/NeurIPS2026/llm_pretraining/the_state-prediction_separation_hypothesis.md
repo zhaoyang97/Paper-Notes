@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/the_state-prediction_separation_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The State-Prediction Separation Hypothesis
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/the_state-prediction_separation_hypothesis/](https://papernotes.org/NeurIPS2026/llm_pretraining/the_state-prediction_separation_hypothesis/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.01218](https://arxiv.org/abs/2607.01218)  
 **OpenReview**: [https://openreview.net/forum?id=nzCLgrnrNe](https://openreview.net/forum?id=nzCLgrnrNe)  

@@ -12,8 +12,12 @@ tags:
   - "类不平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/distilling_balanced_knowledge_from_a_biased_teacher/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Balanced Knowledge from a Biased Teacher
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/distilling_balanced_knowledge_from_a_biased_teacher/](https://papernotes.org/CVPR2026/model_compression/distilling_balanced_knowledge_from_a_biased_teacher/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.18496](https://arxiv.org/abs/2506.18496)  
 **代码**: 无  

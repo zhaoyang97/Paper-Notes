@@ -13,8 +13,12 @@ tags:
   - "去噪训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_restoration/harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HarmoniCa: Harmonizing Training and Inference for Better Feature Caching in Diffusion Transformer Acceleration
 
+**网页版**: [https://papernotes.org/ICML2025/image_restoration/harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu/](https://papernotes.org/ICML2025/image_restoration/harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.01723](https://arxiv.org/abs/2410.01723)  
 **代码**: [https://github.com/YSGuoUST/HarmoniCa](https://github.com/YSGuoUST/HarmoniCa)  

@@ -13,8 +13,12 @@ tags:
   - "防御机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/crafting_privacy-preserving_adversarial_examples_a_defense_against_membership_inf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Crafting Privacy-Preserving Adversarial Examples: A Defense Against Membership Inference
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/crafting_privacy-preserving_adversarial_examples_a_defense_against_membership_inf/](https://papernotes.org/ACL2025/llm_safety/crafting_privacy-preserving_adversarial_examples_a_defense_against_membership_inf/)  
 **会议**: ACL 2025  
 **领域**: 安全  
 **关键词**: 隐私保护、对抗样本、成员推理攻击、差分隐私、防御机制

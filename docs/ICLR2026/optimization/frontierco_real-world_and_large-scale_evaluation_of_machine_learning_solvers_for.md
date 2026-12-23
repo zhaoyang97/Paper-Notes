@@ -13,8 +13,12 @@ tags:
   - "LLM agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FrontierCO: Real-World and Large-Scale Evaluation of Machine Learning Solvers for Combinatorial Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for/](https://papernotes.org/ICLR2026/optimization/frontierco_real-world_and_large-scale_evaluation_of_machine_learning_solvers_for/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.16952](https://arxiv.org/abs/2505.16952)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/CO-Bench/FrontierCO)  

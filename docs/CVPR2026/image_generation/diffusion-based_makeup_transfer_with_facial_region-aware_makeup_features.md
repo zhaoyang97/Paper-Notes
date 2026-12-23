@@ -13,8 +13,12 @@ tags:
   - "ControlNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diffusion-based_makeup_transfer_with_facial_region-aware_makeup_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Based Makeup Transfer with Facial Region-Aware Makeup Features
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diffusion-based_makeup_transfer_with_facial_region-aware_makeup_features/](https://papernotes.org/CVPR2026/image_generation/diffusion-based_makeup_transfer_with_facial_region-aware_makeup_features/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Diffusion-Based_Makeup_Transfer_with_Facial_Region-Aware_Makeup_Features_CVPR_2026_paper.html)  
 **代码**: 未公开  

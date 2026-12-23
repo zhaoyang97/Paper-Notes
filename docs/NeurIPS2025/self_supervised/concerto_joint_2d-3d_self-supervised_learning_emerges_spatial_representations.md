@@ -13,8 +13,12 @@ tags:
   - "场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concerto: Joint 2D-3D Self-Supervised Learning Emerges Spatial Representations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/](https://papernotes.org/NeurIPS2025/self_supervised/concerto_joint_2d-3d_self-supervised_learning_emerges_spatial_representations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23607](https://arxiv.org/abs/2510.23607)  
 **代码**: [pointcept.github.io/Concerto](https://pointcept.github.io/Concerto)  

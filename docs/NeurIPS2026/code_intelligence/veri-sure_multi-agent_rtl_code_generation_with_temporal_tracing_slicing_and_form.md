@@ -13,8 +13,12 @@ tags:
   - "形式化验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/veri-sure_multi-agent_rtl_code_generation_with_temporal_tracing_slicing_and_form/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Veri-Sure: Multi-Agent RTL Code Generation with Temporal Tracing, Slicing and Formal Verification
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/veri-sure_multi-agent_rtl_code_generation_with_temporal_tracing_slicing_and_form/](https://papernotes.org/NeurIPS2026/code_intelligence/veri-sure_multi-agent_rtl_code_generation_with_temporal_tracing_slicing_and_form/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.19747](https://arxiv.org/abs/2601.19747)  
 **OpenReview**: [https://openreview.net/forum?id=b570WrnLlN](https://openreview.net/forum?id=b570WrnLlN)  

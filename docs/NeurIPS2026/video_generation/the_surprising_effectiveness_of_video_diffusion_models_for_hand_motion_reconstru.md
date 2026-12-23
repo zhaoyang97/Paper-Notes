@@ -13,8 +13,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/the_surprising_effectiveness_of_video_diffusion_models_for_hand_motion_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Surprising Effectiveness of Video Diffusion Models for Hand Motion Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/the_surprising_effectiveness_of_video_diffusion_models_for_hand_motion_reconstru/](https://papernotes.org/NeurIPS2026/video_generation/the_surprising_effectiveness_of_video_diffusion_models_for_hand_motion_reconstru/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.30308](https://arxiv.org/abs/2606.30308)  
 **OpenReview**: [https://openreview.net/forum?id=rbIH0DXMsW](https://openreview.net/forum?id=rbIH0DXMsW)  

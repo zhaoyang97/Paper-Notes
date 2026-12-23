@@ -7,8 +7,12 @@ tags:
   - "安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/rethinking_target_label_conditioning_in_adversarial_attacks_a_2d_tensor-guided_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Target Label Conditioning in Adversarial Attacks: A 2D Tensor-Guided Generative Approach
 
+- **网页版**: [https://papernotes.org/AAAI2026/llm_safety/rethinking_target_label_conditioning_in_adversarial_attacks_a_2d_tensor-guided_g/](https://papernotes.org/AAAI2026/llm_safety/rethinking_target_label_conditioning_in_adversarial_attacks_a_2d_tensor-guided_g/)
 - **会议**: AAAI 2026
 - **arXiv**: [2504.14137](https://arxiv.org/abs/2504.14137)
 - **代码**: [GitHub - TemenosMistral/TGAF](https://github.com/TemenosMistral/TGAF)

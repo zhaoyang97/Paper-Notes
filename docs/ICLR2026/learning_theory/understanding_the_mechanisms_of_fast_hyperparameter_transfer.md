@@ -14,8 +14,12 @@ tags:
   - "损失分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/understanding_the_mechanisms_of_fast_hyperparameter_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 理解快速超参迁移的机制
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/understanding_the_mechanisms_of_fast_hyperparameter_transfer/](https://papernotes.org/ICLR2026/learning_theory/understanding_the_mechanisms_of_fast_hyperparameter_transfer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q7mLKxQ8qk](https://openreview.net/forum?id=Q7mLKxQ8qk)  
 **领域**: 深度学习理论 / 优化动力学  

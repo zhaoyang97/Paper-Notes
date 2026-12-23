@@ -13,8 +13,12 @@ tags:
   - "OpenStreetMap"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/moneta_multimodal_industry_classification_through_geographic_information_with_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MONETA: Multimodal Industry Classification through Geographic Information with Multi Agent Systems
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/moneta_multimodal_industry_classification_through_geographic_information_with_mu/](https://papernotes.org/ACL2026/multimodal_vlm/moneta_multimodal_industry_classification_through_geographic_information_with_mu/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.07956](https://arxiv.org/abs/2604.07956)  
 **代码**: [GitHub](https://github.com/trusthlt/Moneta)  

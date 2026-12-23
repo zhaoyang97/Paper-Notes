@@ -13,8 +13,12 @@ tags:
   - "空间VQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniUGG: Unified 3D Understanding and Generation via Geometric-Semantic Encoding
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/](https://papernotes.org/ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XbMp83tvK7](https://openreview.net/forum?id=XbMp83tvK7)  
 **项目页**: [https://fudan-zvg.github.io/UniUGG](https://fudan-zvg.github.io/UniUGG)  

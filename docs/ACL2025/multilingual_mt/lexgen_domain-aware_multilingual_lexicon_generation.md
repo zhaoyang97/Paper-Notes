@@ -13,8 +13,12 @@ tags:
   - "印度语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/lexgen_domain-aware_multilingual_lexicon_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LexGen: Domain-aware Multilingual Lexicon Generation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/lexgen_domain-aware_multilingual_lexicon_generation/](https://papernotes.org/ACL2025/multilingual_mt/lexgen_domain-aware_multilingual_lexicon_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2405.11200](https://arxiv.org/abs/2405.11200)  
 **代码**: 无  

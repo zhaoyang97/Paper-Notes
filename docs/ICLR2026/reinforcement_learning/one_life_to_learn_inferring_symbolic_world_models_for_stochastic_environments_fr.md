@@ -13,8 +13,12 @@ tags:
   - "Crafter"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/one_life_to_learn_inferring_symbolic_world_models_for_stochastic_environments_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Life to Learn: Inferring Symbolic World Models for Stochastic Environments from Unguided Exploration
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/one_life_to_learn_inferring_symbolic_world_models_for_stochastic_environments_fr/](https://papernotes.org/ICLR2026/reinforcement_learning/one_life_to_learn_inferring_symbolic_world_models_for_stochastic_environments_fr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UQ36IrVCw2](https://openreview.net/forum?id=UQ36IrVCw2)  
 **代码**: https://onelife-worldmodel.github.io  

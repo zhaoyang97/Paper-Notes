@@ -14,8 +14,12 @@ tags:
   - "FLUX-Kontext"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/edit_in_2d_verify_in_3d_reinforcement_learning_for_multi-view_consistent_scene_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit in 2D, Verify in 3D: Reinforcement Learning for Multi-view Consistent Scene Editing
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/edit_in_2d_verify_in_3d_reinforcement_learning_for_multi-view_consistent_scene_e/](https://papernotes.org/ECCV2026/image_generation/edit_in_2d_verify_in_3d_reinforcement_learning_for_multi-view_consistent_scene_e/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.03143](https://arxiv.org/abs/2603.03143)  
 **代码**: 将开源  

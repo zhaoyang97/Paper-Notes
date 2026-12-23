@@ -13,8 +13,12 @@ tags:
   - "无训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/selfelicit_evidence_highlighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SelfElicit: Your Language Model Secretly Knows Where is the Relevant Evidence
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/selfelicit_evidence_highlighting/](https://papernotes.org/ACL2025/llm_nlp/selfelicit_evidence_highlighting/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.08767](https://arxiv.org/abs/2502.08767)  
 **代码**: [ZhiningLiu1998/SelfElicit](https://github.com/ZhiningLiu1998/SelfElicit)  

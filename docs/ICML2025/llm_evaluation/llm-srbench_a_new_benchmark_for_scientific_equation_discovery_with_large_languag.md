@@ -13,8 +13,12 @@ tags:
   - "方程变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/llm-srbench_a_new_benchmark_for_scientific_equation_discovery_with_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-SRBench: A New Benchmark for Scientific Equation Discovery with LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/llm-srbench_a_new_benchmark_for_scientific_equation_discovery_with_large_languag/](https://papernotes.org/ICML2025/llm_evaluation/llm-srbench_a_new_benchmark_for_scientific_equation_discovery_with_large_languag/)  
 **会议**: ICML2025 Oral  
 **arXiv**: [2504.10415](https://arxiv.org/abs/2504.10415)  
 **代码**: [GitHub - LLM-SRBench](https://github.com/deep-symbolic-mathematics/llm-srbench)  

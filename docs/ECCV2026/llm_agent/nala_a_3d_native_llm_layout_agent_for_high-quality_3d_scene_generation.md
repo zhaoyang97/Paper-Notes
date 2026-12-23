@@ -13,8 +13,12 @@ tags:
   - "粗到细预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_agent/nala_a_3d_native_llm_layout_agent_for_high-quality_3d_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NaLA: A 3D Native LLM Layout Agent for High-quality 3D Scene Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/llm_agent/nala_a_3d_native_llm_layout_agent_for_high-quality_3d_scene_generation/](https://papernotes.org/ECCV2026/llm_agent/nala_a_3d_native_llm_layout_agent_for_high-quality_3d_scene_generation/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.29395](https://arxiv.org/abs/2606.29395)  
 **项目页**: https://adamcwan.github.io/NaLA/  

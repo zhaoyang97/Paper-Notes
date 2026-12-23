@@ -13,8 +13,12 @@ tags:
   - "modality-agnostic benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/geommotif_a_benchmark_for_arbitrary_geometric_preservation_in_protein_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeomMotif: A Benchmark for Arbitrary Geometric Preservation in Protein Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/geommotif_a_benchmark_for_arbitrary_geometric_preservation_in_protein_generation/](https://papernotes.org/ICLR2026/computational_biology/geommotif_a_benchmark_for_arbitrary_geometric_preservation_in_protein_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=b4C3zAzRgH](https://openreview.net/forum?id=b4C3zAzRgH)  
 **代码**: [GitHub + HuggingFace 数据集](https://openreview.net/forum?id=b4C3zAzRgH)（论文提供）  

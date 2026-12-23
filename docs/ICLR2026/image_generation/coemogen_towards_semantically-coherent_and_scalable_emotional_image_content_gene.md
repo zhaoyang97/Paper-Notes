@@ -13,8 +13,12 @@ tags:
   - "HiLoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/coemogen_towards_semantically-coherent_and_scalable_emotional_image_content_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoEmoGen: Towards Semantically-Coherent and Scalable Emotional Image Content Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/coemogen_towards_semantically-coherent_and_scalable_emotional_image_content_gene/](https://papernotes.org/ICLR2026/image_generation/coemogen_towards_semantically-coherent_and_scalable_emotional_image_content_gene/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PTzByqd0aJ](https://openreview.net/forum?id=PTzByqd0aJ)  
 **代码**: https://github.com/yuankaishen2001/CoEmoGen  

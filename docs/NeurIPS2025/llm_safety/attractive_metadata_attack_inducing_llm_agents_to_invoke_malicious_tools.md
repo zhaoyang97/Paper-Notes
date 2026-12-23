@@ -13,8 +13,12 @@ tags:
   - "MCP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/attractive_metadata_attack_inducing_llm_agents_to_invoke_malicious_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attractive Metadata Attack: Inducing LLM Agents to Invoke Malicious Tools
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/attractive_metadata_attack_inducing_llm_agents_to_invoke_malicious_tools/](https://papernotes.org/NeurIPS2025/llm_safety/attractive_metadata_attack_inducing_llm_agents_to_invoke_malicious_tools/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.02110](https://arxiv.org/abs/2508.02110)  
 **代码**: [https://github.com/SEAIC-M/AMA](https://github.com/SEAIC-M/AMA)  

@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/sepllm_accelerate_large_language_models_by_compressing_one_segment_into_one_sepa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SepLLM: Accelerate Large Language Models by Compressing One Segment into One Separator
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/sepllm_accelerate_large_language_models_by_compressing_one_segment_into_one_sepa/](https://papernotes.org/ICML2025/model_compression/sepllm_accelerate_large_language_models_by_compressing_one_segment_into_one_sepa/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.12094](https://arxiv.org/abs/2412.12094)  
 **代码**: [项目主页](https://sepllm.github.io)  

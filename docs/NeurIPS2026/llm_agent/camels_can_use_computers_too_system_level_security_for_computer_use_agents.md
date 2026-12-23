@@ -13,8 +13,12 @@ tags:
   - "分支操纵攻击 (Branch Steering)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAMELS Can Use Computers Too: System-Level Security for Computer Use Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/](https://papernotes.org/NeurIPS2026/llm_agent/camels_can_use_computers_too_system_level_security_for_computer_use_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.09923](https://arxiv.org/abs/2601.09923)  
 **代码**: [https://github.com/cleverhans-lab/camel-cua](https://github.com/cleverhans-lab/camel-cua)  

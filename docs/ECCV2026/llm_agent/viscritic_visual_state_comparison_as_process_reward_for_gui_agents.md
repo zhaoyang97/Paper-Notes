@@ -13,8 +13,12 @@ tags:
   - "弱监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_agent/viscritic_visual_state_comparison_as_process_reward_for_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisCritic: Visual State Comparison as Process Reward for GUI Agents
 
+**网页版**: [https://papernotes.org/ECCV2026/llm_agent/viscritic_visual_state_comparison_as_process_reward_for_gui_agents/](https://papernotes.org/ECCV2026/llm_agent/viscritic_visual_state_comparison_as_process_reward_for_gui_agents/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.24525](https://arxiv.org/abs/2606.24525)  
 **代码**: 未开源  

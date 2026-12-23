@@ -13,8 +13,12 @@ tags:
   - "系统性评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/on_test-time_scaling_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Test-Time Scaling for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/on_test-time_scaling_for_vision-language_models/](https://papernotes.org/ECCV2026/vlm_reasoning/on_test-time_scaling_for_vision-language_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28864](https://arxiv.org/abs/2606.28864)   
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "SCF acceleration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/high-order_equivariant_flow_matching_for_density_functional_theory_hamiltonian_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-order Equivariant Flow Matching for Density Functional Theory Hamiltonian Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/high-order_equivariant_flow_matching_for_density_functional_theory_hamiltonian_p/](https://papernotes.org/NeurIPS2025/physics/high-order_equivariant_flow_matching_for_density_functional_theory_hamiltonian_p/)  
 **会议**: NEURIPS2025 Spotlight  
 **arXiv**: [2505.18817](https://arxiv.org/abs/2505.18817)  
 **代码**: [seongsukim-ml/QHFlow](https://github.com/seongsukim-ml/QHFlow)  

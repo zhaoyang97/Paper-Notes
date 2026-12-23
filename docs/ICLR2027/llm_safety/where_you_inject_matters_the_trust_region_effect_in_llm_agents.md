@@ -13,8 +13,12 @@ tags:
   - "强化学习红队"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/where_you_inject_matters_the_trust_region_effect_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where You Inject Matters: The Trust Region Effect in LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/where_you_inject_matters_the_trust_region_effect_in_llm_agents/](https://papernotes.org/ICLR2027/llm_safety/where_you_inject_matters_the_trust_region_effect_in_llm_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.38867](https://arxiv.org/abs/2610.38867)  
 **OpenReview**: [https://openreview.net/forum?id=7aSYWuCuYK](https://openreview.net/forum?id=7aSYWuCuYK)  

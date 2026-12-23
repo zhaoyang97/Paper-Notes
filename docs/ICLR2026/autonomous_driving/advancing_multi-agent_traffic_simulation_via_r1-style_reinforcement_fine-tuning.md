@@ -13,8 +13,12 @@ tags:
   - "策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/advancing_multi-agent_traffic_simulation_via_r1-style_reinforcement_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMART-R1: Advancing Multi-agent Traffic Simulation via R1-Style Reinforcement Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/advancing_multi-agent_traffic_simulation_via_r1-style_reinforcement_fine-tuning/](https://papernotes.org/ICLR2026/autonomous_driving/advancing_multi-agent_traffic_simulation_via_r1-style_reinforcement_fine-tuning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23993](https://arxiv.org/abs/2509.23993)  
 **代码**: 无  

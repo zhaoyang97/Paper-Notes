@@ -13,8 +13,12 @@ tags:
   - "文本到图像检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/highlighting_what_matters_promptable_embeddings_for_attribute-focused_image_retr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Highlighting What Matters: Promptable Embeddings for Attribute-Focused Image Retrieval
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/highlighting_what_matters_promptable_embeddings_for_attribute-focused_image_retr/](https://papernotes.org/NeurIPS2025/image_generation/highlighting_what_matters_promptable_embeddings_for_attribute-focused_image_retr/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15877](https://arxiv.org/abs/2505.15877)  
 **作者**: Siting Li, Xiang Gao, Simon Shaolei Du

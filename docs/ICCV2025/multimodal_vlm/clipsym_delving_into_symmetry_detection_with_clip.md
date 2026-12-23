@@ -13,8 +13,12 @@ tags:
   - "G-卷积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/clipsym_delving_into_symmetry_detection_with_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIPSym: Delving into Symmetry Detection with CLIP
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/clipsym_delving_into_symmetry_detection_with_clip/](https://papernotes.org/ICCV2025/multimodal_vlm/clipsym_delving_into_symmetry_detection_with_clip/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.14197](https://arxiv.org/abs/2508.14197)  
 **代码**: [https://github.com/timyoung2333/CLIPSym](https://github.com/timyoung2333/CLIPSym)  

@@ -13,8 +13,12 @@ tags:
   - "近似注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/dyllm_efficient_diffusion_llm_inference_via_saliency-based_token_selection_and_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DyLLM: Efficient Diffusion LLM Inference via Saliency-based Token Selection and Partial Attention
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/dyllm_efficient_diffusion_llm_inference_via_saliency-based_token_selection_and_p/](https://papernotes.org/ICML2026/image_restoration/dyllm_efficient_diffusion_llm_inference_via_saliency-based_token_selection_and_p/)  
 **会议**: ICML2026  
 **arXiv**: [2603.08026](https://arxiv.org/abs/2603.08026)  
 **代码**: https://github.com/scale-snu/DyLLM.git (有)  

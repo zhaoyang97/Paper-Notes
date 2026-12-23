@@ -13,8 +13,12 @@ tags:
   - "多任务评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/training_language_model_to_critique_for_better_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Language Model to Critique for Better Refinement
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/training_language_model_to_critique_for_better_refinement/](https://papernotes.org/ACL2025/llm_nlp/training_language_model_to_critique_for_better_refinement/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.22157](https://arxiv.org/abs/2506.22157)  
 **代码**: [https://github.com/publicstaticvo/critique](https://github.com/publicstaticvo/critique)  

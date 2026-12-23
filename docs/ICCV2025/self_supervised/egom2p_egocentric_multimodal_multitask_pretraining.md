@@ -16,8 +16,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoM2P: Egocentric Multimodal Multitask Pretraining
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/](https://papernotes.org/ICCV2025/self_supervised/egom2p_egocentric_multimodal_multitask_pretraining/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.07886](https://arxiv.org/abs/2506.07886)  
 **代码**: [项目页](https://egom2p.github.io/)  

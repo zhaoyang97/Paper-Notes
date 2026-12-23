@@ -12,8 +12,12 @@ tags:
   - "全自动化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/instruction-tuning_data_synthesis_from_scratch_via_web_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instruction-Tuning Data Synthesis from Scratch via Web Reconstruction
 
+**网页版**: [https://papernotes.org/ACL2025/others/instruction-tuning_data_synthesis_from_scratch_via_web_reconstruction/](https://papernotes.org/ACL2025/others/instruction-tuning_data_synthesis_from_scratch_via_web_reconstruction/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.15573](https://arxiv.org/abs/2504.15573)  
 **代码**: [GitHub](https://github.com/YJiangcm/WebR)  

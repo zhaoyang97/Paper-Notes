@@ -13,8 +13,12 @@ tags:
   - "评审多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/stop_automating_peer_review_without_rigorous_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Automating Peer Review Without Rigorous Evaluation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/stop_automating_peer_review_without_rigorous_evaluation/](https://papernotes.org/ICML2026/llm_nlp/stop_automating_peer_review_without_rigorous_evaluation/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.03202](https://arxiv.org/abs/2605.03202)  
 **代码**: 无  

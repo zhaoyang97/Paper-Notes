@@ -13,8 +13,12 @@ tags:
   - "收敛理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/adaptive_sharpness-aware_minimization_with_a_polyak-type_step_size_a_theory-grou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Sharpness-Aware Minimization with a Polyak-type Step size: A Theory-Grounded Scheduler
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/adaptive_sharpness-aware_minimization_with_a_polyak-type_step_size_a_theory-grou/](https://papernotes.org/ICML2026/optimization/adaptive_sharpness-aware_minimization_with_a_polyak-type_step_size_a_theory-grou/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01827](https://arxiv.org/abs/2606.01827)  
 **代码**: https://github.com/dimitris-oik/sam_sps  

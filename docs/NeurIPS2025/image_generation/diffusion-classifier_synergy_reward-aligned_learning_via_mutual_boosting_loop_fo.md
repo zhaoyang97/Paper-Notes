@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/diffusion-classifier_synergy_reward-aligned_learning_via_mutual_boosting_loop_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Classifier Synergy: Reward-Aligned Learning via Mutual Boosting Loop for FSCIL
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/diffusion-classifier_synergy_reward-aligned_learning_via_mutual_boosting_loop_fo/](https://papernotes.org/NeurIPS2025/image_generation/diffusion-classifier_synergy_reward-aligned_learning_via_mutual_boosting_loop_fo/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2510.03608](https://arxiv.org/abs/2510.03608)  
 **代码**: 无  

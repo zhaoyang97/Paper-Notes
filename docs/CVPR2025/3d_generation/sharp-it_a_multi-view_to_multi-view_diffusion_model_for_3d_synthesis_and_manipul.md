@@ -13,8 +13,12 @@ tags:
   - "3D编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/sharp-it_a_multi-view_to_multi-view_diffusion_model_for_3d_synthesis_and_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharp-It: A Multi-view to Multi-view Diffusion Model for 3D Synthesis and Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/sharp-it_a_multi-view_to_multi-view_diffusion_model_for_3d_synthesis_and_manipul/](https://papernotes.org/CVPR2025/3d_generation/sharp-it_a_multi-view_to_multi-view_diffusion_model_for_3d_synthesis_and_manipul/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.02631](https://arxiv.org/abs/2412.02631)  
 **代码**: [项目页面](https://yiftachede.github.io/Sharp-It/)  

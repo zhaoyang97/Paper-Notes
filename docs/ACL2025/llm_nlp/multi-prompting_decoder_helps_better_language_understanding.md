@@ -13,8 +13,12 @@ tags:
   - "output-side adaptation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/multi-prompting_decoder_helps_better_language_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Prompting Decoder Helps Better Language Understanding
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/multi-prompting_decoder_helps_better_language_understanding/](https://papernotes.org/ACL2025/llm_nlp/multi-prompting_decoder_helps_better_language_understanding/)  
 **会议**: ACL2025  
 **arXiv**: [2406.06279](https://arxiv.org/abs/2406.06279)  
 **代码**: 待确认  

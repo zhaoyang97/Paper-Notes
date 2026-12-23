@@ -13,8 +13,12 @@ tags:
   - "steering vectors"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/the_hawthorne_effect_in_reasoning_models_evaluating_and_steering_test_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Hawthorne Effect in Reasoning Models: Evaluating and Steering Test Awareness
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/the_hawthorne_effect_in_reasoning_models_evaluating_and_steering_test_awareness/](https://papernotes.org/NeurIPS2025/llm_reasoning/the_hawthorne_effect_in_reasoning_models_evaluating_and_steering_test_awareness/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.14617](https://arxiv.org/abs/2505.14617)  
 **代码**: [microsoft/Test_Awareness_Steering](https://github.com/microsoft/Test_Awareness_Steering)  

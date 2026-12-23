@@ -14,8 +14,12 @@ tags:
   - "损失重加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/hmar_efficient_hierarchical_masked_auto-regressive_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HMAR: Efficient Hierarchical Masked Auto-Regressive Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/hmar_efficient_hierarchical_masked_auto-regressive_image_generation/](https://papernotes.org/CVPR2025/image_generation/hmar_efficient_hierarchical_masked_auto-regressive_image_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.04421](https://arxiv.org/abs/2506.04421)  
 **代码**: 无  

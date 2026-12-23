@@ -13,8 +13,12 @@ tags:
   - "数据造假防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/a_cramrvon_mises_approach_to_incentivizing_truthful_data_sha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Cramér–von Mises Approach to Incentivizing Truthful Data Sharing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/a_cramrvon_mises_approach_to_incentivizing_truthful_data_sha/](https://papernotes.org/NeurIPS2025/llm_safety/a_cramrvon_mises_approach_to_incentivizing_truthful_data_sha/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07272](https://arxiv.org/abs/2506.07272)  
 **代码**: 无  

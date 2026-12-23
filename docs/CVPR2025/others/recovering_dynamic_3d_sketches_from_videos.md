@@ -13,8 +13,12 @@ tags:
   - "运动表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/recovering_dynamic_3d_sketches_from_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recovering Dynamic 3D Sketches from Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/others/recovering_dynamic_3d_sketches_from_videos/](https://papernotes.org/CVPR2025/others/recovering_dynamic_3d_sketches_from_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20321](https://arxiv.org/abs/2503.20321)  
 **代码**: [https://jaeah.me/liv3stroke_web](https://jaeah.me/liv3stroke_web) (项目页面)  

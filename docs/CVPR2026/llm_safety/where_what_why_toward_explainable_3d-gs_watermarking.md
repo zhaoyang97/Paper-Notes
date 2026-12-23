@@ -13,8 +13,12 @@ tags:
   - "鲁棒嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/where_what_why_toward_explainable_3d-gs_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where, What, Why: Toward Explainable 3D-GS Watermarking
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/where_what_why_toward_explainable_3d-gs_watermarking/](https://papernotes.org/CVPR2026/llm_safety/where_what_why_toward_explainable_3d-gs_watermarking/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.08809](https://arxiv.org/abs/2603.08809)  
 **作者**: Mingshu Cai (Waseda University), Jiajun Li (Southeast University), Osamu Yoshie, Yuya Ieiri, Yixuan Li (NTU)

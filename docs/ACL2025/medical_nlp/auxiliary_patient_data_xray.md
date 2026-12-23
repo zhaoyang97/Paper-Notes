@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/auxiliary_patient_data_xray/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Impact of Auxiliary Patient Data on Automated Chest X-Ray Report Generation and How to Incorporate It
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/auxiliary_patient_data_xray/](https://papernotes.org/ACL2025/medical_nlp/auxiliary_patient_data_xray/)  
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2406.13181](https://arxiv.org/abs/2406.13181)  
 **代码**: [GitHub (匿名)](https://anonymous.4open.science/r/anon-D83E) | [HuggingFace Model](https://huggingface.co/aehrc/cxrmate)  

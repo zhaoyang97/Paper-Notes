@@ -14,8 +14,12 @@ tags:
   - "声调语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/akan_cinematic_emotions_ace_a_multimodal_multi-party_dataset_for_emotion_recogni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AkaCE: A Multimodal Multi-party Dataset for Emotion Recognition in Movie Dialogues
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/akan_cinematic_emotions_ace_a_multimodal_multi-party_dataset_for_emotion_recogni/](https://papernotes.org/ACL2025/multimodal_vlm/akan_cinematic_emotions_ace_a_multimodal_multi-party_dataset_for_emotion_recogni/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.10973](https://arxiv.org/abs/2502.10973)  
 **代码**: [GitHub](https://github.com/dsasu1/AkaCE)  

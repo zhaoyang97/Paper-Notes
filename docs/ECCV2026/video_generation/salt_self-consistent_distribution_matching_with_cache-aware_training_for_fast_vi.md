@@ -12,8 +12,12 @@ tags:
   - "KV缓存感知训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/salt_self-consistent_distribution_matching_with_cache-aware_training_for_fast_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Salt: Self-Consistent Distribution Matching with Cache-Aware Training for Fast Video Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/salt_self-consistent_distribution_matching_with_cache-aware_training_for_fast_vi/](https://papernotes.org/ECCV2026/video_generation/salt_self-consistent_distribution_matching_with_cache-aware_training_for_fast_vi/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.03118](https://arxiv.org/abs/2604.03118)  
 **代码**: 待确认  

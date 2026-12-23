@@ -13,8 +13,12 @@ tags:
   - "未来帧预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/futuresightdrive_thinking_visually_with_spatiotemporal_cot_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FutureSightDrive: Thinking Visually with Spatio-Temporal CoT for Autonomous Driving
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/futuresightdrive_thinking_visually_with_spatiotemporal_cot_f/](https://papernotes.org/NeurIPS2025/autonomous_driving/futuresightdrive_thinking_visually_with_spatiotemporal_cot_f/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.17685](https://arxiv.org/abs/2505.17685)  
 **代码**: [GitHub](https://github.com/MIV-XJTU/FSDrive)  

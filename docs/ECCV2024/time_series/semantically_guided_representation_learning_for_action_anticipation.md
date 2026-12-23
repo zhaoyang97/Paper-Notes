@@ -13,8 +13,12 @@ tags:
   - "几何关联迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantically Guided Representation Learning For Action Anticipation
 
+**网页版**: [https://papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/](https://papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.02309](https://arxiv.org/abs/2407.02309)  
 **代码**: [github.com/ADiko1997/S-GEAR](https://github.com/ADiko1997/S-GEAR)  

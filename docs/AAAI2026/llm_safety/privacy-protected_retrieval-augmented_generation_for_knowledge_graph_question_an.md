@@ -13,8 +13,12 @@ tags:
   - "LLM隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/privacy-protected_retrieval-augmented_generation_for_knowledge_graph_question_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Privacy-protected Retrieval-Augmented Generation for Knowledge Graph Question Answering
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/privacy-protected_retrieval-augmented_generation_for_knowledge_graph_question_an/](https://papernotes.org/AAAI2026/llm_safety/privacy-protected_retrieval-augmented_generation_for_knowledge_graph_question_an/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.08785](https://arxiv.org/abs/2508.08785)  
 **代码**: [https://github.com/NLPGM/ARoG](https://github.com/NLPGM/ARoG)  

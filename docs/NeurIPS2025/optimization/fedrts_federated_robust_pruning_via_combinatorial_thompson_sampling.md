@@ -13,8 +13,12 @@ tags:
   - "稀疏训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/fedrts_federated_robust_pruning_via_combinatorial_thompson_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedRTS: Federated Robust Pruning via Combinatorial Thompson Sampling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/fedrts_federated_robust_pruning_via_combinatorial_thompson_sampling/](https://papernotes.org/NeurIPS2025/optimization/fedrts_federated_robust_pruning_via_combinatorial_thompson_sampling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.19122](https://arxiv.org/abs/2501.19122)  
 **代码**: [GitHub](https://github.com/Little0o0/FedRTS)  

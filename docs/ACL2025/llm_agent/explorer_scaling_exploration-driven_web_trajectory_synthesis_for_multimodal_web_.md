@@ -13,8 +13,12 @@ tags:
   - "多智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/explorer_scaling_exploration-driven_web_trajectory_synthesis_for_multimodal_web_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explorer: Scaling Exploration-Driven Web Trajectory Synthesis for Multimodal Web Agents
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/explorer_scaling_exploration-driven_web_trajectory_synthesis_for_multimodal_web_/](https://papernotes.org/ACL2025/llm_agent/explorer_scaling_exploration-driven_web_trajectory_synthesis_for_multimodal_web_/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11357](https://arxiv.org/abs/2502.11357)  
 **代码**: [https://osu-nlp-group.github.io/Explorer/](https://osu-nlp-group.github.io/Explorer/)  

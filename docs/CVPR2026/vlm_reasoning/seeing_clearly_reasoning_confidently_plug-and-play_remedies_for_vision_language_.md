@@ -13,8 +13,12 @@ tags:
   - "VLM鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/seeing_clearly_reasoning_confidently_plug-and-play_remedies_for_vision_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Clearly, Reasoning Confidently: Plug-and-Play Remedies for Vision Language Model Blindness
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/seeing_clearly_reasoning_confidently_plug-and-play_remedies_for_vision_language_/](https://papernotes.org/CVPR2026/vlm_reasoning/seeing_clearly_reasoning_confidently_plug-and-play_remedies_for_vision_language_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19615](https://arxiv.org/abs/2602.19615)  
 **代码**: 无  

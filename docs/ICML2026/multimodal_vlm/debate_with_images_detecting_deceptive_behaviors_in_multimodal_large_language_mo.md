@@ -13,8 +13,12 @@ tags:
   - "Cohen's kappa"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/debate_with_images_detecting_deceptive_behaviors_in_multimodal_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debate with Images: Detecting Deceptive Behaviors in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/debate_with_images_detecting_deceptive_behaviors_in_multimodal_large_language_mo/](https://papernotes.org/ICML2026/multimodal_vlm/debate_with_images_detecting_deceptive_behaviors_in_multimodal_large_language_mo/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.00349](https://arxiv.org/abs/2512.00349)  
 **代码**: 暂未公开  

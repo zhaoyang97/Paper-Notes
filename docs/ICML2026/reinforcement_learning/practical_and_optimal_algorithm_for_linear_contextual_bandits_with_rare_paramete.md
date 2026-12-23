@@ -13,8 +13,12 @@ tags:
   - "G-optimal design"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/practical_and_optimal_algorithm_for_linear_contextual_bandits_with_rare_paramete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Practical and Optimal Algorithm for Linear Contextual Bandits with Rare Parameter Updates
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/practical_and_optimal_algorithm_for_linear_contextual_bandits_with_rare_paramete/](https://papernotes.org/ICML2026/reinforcement_learning/practical_and_optimal_algorithm_for_linear_contextual_bandits_with_rare_paramete/)  
 **会议**: ICML2026  
 **arXiv**: [2606.00984](https://arxiv.org/abs/2606.00984)  
 **代码**: 待确认  

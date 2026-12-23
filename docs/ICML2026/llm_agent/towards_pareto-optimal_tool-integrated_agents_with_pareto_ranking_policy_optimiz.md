@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/towards_pareto-optimal_tool-integrated_agents_with_pareto_ranking_policy_optimiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Pareto-Optimal Tool-Integrated Agents with Pareto Ranking Policy Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/towards_pareto-optimal_tool-integrated_agents_with_pareto_ranking_policy_optimiz/](https://papernotes.org/ICML2026/llm_agent/towards_pareto-optimal_tool-integrated_agents_with_pareto_ranking_policy_optimiz/)  
 **会议**: ICML2026  
 **arXiv**: [2606.16111](https://arxiv.org/abs/2606.16111)  
 **代码**: https://github.com/Applied-Machine-Learning-Lab/ICML2026_ParetoPO  

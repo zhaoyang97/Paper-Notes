@@ -13,8 +13,12 @@ tags:
   - "合成 benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/seeing_through_deception_uncovering_misleading_creator_intent_in_multimodal_news/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Through Deception: Uncovering Misleading Creator Intent in Multimodal News with Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/seeing_through_deception_uncovering_misleading_creator_intent_in_multimodal_news/](https://papernotes.org/ICLR2026/multimodal_vlm/seeing_through_deception_uncovering_misleading_creator_intent_in_multimodal_news/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=02NbD16OnA](https://openreview.net/forum?id=02NbD16OnA)  
 **代码**: https://github.com/jiayingwu19/DeceptionDecoded  

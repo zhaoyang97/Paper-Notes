@@ -13,8 +13,12 @@ tags:
   - "泛化评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/mfoghub_bridging_multi-regional_and_multi-satellite_data_for_global_marine_fog_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MFogHub: Bridging Multi-Regional and Multi-Satellite Data for Global Marine Fog Detection and Forecasting
 
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/mfoghub_bridging_multi-regional_and_multi-satellite_data_for_global_marine_fog_d/](https://papernotes.org/CVPR2025/remote_sensing/mfoghub_bridging_multi-regional_and_multi-satellite_data_for_global_marine_fog_d/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.10281](https://arxiv.org/abs/2505.10281)  
 **代码**: [https://github.com/kaka0910/MFogHub](https://github.com/kaka0910/MFogHub)  

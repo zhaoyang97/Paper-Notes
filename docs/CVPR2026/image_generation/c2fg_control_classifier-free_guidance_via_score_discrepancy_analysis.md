@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/c2fg_control_classifier-free_guidance_via_score_discrepancy_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C$^2$FG: Control Classifier-Free Guidance via Score Discrepancy Analysis
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/c2fg_control_classifier-free_guidance_via_score_discrepancy_analysis/](https://papernotes.org/CVPR2026/image_generation/c2fg_control_classifier-free_guidance_via_score_discrepancy_analysis/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.08155](https://arxiv.org/abs/2603.08155)  
 **代码**: 待确认  

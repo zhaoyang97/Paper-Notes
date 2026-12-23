@@ -13,8 +13,12 @@ tags:
   - "位置偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/investigating_non-transitivity_in_llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Non-Transitivity in LLM-as-a-Judge
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/investigating_non-transitivity_in_llm-as-a-judge/](https://papernotes.org/ICML2025/llm_nlp/investigating_non-transitivity_in_llm-as-a-judge/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2502.14074](https://arxiv.org/abs/2502.14074)  
 **代码**: [yix8/llm-nontransitivity](https://github.com/yix8/llm-nontransitivity)  

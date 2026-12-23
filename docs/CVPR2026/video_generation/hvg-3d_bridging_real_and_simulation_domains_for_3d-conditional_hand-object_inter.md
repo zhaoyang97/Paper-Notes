@@ -13,8 +13,12 @@ tags:
   - "Sim-to-Real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/hvg-3d_bridging_real_and_simulation_domains_for_3d-conditional_hand-object_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HVG-3D: Bridging Real and Simulation Domains for 3D-Conditional Hand-Object Interaction Video Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/hvg-3d_bridging_real_and_simulation_domains_for_3d-conditional_hand-object_inter/](https://papernotes.org/CVPR2026/video_generation/hvg-3d_bridging_real_and_simulation_domains_for_3d-conditional_hand-object_inter/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_HVG-3D_Bridging_Real_and_Simulation_Domains_for_3D-Conditional_Hand-Object_Interaction_CVPR_2026_paper.html)  
 **领域**: 视频生成 / 扩散模型 / 手物交互  

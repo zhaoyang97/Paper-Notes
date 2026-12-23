@@ -13,8 +13,12 @@ tags:
   - "长程对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/context-agent_dynamic_discourse_trees_for_non-linear_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Agent: Dynamic Discourse Trees for Non-Linear Dialogue
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/context-agent_dynamic_discourse_trees_for_non-linear_dialogue/](https://papernotes.org/ACL2026/llm_agent/context-agent_dynamic_discourse_trees_for_non-linear_dialogue/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05552](https://arxiv.org/abs/2604.05552)  
 **代码**: 见 GitHub（论文摘要承诺开源数据集与代码）  

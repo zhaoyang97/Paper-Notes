@@ -13,8 +13,12 @@ tags:
   - "退化识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/mmdir_multimodal_instruction-driven_framework_for_mixed-degradation_document_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMDIR: Multimodal Instruction-Driven Framework for Mixed-Degradation Document Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/mmdir_multimodal_instruction-driven_framework_for_mixed-degradation_document_ima/](https://papernotes.org/CVPR2026/image_restoration/mmdir_multimodal_instruction-driven_framework_for_mixed-degradation_document_ima/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MMDIR_Multimodal_Instruction-Driven_Framework_for_Mixed-Degradation_Document_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: https://github.com/xiaomore/MMDIR  

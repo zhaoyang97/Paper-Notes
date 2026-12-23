@@ -13,8 +13,12 @@ tags:
   - "Mamba"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/distilling_quasi-conformal_mapping_a_generalizable_and_efficient_solution_for_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Quasi-Conformal Mapping: A Generalizable and Efficient Solution for Wide-Angle Correction
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/distilling_quasi-conformal_mapping_a_generalizable_and_efficient_solution_for_wi/](https://papernotes.org/CVPR2026/image_restoration/distilling_quasi-conformal_mapping_a_generalizable_and_efficient_solution_for_wi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Distilling_Quasi-Conformal_Mapping_A_Generalizable_and_Efficient_Solution_for_Wide-Angle_CVPR_2026_paper.html)  
 **代码**: 无  

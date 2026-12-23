@@ -13,8 +13,12 @@ tags:
   - "Posterior Influence Function"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/doubly_outlier-robust_online_infinite_hidden_markov_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doubly Outlier-Robust Online Infinite Hidden Markov Model
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/doubly_outlier-robust_online_infinite_hidden_markov_model/](https://papernotes.org/ICML2026/time_series/doubly_outlier-robust_online_infinite_hidden_markov_model/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.14322](https://arxiv.org/abs/2604.14322)  
 **代码**: 无  

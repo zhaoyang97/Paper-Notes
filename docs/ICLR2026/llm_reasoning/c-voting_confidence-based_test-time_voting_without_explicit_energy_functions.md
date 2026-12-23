@@ -13,8 +13,12 @@ tags:
   - "数独求解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/c-voting_confidence-based_test-time_voting_without_explicit_energy_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-Voting: Confidence-Based Test-Time Voting without Explicit Energy Functions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/c-voting_confidence-based_test-time_voting_without_explicit_energy_functions/](https://papernotes.org/ICLR2026/llm_reasoning/c-voting_confidence-based_test-time_voting_without_explicit_energy_functions/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kYQFfEKtx5](https://openreview.net/forum?id=kYQFfEKtx5)  
 **代码**: 待确认  

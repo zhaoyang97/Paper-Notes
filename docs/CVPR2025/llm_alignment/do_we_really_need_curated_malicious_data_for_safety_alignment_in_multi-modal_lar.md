@@ -12,8 +12,12 @@ tags:
   - "MLLM safety"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_alignment/do_we_really_need_curated_malicious_data_for_safety_alignment_in_multi-modal_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do We Really Need Curated Malicious Data for Safety Alignment in Multi-Modal LLMs?
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_alignment/do_we_really_need_curated_malicious_data_for_safety_alignment_in_multi-modal_lar/](https://papernotes.org/CVPR2025/llm_alignment/do_we_really_need_curated_malicious_data_for_safety_alignment_in_multi-modal_lar/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.10000](https://arxiv.org/abs/2504.10000)  
 **代码**: 无  

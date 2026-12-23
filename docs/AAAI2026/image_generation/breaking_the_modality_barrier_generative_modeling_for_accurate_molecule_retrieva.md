@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/breaking_the_modality_barrier_generative_modeling_for_accurate_molecule_retrieva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Modality Barrier: Generative Modeling for Accurate Molecule Retrieval from Mass Spectra
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/breaking_the_modality_barrier_generative_modeling_for_accurate_molecule_retrieva/](https://papernotes.org/AAAI2026/image_generation/breaking_the_modality_barrier_generative_modeling_for_accurate_molecule_retrieva/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06259](https://arxiv.org/abs/2511.06259)  
 **代码**: 无  

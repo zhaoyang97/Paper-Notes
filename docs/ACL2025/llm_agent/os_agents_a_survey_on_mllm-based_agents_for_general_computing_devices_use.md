@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/os_agents_a_survey_on_mllm-based_agents_for_general_computing_devices_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OS Agents: A Survey on MLLM-based Agents for General Computing Devices Use
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/os_agents_a_survey_on_mllm-based_agents_for_general_computing_devices_use/](https://papernotes.org/ACL2025/llm_agent/os_agents_a_survey_on_mllm-based_agents_for_general_computing_devices_use/)  
 **会议**: ACL 2025  
 **arXiv**: [2508.04482](https://arxiv.org/abs/2508.04482)  
 **代码**: [https://github.com/OS-Agent-Survey](https://github.com/OS-Agent-Survey) (开源社区维护)  

@@ -12,8 +12,12 @@ tags:
   - "广义幂距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/johnson-lindenstrauss_lemma_beyond_euclidean_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Johnson-Lindenstrauss Lemma Beyond Euclidean Geometry
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/johnson-lindenstrauss_lemma_beyond_euclidean_geometry/](https://papernotes.org/NeurIPS2025/others/johnson-lindenstrauss_lemma_beyond_euclidean_geometry/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22401](https://arxiv.org/abs/2510.22401)  
 **代码**: [Anonymous GitHub](https://anonymous.4open.science/r/Non-Euclidean-Johnson-Lindenstrauss-1673)  

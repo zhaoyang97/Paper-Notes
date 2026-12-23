@@ -13,8 +13,12 @@ tags:
   - "双时间尺度预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/navforesee_a_unified_vision-language_world_model_for_hierarchical_planning_and_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NavForesee: A Unified Vision-Language World Model for Hierarchical Planning and Dual-Horizon Navigation Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/navforesee_a_unified_vision-language_world_model_for_hierarchical_planning_and_d/](https://papernotes.org/CVPR2026/robotics/navforesee_a_unified_vision-language_world_model_for_hierarchical_planning_and_d/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_NavForesee_A_Unified_Vision-Language_World_Model_for_Hierarchical_Planning_and_CVPR_2026_paper.html)  
 **代码**: 待确认  

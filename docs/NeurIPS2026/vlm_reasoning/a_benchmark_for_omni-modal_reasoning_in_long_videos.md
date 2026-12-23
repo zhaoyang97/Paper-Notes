@@ -13,8 +13,12 @@ tags:
   - "智能体检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/a_benchmark_for_omni-modal_reasoning_in_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Benchmark for Omni-Modal Reasoning in Long Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/a_benchmark_for_omni-modal_reasoning_in_long_videos/](https://papernotes.org/NeurIPS2026/vlm_reasoning/a_benchmark_for_omni-modal_reasoning_in_long_videos/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.16978](https://arxiv.org/abs/2512.16978)  
 **代码**: [https://longshot.cvmbzuai.com/](https://longshot.cvmbzuai.com/)  

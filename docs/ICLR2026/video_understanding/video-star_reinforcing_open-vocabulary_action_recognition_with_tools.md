@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/video-star_reinforcing_open-vocabulary_action_recognition_with_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-STAR: Reinforcing Open-Vocabulary Action Recognition with Tools
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/video-star_reinforcing_open-vocabulary_action_recognition_with_tools/](https://papernotes.org/ICLR2026/video_understanding/video-star_reinforcing_open-vocabulary_action_recognition_with_tools/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NBOHB6aYZh](https://openreview.net/forum?id=NBOHB6aYZh)  
 **领域**: 视频理解 / 多模态VLM / 强化学习  

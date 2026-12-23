@@ -13,8 +13,12 @@ tags:
   - "药物设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/distributional_priors_guided_diffusion_for_generating_3d_molecules_in_low_data_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional Priors Guided Diffusion for Generating 3D Molecules in Low Data Regimes
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/distributional_priors_guided_diffusion_for_generating_3d_molecules_in_low_data_r/](https://papernotes.org/AAAI2026/computational_biology/distributional_priors_guided_diffusion_for_generating_3d_molecules_in_low_data_r/)  
 **会议**: AAAI 2026  
 **arXiv**: [2404.00962](https://arxiv.org/abs/2404.00962)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "图可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/qgshap_quantum_acceleration_for_faithful_gnn_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QGShap: Quantum Acceleration for Faithful GNN Explanations
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/qgshap_quantum_acceleration_for_faithful_gnn_explanations/](https://papernotes.org/AAAI2026/computational_biology/qgshap_quantum_acceleration_for_faithful_gnn_explanations/)  
 **会议**: AAAI 2026 (QC+AI Workshop)  
 **arXiv**: [2512.03099](https://arxiv.org/abs/2512.03099)  
 **代码**: [GitHub](https://github.com/smlab-niser/qgshap)  

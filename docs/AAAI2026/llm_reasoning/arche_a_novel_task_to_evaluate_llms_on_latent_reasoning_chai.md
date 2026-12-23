@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/arche_a_novel_task_to_evaluate_llms_on_latent_reasoning_chai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARCHE: A Novel Task to Evaluate LLMs on Latent Reasoning Chain Extraction
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/arche_a_novel_task_to_evaluate_llms_on_latent_reasoning_chai/](https://papernotes.org/AAAI2026/llm_reasoning/arche_a_novel_task_to_evaluate_llms_on_latent_reasoning_chai/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12485](https://arxiv.org/abs/2511.12485)  
 **代码**: [GitHub](https://github.com/Linsonng/ARCHEBenchmark/)  

@@ -14,8 +14,12 @@ tags:
   - "Data Security"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/on_the_power_of_context-enhanced_learning_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Power of Context-Enhanced Learning in LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/on_the_power_of_context-enhanced_learning_in_llms/](https://papernotes.org/ICML2025/interpretability/on_the_power_of_context-enhanced_learning_in_llms/)  
 **会议**: ICML 2025 (Main Conference)  
 **arXiv**: [2503.01821](https://arxiv.org/abs/2503.01821)  
 **代码**: —  

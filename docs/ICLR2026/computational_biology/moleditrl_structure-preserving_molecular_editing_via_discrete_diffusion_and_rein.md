@@ -13,8 +13,12 @@ tags:
   - "结构保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/moleditrl_structure-preserving_molecular_editing_via_discrete_diffusion_and_rein/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MolEditRL: Structure-Preserving Molecular Editing via Discrete Diffusion and Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/moleditrl_structure-preserving_molecular_editing_via_discrete_diffusion_and_rein/](https://papernotes.org/ICLR2026/computational_biology/moleditrl_structure-preserving_molecular_editing_via_discrete_diffusion_and_rein/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=40QphlZ9fY](https://openreview.net/forum?id=40QphlZ9fY)  
 **代码**: 待确认  

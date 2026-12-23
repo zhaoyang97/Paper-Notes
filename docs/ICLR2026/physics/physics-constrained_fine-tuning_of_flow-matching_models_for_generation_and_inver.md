@@ -13,8 +13,12 @@ tags:
   - "后训练微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/physics-constrained_fine-tuning_of_flow-matching_models_for_generation_and_inver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Constrained Fine-Tuning of Flow-Matching Models for Generation and Inverse Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/physics-constrained_fine-tuning_of_flow-matching_models_for_generation_and_inver/](https://papernotes.org/ICLR2026/physics/physics-constrained_fine-tuning_of_flow-matching_models_for_generation_and_inver/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=khBHJz2wcV](https://openreview.net/forum?id=khBHJz2wcV)  
 **代码**: https://github.com/jantauberschmidt/PCFT  

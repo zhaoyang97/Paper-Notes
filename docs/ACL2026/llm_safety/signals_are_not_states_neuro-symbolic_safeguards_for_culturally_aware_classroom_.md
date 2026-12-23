@@ -13,8 +13,12 @@ tags:
   - "弃答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/signals_are_not_states_neuro-symbolic_safeguards_for_culturally_aware_classroom_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Signals Are Not States: Neuro-Symbolic Safeguards for Culturally Aware Classroom AI
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/signals_are_not_states_neuro-symbolic_safeguards_for_culturally_aware_classroom_/](https://papernotes.org/ACL2026/llm_safety/signals_are_not_states_neuro-symbolic_safeguards_for_culturally_aware_classroom_/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.22793](https://arxiv.org/abs/2603.22793)  
 **代码**: 无（方法/立场论文，未开源实现）  

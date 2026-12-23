@@ -13,8 +13,12 @@ tags:
   - "代码生成基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/rexbench_can_coding_agents_autonomously_implement_ai_research_extensions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RExBench: Can coding agents autonomously implement AI research extensions?
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/rexbench_can_coding_agents_autonomously_implement_ai_research_extensions/](https://papernotes.org/ACL2026/code_intelligence/rexbench_can_coding_agents_autonomously_implement_ai_research_extensions/)  
 **会议**: ACL2026  
 **arXiv**: [2506.22598](https://arxiv.org/abs/2506.22598)  
 **代码**: https://rexbench.com/  

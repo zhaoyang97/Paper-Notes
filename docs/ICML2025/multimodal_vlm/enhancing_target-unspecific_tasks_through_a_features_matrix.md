@@ -13,8 +13,12 @@ tags:
   - "泛化能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/enhancing_target-unspecific_tasks_through_a_features_matrix/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Target-unspecific Tasks through a Features Matrix
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/enhancing_target-unspecific_tasks_through_a_features_matrix/](https://papernotes.org/ICML2025/multimodal_vlm/enhancing_target-unspecific_tasks_through_a_features_matrix/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.03414](https://arxiv.org/abs/2505.03414)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "掩码token建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Natural Image Autoencoders Compactly Tokenize fMRI Volumes for Long-Range Dynamics Modeling?
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/](https://papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03619](https://arxiv.org/abs/2604.03619)  
 **代码**: [GitHub](https://github.com/beotborry/TABLeT)  

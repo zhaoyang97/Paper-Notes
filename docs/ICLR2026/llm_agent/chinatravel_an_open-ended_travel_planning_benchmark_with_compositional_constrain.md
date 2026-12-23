@@ -13,9 +13,13 @@ tags:
   - "Neuro-Symbolic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/chinatravel_an_open-ended_travel_planning_benchmark_with_compositional_constrain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 <!-- 笔记 -->
 # ChinaTravel: An Open-Ended Travel Planning Benchmark with Compositional Constraint Validation for Language Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/chinatravel_an_open-ended_travel_planning_benchmark_with_compositional_constrain/](https://papernotes.org/ICLR2026/llm_agent/chinatravel_an_open-ended_travel_planning_benchmark_with_compositional_constrain/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0YRVlxY9BH](https://openreview.net/forum?id=0YRVlxY9BH)  
 **代码**: 有（Project Page / Codebase / Dataset 均开放，南京大学 LAMDA + 华为诺亚）  

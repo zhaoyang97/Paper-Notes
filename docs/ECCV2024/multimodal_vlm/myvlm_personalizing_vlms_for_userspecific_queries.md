@@ -13,8 +13,12 @@ tags:
   - "少样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MyVLM: Personalizing VLMs for User-Specific Queries
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/](https://papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14599](https://arxiv.org/abs/2403.14599)  
 **代码**: [https://snap-research.github.io/MyVLM/](https://snap-research.github.io/MyVLM/)  

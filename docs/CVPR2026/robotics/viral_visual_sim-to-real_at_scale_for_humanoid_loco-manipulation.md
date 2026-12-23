@@ -13,8 +13,12 @@ tags:
   - "域随机化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/viral_visual_sim-to-real_at_scale_for_humanoid_loco-manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/viral_visual_sim-to-real_at_scale_for_humanoid_loco-manipulation/](https://papernotes.org/CVPR2026/robotics/viral_visual_sim-to-real_at_scale_for_humanoid_loco-manipulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_VIRAL_Visual_Sim-to-Real_at_Scale_for_Humanoid_Loco-Manipulation_CVPR_2026_paper.html)  
 **代码**: [viral-humanoid.github.io](https://viral-humanoid.github.io)（项目页，未注明开源代码）  

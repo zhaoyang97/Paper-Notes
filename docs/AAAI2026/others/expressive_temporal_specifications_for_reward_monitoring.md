@@ -12,8 +12,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/expressive_temporal_specifications_for_reward_monitoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expressive Temporal Specifications for Reward Monitoring
 
+**网页版**: [https://papernotes.org/AAAI2026/others/expressive_temporal_specifications_for_reward_monitoring/](https://papernotes.org/AAAI2026/others/expressive_temporal_specifications_for_reward_monitoring/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12808](https://arxiv.org/abs/2511.12808)  
 **代码**: [github](https://github.com/nightly/quantitative-reward-monitoring)  

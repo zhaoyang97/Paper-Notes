@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Lesson in Splats: Teacher-Guided Diffusion for 3D Gaussian Splats Generation with 2D Supervision
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/](https://papernotes.org/ICCV2025/3d_generation/a_lesson_in_splats_teacher-guided_diffusion_for_3d_gaussian_splats_generation_wi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.00623](https://arxiv.org/abs/2412.00623)  
 **代码**: [https://lesson-in-splats.github.io/](https://lesson-in-splats.github.io/)  

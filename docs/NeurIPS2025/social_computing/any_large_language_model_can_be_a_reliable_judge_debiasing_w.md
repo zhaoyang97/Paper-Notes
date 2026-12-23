@@ -13,8 +13,12 @@ tags:
   - "evaluation reliability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/any_large_language_model_can_be_a_reliable_judge_debiasing_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any Large Language Model Can Be a Reliable Judge: Debiasing with a Reasoning-based Bias Detector
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/any_large_language_model_can_be_a_reliable_judge_debiasing_w/](https://papernotes.org/NeurIPS2025/social_computing/any_large_language_model_can_be_a_reliable_judge_debiasing_w/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17100](https://arxiv.org/abs/2505.17100)  
 **代码**: [GitHub](https://github.com/Joyyang158/Reasoning-Bias-Detector)  

@@ -13,8 +13,12 @@ tags:
   - "实体发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/sam-ner_semantic_archetype_mediation_for_zero-shot_named_entity_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM-NER: Semantic Archetype Mediation for Zero-Shot Named Entity Recognition
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/sam-ner_semantic_archetype_mediation_for_zero-shot_named_entity_recognition/](https://papernotes.org/ACL2026/llm_nlp/sam-ner_semantic_archetype_mediation_for_zero-shot_named_entity_recognition/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.03706](https://arxiv.org/abs/2605.03706)  
 **代码**: https://github.com/DMIRLAB-Group/SAM-NER  

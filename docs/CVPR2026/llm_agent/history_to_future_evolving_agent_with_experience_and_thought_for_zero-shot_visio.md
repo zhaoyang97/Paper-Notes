@@ -13,8 +13,12 @@ tags:
   - "未来思维链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/history_to_future_evolving_agent_with_experience_and_thought_for_zero-shot_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # History to Future: Evolving Agent with Experience and Thought for Zero-shot Vision-and-Language Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/history_to_future_evolving_agent_with_experience_and_thought_for_zero-shot_visio/](https://papernotes.org/CVPR2026/llm_agent/history_to_future_evolving_agent_with_experience_and_thought_for_zero-shot_visio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_History_to_Future_Evolving_Agent_with_Experience_and_Thought_for_CVPR_2026_paper.html)  
 **领域**: Agent / 具身导航  

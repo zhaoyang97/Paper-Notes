@@ -13,8 +13,12 @@ tags:
   - "语言学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/right_at_my_level_a_unified_multilingual_framework_for_proficiency-aware_text_si/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Right at My Level: A Unified Multilingual Framework for Proficiency-Aware Text Simplification
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/right_at_my_level_a_unified_multilingual_framework_for_proficiency-aware_text_si/](https://papernotes.org/ACL2026/multilingual_mt/right_at_my_level_a_unified_multilingual_framework_for_proficiency-aware_text_si/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05302](https://arxiv.org/abs/2604.05302)  
 **代码**: 无  

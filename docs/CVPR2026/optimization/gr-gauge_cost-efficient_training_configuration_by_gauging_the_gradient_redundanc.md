@@ -13,8 +13,12 @@ tags:
   - "训练即服务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/gr-gauge_cost-efficient_training_configuration_by_gauging_the_gradient_redundanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GR-Gauge: Cost-efficient Training Configuration By Gauging the Gradient Redundancy
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/gr-gauge_cost-efficient_training_configuration_by_gauging_the_gradient_redundanc/](https://papernotes.org/CVPR2026/optimization/gr-gauge_cost-efficient_training_configuration_by_gauging_the_gradient_redundanc/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_GR-Gauge_Cost-efficient_Training_Configuration_By_Gauging_the_Gradient_Redundancy_CVPR_2026_paper.html)  
 **代码**: 无  

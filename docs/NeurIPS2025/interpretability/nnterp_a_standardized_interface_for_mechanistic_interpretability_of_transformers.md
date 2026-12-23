@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/nnterp_a_standardized_interface_for_mechanistic_interpretability_of_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # nnterp: A Standardized Interface for Mechanistic Interpretability of Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/nnterp_a_standardized_interface_for_mechanistic_interpretability_of_transformers/](https://papernotes.org/NeurIPS2025/interpretability/nnterp_a_standardized_interface_for_mechanistic_interpretability_of_transformers/)  
 **会议**: NeurIPS 2025 (Mechanistic Interpretability Workshop)  
 **arXiv**: [2511.14465](https://arxiv.org/abs/2511.14465)  
 **代码**: [github.com/Butanium/nnterp](https://github.com/Butanium/nnterp)  

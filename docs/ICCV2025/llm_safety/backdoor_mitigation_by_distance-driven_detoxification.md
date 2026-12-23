@@ -13,8 +13,12 @@ tags:
   - "模型净化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/backdoor_mitigation_by_distance-driven_detoxification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Backdoor Mitigation by Distance-Driven Detoxification
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/backdoor_mitigation_by_distance-driven_detoxification/](https://papernotes.org/ICCV2025/llm_safety/backdoor_mitigation_by_distance-driven_detoxification/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.09585](https://arxiv.org/abs/2411.09585)  
 **代码**: 无（使用BackdoorBench平台评估）  

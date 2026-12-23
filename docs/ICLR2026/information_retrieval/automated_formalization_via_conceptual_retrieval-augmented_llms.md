@@ -14,8 +14,12 @@ tags:
   - "概念多态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/automated_formalization_via_conceptual_retrieval-augmented_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Formalization via Conceptual Retrieval-Augmented LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/automated_formalization_via_conceptual_retrieval-augmented_llms/](https://papernotes.org/ICLR2026/information_retrieval/automated_formalization_via_conceptual_retrieval-augmented_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=09lmwhDqZ3](https://openreview.net/forum?id=09lmwhDqZ3)  
 **代码**: [https://github.com/kahvia0526/CRAMF](https://github.com/kahvia0526/CRAMF)  

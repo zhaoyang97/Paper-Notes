@@ -13,8 +13,12 @@ tags:
   - "AI安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/language_models_can_subtly_deceive_without_lying_a_case_study_on_strategic_phras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models Can Subtly Deceive Without Lying: A Case Study on Strategic Phrasing
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/language_models_can_subtly_deceive_without_lying_a_case_study_on_strategic_phras/](https://papernotes.org/ACL2025/llm_safety/language_models_can_subtly_deceive_without_lying_a_case_study_on_strategic_phras/)  
 **会议**: ACL 2025  
 **arXiv**: [2405.04325](https://arxiv.org/abs/2405.04325)  
 **代码**: [GitHub](https://github.com/AtharvanDogra/deception_legislation)  

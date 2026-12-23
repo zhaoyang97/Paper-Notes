@@ -13,8 +13,12 @@ tags:
   - "模型有机体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/model_organisms_of_collusion_corrective_transfer_in_untrusted_monitors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Organisms of Collusion: Corrective Transfer in Untrusted Monitors
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/model_organisms_of_collusion_corrective_transfer_in_untrusted_monitors/](https://papernotes.org/ICLR2027/llm_safety/model_organisms_of_collusion_corrective_transfer_in_untrusted_monitors/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.30582](https://arxiv.org/abs/2610.30582)  
 **OpenReview**: [https://openreview.net/forum?id=koUcOtZD0e](https://openreview.net/forum?id=koUcOtZD0e)  

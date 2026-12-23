@@ -12,8 +12,12 @@ tags:
   - "聚类树"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/ultrametric_cluster_hierarchies_i_want_em_all/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ultrametric Cluster Hierarchies: I Want 'em All!
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/ultrametric_cluster_hierarchies_i_want_em_all/](https://papernotes.org/NeurIPS2025/others/ultrametric_cluster_hierarchies_i_want_em_all/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.14018](https://arxiv.org/abs/2502.14018)  
 **代码**: 无  

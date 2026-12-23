@@ -14,8 +14,12 @@ tags:
   - "隐私合规"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/knowledge_externalization_reversible_unlearning_and_modular_retrieval_in_multimo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Externalization: Reversible Unlearning and Modular Retrieval in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/knowledge_externalization_reversible_unlearning_and_modular_retrieval_in_multimo/](https://papernotes.org/ICLR2026/llm_safety/knowledge_externalization_reversible_unlearning_and_modular_retrieval_in_multimo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZHK6nBHRXw](https://openreview.net/forum?id=ZHK6nBHRXw)  
 **代码**: [https://github.com/ZihanYou/Knowledge_Externalization](https://github.com/ZihanYou/Knowledge_Externalization)  

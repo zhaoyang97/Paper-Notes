@@ -13,8 +13,12 @@ tags:
   - "图池化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Hierarchical Recurrence for Long-Range Generalization
 
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/](https://papernotes.org/ICLR2027/graph_learning/graph_hierarchical_recurrence_for_long-range_generalization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.18387](https://arxiv.org/abs/2605.18387)  
 **OpenReview**: [https://openreview.net/forum?id=JZVaMaxglU](https://openreview.net/forum?id=JZVaMaxglU)  

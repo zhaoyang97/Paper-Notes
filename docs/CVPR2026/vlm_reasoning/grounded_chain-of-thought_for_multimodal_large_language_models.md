@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/grounded_chain-of-thought_for_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounded Chain-of-Thought for Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/grounded_chain-of-thought_for_multimodal_large_language_models/](https://papernotes.org/CVPR2026/vlm_reasoning/grounded_chain-of-thought_for_multimodal_large_language_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Grounded_Chain-of-Thought_for_Multimodal_Large_Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/DoubtedSteam/MM-GCoT  

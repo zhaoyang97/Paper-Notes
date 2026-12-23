@@ -13,8 +13,12 @@ tags:
   - "势函数奖励塑形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/diversity-incentivized_exploration_for_versatile_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity-Incentivized Exploration for Versatile Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/diversity-incentivized_exploration_for_versatile_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/diversity-incentivized_exploration_for_versatile_reasoning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9G7AbBrd27](https://openreview.net/forum?id=9G7AbBrd27)  
 **代码**: https://github.com/NJU-RL/DIVER  

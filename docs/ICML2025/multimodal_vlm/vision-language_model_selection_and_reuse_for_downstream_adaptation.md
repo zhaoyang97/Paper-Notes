@@ -14,8 +14,12 @@ tags:
   - "模型标签学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/vision-language_model_selection_and_reuse_for_downstream_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Model Selection and Reuse for Downstream Adaptation
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/vision-language_model_selection_and_reuse_for_downstream_adaptation/](https://papernotes.org/ICML2025/multimodal_vlm/vision-language_model_selection_and_reuse_for_downstream_adaptation/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.18271](https://arxiv.org/abs/2501.18271)  
 **代码**: 未公开  

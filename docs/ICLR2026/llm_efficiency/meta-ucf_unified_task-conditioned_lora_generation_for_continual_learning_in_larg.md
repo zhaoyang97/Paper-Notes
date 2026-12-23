@@ -14,8 +14,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/meta-ucf_unified_task-conditioned_lora_generation_for_continual_learning_in_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-UCF: Unified Task-Conditioned LoRA Generation for Continual Learning in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/meta-ucf_unified_task-conditioned_lora_generation_for_continual_learning_in_larg/](https://papernotes.org/ICLR2026/llm_efficiency/meta-ucf_unified_task-conditioned_lora_generation_for_continual_learning_in_larg/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iNg5KL7eTC](https://openreview.net/forum?id=iNg5KL7eTC)  
 **代码**: 待确认  

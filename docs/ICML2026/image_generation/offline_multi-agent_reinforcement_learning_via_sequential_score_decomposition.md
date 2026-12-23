@@ -13,8 +13,12 @@ tags:
   - "CTDE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/offline_multi-agent_reinforcement_learning_via_sequential_score_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Offline Multi-agent Reinforcement Learning via Sequential Score Decomposition
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/offline_multi-agent_reinforcement_learning_via_sequential_score_decomposition/](https://papernotes.org/ICML2026/image_generation/offline_multi-agent_reinforcement_learning_via_sequential_score_decomposition/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.05968](https://arxiv.org/abs/2505.05968)  
 **代码**: https://github.com/qiaodan-cuhk/OMSD  

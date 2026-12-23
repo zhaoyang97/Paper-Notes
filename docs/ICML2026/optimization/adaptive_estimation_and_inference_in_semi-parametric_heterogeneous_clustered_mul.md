@@ -13,8 +13,12 @@ tags:
   - "渐近正态性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/adaptive_estimation_and_inference_in_semi-parametric_heterogeneous_clustered_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Estimation and Inference in Semi-parametric Heterogeneous Clustered Multitask Learning via Neyman Orthogonality
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/adaptive_estimation_and_inference_in_semi-parametric_heterogeneous_clustered_mul/](https://papernotes.org/ICML2026/optimization/adaptive_estimation_and_inference_in_semi-parametric_heterogeneous_clustered_mul/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01907](https://arxiv.org/abs/2605.01907)  
 **代码**: 无  

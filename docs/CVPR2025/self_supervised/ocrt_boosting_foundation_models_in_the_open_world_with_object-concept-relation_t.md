@@ -13,8 +13,12 @@ tags:
   - "对抗微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/ocrt_boosting_foundation_models_in_the_open_world_with_object-concept-relation_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OCRT: Boosting Foundation Models in the Open World with Object-Concept-Relation Triad
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/ocrt_boosting_foundation_models_in_the_open_world_with_object-concept-relation_t/](https://papernotes.org/CVPR2025/self_supervised/ocrt_boosting_foundation_models_in_the_open_world_with_object-concept-relation_t/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18695](https://arxiv.org/abs/2503.18695)  
 **代码**: 见论文 (Github)  

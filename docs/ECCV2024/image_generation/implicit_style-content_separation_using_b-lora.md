@@ -13,8 +13,12 @@ tags:
   - "图像风格化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/implicit_style-content_separation_using_b-lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Style-Content Separation using B-LoRA
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/implicit_style-content_separation_using_b-lora/](https://papernotes.org/ECCV2024/image_generation/implicit_style-content_separation_using_b-lora/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14572](https://arxiv.org/abs/2403.14572)  
 **代码**: [项目主页](https://B-LoRA.github.io/B-LoRA/)  

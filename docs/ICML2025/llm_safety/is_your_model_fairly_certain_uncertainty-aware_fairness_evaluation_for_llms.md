@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/is_your_model_fairly_certain_uncertainty-aware_fairness_evaluation_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Your Model Fairly Certain? Uncertainty-Aware Fairness Evaluation for LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/is_your_model_fairly_certain_uncertainty-aware_fairness_evaluation_for_llms/](https://papernotes.org/ICML2025/llm_safety/is_your_model_fairly_certain_uncertainty-aware_fairness_evaluation_for_llms/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.23996](https://arxiv.org/abs/2505.23996)  
 **代码**: [https://github.com/apple/ml-synthbias](https://github.com/apple/ml-synthbias)  

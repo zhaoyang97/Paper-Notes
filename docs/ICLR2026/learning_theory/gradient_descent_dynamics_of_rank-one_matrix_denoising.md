@@ -15,8 +15,12 @@ tags:
   - "闭式解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/gradient_descent_dynamics_of_rank-one_matrix_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Descent Dynamics of Rank-One Matrix Denoising
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/gradient_descent_dynamics_of_rank-one_matrix_denoising/](https://papernotes.org/ICLR2026/learning_theory/gradient_descent_dynamics_of_rank-one_matrix_denoising/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S5oAnaIbgb](https://openreview.net/forum?id=S5oAnaIbgb)  
 **代码**: 待确认  

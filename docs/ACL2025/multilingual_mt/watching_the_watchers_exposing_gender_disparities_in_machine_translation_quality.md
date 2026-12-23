@@ -13,8 +13,12 @@ tags:
   - "QE指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/watching_the_watchers_exposing_gender_disparities_in_machine_translation_quality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Watching the Watchers: Exposing Gender Disparities in Machine Translation Quality Estimation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/watching_the_watchers_exposing_gender_disparities_in_machine_translation_quality/](https://papernotes.org/ACL2025/multilingual_mt/watching_the_watchers_exposing_gender_disparities_in_machine_translation_quality/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.10995](https://arxiv.org/abs/2410.10995)  
 **代码**: [GitHub](https://github.com/deep-spin/gender-bias-qe-metrics)  

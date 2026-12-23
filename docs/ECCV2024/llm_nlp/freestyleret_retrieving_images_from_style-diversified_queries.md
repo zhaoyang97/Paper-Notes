@@ -13,8 +13,12 @@ tags:
   - "即插即用框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/freestyleret_retrieving_images_from_style-diversified_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreestyleRet: Retrieving Images from Style-Diversified Queries
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/freestyleret_retrieving_images_from_style-diversified_queries/](https://papernotes.org/ECCV2024/llm_nlp/freestyleret_retrieving_images_from_style-diversified_queries/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.02428](https://arxiv.org/abs/2312.02428)  
 **代码**: [https://github.com/CuriseJia/FreeStyleRet](https://github.com/CuriseJia/FreeStyleRet)  

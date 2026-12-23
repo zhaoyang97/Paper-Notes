@@ -13,8 +13,12 @@ tags:
   - "持续预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/scaling_agents_via_continual_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Agents via Continual Pre-training
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/scaling_agents_via_continual_pre-training/](https://papernotes.org/ICLR2026/llm_agent/scaling_agents_via_continual_pre-training/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Dru5mm9anE](https://openreview.net/forum?id=Dru5mm9anE)  
 **代码**: 未公开 / 待确认  

@@ -13,8 +13,12 @@ tags:
   - "双层优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/biprolora_bilevel_prompt_lora_for_real_scene_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiProLoRA: Bilevel Prompt LoRA for Real Scene Recovery
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/biprolora_bilevel_prompt_lora_for_real_scene_recovery/](https://papernotes.org/CVPR2026/image_restoration/biprolora_bilevel_prompt_lora_for_real_scene_recovery/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_BiProLoRA_Bilevel_Prompt_LoRA_for_Real_Scene_Recovery_CVPR_2026_paper.html)  
 **代码**: https://github.com/Defender0527/BiProLoRA  

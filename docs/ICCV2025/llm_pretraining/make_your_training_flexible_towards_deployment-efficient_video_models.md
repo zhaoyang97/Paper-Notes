@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_pretraining/make_your_training_flexible_towards_deployment-efficient_video_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Make Your Training Flexible: Towards Deployment-Efficient Video Models
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_pretraining/make_your_training_flexible_towards_deployment-efficient_video_models/](https://papernotes.org/ICCV2025/llm_pretraining/make_your_training_flexible_towards_deployment-efficient_video_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14237](https://arxiv.org/abs/2503.14237)  
 **代码**: [https://github.com/OpenGVLab/FluxViT](https://github.com/OpenGVLab/FluxViT)  

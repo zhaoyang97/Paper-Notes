@@ -14,8 +14,12 @@ tags:
   - "偏见路径"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/uncovering_bias_paths_with_llm-guided_causal_discovery_an_active_learning_and_dy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Bias Paths with LLM-guided Causal Discovery: An Active Learning and Dynamic Scoring Approach
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/uncovering_bias_paths_with_llm-guided_causal_discovery_an_active_learning_and_dy/](https://papernotes.org/AAAI2026/llm_safety/uncovering_bias_paths_with_llm-guided_causal_discovery_an_active_learning_and_dy/)  
 **会议**: AAAI2026  
 **arXiv**: [2506.12227](https://arxiv.org/abs/2506.12227)  
 **作者**: Khadija Zanna, Akane Sano (Rice University)  

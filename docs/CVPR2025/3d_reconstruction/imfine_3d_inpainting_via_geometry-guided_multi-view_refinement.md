@@ -13,8 +13,12 @@ tags:
   - "测试时适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/imfine_3d_inpainting_via_geometry-guided_multi-view_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMFine: 3D Inpainting via Geometry-guided Multi-view Refinement
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/imfine_3d_inpainting_via_geometry-guided_multi-view_refinement/](https://papernotes.org/CVPR2025/3d_reconstruction/imfine_3d_inpainting_via_geometry-guided_multi-view_refinement/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.04501](https://arxiv.org/abs/2503.04501)  
 **代码**: 无  

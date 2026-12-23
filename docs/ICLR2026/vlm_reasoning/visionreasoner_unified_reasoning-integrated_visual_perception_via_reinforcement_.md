@@ -13,8 +13,12 @@ tags:
   - "统一框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/visionreasoner_unified_reasoning-integrated_visual_perception_via_reinforcement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionReasoner: Unified Reasoning-Integrated Visual Perception via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/visionreasoner_unified_reasoning-integrated_visual_perception_via_reinforcement_/](https://papernotes.org/ICLR2026/vlm_reasoning/visionreasoner_unified_reasoning-integrated_visual_perception_via_reinforcement_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QoDOwjsbAq](https://openreview.net/forum?id=QoDOwjsbAq)  
 **代码**: 有（论文标注 Code，链接见 OpenReview）  

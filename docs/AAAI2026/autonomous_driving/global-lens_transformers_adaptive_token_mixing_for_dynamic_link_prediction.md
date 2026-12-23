@@ -13,8 +13,12 @@ tags:
   - "层次化聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/global-lens_transformers_adaptive_token_mixing_for_dynamic_link_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global-Lens Transformers: Adaptive Token Mixing for Dynamic Link Prediction
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/global-lens_transformers_adaptive_token_mixing_for_dynamic_link_prediction/](https://papernotes.org/AAAI2026/autonomous_driving/global-lens_transformers_adaptive_token_mixing_for_dynamic_link_prediction/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12442](https://arxiv.org/abs/2511.12442)  
 **代码**: 无  

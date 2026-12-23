@@ -13,8 +13,12 @@ tags:
   - "思维链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/reprobe_efficient_test-time_scaling_of_multi-step_reasoning_by_probing_internal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReProbe: Efficient Test-Time Scaling of Multi-Step Reasoning by Probing Internal States of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/reprobe_efficient_test-time_scaling_of_multi-step_reasoning_by_probing_internal_/](https://papernotes.org/ACL2026/llm_reasoning/reprobe_efficient_test-time_scaling_of_multi-step_reasoning_by_probing_internal_/)  
 **会议**: ACL2026  
 **arXiv**: [2511.06209](https://arxiv.org/abs/2511.06209)  
 **代码**: https://reprobe.github.io/  

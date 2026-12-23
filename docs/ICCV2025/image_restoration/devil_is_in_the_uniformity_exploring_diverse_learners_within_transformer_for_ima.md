@@ -12,8 +12,12 @@ tags:
   - "去雾去雪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/devil_is_in_the_uniformity_exploring_diverse_learners_within_transformer_for_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Devil is in the Uniformity: Exploring Diverse Learners within Transformer for Image Restoration
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/devil_is_in_the_uniformity_exploring_diverse_learners_within_transformer_for_ima/](https://papernotes.org/ICCV2025/image_restoration/devil_is_in_the_uniformity_exploring_diverse_learners_within_transformer_for_ima/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.20174](https://arxiv.org/abs/2503.20174)  
 **代码**: [https://github.com/joshyZhou/HINT](https://github.com/joshyZhou/HINT)  

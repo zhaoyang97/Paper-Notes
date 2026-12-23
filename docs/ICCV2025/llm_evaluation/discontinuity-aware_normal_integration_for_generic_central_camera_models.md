@@ -13,8 +13,12 @@ tags:
   - "光度立体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/discontinuity-aware_normal_integration_for_generic_central_camera_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discontinuity-aware Normal Integration for Generic Central Camera Models
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/discontinuity-aware_normal_integration_for_generic_central_camera_models/](https://papernotes.org/ICCV2025/llm_evaluation/discontinuity-aware_normal_integration_for_generic_central_camera_models/)  
 **会议**: ICCV 2025 (Highlight)  
 **arXiv**: [2507.06075](https://arxiv.org/abs/2507.06075)  
 **代码**: 无  

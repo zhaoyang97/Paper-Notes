@@ -13,8 +13,12 @@ tags:
   - "表征基本单元"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/towards_atoms_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Atoms of Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/towards_atoms_of_large_language_models/](https://papernotes.org/ICML2026/interpretability/towards_atoms_of_large_language_models/)  
 **会议**: ICML2026  
 **arXiv**: [2509.20784](https://arxiv.org/abs/2509.20784)  
 **代码**: https://github.com/ChenhuiHu/towards_atoms  

@@ -14,8 +14,12 @@ tags:
   - "蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/flash-searcher_fast_and_effective_web_agents_via_dag-based_parallel_execution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flash-Searcher: Fast and Effective Web Agents via DAG-Based Parallel Execution
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/flash-searcher_fast_and_effective_web_agents_via_dag-based_parallel_execution/](https://papernotes.org/ICLR2026/llm_agent/flash-searcher_fast_and_effective_web_agents_via_dag-based_parallel_execution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QuaJ6kJaBm](https://openreview.net/forum?id=QuaJ6kJaBm)  
 **代码**: [https://github.com/OPPO-PersonalAI/Flash-Searcher](https://github.com/OPPO-PersonalAI/Flash-Searcher)  

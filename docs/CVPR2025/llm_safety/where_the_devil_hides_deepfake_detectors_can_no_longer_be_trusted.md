@@ -13,8 +13,12 @@ tags:
   - "对抗安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where the Devil Hides: Deepfake Detectors Can No Longer Be Trusted
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/](https://papernotes.org/CVPR2025/llm_safety/where_the_devil_hides_deepfake_detectors_can_no_longer_be_trusted/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.08255](https://arxiv.org/abs/2505.08255)  
 **代码**: 无  

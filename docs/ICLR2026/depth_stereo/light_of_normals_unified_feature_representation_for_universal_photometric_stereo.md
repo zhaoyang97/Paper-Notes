@@ -14,8 +14,12 @@ tags:
   - "ViT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/light_of_normals_unified_feature_representation_for_universal_photometric_stereo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Light of Normals: Unified Feature Representation for Universal Photometric Stereo
 
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/light_of_normals_unified_feature_representation_for_universal_photometric_stereo/](https://papernotes.org/ICLR2026/depth_stereo/light_of_normals_unified_feature_representation_for_universal_photometric_stereo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LRA5z3oXOI](https://openreview.net/forum?id=LRA5z3oXOI)  
 **代码**: 待确认  

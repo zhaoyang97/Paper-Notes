@@ -13,8 +13,12 @@ tags:
   - "仿真到真实"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/orv_4d_occupancy-centric_robot_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORV: 4D Occupancy-centric Robot Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/orv_4d_occupancy-centric_robot_video_generation/](https://papernotes.org/CVPR2026/robotics/orv_4d_occupancy-centric_robot_video_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_ORV_4D_Occupancy-centric_Robot_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 论文称接受后公开（Code, models, and data will be released upon acceptance）  

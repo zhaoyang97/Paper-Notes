@@ -13,8 +13,12 @@ tags:
   - "即插即用适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/learning_video_dynamics_with_predictive_differentiable_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Video Dynamics with Predictive Differentiable Rendering
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/learning_video_dynamics_with_predictive_differentiable_rendering/](https://papernotes.org/ECCV2026/video_generation/learning_video_dynamics_with_predictive_differentiable_rendering/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.31050](https://arxiv.org/abs/2606.31050)  
 **代码**: 待确认  

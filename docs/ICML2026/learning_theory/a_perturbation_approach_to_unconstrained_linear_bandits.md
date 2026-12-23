@@ -13,8 +13,12 @@ tags:
   - "高概率界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/a_perturbation_approach_to_unconstrained_linear_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Perturbation Approach to Unconstrained Linear Bandits
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/a_perturbation_approach_to_unconstrained_linear_bandits/](https://papernotes.org/ICML2026/learning_theory/a_perturbation_approach_to_unconstrained_linear_bandits/)  
 **会议**: ICML2026  
 **arXiv**: [2603.28201](https://arxiv.org/abs/2603.28201)  
 **代码**: 无公开代码（理论论文，缓存未提供代码仓库）  

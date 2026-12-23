@@ -13,8 +13,12 @@ tags:
   - "稀疏激活"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_efficiency/efficient_data_driven_mixture-of-expert_extraction_from_trained_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Data Driven Mixture-of-Expert Extraction from Trained Networks
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_efficiency/efficient_data_driven_mixture-of-expert_extraction_from_trained_networks/](https://papernotes.org/CVPR2025/llm_efficiency/efficient_data_driven_mixture-of-expert_extraction_from_trained_networks/)  
 **会议**: CVPR 2025  
 **代码**: 待确认  
 **领域**: LLM效率  

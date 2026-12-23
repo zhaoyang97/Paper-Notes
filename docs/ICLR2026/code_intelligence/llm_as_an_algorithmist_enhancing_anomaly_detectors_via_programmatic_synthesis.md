@@ -13,8 +13,12 @@ tags:
   - "检测器增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM as an Algorithmist: Enhancing Anomaly Detectors via Programmatic Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/](https://papernotes.org/ICLR2026/code_intelligence/llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5rV8ML7Q3r](https://openreview.net/forum?id=5rV8ML7Q3r)  
 **代码**: https://github.com/HangtingYe/LLM_DAS  

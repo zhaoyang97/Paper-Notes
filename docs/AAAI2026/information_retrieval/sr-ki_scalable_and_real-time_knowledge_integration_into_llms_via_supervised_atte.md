@@ -15,8 +15,12 @@ tags:
   - "RAG替代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/sr-ki_scalable_and_real-time_knowledge_integration_into_llms_via_supervised_atte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SR-KI: Scalable and Real-Time Knowledge Integration into LLMs via Supervised Attention
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/sr-ki_scalable_and_real-time_knowledge_integration_into_llms_via_supervised_atte/](https://papernotes.org/AAAI2026/information_retrieval/sr-ki_scalable_and_real-time_knowledge_integration_into_llms_via_supervised_atte/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06446](https://arxiv.org/abs/2511.06446)  
 **作者**: Bohan Yu, Wei Huang, Kang Liu (百度, 中科院自动化所)  

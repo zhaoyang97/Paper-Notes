@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/ri-mamba_rotation-invariant_mamba_for_robust_text-to-shape_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RI-Mamba: Rotation-Invariant Mamba for Robust Text-to-Shape Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/ri-mamba_rotation-invariant_mamba_for_robust_text-to-shape_retrieval/](https://papernotes.org/CVPR2026/multimodal_vlm/ri-mamba_rotation-invariant_mamba_for_robust_text-to-shape_retrieval/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_RI-Mamba_Rotation-Invariant_Mamba_for_Robust_Text-to-Shape_Retrieval_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 ndkhanh360.github.io/project-rimamba）  

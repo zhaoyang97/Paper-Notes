@@ -13,8 +13,12 @@ tags:
   - "需求验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/e2edev_benchmarking_large_language_models_in_end-to-end_software_development_tas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E2EDev: Benchmarking Large Language Models in End-to-End Software Development Task
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/e2edev_benchmarking_large_language_models_in_end-to-end_software_development_tas/](https://papernotes.org/ACL2026/llm_evaluation/e2edev_benchmarking_large_language_models_in_end-to-end_software_development_tas/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.14509](https://arxiv.org/abs/2510.14509)  
 **代码**: [https://github.com/SCUNLP/E2EDev](https://github.com/SCUNLP/E2EDev)  

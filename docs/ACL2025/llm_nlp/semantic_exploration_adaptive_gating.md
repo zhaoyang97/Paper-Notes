@@ -13,8 +13,12 @@ tags:
   - "reasoning efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/semantic_exploration_adaptive_gating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Exploration with Adaptive Gating for Efficient Problem Solving with Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/semantic_exploration_adaptive_gating/](https://papernotes.org/ACL2025/llm_nlp/semantic_exploration_adaptive_gating/)  
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2501.05752](https://arxiv.org/abs/2501.05752)  
 **代码**: [https://github.com/ml-postech/SEAG-semantic-exploration-with-adaptive-gating](https://github.com/ml-postech/SEAG-semantic-exploration-with-adaptive-gating)  

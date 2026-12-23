@@ -13,8 +13,12 @@ tags:
   - "世界知识迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/goal-driven_reward_by_video_diffusion_models_for_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Goal-Driven Reward by Video Diffusion Models for Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/goal-driven_reward_by_video_diffusion_models_for_reinforcement_learning/](https://papernotes.org/CVPR2026/image_generation/goal-driven_reward_by_video_diffusion_models_for_reinforcement_learning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.00961](https://arxiv.org/abs/2512.00961)  
 **代码**: [https://qiwang067.github.io/genreward](https://qiwang067.github.io/genreward)  

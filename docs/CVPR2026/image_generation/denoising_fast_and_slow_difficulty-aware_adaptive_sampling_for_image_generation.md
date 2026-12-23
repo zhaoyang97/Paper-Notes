@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/denoising_fast_and_slow_difficulty-aware_adaptive_sampling_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Denoising, Fast and Slow: Difficulty-Aware Adaptive Sampling for Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/denoising_fast_and_slow_difficulty-aware_adaptive_sampling_for_image_generation/](https://papernotes.org/CVPR2026/image_generation/denoising_fast_and_slow_difficulty-aware_adaptive_sampling_for_image_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.19141](https://arxiv.org/abs/2604.19141)  
 **代码**: https://github.com/CompVis/patch-forcing (有)  

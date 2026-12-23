@@ -13,8 +13,12 @@ tags:
   - "FBDD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/drugging_the_undruggable_benchmarking_and_modeling_fragment-based_screening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Drugging the Undruggable: Benchmarking and Modeling Fragment-Based Screening
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/drugging_the_undruggable_benchmarking_and_modeling_fragment-based_screening/](https://papernotes.org/ICLR2026/computational_biology/drugging_the_undruggable_benchmarking_and_modeling_fragment-based_screening/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MMLAvR1juf](https://openreview.net/forum?id=MMLAvR1juf)  
 **代码**: 待确认  

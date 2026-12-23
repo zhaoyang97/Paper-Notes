@@ -12,8 +12,12 @@ tags:
   - "fact-checking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/optimizing_decomposition_for_optimal_claim_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Decomposition for Optimal Claim Verification
 
+**网页版**: [https://papernotes.org/ACL2025/others/optimizing_decomposition_for_optimal_claim_verification/](https://papernotes.org/ACL2025/others/optimizing_decomposition_for_optimal_claim_verification/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.15354](https://arxiv.org/abs/2503.15354)  
 **代码**: [github.com/yining610/dynamic-decomposition](https://github.com/yining610/dynamic-decomposition)  

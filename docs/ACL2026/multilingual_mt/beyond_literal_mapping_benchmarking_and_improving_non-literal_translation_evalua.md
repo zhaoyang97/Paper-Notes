@@ -13,8 +13,12 @@ tags:
   - "LLM-as-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/beyond_literal_mapping_benchmarking_and_improving_non-literal_translation_evalua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Literal Mapping: Benchmarking and Improving Non-Literal Translation Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/beyond_literal_mapping_benchmarking_and_improving_non-literal_translation_evalua/](https://papernotes.org/ACL2026/multilingual_mt/beyond_literal_mapping_benchmarking_and_improving_non-literal_translation_evalua/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.07338](https://arxiv.org/abs/2601.07338)  
 **代码**: [GitHub](https://github.com/BITHLP/RATE)  

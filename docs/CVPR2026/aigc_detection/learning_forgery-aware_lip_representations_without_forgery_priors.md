@@ -13,8 +13,12 @@ tags:
   - "高斯分布匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/learning_forgery-aware_lip_representations_without_forgery_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Forgery-Aware Lip Representations Without Forgery Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/learning_forgery-aware_lip_representations_without_forgery_priors/](https://papernotes.org/CVPR2026/aigc_detection/learning_forgery-aware_lip_representations_without_forgery_priors/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_Forgery-Aware_Lip_Representations_Without_Forgery_Priors_CVPR_2026_paper.html)  
 **代码**: 原文未提供  

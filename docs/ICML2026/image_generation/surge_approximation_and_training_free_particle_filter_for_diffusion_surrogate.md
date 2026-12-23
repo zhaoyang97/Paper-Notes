@@ -13,8 +13,12 @@ tags:
   - "Sequential Monte Carlo"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/surge_approximation_and_training_free_particle_filter_for_diffusion_surrogate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SURGE: Approximation and Training Free Particle Filter for Diffusion Surrogate
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/surge_approximation_and_training_free_particle_filter_for_diffusion_surrogate/](https://papernotes.org/ICML2026/image_generation/surge_approximation_and_training_free_particle_filter_for_diffusion_surrogate/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.18745](https://arxiv.org/abs/2605.18745)  
 **代码**: 无  

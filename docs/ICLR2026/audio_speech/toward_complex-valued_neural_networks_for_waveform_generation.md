@@ -13,8 +13,12 @@ tags:
   - "波形生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/toward_complex-valued_neural_networks_for_waveform_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Complex-Valued Neural Networks for Waveform Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/toward_complex-valued_neural_networks_for_waveform_generation/](https://papernotes.org/ICLR2026/audio_speech/toward_complex-valued_neural_networks_for_waveform_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.11589](https://arxiv.org/abs/2603.11589)  
 **代码**: [https://hs-oh-prml.github.io/ComVo/](https://hs-oh-prml.github.io/ComVo/)  

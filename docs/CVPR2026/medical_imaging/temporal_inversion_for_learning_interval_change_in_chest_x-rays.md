@@ -13,8 +13,12 @@ tags:
   - "方向一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/temporal_inversion_for_learning_interval_change_in_chest_x-rays/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Inversion for Learning Interval Change in Chest X-Rays
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/temporal_inversion_for_learning_interval_change_in_chest_x-rays/](https://papernotes.org/CVPR2026/medical_imaging/temporal_inversion_for_learning_interval_change_in_chest_x-rays/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ko_Temporal_Inversion_for_Learning_Interval_Change_in_Chest_X-Rays_CVPR_2026_paper.html)  
 **代码**: 待确认  

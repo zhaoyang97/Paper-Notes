@@ -13,8 +13,12 @@ tags:
   - "LLM Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/tabledart_dynamic_adaptive_multi-modal_routing_for_table_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TableDART: Dynamic Adaptive Multi-Modal Routing for Table Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/tabledart_dynamic_adaptive_multi-modal_routing_for_table_understanding/](https://papernotes.org/ICLR2026/multimodal_vlm/tabledart_dynamic_adaptive_multi-modal_routing_for_table_understanding/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.14671](https://arxiv.org/abs/2509.14671)  
 **代码**: [GitHub](https://github.com/xiaobo-xing/TableDART)  

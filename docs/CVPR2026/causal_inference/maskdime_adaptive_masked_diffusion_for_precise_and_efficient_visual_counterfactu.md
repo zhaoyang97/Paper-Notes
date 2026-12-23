@@ -13,8 +13,12 @@ tags:
   - "分类器引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/causal_inference/maskdime_adaptive_masked_diffusion_for_precise_and_efficient_visual_counterfactu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskDiME: Adaptive Masked Diffusion for Precise and Efficient Visual Counterfactual Explanations
 
+**网页版**: [https://papernotes.org/CVPR2026/causal_inference/maskdime_adaptive_masked_diffusion_for_precise_and_efficient_visual_counterfactu/](https://papernotes.org/CVPR2026/causal_inference/maskdime_adaptive_masked_diffusion_for_precise_and_efficient_visual_counterfactu/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.18792](https://arxiv.org/abs/2602.18792)  
 **代码**: 即将公开  

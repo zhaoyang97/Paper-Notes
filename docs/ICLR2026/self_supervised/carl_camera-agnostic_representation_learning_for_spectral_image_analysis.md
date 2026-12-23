@@ -14,8 +14,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/carl_camera-agnostic_representation_learning_for_spectral_image_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARL: Camera-Agnostic Representation Learning for Spectral Image Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/carl_camera-agnostic_representation_learning_for_spectral_image_analysis/](https://papernotes.org/ICLR2026/self_supervised/carl_camera-agnostic_representation_learning_for_spectral_image_analysis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TpbhS1yfz0](https://openreview.net/forum?id=TpbhS1yfz0)  
 **代码**: [https://github.com/IMSY-DKFZ/CARL](https://github.com/IMSY-DKFZ/CARL)  

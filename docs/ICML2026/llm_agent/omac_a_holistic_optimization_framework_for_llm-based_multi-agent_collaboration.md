@@ -13,8 +13,12 @@ tags:
   - "监督优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMAC: A Holistic Optimization Framework for LLM-Based Multi-Agent Collaboration
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/](https://papernotes.org/ICML2026/llm_agent/omac_a_holistic_optimization_framework_for_llm-based_multi-agent_collaboration/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2505.11765](https://arxiv.org/abs/2505.11765)  
 **代码**: https://github.com/xiwenchao/OMAC  

@@ -13,8 +13,12 @@ tags:
   - "模糊化测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/where_did_it_go_wrong_capability-oriented_failure_attribution_for_vision-and-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 视觉语言导航代理的能力导向失败归因
 
+**网页版**: [https://papernotes.org/ACL2026/robotics/where_did_it_go_wrong_capability-oriented_failure_attribution_for_vision-and-lan/](https://papernotes.org/ACL2026/robotics/where_did_it_go_wrong_capability-oriented_failure_attribution_for_vision-and-lan/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.25161](https://arxiv.org/abs/2604.25161)  
 **代码**: https://github.com/JMChen121/CanTest/  

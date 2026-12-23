@@ -15,8 +15,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/map_as_a_prompt_learning_multi-modal_spatial-signal_foundation_models_for_cross-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Map as a Prompt: Learning Multi-Modal Spatial-Signal Foundation Models for Cross-scenario Wireless Localization
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/map_as_a_prompt_learning_multi-modal_spatial-signal_foundation_models_for_cross-/](https://papernotes.org/ICLR2026/autonomous_driving/map_as_a_prompt_learning_multi-modal_spatial-signal_foundation_models_for_cross-/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0aBAAS0rRT](https://openreview.net/forum?id=0aBAAS0rRT)  
 **代码**: 待确认  

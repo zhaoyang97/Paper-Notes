@@ -7,7 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/training_deep_normalization-free_spiking_neural_networks_with_lateral_inhibition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Deep Normalization-Free Spiking Neural Networks with Lateral Inhibition
+
+**网页版**: [https://papernotes.org/ICLR2026/others/training_deep_normalization-free_spiking_neural_networks_with_lateral_inhibition/](https://papernotes.org/ICLR2026/others/training_deep_normalization-free_spiking_neural_networks_with_lateral_inhibition/)  
 
 ## 论文信息
 - **会议**: ICLR 2026

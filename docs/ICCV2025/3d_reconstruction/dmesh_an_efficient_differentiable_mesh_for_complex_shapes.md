@@ -13,8 +13,12 @@ tags:
   - "Minimum-Ball算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/dmesh_an_efficient_differentiable_mesh_for_complex_shapes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DMesh++: An Efficient Differentiable Mesh for Complex Shapes
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/dmesh_an_efficient_differentiable_mesh_for_complex_shapes/](https://papernotes.org/ICCV2025/3d_reconstruction/dmesh_an_efficient_differentiable_mesh_for_complex_shapes/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.16776](https://arxiv.org/abs/2412.16776)  
 **代码**: 项目页面提供  

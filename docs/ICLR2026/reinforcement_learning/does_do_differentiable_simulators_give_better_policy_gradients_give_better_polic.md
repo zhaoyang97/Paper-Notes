@@ -13,8 +13,12 @@ tags:
   - "不连续性检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/does_do_differentiable_simulators_give_better_policy_gradients_give_better_polic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does “Do Differentiable Simulators Give Better Policy Gradients?” Give Better Policy Gradients?
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/does_do_differentiable_simulators_give_better_policy_gradients_give_better_polic/](https://papernotes.org/ICLR2026/reinforcement_learning/does_do_differentiable_simulators_give_better_policy_gradients_give_better_polic/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RUzxUqTpzW](https://openreview.net/forum?id=RUzxUqTpzW)  
 **代码**: 待确认  

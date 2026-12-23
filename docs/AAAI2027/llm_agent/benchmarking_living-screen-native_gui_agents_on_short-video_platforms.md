@@ -12,8 +12,12 @@ tags:
   - "信息效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Living-Screen-Native GUI Agents on Short-Video Platforms
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/](https://papernotes.org/AAAI2027/llm_agent/benchmarking_living-screen-native_gui_agents_on_short-video_platforms/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2606.04701](https://arxiv.org/abs/2606.04701)  
 **代码**: [https://github.com/BITHLP/LivingScreen](https://github.com/BITHLP/LivingScreen)  

@@ -13,8 +13,12 @@ tags:
   - "工业CoPilot"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/causaltrace_a_neurosymbolic_causal_analysis_agent_for_smart_manufacturing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CausalTrace: A Neurosymbolic Causal Analysis Agent for Smart Manufacturing
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/causaltrace_a_neurosymbolic_causal_analysis_agent_for_smart_manufacturing/](https://papernotes.org/AAAI2026/llm_agent/causaltrace_a_neurosymbolic_causal_analysis_agent_for_smart_manufacturing/)  
 **会议**: AAAI 2026  
 **arXiv**: [2510.12033](https://arxiv.org/abs/2510.12033)  
 **代码**: [GitHub](https://github.com/ChathurangiShyalika/SmartPilot)  

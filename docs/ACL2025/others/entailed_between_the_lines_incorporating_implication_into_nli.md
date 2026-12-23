@@ -13,8 +13,12 @@ tags:
   - "INLI数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/entailed_between_the_lines_incorporating_implication_into_nli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entailed Between the Lines: Incorporating Implication into NLI
 
+**网页版**: [https://papernotes.org/ACL2025/others/entailed_between_the_lines_incorporating_implication_into_nli/](https://papernotes.org/ACL2025/others/entailed_between_the_lines_incorporating_implication_into_nli/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.07719](https://arxiv.org/abs/2501.07719)  
 **代码**: [https://github.com/google-deepmind/inli](https://github.com/google-deepmind/inli)  

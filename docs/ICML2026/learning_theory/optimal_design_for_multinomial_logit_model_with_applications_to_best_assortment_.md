@@ -13,8 +13,12 @@ tags:
   - "最佳组合识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Design for Multinomial Logit Model with Applications to Best Assortment Identification
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/](https://papernotes.org/ICML2026/learning_theory/optimal_design_for_multinomial_logit_model_with_applications_to_best_assortment_/)  
 **会议**: ICML2026  
 **arXiv**: [2605.25592](https://arxiv.org/abs/2605.25592)  
 **代码**: 待确认  

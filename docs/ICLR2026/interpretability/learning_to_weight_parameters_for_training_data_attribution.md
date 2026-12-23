@@ -14,8 +14,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_to_weight_parameters_for_training_data_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Weight Parameters for Training Data Attribution
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_to_weight_parameters_for_training_data_attribution/](https://papernotes.org/ICLR2026/interpretability/learning_to_weight_parameters_for_training_data_attribution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EhUkQp9Yah](https://openreview.net/forum?id=EhUkQp9Yah)  
 **代码**: 待确认  

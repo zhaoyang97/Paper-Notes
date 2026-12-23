@@ -14,8 +14,12 @@ tags:
   - "脑机接口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/autoregressive_visual_decoding_from_eeg_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive Visual Decoding from EEG Signals
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/autoregressive_visual_decoding_from_eeg_signals/](https://papernotes.org/ICLR2026/medical_imaging/autoregressive_visual_decoding_from_eeg_signals/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TKjfzuVLX4](https://openreview.net/forum?id=TKjfzuVLX4)  
 **代码**: [https://github.com/ddicee/avde](https://github.com/ddicee/avde)  

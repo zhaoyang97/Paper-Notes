@@ -13,8 +13,12 @@ tags:
   - "Adaptive Random Forest"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/correcting_split_selection_in_online_decision_trees_via_anytime-valid_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correcting Split Selection in Online Decision Trees via Anytime-Valid Inference
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/correcting_split_selection_in_online_decision_trees_via_anytime-valid_inference/](https://papernotes.org/ICML2026/learning_theory/correcting_split_selection_in_online_decision_trees_via_anytime-valid_inference/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.31239](https://arxiv.org/abs/2605.31239)  
 **代码**: 无  

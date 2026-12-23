@@ -13,8 +13,12 @@ tags:
   - "场景变化描述"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_reasoning/leveraging_textual_compositional_reasoning_for_robust_change_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Textual Compositional Reasoning for Robust Change Captioning
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_reasoning/leveraging_textual_compositional_reasoning_for_robust_change_captioning/](https://papernotes.org/AAAI2026/vlm_reasoning/leveraging_textual_compositional_reasoning_for_robust_change_captioning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.22903](https://arxiv.org/abs/2511.22903)  
 **代码**: [https://github.com/VisualAIKHU/CORTEX](https://github.com/VisualAIKHU/CORTEX)  

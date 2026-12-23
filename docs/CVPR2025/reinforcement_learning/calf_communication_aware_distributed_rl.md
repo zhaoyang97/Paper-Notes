@@ -13,8 +13,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/reinforcement_learning/calf_communication_aware_distributed_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CALF: Communication-Aware Learning Framework for Distributed Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/reinforcement_learning/calf_communication_aware_distributed_rl/](https://papernotes.org/CVPR2025/reinforcement_learning/calf_communication_aware_distributed_rl/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12543](https://arxiv.org/abs/2603.12543)  
 **代码**: 有（随论文发布）  

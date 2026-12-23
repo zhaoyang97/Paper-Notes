@@ -12,8 +12,12 @@ tags:
   - "开放词汇"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-Fidelity 3D Textured Shapes Generation by Sparse Encoding and Adversarial Decoding
 
+**网页版**: [https://papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/](https://papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/)  
 **会议**: ECCV 2024  
 **代码**: 无（数据集发布于 [https://aigc3d.github.io/gobjaverse/](https://aigc3d.github.io/gobjaverse/)）  
 **领域**: 其他  

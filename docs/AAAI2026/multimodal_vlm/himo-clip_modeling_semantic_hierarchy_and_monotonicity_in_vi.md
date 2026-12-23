@@ -13,8 +13,12 @@ tags:
   - "长文本检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/himo-clip_modeling_semantic_hierarchy_and_monotonicity_in_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiMo-CLIP: Modeling Semantic Hierarchy and Monotonicity in Vision-Language Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/himo-clip_modeling_semantic_hierarchy_and_monotonicity_in_vi/](https://papernotes.org/AAAI2026/multimodal_vlm/himo-clip_modeling_semantic_hierarchy_and_monotonicity_in_vi/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.06653](https://arxiv.org/abs/2511.06653)  
 **代码**: [https://github.com/UnicomAI/HiMo-CLIP](https://github.com/UnicomAI/HiMo-CLIP)  

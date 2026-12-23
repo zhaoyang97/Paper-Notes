@@ -13,8 +13,12 @@ tags:
   - "Kronecker 分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/model-preserving_adaptive_rounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YAQA: 端到端 KL 最小化的 LLM 自适应权重量化
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/model-preserving_adaptive_rounding/](https://papernotes.org/ICML2026/llm_nlp/model-preserving_adaptive_rounding/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.22988](https://arxiv.org/abs/2505.22988)  
 **代码**: 暂未公布  

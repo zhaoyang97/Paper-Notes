@@ -14,8 +14,12 @@ tags:
   - "parameter-efficient fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/bilevel_layer-positioning_lora_for_real_image_dehazing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilevel Layer-Positioning LoRA for Real Image Dehazing
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/bilevel_layer-positioning_lora_for_real_image_dehazing/](https://papernotes.org/CVPR2026/model_compression/bilevel_layer-positioning_lora_for_real_image_dehazing/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.10872](https://arxiv.org/abs/2603.10872)  
 **代码**: [GitHub](https://github.com/YanZhang-zy/BiLaLoRA)  

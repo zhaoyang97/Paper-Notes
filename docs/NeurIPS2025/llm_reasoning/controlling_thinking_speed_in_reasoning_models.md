@@ -13,8 +13,12 @@ tags:
   - "steering vector"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/controlling_thinking_speed_in_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controlling Thinking Speed in Reasoning Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/controlling_thinking_speed_in_reasoning_models/](https://papernotes.org/NeurIPS2025/llm_reasoning/controlling_thinking_speed_in_reasoning_models/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2507.03704](https://arxiv.org/abs/2507.03704)  
 **代码**: 基于 vLLM 实现  

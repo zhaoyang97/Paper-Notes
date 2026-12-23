@@ -13,8 +13,12 @@ tags:
   - "统一检索框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/hierarchical_prompt_learning_for_image-_and_text-based_person_re-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Prompt Learning for Image- and Text-Based Person Re-Identification
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/hierarchical_prompt_learning_for_image-_and_text-based_person_re-identification/](https://papernotes.org/AAAI2026/autonomous_driving/hierarchical_prompt_learning_for_image-_and_text-based_person_re-identification/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13575](https://arxiv.org/abs/2511.13575)  
 **代码**: [https://github.com/LH-Z-Ac/HPL-AAAI26](https://github.com/LH-Z-Ac/HPL-AAAI26)  

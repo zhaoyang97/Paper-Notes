@@ -13,8 +13,12 @@ tags:
   - "近似算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Proportional Fairness in Centroid and Non-Centroid Clustering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/](https://papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.00447](https://arxiv.org/abs/2601.00447)  
 **代码**: 无  

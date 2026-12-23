@@ -13,8 +13,12 @@ tags:
   - "自适应推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/autovla_a_vision-language-action_model_for_end-to-end_autonomous_driving_with_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoVLA: A Vision-Language-Action Model for End-to-End Autonomous Driving with Adaptive Reasoning and Reinforcement Fine-Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/autovla_a_vision-language-action_model_for_end-to-end_autonomous_driving_with_ad/](https://papernotes.org/NeurIPS2025/robotics/autovla_a_vision-language-action_model_for_end-to-end_autonomous_driving_with_ad/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.13757](https://arxiv.org/abs/2506.13757)  
 **代码**: [https://autovla.github.io/](https://autovla.github.io/)  

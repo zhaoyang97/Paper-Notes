@@ -12,8 +12,12 @@ tags:
   - "多模态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/reag_reasoning-augmented_generation_for_knowledge-based_visual_question_answerin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReAG: Reasoning-Augmented Generation for Knowledge-based Visual Question Answering
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/reag_reasoning-augmented_generation_for_knowledge-based_visual_question_answerin/](https://papernotes.org/CVPR2026/reinforcement_learning/reag_reasoning-augmented_generation_for_knowledge-based_visual_question_answerin/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.22715](https://arxiv.org/abs/2511.22715)  
 **代码**: [aimagelab.github.io/ReAG](https://aimagelab.github.io/ReAG)  

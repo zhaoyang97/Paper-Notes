@@ -13,8 +13,12 @@ tags:
   - "D4RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/opinion_towards_unified_expressive_policy_optimization_for_robust_robot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Opinion: Towards Unified Expressive Policy Optimization for Robust Robot Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/opinion_towards_unified_expressive_policy_optimization_for_robust_robot_learning/](https://papernotes.org/NeurIPS2025/robotics/opinion_towards_unified_expressive_policy_optimization_for_robust_robot_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10087](https://arxiv.org/abs/2511.10087)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "深度感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/4d_rgpt_toward_region_level_4d_understanding_via_perceptual_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4D-RGPT: Toward Region-level 4D Understanding via Perceptual Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/4d_rgpt_toward_region_level_4d_understanding_via_perceptual_distillation/](https://papernotes.org/CVPR2026/model_compression/4d_rgpt_toward_region_level_4d_understanding_via_perceptual_distillation/)  
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2512.17012](https://arxiv.org/abs/2512.17012)  
 **代码**: [GitHub](https://github.com/NVIDIA/4D-RGPT)  

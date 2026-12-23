@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/are_your_llms_capable_of_stable_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Your LLMs Capable of Stable Reasoning?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/are_your_llms_capable_of_stable_reasoning/](https://papernotes.org/ACL2025/llm_nlp/are_your_llms_capable_of_stable_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.13147](https://arxiv.org/abs/2412.13147)  
 **代码**: [https://github.com/open-compass/GPassK](https://github.com/open-compass/GPassK)  

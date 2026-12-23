@@ -13,8 +13,12 @@ tags:
   - "MLLM evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/geommbench_and_geommagent_toward_expert_level_multimodal_intelligence_in_geoscience_and_remote_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoMMBench and GeoMMAgent: Toward Expert-Level Multimodal Intelligence in Geoscience and Remote Sensing
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/geommbench_and_geommagent_toward_expert_level_multimodal_intelligence_in_geoscience_and_remote_sensing/](https://papernotes.org/CVPR2026/remote_sensing/geommbench_and_geommagent_toward_expert_level_multimodal_intelligence_in_geoscience_and_remote_sensing/)  
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2604.08896](https://arxiv.org/abs/2604.08896)  
 **代码**: [https://geo-mm-agi.github.io](https://geo-mm-agi.github.io)  

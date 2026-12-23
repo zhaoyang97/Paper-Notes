@@ -13,8 +13,12 @@ tags:
   - "Downstream Tasks"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/empowering_semantic-sensitive_underwater_image_enhancement_with_vlm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empowering Semantic-Sensitive Underwater Image Enhancement with VLM
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/empowering_semantic-sensitive_underwater_image_enhancement_with_vlm/](https://papernotes.org/AAAI2026/multimodal_vlm/empowering_semantic-sensitive_underwater_image_enhancement_with_vlm/)  
 **会议**: AAAI2026 Oral  
 **arXiv**: [2603.12773](https://arxiv.org/abs/2603.12773)  
 **代码**: 待确认  

@@ -15,8 +15,12 @@ tags:
   - "去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/mambairv2_attentive_state_space_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaIRv2: Attentive State Space Restoration
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/mambairv2_attentive_state_space_restoration/](https://papernotes.org/CVPR2025/image_restoration/mambairv2_attentive_state_space_restoration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15269](https://arxiv.org/abs/2411.15269)  
 **代码**: [GitHub](https://github.com/csguoh/MambaIR)  

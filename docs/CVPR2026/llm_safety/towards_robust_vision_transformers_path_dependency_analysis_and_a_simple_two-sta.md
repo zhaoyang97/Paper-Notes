@@ -13,8 +13,12 @@ tags:
   - "残差门控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/towards_robust_vision_transformers_path_dependency_analysis_and_a_simple_two-sta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Vision Transformers: Path Dependency Analysis and a Simple Two-Stage Adversarial Training
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/towards_robust_vision_transformers_path_dependency_analysis_and_a_simple_two-sta/](https://papernotes.org/CVPR2026/llm_safety/towards_robust_vision_transformers_path_dependency_analysis_and_a_simple_two-sta/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Towards_Robust_Vision_Transformers_Path_Dependency_Analysis_and_a_Simple_CVPR_2026_paper.html)  
 **领域**: 安全  

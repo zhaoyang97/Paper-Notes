@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/transpl_vq-code_transition_matrices_for_pseudo-labeling_of_time_series_unsupervi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TransPL: VQ-Code Transition Matrices for Pseudo-Labeling of Time Series Unsupervised Domain Adaptation
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/transpl_vq-code_transition_matrices_for_pseudo-labeling_of_time_series_unsupervi/](https://papernotes.org/ICML2025/time_series/transpl_vq-code_transition_matrices_for_pseudo-labeling_of_time_series_unsupervi/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.09955](https://arxiv.org/abs/2505.09955)  
 **代码**: [有](https://github.com/eai-lab/TransPL)  

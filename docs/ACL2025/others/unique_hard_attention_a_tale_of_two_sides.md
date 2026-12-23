@@ -12,8 +12,12 @@ tags:
   - "tiebreaking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/unique_hard_attention_a_tale_of_two_sides/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unique Hard Attention: A Tale of Two Sides
 
+**网页版**: [https://papernotes.org/ACL2025/others/unique_hard_attention_a_tale_of_two_sides/](https://papernotes.org/ACL2025/others/unique_hard_attention_a_tale_of_two_sides/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.14615](https://arxiv.org/abs/2503.14615)  
 **代码**: 无  

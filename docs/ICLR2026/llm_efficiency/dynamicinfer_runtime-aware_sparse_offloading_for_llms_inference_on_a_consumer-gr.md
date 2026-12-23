@@ -13,8 +13,12 @@ tags:
   - "消费级GPU"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynamicInfer: Runtime-Aware Sparse Offloading for LLMs Inference on a Consumer-Grade GPU
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/](https://papernotes.org/ICLR2026/llm_efficiency/dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CvjmvjlczZ](https://openreview.net/forum?id=CvjmvjlczZ)  
 **代码**: 未确认  

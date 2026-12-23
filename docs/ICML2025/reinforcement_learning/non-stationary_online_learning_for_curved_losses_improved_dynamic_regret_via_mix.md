@@ -15,8 +15,12 @@ tags:
   - "fixed-share"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/non-stationary_online_learning_for_curved_losses_improved_dynamic_regret_via_mix/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-stationary Online Learning for Curved Losses: Improved Dynamic Regret via Mixability
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/non-stationary_online_learning_for_curved_losses_improved_dynamic_regret_via_mix/](https://papernotes.org/ICML2025/reinforcement_learning/non-stationary_online_learning_for_curved_losses_improved_dynamic_regret_via_mix/)  
 **会议**: ICML2025  
 **arXiv**: [2506.10616](https://arxiv.org/abs/2506.10616)  
 **代码**: 无  

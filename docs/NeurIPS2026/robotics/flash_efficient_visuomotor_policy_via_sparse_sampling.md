@@ -11,8 +11,12 @@ tags:
   - 机器人控制
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/flash_efficient_visuomotor_policy_via_sparse_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLASH: Efficient Visuomotor Policy via Sparse Sampling
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/flash_efficient_visuomotor_policy_via_sparse_sampling/](https://papernotes.org/NeurIPS2026/robotics/flash_efficient_visuomotor_policy_via_sparse_sampling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15492](https://arxiv.org/abs/2605.15492)  
 **论文**: [https://arxiv.org/abs/2605.15492](https://arxiv.org/abs/2605.15492)  

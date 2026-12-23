@@ -14,8 +14,12 @@ tags:
   - "face reconstruction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BecomingLit: Relightable Gaussian Avatars with Hybrid Neural Shading
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/](https://papernotes.org/NeurIPS2025/human_understanding/becominglit_relightable_gaussian_avatars_with_hybrid_neural_shading/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06271](https://arxiv.org/abs/2506.06271)  
 **代码**: [jonathsch.github.io/becominglit](https://jonathsch.github.io/becominglit)  

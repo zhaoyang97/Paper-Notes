@@ -13,8 +13,12 @@ tags:
   - "特征调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/geonvs_geometry_grounded_video_diffusion_for_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoNVS: Geometry Grounded Video Diffusion for Novel View Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/geonvs_geometry_grounded_video_diffusion_for_novel_view_synthesis/](https://papernotes.org/ECCV2026/video_generation/geonvs_geometry_grounded_video_diffusion_for_novel_view_synthesis/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.14965](https://arxiv.org/abs/2603.14965)  
 **代码**: 有（项目页，见论文 Project page）  

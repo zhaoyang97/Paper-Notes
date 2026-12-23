@@ -13,8 +13,12 @@ tags:
   - "entropy selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Prompting: An Efficient Embedding Framework for Open-Domain Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/](https://papernotes.org/ACL2025/llm_nlp/embqa_embedding_odqa/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.01606](https://arxiv.org/abs/2503.01606)  
 **代码**: 无  

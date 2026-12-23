@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/inserter_speech_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InSerter: Speech Instruction Following with Unsupervised Interleaved Pre-training
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/inserter_speech_instruction/](https://papernotes.org/ACL2025/llm_pretraining/inserter_speech_instruction/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.02769](https://arxiv.org/abs/2503.02769)  
 **代码**: [SpeechInstructBench](https://huggingface.co/datasets/ddwang2000/SpeechInstructBench)  

@@ -13,8 +13,12 @@ tags:
   - "head-wise RMSNorm"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/the_structural_origin_of_attention_sink_variance_discrepancy_super_neurons_and_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Structural Origin of Attention Sink: Variance Discrepancy, Super Neurons, and Dimension Disparity
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/the_structural_origin_of_attention_sink_variance_discrepancy_super_neurons_and_d/](https://papernotes.org/ICML2026/interpretability/the_structural_origin_of_attention_sink_variance_discrepancy_super_neurons_and_d/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.06611](https://arxiv.org/abs/2605.06611)  
 **代码**: 无  

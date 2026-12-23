@@ -14,8 +14,12 @@ tags:
   - "竞赛编程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/how_many_code_and_test_cases_are_enough_evaluating_test_cases_generation_from_a_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Many Code and Test Cases Are Enough? Evaluating Test Cases Generation from a Binary-Matrix Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/how_many_code_and_test_cases_are_enough_evaluating_test_cases_generation_from_a_/](https://papernotes.org/ICLR2026/llm_evaluation/how_many_code_and_test_cases_are_enough_evaluating_test_cases_generation_from_a_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RomWar2kVN](https://openreview.net/forum?id=RomWar2kVN)  
 **代码**: [https://github.com/Luowaterbi/TC-Bench](https://github.com/Luowaterbi/TC-Bench)  

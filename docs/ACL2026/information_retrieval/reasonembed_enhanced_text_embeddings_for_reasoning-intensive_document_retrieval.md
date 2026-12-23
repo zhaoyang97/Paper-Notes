@@ -13,8 +13,12 @@ tags:
   - "BRIGHT基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/reasonembed_enhanced_text_embeddings_for_reasoning-intensive_document_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReasonEmbed: Enhanced Text Embeddings for Reasoning-Intensive Document Retrieval
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/reasonembed_enhanced_text_embeddings_for_reasoning-intensive_document_retrieval/](https://papernotes.org/ACL2026/information_retrieval/reasonembed_enhanced_text_embeddings_for_reasoning-intensive_document_retrieval/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.08252](https://arxiv.org/abs/2510.08252)  
 **代码**: [https://github.com/VectorSpaceLab/agentic-search/tree/main/ReasonEmbed](https://github.com/VectorSpaceLab/agentic-search/tree/main/ReasonEmbed)  

@@ -15,8 +15,12 @@ tags:
   - "FSDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/facm_flow-anchored_consistency_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FACM: Flow-Anchored Consistency Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/facm_flow-anchored_consistency_models/](https://papernotes.org/ICLR2026/image_generation/facm_flow-anchored_consistency_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=k9BpW1c4in](https://openreview.net/forum?id=k9BpW1c4in)  
 **代码**: [https://github.com/ali-vilab/FACM](https://github.com/ali-vilab/FACM)  

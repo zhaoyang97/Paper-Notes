@@ -13,8 +13,12 @@ tags:
   - "接触预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/scorehoi_physically_plausible_reconstruction_of_human-object_interaction_via_sco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScoreHOI: Physically Plausible Reconstruction of Human-Object Interaction via Score-Guided Diffusion
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/scorehoi_physically_plausible_reconstruction_of_human-object_interaction_via_sco/](https://papernotes.org/ICCV2025/image_generation/scorehoi_physically_plausible_reconstruction_of_human-object_interaction_via_sco/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.07920](https://arxiv.org/abs/2509.07920)  
 **代码**: [https://github.com/RammusLeo/ScoreHOI.git](https://github.com/RammusLeo/ScoreHOI.git)  

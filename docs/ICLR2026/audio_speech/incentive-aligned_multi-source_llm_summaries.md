@@ -13,8 +13,12 @@ tags:
   - "source reliability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/incentive-aligned_multi-source_llm_summaries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentive-Aligned Multi-Source LLM Summaries
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/incentive-aligned_multi-source_llm_summaries/](https://papernotes.org/ICLR2026/audio_speech/incentive-aligned_multi-source_llm_summaries/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25184](https://arxiv.org/abs/2509.25184)  
 **代码**: 无  

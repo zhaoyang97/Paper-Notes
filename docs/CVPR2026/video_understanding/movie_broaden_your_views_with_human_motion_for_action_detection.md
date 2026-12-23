@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/movie_broaden_your_views_with_human_motion_for_action_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoVie: Broaden Your Views with Human Motion for Action Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/movie_broaden_your_views_with_human_motion_for_action_detection/](https://papernotes.org/CVPR2026/video_understanding/movie_broaden_your_views_with_human_motion_for_action_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_MoVie_Broaden_Your_Views_with_Human_Motion_for_Action_Detection_CVPR_2026_paper.html)  
 **领域**: 视频理解  

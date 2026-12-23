@@ -13,8 +13,12 @@ tags:
   - "气候预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/power_ensemble_aggregation_for_improved_extreme_event_ai_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Power Ensemble Aggregation for Improved Extreme Event AI Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/power_ensemble_aggregation_for_improved_extreme_event_ai_prediction/](https://papernotes.org/NeurIPS2025/physics/power_ensemble_aggregation_for_improved_extreme_event_ai_prediction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.11170](https://arxiv.org/abs/2511.11170)  
 **代码**: 暂无  

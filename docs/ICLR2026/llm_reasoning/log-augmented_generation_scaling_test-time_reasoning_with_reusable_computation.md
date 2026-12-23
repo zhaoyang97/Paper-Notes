@@ -13,8 +13,12 @@ tags:
   - "ReAct 智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/log-augmented_generation_scaling_test-time_reasoning_with_reusable_computation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Log-Augmented Generation: Scaling Test-Time Reasoning with Reusable Computation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/log-augmented_generation_scaling_test-time_reasoning_with_reusable_computation/](https://papernotes.org/ICLR2026/llm_reasoning/log-augmented_generation_scaling_test-time_reasoning_with_reusable_computation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oQ3d4O8BaX](https://openreview.net/forum?id=oQ3d4O8BaX)  
 **代码**: [https://peterbaile.github.io/lag/](https://peterbaile.github.io/lag/)  

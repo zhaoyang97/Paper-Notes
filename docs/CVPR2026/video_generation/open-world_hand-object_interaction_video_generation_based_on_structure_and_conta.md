@@ -12,8 +12,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/open-world_hand-object_interaction_video_generation_based_on_structure_and_conta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-world Hand-Object Interaction Video Generation Based on Structure and Contact-aware Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/open-world_hand-object_interaction_video_generation_based_on_structure_and_conta/](https://papernotes.org/CVPR2026/video_generation/open-world_hand-object_interaction_video_generation_based_on_structure_and_conta/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Open-world_Hand-Object_Interaction_Video_Generation_Based_on_Structure_and_Contact-aware_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://hgzn258.github.io/SCAR/）  

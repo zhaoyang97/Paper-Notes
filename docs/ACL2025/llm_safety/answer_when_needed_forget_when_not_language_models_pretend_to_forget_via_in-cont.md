@@ -13,8 +13,12 @@ tags:
   - "LLM internal mechanism"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/answer_when_needed_forget_when_not_language_models_pretend_to_forget_via_in-cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Answer When Needed, Forget When Not: Language Models Pretend to Forget via In-Context Knowledge Unlearning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/answer_when_needed_forget_when_not_language_models_pretend_to_forget_via_in-cont/](https://papernotes.org/ACL2025/llm_safety/answer_when_needed_forget_when_not_language_models_pretend_to_forget_via_in-cont/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.00382](https://arxiv.org/abs/2410.00382)  
 **代码**: [GitHub](https://github.com/seele1917/test-time-in-context-unlearning)  

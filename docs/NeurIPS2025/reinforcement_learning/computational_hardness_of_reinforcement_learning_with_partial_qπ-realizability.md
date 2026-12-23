@@ -12,8 +12,12 @@ tags:
   - "NP-hard"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/computational_hardness_of_reinforcement_learning_with_partial_qπ-realizability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computational Hardness of Reinforcement Learning with Partial $q^\pi$-Realizability
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/computational_hardness_of_reinforcement_learning_with_partial_qπ-realizability/](https://papernotes.org/NeurIPS2025/reinforcement_learning/computational_hardness_of_reinforcement_learning_with_partial_qπ-realizability/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21888](https://arxiv.org/abs/2510.21888)  
 **代码**: 待确认  

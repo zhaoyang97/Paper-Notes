@@ -13,8 +13,12 @@ tags:
   - "策略规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/comet_metaphor-driven_covert_communication_for_multi-agent_language_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMet: Metaphor-Driven Covert Communication for Multi-Agent Language Games
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/comet_metaphor-driven_covert_communication_for_multi-agent_language_games/](https://papernotes.org/ACL2025/llm_agent/comet_metaphor-driven_covert_communication_for_multi-agent_language_games/)  
 **会议**: ACL 2025 (Main)  
 **arXiv**: [2505.18218](https://arxiv.org/abs/2505.18218)  
 **代码**: [https://github.com/Yeswolo/CoMet](https://github.com/Yeswolo/CoMet)  

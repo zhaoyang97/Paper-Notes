@@ -13,8 +13,12 @@ tags:
   - "极低码率压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/differentiable_vector_quantization_for_rate-distortion_optimization_of_generativ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Vector Quantization for Rate-Distortion Optimization of Generative Image Compression
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/differentiable_vector_quantization_for_rate-distortion_optimization_of_generativ/](https://papernotes.org/CVPR2026/vlm_efficiency/differentiable_vector_quantization_for_rate-distortion_optimization_of_generativ/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Differentiable_Vector_Quantization_for_Rate-Distortion_Optimization_of_Generative_Image_Compression_CVPR_2026_paper.html)  
 **代码**: https://github.com/CVL-UESTC/RDVQ  

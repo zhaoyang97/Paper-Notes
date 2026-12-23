@@ -13,8 +13,12 @@ tags:
   - "语义学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/unicodec_unified_audio_codec_with_single_domain-adaptive_codebook/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCodec: Unified Audio Codec with Single Domain-Adaptive Codebook
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/unicodec_unified_audio_codec_with_single_domain-adaptive_codebook/](https://papernotes.org/ACL2025/audio_speech/unicodec_unified_audio_codec_with_single_domain-adaptive_codebook/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.20067](https://arxiv.org/abs/2502.20067)  
 **代码**: [GitHub](https://github.com/Jiang-Yidi/UniCodec)  

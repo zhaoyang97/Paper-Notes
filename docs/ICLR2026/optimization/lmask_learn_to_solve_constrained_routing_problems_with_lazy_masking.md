@@ -14,8 +14,12 @@ tags:
   - "回溯解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/lmask_learn_to_solve_constrained_routing_problems_with_lazy_masking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LMask: Learn to Solve Constrained Routing Problems with Lazy Masking
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/lmask_learn_to_solve_constrained_routing_problems_with_lazy_masking/](https://papernotes.org/ICLR2026/optimization/lmask_learn_to_solve_constrained_routing_problems_with_lazy_masking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zsNUc2iMzp](https://openreview.net/forum?id=zsNUc2iMzp)  
 **代码**: [https://github.com/optsuite/LMask](https://github.com/optsuite/LMask)  

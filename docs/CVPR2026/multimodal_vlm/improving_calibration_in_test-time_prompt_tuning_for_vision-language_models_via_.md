@@ -13,8 +13,12 @@ tags:
   - "数据无关预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/improving_calibration_in_test-time_prompt_tuning_for_vision-language_models_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Calibration in Test-Time Prompt Tuning for Vision-Language Models via Data-Free Flatness-Aware Prompt Pretraining
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/improving_calibration_in_test-time_prompt_tuning_for_vision-language_models_via_/](https://papernotes.org/CVPR2026/multimodal_vlm/improving_calibration_in_test-time_prompt_tuning_for_vision-language_models_via_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.27715](https://arxiv.org/abs/2604.27715)  
 **代码**: https://github.com/YonseiML/fpp (有)  

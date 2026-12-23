@@ -13,8 +13,12 @@ tags:
   - "遗忘缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/vision-language_attribute_disentanglement_and_reinforcement_for_lifelong_person_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Attribute Disentanglement and Reinforcement for Lifelong Person Re-Identification
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/vision-language_attribute_disentanglement_and_reinforcement_for_lifelong_person_/](https://papernotes.org/CVPR2026/human_understanding/vision-language_attribute_disentanglement_and_reinforcement_for_lifelong_person_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19678](https://arxiv.org/abs/2603.19678)  
 **代码**: [https://github.com/zhoujiahuan1991/CVPR2026-VLADR](https://github.com/zhoujiahuan1991/CVPR2026-VLADR)  

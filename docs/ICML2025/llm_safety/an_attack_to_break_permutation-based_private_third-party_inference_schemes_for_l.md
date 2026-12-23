@@ -13,8 +13,12 @@ tags:
   - "SMPC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/an_attack_to_break_permutation-based_private_third-party_inference_schemes_for_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Attack to Break Permutation-Based Private Third-Party Inference Schemes for LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/an_attack_to_break_permutation-based_private_third-party_inference_schemes_for_l/](https://papernotes.org/ICML2025/llm_safety/an_attack_to_break_permutation-based_private_third-party_inference_schemes_for_l/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.18332](https://arxiv.org/abs/2505.18332)  
 **代码**: 无  

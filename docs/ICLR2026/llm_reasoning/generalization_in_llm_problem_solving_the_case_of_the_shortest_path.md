@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/generalization_in_llm_problem_solving_the_case_of_the_shortest_path/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization in LLM Problem Solving: The Case of the Shortest Path
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/generalization_in_llm_problem_solving_the_case_of_the_shortest_path/](https://papernotes.org/ICLR2026/llm_reasoning/generalization_in_llm_problem_solving_the_case_of_the_shortest_path/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RnRHNEeqvI](https://openreview.net/forum?id=RnRHNEeqvI)  
 **代码**: https://github.com/privacytrustlab/PathGeneralization  

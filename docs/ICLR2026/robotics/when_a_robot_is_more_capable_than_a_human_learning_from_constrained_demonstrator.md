@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/when_a_robot_is_more_capable_than_a_human_learning_from_constrained_demonstrator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When a Robot is More Capable than a Human: Learning from Constrained Demonstrators
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/when_a_robot_is_more_capable_than_a_human_learning_from_constrained_demonstrator/](https://papernotes.org/ICLR2026/robotics/when_a_robot_is_more_capable_than_a_human_learning_from_constrained_demonstrator/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BvirMuKWV1](https://openreview.net/forum?id=BvirMuKWV1)  
 **论文**: [Project Page](https://sites.google.com/view/constrainedexpert)  

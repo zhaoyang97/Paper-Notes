@@ -14,8 +14,12 @@ tags:
   - "后训练防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/defending_against_backdoor_attacks_via_module_switching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Defending against Backdoor Attacks via Module Switching
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/defending_against_backdoor_attacks_via_module_switching/](https://papernotes.org/ICLR2026/llm_safety/defending_against_backdoor_attacks_via_module_switching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ieCOL2YAqv](https://openreview.net/forum?id=ieCOL2YAqv)  
 **代码**: [https://github.com/weijun-l/module-switching-defense](https://github.com/weijun-l/module-switching-defense)  

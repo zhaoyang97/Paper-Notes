@@ -13,8 +13,12 @@ tags:
   - "神经形态计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/cannistraci-hebb_training_on_ultra-sparse_spiking_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cannistraci-Hebb Training on Ultra-Sparse Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/cannistraci-hebb_training_on_ultra-sparse_spiking_neural_networks/](https://papernotes.org/ICLR2026/model_compression/cannistraci-hebb_training_on_ultra-sparse_spiking_neural_networks/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qDLVgr8ESB](https://openreview.net/forum?id=qDLVgr8ESB)  
 **代码**: https://github.com/HuaGuaiGuai/CH-SNN  

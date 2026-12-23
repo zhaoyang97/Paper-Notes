@@ -13,8 +13,12 @@ tags:
   - "支持句定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/scop_evaluating_the_comprehension_process_of_large_language_models_from_a_cognit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCoP: Evaluating the Comprehension Process of Large Language Models from a Cognitive View
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/scop_evaluating_the_comprehension_process_of_large_language_models_from_a_cognit/](https://papernotes.org/ACL2025/llm_nlp/scop_evaluating_the_comprehension_process_of_large_language_models_from_a_cognit/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.05000](https://arxiv.org/abs/2506.05000)  
 **代码**: [SCUNLP/SCOP](https://github.com/SCUNLP/SCOP)  

@@ -14,8 +14,12 @@ tags:
   - "PAUC Reward"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mmduet2_enhancing_proactive_interaction_of_video_mllms_with_multi-turn_reinforce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMDuet2: Enhancing Proactive Interaction of Video MLLMs with Multi-Turn Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mmduet2_enhancing_proactive_interaction_of_video_mllms_with_multi-turn_reinforce/](https://papernotes.org/ICLR2026/multimodal_vlm/mmduet2_enhancing_proactive_interaction_of_video_mllms_with_multi-turn_reinforce/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rxQnMSNCUs](https://openreview.net/forum?id=rxQnMSNCUs)  
 **代码**: 待确认  

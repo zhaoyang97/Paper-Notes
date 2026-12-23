@@ -13,8 +13,12 @@ tags:
   - "图文检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/flair_vlm_with_fine-grained_language-informed_image_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLAIR: VLM with Fine-grained Language-informed Image Representations
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/flair_vlm_with_fine-grained_language-informed_image_representations/](https://papernotes.org/CVPR2025/multimodal_vlm/flair_vlm_with_fine-grained_language-informed_image_representations/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.03561](https://arxiv.org/abs/2412.03561)  
 **代码**: [https://github.com/ExplainableML/flair](https://github.com/ExplainableML/flair)  

@@ -13,8 +13,12 @@ tags:
   - "位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/less-to-more_generalization_unlocking_more_controllability_by_in-context_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less-to-More Generalization: Unlocking More Controllability by In-Context Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/less-to-more_generalization_unlocking_more_controllability_by_in-context_generat/](https://papernotes.org/ICCV2025/image_generation/less-to-more_generalization_unlocking_more_controllability_by_in-context_generat/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.02160](https://arxiv.org/abs/2504.02160)  
 **代码**: [https://github.com/bytedance/UNO](https://github.com/bytedance/UNO)  

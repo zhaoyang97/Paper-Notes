@@ -13,8 +13,12 @@ tags:
   - "不确定性建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/optimization/rbe-flow_recurrent_bayesian_estimation_on_feature_manifolds_for_cross-modal_regi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RBE-Flow: Recurrent Bayesian Estimation on Feature Manifolds for Cross-Modal Registration
 
+**网页版**: [https://papernotes.org/ECCV2026/optimization/rbe-flow_recurrent_bayesian_estimation_on_feature_manifolds_for_cross-modal_regi/](https://papernotes.org/ECCV2026/optimization/rbe-flow_recurrent_bayesian_estimation_on_feature_manifolds_for_cross-modal_regi/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30492](https://arxiv.org/abs/2606.30492)  
 **代码**: [https://github.com/NEU-Liuxuecong/RBE-Flow](https://github.com/NEU-Liuxuecong/RBE-Flow)  

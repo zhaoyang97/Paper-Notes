@@ -13,8 +13,12 @@ tags:
   - "GPU重叠"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/minedraft_a_framework_for_batch_parallel_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MineDraft: A Framework for Batch Parallel Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/minedraft_a_framework_for_batch_parallel_speculative_decoding/](https://papernotes.org/ICML2026/llm_efficiency/minedraft_a_framework_for_batch_parallel_speculative_decoding/)  
 **会议**: ICML2026  
 **arXiv**: [2603.18016](https://arxiv.org/abs/2603.18016)  
 **代码**: 有 (MineDraft GitHub repository,论文未给具体URL,以vLLM plugin形式发布)  

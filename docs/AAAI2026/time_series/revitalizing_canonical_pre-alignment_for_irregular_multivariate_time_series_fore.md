@@ -13,8 +13,12 @@ tags:
   - "高效预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/revitalizing_canonical_pre-alignment_for_irregular_multivariate_time_series_fore/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revitalizing Canonical Pre-Alignment for Irregular Multivariate Time Series Forecasting
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/revitalizing_canonical_pre-alignment_for_irregular_multivariate_time_series_fore/](https://papernotes.org/AAAI2026/time_series/revitalizing_canonical_pre-alignment_for_irregular_multivariate_time_series_fore/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.01971](https://arxiv.org/abs/2508.01971)  
 **代码**: [github.com/zhouziyu02/KAFNet](https://github.com/zhouziyu02/KAFNet)  

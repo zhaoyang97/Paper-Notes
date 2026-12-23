@@ -13,8 +13,12 @@ tags:
   - "反事实一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/do_vlms_perceive_or_recall_probing_visual_perception_vs_memory_with_classic_visu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do VLMs Perceive or Recall? Probing Visual Perception vs. Memory with Classic Visual Illusions
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/do_vlms_perceive_or_recall_probing_visual_perception_vs_memory_with_classic_visu/](https://papernotes.org/CVPR2026/multimodal_vlm/do_vlms_perceive_or_recall_probing_visual_perception_vs_memory_with_classic_visu/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Do_VLMs_Perceive_or_Recall_Probing_Visual_Perception_vs._Memory_CVPR_2026_paper.html)  
 **代码**: 暂未公开（论文称数据与代码将发布于 "VI-Probe Website"，未给出具体链接 ⚠️ 以原文为准）  

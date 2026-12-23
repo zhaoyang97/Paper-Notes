@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/exagpt_example-based_machine-generated_text_detection_for_human_interpretability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExaGPT: Example-Based Machine-Generated Text Detection for Human Interpretability
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/exagpt_example-based_machine-generated_text_detection_for_human_interpretability/](https://papernotes.org/ACL2026/aigc_detection/exagpt_example-based_machine-generated_text_detection_for_human_interpretability/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2502.11336](https://arxiv.org/abs/2502.11336)  
 **代码**: https://github.com/ryuryukke/ExaGPT  

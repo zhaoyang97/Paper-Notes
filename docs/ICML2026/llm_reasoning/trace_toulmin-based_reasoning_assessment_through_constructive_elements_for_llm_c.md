@@ -13,8 +13,12 @@ tags:
   - "RL reward"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/trace_toulmin-based_reasoning_assessment_through_constructive_elements_for_llm_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE: 用 Toulmin 论证模型评 LLM CoT 推理过程质量
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/trace_toulmin-based_reasoning_assessment_through_constructive_elements_for_llm_c/](https://papernotes.org/ICML2026/llm_reasoning/trace_toulmin-based_reasoning_assessment_through_constructive_elements_for_llm_c/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29656](https://arxiv.org/abs/2605.29656)  
 **代码**: https://github.com/hyyangkisti/trace  

@@ -13,8 +13,12 @@ tags:
   - "人类偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sam_3d_3dfy_anything_in_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM 3D: 3Dfy Anything in Images
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sam_3d_3dfy_anything_in_images/](https://papernotes.org/CVPR2026/3d_reconstruction/sam_3d_3dfy_anything_in_images/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SAM_3D_3Dfy_Anything_in_Images_CVPR_2026_paper.html)  
 **代码**: https://ai.meta.com/sam3d  

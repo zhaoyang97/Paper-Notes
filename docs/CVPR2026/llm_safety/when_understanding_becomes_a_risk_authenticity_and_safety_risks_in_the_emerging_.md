@@ -13,8 +13,12 @@ tags:
   - "扩散模型对比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/when_understanding_becomes_a_risk_authenticity_and_safety_risks_in_the_emerging_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Understanding Becomes a Risk: Authenticity and Safety Risks in the Emerging Image Generation Paradigm
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/when_understanding_becomes_a_risk_authenticity_and_safety_risks_in_the_emerging_/](https://papernotes.org/CVPR2026/llm_safety/when_understanding_becomes_a_risk_authenticity_and_safety_risks_in_the_emerging_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24079](https://arxiv.org/abs/2603.24079)  
 **代码**: 无  

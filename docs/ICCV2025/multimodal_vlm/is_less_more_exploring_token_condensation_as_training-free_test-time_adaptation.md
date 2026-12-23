@@ -13,8 +13,12 @@ tags:
   - "视觉-语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/is_less_more_exploring_token_condensation_as_training-free_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Less More? Exploring Token Condensation as Training-free Test-time Adaptation
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/is_less_more_exploring_token_condensation_as_training-free_test-time_adaptation/](https://papernotes.org/ICCV2025/multimodal_vlm/is_less_more_exploring_token_condensation_as_training-free_test-time_adaptation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.14729](https://arxiv.org/abs/2410.14729)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "少样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/hypernas_enhancing_architecture_representation_for_nas_predictor_via_hypernetwor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperNAS: Enhancing Architecture Representation for NAS Predictor via Hypernetwork
 
+**网页版**: [https://papernotes.org/CVPR2026/others/hypernas_enhancing_architecture_representation_for_nas_predictor_via_hypernetwor/](https://papernotes.org/CVPR2026/others/hypernas_enhancing_architecture_representation_for_nas_predictor_via_hypernetwor/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lv_HyperNAS_Enhancing_Architecture_Representation_for_NAS_Predictor_via_Hypernetwork_CVPR_2026_paper.html)  
 **代码**: 未公开  

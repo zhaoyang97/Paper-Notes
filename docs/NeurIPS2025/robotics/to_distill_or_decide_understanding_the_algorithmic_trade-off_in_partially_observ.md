@@ -13,8 +13,12 @@ tags:
   - "算法权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/to_distill_or_decide_understanding_the_algorithmic_trade-off_in_partially_observ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Distill or Decide? Understanding the Algorithmic Trade-off in Partially Observable Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/to_distill_or_decide_understanding_the_algorithmic_trade-off_in_partially_observ/](https://papernotes.org/NeurIPS2025/robotics/to_distill_or_decide_understanding_the_algorithmic_trade-off_in_partially_observ/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.03207](https://arxiv.org/abs/2510.03207)  
 **代码**: 无  

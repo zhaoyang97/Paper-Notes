@@ -13,8 +13,12 @@ tags:
   - "方差收缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/sam_membership_privacy_risks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Membership Privacy Risks of Sharpness Aware Minimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/sam_membership_privacy_risks/](https://papernotes.org/ICLR2026/llm_safety/sam_membership_privacy_risks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2310.00488](https://arxiv.org/abs/2310.00488)  
 **代码**: 无  

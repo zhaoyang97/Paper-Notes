@@ -13,8 +13,12 @@ tags:
   - "动作块扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/policytrim_boosting_intrinsic_policy_efficiency_of_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolicyTrim: Boosting Intrinsic Policy Efficiency of Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/policytrim_boosting_intrinsic_policy_efficiency_of_vision-language-action_models/](https://papernotes.org/ECCV2026/robotics/policytrim_boosting_intrinsic_policy_efficiency_of_vision-language-action_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.22540](https://arxiv.org/abs/2606.22540)  
 **项目页**: https://inceptionwang.github.io/PolicyTrim/  

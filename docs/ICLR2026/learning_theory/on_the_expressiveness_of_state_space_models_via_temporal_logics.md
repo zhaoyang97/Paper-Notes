@@ -14,8 +14,12 @@ tags:
   - "不可表达性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_expressiveness_of_state_space_models_via_temporal_logics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Expressiveness of State Space Models via Temporal Logics
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_expressiveness_of_state_space_models_via_temporal_logics/](https://papernotes.org/ICLR2026/learning_theory/on_the_expressiveness_of_state_space_models_via_temporal_logics/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vg511oJScS](https://openreview.net/forum?id=Vg511oJScS)  
 **代码**: 无  

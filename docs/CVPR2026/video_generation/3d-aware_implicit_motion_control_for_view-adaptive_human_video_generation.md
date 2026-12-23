@@ -13,8 +13,12 @@ tags:
   - "文本相机控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/3d-aware_implicit_motion_control_for_view-adaptive_human_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-Aware Implicit Motion Control for View-Adaptive Human Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/3d-aware_implicit_motion_control_for_view-adaptive_human_video_generation/](https://papernotes.org/CVPR2026/video_generation/3d-aware_implicit_motion_control_for_view-adaptive_human_video_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_3D-Aware_Implicit_Motion_Control_for_View-Adaptive_Human_Video_Generation_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://hjrphoebus.github.io/3DiMo)（暂未见代码仓库）  

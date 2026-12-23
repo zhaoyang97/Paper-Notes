@@ -13,8 +13,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/generate_transduct_adapt_iterative_transduction_with_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GTA-CLIP: Generate, Transduct, Adapt — Iterative Transduction with VLMs
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/generate_transduct_adapt_iterative_transduction_with_vlms/](https://papernotes.org/ICCV2025/multimodal_vlm/generate_transduct_adapt_iterative_transduction_with_vlms/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.06031](https://arxiv.org/abs/2501.06031)  
 **代码**: [https://github.com/cvl-umass/GTA-CLIP](https://github.com/cvl-umass/GTA-CLIP)  

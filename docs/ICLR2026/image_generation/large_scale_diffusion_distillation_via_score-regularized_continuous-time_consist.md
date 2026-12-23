@@ -13,8 +13,12 @@ tags:
   - "少步生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/large_scale_diffusion_distillation_via_score-regularized_continuous-time_consist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Scale Diffusion Distillation via Score-Regularized Continuous-Time Consistency
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/large_scale_diffusion_distillation_via_score-regularized_continuous-time_consist/](https://papernotes.org/ICLR2026/image_generation/large_scale_diffusion_distillation_via_score-regularized_continuous-time_consist/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.08431](https://arxiv.org/abs/2510.08431)  
 **代码**: [项目页](https://research.nvidia.com/labs/dir/rcm)  

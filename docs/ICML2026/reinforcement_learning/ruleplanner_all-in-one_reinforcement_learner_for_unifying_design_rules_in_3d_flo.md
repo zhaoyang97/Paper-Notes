@@ -13,8 +13,12 @@ tags:
   - "Hybrid PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/ruleplanner_all-in-one_reinforcement_learner_for_unifying_design_rules_in_3d_flo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RulePlanner: All-in-One Reinforcement Learner for Unifying Design Rules in 3D Floorplanning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/ruleplanner_all-in-one_reinforcement_learner_for_unifying_design_rules_in_3d_flo/](https://papernotes.org/ICML2026/reinforcement_learning/ruleplanner_all-in-one_reinforcement_learner_for_unifying_design_rules_in_3d_flo/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22476](https://arxiv.org/abs/2601.22476)  
 **代码**: https://github.com/Thinklab-SJTU/EDA-AI  

@@ -13,8 +13,12 @@ tags:
   - "错误自恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cube Bench: A Controlled Diagnostic for Spatial and Sequential Reasoning in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in_multi/](https://papernotes.org/EMNLP2026/llm_reasoning/cube_bench_a_controlled_diagnostic_for_spatial_and_sequential_reasoning_in_multi/)  
 **会议**: EMNLP 2026  
 **arXiv**: [2512.20595](https://arxiv.org/abs/2512.20595)  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1259/)  

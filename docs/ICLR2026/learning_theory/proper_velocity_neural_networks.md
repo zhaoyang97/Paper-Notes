@@ -14,8 +14,12 @@ tags:
   - "表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/proper_velocity_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proper Velocity Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/proper_velocity_neural_networks/](https://papernotes.org/ICLR2026/learning_theory/proper_velocity_neural_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UDIYU1X3vC](https://openreview.net/forum?id=UDIYU1X3vC)  
 **代码**: https://github.com/NickyoyoSu/PVNN  

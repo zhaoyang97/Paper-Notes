@@ -11,8 +11,12 @@ tags:
   - "uncertainty estimation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/bidirectional_uncertainty-based_active_learning_for_open-set_annotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bidirectional Uncertainty-Based Active Learning for Open-Set Annotation
 
+**网页版**: [https://papernotes.org/ECCV2024/others/bidirectional_uncertainty-based_active_learning_for_open-set_annotation/](https://papernotes.org/ECCV2024/others/bidirectional_uncertainty-based_active_learning_for_open-set_annotation/)  
 **会议**: ECCV2024  
 **arXiv**: [2402.15198](https://arxiv.org/abs/2402.15198)  
 **代码**: [GitHub](https://github.com/zongcc/BUAL)  

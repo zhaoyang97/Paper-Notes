@@ -12,8 +12,12 @@ tags:
   - "社会选择函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/cost-free_neutrality_for_the_river_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cost-Free Neutrality for the River Method
 
+**网页版**: [https://papernotes.org/AAAI2026/others/cost-free_neutrality_for_the_river_method/](https://papernotes.org/AAAI2026/others/cost-free_neutrality_for_the_river_method/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.14409](https://arxiv.org/abs/2512.14409)  
 **代码**: 无  

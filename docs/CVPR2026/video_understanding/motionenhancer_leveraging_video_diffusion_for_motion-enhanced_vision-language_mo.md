@@ -13,8 +13,12 @@ tags:
   - "参数无关模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/motionenhancer_leveraging_video_diffusion_for_motion-enhanced_vision-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionEnhancer: Leveraging Video Diffusion for Motion-Enhanced Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/motionenhancer_leveraging_video_diffusion_for_motion-enhanced_vision-language_mo/](https://papernotes.org/CVPR2026/video_understanding/motionenhancer_leveraging_video_diffusion_for_motion-enhanced_vision-language_mo/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.06853](https://arxiv.org/abs/2606.06853)  
 **代码**: https://motion-enhancer.github.io/ (项目主页)  

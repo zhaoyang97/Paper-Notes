@@ -13,8 +13,12 @@ tags:
   - "看与看作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/vision-language_asymmetry_in_bistable_image_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Asymmetry in Bistable Image Captioning
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/vision-language_asymmetry_in_bistable_image_captioning/](https://papernotes.org/ICML2026/interpretability/vision-language_asymmetry_in_bistable_image_captioning/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.08031](https://arxiv.org/abs/2606.08031)  
 **代码**: 有（作者承诺录用后释出代码/配置/逐刺激结果表）  

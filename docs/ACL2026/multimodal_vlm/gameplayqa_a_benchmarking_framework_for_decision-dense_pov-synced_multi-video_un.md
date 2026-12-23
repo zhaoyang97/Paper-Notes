@@ -13,8 +13,12 @@ tags:
   - "多智能体感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/gameplayqa_a_benchmarking_framework_for_decision-dense_pov-synced_multi-video_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/gameplayqa_a_benchmarking_framework_for_decision-dense_pov-synced_multi-video_un/](https://papernotes.org/ACL2026/multimodal_vlm/gameplayqa_a_benchmarking_framework_for_decision-dense_pov-synced_multi-video_un/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.24329](https://arxiv.org/abs/2603.24329)  
 **代码**: [项目主页](https://hats-ict.github.io/gameplayqa/)  

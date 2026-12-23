@@ -13,8 +13,12 @@ tags:
   - "成组偏好学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/phygdpo_physics-aware_groupwise_direct_preference_optimization_for_physically_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyGDPO: Physics-Aware Groupwise Direct Preference Optimization for Physically Consistent Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/phygdpo_physics-aware_groupwise_direct_preference_optimization_for_physically_co/](https://papernotes.org/ECCV2026/video_generation/phygdpo_physics-aware_groupwise_direct_preference_optimization_for_physically_co/)  
 **会议**: ECCV 2026  
 **arXiv**: [2512.24551](https://arxiv.org/abs/2512.24551)  
 **代码**: [https://github.com/caiyuanhao1998/Open-PhyGDPO](https://github.com/caiyuanhao1998/Open-PhyGDPO)  

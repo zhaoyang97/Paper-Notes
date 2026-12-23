@@ -13,8 +13,12 @@ tags:
   - "向量量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/learned_subspace_compression_for_communication-efficient_pipeline_parallelism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learned Subspace Compression for Communication-Efficient Pipeline Parallelism
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/learned_subspace_compression_for_communication-efficient_pipeline_parallelism/](https://papernotes.org/ICML2026/model_compression/learned_subspace_compression_for_communication-efficient_pipeline_parallelism/)  
 **会议**: ICML2026  
 **arXiv**: [2606.05484](https://arxiv.org/abs/2606.05484)  
 **代码**: 待确认  

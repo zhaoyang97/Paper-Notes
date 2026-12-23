@@ -14,8 +14,12 @@ tags:
   - "Transparent Objects"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/matting_anything_2_towards_video_matting_for_anything/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matting Anything 2: Towards Video Matting for Anything
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/matting_anything_2_towards_video_matting_for_anything/](https://papernotes.org/ICLR2026/segmentation/matting_anything_2_towards_video_matting_for_anything/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6K08FPo2cf](https://openreview.net/forum?id=6K08FPo2cf)  
 **代码**: Matting-Anything-2（论文声明开源）  

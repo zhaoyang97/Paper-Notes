@@ -13,8 +13,12 @@ tags:
   - "抽奖票假设"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dpad_efficient_diffusion_language_models_with_suffix_dropout/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPad: Efficient Diffusion Language Models with Suffix Dropout
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dpad_efficient_diffusion_language_models_with_suffix_dropout/](https://papernotes.org/ICLR2026/llm_efficiency/dpad_efficient_diffusion_language_models_with_suffix_dropout/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0yOsSMU1eY](https://openreview.net/forum?id=0yOsSMU1eY)  
 **代码**: https://github.com/Crys-Chen/DPad.git  

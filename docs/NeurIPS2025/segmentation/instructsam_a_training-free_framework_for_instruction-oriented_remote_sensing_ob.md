@@ -15,8 +15,12 @@ tags:
   - "开放词汇检测/分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/instructsam_a_training-free_framework_for_instruction-oriented_remote_sensing_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InstructSAM: A Training-Free Framework for Instruction-Oriented Remote Sensing Object Recognition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/instructsam_a_training-free_framework_for_instruction-oriented_remote_sensing_ob/](https://papernotes.org/NeurIPS2025/segmentation/instructsam_a_training-free_framework_for_instruction-oriented_remote_sensing_ob/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15818](https://arxiv.org/abs/2505.15818)  
 **代码**: [https://VoyagerXvoyagerx.github.io/InstructSAM/](https://VoyagerXvoyagerx.github.io/InstructSAM/)  

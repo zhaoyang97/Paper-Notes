@@ -13,8 +13,12 @@ tags:
   - "半稠密匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/scalable_feature_matching_via_state_space_modeling_and_sparse_correlation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Feature Matching via State Space Modeling and Sparse Correlation
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/scalable_feature_matching_via_state_space_modeling_and_sparse_correlation/](https://papernotes.org/CVPR2026/localization_slam/scalable_feature_matching_via_state_space_modeling_and_sparse_correlation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choo_Scalable_Feature_Matching_via_State_Space_Modeling_and_Sparse_Correlation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Band-127/SLiM  

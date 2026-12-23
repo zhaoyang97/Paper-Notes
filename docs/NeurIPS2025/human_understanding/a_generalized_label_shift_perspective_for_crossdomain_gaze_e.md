@@ -13,8 +13,12 @@ tags:
   - "核嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/a_generalized_label_shift_perspective_for_crossdomain_gaze_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Generalized Label Shift Perspective for Cross-Domain Gaze Estimation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/a_generalized_label_shift_perspective_for_crossdomain_gaze_e/](https://papernotes.org/NeurIPS2025/human_understanding/a_generalized_label_shift_perspective_for_crossdomain_gaze_e/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13043](https://arxiv.org/abs/2505.13043)  
 **代码**: 无  

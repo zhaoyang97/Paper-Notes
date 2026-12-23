@@ -13,8 +13,12 @@ tags:
   - "多样性-有效性权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/adaptive_instruction_composition_for_automated_llm_red-teaming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Instruction Composition for Automated LLM Red-Teaming
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/adaptive_instruction_composition_for_automated_llm_red-teaming/](https://papernotes.org/ACL2026/reinforcement_learning/adaptive_instruction_composition_for_automated_llm_red-teaming/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.21159](https://arxiv.org/abs/2604.21159)  
 **代码**: 无  

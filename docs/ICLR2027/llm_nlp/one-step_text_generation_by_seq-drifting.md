@@ -13,8 +13,12 @@ tags:
   - "扩散语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/one-step_text_generation_by_seq-drifting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Text Generation by Seq-Drifting
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/one-step_text_generation_by_seq-drifting/](https://papernotes.org/ICLR2027/llm_nlp/one-step_text_generation_by_seq-drifting/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.12879](https://arxiv.org/abs/2610.12879)  
 **OpenReview**: [https://openreview.net/forum?id=YHqiLhTols](https://openreview.net/forum?id=YHqiLhTols)  

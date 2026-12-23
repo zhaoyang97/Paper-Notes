@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/megarag_multimodal_knowledge_graph-based_retrieval_augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MegaRAG: Multimodal Knowledge Graph-Based Retrieval Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/megarag_multimodal_knowledge_graph-based_retrieval_augmented_generation/](https://papernotes.org/ACL2026/graph_learning/megarag_multimodal_knowledge_graph-based_retrieval_augmented_generation/)  
 **会议**: ACL 2026  
 **arXiv**: [2512.20626](https://arxiv.org/abs/2512.20626)  
 **代码**: https://github.com/AI-Application-and-Integration-Lab/MegaRAG (有)  

@@ -13,8 +13,12 @@ tags:
   - "可逆修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/learning_latent_transmission_and_glare_maps_for_lens_veiling_glare_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Latent Transmission and Glare Maps for Lens Veiling Glare Removal
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/learning_latent_transmission_and_glare_maps_for_lens_veiling_glare_removal/](https://papernotes.org/CVPR2026/image_generation/learning_latent_transmission_and_glare_maps_for_lens_veiling_glare_removal/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.17353](https://arxiv.org/abs/2511.17353)  
 **代码**: [GitHub](https://github.com/XiaolongQian/DeVeiler)  

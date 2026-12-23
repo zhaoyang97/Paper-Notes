@@ -13,8 +13,12 @@ tags:
   - "视觉感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompoDistill: Attention Distillation for Compositional Reasoning in Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll/](https://papernotes.org/ICLR2026/vlm_reasoning/compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Wa9Bg9b50B](https://openreview.net/forum?id=Wa9Bg9b50B)  
 **代码**: 待确认  

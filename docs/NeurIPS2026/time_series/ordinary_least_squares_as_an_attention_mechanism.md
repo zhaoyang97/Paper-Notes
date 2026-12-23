@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/ordinary_least_squares_as_an_attention_mechanism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ordinary Least Squares as an Attention Mechanism
 
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/ordinary_least_squares_as_an_attention_mechanism/](https://papernotes.org/NeurIPS2026/time_series/ordinary_least_squares_as_an_attention_mechanism/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2504.09663](https://arxiv.org/abs/2504.09663)  
 **领域**: 时间序列 / Time Series  

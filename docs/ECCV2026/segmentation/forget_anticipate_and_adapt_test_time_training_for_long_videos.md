@@ -12,8 +12,12 @@ tags:
   - "惊异度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/forget_anticipate_and_adapt_test_time_training_for_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forget, Anticipate and Adapt: Test Time Training for Long Videos
 
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/forget_anticipate_and_adapt_test_time_training_for_long_videos/](https://papernotes.org/ECCV2026/segmentation/forget_anticipate_and_adapt_test_time_training_for_long_videos/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.26515](https://arxiv.org/abs/2606.26515)  
 **代码**: [https://github.com/rajatmodi62/ffn](https://github.com/rajatmodi62/ffn) (项目页)  

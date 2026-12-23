@@ -13,8 +13,12 @@ tags:
   - "十亿参数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/crossearth-sar_a_sar-centric_and_billion-scale_geospatial_foundation_model_for_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossEarth-SAR: A SAR-Centric and Billion-Scale Geospatial Foundation Model for Domain Generalizable Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/crossearth-sar_a_sar-centric_and_billion-scale_geospatial_foundation_model_for_d/](https://papernotes.org/CVPR2025/segmentation/crossearth-sar_a_sar-centric_and_billion-scale_geospatial_foundation_model_for_d/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12008](https://arxiv.org/abs/2603.12008)  
 **代码**: [VisionXLab/CrossEarth-SAR](https://github.com/VisionXLab/CrossEarth-SAR)  

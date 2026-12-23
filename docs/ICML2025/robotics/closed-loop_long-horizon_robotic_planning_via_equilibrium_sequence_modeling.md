@@ -13,8 +13,12 @@ tags:
   - "推理时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/closed-loop_long-horizon_robotic_planning_via_equilibrium_sequence_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closed-loop Long-horizon Robotic Planning via Equilibrium Sequence Modeling
 
+**网页版**: [https://papernotes.org/ICML2025/robotics/closed-loop_long-horizon_robotic_planning_via_equilibrium_sequence_modeling/](https://papernotes.org/ICML2025/robotics/closed-loop_long-horizon_robotic_planning_via_equilibrium_sequence_modeling/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.01440](https://arxiv.org/abs/2410.01440)  
 **代码**: [https://github.com/Singularity0104/equilibrium-planner](https://github.com/Singularity0104/equilibrium-planner)  

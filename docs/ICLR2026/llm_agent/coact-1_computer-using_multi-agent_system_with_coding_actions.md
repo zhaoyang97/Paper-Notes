@@ -12,8 +12,12 @@ tags:
   - "任务分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoAct-1: Computer-using Multi-agent System with Coding Actions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/](https://papernotes.org/ICLR2026/llm_agent/coact-1_computer-using_multi-agent_system_with_coding_actions/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=l1MQVgIKEU](https://openreview.net/forum?id=l1MQVgIKEU)  
 **代码**: https://github.com/SalesforceAIResearch/CoAct-1  

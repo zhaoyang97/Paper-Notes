@@ -13,8 +13,12 @@ tags:
   - "触觉表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-/](https://papernotes.org/ICLR2027/robotics/openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.10384](https://arxiv.org/abs/2610.10384)  
 **OpenReview**: [https://openreview.net/forum?id=CewABh0Frn](https://openreview.net/forum?id=CewABh0Frn)  

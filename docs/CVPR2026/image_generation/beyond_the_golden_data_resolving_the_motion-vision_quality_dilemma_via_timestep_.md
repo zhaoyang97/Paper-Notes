@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/beyond_the_golden_data_resolving_the_motion-vision_quality_dilemma_via_timestep_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Golden Data: Resolving the Motion-Vision Quality Dilemma via Timestep Selective Training
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/beyond_the_golden_data_resolving_the_motion-vision_quality_dilemma_via_timestep_/](https://papernotes.org/CVPR2026/image_generation/beyond_the_golden_data_resolving_the_motion-vision_quality_dilemma_via_timestep_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25527](https://arxiv.org/abs/2603.25527)  
 **代码**: 无  

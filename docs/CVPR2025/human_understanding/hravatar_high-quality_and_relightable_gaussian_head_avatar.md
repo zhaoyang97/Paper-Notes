@@ -13,8 +13,12 @@ tags:
   - "单目视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HRAvatar: High-Quality and Relightable Gaussian Head Avatar
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/](https://papernotes.org/CVPR2025/human_understanding/hravatar_high-quality_and_relightable_gaussian_head_avatar/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08224](https://arxiv.org/abs/2503.08224)  
 **代码**: 有（项目页面提供）  

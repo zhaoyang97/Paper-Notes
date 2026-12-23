@@ -13,8 +13,12 @@ tags:
   - "对话语料"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/surprisal_minimisation_over_goal-directed_alternatives_predicts_production_choic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Surprisal Minimisation over Goal-directed Alternatives Predicts Production Choice in Dialogue
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/surprisal_minimisation_over_goal-directed_alternatives_predicts_production_choic/](https://papernotes.org/ACL2026/llm_nlp/surprisal_minimisation_over_goal-directed_alternatives_predicts_production_choic/)  
 **会议**: ACL2026  
 **arXiv**: [2605.00506](https://arxiv.org/abs/2605.00506)  
 **代码**: 无  

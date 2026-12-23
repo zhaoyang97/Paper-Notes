@@ -13,8 +13,12 @@ tags:
   - "计算最优部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/fewer_denoising_steps_or_cheaper_per-step_inference_towards_compute-optimal_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fewer Denoising Steps or Cheaper Per-Step Inference: Towards Compute-Optimal Diffusion Model Deployment
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/fewer_denoising_steps_or_cheaper_per-step_inference_towards_compute-optimal_diff/](https://papernotes.org/ICCV2025/image_generation/fewer_denoising_steps_or_cheaper_per-step_inference_towards_compute-optimal_diff/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.06160](https://arxiv.org/abs/2508.06160)  
 **代码**: [https://github.com/GATECH-EIC/PostDiff](https://github.com/GATECH-EIC/PostDiff)  

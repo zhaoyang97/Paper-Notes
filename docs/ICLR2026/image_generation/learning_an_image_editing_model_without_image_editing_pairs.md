@@ -13,8 +13,12 @@ tags:
   - "少步扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/learning_an_image_editing_model_without_image_editing_pairs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning an Image Editing Model without Image Editing Pairs
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/learning_an_image_editing_model_without_image_editing_pairs/](https://papernotes.org/ICLR2026/image_generation/learning_an_image_editing_model_without_image_editing_pairs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OHqZ61ZqNO](https://openreview.net/forum?id=OHqZ61ZqNO)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "链式一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JPO: Juris Policy Optimization for Structured Legal Argumentation
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/](https://papernotes.org/EMNLP2026/multimodal_vlm/jpo_juris_policy_optimization_for_structured_legal_argumentatio/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1071/)  
 **领域**: 多模态VLM  

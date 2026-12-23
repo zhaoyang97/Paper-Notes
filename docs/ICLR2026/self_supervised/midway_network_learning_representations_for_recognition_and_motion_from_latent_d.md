@@ -13,8 +13,12 @@ tags:
   - "自然视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/midway_network_learning_representations_for_recognition_and_motion_from_latent_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Midway Network: Learning Representations for Recognition and Motion from Latent Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/midway_network_learning_representations_for_recognition_and_motion_from_latent_d/](https://papernotes.org/ICLR2026/self_supervised/midway_network_learning_representations_for_recognition_and_motion_from_latent_d/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZenwrTwNcj](https://openreview.net/forum?id=ZenwrTwNcj)  
 **代码**: 论文中提供（New York University, Chris Hoang & Mengye Ren）  

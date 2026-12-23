@@ -14,8 +14,12 @@ tags:
   - "min-max优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/extragradient_method_for_l_0_l_1-lipschitz_root-finding_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extragradient Method for $(L_0, L_1)$-Lipschitz Root-finding Problems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/extragradient_method_for_l_0_l_1-lipschitz_root-finding_problems/](https://papernotes.org/NeurIPS2025/optimization/extragradient_method_for_l_0_l_1-lipschitz_root-finding_problems/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22421](https://arxiv.org/abs/2510.22421)  
 **代码**: [github.com/isayantan/L0L1extragradient](https://github.com/isayantan/L0L1extragradient)  

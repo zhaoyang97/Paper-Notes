@@ -14,8 +14,12 @@ tags:
   - "可扩展性评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/mls-bench_a_holistic_and_rigorous_assessment_of_ai_systems_on_building_better_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/mls-bench_a_holistic_and_rigorous_assessment_of_ai_systems_on_building_better_ai/](https://papernotes.org/NeurIPS2026/llm_evaluation/mls-bench_a_holistic_and_rigorous_assessment_of_ai_systems_on_building_better_ai/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08678](https://arxiv.org/abs/2605.08678)  
 **OpenReview**: [https://openreview.net/forum?id=EaF7FneBfZ](https://openreview.net/forum?id=EaF7FneBfZ)  

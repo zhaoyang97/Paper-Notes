@@ -13,8 +13,12 @@ tags:
   - "问答基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/his-gpt_towards_3d_human-in-scene_multimodal_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HIS-GPT: Towards 3D Human-In-Scene Multimodal Understanding
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/his-gpt_towards_3d_human-in-scene_multimodal_understanding/](https://papernotes.org/ICCV2025/human_understanding/his-gpt_towards_3d_human-in-scene_multimodal_understanding/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.12955](https://arxiv.org/abs/2503.12955)  
 **代码**: [ZJHTerry18/HumanInScene](https://github.com/ZJHTerry18/HumanInScene)  

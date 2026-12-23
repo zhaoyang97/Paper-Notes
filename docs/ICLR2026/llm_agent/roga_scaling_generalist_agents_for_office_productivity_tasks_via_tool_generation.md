@@ -13,8 +13,12 @@ tags:
   - "能力进化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/roga_scaling_generalist_agents_for_office_productivity_tasks_via_tool_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROGA: Scaling Generalist Agents for Office Productivity Tasks via Tool Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/roga_scaling_generalist_agents_for_office_productivity_tasks_via_tool_generation/](https://papernotes.org/ICLR2026/llm_agent/roga_scaling_generalist_agents_for_office_productivity_tasks_via_tool_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KTyLxtODB9](https://openreview.net/forum?id=KTyLxtODB9)  
 **代码**: https://github.com/morgen52/roga  

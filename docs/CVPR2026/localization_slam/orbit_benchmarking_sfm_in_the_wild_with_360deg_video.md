@@ -13,8 +13,12 @@ tags:
   - "失败模式诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/orbit_benchmarking_sfm_in_the_wild_with_360deg_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORBIT: Benchmarking SfM in the Wild with 360° Video
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/orbit_benchmarking_sfm_in_the_wild_with_360deg_video/](https://papernotes.org/CVPR2026/localization_slam/orbit_benchmarking_sfm_in_the_wild_with_360deg_video/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sabour_ORBIT_Benchmarking_SfM_in_the_Wild_with_360deg_Video_CVPR_2026_paper.html)  
 **代码**: 无（Google Research / DeepMind）  

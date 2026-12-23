@@ -12,8 +12,12 @@ tags:
   - "多模态大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/advancing_sequential_numerical_prediction_in_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Sequential Numerical Prediction in Autoregressive Models
 
+**网页版**: [https://papernotes.org/ACL2025/others/advancing_sequential_numerical_prediction_in_autoregressive_models/](https://papernotes.org/ACL2025/others/advancing_sequential_numerical_prediction_in_autoregressive_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.13077](https://arxiv.org/abs/2505.13077)  
 **代码**: [GitHub](https://github.com/xfey/NTIL)  

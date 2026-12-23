@@ -13,8 +13,12 @@ tags:
   - "Best-of-N"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/does_thinking_more_always_help_mirage_of_test-time_scaling_in_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Thinking More Always Help? Mirage of Test-Time Scaling in Reasoning Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/does_thinking_more_always_help_mirage_of_test-time_scaling_in_reasoning_models/](https://papernotes.org/NeurIPS2025/llm_reasoning/does_thinking_more_always_help_mirage_of_test-time_scaling_in_reasoning_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04210](https://arxiv.org/abs/2506.04210)  
 **代码**: 无  

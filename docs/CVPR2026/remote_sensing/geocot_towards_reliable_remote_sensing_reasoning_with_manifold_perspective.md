@@ -13,8 +13,12 @@ tags:
   - "低秩子空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/geocot_towards_reliable_remote_sensing_reasoning_with_manifold_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoCoT: Towards Reliable Remote Sensing Reasoning with Manifold Perspective
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/geocot_towards_reliable_remote_sensing_reasoning_with_manifold_perspective/](https://papernotes.org/CVPR2026/remote_sensing/geocot_towards_reliable_remote_sensing_reasoning_with_manifold_perspective/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_GeoCoT_Towards_Reliable_Remote_Sensing_Reasoning_with_Manifold_Perspective_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  

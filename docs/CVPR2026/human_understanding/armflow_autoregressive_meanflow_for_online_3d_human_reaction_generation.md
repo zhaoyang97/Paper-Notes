@@ -13,8 +13,12 @@ tags:
   - "实时动作合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/armflow_autoregressive_meanflow_for_online_3d_human_reaction_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARMFlow: AutoRegressive MeanFlow for Online 3D Human Reaction Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/armflow_autoregressive_meanflow_for_online_3d_human_reaction_generation/](https://papernotes.org/CVPR2026/human_understanding/armflow_autoregressive_meanflow_for_online_3d_human_reaction_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Geng_ARMFlow_AutoRegressive_MeanFlow_for_Online_3D_Human_Reaction_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZenGengChin/armflow_official  

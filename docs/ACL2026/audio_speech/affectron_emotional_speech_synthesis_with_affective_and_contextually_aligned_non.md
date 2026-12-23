@@ -13,8 +13,12 @@ tags:
   - "神经编解码语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/affectron_emotional_speech_synthesis_with_affective_and_contextually_aligned_non/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Affectron: Emotional Speech Synthesis with Affective and Contextually Aligned Nonverbal Vocalizations
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/affectron_emotional_speech_synthesis_with_affective_and_contextually_aligned_non/](https://papernotes.org/ACL2026/audio_speech/affectron_emotional_speech_synthesis_with_affective_and_contextually_aligned_non/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.14432](https://arxiv.org/abs/2603.14432)  
 **代码**: [https://github.com/choddeok/Affectron](https://github.com/choddeok/Affectron)  

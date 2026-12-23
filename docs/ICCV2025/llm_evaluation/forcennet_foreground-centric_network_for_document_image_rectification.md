@@ -13,8 +13,12 @@ tags:
   - "变形场预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/forcennet_foreground-centric_network_for_document_image_rectification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForCenNet: Foreground-Centric Network for Document Image Rectification
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/forcennet_foreground-centric_network_for_document_image_rectification/](https://papernotes.org/ICCV2025/llm_evaluation/forcennet_foreground-centric_network_for_document_image_rectification/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.19804](https://arxiv.org/abs/2507.19804)  
 **代码**: [https://github.com/caipeng328/ForCenNet](https://github.com/caipeng328/ForCenNet)  

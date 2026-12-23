@@ -12,8 +12,12 @@ tags:
   - "端到端规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/drivedreamer_policy_a_geometry_grounded_world_action_model_for_unified_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveDreamer-Policy: A Geometry-Grounded World–Action Model for Unified Generation and Planning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/drivedreamer_policy_a_geometry_grounded_world_action_model_for_unified_generatio/](https://papernotes.org/NeurIPS2026/autonomous_driving/drivedreamer_policy_a_geometry_grounded_world_action_model_for_unified_generatio/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.01765](https://arxiv.org/abs/2604.01765)  
 **代码**: [https://drivedreamer-policy.github.io/](https://drivedreamer-policy.github.io/)  

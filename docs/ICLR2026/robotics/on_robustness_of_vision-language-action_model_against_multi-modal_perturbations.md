@@ -13,8 +13,12 @@ tags:
   - "多臂老虎机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/on_robustness_of_vision-language-action_model_against_multi-modal_perturbations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Robustness of Vision-Language-Action Model against Multi-Modal Perturbations
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/on_robustness_of_vision-language-action_model_against_multi-modal_perturbations/](https://papernotes.org/ICLR2026/robotics/on_robustness_of_vision-language-action_model_against_multi-modal_perturbations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cS6xizdYD5](https://openreview.net/forum?id=cS6xizdYD5)  
 **代码**: https://github.com/gakakulicc/RobustVLA  

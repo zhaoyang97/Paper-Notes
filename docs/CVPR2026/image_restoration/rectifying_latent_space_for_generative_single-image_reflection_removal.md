@@ -13,8 +13,12 @@ tags:
   - "测试时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/rectifying_latent_space_for_generative_single-image_reflection_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectifying Latent Space for Generative Single-Image Reflection Removal
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/rectifying_latent_space_for_generative_single-image_reflection_removal/](https://papernotes.org/CVPR2026/image_restoration/rectifying_latent_space_for_generative_single-image_reflection_removal/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Rectifying_Latent_Space_for_Generative_Single-Image_Reflection_Removal_CVPR_2026_paper.html)  
 **代码**: https://gensirr.research.mingjia.li (项目页)  

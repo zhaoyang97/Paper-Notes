@@ -13,8 +13,12 @@ tags:
   - "局部性正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatLat: Material Latent Space for PBR Texture Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/](https://papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yeo_MatLat_Material_Latent_Space_for_PBR_Texture_Generation_CVPR_2026_paper.html)  
 **代码**: https://matlat-proj.github.io （项目页）  

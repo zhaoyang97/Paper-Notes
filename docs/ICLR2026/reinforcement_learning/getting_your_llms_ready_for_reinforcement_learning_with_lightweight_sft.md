@@ -14,8 +14,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/getting_your_llms_ready_for_reinforcement_learning_with_lightweight_sft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Getting Your LLMs Ready for Reinforcement Learning with Lightweight SFT
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/getting_your_llms_ready_for_reinforcement_learning_with_lightweight_sft/](https://papernotes.org/ICLR2026/reinforcement_learning/getting_your_llms_ready_for_reinforcement_learning_with_lightweight_sft/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yezWGJmODg](https://openreview.net/forum?id=yezWGJmODg)  
 **代码**: [https://github.com/LXXXXR/AESL](https://github.com/LXXXXR/AESL)  

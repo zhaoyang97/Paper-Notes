@@ -7,7 +7,12 @@ tags:
   - "医学图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/guidegen_a_text-guided_framework_for_paired_full-torso_anatomy_and_ct_volume_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuideGen: A Text-Guided Framework for Paired Full-Torso Anatomy and CT Volume Generation
+
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/guidegen_a_text-guided_framework_for_paired_full-torso_anatomy_and_ct_volume_gen/](https://papernotes.org/AAAI2026/medical_imaging/guidegen_a_text-guided_framework_for_paired_full-torso_anatomy_and_ct_volume_gen/)  
 
 ## 论文信息
 

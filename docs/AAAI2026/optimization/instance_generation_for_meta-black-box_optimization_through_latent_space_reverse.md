@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/instance_generation_for_meta-black-box_optimization_through_latent_space_reverse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instance Generation for Meta-Black-Box Optimization through Latent Space Reverse Engineering
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/instance_generation_for_meta-black-box_optimization_through_latent_space_reverse/](https://papernotes.org/AAAI2026/optimization/instance_generation_for_meta-black-box_optimization_through_latent_space_reverse/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.15810](https://arxiv.org/abs/2509.15810)  
 **代码**: [https://github.com/MetaEvo/Diverse-BBO](https://github.com/MetaEvo/Diverse-BBO)  

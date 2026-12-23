@@ -13,8 +13,12 @@ tags:
   - "人类偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_diffusion_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InPO: Inversion Preference Optimization with Reparametrized DDIM for Efficient Diffusion Model Alignment
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_diffusion_alignment/](https://papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_diffusion_alignment/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18454](https://arxiv.org/abs/2503.18454)  
 **代码**: [GitHub](https://github.com/JaydenLyh/InPO)  

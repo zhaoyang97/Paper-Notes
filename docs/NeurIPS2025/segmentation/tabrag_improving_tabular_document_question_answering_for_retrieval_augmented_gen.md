@@ -13,8 +13,12 @@ tags:
   - "文档解析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/tabrag_improving_tabular_document_question_answering_for_retrieval_augmented_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TabRAG: Improving Tabular Document Question Answering for Retrieval Augmented Generation via Structured Representations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/tabrag_improving_tabular_document_question_answering_for_retrieval_augmented_gen/](https://papernotes.org/NeurIPS2025/segmentation/tabrag_improving_tabular_document_question_answering_for_retrieval_augmented_gen/)  
 **会议**: NeurIPS 2025 (AI4Tab Workshop)  
 **arXiv**: [2511.06582](https://arxiv.org/abs/2511.06582)  
 **代码**: [有](https://github.com/jacobyhsi/TabRAG)  

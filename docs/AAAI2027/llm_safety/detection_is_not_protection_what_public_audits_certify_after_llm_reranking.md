@@ -13,8 +13,12 @@ tags:
   - "批次承诺"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/detection_is_not_protection_what_public_audits_certify_after_llm_reranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detection Is Not Protection: What Public Audits Certify After LLM Reranking
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/detection_is_not_protection_what_public_audits_certify_after_llm_reranking/](https://papernotes.org/AAAI2027/llm_safety/detection_is_not_protection_what_public_audits_certify_after_llm_reranking/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.11532](https://arxiv.org/abs/2612.11532)  
 **领域**: 安全  

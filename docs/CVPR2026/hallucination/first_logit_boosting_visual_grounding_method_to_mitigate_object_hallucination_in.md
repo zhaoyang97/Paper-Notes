@@ -13,8 +13,12 @@ tags:
   - "长程衰减"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/first_logit_boosting_visual_grounding_method_to_mitigate_object_hallucination_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # First Logit Boosting: Visual Grounding Method to Mitigate Object Hallucination in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/first_logit_boosting_visual_grounding_method_to_mitigate_object_hallucination_in/](https://papernotes.org/CVPR2026/hallucination/first_logit_boosting_visual_grounding_method_to_mitigate_object_hallucination_in/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ha_First_Logit_Boosting_Visual_Grounding_Method_to_Mitigate_Object_Hallucination_CVPR_2026_paper.html)  
 **代码**: https://github.com/jiwooha20/FLB  

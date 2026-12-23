@@ -13,8 +13,12 @@ tags:
   - "Score Distillation Sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/pfavatar_pose-fusion_3d_personalized_avatar_reconstruction_from_real-world_outfi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PFAvatar: Pose-Fusion 3D Personalized Avatar Reconstruction from Real-World Outfit-of-the-Day Photos
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/pfavatar_pose-fusion_3d_personalized_avatar_reconstruction_from_real-world_outfi/](https://papernotes.org/AAAI2026/human_understanding/pfavatar_pose-fusion_3d_personalized_avatar_reconstruction_from_real-world_outfi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12935](https://arxiv.org/abs/2511.12935)  
 **代码**: 无  

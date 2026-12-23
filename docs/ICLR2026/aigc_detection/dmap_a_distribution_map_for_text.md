@@ -13,8 +13,12 @@ tags:
   - "语言模型分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/dmap_a_distribution_map_for_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DMAP: A Distribution Map for Text
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/dmap_a_distribution_map_for_text/](https://papernotes.org/ICLR2026/aigc_detection/dmap_a_distribution_map_for_text/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.11871](https://arxiv.org/abs/2602.11871)  
 **代码**: [https://github.com/Featurespace/dmap](https://github.com/Featurespace/dmap)  

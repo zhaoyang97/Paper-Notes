@@ -13,8 +13,12 @@ tags:
   - "后处理精修"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Natural Human Motion Recovery by Aligning High-Order Temporal Dynamics from Monocular Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/](https://papernotes.org/CVPR2026/human_understanding/natural_human_motion_recovery_by_aligning_high-order_temporal_dynamics_from_mono/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.26879](https://arxiv.org/abs/2605.26879)  
 **代码**: https://zju3dv.github.io/htd-refine/ (project page)  

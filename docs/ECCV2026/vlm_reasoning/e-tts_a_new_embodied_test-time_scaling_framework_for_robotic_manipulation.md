@@ -13,8 +13,12 @@ tags:
   - "闭环迭代精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/e-tts_a_new_embodied_test-time_scaling_framework_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-TTS: A New Embodied Test-Time Scaling Framework for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/e-tts_a_new_embodied_test-time_scaling_framework_for_robotic_manipulation/](https://papernotes.org/ECCV2026/vlm_reasoning/e-tts_a_new_embodied_test-time_scaling_framework_for_robotic_manipulation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.27268](https://arxiv.org/abs/2606.27268)  
 **项目**: [https://27yw.github.io/E-TTS-Web/](https://27yw.github.io/E-TTS-Web/)  

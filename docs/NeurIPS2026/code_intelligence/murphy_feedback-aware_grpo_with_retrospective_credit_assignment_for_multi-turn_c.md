@@ -13,8 +13,12 @@ tags:
   - "多轮自校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/murphy_feedback-aware_grpo_with_retrospective_credit_assignment_for_multi-turn_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Murphy: Feedback-Aware GRPO with Retrospective Credit Assignment for Multi-Turn Code Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/murphy_feedback-aware_grpo_with_retrospective_credit_assignment_for_multi-turn_c/](https://papernotes.org/NeurIPS2026/code_intelligence/murphy_feedback-aware_grpo_with_retrospective_credit_assignment_for_multi-turn_c/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.07833](https://arxiv.org/abs/2511.07833)  
 **代码**: [https://github.com/huggingface/trl](https://github.com/huggingface/trl)  

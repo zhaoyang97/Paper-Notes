@@ -13,8 +13,12 @@ tags:
   - "无光流对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaVF: State Space Model for Efficient Video Fusion
 
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/](https://papernotes.org/ICLR2027/image_restoration/mambavf_state_space_model_for_efficient_video_fusion/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.06017](https://arxiv.org/abs/2602.06017)  
 **OpenReview**: [https://openreview.net/forum?id=QXTxI3zaeQ](https://openreview.net/forum?id=QXTxI3zaeQ)  

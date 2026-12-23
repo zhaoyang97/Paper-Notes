@@ -13,8 +13,12 @@ tags:
   - "黑盒攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/repetitioncurse_measuring_and_understanding_router_imbalance_in_mixture-of-exper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RepetitionCurse: Measuring and Understanding Router Imbalance in Mixture-of-Experts LLMs under DoS Stress
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/repetitioncurse_measuring_and_understanding_router_imbalance_in_mixture-of-exper/](https://papernotes.org/ICML2026/llm_efficiency/repetitioncurse_measuring_and_understanding_router_imbalance_in_mixture-of-exper/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.23995](https://arxiv.org/abs/2512.23995)  
 **代码**: 待确认  

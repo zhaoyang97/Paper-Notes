@@ -13,8 +13,12 @@ tags:
   - "AutoML"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/simple_agents_outperform_experts_in_biomedical_imaging_workflow_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simple Agents Outperform Experts in Biomedical Imaging Workflow Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/simple_agents_outperform_experts_in_biomedical_imaging_workflow_optimization/](https://papernotes.org/CVPR2026/llm_agent/simple_agents_outperform_experts_in_biomedical_imaging_workflow_optimization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Simple_Agents_Outperform_Experts_in_Biomedical_Imaging_Workflow_Optimization_CVPR_2026_paper.html)  
 **代码**: https://xuefei-wang.github.io/simpleagent-opt （项目页，框架已开源）  

@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/interact_advancing_large-scale_versatile_3d_human-object_interaction_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterAct: Advancing Large-Scale Versatile 3D Human-Object Interaction Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/interact_advancing_large-scale_versatile_3d_human-object_interaction_generation/](https://papernotes.org/CVPR2025/image_generation/interact_advancing_large-scale_versatile_3d_human-object_interaction_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2509.09555](https://arxiv.org/abs/2509.09555)  
 **代码**: [https://github.com/wzyabcas/InterAct](https://github.com/wzyabcas/InterAct)  

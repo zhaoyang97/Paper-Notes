@@ -13,8 +13,12 @@ tags:
   - "CBCT重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/unsupervised_multi-parameter_inverse_solving_for_reducing_ring_artifacts_in_3d_x/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Multi-Parameter Inverse Solving for Reducing Ring Artifacts in 3D X-Ray CBCT
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/unsupervised_multi-parameter_inverse_solving_for_reducing_ring_artifacts_in_3d_x/](https://papernotes.org/AAAI2026/medical_imaging/unsupervised_multi-parameter_inverse_solving_for_reducing_ring_artifacts_in_3d_x/)  
 **会议**: AAAI 2026  
 **arXiv**: [2412.05853](https://arxiv.org/abs/2412.05853)  
 **代码**: [https://github.com/iwuqing/Riner](https://github.com/iwuqing/Riner)  

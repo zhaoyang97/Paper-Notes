@@ -13,8 +13,12 @@ tags:
   - "跨目标训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/seq_vs_seq_an_open_suite_of_paired_encoders_and_decoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seq vs Seq: An Open Suite of Paired Encoders and Decoders
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/seq_vs_seq_an_open_suite_of_paired_encoders_and_decoders/](https://papernotes.org/ICLR2026/llm_pretraining/seq_vs_seq_an_open_suite_of_paired_encoders_and_decoders/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z5Mn8Rxi3l](https://openreview.net/forum?id=z5Mn8Rxi3l)  
 **代码**: https://github.com/JHU-CLSP/ettin-encoder-vs-decoder (有)  

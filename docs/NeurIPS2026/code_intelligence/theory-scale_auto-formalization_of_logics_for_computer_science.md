@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theory-Scale Auto-Formalization of Logics for Computer Science
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/](https://papernotes.org/NeurIPS2026/code_intelligence/theory-scale_auto-formalization_of_logics_for_computer_science/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.26525](https://arxiv.org/abs/2606.26525)  
 **OpenReview**: [https://openreview.net/forum?id=iKP2FDkWuw](https://openreview.net/forum?id=iKP2FDkWuw)  

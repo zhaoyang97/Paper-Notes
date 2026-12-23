@@ -13,8 +13,12 @@ tags:
   - "Koopman 算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Forecasting: Recurrent Depth Enables In-Context Dynamics Prediction
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/](https://papernotes.org/ICLR2027/physics/test-time_forecasting_recurrent_depth_enables_in-context_dynamics_prediction/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.19552](https://arxiv.org/abs/2610.19552)  
 **OpenReview**: [https://openreview.net/forum?id=y9TdCNCSPF](https://openreview.net/forum?id=y9TdCNCSPF)  

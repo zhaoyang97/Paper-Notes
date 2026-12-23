@@ -13,8 +13,12 @@ tags:
   - "博弈论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/teamlora_boosting_low-rank_adaptation_with_expert_collaboration_and_competition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeamLoRA: Boosting Low-Rank Adaptation with Expert Collaboration and Competition
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/teamlora_boosting_low-rank_adaptation_with_expert_collaboration_and_competition/](https://papernotes.org/ACL2025/model_compression/teamlora_boosting_low-rank_adaptation_with_expert_collaboration_and_competition/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.09856](https://arxiv.org/abs/2408.09856)  
 **代码**: [https://github.com/Lin-Tianwei/TeamLoRA](https://github.com/Lin-Tianwei/TeamLoRA)  

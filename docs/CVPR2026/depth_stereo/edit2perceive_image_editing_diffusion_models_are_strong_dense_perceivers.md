@@ -13,8 +13,12 @@ tags:
   - "流匹配单步推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit2Perceive: Image Editing Diffusion Models Are Strong Dense Perceivers
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/](https://papernotes.org/CVPR2026/depth_stereo/edit2perceive_image_editing_diffusion_models_are_strong_dense_perceivers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Edit2Perceive_Image_Editing_Diffusion_Models_Are_Strong_Dense_Perceivers_CVPR_2026_paper.html)  
 **代码**: https://github.com/showlab/Edit2Perceive  

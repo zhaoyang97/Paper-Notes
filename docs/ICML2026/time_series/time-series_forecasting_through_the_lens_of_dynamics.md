@@ -13,8 +13,12 @@ tags:
   - "时序模型设计原则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/time-series_forecasting_through_the_lens_of_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-series Forecasting Through the Lens of Dynamics
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/time-series_forecasting_through_the_lens_of_dynamics/](https://papernotes.org/ICML2026/time_series/time-series_forecasting_through_the_lens_of_dynamics/)  
 **会议**: ICML 2026  
 **arXiv**: [2507.15774](https://arxiv.org/abs/2507.15774)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "材料基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/latent_diffusion_pretraining_for_crystal_property_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Diffusion Pretraining for Crystal Property Prediction
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/latent_diffusion_pretraining_for_crystal_property_prediction/](https://papernotes.org/ICML2026/image_generation/latent_diffusion_pretraining_for_crystal_property_prediction/)  
 **会议**: ICML2026  
 **arXiv**: [2606.00776](https://arxiv.org/abs/2606.00776)  
 **代码**: https://github.com/shrimonmuke0202/CrysLDNet.git  

@@ -13,8 +13,12 @@ tags:
   - "质心排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/core_compact_object-centric_representations_as_a_new_paradigm_for_token_merging_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORE: Compact Object-centric REpresentations as a New Paradigm for Token Merging in LVLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/core_compact_object-centric_representations_as_a_new_paradigm_for_token_merging_/](https://papernotes.org/CVPR2026/vlm_efficiency/core_compact_object-centric_representations_as_a_new_paradigm_for_token_merging_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lei_CORE_Compact_Object-centric_REpresentations_as_a_New_Paradigm_for_Token_CVPR_2026_paper.html)  
 **代码**: https://github.com/jingyulei/CORE  

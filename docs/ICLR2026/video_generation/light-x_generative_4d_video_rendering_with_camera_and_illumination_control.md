@@ -13,8 +13,12 @@ tags:
   - "几何-光照解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/light-x_generative_4d_video_rendering_with_camera_and_illumination_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Light-X: Generative 4D Video Rendering with Camera and Illumination Control
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/light-x_generative_4d_video_rendering_with_camera_and_illumination_control/](https://papernotes.org/ICLR2026/video_generation/light-x_generative_4d_video_rendering_with_camera_and_illumination_control/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VBew6vESGL](https://openreview.net/forum?id=VBew6vESGL)  
 **项目主页**: [https://lightx-ai.github.io/](https://lightx-ai.github.io/)  

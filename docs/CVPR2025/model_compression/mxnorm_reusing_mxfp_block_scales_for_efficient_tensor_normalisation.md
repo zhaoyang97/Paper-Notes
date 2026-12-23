@@ -14,8 +14,12 @@ tags:
   - "归一化加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/mxnorm_reusing_mxfp_block_scales_for_efficient_tensor_normalisation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MXNorm: Reusing MXFP block scales for efficient tensor normalisation
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/mxnorm_reusing_mxfp_block_scales_for_efficient_tensor_normalisation/](https://papernotes.org/CVPR2025/model_compression/mxnorm_reusing_mxfp_block_scales_for_efficient_tensor_normalisation/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.13180](https://arxiv.org/abs/2603.13180)  
 **代码**: 无公开代码（Graphcore 内部实现，附录含 PyTorch 伪代码）  

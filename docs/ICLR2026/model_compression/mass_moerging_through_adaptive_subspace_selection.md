@@ -13,8 +13,12 @@ tags:
   - "training-free routing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/mass_moerging_through_adaptive_subspace_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASS: MoErging through Adaptive Subspace Selection
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/mass_moerging_through_adaptive_subspace_selection/](https://papernotes.org/ICLR2026/model_compression/mass_moerging_through_adaptive_subspace_selection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CRBt6DNaBE](https://openreview.net/forum?id=CRBt6DNaBE)  
 **代码**: [https://github.com/crisostomi/mass](https://github.com/crisostomi/mass)  

@@ -7,7 +7,12 @@ tags:
   - "图像恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/implicit_augmentation_from_distributional_symmetry_in_turbulence_super-resolutio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Augmentation from Distributional Symmetry in Turbulence Super-Resolution
+
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/implicit_augmentation_from_distributional_symmetry_in_turbulence_super-resolutio/](https://papernotes.org/NeurIPS2025/image_restoration/implicit_augmentation_from_distributional_symmetry_in_turbulence_super-resolutio/)  
 
 ## 元信息
 

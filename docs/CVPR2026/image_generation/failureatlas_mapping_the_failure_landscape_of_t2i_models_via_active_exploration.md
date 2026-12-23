@@ -13,8 +13,12 @@ tags:
   - "数据稀缺归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/failureatlas_mapping_the_failure_landscape_of_t2i_models_via_active_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FailureAtlas: Mapping the Failure Landscape of T2I Models via Active Exploration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/failureatlas_mapping_the_failure_landscape_of_t2i_models_via_active_exploration/](https://papernotes.org/CVPR2026/image_generation/failureatlas_mapping_the_failure_landscape_of_t2i_models_via_active_exploration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_FailureAtlas_Mapping_the_Failure_Landscape_of_T2I_Models_via_Active_CVPR_2026_paper.html)  
 **代码**: https://github.com/curelab/FailureAtlas  

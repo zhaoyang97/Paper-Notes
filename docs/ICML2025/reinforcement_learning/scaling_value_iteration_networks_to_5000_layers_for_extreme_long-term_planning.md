@@ -13,8 +13,12 @@ tags:
   - "深度网络训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/scaling_value_iteration_networks_to_5000_layers_for_extreme_long-term_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Value Iteration Networks to 5000 Layers for Extreme Long-Term Planning
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/scaling_value_iteration_networks_to_5000_layers_for_extreme_long-term_planning/](https://papernotes.org/ICML2025/reinforcement_learning/scaling_value_iteration_networks_to_5000_layers_for_extreme_long-term_planning/)  
 **会议**: ICML2025  
 **arXiv**: [2406.08404](https://arxiv.org/abs/2406.08404)  
 **作者**: Yuhui Wang, Qingyuan Wu, Dylan R. Ashley, Francesco Faccio, Weida Li, Chao Huang, Jürgen Schmidhuber

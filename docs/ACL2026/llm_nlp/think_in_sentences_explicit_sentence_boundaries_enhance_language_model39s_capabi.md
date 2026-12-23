@@ -13,8 +13,12 @@ tags:
   - "免费午餐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/think_in_sentences_explicit_sentence_boundaries_enhance_language_model39s_capabi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think in Sentences: Explicit Sentence Boundaries Enhance Language Model's Capabilities
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/think_in_sentences_explicit_sentence_boundaries_enhance_language_model39s_capabi/](https://papernotes.org/ACL2026/llm_nlp/think_in_sentences_explicit_sentence_boundaries_enhance_language_model39s_capabi/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10135](https://arxiv.org/abs/2604.10135)  
 **代码**: [GitHub](https://github.com/CLCS-SUSTech/think-in-sentence)  

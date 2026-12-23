@@ -13,8 +13,12 @@ tags:
   - "视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/segment_any_motion_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment Any Motion in Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/segment_any_motion_in_videos/](https://papernotes.org/CVPR2025/segmentation/segment_any_motion_in_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.22268](https://arxiv.org/abs/2503.22268)  
 **代码**: [https://motion-seg.github.io/](https://motion-seg.github.io/)  

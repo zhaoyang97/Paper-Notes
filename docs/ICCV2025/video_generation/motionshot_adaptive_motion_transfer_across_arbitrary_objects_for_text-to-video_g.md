@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/motionshot_adaptive_motion_transfer_across_arbitrary_objects_for_text-to-video_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionShot: Adaptive Motion Transfer across Arbitrary Objects for Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/motionshot_adaptive_motion_transfer_across_arbitrary_objects_for_text-to-video_g/](https://papernotes.org/ICCV2025/video_generation/motionshot_adaptive_motion_transfer_across_arbitrary_objects_for_text-to-video_g/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.16310](https://arxiv.org/abs/2507.16310)  
 **代码**: [项目页面](https://motionshot.github.io/)  

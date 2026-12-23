@@ -14,8 +14,12 @@ tags:
   - "Neural Collapse"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/exploring_and_leveraging_class_vectors_for_classifier_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring and Leveraging Class Vectors for Classifier Editing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/exploring_and_leveraging_class_vectors_for_classifier_editing/](https://papernotes.org/NeurIPS2025/medical_imaging/exploring_and_leveraging_class_vectors_for_classifier_editing/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11268](https://arxiv.org/abs/2510.11268)  
 **代码**: 有（基于 CLIP ViT）  

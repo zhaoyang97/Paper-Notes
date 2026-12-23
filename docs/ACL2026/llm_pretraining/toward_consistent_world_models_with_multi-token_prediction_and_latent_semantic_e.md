@@ -13,8 +13,12 @@ tags:
   - "隐语义增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/toward_consistent_world_models_with_multi-token_prediction_and_latent_semantic_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Consistent World Models with Multi-Token Prediction and Latent Semantic Enhancement
 
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/toward_consistent_world_models_with_multi-token_prediction_and_latent_semantic_e/](https://papernotes.org/ACL2026/llm_pretraining/toward_consistent_world_models_with_multi-token_prediction_and_latent_semantic_e/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.06155](https://arxiv.org/abs/2604.06155)  
 **代码**: [GitHub](https://github.com/QiminZhong/LSE-MTP)  

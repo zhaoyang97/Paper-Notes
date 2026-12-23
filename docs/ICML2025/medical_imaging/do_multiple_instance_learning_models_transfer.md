@@ -13,8 +13,12 @@ tags:
   - "Pancancer Pretraining"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/do_multiple_instance_learning_models_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Multiple Instance Learning Models Transfer?
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/do_multiple_instance_learning_models_transfer/](https://papernotes.org/ICML2025/medical_imaging/do_multiple_instance_learning_models_transfer/)  
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2506.09022](https://arxiv.org/abs/2506.09022)  
 **代码**: [mahmoodlab/MIL-Lab](https://github.com/mahmoodlab/MIL-Lab)  

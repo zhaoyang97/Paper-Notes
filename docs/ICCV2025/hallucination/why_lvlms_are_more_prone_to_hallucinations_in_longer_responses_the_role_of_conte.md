@@ -13,8 +13,12 @@ tags:
   - "大视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/hallucination/why_lvlms_are_more_prone_to_hallucinations_in_longer_responses_the_role_of_conte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why LVLMs Are More Prone to Hallucinations in Longer Responses: The Role of Context
 
+**网页版**: [https://papernotes.org/ICCV2025/hallucination/why_lvlms_are_more_prone_to_hallucinations_in_longer_responses_the_role_of_conte/](https://papernotes.org/ICCV2025/hallucination/why_lvlms_are_more_prone_to_hallucinations_in_longer_responses_the_role_of_conte/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.20229](https://arxiv.org/abs/2510.20229)  
 **代码**: [GitHub](https://github.com/SooLab/HalTrapper)  

@@ -13,8 +13,12 @@ tags:
   - "检索增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/inductive_generative_recommendation_via_retrieval-based_speculation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inductive Generative Recommendation via Retrieval-based Speculation
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/inductive_generative_recommendation_via_retrieval-based_speculation/](https://papernotes.org/AAAI2026/recommender/inductive_generative_recommendation_via_retrieval-based_speculation/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2410.02939](https://arxiv.org/abs/2410.02939)  
 **代码**: [GitHub](https://github.com/Jamesding000/SpecGR)  

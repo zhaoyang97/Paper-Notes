@@ -13,8 +13,12 @@ tags:
   - "信息检索基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UIS-Digger: Towards Comprehensive Research Agent Systems for Real-world Unindexed Information Seeking
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/](https://papernotes.org/ICLR2026/llm_agent/uis-digger_towards_comprehensive_research_agent_systems_for_real-world_unindexed/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.08117](https://arxiv.org/abs/2603.08117)  
 **代码**: [https://huggingface.co/datasets/UIS-Digger/UIS-QA](https://huggingface.co/datasets/UIS-Digger/UIS-QA)  

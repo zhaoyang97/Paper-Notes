@@ -14,8 +14,12 @@ tags:
   - "相似性引导生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GP-MoLFormer-Sim: Test Time Molecular Optimization through Contextual Similarity Guidance
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_/](https://papernotes.org/AAAI2026/computational_biology/gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.05628](https://arxiv.org/abs/2506.05628)  
 **代码**: 无公开链接  

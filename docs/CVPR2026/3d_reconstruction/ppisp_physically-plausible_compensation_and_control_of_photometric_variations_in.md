@@ -13,8 +13,12 @@ tags:
   - "相机成像建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PPISP: Physically-Plausible Compensation and Control of Photometric Variations in Radiance Field Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/](https://papernotes.org/CVPR2026/3d_reconstruction/ppisp_physically-plausible_compensation_and_control_of_photometric_variations_in/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deutsch_PPISP_Physically-Plausible_Compensation_and_Control_of_Photometric_Variations_in_Radiance_CVPR_2026_paper.html)  
 **代码**: https://github.com/nv-tlabs/pisp  

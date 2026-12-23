@@ -13,8 +13,12 @@ tags:
   - "BEV感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniM2AE: Multi-modal Masked Autoencoders with Unified 3D Representation for 3D Perception in Autonomous Driving
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/](https://papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/)  
 **会议**: ECCV 2024  
 **arXiv**: [2308.10421](https://arxiv.org/abs/2308.10421)  
 **代码**: [https://github.com/hollow-503/UniM2AE](https://github.com/hollow-503/UniM2AE)  

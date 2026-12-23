@@ -13,8 +13,12 @@ tags:
   - "隐蔽性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/seed_stepwise_reasoning_disruption_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stepwise Reasoning Disruption Attack of LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/seed_stepwise_reasoning_disruption_attack/](https://papernotes.org/ACL2025/llm_nlp/seed_stepwise_reasoning_disruption_attack/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.11934](https://arxiv.org/abs/2412.11934)  
 **代码**: [https://github.com/Applied-Machine-Learning-Lab/SEED-Attack](https://github.com/Applied-Machine-Learning-Lab/SEED-Attack)  

@@ -13,8 +13,12 @@ tags:
   - "NOC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/zero-shot_inexact_cad_model_alignment_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Inexact CAD Model Alignment from a Single Image
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/zero-shot_inexact_cad_model_alignment_from_a_single_image/](https://papernotes.org/ICCV2025/localization_slam/zero-shot_inexact_cad_model_alignment_from_a_single_image/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.03292](https://arxiv.org/abs/2507.03292)  
 **代码**: [https://zerocad9d.github.io/](https://zerocad9d.github.io/)  

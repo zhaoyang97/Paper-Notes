@@ -13,8 +13,12 @@ tags:
   - "轻量渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/lightweight_gradient-aware_upscaling_of_3d_gaussian_splatting_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lightweight Gradient-Aware Upscaling of 3D Gaussian Splatting Images
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/lightweight_gradient-aware_upscaling_of_3d_gaussian_splatting_images/](https://papernotes.org/ICCV2025/3d_reconstruction/lightweight_gradient-aware_upscaling_of_3d_gaussian_splatting_images/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14171](https://arxiv.org/abs/2503.14171)  
 **代码**: 未公开  

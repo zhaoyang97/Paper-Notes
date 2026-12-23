@@ -13,8 +13,12 @@ tags:
   - "日语NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KokoroChat: A Japanese Psychological Counseling Dialogue Dataset Collected via Role-Playing by Trained Counselors
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/](https://papernotes.org/ACL2025/medical_nlp/kokorochat_a_japanese_psychological_counseling_dialogue/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01357](https://arxiv.org/abs/2506.01357)  
 **代码**: [https://github.com/UEC-InabaLab/KokoroChat](https://github.com/UEC-InabaLab/KokoroChat)  

@@ -13,8 +13,12 @@ tags:
   - "梯度冲突"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/empowering_llm_tool_invocation_with_tool-call_reward_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empowering LLM Tool Invocation with Tool-call Reward Model
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/empowering_llm_tool_invocation_with_tool-call_reward_model/](https://papernotes.org/ICLR2026/llm_agent/empowering_llm_tool_invocation_with_tool-call_reward_model/)  
 **会议**: ICLR 2026  
 **代码**: [OpenDFM/TRM](https://github.com/OpenDFM/TRM)  
 **领域**: LLM 智能体 / 工具调用强化学习  

@@ -13,8 +13,12 @@ tags:
   - "鲁棒学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/clex_complementary_label_exchange_learning_for_noisy_facial_expression_recogniti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLEX: Complementary Label Exchange Learning for Noisy Facial Expression Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/clex_complementary_label_exchange_learning_for_noisy_facial_expression_recogniti/](https://papernotes.org/CVPR2026/human_understanding/clex_complementary_label_exchange_learning_for_noisy_facial_expression_recogniti/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_CLEX_Complementary_Label_Exchange_Learning_for_Noisy_Facial_Expression_Recognition_CVPR_2026_paper.html)  
 **代码**: 未公开  

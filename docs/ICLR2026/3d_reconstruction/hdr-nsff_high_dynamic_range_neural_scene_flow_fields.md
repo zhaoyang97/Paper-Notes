@@ -13,8 +13,12 @@ tags:
   - "4D radiance field"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HDR-NSFF: High Dynamic Range Neural Scene Flow Fields
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/](https://papernotes.org/ICLR2026/3d_reconstruction/hdr-nsff_high_dynamic_range_neural_scene_flow_fields/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.08313](https://arxiv.org/abs/2603.08313)  
 **代码**: [项目主页](https://shin-dong-yeon.github.io/HDR-NSFF/)  

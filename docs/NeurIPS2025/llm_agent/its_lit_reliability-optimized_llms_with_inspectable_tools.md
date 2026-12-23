@@ -14,8 +14,12 @@ tags:
   - "多步工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/its_lit_reliability-optimized_llms_with_inspectable_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's LIT! Reliability-Optimized LLMs with Inspectable Tools
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/its_lit_reliability-optimized_llms_with_inspectable_tools/](https://papernotes.org/NeurIPS2025/llm_agent/its_lit_reliability-optimized_llms_with_inspectable_tools/)  
 **会议**: NeurIPS 2025 (Workshop on Multi-Turn Interactions in LLMs)  
 **arXiv**: [2511.14903](https://arxiv.org/abs/2511.14903)  
 **代码**: 无  

@@ -7,7 +7,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/tehor_text-guided_3d_human_and_object_reconstruction_with_textures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeHOR: Text-Guided 3D Human and Object Reconstruction with Textures
+
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/tehor_text-guided_3d_human_and_object_reconstruction_with_textures/](https://papernotes.org/CVPR2026/human_understanding/tehor_text-guided_3d_human_and_object_reconstruction_with_textures/)  
 
 ## 基本信息
 

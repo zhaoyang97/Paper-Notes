@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-folding with a Soup of Representations
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/](https://papernotes.org/ICLR2027/computational_biology/co-folding_with_a_soup_of_representations/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.15552](https://arxiv.org/abs/2609.15552)  
 **OpenReview**: [https://openreview.net/forum?id=Jn7WiQ9LtS](https://openreview.net/forum?id=Jn7WiQ9LtS)  

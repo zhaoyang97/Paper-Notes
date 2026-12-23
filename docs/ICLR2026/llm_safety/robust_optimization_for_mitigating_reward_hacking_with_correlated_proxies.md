@@ -13,8 +13,12 @@ tags:
   - "可解释奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robust_optimization_for_mitigating_reward_hacking_with_correlated_proxies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Optimization for Mitigating Reward Hacking with Correlated Proxies
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robust_optimization_for_mitigating_reward_hacking_with_correlated_proxies/](https://papernotes.org/ICLR2026/llm_safety/robust_optimization_for_mitigating_reward_hacking_with_correlated_proxies/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=O3shkBWM2s](https://openreview.net/forum?id=O3shkBWM2s)  
 **代码**: https://github.com/ZixuanLiu4869/reward_hacking  

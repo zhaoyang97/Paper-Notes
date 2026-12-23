@@ -13,7 +13,12 @@ tags:
   - "condition number"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/incremental_gradient_descent_with_small_epoch_counts_is_surprisingly_slow_on_ill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incremental Gradient Descent with Small Epoch Counts is Surprisingly Slow on Ill-Conditioned Problems
+
+**网页版**: [https://papernotes.org/ICML2025/optimization/incremental_gradient_descent_with_small_epoch_counts_is_surprisingly_slow_on_ill/](https://papernotes.org/ICML2025/optimization/incremental_gradient_descent_with_small_epoch_counts_is_surprisingly_slow_on_ill/)  
 
 ---
 

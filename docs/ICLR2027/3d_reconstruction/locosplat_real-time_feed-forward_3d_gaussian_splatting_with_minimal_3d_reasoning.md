@@ -13,8 +13,12 @@ tags:
   - "实时重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning/](https://papernotes.org/ICLR2027/3d_reconstruction/locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04351](https://arxiv.org/abs/2610.04351)  
 **OpenReview**: [https://openreview.net/forum?id=3nIgOGSdxt](https://openreview.net/forum?id=3nIgOGSdxt)  

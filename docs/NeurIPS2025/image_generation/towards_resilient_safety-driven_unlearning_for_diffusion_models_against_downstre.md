@@ -13,8 +13,12 @@ tags:
   - "Moreau包络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/towards_resilient_safety-driven_unlearning_for_diffusion_models_against_downstre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Resilient Safety-Driven Unlearning for Diffusion Models Against Downstream Fine-tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/towards_resilient_safety-driven_unlearning_for_diffusion_models_against_downstre/](https://papernotes.org/NeurIPS2025/image_generation/towards_resilient_safety-driven_unlearning_for_diffusion_models_against_downstre/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.16302](https://arxiv.org/abs/2507.16302)  
 **代码**: [https://github.com/](https://github.com/) (代码和预训练模型已公开)  

@@ -13,8 +13,12 @@ tags:
   - "动态图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/gdgb_a_benchmark_for_generative_dynamic_text-attributed_graph_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDGB: A Benchmark for Generative Dynamic Text-Attributed Graph Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/gdgb_a_benchmark_for_generative_dynamic_text-attributed_graph_learning/](https://papernotes.org/ICLR2026/graph_learning/gdgb_a_benchmark_for_generative_dynamic_text-attributed_graph_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5UFUHUC5qP](https://openreview.net/forum?id=5UFUHUC5qP)  
 **代码**: [https://github.com/Lucas-PJ/GDGB-ALGO](https://github.com/Lucas-PJ/GDGB-ALGO)  

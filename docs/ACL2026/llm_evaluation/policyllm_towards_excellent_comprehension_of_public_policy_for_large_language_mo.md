@@ -13,8 +13,12 @@ tags:
   - "政策推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/policyllm_towards_excellent_comprehension_of_public_policy_for_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolicyLLM: Towards Excellent Comprehension of Public Policy for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/policyllm_towards_excellent_comprehension_of_public_policy_for_large_language_mo/](https://papernotes.org/ACL2026/llm_evaluation/policyllm_towards_excellent_comprehension_of_public_policy_for_large_language_mo/)  
 **会议**: ACL 2026 (Findings)  
 **arXiv**: [2604.12995](https://arxiv.org/abs/2604.12995)  
 **代码**: [https://github.com/wad3birch/PolicyLLM](https://github.com/wad3birch/PolicyLLM)  

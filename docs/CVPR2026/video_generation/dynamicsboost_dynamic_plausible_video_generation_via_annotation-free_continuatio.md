@@ -12,8 +12,12 @@ tags:
   - "无标注监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/dynamicsboost_dynamic_plausible_video_generation_via_annotation-free_continuatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynamicsBoost: Dynamic Plausible Video Generation via Annotation-Free Continuation Preference Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/dynamicsboost_dynamic_plausible_video_generation_via_annotation-free_continuatio/](https://papernotes.org/CVPR2026/video_generation/dynamicsboost_dynamic_plausible_video_generation_via_annotation-free_continuatio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DynamicsBoost_Dynamic_Plausible_Video_Generation_via_Annotation-Free_Continuation_Preference_Optimization_CVPR_2026_paper.html)  
 **代码**: 未公开  

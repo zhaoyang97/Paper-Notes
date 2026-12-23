@@ -13,8 +13,12 @@ tags:
   - "Level-of-Detail"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/pointnsp_autoregressive_3d_point_cloud_generation_with_next-scale_level-of-detai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointNSP: Autoregressive 3D Point Cloud Generation with Next-Scale Level-of-Detail Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/pointnsp_autoregressive_3d_point_cloud_generation_with_next-scale_level-of-detai/](https://papernotes.org/CVPR2026/3d_generation/pointnsp_autoregressive_3d_point_cloud_generation_with_next-scale_level-of-detai/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_PointNSP_Autoregressive_3D_Point_Cloud_Generation_with_Next-Scale_Level-of-Detail_Prediction_CVPR_2026_paper.html)  
 **代码**: https://pointnsp.pages.dev （项目主页）  

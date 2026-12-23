@@ -13,8 +13,12 @@ tags:
   - "多模态分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/winner-takes-all_for_multivariate_probabilistic_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Winner-takes-all for Multivariate Probabilistic Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/winner-takes-all_for_multivariate_probabilistic_time_series_forecasting/](https://papernotes.org/ICML2025/time_series/winner-takes-all_for_multivariate_probabilistic_time_series_forecasting/)  
 **会议**: ICML2025  
 **arXiv**: [2506.05515](https://arxiv.org/abs/2506.05515)  
 **代码**: [GitHub](https://github.com/Victorletzelter/timeMCL)  

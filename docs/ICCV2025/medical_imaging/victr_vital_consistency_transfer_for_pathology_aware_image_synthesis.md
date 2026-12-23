@@ -7,7 +7,12 @@ tags:
   - "医学图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/victr_vital_consistency_transfer_for_pathology_aware_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViCTr: Vital Consistency Transfer for Pathology Aware Image Synthesis
+
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/victr_vital_consistency_transfer_for_pathology_aware_image_synthesis/](https://papernotes.org/ICCV2025/medical_imaging/victr_vital_consistency_transfer_for_pathology_aware_image_synthesis/)  
 
 ## 元信息
 - **会议**: ICCV 2025

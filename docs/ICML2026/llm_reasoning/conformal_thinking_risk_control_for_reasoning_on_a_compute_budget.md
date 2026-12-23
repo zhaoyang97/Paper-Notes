@@ -13,8 +13,12 @@ tags:
   - "Qwen3 / DeepSeek-R1"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/conformal_thinking_risk_control_for_reasoning_on_a_compute_budget/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Thinking: Risk Control for Reasoning on a Compute Budget
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/conformal_thinking_risk_control_for_reasoning_on_a_compute_budget/](https://papernotes.org/ICML2026/llm_reasoning/conformal_thinking_risk_control_for_reasoning_on_a_compute_budget/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.03814](https://arxiv.org/abs/2602.03814)  
 **代码**: https://github.com/xidulu/reasoning_risk_control/  

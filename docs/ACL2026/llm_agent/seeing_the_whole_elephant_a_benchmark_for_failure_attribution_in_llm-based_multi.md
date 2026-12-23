@@ -13,8 +13,12 @@ tags:
   - "调试基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/seeing_the_whole_elephant_a_benchmark_for_failure_attribution_in_llm-based_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/seeing_the_whole_elephant_a_benchmark_for_failure_attribution_in_llm-based_multi/](https://papernotes.org/ACL2026/llm_agent/seeing_the_whole_elephant_a_benchmark_for_failure_attribution_in_llm-based_multi/)  
 **会议**: ACL2026  
 **arXiv**: [2604.22708](https://arxiv.org/abs/2604.22708)  
 **代码**: https://github.com/TraceElephant/TraceElephant  

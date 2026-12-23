@@ -16,8 +16,12 @@ tags:
   - "RT-DETR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/duet_dual_incremental_object_detection_via_exemplar-free_task_arithmetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuET: Dual Incremental Object Detection via Exemplar-Free Task Arithmetic
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/duet_dual_incremental_object_detection_via_exemplar-free_task_arithmetic/](https://papernotes.org/ICCV2025/autonomous_driving/duet_dual_incremental_object_detection_via_exemplar-free_task_arithmetic/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.21260](https://arxiv.org/abs/2506.21260)  
 **代码**: 待确认  

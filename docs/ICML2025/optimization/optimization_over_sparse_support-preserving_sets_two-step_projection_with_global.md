@@ -13,8 +13,12 @@ tags:
   - "two-step projection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/optimization_over_sparse_support-preserving_sets_two-step_projection_with_global/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimization over Sparse Support-Preserving Sets: Two-Step Projection with Global Optimality Guarantees
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/optimization_over_sparse_support-preserving_sets_two-step_projection_with_global/](https://papernotes.org/ICML2025/optimization/optimization_over_sparse_support-preserving_sets_two-step_projection_with_global/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.08558](https://arxiv.org/abs/2506.08558)  
 **代码**: 无  

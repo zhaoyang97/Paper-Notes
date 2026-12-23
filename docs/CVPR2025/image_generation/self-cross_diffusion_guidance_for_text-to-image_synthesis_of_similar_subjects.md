@@ -13,8 +13,12 @@ tags:
   - "相似主体生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/self-cross_diffusion_guidance_for_text-to-image_synthesis_of_similar_subjects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Cross Diffusion Guidance for Text-to-Image Synthesis of Similar Subjects
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/self-cross_diffusion_guidance_for_text-to-image_synthesis_of_similar_subjects/](https://papernotes.org/CVPR2025/image_generation/self-cross_diffusion_guidance_for_text-to-image_synthesis_of_similar_subjects/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18936](https://arxiv.org/abs/2411.18936)  
 **代码**: 无  

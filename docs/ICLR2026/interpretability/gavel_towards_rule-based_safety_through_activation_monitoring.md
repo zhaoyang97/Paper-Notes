@@ -13,8 +13,12 @@ tags:
   - "LLM安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/gavel_towards_rule-based_safety_through_activation_monitoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAVEL: Towards Rule-Based Safety through Activation Monitoring
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/gavel_towards_rule-based_safety_through_activation_monitoring/](https://papernotes.org/ICLR2026/interpretability/gavel_towards_rule-based_safety_through_activation_monitoring/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19768](https://arxiv.org/abs/2601.19768)  
 **代码**: 开源（待发布）  

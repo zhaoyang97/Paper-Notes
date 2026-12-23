@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/memo_training_memory-efficient_embodied_agents_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memo: Training Memory-Efficient Embodied Agents with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/memo_training_memory-efficient_embodied_agents_with_reinforcement_learning/](https://papernotes.org/NeurIPS2025/robotics/memo_training_memory-efficient_embodied_agents_with_reinforcement_learning/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.19732](https://arxiv.org/abs/2510.19732)  
 **代码**: [GitHub](https://github.com/gunshi/memo)  

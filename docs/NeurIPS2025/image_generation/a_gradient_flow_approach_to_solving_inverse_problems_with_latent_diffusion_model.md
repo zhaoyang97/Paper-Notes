@@ -13,8 +13,12 @@ tags:
   - "KL divergence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/a_gradient_flow_approach_to_solving_inverse_problems_with_latent_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Gradient Flow Approach to Solving Inverse Problems with Latent Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/a_gradient_flow_approach_to_solving_inverse_problems_with_latent_diffusion_model/](https://papernotes.org/NeurIPS2025/image_generation/a_gradient_flow_approach_to_solving_inverse_problems_with_latent_diffusion_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19276](https://arxiv.org/abs/2509.19276)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Mathlib"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/drift_decompose_retrieve_illustrate_then_formalize_theorems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRIFT: Decompose, Retrieve, Illustrate, then Formalize Theorems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/drift_decompose_retrieve_illustrate_then_formalize_theorems/](https://papernotes.org/ICLR2026/llm_reasoning/drift_decompose_retrieve_illustrate_then_formalize_theorems/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IGEs577RFz](https://openreview.net/forum?id=IGEs577RFz)  
 **代码**: https://github.com/Formal-Math-Reasoning/DRIFT  

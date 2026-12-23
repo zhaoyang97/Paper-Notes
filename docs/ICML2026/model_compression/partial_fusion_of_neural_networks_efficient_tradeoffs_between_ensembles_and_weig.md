@@ -13,8 +13,12 @@ tags:
   - "神经元相似性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/partial_fusion_of_neural_networks_efficient_tradeoffs_between_ensembles_and_weig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Partial Fusion of Neural Networks: Efficient Tradeoffs Between Ensembles and Weight Aggregation
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/partial_fusion_of_neural_networks_efficient_tradeoffs_between_ensembles_and_weig/](https://papernotes.org/ICML2026/model_compression/partial_fusion_of_neural_networks_efficient_tradeoffs_between_ensembles_and_weig/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.22350](https://arxiv.org/abs/2605.22350)  
 **代码**: https://github.com/Fabian-Mor/partial_fusion_nn  

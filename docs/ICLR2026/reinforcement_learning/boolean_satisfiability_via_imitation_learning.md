@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/boolean_satisfiability_via_imitation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boolean Satisfiability via Imitation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/boolean_satisfiability_via_imitation_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/boolean_satisfiability_via_imitation_learning/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.25411](https://arxiv.org/abs/2509.25411)  
 **代码**: [https://github.com/zewei-Zhang/ImitSAT](https://github.com/zewei-Zhang/ImitSAT)  

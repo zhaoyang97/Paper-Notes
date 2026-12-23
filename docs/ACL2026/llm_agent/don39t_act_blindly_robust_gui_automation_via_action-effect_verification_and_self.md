@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/don39t_act_blindly_robust_gui_automation_via_action-effect_verification_and_self/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Act Blindly: Robust GUI Automation via Action-Effect Verification and Self-Correction
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/don39t_act_blindly_robust_gui_automation_via_action-effect_verification_and_self/](https://papernotes.org/ACL2026/llm_agent/don39t_act_blindly_robust_gui_automation_via_action-effect_verification_and_self/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05477](https://arxiv.org/abs/2604.05477)  
 **代码**: 无  

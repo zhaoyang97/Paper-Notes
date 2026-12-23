@@ -13,8 +13,12 @@ tags:
   - "残差流几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/creative_collision_directorial_persona_steering_and_competition_in_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Creative Collision: Directorial Persona Steering and Competition in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/creative_collision_directorial_persona_steering_and_competition_in_large_languag/](https://papernotes.org/ICML2026/llm_nlp/creative_collision_directorial_persona_steering_and_competition_in_large_languag/)  
 **会议**: ICML2026  
 **arXiv**: [2606.16240](https://arxiv.org/abs/2606.16240)  
 **代码**: https://github.com/SubramanyamSahoo/Creative-Collision  

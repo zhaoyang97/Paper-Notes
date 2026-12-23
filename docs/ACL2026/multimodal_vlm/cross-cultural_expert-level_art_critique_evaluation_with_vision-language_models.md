@@ -13,8 +13,12 @@ tags:
   - "Vulca-Bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/cross-cultural_expert-level_art_critique_evaluation_with_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Cultural Expert-Level Art Critique Evaluation with Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/cross-cultural_expert-level_art_critique_evaluation_with_vision-language_models/](https://papernotes.org/ACL2026/multimodal_vlm/cross-cultural_expert-level_art_critique_evaluation_with_vision-language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.07984](https://arxiv.org/abs/2601.07984)  
 **代码**: https://github.com/yha9806/VULCA-Framework  

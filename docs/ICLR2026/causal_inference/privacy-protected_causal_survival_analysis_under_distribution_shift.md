@@ -14,8 +14,12 @@ tags:
   - "双重稳健"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/privacy-protected_causal_survival_analysis_under_distribution_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Privacy-Protected Causal Survival Analysis Under Distribution Shift
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/privacy-protected_causal_survival_analysis_under_distribution_shift/](https://papernotes.org/ICLR2026/causal_inference/privacy-protected_causal_survival_analysis_under_distribution_shift/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aTxnsFFO7t](https://openreview.net/forum?id=aTxnsFFO7t)  
 **代码**: https://github.com/yiliu1998/FuseSurv  

@@ -12,8 +12,12 @@ tags:
   - "正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/t-regs_minimum_spanning_tree_regularization_for_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-REGS: Minimum Spanning Tree Regularization for Self-Supervised Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/t-regs_minimum_spanning_tree_regularization_for_self-supervised_learning/](https://papernotes.org/NeurIPS2025/self_supervised/t-regs_minimum_spanning_tree_regularization_for_self-supervised_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23484](https://arxiv.org/abs/2510.23484)  
 **代码**: [GitHub](https://github.com/) (available)  

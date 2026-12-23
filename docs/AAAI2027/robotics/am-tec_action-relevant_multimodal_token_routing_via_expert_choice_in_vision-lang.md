@@ -13,8 +13,12 @@ tags:
   - "视觉-语言-动作模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/am-tec_action-relevant_multimodal_token_routing_via_expert_choice_in_vision-lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/AAAI2027/robotics/am-tec_action-relevant_multimodal_token_routing_via_expert_choice_in_vision-lang/](https://papernotes.org/AAAI2027/robotics/am-tec_action-relevant_multimodal_token_routing_via_expert_choice_in_vision-lang/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.07450](https://arxiv.org/abs/2612.07450)  
 **领域**: 机器人  

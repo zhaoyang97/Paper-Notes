@@ -12,8 +12,12 @@ tags:
   - "共面约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/full-dof_egomotion_estimation_for_event_cameras_using_geometric_solvers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Full-DoF Egomotion Estimation for Event Cameras Using Geometric Solvers
 
+**网页版**: [https://papernotes.org/CVPR2025/others/full-dof_egomotion_estimation_for_event_cameras_using_geometric_solvers/](https://papernotes.org/CVPR2025/others/full-dof_egomotion_estimation_for_event_cameras_using_geometric_solvers/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.03307](https://arxiv.org/abs/2503.03307)  
 **代码**: [https://github.com/jizhaox/relpose-event](https://github.com/jizhaox/relpose-event)  

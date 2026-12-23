@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/tracktention_leveraging_point_tracking_to_attend_videos_faster_and_better/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracktention: Leveraging Point Tracking to Attend Videos Faster and Better
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/tracktention_leveraging_point_tracking_to_attend_videos_faster_and_better/](https://papernotes.org/CVPR2025/video_generation/tracktention_leveraging_point_tracking_to_attend_videos_faster_and_better/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19904](https://arxiv.org/abs/2503.19904)  
 **代码**: [https://zlai0.github.io/TrackTention](https://zlai0.github.io/TrackTention)  

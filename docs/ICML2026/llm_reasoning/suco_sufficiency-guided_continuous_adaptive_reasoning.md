@@ -13,8 +13,12 @@ tags:
   - "过度思考"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/suco_sufficiency-guided_continuous_adaptive_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SuCo: Sufficiency-guided Continuous Adaptive Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/suco_sufficiency-guided_continuous_adaptive_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/suco_sufficiency-guided_continuous_adaptive_reasoning/)  
 **会议**: ICML2026  
 **arXiv**: [2606.17687](https://arxiv.org/abs/2606.17687)  
 **代码**: 待确认  

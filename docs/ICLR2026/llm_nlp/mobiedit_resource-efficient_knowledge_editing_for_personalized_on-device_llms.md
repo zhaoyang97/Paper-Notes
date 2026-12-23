@@ -13,8 +13,12 @@ tags:
   - "端侧个性化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobiEdit: Resource-efficient Knowledge Editing for Personalized On-device LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/](https://papernotes.org/ICLR2026/llm_nlp/mobiedit_resource-efficient_knowledge_editing_for_personalized_on-device_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fb7yTBOV3p](https://openreview.net/forum?id=fb7yTBOV3p)  
 **代码**: [https://github.com/UbiquitousLearning/MobiEdit](https://github.com/UbiquitousLearning/MobiEdit)  

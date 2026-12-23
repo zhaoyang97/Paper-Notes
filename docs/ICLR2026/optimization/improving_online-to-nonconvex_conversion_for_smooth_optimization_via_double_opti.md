@@ -14,8 +14,12 @@ tags:
   - "复杂度下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/improving_online-to-nonconvex_conversion_for_smooth_optimization_via_double_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Online-to-Nonconvex Conversion for Smooth Optimization via Double Optimism
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/improving_online-to-nonconvex_conversion_for_smooth_optimization_via_double_opti/](https://papernotes.org/ICLR2026/optimization/improving_online-to-nonconvex_conversion_for_smooth_optimization_via_double_opti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZAflv4dxQ9](https://openreview.net/forum?id=ZAflv4dxQ9)  
 **代码**: 无（理论论文）  

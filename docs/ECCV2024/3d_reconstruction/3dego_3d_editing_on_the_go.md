@@ -13,8 +13,12 @@ tags:
   - "COLMAP-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DEgo: 3D Editing on the Go!
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/](https://papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10102](https://arxiv.org/abs/2407.10102)  
 **代码**: [https://3dego.github.io/](https://3dego.github.io/) (有项目页面)  

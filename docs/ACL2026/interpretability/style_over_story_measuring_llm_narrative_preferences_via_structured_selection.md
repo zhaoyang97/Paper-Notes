@@ -13,8 +13,12 @@ tags:
   - "风格偏好"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/style_over_story_measuring_llm_narrative_preferences_via_structured_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Style over Story: Measuring LLM Narrative Preferences via Structured Selection
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/style_over_story_measuring_llm_narrative_preferences_via_structured_selection/](https://papernotes.org/ACL2026/interpretability/style_over_story_measuring_llm_narrative_preferences_via_structured_selection/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.02025](https://arxiv.org/abs/2510.02025)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "自一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/how_to_mitigate_overfitting_in_weak-to-strong_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Mitigate Overfitting in Weak-to-Strong Generalization?
 
+**网页版**: [https://papernotes.org/ACL2025/others/how_to_mitigate_overfitting_in_weak-to-strong_generalization/](https://papernotes.org/ACL2025/others/how_to_mitigate_overfitting_in_weak-to-strong_generalization/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04249](https://arxiv.org/abs/2503.04249)  
 **代码**: 无  

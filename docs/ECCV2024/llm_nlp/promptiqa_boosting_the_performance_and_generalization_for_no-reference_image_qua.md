@@ -13,8 +13,12 @@ tags:
   - "assessment requirement adaptation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptIQA: Boosting the Performance and Generalization for No-Reference Image Quality Assessment via Prompts
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/](https://papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.04993](https://arxiv.org/abs/2403.04993)  
 **代码**: 无（论文提到将公开但未给链接）  

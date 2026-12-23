@@ -12,8 +12,12 @@ tags:
   - "数据集基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/the_missing_gap_from_solving_square_jigsaw_puzzles_to_handling_real_world_archae/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Missing GAP: From Solving Square Jigsaw Puzzles to Handling Real World Archaeological Fragments
 
+**网页版**: [https://papernotes.org/CVPR2026/others/the_missing_gap_from_solving_square_jigsaw_puzzles_to_handling_real_world_archae/](https://papernotes.org/CVPR2026/others/the_missing_gap_from_solving_square_jigsaw_puzzles_to_handling_real_world_archae/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shahar_The_Missing_GAP_From_Solving_Square_Jigsaw_Puzzles_to_Handling_CVPR_2026_paper.html)  
 **代码**: 无（论文称接收后公开数据集、VAE 模型与评测脚本）  

@@ -12,8 +12,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/tornadonet_real-time_building_damage_detection_with_ordinal_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TornadoNet: Real-Time Building Damage Detection with Ordinal Supervision
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/tornadonet_real-time_building_damage_detection_with_ordinal_supervision/](https://papernotes.org/CVPR2025/object_detection/tornadonet_real-time_building_damage_detection_with_ordinal_supervision/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.11557](https://arxiv.org/abs/2603.11557)  
 **代码**: [https://github.com/crumeike/TornadoNet](https://github.com/crumeike/TornadoNet)  

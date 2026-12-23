@@ -13,8 +13,12 @@ tags:
   - "温度稳健性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/p-less_sampling_a_robust_hyperparameter-free_approach_for_llm_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # p-less Sampling: A Robust Hyperparameter-Free Approach for LLM Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/p-less_sampling_a_robust_hyperparameter-free_approach_for_llm_decoding/](https://papernotes.org/ICLR2026/llm_nlp/p-less_sampling_a_robust_hyperparameter-free_approach_for_llm_decoding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ItFuNJQGH4](https://openreview.net/forum?id=ItFuNJQGH4)  
 **代码**: 已开源（论文中以脚注给出，未在缓存正文中给出具体地址）  

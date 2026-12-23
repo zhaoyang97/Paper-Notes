@@ -13,8 +13,12 @@ tags:
   - "模型剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/superficial_safety_alignment_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Superficial Safety Alignment Hypothesis
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/superficial_safety_alignment_hypothesis/](https://papernotes.org/ICLR2026/llm_alignment/superficial_safety_alignment_hypothesis/)  
 **会议**: ICLR 2026  
 **arXiv**: [2410.10862](https://arxiv.org/abs/2410.10862)  
 **代码**: [https://ssa-h.github.io/](https://ssa-h.github.io/)  

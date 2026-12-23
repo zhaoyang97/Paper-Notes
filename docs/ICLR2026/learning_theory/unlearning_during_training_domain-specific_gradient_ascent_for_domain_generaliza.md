@@ -13,8 +13,12 @@ tags:
   - "梯度上升"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/unlearning_during_training_domain-specific_gradient_ascent_for_domain_generaliza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlearning During Training: Domain-Specific Gradient Ascent for Domain Generalization
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/unlearning_during_training_domain-specific_gradient_ascent_for_domain_generaliza/](https://papernotes.org/ICLR2026/learning_theory/unlearning_during_training_domain-specific_gradient_ascent_for_domain_generaliza/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9ufS5Jl0O0](https://openreview.net/forum?id=9ufS5Jl0O0)  
 **领域**: 域泛化 / 泛化理论 / 机器遗忘  

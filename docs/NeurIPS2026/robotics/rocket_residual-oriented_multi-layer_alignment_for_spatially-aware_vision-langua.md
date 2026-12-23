@@ -13,8 +13,12 @@ tags:
   - "梯度冲突"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROCKET: Residual-Oriented Multi-Layer Alignment for Spatially-Aware Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/](https://papernotes.org/NeurIPS2026/robotics/rocket_residual-oriented_multi-layer_alignment_for_spatially-aware_vision-langua/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.17951](https://arxiv.org/abs/2602.17951)  
 **代码**: [https://github.com/CASE-Lab-UMD/ROCKET-VLA](https://github.com/CASE-Lab-UMD/ROCKET-VLA)  

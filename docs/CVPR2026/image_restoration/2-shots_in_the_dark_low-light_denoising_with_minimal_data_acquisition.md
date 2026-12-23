@@ -13,8 +13,12 @@ tags:
   - "暗帧"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/2-shots_in_the_dark_low-light_denoising_with_minimal_data_acquisition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 2-Shots in the Dark: Low-Light Denoising with Minimal Data Acquisition
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/2-shots_in_the_dark_low-light_denoising_with_minimal_data_acquisition/](https://papernotes.org/CVPR2026/image_restoration/2-shots_in_the_dark_low-light_denoising_with_minimal_data_acquisition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_2-Shots_in_the_Dark_Low-Light_Denoising_with_Minimal_Data_Acquisition_CVPR_2026_paper.html)  
 **代码**: https://github.com/IVRL/2-Shots-in-the-Dark  

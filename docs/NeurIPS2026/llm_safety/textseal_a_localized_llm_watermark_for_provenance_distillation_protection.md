@@ -14,8 +14,12 @@ tags:
   - "知识蒸馏放射性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TextSeal: A Localized LLM Watermark for Provenance & Distillation Protection
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/](https://papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12456](https://arxiv.org/abs/2605.12456)  
 **论文**: [https://arxiv.org/abs/2605.12456](https://arxiv.org/abs/2605.12456)  

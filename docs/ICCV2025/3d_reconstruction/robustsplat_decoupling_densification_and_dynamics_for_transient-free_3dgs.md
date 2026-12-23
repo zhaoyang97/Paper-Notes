@@ -13,8 +13,12 @@ tags:
   - "鲁棒重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/robustsplat_decoupling_densification_and_dynamics_for_transient-free_3dgs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RobustSplat: Decoupling Densification and Dynamics for Transient-Free 3DGS
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/robustsplat_decoupling_densification_and_dynamics_for_transient-free_3dgs/](https://papernotes.org/ICCV2025/3d_reconstruction/robustsplat_decoupling_densification_and_dynamics_for_transient-free_3dgs/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.02751](https://arxiv.org/abs/2506.02751)  
 **代码**: [https://fcyycf.github.io/RobustSplat/](https://fcyycf.github.io/RobustSplat/) (有项目页)  

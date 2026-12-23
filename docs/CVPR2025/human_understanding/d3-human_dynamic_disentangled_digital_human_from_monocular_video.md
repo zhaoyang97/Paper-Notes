@@ -13,8 +13,12 @@ tags:
   - "hmSDF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/d3-human_dynamic_disentangled_digital_human_from_monocular_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D3-Human: Dynamic Disentangled Digital Human from Monocular Video
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/d3-human_dynamic_disentangled_digital_human_from_monocular_video/](https://papernotes.org/CVPR2025/human_understanding/d3-human_dynamic_disentangled_digital_human_from_monocular_video/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.01589](https://arxiv.org/abs/2501.01589)  
 **代码**: [https://ustc3dv.github.io/D3Human/](https://ustc3dv.github.io/D3Human/)  

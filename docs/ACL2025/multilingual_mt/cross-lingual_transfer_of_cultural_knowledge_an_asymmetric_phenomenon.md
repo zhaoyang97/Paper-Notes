@@ -13,8 +13,12 @@ tags:
   - "频率假说"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_cultural_knowledge_an_asymmetric_phenomenon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Lingual Transfer of Cultural Knowledge: An Asymmetric Phenomenon
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_cultural_knowledge_an_asymmetric_phenomenon/](https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_cultural_knowledge_an_asymmetric_phenomenon/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01675](https://arxiv.org/abs/2506.01675)  
 **代码**: [GitHub](https://github.com/luciusssss/cross-lingual-culture)  

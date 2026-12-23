@@ -13,8 +13,12 @@ tags:
   - "候选库多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolutionary One-Step Generators: Fast and Diverse Sampling for Discrete Design
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/](https://papernotes.org/ICLR2027/computational_biology/evolutionary_one-step_generators_fast_and_diverse_sampling_for_discrete_design/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.08367](https://arxiv.org/abs/2610.08367)  
 **OpenReview**: [https://openreview.net/forum?id=ncIgYIZi4s](https://openreview.net/forum?id=ncIgYIZi4s)  

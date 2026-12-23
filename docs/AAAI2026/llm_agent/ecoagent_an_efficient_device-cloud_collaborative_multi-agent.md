@@ -13,8 +13,12 @@ tags:
   - "Dual-ReACT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/ecoagent_an_efficient_device-cloud_collaborative_multi-agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EcoAgent: An Efficient Device-Cloud Collaborative Multi-Agent Framework for Mobile Automation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/ecoagent_an_efficient_device-cloud_collaborative_multi-agent/](https://papernotes.org/AAAI2026/llm_agent/ecoagent_an_efficient_device-cloud_collaborative_multi-agent/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.05440](https://arxiv.org/abs/2505.05440)  
 **代码**: [https://github.com/Yi-Biao/EcoAgent](https://github.com/Yi-Biao/EcoAgent)  

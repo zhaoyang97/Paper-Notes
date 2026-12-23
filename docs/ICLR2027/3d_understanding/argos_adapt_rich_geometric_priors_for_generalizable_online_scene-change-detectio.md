@@ -13,8 +13,12 @@ tags:
   - "在线SLAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Argos: Adapt Rich Geometric Priors for Generalizable Online Scene-Change-Detection
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/](https://papernotes.org/ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.10181](https://arxiv.org/abs/2610.10181)  
 **OpenReview**: [https://openreview.net/forum?id=TOJUj2GbtX](https://openreview.net/forum?id=TOJUj2GbtX)  

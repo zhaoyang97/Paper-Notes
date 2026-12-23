@@ -13,8 +13,12 @@ tags:
   - "长程任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/dissecting_embodied_abilities_in_multimodal_language_models_through_skill-level_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEAR: Dissecting Embodied Abilities in Multimodal Language Models through Skill-level Evaluation and Diagnosis
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/dissecting_embodied_abilities_in_multimodal_language_models_through_skill-level_/](https://papernotes.org/ICML2026/robotics/dissecting_embodied_abilities_in_multimodal_language_models_through_skill-level_/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.08759](https://arxiv.org/abs/2510.08759)  
 **代码**: https://bear-official66.github.io/ (有，项目主页+评测数据)  

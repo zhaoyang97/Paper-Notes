@@ -13,8 +13,12 @@ tags:
   - "LLM Fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/do_llms_feel_teaching_emotion_recognition_with_prompts_retrieval_and_curriculum_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLMs Feel? Teaching Emotion Recognition with Prompts, Retrieval, and Curriculum Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/do_llms_feel_teaching_emotion_recognition_with_prompts_retrieval_and_curriculum_/](https://papernotes.org/AAAI2026/audio_speech/do_llms_feel_teaching_emotion_recognition_with_prompts_retrieval_and_curriculum_/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.07061](https://arxiv.org/abs/2511.07061)  
 **代码**: [LiXinran6/PRC-Emo](https://github.com/LiXinran6/PRC-Emo)  

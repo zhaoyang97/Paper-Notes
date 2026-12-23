@@ -13,8 +13,12 @@ tags:
   - "唇读"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/audio_speech/a_first_exploration_of_neuromorphic_ot-cfm_for_multi-speaker_vsr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LipsFlow：神经形态 OT-CFM 在多说话人视觉语音识别中的首次探索
 
+**网页版**: [https://papernotes.org/ECCV2026/audio_speech/a_first_exploration_of_neuromorphic_ot-cfm_for_multi-speaker_vsr/](https://papernotes.org/ECCV2026/audio_speech/a_first_exploration_of_neuromorphic_ot-cfm_for_multi-speaker_vsr/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31225](https://arxiv.org/abs/2606.31225)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Sim-to-Real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/demofungrasp_universal_dexterous_functional_grasping_via_demonstration-editing_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DemoFunGrasp: Universal Dexterous Functional Grasping via Demonstration-Editing Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/demofungrasp_universal_dexterous_functional_grasping_via_demonstration-editing_r/](https://papernotes.org/CVPR2026/robotics/demofungrasp_universal_dexterous_functional_grasping_via_demonstration-editing_r/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_DemoFunGrasp_Universal_Dexterous_Functional_Grasping_via_Demonstration-Editing_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: 项目页见论文（CVF 版未给出 GitHub，⚠️ 以官方项目页为准）  

@@ -13,8 +13,12 @@ tags:
   - "可审计性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/site4drug_predicting_drug-binding_target_sites_with_an_ai_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Site4Drug: Predicting Drug-Binding Target Sites with an AI Agent
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/site4drug_predicting_drug-binding_target_sites_with_an_ai_agent/](https://papernotes.org/ICML2026/computational_biology/site4drug_predicting_drug-binding_target_sites_with_an_ai_agent/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01816](https://arxiv.org/abs/2606.01816)  
 **代码**: https://github.com/winterrykim/Site4Drug_Demo  

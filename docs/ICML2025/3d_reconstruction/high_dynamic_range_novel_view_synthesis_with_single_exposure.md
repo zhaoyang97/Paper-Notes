@@ -13,8 +13,12 @@ tags:
   - "3D高斯溅射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/3d_reconstruction/high_dynamic_range_novel_view_synthesis_with_single_exposure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High Dynamic Range Novel View Synthesis with Single Exposure
 
+**网页版**: [https://papernotes.org/ICML2025/3d_reconstruction/high_dynamic_range_novel_view_synthesis_with_single_exposure/](https://papernotes.org/ICML2025/3d_reconstruction/high_dynamic_range_novel_view_synthesis_with_single_exposure/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.01212](https://arxiv.org/abs/2505.01212)  
 **代码**: [github.com/prinasi/Mono-HDR-3D](https://github.com/prinasi/Mono-HDR-3D)  

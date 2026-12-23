@@ -14,8 +14,12 @@ tags:
   - "autoregressive models"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/is_in-context_learning_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is In-Context Learning Learning?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/is_in-context_learning_learning/](https://papernotes.org/ICLR2026/llm_reasoning/is_in-context_learning_learning/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.10414](https://arxiv.org/abs/2509.10414)  
 **代码**: 未开源  

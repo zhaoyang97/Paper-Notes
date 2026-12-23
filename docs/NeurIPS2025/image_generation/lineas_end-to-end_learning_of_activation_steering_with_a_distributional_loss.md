@@ -13,8 +13,12 @@ tags:
   - "Sparse Regularization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/lineas_end-to-end_learning_of_activation_steering_with_a_distributional_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LinEAS: End-to-end Learning of Activation Steering with a Distributional Loss
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/lineas_end-to-end_learning_of_activation_steering_with_a_distributional_loss/](https://papernotes.org/NeurIPS2025/image_generation/lineas_end-to-end_learning_of_activation_steering_with_a_distributional_loss/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.10679](https://arxiv.org/abs/2503.10679)  
 **代码**: [github.com/apple/ml-lineas](https://github.com/apple/ml-lineas)  

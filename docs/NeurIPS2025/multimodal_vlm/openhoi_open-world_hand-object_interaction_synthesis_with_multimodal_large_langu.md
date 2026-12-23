@@ -13,8 +13,12 @@ tags:
   - "抓取合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/openhoi_open-world_hand-object_interaction_synthesis_with_multimodal_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenHOI: Open-World Hand-Object Interaction Synthesis with Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/openhoi_open-world_hand-object_interaction_synthesis_with_multimodal_large_langu/](https://papernotes.org/NeurIPS2025/multimodal_vlm/openhoi_open-world_hand-object_interaction_synthesis_with_multimodal_large_langu/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2505.18947](https://arxiv.org/abs/2505.18947)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/cooperscene_multi-modal_cooperative_autonomy_benchmark_with_c-v2x_communication_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CooperScene: Multi-Modal Cooperative Autonomy Benchmark with C-V2X Communication Characterization
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/cooperscene_multi-modal_cooperative_autonomy_benchmark_with_c-v2x_communication_/](https://papernotes.org/ECCV2026/autonomous_driving/cooperscene_multi-modal_cooperative_autonomy_benchmark_with_c-v2x_communication_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31219](https://arxiv.org/abs/2606.31219)  
 **代码**: [https://cisl.ucr.edu/CooperScene](https://cisl.ucr.edu/CooperScene) (项目网站)  

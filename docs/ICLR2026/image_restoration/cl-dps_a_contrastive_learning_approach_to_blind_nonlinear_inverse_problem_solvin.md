@@ -13,8 +13,12 @@ tags:
   - "去模糊"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/cl-dps_a_contrastive_learning_approach_to_blind_nonlinear_inverse_problem_solvin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CL-DPS: A Contrastive Learning Approach to Blind Nonlinear Inverse Problem Solving via Diffusion Posterior Sampling
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/cl-dps_a_contrastive_learning_approach_to_blind_nonlinear_inverse_problem_solvin/](https://papernotes.org/ICLR2026/image_restoration/cl-dps_a_contrastive_learning_approach_to_blind_nonlinear_inverse_problem_solvin/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KoLYNHJRBY](https://openreview.net/forum?id=KoLYNHJRBY)  
 **代码**: https://anonymous.4open.science/r/CL-DPS-4F5D （匿名仓）  

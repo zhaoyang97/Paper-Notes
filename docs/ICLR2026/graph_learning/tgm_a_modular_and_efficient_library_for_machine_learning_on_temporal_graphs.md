@@ -13,8 +13,12 @@ tags:
   - "图离散化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/tgm_a_modular_and_efficient_library_for_machine_learning_on_temporal_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGM: A Modular and Efficient Library for Machine Learning on Temporal Graphs
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/tgm_a_modular_and_efficient_library_for_machine_learning_on_temporal_graphs/](https://papernotes.org/ICLR2026/graph_learning/tgm_a_modular_and_efficient_library_for_machine_learning_on_temporal_graphs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kFgsebdKje](https://openreview.net/forum?id=kFgsebdKje)  
 **代码**: https://github.com/tgm-team/tgm  

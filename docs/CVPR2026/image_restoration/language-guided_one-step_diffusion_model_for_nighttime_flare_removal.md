@@ -13,8 +13,12 @@ tags:
   - "数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/language-guided_one-step_diffusion_model_for_nighttime_flare_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-Guided One-Step Diffusion Model for Nighttime Flare Removal
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/language-guided_one-step_diffusion_model_for_nighttime_flare_removal/](https://papernotes.org/CVPR2026/image_restoration/language-guided_one-step_diffusion_model_for_nighttime_flare_removal/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ning_Language-Guided_One-Step_Diffusion_Model_for_Nighttime_Flare_Removal_CVPR_2026_paper.html)  
 **代码**: 待确认  

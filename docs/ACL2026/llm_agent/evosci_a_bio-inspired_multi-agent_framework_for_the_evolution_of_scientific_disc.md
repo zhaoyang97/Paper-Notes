@@ -13,8 +13,12 @@ tags:
   - "idea generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/evosci_a_bio-inspired_multi-agent_framework_for_the_evolution_of_scientific_disc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoSci: A Bio-Inspired Multi-Agent Framework for the Evolution of Scientific Discovery
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/evosci_a_bio-inspired_multi-agent_framework_for_the_evolution_of_scientific_disc/](https://papernotes.org/ACL2026/llm_agent/evosci_a_bio-inspired_multi-agent_framework_for_the_evolution_of_scientific_disc/)  
 **会议**: ACL2026  
 **arXiv**: [2605.24018](https://arxiv.org/abs/2605.24018)  
 **代码**: 未在缓存中看到公开代码链接  

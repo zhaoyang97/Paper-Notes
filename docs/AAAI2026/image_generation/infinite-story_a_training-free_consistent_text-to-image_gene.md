@@ -13,8 +13,12 @@ tags:
   - "风格一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/infinite-story_a_training-free_consistent_text-to-image_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Infinite-Story: A Training-Free Consistent Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/infinite-story_a_training-free_consistent_text-to-image_gene/](https://papernotes.org/AAAI2026/image_generation/infinite-story_a_training-free_consistent_text-to-image_gene/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13002](https://arxiv.org/abs/2511.13002)  
 **代码**: 无  

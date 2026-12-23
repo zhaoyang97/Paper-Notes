@@ -13,8 +13,12 @@ tags:
   - "指标压力测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/stress_testing_factual_consistency_metrics_for_long-document_summarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stress Testing Factual Consistency Metrics for Long-Document Summarization
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/stress_testing_factual_consistency_metrics_for_long-document_summarization/](https://papernotes.org/ACL2026/llm_evaluation/stress_testing_factual_consistency_metrics_for_long-document_summarization/)  
 **会议**: ACL2026  
 **arXiv**: [2511.07689](https://arxiv.org/abs/2511.07689)  
 **代码**: https://github.com/zainmujahid/metricEval-longSum  

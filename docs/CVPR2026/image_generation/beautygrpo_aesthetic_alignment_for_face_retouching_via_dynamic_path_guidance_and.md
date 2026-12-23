@@ -15,8 +15,12 @@ tags:
   - "动态路径引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/beautygrpo_aesthetic_alignment_for_face_retouching_via_dynamic_path_guidance_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BeautyGRPO: Aesthetic Alignment for Face Retouching via Dynamic Path Guidance and Fine-Grained Preference Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/beautygrpo_aesthetic_alignment_for_face_retouching_via_dynamic_path_guidance_and/](https://papernotes.org/CVPR2026/image_generation/beautygrpo_aesthetic_alignment_for_face_retouching_via_dynamic_path_guidance_and/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.01163](https://arxiv.org/abs/2603.01163)  
 **代码**: 待确认（有Project Page）  

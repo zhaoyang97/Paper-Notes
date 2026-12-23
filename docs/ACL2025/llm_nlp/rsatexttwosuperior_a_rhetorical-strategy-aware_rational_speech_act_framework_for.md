@@ -13,8 +13,12 @@ tags:
   - "修辞策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/rsatexttwosuperior_a_rhetorical-strategy-aware_rational_speech_act_framework_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # (RSA)²: A Rhetorical-Strategy-Aware Rational Speech Act Framework for Figurative Language Understanding
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/rsatexttwosuperior_a_rhetorical-strategy-aware_rational_speech_act_framework_for/](https://papernotes.org/ACL2025/llm_nlp/rsatexttwosuperior_a_rhetorical-strategy-aware_rational_speech_act_framework_for/)  
 **会议**: ACL 2025 (Main)  
 **arXiv**: [2506.09301](https://arxiv.org/abs/2506.09301)  
 **代码**: 无  

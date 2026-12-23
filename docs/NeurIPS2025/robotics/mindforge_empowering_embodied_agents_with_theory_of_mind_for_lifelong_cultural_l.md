@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/mindforge_empowering_embodied_agents_with_theory_of_mind_for_lifelong_cultural_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindForge: Empowering Embodied Agents with Theory of Mind for Lifelong Cultural Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/mindforge_empowering_embodied_agents_with_theory_of_mind_for_lifelong_cultural_l/](https://papernotes.org/NeurIPS2025/robotics/mindforge_empowering_embodied_agents_with_theory_of_mind_for_lifelong_cultural_l/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.12977](https://arxiv.org/abs/2411.12977)  
 **代码**: [https://github.com/tapri-lab/mindforge](https://github.com/tapri-lab/mindforge)  

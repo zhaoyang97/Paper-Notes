@@ -13,8 +13,12 @@ tags:
   - "基因共表达图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # scDFM: Distributional Flow Matching for Robust Single-Cell Perturbation Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre/](https://papernotes.org/ICLR2026/computational_biology/scdfm_distributional_flow_matching_model_for_robust_single-cell_perturbation_pre/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.07103](https://arxiv.org/abs/2602.07103)  
 **代码**: [GitHub](https://github.com/AI4Science-WestlakeU/scDFM)  

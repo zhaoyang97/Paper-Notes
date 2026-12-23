@@ -13,8 +13,12 @@ tags:
   - "定理搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hilbert-Geo: Solving Solid Geometric Problems by Neural-Symbolic Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning/](https://papernotes.org/CVPR2026/llm_reasoning/hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Hilbert-Geo_Solving_Solid_Geometric_Problems_by_Neural-Symbolic_Reasoning_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称将公开）  

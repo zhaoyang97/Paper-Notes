@@ -13,8 +13,12 @@ tags:
   - "弃权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/test_time_scaling_selective_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is That Your Final Answer? Test-Time Scaling Improves Selective Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/test_time_scaling_selective_qa/](https://papernotes.org/ACL2025/llm_reasoning/test_time_scaling_selective_qa/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13962](https://arxiv.org/abs/2502.13962)  
 **代码**: [https://github.com/wjurayj/final_answer](https://github.com/wjurayj/final_answer)  

@@ -13,8 +13,12 @@ tags:
   - "错位注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/vspo_validating_semantic_pitfalls_in_ontology_via_llm-based_cq_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VSPO: Validating Semantic Pitfalls in Ontology via LLM-Based CQ Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/vspo_validating_semantic_pitfalls_in_ontology_via_llm-based_cq_generation/](https://papernotes.org/AAAI2026/llm_nlp/vspo_validating_semantic_pitfalls_in_ontology_via_llm-based_cq_generation/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.07991](https://arxiv.org/abs/2511.07991)  
 **代码**: [GitHub](https://github.com/Choi-Hyojun/VSPO)  

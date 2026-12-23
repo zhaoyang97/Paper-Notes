@@ -13,8 +13,12 @@ tags:
   - "大模型适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/prefixmemory-tuning_modernizing_prefix-tuning_by_decoupling_the_prefix_from_atte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrefixMemory-Tuning: Modernizing Prefix-Tuning by Decoupling the Prefix from Attention
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/prefixmemory-tuning_modernizing_prefix-tuning_by_decoupling_the_prefix_from_atte/](https://papernotes.org/ICLR2026/llm_efficiency/prefixmemory-tuning_modernizing_prefix-tuning_by_decoupling_the_prefix_from_atte/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LvUMpZE44r](https://openreview.net/forum?id=LvUMpZE44r)  
 **领域**: LLM效率 / 参数高效微调  

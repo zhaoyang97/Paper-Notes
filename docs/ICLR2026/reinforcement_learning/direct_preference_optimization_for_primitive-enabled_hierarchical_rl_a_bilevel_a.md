@@ -13,8 +13,12 @@ tags:
   - "稀疏奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/direct_preference_optimization_for_primitive-enabled_hierarchical_rl_a_bilevel_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direct Preference Optimization for Primitive-Enabled Hierarchical RL: A Bilevel Approach
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/direct_preference_optimization_for_primitive-enabled_hierarchical_rl_a_bilevel_a/](https://papernotes.org/ICLR2026/reinforcement_learning/direct_preference_optimization_for_primitive-enabled_hierarchical_rl_a_bilevel_a/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wleUyyqTz2](https://openreview.net/forum?id=wleUyyqTz2)  
 **代码**: 待发布  

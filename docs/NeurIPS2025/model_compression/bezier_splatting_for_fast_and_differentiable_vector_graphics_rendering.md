@@ -13,8 +13,12 @@ tags:
   - "图像优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/bezier_splatting_for_fast_and_differentiable_vector_graphics_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bézier Splatting for Fast and Differentiable Vector Graphics Rendering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/bezier_splatting_for_fast_and_differentiable_vector_graphics_rendering/](https://papernotes.org/NeurIPS2025/model_compression/bezier_splatting_for_fast_and_differentiable_vector_graphics_rendering/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.16424](https://arxiv.org/abs/2503.16424)  
 **代码**: [https://xiliu8006.github.io/Bezier_splatting_project](https://xiliu8006.github.io/Bezier_splatting_project)  

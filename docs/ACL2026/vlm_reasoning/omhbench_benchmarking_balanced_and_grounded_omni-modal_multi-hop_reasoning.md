@@ -13,8 +13,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/omhbench_benchmarking_balanced_and_grounded_omni-modal_multi-hop_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMHBench: Benchmarking Balanced and Grounded Omni-Modal Multi-Hop Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/omhbench_benchmarking_balanced_and_grounded_omni-modal_multi-hop_reasoning/](https://papernotes.org/ACL2026/vlm_reasoning/omhbench_benchmarking_balanced_and_grounded_omni-modal_multi-hop_reasoning/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.16198](https://arxiv.org/abs/2508.16198)  
 **代码**: 无公开代码（数据集: https://huggingface.co/datasets/HYU-NLP/OMHBench）  

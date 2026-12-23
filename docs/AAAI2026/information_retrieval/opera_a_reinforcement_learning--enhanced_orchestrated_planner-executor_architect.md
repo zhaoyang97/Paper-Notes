@@ -13,8 +13,12 @@ tags:
   - "multi-agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/opera_a_reinforcement_learning--enhanced_orchestrated_planner-executor_architect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OPERA: A Reinforcement Learning--Enhanced Orchestrated Planner-Executor Architecture for Reasoning-Oriented Multi-Hop Retrieval
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/opera_a_reinforcement_learning--enhanced_orchestrated_planner-executor_architect/](https://papernotes.org/AAAI2026/information_retrieval/opera_a_reinforcement_learning--enhanced_orchestrated_planner-executor_architect/)  
 **会议**: AAAI2026  
 **arXiv**: [2508.16438](https://arxiv.org/abs/2508.16438)  
 **代码**: [Ameame1/OPERA](https://github.com/Ameame1/OPERA)  

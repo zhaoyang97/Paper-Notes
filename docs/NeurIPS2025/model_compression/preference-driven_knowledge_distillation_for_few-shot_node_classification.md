@@ -13,8 +13,12 @@ tags:
   - "文本属性图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/preference-driven_knowledge_distillation_for_few-shot_node_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PKD: Preference-driven Knowledge Distillation for Few-shot Node Classification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/preference-driven_knowledge_distillation_for_few-shot_node_classification/](https://papernotes.org/NeurIPS2025/model_compression/preference-driven_knowledge_distillation_for_few-shot_node_classification/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10116](https://arxiv.org/abs/2510.10116)  
 **代码**: [https://github.com/GEEX-Weixing/PKD](https://github.com/GEEX-Weixing/PKD)  

@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucination in World Models is Predictable and Preventable
 
+**网页版**: [https://papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/](https://papernotes.org/NeurIPS2026/hallucination/hallucination_in_world_models_is_predictable_and_preventable/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.27326](https://arxiv.org/abs/2606.27326)  
 **代码**: [https://nicklashansen.com/mmbench2](https://nicklashansen.com/mmbench2)  

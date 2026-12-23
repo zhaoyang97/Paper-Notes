@@ -13,8 +13,12 @@ tags:
   - "语义条件化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/polyphony_diffusion-based_dual-hand_action_segmentation_with_alternating_vision_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polyphony: Diffusion-based Dual-Hand Action Segmentation with Alternating Vision Transformer and Semantic Conditioning
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/polyphony_diffusion-based_dual-hand_action_segmentation_with_alternating_vision_/](https://papernotes.org/CVPR2026/video_understanding/polyphony_diffusion-based_dual-hand_action_segmentation_with_alternating_vision_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.31115](https://arxiv.org/abs/2605.31115)  
 **代码**: https://github.com/x-labs-xyz/Polyphony-Dual-hand-Action-Segmentation （有）  

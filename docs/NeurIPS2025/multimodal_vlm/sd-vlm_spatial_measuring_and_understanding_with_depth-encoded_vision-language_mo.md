@@ -13,8 +13,12 @@ tags:
   - "3D感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/sd-vlm_spatial_measuring_and_understanding_with_depth-encoded_vision-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SD-VLM: Spatial Measuring and Understanding with Depth-Encoded Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/sd-vlm_spatial_measuring_and_understanding_with_depth-encoded_vision-language_mo/](https://papernotes.org/NeurIPS2025/multimodal_vlm/sd-vlm_spatial_measuring_and_understanding_with_depth-encoded_vision-language_mo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17664](https://arxiv.org/abs/2509.17664)  
 **代码**: [GitHub](https://github.com/cpystan/SD-VLM)  

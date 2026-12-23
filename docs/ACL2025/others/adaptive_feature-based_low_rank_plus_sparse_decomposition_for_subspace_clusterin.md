@@ -12,8 +12,12 @@ tags:
   - "矩阵分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/adaptive_feature-based_low_rank_plus_sparse_decomposition_for_subspace_clusterin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Feature-based Low Rank Plus Sparse Decomposition for Subspace Clustering
 
+**网页版**: [https://papernotes.org/ACL2025/others/adaptive_feature-based_low_rank_plus_sparse_decomposition_for_subspace_clusterin/](https://papernotes.org/ACL2025/others/adaptive_feature-based_low_rank_plus_sparse_decomposition_for_subspace_clusterin/)  
 **会议**: ACL 2025  
 **领域**: 其他（机器学习/表示学习）  
 **关键词**: 子空间聚类、低秩分解、稀疏分解、自适应特征、矩阵分解

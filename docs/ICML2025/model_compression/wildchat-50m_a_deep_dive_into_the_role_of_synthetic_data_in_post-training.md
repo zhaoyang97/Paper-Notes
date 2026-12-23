@@ -13,8 +13,12 @@ tags:
   - "数据混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/wildchat-50m_a_deep_dive_into_the_role_of_synthetic_data_in_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildChat-50m: A Deep Dive Into the Role of Synthetic Data in Post-Training
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/wildchat-50m_a_deep_dive_into_the_role_of_synthetic_data_in_post-training/](https://papernotes.org/ICML2025/model_compression/wildchat-50m_a_deep_dive_into_the_role_of_synthetic_data_in_post-training/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.18511](https://arxiv.org/abs/2501.18511)  
 **代码**: [https://github.com/penfever/wildchat-50m](https://github.com/penfever/wildchat-50m)  

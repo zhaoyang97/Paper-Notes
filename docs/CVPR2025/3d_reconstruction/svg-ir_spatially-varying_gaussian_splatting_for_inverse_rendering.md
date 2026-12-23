@@ -13,8 +13,12 @@ tags:
   - "重光照"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/svg-ir_spatially-varying_gaussian_splatting_for_inverse_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVG-IR: Spatially-Varying Gaussian Splatting for Inverse Rendering
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/svg-ir_spatially-varying_gaussian_splatting_for_inverse_rendering/](https://papernotes.org/CVPR2025/3d_reconstruction/svg-ir_spatially-varying_gaussian_splatting_for_inverse_rendering/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.06815](https://arxiv.org/abs/2504.06815)  
 **代码**: [https://github.com/learner-shx/SVG-IR](https://github.com/learner-shx/SVG-IR)  

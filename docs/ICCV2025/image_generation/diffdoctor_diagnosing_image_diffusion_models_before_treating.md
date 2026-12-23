@@ -13,8 +13,12 @@ tags:
   - "模型微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/diffdoctor_diagnosing_image_diffusion_models_before_treating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffDoctor: Diagnosing Image Diffusion Models Before Treating
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/diffdoctor_diagnosing_image_diffusion_models_before_treating/](https://papernotes.org/ICCV2025/image_generation/diffdoctor_diagnosing_image_diffusion_models_before_treating/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.12382](https://arxiv.org/abs/2501.12382)  
 **代码**: 无  

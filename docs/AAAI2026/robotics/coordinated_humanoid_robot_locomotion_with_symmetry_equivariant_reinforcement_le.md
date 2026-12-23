@@ -14,8 +14,12 @@ tags:
   - "仿真到现实"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/coordinated_humanoid_robot_locomotion_with_symmetry_equivariant_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coordinated Humanoid Robot Locomotion with Symmetry Equivariant Reinforcement Learning Policy
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/coordinated_humanoid_robot_locomotion_with_symmetry_equivariant_reinforcement_le/](https://papernotes.org/AAAI2026/robotics/coordinated_humanoid_robot_locomotion_with_symmetry_equivariant_reinforcement_le/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.01247](https://arxiv.org/abs/2508.01247)  
 **代码**: 无  

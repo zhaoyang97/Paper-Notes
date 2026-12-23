@@ -13,8 +13,12 @@ tags:
   - "无监督分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/trace_your_diffusion_model_is_secretly_an_instance_edge_detector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE: Your Diffusion Model is Secretly an Instance Edge Detector
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/trace_your_diffusion_model_is_secretly_an_instance_edge_detector/](https://papernotes.org/ICLR2026/segmentation/trace_your_diffusion_model_is_secretly_an_instance_edge_detector/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2503.07982](https://arxiv.org/abs/2503.07982)  
 **代码**: [项目页面](https://shjo-april.github.io/TRACE)  

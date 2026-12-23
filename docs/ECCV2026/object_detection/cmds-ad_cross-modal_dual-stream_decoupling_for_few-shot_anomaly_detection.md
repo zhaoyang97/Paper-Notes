@@ -13,8 +13,12 @@ tags:
   - "频率分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/cmds-ad_cross-modal_dual-stream_decoupling_for_few-shot_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMDS-AD: Cross-Modal Dual-Stream Decoupling for Few-Shot Anomaly Detection
 
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/cmds-ad_cross-modal_dual-stream_decoupling_for_few-shot_anomaly_detection/](https://papernotes.org/ECCV2026/object_detection/cmds-ad_cross-modal_dual-stream_decoupling_for_few-shot_anomaly_detection/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.20300](https://arxiv.org/abs/2606.20300)  
 **代码**: [https://github.com/Junhaocai27/CMDS-AD](https://github.com/Junhaocai27/CMDS-AD) (有)  

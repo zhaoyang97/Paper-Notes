@@ -13,8 +13,12 @@ tags:
   - "治理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/when_should_an_ai_scientist_stop_verifiable_experiment_steering_and_refusal_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Should an AI Scientist Stop? Verifiable Experiment Steering and Refusal for Autonomous Discovery
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/when_should_an_ai_scientist_stop_verifiable_experiment_steering_and_refusal_for_/](https://papernotes.org/ICML2026/llm_safety/when_should_an_ai_scientist_stop_verifiable_experiment_steering_and_refusal_for_/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.07576](https://arxiv.org/abs/2606.07576)  
 **代码**: 待确认  

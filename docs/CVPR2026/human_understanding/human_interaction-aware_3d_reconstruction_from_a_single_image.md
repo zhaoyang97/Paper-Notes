@@ -13,8 +13,12 @@ tags:
   - "遮挡补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Interaction-Aware 3D Reconstruction from a Single Image
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/](https://papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.05436](https://arxiv.org/abs/2604.05436)  
 **代码**: 无 (项目页: jongheean11.github.io/HUG3D_project)  

@@ -13,8 +13,12 @@ tags:
   - "结构光"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Binomial Self-compensation for Motion Error in Dynamic 3D Scanning
 
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/](https://papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.06693](https://arxiv.org/abs/2404.06693)  
 **代码**: [有](https://github.com/GeyouZhang/BSC)  

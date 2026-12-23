@@ -13,8 +13,12 @@ tags:
   - "COLA方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Information Theoretic Evaluation Metric for Strong Unlearning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/](https://papernotes.org/AAAI2026/llm_safety/an_information_theoretic_evaluation_metric_for_strong_unlearning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2405.17878](https://arxiv.org/abs/2405.17878)  
 **代码**: 待确认  

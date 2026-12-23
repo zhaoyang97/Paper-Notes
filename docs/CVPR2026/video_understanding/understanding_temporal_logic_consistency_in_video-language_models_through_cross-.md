@@ -13,8 +13,12 @@ tags:
   - "视频时序定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/understanding_temporal_logic_consistency_in_video-language_models_through_cross-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Temporal Logic Consistency in Video-Language Models through Cross-Modal Attention Discriminability
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/understanding_temporal_logic_consistency_in_video-language_models_through_cross-/](https://papernotes.org/CVPR2026/video_understanding/understanding_temporal_logic_consistency_in_video-language_models_through_cross-/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.08138](https://arxiv.org/abs/2510.08138)  
 **代码**: 无  

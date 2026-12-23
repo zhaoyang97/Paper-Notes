@@ -14,8 +14,12 @@ tags:
   - "FFT聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_from_label_proportions_via_proportional_value_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Label Proportions via Proportional Value Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_from_label_proportions_via_proportional_value_classification/](https://papernotes.org/ICLR2026/learning_theory/learning_from_label_proportions_via_proportional_value_classification/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JkFBc9anLi](https://openreview.net/forum?id=JkFBc9anLi)  
 **论文**: OpenReview conference paper  

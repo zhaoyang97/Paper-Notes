@@ -13,8 +13,12 @@ tags:
   - "多轮强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Live Assistant: Learning Whether, When, and Whom to Assist in Real-World Live Social Streams
 
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia/](https://papernotes.org/ICLR2027/video_understanding/live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.27303](https://arxiv.org/abs/2609.27303)  
 **OpenReview**: [https://openreview.net/forum?id=LmDEPsjxJH](https://openreview.net/forum?id=LmDEPsjxJH)  

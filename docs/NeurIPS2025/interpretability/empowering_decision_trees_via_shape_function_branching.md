@@ -12,8 +12,12 @@ tags:
   - "非线性分裂"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empowering Decision Trees via Shape Function Branching
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/](https://papernotes.org/NeurIPS2025/interpretability/empowering_decision_trees_via_shape_function_branching/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19040](https://arxiv.org/abs/2510.19040)  
 **代码**: 未提供  

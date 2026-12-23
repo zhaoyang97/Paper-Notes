@@ -13,8 +13,12 @@ tags:
   - "神经切线核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_new_initialization_to_control_gradients_in_sinusoidal_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A New Initialization to Control Gradients in Sinusoidal Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_new_initialization_to_control_gradients_in_sinusoidal_neural_networks/](https://papernotes.org/ICLR2026/learning_theory/a_new_initialization_to_control_gradients_in_sinusoidal_neural_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=92d74WdgtG](https://openreview.net/forum?id=92d74WdgtG)  
 **代码**: 有（补充材料提供实验代码）  

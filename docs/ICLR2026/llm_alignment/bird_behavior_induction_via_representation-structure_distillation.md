@@ -13,8 +13,12 @@ tags:
   - "行为迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/bird_behavior_induction_via_representation-structure_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BIRD: Behavior Induction via Representation-structure Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/bird_behavior_induction_via_representation-structure_distillation/](https://papernotes.org/ICLR2026/llm_alignment/bird_behavior_induction_via_representation-structure_distillation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jbJGhHpwmJ](https://openreview.net/forum?id=jbJGhHpwmJ)  
 **代码**: https://github.com/gpogoncheff/bird  

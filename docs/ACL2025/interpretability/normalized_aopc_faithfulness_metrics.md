@@ -12,8 +12,12 @@ tags:
   - "归一化指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/normalized_aopc_faithfulness_metrics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Normalized AOPC: Fixing Misleading Faithfulness Metrics for Feature Attribution Explainability
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/normalized_aopc_faithfulness_metrics/](https://papernotes.org/ACL2025/interpretability/normalized_aopc_faithfulness_metrics/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.08137](https://arxiv.org/abs/2408.08137)  
 **代码**: [https://github.com/JoakimEdin/naopc](https://github.com/JoakimEdin/naopc)  

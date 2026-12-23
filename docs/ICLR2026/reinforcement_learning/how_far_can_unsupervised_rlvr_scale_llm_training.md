@@ -13,8 +13,12 @@ tags:
   - "test-time training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/how_far_can_unsupervised_rlvr_scale_llm_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Far Can Unsupervised RLVR Scale LLM Training?
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/how_far_can_unsupervised_rlvr_scale_llm_training/](https://papernotes.org/ICLR2026/reinforcement_learning/how_far_can_unsupervised_rlvr_scale_llm_training/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.08660](https://arxiv.org/abs/2603.08660)  
 **代码**: [PRIME-RL/TTRL](https://github.com/PRIME-RL/TTRL)  

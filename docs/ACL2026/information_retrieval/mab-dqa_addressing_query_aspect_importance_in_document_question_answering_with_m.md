@@ -13,8 +13,12 @@ tags:
   - "超图推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/mab-dqa_addressing_query_aspect_importance_in_document_question_answering_with_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAB-DQA: Addressing Query Aspect Importance in Document Question Answering with Multi-Armed Bandits
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/mab-dqa_addressing_query_aspect_importance_in_document_question_answering_with_m/](https://papernotes.org/ACL2026/information_retrieval/mab-dqa_addressing_query_aspect_importance_in_document_question_answering_with_m/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.08952](https://arxiv.org/abs/2604.08952)  
 **代码**: [GitHub](https://github.com/ElephantOH/MAB-DQA)  

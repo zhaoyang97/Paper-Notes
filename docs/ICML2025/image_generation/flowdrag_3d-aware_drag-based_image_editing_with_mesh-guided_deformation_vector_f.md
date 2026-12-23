@@ -13,8 +13,12 @@ tags:
   - "几何一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/flowdrag_3d-aware_drag-based_image_editing_with_mesh-guided_deformation_vector_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowDrag: 3D-aware Drag-based Image Editing with Mesh-guided Deformation Vector Flow Fields
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/flowdrag_3d-aware_drag-based_image_editing_with_mesh-guided_deformation_vector_f/](https://papernotes.org/ICML2025/image_generation/flowdrag_3d-aware_drag-based_image_editing_with_mesh-guided_deformation_vector_f/)  
 **会议**: ICML 2025 (Spotlight)  
 **arXiv**: [2507.08285](https://arxiv.org/abs/2507.08285)  
 **代码**: 无  

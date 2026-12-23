@@ -16,8 +16,12 @@ tags:
   - "似然无关推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/neural_posterior_estimation_with_latent_basis_expansions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Posterior Estimation with Latent Basis Expansions
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/neural_posterior_estimation_with_latent_basis_expansions/](https://papernotes.org/ICLR2026/learning_theory/neural_posterior_estimation_with_latent_basis_expansions/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jsPQFNmnln](https://openreview.net/forum?id=jsPQFNmnln)  
 **代码**: 待确认  

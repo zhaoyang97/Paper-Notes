@@ -13,8 +13,12 @@ tags:
   - "具身规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/scot_teaching_3d-llms_to_think_spatially_with_million-scale_cot_annotations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCoT: Teaching 3D-LLMs to Think Spatially with Million-scale CoT Annotations
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/scot_teaching_3d-llms_to_think_spatially_with_million-scale_cot_annotations/](https://papernotes.org/ICLR2026/vlm_reasoning/scot_teaching_3d-llms_to_think_spatially_with_million-scale_cot_annotations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5Tph6wFMOm](https://openreview.net/forum?id=5Tph6wFMOm)  
 **代码**: https://github.com/WHU-USI3DV/SCoT  

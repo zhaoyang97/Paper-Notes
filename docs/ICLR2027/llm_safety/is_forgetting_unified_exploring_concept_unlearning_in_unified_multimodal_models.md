@@ -13,8 +13,12 @@ tags:
   - "UniForget"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models/](https://papernotes.org/ICLR2027/llm_safety/is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.04467](https://arxiv.org/abs/2611.04467)  
 **OpenReview**: [https://openreview.net/forum?id=d5PLbOmiJM](https://openreview.net/forum?id=d5PLbOmiJM)  

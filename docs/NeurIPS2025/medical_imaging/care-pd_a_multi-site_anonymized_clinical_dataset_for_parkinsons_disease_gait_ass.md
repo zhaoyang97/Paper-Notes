@@ -13,8 +13,12 @@ tags:
   - "运动表征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/care-pd_a_multi-site_anonymized_clinical_dataset_for_parkinsons_disease_gait_ass/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Care-PD: A Multi-Site Anonymized Clinical Dataset for Parkinson's Disease Gait Assessment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/care-pd_a_multi-site_anonymized_clinical_dataset_for_parkinsons_disease_gait_ass/](https://papernotes.org/NeurIPS2025/medical_imaging/care-pd_a_multi-site_anonymized_clinical_dataset_for_parkinsons_disease_gait_ass/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04312](https://arxiv.org/abs/2510.04312)  
 **代码**: [Website](https://neurips2025.care-pd.ca)  

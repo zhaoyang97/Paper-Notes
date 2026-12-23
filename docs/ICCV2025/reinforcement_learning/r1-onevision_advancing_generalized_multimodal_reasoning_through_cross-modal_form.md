@@ -12,8 +12,12 @@ tags:
   - "推理基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/reinforcement_learning/r1-onevision_advancing_generalized_multimodal_reasoning_through_cross-modal_form/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R1-Onevision: Advancing Generalized Multimodal Reasoning through Cross-Modal Formalization
 
+**网页版**: [https://papernotes.org/ICCV2025/reinforcement_learning/r1-onevision_advancing_generalized_multimodal_reasoning_through_cross-modal_form/](https://papernotes.org/ICCV2025/reinforcement_learning/r1-onevision_advancing_generalized_multimodal_reasoning_through_cross-modal_form/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.10615](https://arxiv.org/abs/2503.10615)  
 **代码**: 无  

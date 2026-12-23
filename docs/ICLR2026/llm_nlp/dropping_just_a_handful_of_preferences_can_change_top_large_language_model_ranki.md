@@ -13,8 +13,12 @@ tags:
   - "Chatbot Arena"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/dropping_just_a_handful_of_preferences_can_change_top_large_language_model_ranki/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dropping Just a Handful of Preferences Can Change Top Large Language Model Rankings
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/dropping_just_a_handful_of_preferences_can_change_top_large_language_model_ranki/](https://papernotes.org/ICLR2026/llm_nlp/dropping_just_a_handful_of_preferences_can_change_top_large_language_model_ranki/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jNiEMDsRgc](https://openreview.net/forum?id=jNiEMDsRgc)  
 **代码**: 待确认  

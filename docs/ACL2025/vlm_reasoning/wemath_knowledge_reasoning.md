@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/wemath_knowledge_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # We-Math: Does Your Large Multimodal Model Achieve Human-like Mathematical Reasoning?
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/wemath_knowledge_reasoning/](https://papernotes.org/ACL2025/vlm_reasoning/wemath_knowledge_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.01284](https://arxiv.org/abs/2407.01284)  
 **代码**: [https://github.com/We-Math/We-Math](https://github.com/We-Math/We-Math)  

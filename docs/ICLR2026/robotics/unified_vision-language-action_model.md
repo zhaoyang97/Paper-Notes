@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/unified_vision-language-action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniVLA: Unified Vision-Language-Action Model
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/unified_vision-language-action_model/](https://papernotes.org/ICLR2026/robotics/unified_vision-language-action_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PklMD8PwUy](https://openreview.net/forum?id=PklMD8PwUy)  
 **项目页**: [https://robertwyq.github.io/univla.github.io](https://robertwyq.github.io/univla.github.io)  

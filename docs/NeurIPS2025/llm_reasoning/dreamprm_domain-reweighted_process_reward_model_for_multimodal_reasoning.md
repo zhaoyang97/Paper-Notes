@@ -13,8 +13,12 @@ tags:
   - "测试时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/dreamprm_domain-reweighted_process_reward_model_for_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamPRM: Domain-Reweighted Process Reward Model for Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/dreamprm_domain-reweighted_process_reward_model_for_multimodal_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/dreamprm_domain-reweighted_process_reward_model_for_multimodal_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20241](https://arxiv.org/abs/2505.20241)  
 **代码**: [GitHub](https://github.com/coder-qicao/DreamPRM)  

@@ -12,8 +12,12 @@ tags:
   - "过程奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/brite_bootstrapping_reinforced_thinking_process_to_enhance_language_model_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BRITE: Bootstrapping Reinforced Thinking Process to Enhance Language Model Reasoning
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/brite_bootstrapping_reinforced_thinking_process_to_enhance_language_model_reason/](https://papernotes.org/ICML2025/reinforcement_learning/brite_bootstrapping_reinforced_thinking_process_to_enhance_language_model_reason/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.18858](https://arxiv.org/abs/2501.18858)  
 **代码**: 无  

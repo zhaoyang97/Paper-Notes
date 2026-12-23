@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/efficient-lvsm_faster_cheaper_and_better_large_view_synthesis_model_via_decouple/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient-LVSM: Faster, Cheaper, and Better Large View Synthesis Model via Decoupled Co-Refinement Attention
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/efficient-lvsm_faster_cheaper_and_better_large_view_synthesis_model_via_decouple/](https://papernotes.org/ICLR2026/3d_reconstruction/efficient-lvsm_faster_cheaper_and_better_large_view_synthesis_model_via_decouple/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.06478](https://arxiv.org/abs/2602.06478)  
 **代码**: [efficient-lvsm.github.io](https://efficient-lvsm.github.io/)  

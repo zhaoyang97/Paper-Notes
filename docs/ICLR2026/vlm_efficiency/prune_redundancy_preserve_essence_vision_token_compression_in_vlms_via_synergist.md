@@ -13,8 +13,12 @@ tags:
   - "非极大值抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/prune_redundancy_preserve_essence_vision_token_compression_in_vlms_via_synergist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prune Redundancy, Preserve Essence: Vision Token Compression in VLMs via Synergistic Importance-Diversity
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/prune_redundancy_preserve_essence_vision_token_compression_in_vlms_via_synergist/](https://papernotes.org/ICLR2026/vlm_efficiency/prune_redundancy_preserve_essence_vision_token_compression_in_vlms_via_synergist/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i36E5Ezm0H](https://openreview.net/forum?id=i36E5Ezm0H)  
 **代码**: https://github.com/ZhengyaoFang/PruneSID  

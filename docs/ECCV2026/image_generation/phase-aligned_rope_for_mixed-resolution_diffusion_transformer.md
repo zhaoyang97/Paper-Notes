@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/phase-aligned_rope_for_mixed-resolution_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phase-Aligned RoPE for Mixed-Resolution Diffusion Transformer
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/phase-aligned_rope_for_mixed-resolution_diffusion_transformer/](https://papernotes.org/ECCV2026/image_generation/phase-aligned_rope_for_mixed-resolution_diffusion_transformer/)  
 **会议**: ECCV 2026  
 **arXiv**: [2511.19778](https://arxiv.org/abs/2511.19778)  
 **代码**: 无  

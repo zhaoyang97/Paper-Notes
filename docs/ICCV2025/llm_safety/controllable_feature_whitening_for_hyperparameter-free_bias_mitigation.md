@@ -13,8 +13,12 @@ tags:
   - "equalized odds"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/controllable_feature_whitening_for_hyperparameter-free_bias_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Feature Whitening for Hyperparameter-Free Bias Mitigation
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/controllable_feature_whitening_for_hyperparameter-free_bias_mitigation/](https://papernotes.org/ICCV2025/llm_safety/controllable_feature_whitening_for_hyperparameter-free_bias_mitigation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.20284](https://arxiv.org/abs/2507.20284)  
 **代码**: 无  

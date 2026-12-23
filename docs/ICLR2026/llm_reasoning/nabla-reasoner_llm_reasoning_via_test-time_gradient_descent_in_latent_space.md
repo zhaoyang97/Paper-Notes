@@ -13,8 +13,12 @@ tags:
   - "inference-time reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/nabla-reasoner_llm_reasoning_via_test-time_gradient_descent_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ∇-Reasoner: LLM Reasoning via Test-Time Gradient Descent in Latent Space
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/nabla-reasoner_llm_reasoning_via_test-time_gradient_descent_in_latent_space/](https://papernotes.org/ICLR2026/llm_reasoning/nabla-reasoner_llm_reasoning_via_test-time_gradient_descent_in_latent_space/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.04948](https://arxiv.org/abs/2603.04948)  
 **代码**: [https://github.com/VITA-Group/Nabla-Reasoner](https://github.com/VITA-Group/Nabla-Reasoner)  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/histoprism_unlocking_functional_pathway_analysis_from_pan-cancer_histology_via_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HistoPrism: Unlocking Functional Pathway Analysis from Pan-Cancer Histology via Gene Expression Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/histoprism_unlocking_functional_pathway_analysis_from_pan-cancer_histology_via_g/](https://papernotes.org/ICLR2026/medical_nlp/histoprism_unlocking_functional_pathway_analysis_from_pan-cancer_histology_via_g/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.21560](https://arxiv.org/abs/2601.21560)  
 **代码**: [GitHub](https://github.com/susuhu/HistoPrism)  

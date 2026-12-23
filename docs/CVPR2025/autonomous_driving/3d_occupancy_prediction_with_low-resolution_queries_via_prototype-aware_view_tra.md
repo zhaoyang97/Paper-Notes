@@ -13,8 +13,12 @@ tags:
   - "Multi-Perspective Decoding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/3d_occupancy_prediction_with_low-resolution_queries_via_prototype-aware_view_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProtoOcc: 3D Occupancy Prediction with Low-Resolution Queries via Prototype-aware View Transformation
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/3d_occupancy_prediction_with_low-resolution_queries_via_prototype-aware_view_tra/](https://papernotes.org/CVPR2025/autonomous_driving/3d_occupancy_prediction_with_low-resolution_queries_via_prototype-aware_view_tra/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15185](https://arxiv.org/abs/2503.15185)  
 **代码**: [https://kuai-lab.github.io/cvpr2025protoocc](https://kuai-lab.github.io/cvpr2025protoocc)  

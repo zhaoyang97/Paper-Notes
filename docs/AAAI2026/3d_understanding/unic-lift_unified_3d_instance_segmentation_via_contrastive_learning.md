@@ -13,8 +13,12 @@ tags:
   - "嵌入到标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniC-Lift: Unified 3D Instance Segmentation via Contrastive Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/](https://papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.24763](https://arxiv.org/abs/2512.24763)  
 **代码**: [github.com/val-iisc/UniC-Lift](https://github.com/val-iisc/UniC-Lift)  

@@ -12,8 +12,12 @@ tags:
   - "foundation model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/sd_fsmis_adapting_stable_diffusion_for_few_shot_medical_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SD-FSMIS: Adapting Stable Diffusion for Few-Shot Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/sd_fsmis_adapting_stable_diffusion_for_few_shot_medical_image_segmentation/](https://papernotes.org/CVPR2026/medical_imaging/sd_fsmis_adapting_stable_diffusion_for_few_shot_medical_image_segmentation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03134](https://arxiv.org/abs/2604.03134)  
 **代码**: 无  

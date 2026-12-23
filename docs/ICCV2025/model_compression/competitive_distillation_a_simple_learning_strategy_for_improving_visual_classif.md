@@ -13,8 +13,12 @@ tags:
   - "集体智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/competitive_distillation_a_simple_learning_strategy_for_improving_visual_classif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Competitive Distillation: A Simple Learning Strategy for Improving Visual Classification
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/competitive_distillation_a_simple_learning_strategy_for_improving_visual_classif/](https://papernotes.org/ICCV2025/model_compression/competitive_distillation_a_simple_learning_strategy_for_improving_visual_classif/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23285](https://arxiv.org/abs/2506.23285)  
 **代码**: 无  

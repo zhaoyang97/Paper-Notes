@@ -12,8 +12,12 @@ tags:
   - "下一步预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/automata_from_agent_traces_failure_and_next_step_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automata from Agent Traces: Failure and Next-Step Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/automata_from_agent_traces_failure_and_next_step_prediction/](https://papernotes.org/NeurIPS2026/llm_agent/automata_from_agent_traces_failure_and_next_step_prediction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.23670](https://arxiv.org/abs/2608.23670)  
 **OpenReview**: [https://openreview.net/forum?id=taEDHOLbwW](https://openreview.net/forum?id=taEDHOLbwW)  

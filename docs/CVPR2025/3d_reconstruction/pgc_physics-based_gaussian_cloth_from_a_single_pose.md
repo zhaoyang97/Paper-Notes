@@ -13,8 +13,12 @@ tags:
   - "单帧重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PGC: Physics-Based Gaussian Cloth from a Single Pose
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/](https://papernotes.org/CVPR2025/3d_reconstruction/pgc_physics-based_gaussian_cloth_from_a_single_pose/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20779](https://arxiv.org/abs/2503.20779)  
 **代码**: 无（项目页面: phys-gaussian-cloth.github.io）  

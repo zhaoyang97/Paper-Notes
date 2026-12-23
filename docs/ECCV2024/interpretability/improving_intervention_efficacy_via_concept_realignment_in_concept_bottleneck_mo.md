@@ -13,8 +13,12 @@ tags:
   - "Human-AI Collaboration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/interpretability/improving_intervention_efficacy_via_concept_realignment_in_concept_bottleneck_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Intervention Efficacy via Concept Realignment in Concept Bottleneck Models
 
+**网页版**: [https://papernotes.org/ECCV2024/interpretability/improving_intervention_efficacy_via_concept_realignment_in_concept_bottleneck_mo/](https://papernotes.org/ECCV2024/interpretability/improving_intervention_efficacy_via_concept_realignment_in_concept_bottleneck_mo/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.01531](https://arxiv.org/abs/2405.01531)  
 **代码**: [GitHub](https://github.com/ExplainableML/concept_realignment)  

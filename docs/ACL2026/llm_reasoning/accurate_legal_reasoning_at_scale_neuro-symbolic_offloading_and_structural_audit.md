@@ -13,8 +13,12 @@ tags:
   - "可审计性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/accurate_legal_reasoning_at_scale_neuro-symbolic_offloading_and_structural_audit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accurate Legal Reasoning at Scale: Neuro-Symbolic Offloading and Structural Auditability for Robust Legal Adjudication
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/accurate_legal_reasoning_at_scale_neuro-symbolic_offloading_and_structural_audit/](https://papernotes.org/ACL2026/llm_reasoning/accurate_legal_reasoning_at_scale_neuro-symbolic_offloading_and_structural_audit/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.02472](https://arxiv.org/abs/2605.02472)  
 **代码**: 无（工业部署系统）  

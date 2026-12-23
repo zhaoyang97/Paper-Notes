@@ -13,8 +13,12 @@ tags:
   - "轻量化部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/mapdistill_boosting_efficient_camera-based_hd_map_construction_via_camera-lidar_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapDistill: Boosting Efficient Camera-based HD Map Construction via Camera-LiDAR Fusion Model Distillation
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/mapdistill_boosting_efficient_camera-based_hd_map_construction_via_camera-lidar_/](https://papernotes.org/ECCV2024/autonomous_driving/mapdistill_boosting_efficient_camera-based_hd_map_construction_via_camera-lidar_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.11682](https://arxiv.org/abs/2407.11682)  
 **代码**: 无（未公开）  

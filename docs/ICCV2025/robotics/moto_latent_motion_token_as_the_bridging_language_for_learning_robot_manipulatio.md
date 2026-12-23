@@ -13,8 +13,12 @@ tags:
   - "跨具身迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/moto_latent_motion_token_as_the_bridging_language_for_learning_robot_manipulatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Moto: Latent Motion Token as the Bridging Language for Learning Robot Manipulation from Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/moto_latent_motion_token_as_the_bridging_language_for_learning_robot_manipulatio/](https://papernotes.org/ICCV2025/robotics/moto_latent_motion_token_as_the_bridging_language_for_learning_robot_manipulatio/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.04445](https://arxiv.org/abs/2412.04445)  
 **代码**: [https://chenyi99.github.io/moto/](https://chenyi99.github.io/moto/)  

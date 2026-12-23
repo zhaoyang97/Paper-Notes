@@ -13,8 +13,12 @@ tags:
   - "点云到网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PartDiffuser: Part-wise 3D Mesh Generation via Discrete Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/](https://papernotes.org/CVPR2026/3d_generation/partdiffuser_part-wise_3d_mesh_generation_via_discrete_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_PartDiffuser_Part-wise_3D_Mesh_Generation_via_Discrete_Diffusion_CVPR_2026_paper.html)  
 **代码**: 待确认  

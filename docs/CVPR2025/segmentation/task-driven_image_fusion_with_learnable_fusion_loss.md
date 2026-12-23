@@ -12,8 +12,12 @@ tags:
   - "目标检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/task-driven_image_fusion_with_learnable_fusion_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-driven Image Fusion with Learnable Fusion Loss
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/task-driven_image_fusion_with_learnable_fusion_loss/](https://papernotes.org/CVPR2025/segmentation/task-driven_image_fusion_with_learnable_fusion_loss/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.03240](https://arxiv.org/abs/2412.03240)  
 **代码**: [https://github.com/HaowenBai/TDFusion](https://github.com/HaowenBai/TDFusion)  

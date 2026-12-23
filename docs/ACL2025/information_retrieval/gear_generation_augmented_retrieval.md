@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/gear_generation_augmented_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeAR: Generation Augmented Retrieval
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/gear_generation_augmented_retrieval/](https://papernotes.org/ACL2025/information_retrieval/gear_generation_augmented_retrieval/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.02772](https://arxiv.org/abs/2501.02772)  
 **代码**: [有](https://github.com/microsoft/LMOps)  

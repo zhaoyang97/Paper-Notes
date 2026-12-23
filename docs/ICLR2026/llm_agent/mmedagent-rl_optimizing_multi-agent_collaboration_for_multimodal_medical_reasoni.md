@@ -14,8 +14,12 @@ tags:
   - "clinical reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mmedagent-rl_optimizing_multi-agent_collaboration_for_multimodal_medical_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMedAgent-RL: Optimizing Multi-Agent Collaboration for Multimodal Medical Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mmedagent-rl_optimizing_multi-agent_collaboration_for_multimodal_medical_reasoni/](https://papernotes.org/ICLR2026/llm_agent/mmedagent-rl_optimizing_multi-agent_collaboration_for_multimodal_medical_reasoni/)  
 **会议**: ICLR2026  
 **arXiv**: [2506.00555](https://arxiv.org/abs/2506.00555)  
 **代码**: 未开源  

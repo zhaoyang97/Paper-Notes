@@ -13,8 +13,12 @@ tags:
   - "渐进训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Depth Through Frequency and Motion: A Progressive Training Paradigm for Monocular Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/](https://papernotes.org/CVPR2026/depth_stereo/seeing_depth_through_frequency_and_motion_a_progressive_training_paradigm_for_mo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Seeing_Depth_Through_Frequency_and_Motion_A_Progressive_Training_Paradigm_CVPR_2026_paper.html)  
 **代码**: https://github.com/ACoTAI/FGDepth  

@@ -13,8 +13,12 @@ tags:
   - "可访问性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/mouse-guided_gaze_semi-supervised_learning_of_intention-aware_representations_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mouse-Guided Gaze: Semi-Supervised Learning of Intention-Aware Representations for Reading Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/mouse-guided_gaze_semi-supervised_learning_of_intention-aware_representations_fo/](https://papernotes.org/NeurIPS2025/llm_pretraining/mouse-guided_gaze_semi-supervised_learning_of_intention-aware_representations_fo/)  
 **会议**: NeurIPS 2025 (Workshop: Foundation Models for the Brain and Body)  
 **arXiv**: [2509.19574](https://arxiv.org/abs/2509.19574)  
 **代码**: 无  

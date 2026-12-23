@@ -13,8 +13,12 @@ tags:
   - "指标解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixDQ: Memory-Efficient Few-Step Text-to-Image Diffusion Models with Metric-Decoupled Mixed-Precision Quantization
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/](https://papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.17873](https://arxiv.org/abs/2405.17873)  
 **代码**: 有（将发布）  

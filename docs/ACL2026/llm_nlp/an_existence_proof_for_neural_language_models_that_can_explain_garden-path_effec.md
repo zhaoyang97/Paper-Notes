@@ -13,8 +13,12 @@ tags:
   - "心理语言学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/an_existence_proof_for_neural_language_models_that_can_explain_garden-path_effec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Existence Proof for Neural Language Models That Can Explain Garden-Path Effects via Surprisal
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/an_existence_proof_for_neural_language_models_that_can_explain_garden-path_effec/](https://papernotes.org/ACL2026/llm_nlp/an_existence_proof_for_neural_language_models_that_can_explain_garden-path_effec/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18293](https://arxiv.org/abs/2604.18293)  
 **代码**: [github](https://github.com/osekilab/RE-GPE)  

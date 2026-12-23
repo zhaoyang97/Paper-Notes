@@ -13,8 +13,12 @@ tags:
   - "图生成基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generating_directed_graphs_with_dual_attention_and_asymmetric_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Directed Graphs with Dual Attention and Asymmetric Encoding
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generating_directed_graphs_with_dual_attention_and_asymmetric_encoding/](https://papernotes.org/ICLR2026/image_generation/generating_directed_graphs_with_dual_attention_and_asymmetric_encoding/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.16404](https://arxiv.org/abs/2506.16404)  
 **代码**: [GitHub](https://github.com/acarballocastro/DIRECTO)  

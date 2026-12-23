@@ -13,8 +13,12 @@ tags:
   - "低延迟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/speculative_end-turn_detector_for_efficient_speech_chatbot_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speculative End-Turn Detector for Efficient Speech Chatbot Assistant
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/speculative_end-turn_detector_for_efficient_speech_chatbot_assistant/](https://papernotes.org/ACL2026/audio_speech/speculative_end-turn_detector_for_efficient_speech_chatbot_assistant/)  
 **会议**: ACL2026  
 **arXiv**: [2503.23439](https://arxiv.org/abs/2503.23439)  
 **代码**: 论文说明释放处理代码和 OpenETD 数据脚本，正文未给出完整仓库 URL  

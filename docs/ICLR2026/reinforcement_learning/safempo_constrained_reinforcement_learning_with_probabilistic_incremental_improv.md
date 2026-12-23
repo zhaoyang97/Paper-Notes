@@ -13,8 +13,12 @@ tags:
   - "对数障碍"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/safempo_constrained_reinforcement_learning_with_probabilistic_incremental_improv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeMPO: 基于概率增量改进的约束强化学习
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/safempo_constrained_reinforcement_learning_with_probabilistic_incremental_improv/](https://papernotes.org/ICLR2026/reinforcement_learning/safempo_constrained_reinforcement_learning_with_probabilistic_incremental_improv/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1m0EU6QXj6](https://openreview.net/forum?id=1m0EU6QXj6)  
 **领域**: 强化学习 / 安全强化学习  

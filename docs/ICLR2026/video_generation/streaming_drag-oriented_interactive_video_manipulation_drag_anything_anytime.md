@@ -13,8 +13,12 @@ tags:
   - "隐空间漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/streaming_drag-oriented_interactive_video_manipulation_drag_anything_anytime/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streaming Drag-Oriented Interactive Video Manipulation: Drag Anything, Anytime!
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/streaming_drag-oriented_interactive_video_manipulation_drag_anything_anytime/](https://papernotes.org/ICLR2026/video_generation/streaming_drag-oriented_interactive_video_manipulation_drag_anything_anytime/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UtL0hIjENO](https://openreview.net/forum?id=UtL0hIjENO)  
 **代码**: https://github.com/junbao-zhou/DragStream  

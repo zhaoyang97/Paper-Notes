@@ -13,8 +13,12 @@ tags:
   - "分类体系发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/deep_taxonomic_networks_for_unsupervised_hierarchical_prototype_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Taxonomic Networks for Unsupervised Hierarchical Prototype Discovery
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/deep_taxonomic_networks_for_unsupervised_hierarchical_prototype_discovery/](https://papernotes.org/NeurIPS2025/optimization/deep_taxonomic_networks_for_unsupervised_hierarchical_prototype_discovery/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23602](https://arxiv.org/abs/2509.23602)  
 **代码**: 无（未提及公开代码）  

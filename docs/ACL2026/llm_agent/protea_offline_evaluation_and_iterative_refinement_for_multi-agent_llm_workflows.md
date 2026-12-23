@@ -13,8 +13,12 @@ tags:
   - "LLM-as-a-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PROTEA: Offline Evaluation and Iterative Refinement for Multi-Agent LLM Workflows
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/](https://papernotes.org/ACL2026/llm_agent/protea_offline_evaluation_and_iterative_refinement_for_multi-agent_llm_workflows/)  
 **会议**: ACL2026  
 **arXiv**: [2605.18032](https://arxiv.org/abs/2605.18032)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "语言值函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Natural Language Actor-Critic: Scalable Off-Policy Learning in Language Space
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/](https://papernotes.org/NeurIPS2026/llm_nlp/natural_language_actor-critic_scalable_off-policy_learning_in_language_space/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.04601](https://arxiv.org/abs/2512.04601)  
 **领域**: LLM / NLP  

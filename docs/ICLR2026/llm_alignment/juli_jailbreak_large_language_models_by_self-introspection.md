@@ -13,8 +13,12 @@ tags:
   - "BiasNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/juli_jailbreak_large_language_models_by_self-introspection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JULI: Jailbreak Large Language Models by Self-Introspection
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/juli_jailbreak_large_language_models_by_self-introspection/](https://papernotes.org/ICLR2026/llm_alignment/juli_jailbreak_large_language_models_by_self-introspection/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.11790](https://arxiv.org/abs/2505.11790)  
 **代码**: [JessonWong/JULI](https://github.com/JessonWong/JULI)  

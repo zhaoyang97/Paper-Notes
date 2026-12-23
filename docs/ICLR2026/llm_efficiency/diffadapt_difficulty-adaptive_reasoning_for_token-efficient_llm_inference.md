@@ -13,8 +13,12 @@ tags:
   - "隐状态探针"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/diffadapt_difficulty-adaptive_reasoning_for_token-efficient_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffAdapt: Difficulty-Adaptive Reasoning for Token-Efficient LLM Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/diffadapt_difficulty-adaptive_reasoning_for_token-efficient_llm_inference/](https://papernotes.org/ICLR2026/llm_efficiency/diffadapt_difficulty-adaptive_reasoning_for_token-efficient_llm_inference/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=644FH1vVIl](https://openreview.net/forum?id=644FH1vVIl)  
 **代码**: 待确认（作者承诺论文发表后开源）  

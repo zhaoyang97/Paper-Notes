@@ -13,8 +13,12 @@ tags:
   - "异步双流流水线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAGE: All-[MASK] Block Already Knows Where to Look in Block Diffusion LLM
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/](https://papernotes.org/NeurIPS2026/llm_nlp/mage_all_mask_block_already_knows_where_to_look_in_block_diffusion_llm/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.14209](https://arxiv.org/abs/2602.14209)  
 **论文**: [https://arxiv.org/abs/2602.14209](https://arxiv.org/abs/2602.14209)  

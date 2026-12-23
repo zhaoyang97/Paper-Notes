@@ -13,8 +13,12 @@ tags:
   - "任务向量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/understanding_and_enforcing_weight_disentanglement_in_task_arithmetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Enforcing Weight Disentanglement in Task Arithmetic
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/understanding_and_enforcing_weight_disentanglement_in_task_arithmetic/](https://papernotes.org/CVPR2026/model_compression/understanding_and_enforcing_weight_disentanglement_in_task_arithmetic/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.17078](https://arxiv.org/abs/2604.17078)  
 **代码**: [GitHub](https://github.com/RL-MIND/OrthoReg)  

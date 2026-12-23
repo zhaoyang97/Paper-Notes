@@ -14,8 +14,12 @@ tags:
   - "Community-Driven"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/palm_a_culturally_inclusive_and_linguistically_diverse_dataset_for_arabic_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Palm: A Culturally Inclusive and Linguistically Diverse Dataset for Arabic LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/palm_a_culturally_inclusive_and_linguistically_diverse_dataset_for_arabic_llms/](https://papernotes.org/ACL2025/llm_nlp/palm_a_culturally_inclusive_and_linguistically_diverse_dataset_for_arabic_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.00151](https://arxiv.org/abs/2503.00151)  
 **代码**: [github.com/UBC-NLP/palm](https://github.com/UBC-NLP/palm)  

@@ -13,8 +13,12 @@ tags:
   - "频率重校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/rethinking_bias_in_generative_data_augmentation_for_medical_ai_a_frequency_recal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Bias in Generative Data Augmentation for Medical AI: a Frequency Recalibration Approach
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/rethinking_bias_in_generative_data_augmentation_for_medical_ai_a_frequency_recal/](https://papernotes.org/AAAI2026/medical_imaging/rethinking_bias_in_generative_data_augmentation_for_medical_ai_a_frequency_recal/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12301](https://arxiv.org/abs/2511.12301)  
 **代码**: 无  

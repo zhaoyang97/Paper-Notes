@@ -14,8 +14,12 @@ tags:
   - "神经算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flow_straight_and_fast_in_hilbert_space_functional_rectified_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Straight and Fast in Hilbert Space: Functional Rectified Flow
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flow_straight_and_fast_in_hilbert_space_functional_rectified_flow/](https://papernotes.org/ICLR2026/image_generation/flow_straight_and_fast_in_hilbert_space_functional_rectified_flow/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GWK8fm1r9y](https://openreview.net/forum?id=GWK8fm1r9y)  
 **代码**: 基于 Franzese et al. (2023) 与 Kerrigan et al. (2024) 的开源代码库 (JAX) 改写  

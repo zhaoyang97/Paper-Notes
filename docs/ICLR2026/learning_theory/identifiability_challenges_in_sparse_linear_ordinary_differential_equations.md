@@ -14,8 +14,12 @@ tags:
   - "近不可识别性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/identifiability_challenges_in_sparse_linear_ordinary_differential_equations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifiability Challenges in Sparse Linear Ordinary Differential Equations
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/identifiability_challenges_in_sparse_linear_ordinary_differential_equations/](https://papernotes.org/ICLR2026/learning_theory/identifiability_challenges_in_sparse_linear_ordinary_differential_equations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BYBKqpZteT](https://openreview.net/forum?id=BYBKqpZteT)  
 **代码**: https://github.com/ceciliacasolo/ode-identifiability  

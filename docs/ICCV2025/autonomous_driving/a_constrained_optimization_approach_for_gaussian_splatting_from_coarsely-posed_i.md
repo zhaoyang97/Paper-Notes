@@ -13,8 +13,12 @@ tags:
   - "Lidar点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/a_constrained_optimization_approach_for_gaussian_splatting_from_coarsely-posed_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Constrained Optimization Approach for Gaussian Splatting from Coarsely-posed Images and Noisy Lidar Point Clouds
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/a_constrained_optimization_approach_for_gaussian_splatting_from_coarsely-posed_i/](https://papernotes.org/ICCV2025/autonomous_driving/a_constrained_optimization_approach_for_gaussian_splatting_from_coarsely-posed_i/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.09129](https://arxiv.org/abs/2504.09129)  
 **代码**: 无（计划发布数据集）  

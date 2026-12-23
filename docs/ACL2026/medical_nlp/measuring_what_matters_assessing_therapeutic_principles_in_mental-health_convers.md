@@ -13,8 +13,12 @@ tags:
   - "链式推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/measuring_what_matters_assessing_therapeutic_principles_in_mental-health_convers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring What Matters!! Assessing Therapeutic Principles in Mental-Health Conversation
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/measuring_what_matters_assessing_therapeutic_principles_in_mental-health_convers/](https://papernotes.org/ACL2026/medical_nlp/measuring_what_matters_assessing_therapeutic_principles_in_mental-health_convers/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05795](https://arxiv.org/abs/2604.05795)  
 **代码**: [https://github.com/](https://github.com/)  

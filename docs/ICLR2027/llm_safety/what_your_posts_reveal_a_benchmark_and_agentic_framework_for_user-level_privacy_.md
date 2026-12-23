@@ -13,8 +13,12 @@ tags:
   - "隐私暴露度指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Your Posts Reveal: A Benchmark and Agentic Framework for User-Level Privacy Leakage on Social Media
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/](https://papernotes.org/ICLR2027/llm_safety/what_your_posts_reveal_a_benchmark_and_agentic_framework_for_user-level_privacy_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.06784](https://arxiv.org/abs/2606.06784)  
 **OpenReview**: [https://openreview.net/forum?id=txswzldKOg](https://openreview.net/forum?id=txswzldKOg)  

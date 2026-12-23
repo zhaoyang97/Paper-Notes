@@ -13,8 +13,12 @@ tags:
   - "数据质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prior-based Noisy Text Data Filtering: Fast and Strong Alternative for Perplexity
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/](https://papernotes.org/ICLR2026/llm_safety/prior-based_noisy_text_data_filtering_fast_and_strong_alternative_to_perplexity/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.18577](https://arxiv.org/abs/2509.18577)  
 **代码**: [GitHub](https://github.com/ybseo-ac/prior_filter)  

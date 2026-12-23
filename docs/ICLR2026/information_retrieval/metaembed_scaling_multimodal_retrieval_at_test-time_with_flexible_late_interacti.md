@@ -14,8 +14,12 @@ tags:
   - "VLM Embedding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/metaembed_scaling_multimodal_retrieval_at_test-time_with_flexible_late_interacti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaEmbed: Scaling Multimodal Retrieval at Test-Time with Flexible Late Interaction
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/metaembed_scaling_multimodal_retrieval_at_test-time_with_flexible_late_interacti/](https://papernotes.org/ICLR2026/information_retrieval/metaembed_scaling_multimodal_retrieval_at_test-time_with_flexible_late_interacti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yKDqg9HwZX](https://openreview.net/forum?id=yKDqg9HwZX)  
 **代码**: [https://github.com/facebookresearch/MetaEmbed](https://github.com/facebookresearch/MetaEmbed)  

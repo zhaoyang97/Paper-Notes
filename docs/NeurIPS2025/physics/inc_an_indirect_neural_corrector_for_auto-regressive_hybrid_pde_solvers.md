@@ -13,8 +13,12 @@ tags:
   - "间接校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/inc_an_indirect_neural_corrector_for_auto-regressive_hybrid_pde_solvers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INC: An Indirect Neural Corrector for Auto-Regressive Hybrid PDE Solvers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/inc_an_indirect_neural_corrector_for_auto-regressive_hybrid_pde_solvers/](https://papernotes.org/NeurIPS2025/physics/inc_an_indirect_neural_corrector_for_auto-regressive_hybrid_pde_solvers/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2511.12764](https://arxiv.org/abs/2511.12764)  
 **代码**: 无  

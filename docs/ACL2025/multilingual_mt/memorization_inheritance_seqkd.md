@@ -13,8 +13,12 @@ tags:
   - "SeqKD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/memorization_inheritance_seqkd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memorization Inheritance in Sequence-Level Knowledge Distillation for Neural Machine Translation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/memorization_inheritance_seqkd/](https://papernotes.org/ACL2025/multilingual_mt/memorization_inheritance_seqkd/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.01491](https://arxiv.org/abs/2502.01491)  
 **代码**: [https://github.com/vernadankers/memseqkd](https://github.com/vernadankers/memseqkd)  

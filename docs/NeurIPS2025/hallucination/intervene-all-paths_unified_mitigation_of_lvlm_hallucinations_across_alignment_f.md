@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/intervene-all-paths_unified_mitigation_of_lvlm_hallucinations_across_alignment_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intervene-All-Paths: Unified Mitigation of LVLM Hallucinations across Alignment Formats
 
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/intervene-all-paths_unified_mitigation_of_lvlm_hallucinations_across_alignment_f/](https://papernotes.org/NeurIPS2025/hallucination/intervene-all-paths_unified_mitigation_of_lvlm_hallucinations_across_alignment_f/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.17254](https://arxiv.org/abs/2511.17254)  
 **代码**: [https://github.com/SooLab/AllPath](https://github.com/SooLab/AllPath)  

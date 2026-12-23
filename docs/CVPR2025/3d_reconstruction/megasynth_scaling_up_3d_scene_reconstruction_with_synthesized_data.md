@@ -13,8 +13,12 @@ tags:
   - "3D高斯"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/megasynth_scaling_up_3d_scene_reconstruction_with_synthesized_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MegaSynth: Scaling Up 3D Scene Reconstruction with Synthesized Data
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/megasynth_scaling_up_3d_scene_reconstruction_with_synthesized_data/](https://papernotes.org/CVPR2025/3d_reconstruction/megasynth_scaling_up_3d_scene_reconstruction_with_synthesized_data/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.14166](https://arxiv.org/abs/2412.14166)  
 **代码**: [https://hwjiang1510.github.io/MegaSynth/](https://hwjiang1510.github.io/MegaSynth/) (项目页+代码)  

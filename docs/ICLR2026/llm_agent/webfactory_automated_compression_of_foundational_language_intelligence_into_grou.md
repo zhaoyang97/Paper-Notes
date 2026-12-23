@@ -13,8 +13,12 @@ tags:
   - "GRPO 强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/webfactory_automated_compression_of_foundational_language_intelligence_into_grou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/webfactory_automated_compression_of_foundational_language_intelligence_into_grou/](https://papernotes.org/ICLR2026/llm_agent/webfactory_automated_compression_of_foundational_language_intelligence_into_grou/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HaIEP2PD4S](https://openreview.net/forum?id=HaIEP2PD4S)  
 **代码**: 论文称已开源全套工具链（环境 / 任务生成器 / 训练 / 评测），未在正文给出仓库地址 ⚠️ 以原文为准  

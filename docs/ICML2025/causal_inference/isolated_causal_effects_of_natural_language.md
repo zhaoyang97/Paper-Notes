@@ -13,8 +13,12 @@ tags:
   - "非焦点语言近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/isolated_causal_effects_of_natural_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Isolated Causal Effects of Natural Language
 
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/isolated_causal_effects_of_natural_language/](https://papernotes.org/ICML2025/causal_inference/isolated_causal_effects_of_natural_language/)  
 **会议**: ICML2025  
 **arXiv**: [2410.14812](https://arxiv.org/abs/2410.14812)  
 **代码**: [GitHub](https://github.com/torylin/isolated-text-effects)  

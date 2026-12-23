@@ -14,8 +14,12 @@ tags:
   - "CNN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/on_the_role_of_label_noise_in_the_feature_learning_process/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Role of Label Noise in the Feature Learning Process
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/on_the_role_of_label_noise_in_the_feature_learning_process/](https://papernotes.org/ICML2025/llm_pretraining/on_the_role_of_label_noise_in_the_feature_learning_process/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.18909](https://arxiv.org/abs/2505.18909)  
 **代码**: 无  

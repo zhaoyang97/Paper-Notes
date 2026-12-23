@@ -13,8 +13,12 @@ tags:
   - "LLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/pcoa_a_new_benchmark_for_medical_aspect-based_summarization_with_phrase-level_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCoA: A New Benchmark for Medical Aspect-Based Summarization With Phrase-Level Context Attribution
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/pcoa_a_new_benchmark_for_medical_aspect-based_summarization_with_phrase-level_co/](https://papernotes.org/ACL2026/medical_nlp/pcoa_a_new_benchmark_for_medical_aspect-based_summarization_with_phrase-level_co/)  
 **会议**: ACL2026  
 **arXiv**: [2601.03418](https://arxiv.org/abs/2601.03418)  
 **代码**: https://github.com/chubohao/PCoA  

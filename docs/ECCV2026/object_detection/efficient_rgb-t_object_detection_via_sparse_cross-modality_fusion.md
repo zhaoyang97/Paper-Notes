@@ -13,8 +13,12 @@ tags:
   - "轻量检测器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/efficient_rgb-t_object_detection_via_sparse_cross-modality_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient RGB-T Object Detection via Sparse Cross-Modality Fusion
 
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/efficient_rgb-t_object_detection_via_sparse_cross-modality_fusion/](https://papernotes.org/ECCV2026/object_detection/efficient_rgb-t_object_detection_via_sparse_cross-modality_fusion/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.30215](https://arxiv.org/abs/2606.30215)  
 **代码**: 无  

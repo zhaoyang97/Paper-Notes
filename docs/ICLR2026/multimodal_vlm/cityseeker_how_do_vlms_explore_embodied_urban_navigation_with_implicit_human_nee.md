@@ -13,8 +13,12 @@ tags:
   - "认知地图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/cityseeker_how_do_vlms_explore_embodied_urban_navigation_with_implicit_human_nee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CitySeeker: How Do VLMs Explore Embodied Urban Navigation with Implicit Human Needs?
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/cityseeker_how_do_vlms_explore_embodied_urban_navigation_with_implicit_human_nee/](https://papernotes.org/ICLR2026/multimodal_vlm/cityseeker_how_do_vlms_explore_embodied_urban_navigation_with_implicit_human_nee/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hzf23XSDcs](https://openreview.net/forum?id=hzf23XSDcs)  
 **代码**: 待确认  

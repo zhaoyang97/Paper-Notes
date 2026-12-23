@@ -13,8 +13,12 @@ tags:
   - "自动驾驶感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/visionpad_a_vision-centric_pre-training_paradigm_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionPAD: A Vision-Centric Pre-training Paradigm for Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/visionpad_a_vision-centric_pre-training_paradigm_for_autonomous_driving/](https://papernotes.org/CVPR2025/autonomous_driving/visionpad_a_vision-centric_pre-training_paradigm_for_autonomous_driving/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.14716](https://arxiv.org/abs/2411.14716)  
 **代码**: 无  

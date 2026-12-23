@@ -14,8 +14,12 @@ tags:
   - "特征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/on_the_clean_generalization_and_robust_overfitting_in_adversarial_training_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Clean Generalization and Robust Overfitting in Adversarial Training from Two Theoretical Views: Representation Complexity and Training Dynamics
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/on_the_clean_generalization_and_robust_overfitting_in_adversarial_training_from_/](https://papernotes.org/ICML2025/llm_pretraining/on_the_clean_generalization_and_robust_overfitting_in_adversarial_training_from_/)  
 **会议**: ICML2025  
 **arXiv**: [2306.01271](https://arxiv.org/abs/2306.01271)  
 **代码**: 无  

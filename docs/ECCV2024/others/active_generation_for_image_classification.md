@@ -12,8 +12,12 @@ tags:
   - "困难样本挖掘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/active_generation_for_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Generation for Image Classification
 
+**网页版**: [https://papernotes.org/ECCV2024/others/active_generation_for_image_classification/](https://papernotes.org/ECCV2024/others/active_generation_for_image_classification/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.06517](https://arxiv.org/abs/2403.06517)  
 **代码**: [https://github.com/hunto/ActGen](https://github.com/hunto/ActGen)  

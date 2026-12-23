@@ -13,8 +13,12 @@ tags:
   - "MLLM-as-a-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_rewardbench_2_evaluating_omni_reward_models_for_interleaved_text_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal RewardBench 2: Evaluating Omni Reward Models for Interleaved Text and Image
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_rewardbench_2_evaluating_omni_reward_models_for_interleaved_text_and_/](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_rewardbench_2_evaluating_omni_reward_models_for_interleaved_text_and_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Multimodal_RewardBench_2_Evaluating_Omni_Reward_Models_for_Interleaved_Text_CVPR_2026_paper.html)  
 **代码**: 待确认  

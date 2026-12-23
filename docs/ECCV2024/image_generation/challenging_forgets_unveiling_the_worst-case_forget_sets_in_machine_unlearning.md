@@ -13,8 +13,12 @@ tags:
   - "SignSGD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/challenging_forgets_unveiling_the_worst-case_forget_sets_in_machine_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Challenging Forgets: Unveiling the Worst-Case Forget Sets in Machine Unlearning
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/challenging_forgets_unveiling_the_worst-case_forget_sets_in_machine_unlearning/](https://papernotes.org/ECCV2024/image_generation/challenging_forgets_unveiling_the_worst-case_forget_sets_in_machine_unlearning/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.07362](https://arxiv.org/abs/2403.07362)  
 **代码**: [有](https://github.com/OPTML-Group/Unlearn-WorstCase)  

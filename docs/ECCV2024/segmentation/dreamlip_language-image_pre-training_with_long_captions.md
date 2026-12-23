@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamLIP: Language-Image Pre-training with Long Captions
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/](https://papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.17007](https://arxiv.org/abs/2403.17007)  
 **代码**: [有](https://zyf0619sjtu.github.io/dream-lip)  

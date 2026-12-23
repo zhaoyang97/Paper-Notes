@@ -13,8 +13,12 @@ tags:
   - "手物交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/diffusion-based_3d_hand_motion_recovery_with_intuitive_physics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-based 3D Hand Motion Recovery with Intuitive Physics
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/diffusion-based_3d_hand_motion_recovery_with_intuitive_physics/](https://papernotes.org/ICCV2025/image_generation/diffusion-based_3d_hand_motion_recovery_with_intuitive_physics/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.01835](https://arxiv.org/abs/2508.01835)  
 **代码**: 无  

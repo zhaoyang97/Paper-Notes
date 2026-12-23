@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/atlas_autoformalizing_theorems_through_lifting_augmentation_and_synthesis_of_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATLAS: Autoformalizing Theorems through Lifting, Augmentation, and Synthesis of Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/atlas_autoformalizing_theorems_through_lifting_augmentation_and_synthesis_of_dat/](https://papernotes.org/NeurIPS2025/model_compression/atlas_autoformalizing_theorems_through_lifting_augmentation_and_synthesis_of_dat/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.05567](https://arxiv.org/abs/2502.05567)  
 **代码**: [GitHub](https://github.com/XiaoyangLiu-sjtu/ATLAS)  

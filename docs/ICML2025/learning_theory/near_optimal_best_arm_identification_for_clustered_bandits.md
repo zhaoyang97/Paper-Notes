@@ -12,8 +12,12 @@ tags:
   - "sample complexity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/near_optimal_best_arm_identification_for_clustered_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Near Optimal Best Arm Identification for Clustered Bandits
 
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/near_optimal_best_arm_identification_for_clustered_bandits/](https://papernotes.org/ICML2025/learning_theory/near_optimal_best_arm_identification_for_clustered_bandits/)  
 **会议**: ICML2025  
 **arXiv**: [2505.10147](https://arxiv.org/abs/2505.10147)  
 **代码**: 无  

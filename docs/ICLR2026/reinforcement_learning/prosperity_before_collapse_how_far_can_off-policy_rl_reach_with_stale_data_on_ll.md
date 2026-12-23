@@ -13,8 +13,12 @@ tags:
   - "importance sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/prosperity_before_collapse_how_far_can_off-policy_rl_reach_with_stale_data_on_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prosperity before Collapse: How Far Can Off-Policy RL Reach with Stale Data on LLMs?
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/prosperity_before_collapse_how_far_can_off-policy_rl_reach_with_stale_data_on_ll/](https://papernotes.org/ICLR2026/reinforcement_learning/prosperity_before_collapse_how_far_can_off-policy_rl_reach_with_stale_data_on_ll/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IIgl5MWelz](https://openreview.net/forum?id=IIgl5MWelz)  
 **代码**: https://github.com/Infini-AI-Lab/M2PO/  

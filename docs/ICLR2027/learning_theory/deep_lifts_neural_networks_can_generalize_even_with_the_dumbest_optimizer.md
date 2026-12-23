@@ -13,8 +13,12 @@ tags:
   - "温和过拟合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "Deep lifts": Neural networks can generalize even with the dumbest optimizer
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/](https://papernotes.org/ICLR2027/learning_theory/deep_lifts_neural_networks_can_generalize_even_with_the_dumbest_optimizer/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.23009](https://arxiv.org/abs/2610.23009)  
 **OpenReview**: [https://openreview.net/forum?id=qY0WTSkFj9](https://openreview.net/forum?id=qY0WTSkFj9)  

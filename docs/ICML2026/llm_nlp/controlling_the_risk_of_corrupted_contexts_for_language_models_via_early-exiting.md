@@ -13,8 +13,12 @@ tags:
   - "Learn-then-Test"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/controlling_the_risk_of_corrupted_contexts_for_language_models_via_early-exiting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controlling the Risk of Corrupted Contexts for Language Models via Early-Exiting
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/controlling_the_risk_of_corrupted_contexts_for_language_models_via_early-exiting/](https://papernotes.org/ICML2026/llm_nlp/controlling_the_risk_of_corrupted_contexts_for_language_models_via_early-exiting/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.02480](https://arxiv.org/abs/2510.02480)  
 **代码**: https://github.com/andreawynn/controlling-corrupted-context-risk  

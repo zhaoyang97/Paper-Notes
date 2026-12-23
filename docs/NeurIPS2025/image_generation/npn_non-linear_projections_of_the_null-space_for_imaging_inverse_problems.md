@@ -13,8 +13,12 @@ tags:
   - "压缩感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/npn_non-linear_projections_of_the_null-space_for_imaging_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NPN: Non-Linear Projections of the Null-Space for Imaging Inverse Problems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/npn_non-linear_projections_of_the_null-space_for_imaging_inverse_problems/](https://papernotes.org/NeurIPS2025/image_generation/npn_non-linear_projections_of_the_null-space_for_imaging_inverse_problems/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.01608](https://arxiv.org/abs/2510.01608)  
 **代码**: [GitHub](https://github.com/yromariogh/NPN)  

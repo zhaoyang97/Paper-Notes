@@ -14,8 +14,12 @@ tags:
   - "推理阶段缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/mitigating_multimodal_hallucinations_via_gradient-based_self-reflection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Multimodal Hallucinations via Gradient-based Self-Reflection
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/mitigating_multimodal_hallucinations_via_gradient-based_self-reflection/](https://papernotes.org/CVPR2026/hallucination/mitigating_multimodal_hallucinations_via_gradient-based_self-reflection/)  
 **会议**: CVPR2026  
 **arXiv**: [2509.03113](https://arxiv.org/abs/2509.03113)  
 **代码**: 未公开  

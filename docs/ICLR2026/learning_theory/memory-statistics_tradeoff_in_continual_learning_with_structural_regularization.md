@@ -15,8 +15,12 @@ tags:
   - "记忆-统计权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/memory-statistics_tradeoff_in_continual_learning_with_structural_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Statistics Tradeoff in Continual Learning with Structural Regularization
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/memory-statistics_tradeoff_in_continual_learning_with_structural_regularization/](https://papernotes.org/ICLR2026/learning_theory/memory-statistics_tradeoff_in_continual_learning_with_structural_regularization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qfEqXJnlB4](https://openreview.net/forum?id=qfEqXJnlB4)  
 **代码**: 待确认  

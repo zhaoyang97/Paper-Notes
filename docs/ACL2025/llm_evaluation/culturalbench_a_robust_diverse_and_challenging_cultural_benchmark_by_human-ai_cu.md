@@ -13,8 +13,12 @@ tags:
   - "True/False评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/culturalbench_a_robust_diverse_and_challenging_cultural_benchmark_by_human-ai_cu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CulturalBench: A Robust, Diverse, and Challenging Cultural Benchmark by Human-AI CulturalTeaming
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/culturalbench_a_robust_diverse_and_challenging_cultural_benchmark_by_human-ai_cu/](https://papernotes.org/ACL2025/llm_evaluation/culturalbench_a_robust_diverse_and_challenging_cultural_benchmark_by_human-ai_cu/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.02677](https://arxiv.org/abs/2410.02677)  
 **代码**: [HuggingFace](https://hf.co/spaces/kellycyy/CulturalBench)  

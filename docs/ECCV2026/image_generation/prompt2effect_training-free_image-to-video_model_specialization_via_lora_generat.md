@@ -13,8 +13,12 @@ tags:
   - "SVD规范化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/prompt2effect_training-free_image-to-video_model_specialization_via_lora_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt2Effect: Training-Free Image-to-Video Model Specialization via LoRA Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/prompt2effect_training-free_image-to-video_model_specialization_via_lora_generat/](https://papernotes.org/ECCV2026/image_generation/prompt2effect_training-free_image-to-video_model_specialization_via_lora_generat/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.13971](https://arxiv.org/abs/2606.13971)  
 **项目页**: https://xiaomeng-yang.github.io/Prompt2Effect/  

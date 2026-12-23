@@ -13,8 +13,12 @@ tags:
   - "条件分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/hypergaussians_high-dimensional_gaussian_splatting_for_high-fidelity_animatable_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperGaussians: High-Dimensional Gaussian Splatting for High-Fidelity Animatable Face Avatars
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/hypergaussians_high-dimensional_gaussian_splatting_for_high-fidelity_animatable_/](https://papernotes.org/CVPR2026/human_understanding/hypergaussians_high-dimensional_gaussian_splatting_for_high-fidelity_animatable_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2507.02803](https://arxiv.org/abs/2507.02803)  
 **代码**: [https://gserifi.github.io/HyperGaussians](https://gserifi.github.io/HyperGaussians)  

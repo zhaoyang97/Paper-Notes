@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/frequency_switching_mechanism_for_parameter-ecient_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency Switching Mechanism for Parameter-Efficient Multi-Task Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/frequency_switching_mechanism_for_parameter-ecient_multi-task_learning/](https://papernotes.org/CVPR2026/model_compression/frequency_switching_mechanism_for_parameter-ecient_multi-task_learning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21111](https://arxiv.org/abs/2603.21111)  
 **代码**: [https://casperliuliuliu.github.io/projects/Free-Sinewich](https://casperliuliuliu.github.io/projects/Free-Sinewich)  

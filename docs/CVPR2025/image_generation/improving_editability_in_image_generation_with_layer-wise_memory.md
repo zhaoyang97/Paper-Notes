@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/improving_editability_in_image_generation_with_layer-wise_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Editability in Image Generation with Layer-wise Memory
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/improving_editability_in_image_generation_with_layer-wise_memory/](https://papernotes.org/CVPR2025/image_generation/improving_editability_in_image_generation_with_layer-wise_memory/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.01079](https://arxiv.org/abs/2505.01079)  
 **代码**: 无  

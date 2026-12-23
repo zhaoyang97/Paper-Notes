@@ -14,8 +14,12 @@ tags:
   - "似然估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALCON: Few-step Accurate Likelihoods for Continuous Flows
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/](https://papernotes.org/ICLR2026/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FbssShlI4N](https://openreview.net/forum?id=FbssShlI4N)  
 **代码**: [https://github.com/danyalrehman/FALCON](https://github.com/danyalrehman/FALCON)  

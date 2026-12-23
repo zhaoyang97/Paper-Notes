@@ -13,8 +13,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/verina_benchmarking_verifiable_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VERINA: Benchmarking Verifiable Code Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/verina_benchmarking_verifiable_code_generation/](https://papernotes.org/ICLR2026/code_intelligence/verina_benchmarking_verifiable_code_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0A4Uf88pog](https://openreview.net/forum?id=0A4Uf88pog)  
 **代码**: https://github.com/sunblaze-ucb/verina （含 HuggingFace 数据集）  

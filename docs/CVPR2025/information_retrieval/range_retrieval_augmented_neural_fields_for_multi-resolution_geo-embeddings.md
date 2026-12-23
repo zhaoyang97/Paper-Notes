@@ -13,8 +13,12 @@ tags:
   - "地理空间任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/range_retrieval_augmented_neural_fields_for_multi-resolution_geo-embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RANGE: Retrieval Augmented Neural Fields for Multi-Resolution Geo-Embeddings
 
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/range_retrieval_augmented_neural_fields_for_multi-resolution_geo-embeddings/](https://papernotes.org/CVPR2025/information_retrieval/range_retrieval_augmented_neural_fields_for_multi-resolution_geo-embeddings/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.19781](https://arxiv.org/abs/2502.19781)  
 **代码**: [https://github.com/mvrl/RANGE](https://github.com/mvrl/RANGE)  

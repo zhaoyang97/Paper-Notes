@@ -14,8 +14,12 @@ tags:
   - "训练无关评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/likephys_evaluating_intuitive_physics_understanding_in_video_diffusion_models_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LikePhys: Evaluating Intuitive Physics Understanding in Video Diffusion Models via Likelihood Preference
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/likephys_evaluating_intuitive_physics_understanding_in_video_diffusion_models_vi/](https://papernotes.org/ICLR2026/video_generation/likephys_evaluating_intuitive_physics_understanding_in_video_diffusion_models_vi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6UJf6B8RZ8](https://openreview.net/forum?id=6UJf6B8RZ8)  
 **代码**: [https://yuanjianhao508.github.io/LikePhys/](https://yuanjianhao508.github.io/LikePhys/)  

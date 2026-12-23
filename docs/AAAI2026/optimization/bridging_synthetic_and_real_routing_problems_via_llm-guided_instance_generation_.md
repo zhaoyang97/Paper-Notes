@@ -14,8 +14,12 @@ tags:
   - "泛化能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/bridging_synthetic_and_real_routing_problems_via_llm-guided_instance_generation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Synthetic and Real Routing Problems via LLM-Guided Instance Generation and Progressive Adaptation
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/bridging_synthetic_and_real_routing_problems_via_llm-guided_instance_generation_/](https://papernotes.org/AAAI2026/optimization/bridging_synthetic_and_real_routing_problems_via_llm-guided_instance_generation_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10233](https://arxiv.org/abs/2511.10233)  
 **作者**: Jianghan Zhu, Yaoxin Wu, Zhuoyi Lin, Zhengyuan Zhang, Haiyan Yin, Zhiguang Cao, Senthilnath Jayavelu, Xiaoli Li

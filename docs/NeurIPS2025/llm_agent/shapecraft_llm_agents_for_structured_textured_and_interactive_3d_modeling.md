@@ -13,8 +13,12 @@ tags:
   - "Blender"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/shapecraft_llm_agents_for_structured_textured_and_interactive_3d_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShapeCraft: LLM Agents for Structured, Textured and Interactive 3D Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/shapecraft_llm_agents_for_structured_textured_and_interactive_3d_modeling/](https://papernotes.org/NeurIPS2025/llm_agent/shapecraft_llm_agents_for_structured_textured_and_interactive_3d_modeling/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2510.17603](https://arxiv.org/abs/2510.17603)  
 **代码**: [GitHub](https://sanbingyouyong.github.io/shapecraft)  

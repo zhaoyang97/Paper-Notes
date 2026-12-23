@@ -13,8 +13,12 @@ tags:
   - "特征异构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/divide_conquer_and_unite_hierarchical_style-recalibrated_prototype_alignment_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide, Conquer and Unite: Hierarchical Style-Recalibrated Prototype Alignment for Federated Medical Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/divide_conquer_and_unite_hierarchical_style-recalibrated_prototype_alignment_for/](https://papernotes.org/AAAI2026/medical_imaging/divide_conquer_and_unite_hierarchical_style-recalibrated_prototype_alignment_for/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10945](https://arxiv.org/abs/2511.10945)  
 **代码**: [https://github.com/zxy1234321/FedBCS](https://github.com/zxy1234321/FedBCS)  

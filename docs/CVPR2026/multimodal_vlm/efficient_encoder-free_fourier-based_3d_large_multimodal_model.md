@@ -13,8 +13,12 @@ tags:
   - "超点 tokenizer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/efficient_encoder-free_fourier-based_3d_large_multimodal_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Encoder-Free Fourier-based 3D Large Multimodal Model
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/efficient_encoder-free_fourier-based_3d_large_multimodal_model/](https://papernotes.org/CVPR2026/multimodal_vlm/efficient_encoder-free_fourier-based_3d_large_multimodal_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mei_Efficient_Encoder-Free_Fourier-based_3D_Large_Multimodal_Model_CVPR_2026_paper.html)  
 **代码**: 项目页 https://tev-fbk.github.io/Fase3D （未见开源代码）  

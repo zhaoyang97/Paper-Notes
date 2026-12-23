@@ -13,8 +13,12 @@ tags:
   - "数据中心范式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/everything_in_its_place_benchmarking_spatial_intelligence_of_text-to-image_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Everything in Its Place: Benchmarking Spatial Intelligence of Text-to-Image Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/everything_in_its_place_benchmarking_spatial_intelligence_of_text-to-image_model/](https://papernotes.org/ICLR2026/image_generation/everything_in_its_place_benchmarking_spatial_intelligence_of_text-to-image_model/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.20354](https://arxiv.org/abs/2601.20354)  
 **代码**: 有 ([GitHub](https://github.com/AMAP-ML/SpatialGenEval))  

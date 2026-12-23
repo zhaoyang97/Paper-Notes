@@ -13,8 +13,12 @@ tags:
   - "众包标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/skillaggregation_reference-free_llm-dependent_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillAggregation: Reference-free LLM-Dependent Aggregation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/skillaggregation_reference-free_llm-dependent_aggregation/](https://papernotes.org/ACL2025/llm_nlp/skillaggregation_reference-free_llm-dependent_aggregation/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.10215](https://arxiv.org/abs/2410.10215)  
 **代码**: 无  

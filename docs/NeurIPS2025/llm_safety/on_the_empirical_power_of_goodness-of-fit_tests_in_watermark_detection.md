@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/on_the_empirical_power_of_goodness-of-fit_tests_in_watermark_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Empirical Power of Goodness-of-Fit Tests in Watermark Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/on_the_empirical_power_of_goodness-of-fit_tests_in_watermark_detection/](https://papernotes.org/NeurIPS2025/llm_safety/on_the_empirical_power_of_goodness-of-fit_tests_in_watermark_detection/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.03944](https://arxiv.org/abs/2510.03944)  
 **代码**: [GitHub](https://github.com/hwq0726/GoF-for-Watermark-Detection)  

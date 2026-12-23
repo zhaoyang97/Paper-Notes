@@ -13,8 +13,12 @@ tags:
   - "可验证奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/evaluating_and_improving_cultural_awareness_of_reward_models_for_llm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating and Improving Cultural Awareness of Reward Models for LLM Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/evaluating_and_improving_cultural_awareness_of_reward_models_for_llm_alignment/](https://papernotes.org/ICLR2026/llm_alignment/evaluating_and_improving_cultural_awareness_of_reward_models_for_llm_alignment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WhSzqsMhfZ](https://openreview.net/forum?id=WhSzqsMhfZ)  
 **代码**: 待确认  

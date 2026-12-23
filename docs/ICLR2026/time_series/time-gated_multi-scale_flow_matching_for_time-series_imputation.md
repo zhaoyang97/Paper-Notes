@@ -13,8 +13,12 @@ tags:
   - "确定性 ODE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/time-gated_multi-scale_flow_matching_for_time-series_imputation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-Gated Multi-Scale Flow Matching for Time-Series Imputation
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/time-gated_multi-scale_flow_matching_for_time-series_imputation/](https://papernotes.org/ICLR2026/time_series/time-gated_multi-scale_flow_matching_for_time-series_imputation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=txvc61ONbs](https://openreview.net/forum?id=txvc61ONbs)  
 **代码**: 无  

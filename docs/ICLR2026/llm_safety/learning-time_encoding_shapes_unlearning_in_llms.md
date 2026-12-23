@@ -13,8 +13,12 @@ tags:
   - "隐私合规"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/learning-time_encoding_shapes_unlearning_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-Time Encoding Shapes Unlearning in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/learning-time_encoding_shapes_unlearning_in_llms/](https://papernotes.org/ICLR2026/llm_safety/learning-time_encoding_shapes_unlearning_in_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BcjZCertEk](https://openreview.net/forum?id=BcjZCertEk)  
 **代码**: 待确认  

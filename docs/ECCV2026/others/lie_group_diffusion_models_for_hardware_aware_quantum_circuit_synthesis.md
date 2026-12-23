@@ -12,8 +12,12 @@ tags:
   - "哈密顿模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lie Group Diffusion Models for Hardware-Aware Quantum Circuit Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29636](https://arxiv.org/abs/2606.29636)  
 **领域**: 其他  

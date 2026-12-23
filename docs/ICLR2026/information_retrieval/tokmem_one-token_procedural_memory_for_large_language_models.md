@@ -13,8 +13,12 @@ tags:
   - "工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/tokmem_one-token_procedural_memory_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokMem: One-Token Procedural Memory for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/tokmem_one-token_procedural_memory_for_large_language_models/](https://papernotes.org/ICLR2026/information_retrieval/tokmem_one-token_procedural_memory_for_large_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00444](https://arxiv.org/abs/2510.00444)  
 **代码**: [https://github.com/MANGA-UOFA/TokMem](https://github.com/MANGA-UOFA/TokMem)  

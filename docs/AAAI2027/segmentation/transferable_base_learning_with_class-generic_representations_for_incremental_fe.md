@@ -13,8 +13,12 @@ tags:
   - "类别竞争"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/segmentation/transferable_base_learning_with_class-generic_representations_for_incremental_fe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transferable Base Learning with Class-generic Representations for Incremental Few-Shot Semantic Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2027/segmentation/transferable_base_learning_with_class-generic_representations_for_incremental_fe/](https://papernotes.org/AAAI2027/segmentation/transferable_base_learning_with_class-generic_representations_for_incremental_fe/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.08551](https://arxiv.org/abs/2612.08551)  
 **代码**: [https://github.com/Sparkling-Water/TBL](https://github.com/Sparkling-Water/TBL)  

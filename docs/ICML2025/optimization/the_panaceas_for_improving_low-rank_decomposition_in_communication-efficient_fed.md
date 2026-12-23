@@ -13,8 +13,12 @@ tags:
   - "model aggregation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/the_panaceas_for_improving_low-rank_decomposition_in_communication-efficient_fed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Panaceas for Improving Low-Rank Decomposition in Communication-Efficient Federated Learning
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/the_panaceas_for_improving_low-rank_decomposition_in_communication-efficient_fed/](https://papernotes.org/ICML2025/optimization/the_panaceas_for_improving_low-rank_decomposition_in_communication-efficient_fed/)  
 **会议**: ICML2025  
 **arXiv**: [2505.23176](https://arxiv.org/abs/2505.23176)  
 **作者**: Shiwei Li, Xiandi Luo, Haozhao Wang, Xing Tang, Shijie Xu, Weihong Luo, Yuhua Li, Xiuqiang He, Ruixuan Li

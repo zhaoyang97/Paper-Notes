@@ -13,8 +13,12 @@ tags:
   - "吸引盆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/spectralsplats_robust_differentiable_tracking_via_spectral_moment_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpectralSplats: Robust Differentiable Tracking via Spectral Moment Supervision
 
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/spectralsplats_robust_differentiable_tracking_via_spectral_moment_supervision/](https://papernotes.org/ECCV2026/localization_slam/spectralsplats_robust_differentiable_tracking_via_spectral_moment_supervision/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.24036](https://arxiv.org/abs/2603.24036)  
 **代码**: 未提及（补充材料附带 1D/2D demo 代码）  

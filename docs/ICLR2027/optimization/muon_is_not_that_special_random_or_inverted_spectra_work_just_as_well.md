@@ -13,8 +13,12 @@ tags:
   - "Schatten 拟范数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Muon is Not That Special: Random or Inverted Spectra Work Just as Well
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well/](https://papernotes.org/ICLR2027/optimization/muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.11181](https://arxiv.org/abs/2605.11181)  
 **OpenReview**: [https://openreview.net/forum?id=708MZ9pBGw](https://openreview.net/forum?id=708MZ9pBGw)  

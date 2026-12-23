@@ -13,8 +13,12 @@ tags:
   - "几何畸变校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 2S-ODIS: Two-Stage Omni-Directional Image Synthesis by Geometric Distortion Correction
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/](https://papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.09969](https://arxiv.org/abs/2409.09969)  
 **代码**: 无公开代码仓库（论文附录提供了核心网络架构源码）  

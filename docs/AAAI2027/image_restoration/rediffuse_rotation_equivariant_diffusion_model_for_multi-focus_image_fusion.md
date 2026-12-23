@@ -12,8 +12,12 @@ tags:
   - "群卷积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_restoration/rediffuse_rotation_equivariant_diffusion_model_for_multi-focus_image_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReDiffuse: Rotation Equivariant Diffusion Model for Multi-focus Image Fusion
 
+**网页版**: [https://papernotes.org/AAAI2027/image_restoration/rediffuse_rotation_equivariant_diffusion_model_for_multi-focus_image_fusion/](https://papernotes.org/AAAI2027/image_restoration/rediffuse_rotation_equivariant_diffusion_model_for_multi-focus_image_fusion/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2603.21129](https://arxiv.org/abs/2603.21129)  
 **代码**: [https://github.com/MorvanLi/ReDiffuse](https://github.com/MorvanLi/ReDiffuse)  

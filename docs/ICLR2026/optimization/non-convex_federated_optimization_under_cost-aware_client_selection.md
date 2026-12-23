@@ -14,8 +14,12 @@ tags:
   - "非凸优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/non-convex_federated_optimization_under_cost-aware_client_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Convex Federated Optimization under Cost-Aware Client Selection
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/non-convex_federated_optimization_under_cost-aware_client_selection/](https://papernotes.org/ICLR2026/optimization/non-convex_federated_optimization_under_cost-aware_client_selection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FnaDv6SMd9](https://openreview.net/forum?id=FnaDv6SMd9)  
 **代码**: 待确认  

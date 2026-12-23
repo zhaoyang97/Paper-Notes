@@ -13,8 +13,12 @@ tags:
   - "变分自编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/neuroflow_toward_unified_visual_encoding_and_decoding_from_neural_activity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuroFlow: Toward Unified Visual Encoding and Decoding from Neural Activity
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/neuroflow_toward_unified_visual_encoding_and_decoding_from_neural_activity/](https://papernotes.org/CVPR2026/medical_imaging/neuroflow_toward_unified_visual_encoding_and_decoding_from_neural_activity/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.09817](https://arxiv.org/abs/2604.09817)  
 **代码**: https://michaelmaiii.github.io/NeuroFlow-S (项目页)  

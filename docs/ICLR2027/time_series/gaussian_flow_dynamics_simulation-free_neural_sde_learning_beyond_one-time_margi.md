@@ -13,8 +13,12 @@ tags:
   - "隐动力学建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/gaussian_flow_dynamics_simulation-free_neural_sde_learning_beyond_one-time_margi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Flow Dynamics: Simulation-Free Neural SDE Learning Beyond One-Time Marginals
 
+**网页版**: [https://papernotes.org/ICLR2027/time_series/gaussian_flow_dynamics_simulation-free_neural_sde_learning_beyond_one-time_margi/](https://papernotes.org/ICLR2027/time_series/gaussian_flow_dynamics_simulation-free_neural_sde_learning_beyond_one-time_margi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04390](https://arxiv.org/abs/2610.04390)  
 **OpenReview**: [https://openreview.net/forum?id=3sHJQANwy7](https://openreview.net/forum?id=3sHJQANwy7)  

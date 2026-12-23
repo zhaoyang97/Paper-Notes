@@ -14,8 +14,12 @@ tags:
   - "known MDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/r2d2_reflective_agentic_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R2D2: Remembering, Replaying and Dynamic Decision Making with a Reflective Agentic Memory
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/r2d2_reflective_agentic_memory/](https://papernotes.org/ACL2025/llm_agent/r2d2_reflective_agentic_memory/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.12485](https://arxiv.org/abs/2501.12485)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "有限期决策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_bet_for_horizon-aware_anytime-valid_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Bet for Horizon-Aware Anytime-Valid Testing
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/learning_to_bet_for_horizon-aware_anytime-valid_testing/](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_bet_for_horizon-aware_anytime-valid_testing/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.19551](https://arxiv.org/abs/2603.19551)  
 **代码**: https://github.com/egetaga/learning-to-bet (有)  

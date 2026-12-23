@@ -13,8 +13,12 @@ tags:
   - "语义半径"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/supclap_controlling_optimization_trajectory_drift_in_audio-text_contrastive_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SupCLAP: Controlling Optimization Trajectory Drift in Audio-Text Contrastive Learning with Support Vector Regularization
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/supclap_controlling_optimization_trajectory_drift_in_audio-text_contrastive_lear/](https://papernotes.org/ICLR2026/audio_speech/supclap_controlling_optimization_trajectory_drift_in_audio-text_contrastive_lear/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S1CW6PLsqS](https://openreview.net/forum?id=S1CW6PLsqS)  
 **代码**: 无  

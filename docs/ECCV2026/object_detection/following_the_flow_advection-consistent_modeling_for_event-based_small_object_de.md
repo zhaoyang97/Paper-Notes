@@ -13,8 +13,12 @@ tags:
   - "物理引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/following_the_flow_advection-consistent_modeling_for_event-based_small_object_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Following the Flow: Advection-Consistent Modeling for Event-based Small Object Detection
 
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/following_the_flow_advection-consistent_modeling_for_event-based_small_object_de/](https://papernotes.org/ECCV2026/object_detection/following_the_flow_advection-consistent_modeling_for_event-based_small_object_de/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.22378](https://arxiv.org/abs/2606.22378)  
 **代码**: [https://github.com/fulongcai/PACT](https://github.com/fulongcai/PACT)  

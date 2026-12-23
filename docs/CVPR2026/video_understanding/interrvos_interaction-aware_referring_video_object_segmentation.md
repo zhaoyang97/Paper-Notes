@@ -13,8 +13,12 @@ tags:
   - "注意力监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/interrvos_interaction-aware_referring_video_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterRVOS: Interaction-Aware Referring Video Object Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/interrvos_interaction-aware_referring_video_object_segmentation/](https://papernotes.org/CVPR2026/video_understanding/interrvos_interaction-aware_referring_video_object_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_InterRVOS_Interaction-Aware_Referring_Video_Object_Segmentation_CVPR_2026_paper.html)  
 **领域**: 视频理解 / 指代分割  

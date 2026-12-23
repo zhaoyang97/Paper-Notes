@@ -13,8 +13,12 @@ tags:
   - "概念解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/unziplora_separating_content_and_style_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnZipLoRA: Separating Content and Style from a Single Image
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/unziplora_separating_content_and_style_from_a_single_image/](https://papernotes.org/ICCV2025/robotics/unziplora_separating_content_and_style_from_a_single_image/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.04465](https://arxiv.org/abs/2412.04465)  
 **代码**: [https://unziplora.github.io](https://unziplora.github.io)  

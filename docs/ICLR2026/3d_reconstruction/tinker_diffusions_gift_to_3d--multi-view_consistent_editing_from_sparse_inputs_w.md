@@ -13,8 +13,12 @@ tags:
   - "场景补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/tinker_diffusions_gift_to_3d--multi-view_consistent_editing_from_sparse_inputs_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TINKER: Diffusion's Gift to 3D--Multi-View Consistent Editing From Sparse Inputs without Per-Scene Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/tinker_diffusions_gift_to_3d--multi-view_consistent_editing_from_sparse_inputs_w/](https://papernotes.org/ICLR2026/3d_reconstruction/tinker_diffusions_gift_to_3d--multi-view_consistent_editing_from_sparse_inputs_w/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j7Vt2lp2jX](https://openreview.net/forum?id=j7Vt2lp2jX)  
 **代码**: 将在录用后公开  

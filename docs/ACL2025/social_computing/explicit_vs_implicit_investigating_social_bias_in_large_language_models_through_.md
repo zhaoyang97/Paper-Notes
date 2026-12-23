@@ -13,8 +13,12 @@ tags:
   - "social psychology"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/explicit_vs_implicit_investigating_social_bias_in_large_language_models_through_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explicit vs. Implicit: Investigating Social Bias in Large Language Models through Self-Reflection
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/explicit_vs_implicit_investigating_social_bias_in_large_language_models_through_/](https://papernotes.org/ACL2025/social_computing/explicit_vs_implicit_investigating_social_bias_in_large_language_models_through_/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.02295](https://arxiv.org/abs/2501.02295)  
 **代码**: 无  

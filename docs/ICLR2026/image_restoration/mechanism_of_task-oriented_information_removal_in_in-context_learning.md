@@ -13,8 +13,12 @@ tags:
   - "low-rank filter"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/mechanism_of_task-oriented_information_removal_in_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanism of Task-oriented Information Removal in In-context Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/mechanism_of_task-oriented_information_removal_in_in-context_learning/](https://papernotes.org/ICLR2026/image_restoration/mechanism_of_task-oriented_information_removal_in_in-context_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21012](https://arxiv.org/abs/2509.21012)  
 **代码**: 无  

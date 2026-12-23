@@ -13,8 +13,12 @@ tags:
   - "端到端分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/rethinking_end-to-end_2d_to_3d_scene_segmentation_in_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking End-to-End 2D to 3D Scene Segmentation in Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/rethinking_end-to-end_2d_to_3d_scene_segmentation_in_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_understanding/rethinking_end-to-end_2d_to_3d_scene_segmentation_in_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14029](https://arxiv.org/abs/2503.14029)  
 **代码**: [GitHub](https://github.com/Runsong123/Unified-Lift)  

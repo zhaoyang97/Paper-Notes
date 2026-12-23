@@ -12,8 +12,12 @@ tags:
   - "Compound Mean Estimation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/prediction-powered_adaptive_shrinkage_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prediction-Powered Adaptive Shrinkage Estimation
 
+**网页版**: [https://papernotes.org/ICML2025/others/prediction-powered_adaptive_shrinkage_estimation/](https://papernotes.org/ICML2025/others/prediction-powered_adaptive_shrinkage_estimation/)  
 **会议**: ICML2025  
 **arXiv**: [2502.14166](https://arxiv.org/abs/2502.14166)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "内容保真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/bi-bridge_bidirectional_diffusion_bridges_for_low-light_image_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-Bridge: Bidirectional Diffusion Bridges for Low-Light Image Enhancement
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/bi-bridge_bidirectional_diffusion_bridges_for_low-light_image_enhancement/](https://papernotes.org/CVPR2026/image_restoration/bi-bridge_bidirectional_diffusion_bridges_for_low-light_image_enhancement/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hua_Bi-Bridge_Bidirectional_Diffusion_Bridges_for_Low-Light_Image_Enhancement_CVPR_2026_paper.html)  
 **代码**: 未公开  

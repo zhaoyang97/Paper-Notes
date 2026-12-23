@@ -12,8 +12,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/evoedit_evolving_null-space_alignment_for_robust_and_efficient_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoEdit: Evolving Null-space Alignment for Robust and Efficient Knowledge Editing
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/evoedit_evolving_null-space_alignment_for_robust_and_efficient_knowledge_editing/](https://papernotes.org/ACL2026/llm_nlp/evoedit_evolving_null-space_alignment_for_robust_and_efficient_knowledge_editing/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.13851](https://arxiv.org/abs/2510.13851)  
 **代码**: [GitHub](https://github.com/) (论文中提及 code available)  

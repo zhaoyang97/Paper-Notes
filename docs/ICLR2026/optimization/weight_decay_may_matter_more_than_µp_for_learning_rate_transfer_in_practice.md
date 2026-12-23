@@ -13,8 +13,12 @@ tags:
   - "特征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/weight_decay_may_matter_more_than_µp_for_learning_rate_transfer_in_practice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weight Decay May Matter More Than µP for Learning Rate Transfer in Practice
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/weight_decay_may_matter_more_than_µp_for_learning_rate_transfer_in_practice/](https://papernotes.org/ICLR2026/optimization/weight_decay_may_matter_more_than_µp_for_learning_rate_transfer_in_practice/)  
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: 无（缓存未提供）  

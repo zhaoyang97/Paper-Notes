@@ -12,8 +12,12 @@ tags:
   - "中心向外分位数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/center-outward_q-dominance_a_sample-computable_proxy_for_strong_stochastic_domin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Center-Outward q-Dominance: A Sample-Computable Proxy for Strong Stochastic Dominance in Multi-Objective Optimisation
 
+**网页版**: [https://papernotes.org/AAAI2026/others/center-outward_q-dominance_a_sample-computable_proxy_for_strong_stochastic_domin/](https://papernotes.org/AAAI2026/others/center-outward_q-dominance_a_sample-computable_proxy_for_strong_stochastic_domin/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12545](https://arxiv.org/abs/2511.12545)  
 **代码**: 无  

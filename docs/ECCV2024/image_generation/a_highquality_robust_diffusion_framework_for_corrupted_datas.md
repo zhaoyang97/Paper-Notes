@@ -13,8 +13,12 @@ tags:
   - "GAN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A High-Quality Robust Diffusion Framework for Corrupted Dataset
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/](https://papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.17101](https://arxiv.org/abs/2311.17101)  
 **代码**: 无  

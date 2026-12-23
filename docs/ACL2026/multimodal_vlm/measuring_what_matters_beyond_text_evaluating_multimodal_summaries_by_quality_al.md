@@ -13,8 +13,12 @@ tags:
   - "Truncated CLIP Entropy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/measuring_what_matters_beyond_text_evaluating_multimodal_summaries_by_quality_al/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring What Matters Beyond Text: Evaluating Multimodal Summaries by Quality, Alignment, and Diversity (MM-Eval)
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/measuring_what_matters_beyond_text_evaluating_multimodal_summaries_by_quality_al/](https://papernotes.org/ACL2026/multimodal_vlm/measuring_what_matters_beyond_text_evaluating_multimodal_summaries_by_quality_al/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.11693](https://arxiv.org/abs/2605.11693)  
 **代码**: https://github.com/abidmeeraj/MM-Eval  

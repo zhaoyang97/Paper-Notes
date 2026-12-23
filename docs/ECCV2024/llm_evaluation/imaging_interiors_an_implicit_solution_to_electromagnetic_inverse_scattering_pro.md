@@ -13,8 +13,12 @@ tags:
   - "非侵入式成像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/imaging_interiors_an_implicit_solution_to_electromagnetic_inverse_scattering_pro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Imaging Interiors: An Implicit Solution to Electromagnetic Inverse Scattering Problems
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/imaging_interiors_an_implicit_solution_to_electromagnetic_inverse_scattering_pro/](https://papernotes.org/ECCV2024/llm_evaluation/imaging_interiors_an_implicit_solution_to_electromagnetic_inverse_scattering_pro/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.09352](https://arxiv.org/abs/2407.09352)  
 **代码**: 有 ([https://luo-ziyuan.github.io/Imaging-Interiors](https://luo-ziyuan.github.io/Imaging-Interiors))  

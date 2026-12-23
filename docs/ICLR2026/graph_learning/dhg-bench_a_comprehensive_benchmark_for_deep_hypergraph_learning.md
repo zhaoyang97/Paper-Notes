@@ -14,8 +14,12 @@ tags:
   - "高阶交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/dhg-bench_a_comprehensive_benchmark_for_deep_hypergraph_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DHG-Bench: A Comprehensive Benchmark for Deep Hypergraph Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/dhg-bench_a_comprehensive_benchmark_for_deep_hypergraph_learning/](https://papernotes.org/ICLR2026/graph_learning/dhg-bench_a_comprehensive_benchmark_for_deep_hypergraph_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lhsb1ChUDF](https://openreview.net/forum?id=lhsb1ChUDF)  
 **代码**: [https://github.com/Coco-Hut/DHG-Bench](https://github.com/Coco-Hut/DHG-Bench)  

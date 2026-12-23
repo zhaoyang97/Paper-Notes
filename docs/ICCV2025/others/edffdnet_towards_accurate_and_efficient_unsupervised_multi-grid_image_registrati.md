@@ -12,8 +12,12 @@ tags:
   - "无监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/edffdnet_towards_accurate_and_efficient_unsupervised_multi-grid_image_registrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDFFDNet: Towards Accurate and Efficient Unsupervised Multi-Grid Image Registration
 
+**网页版**: [https://papernotes.org/ICCV2025/others/edffdnet_towards_accurate_and_efficient_unsupervised_multi-grid_image_registrati/](https://papernotes.org/ICCV2025/others/edffdnet_towards_accurate_and_efficient_unsupervised_multi-grid_image_registrati/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.07662](https://arxiv.org/abs/2509.07662)  
 **代码**: 无  

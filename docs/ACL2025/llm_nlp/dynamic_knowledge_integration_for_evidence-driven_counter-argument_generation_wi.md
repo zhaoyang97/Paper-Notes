@@ -13,8 +13,12 @@ tags:
   - "evidence-driven"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dynamic_knowledge_integration_for_evidence-driven_counter-argument_generation_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Knowledge Integration for Evidence-Driven Counter-Argument Generation with Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dynamic_knowledge_integration_for_evidence-driven_counter-argument_generation_wi/](https://papernotes.org/ACL2025/llm_nlp/dynamic_knowledge_integration_for_evidence-driven_counter-argument_generation_wi/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.05328](https://arxiv.org/abs/2503.05328)  
 **代码**: [https://github.com/anaryegen/counter-argument-generation](https://github.com/anaryegen/counter-argument-generation)  

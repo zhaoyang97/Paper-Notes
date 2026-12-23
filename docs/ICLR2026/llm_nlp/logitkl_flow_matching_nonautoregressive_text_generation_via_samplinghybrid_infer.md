@@ -13,8 +13,12 @@ tags:
   - "Iterative Sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Logit-KL Flow Matching：用采样-混合推理做非自回归文本生成
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/](https://papernotes.org/ICLR2026/llm_nlp/logitkl_flow_matching_nonautoregressive_text_generation_via_samplinghybrid_infer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=scgtQSpROE](https://openreview.net/forum?id=scgtQSpROE)  
 **代码**: 待确认  

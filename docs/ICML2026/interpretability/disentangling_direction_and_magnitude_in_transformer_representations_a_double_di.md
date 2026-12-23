@@ -13,8 +13,12 @@ tags:
   - "注意力路径"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/disentangling_direction_and_magnitude_in_transformer_representations_a_double_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Direction and Magnitude in Transformer Representations: A Double Dissociation Through L2-Matched Perturbation Analysis
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/disentangling_direction_and_magnitude_in_transformer_representations_a_double_di/](https://papernotes.org/ICML2026/interpretability/disentangling_direction_and_magnitude_in_transformer_representations_a_double_di/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.11169](https://arxiv.org/abs/2602.11169)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "梯度噪声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/understanding_silent_data_corruption_in_llm_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Silent Data Corruption in LLM Training
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/understanding_silent_data_corruption_in_llm_training/](https://papernotes.org/ACL2025/llm_nlp/understanding_silent_data_corruption_in_llm_training/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12340](https://arxiv.org/abs/2502.12340)  
 **代码**: 无  

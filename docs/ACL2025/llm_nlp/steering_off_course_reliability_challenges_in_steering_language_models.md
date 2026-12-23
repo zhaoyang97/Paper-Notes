@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/steering_off_course_reliability_challenges_in_steering_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering off Course: Reliability Challenges in Steering Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/steering_off_course_reliability_challenges_in_steering_language_models/](https://papernotes.org/ACL2025/llm_nlp/steering_off_course_reliability_challenges_in_steering_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.04635](https://arxiv.org/abs/2504.04635)  
 **代码**: [github](https://github.com/patrickdasilva/steering-off-course)  

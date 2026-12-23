@@ -13,8 +13,12 @@ tags:
   - "推理时对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/odesteer_a_unified_ode-based_steering_framework_for_llm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODESteer: A Unified ODE-Based Steering Framework for LLM Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/odesteer_a_unified_ode-based_steering_framework_for_llm_alignment/](https://papernotes.org/ICLR2026/model_compression/odesteer_a_unified_ode-based_steering_framework_for_llm_alignment/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.17560](https://arxiv.org/abs/2602.17560)  
 **代码**: [项目页面](https://odesteer.github.io)  

@@ -8,8 +8,12 @@ tags:
   - "3D生成与编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/shapefusion_a_3d_diffusion_model_for_localized_shape_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShapeFusion: A 3D Diffusion Model for Localized Shape Editing
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/shapefusion_a_3d_diffusion_model_for_localized_shape_editing/](https://papernotes.org/ECCV2024/3d_generation/shapefusion_a_3d_diffusion_model_for_localized_shape_editing/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.19773](https://arxiv.org/abs/2403.19773)  
 **领域**: 3D生成与编辑  

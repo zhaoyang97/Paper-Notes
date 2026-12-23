@@ -12,8 +12,12 @@ tags:
   - "时空分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/tracking_and_understanding_object_transformations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracking and Understanding Object Transformations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/tracking_and_understanding_object_transformations/](https://papernotes.org/NeurIPS2025/video_understanding/tracking_and_understanding_object_transformations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04678](https://arxiv.org/abs/2511.04678)  
 **代码**: [有](https://tubelet-graph.github.io)  

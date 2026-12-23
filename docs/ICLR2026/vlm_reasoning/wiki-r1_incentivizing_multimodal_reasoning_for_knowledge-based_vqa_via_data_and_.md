@@ -13,8 +13,12 @@ tags:
   - "观测传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/wiki-r1_incentivizing_multimodal_reasoning_for_knowledge-based_vqa_via_data_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wiki-R1: Incentivizing Multimodal Reasoning for Knowledge-based VQA via Data and Sampling Curriculum
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/wiki-r1_incentivizing_multimodal_reasoning_for_knowledge-based_vqa_via_data_and_/](https://papernotes.org/ICLR2026/vlm_reasoning/wiki-r1_incentivizing_multimodal_reasoning_for_knowledge-based_vqa_via_data_and_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TH1Tgbjkm7](https://openreview.net/forum?id=TH1Tgbjkm7)  
 **代码**: 待确认  

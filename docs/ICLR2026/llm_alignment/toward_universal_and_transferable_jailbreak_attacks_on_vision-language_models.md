@@ -13,8 +13,12 @@ tags:
   - "可迁移攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/toward_universal_and_transferable_jailbreak_attacks_on_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Universal and Transferable Jailbreak Attacks on Vision-Language Models (UltraBreak)
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/toward_universal_and_transferable_jailbreak_attacks_on_vision-language_models/](https://papernotes.org/ICLR2026/llm_alignment/toward_universal_and_transferable_jailbreak_attacks_on_vision-language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01025](https://arxiv.org/abs/2602.01025)  
 **代码**: 有（GitHub）  

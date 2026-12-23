@@ -13,8 +13,12 @@ tags:
   - "视觉 grounding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/human-mme_a_holistic_evaluation_benchmark_for_human-centric_multimodal_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human-MME: A Holistic Evaluation Benchmark for Human-Centric Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/human-mme_a_holistic_evaluation_benchmark_for_human-centric_multimodal_large_lan/](https://papernotes.org/ICLR2026/multimodal_vlm/human-mme_a_holistic_evaluation_benchmark_for_human-centric_multimodal_large_lan/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4qIK0UV2Nt](https://openreview.net/forum?id=4qIK0UV2Nt)  
 **代码**: [https://github.com/Yuan-Hou/Human-MME](https://github.com/Yuan-Hou/Human-MME)  

@@ -13,8 +13,12 @@ tags:
   - "膨胀卷积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/fouriscale_a_frequency_perspective_on_training-free_high-resolution_image_synthe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FouriScale: A Frequency Perspective on Training-Free High-Resolution Image Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/fouriscale_a_frequency_perspective_on_training-free_high-resolution_image_synthe/](https://papernotes.org/ECCV2024/image_generation/fouriscale_a_frequency_perspective_on_training-free_high-resolution_image_synthe/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.12963](https://arxiv.org/abs/2403.12963)  
 **代码**: [GitHub](https://github.com/LeonHLJ/FouriScale)  

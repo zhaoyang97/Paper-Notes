@@ -13,8 +13,12 @@ tags:
   - "显著性图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/interpretable_motion-attentive_maps_spatio-temporally_localizing_concepts_in_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I'm a Map! Interpretable Motion-Attentive Maps: Spatio-Temporally Localizing Concepts in Video Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/interpretable_motion-attentive_maps_spatio-temporally_localizing_concepts_in_vid/](https://papernotes.org/CVPR2026/video_generation/interpretable_motion-attentive_maps_spatio-temporally_localizing_concepts_in_vid/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02919](https://arxiv.org/abs/2603.02919)  
 **代码**: [https://github.com/youngjun-jun/IMAP](https://github.com/youngjun-jun/IMAP)  

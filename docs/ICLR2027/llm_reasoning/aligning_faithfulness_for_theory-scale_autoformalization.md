@@ -13,8 +13,12 @@ tags:
   - "上下文欠定识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/aligning_faithfulness_for_theory-scale_autoformalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Faithfulness for Theory-Scale Autoformalization
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/aligning_faithfulness_for_theory-scale_autoformalization/](https://papernotes.org/ICLR2027/llm_reasoning/aligning_faithfulness_for_theory-scale_autoformalization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.18498](https://arxiv.org/abs/2610.18498)  
 **OpenReview**: [https://openreview.net/forum?id=dLw1nYoV9l](https://openreview.net/forum?id=dLw1nYoV9l)  

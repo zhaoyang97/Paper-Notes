@@ -13,8 +13,12 @@ tags:
   - "冗余分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/rethinking_llm_evaluation_can_we_evaluate_llms_with_200_less_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking LLM Evaluation: Can We Evaluate LLMs with 200× Less Data?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/rethinking_llm_evaluation_can_we_evaluate_llms_with_200_less_data/](https://papernotes.org/ICLR2026/llm_evaluation/rethinking_llm_evaluation_can_we_evaluate_llms_with_200_less_data/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lZlZjSxdio](https://openreview.net/forum?id=lZlZjSxdio)  
 **代码**: https://github.com/gszfwsb/EssenceBench  

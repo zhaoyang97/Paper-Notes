@@ -13,8 +13,12 @@ tags:
   - "动作对偶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/optimality_diagnostics_for_corrected_diffusion_and_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimality Diagnostics for Corrected Diffusion and Flow Models
 
+**网页版**: [https://papernotes.org/AAAI2027/image_generation/optimality_diagnostics_for_corrected_diffusion_and_flow_models/](https://papernotes.org/AAAI2027/image_generation/optimality_diagnostics_for_corrected_diffusion_and_flow_models/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.07068](https://arxiv.org/abs/2612.07068)  
 **领域**: 图像生成  

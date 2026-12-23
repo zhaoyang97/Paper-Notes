@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/training-free_personalization_via_retrieval_and_reasoning_on_fingerprints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Personalization via Retrieval and Reasoning on Fingerprints
+
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/training-free_personalization_via_retrieval_and_reasoning_on_fingerprints/](https://papernotes.org/ICCV2025/vlm_reasoning/training-free_personalization_via_retrieval_and_reasoning_on_fingerprints/)  
 
 ## 元信息
 - **会议**: ICCV 2025

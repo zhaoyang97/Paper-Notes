@@ -14,8 +14,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/dual_recursive_feedback_on_generation_and_appearance_latents_for_pose-robust_tex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Recursive Feedback on Generation and Appearance Latents for Pose-Robust Text-to-Image Diffusion
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/dual_recursive_feedback_on_generation_and_appearance_latents_for_pose-robust_tex/](https://papernotes.org/ICCV2025/image_generation/dual_recursive_feedback_on_generation_and_appearance_latents_for_pose-robust_tex/)  
 **会议**: ICCV 2025  
 **代码**: [GitHub](https://github.com/jwonkm/DRF)  
 **领域**: 图像生成  

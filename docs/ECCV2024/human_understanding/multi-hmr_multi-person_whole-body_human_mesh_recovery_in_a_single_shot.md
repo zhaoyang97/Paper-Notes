@@ -13,8 +13,12 @@ tags:
   - "合成数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/multi-hmr_multi-person_whole-body_human_mesh_recovery_in_a_single_shot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-HMR: Multi-Person Whole-Body Human Mesh Recovery in a Single Shot
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/multi-hmr_multi-person_whole-body_human_mesh_recovery_in_a_single_shot/](https://papernotes.org/ECCV2024/human_understanding/multi-hmr_multi-person_whole-body_human_mesh_recovery_in_a_single_shot/)  
 **会议**: ECCV 2024  
 **arXiv**: [2402.14654](https://arxiv.org/abs/2402.14654)  
 **代码**: [https://github.com/naver/multi-hmr](https://github.com/naver/multi-hmr)  

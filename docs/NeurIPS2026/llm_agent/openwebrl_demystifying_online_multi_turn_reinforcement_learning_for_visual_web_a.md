@@ -13,8 +13,12 @@ tags:
   - "真实网页导航"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenWebRL: Demystifying Online Multi-turn Reinforcement Learning for Visual Web Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/](https://papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.02031](https://arxiv.org/abs/2606.02031)  
 **OpenReview**: [https://openreview.net/forum?id=ZNrLliM4V4](https://openreview.net/forum?id=ZNrLliM4V4)  

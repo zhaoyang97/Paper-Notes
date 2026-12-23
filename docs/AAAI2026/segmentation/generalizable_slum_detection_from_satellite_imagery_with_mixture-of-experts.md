@@ -13,8 +13,12 @@ tags:
   - "域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/generalizable_slum_detection_from_satellite_imagery_with_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Slum Detection from Satellite Imagery with Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/generalizable_slum_detection_from_satellite_imagery_with_mixture-of-experts/](https://papernotes.org/AAAI2026/segmentation/generalizable_slum_detection_from_satellite_imagery_with_mixture-of-experts/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10300](https://arxiv.org/abs/2511.10300)  
 **代码**: [GitHub](https://github.com/DS4H-GIS/GRAM)  

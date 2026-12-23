@@ -13,8 +13,12 @@ tags:
   - "滚动推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/video_depth_without_video_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Depth Without Video Models
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/video_depth_without_video_models/](https://papernotes.org/CVPR2025/depth_stereo/video_depth_without_video_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19189](https://arxiv.org/abs/2411.19189)  
 **代码**: [https://rollingdepth.github.io](https://rollingdepth.github.io)  

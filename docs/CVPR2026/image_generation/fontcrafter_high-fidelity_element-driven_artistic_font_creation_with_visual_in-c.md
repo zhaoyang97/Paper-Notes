@@ -13,8 +13,12 @@ tags:
   - "风格控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/fontcrafter_high-fidelity_element-driven_artistic_font_creation_with_visual_in-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FontCrafter: High-Fidelity Element-Driven Artistic Font Creation with Visual In-Context Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/fontcrafter_high-fidelity_element-driven_artistic_font_creation_with_visual_in-c/](https://papernotes.org/CVPR2026/image_generation/fontcrafter_high-fidelity_element-driven_artistic_font_creation_with_visual_in-c/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22054](https://arxiv.org/abs/2603.22054)  
 **代码**: 无  

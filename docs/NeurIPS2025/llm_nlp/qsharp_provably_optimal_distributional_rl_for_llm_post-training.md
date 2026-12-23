@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/qsharp_provably_optimal_distributional_rl_for_llm_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q♯: Provably Optimal Distributional RL for LLM Post-Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/qsharp_provably_optimal_distributional_rl_for_llm_post-training/](https://papernotes.org/NeurIPS2025/llm_nlp/qsharp_provably_optimal_distributional_rl_for_llm_post-training/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.20548](https://arxiv.org/abs/2502.20548)  
 **代码**: [https://github.com/jinpz/q_sharp](https://github.com/jinpz/q_sharp)  

@@ -14,8 +14,12 @@ tags:
   - "facial landmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/all_in_one_unifying_deepfake_detection_tampering_localization_and_source_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All in One: Unifying Deepfake Detection, Tampering Localization, and Source Tracing with a Robust Landmark-Identity Watermark
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/all_in_one_unifying_deepfake_detection_tampering_localization_and_source_tracing/](https://papernotes.org/CVPR2026/human_understanding/all_in_one_unifying_deepfake_detection_tampering_localization_and_source_tracing/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.23523](https://arxiv.org/abs/2602.23523)  
 **代码**: [GitHub](https://github.com/vpsg-research/LIDMark)  

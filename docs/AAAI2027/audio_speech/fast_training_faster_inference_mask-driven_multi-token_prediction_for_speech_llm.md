@@ -12,8 +12,12 @@ tags:
   - "KV 缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/audio_speech/fast_training_faster_inference_mask-driven_multi-token_prediction_for_speech_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs
 
+**网页版**: [https://papernotes.org/AAAI2027/audio_speech/fast_training_faster_inference_mask-driven_multi-token_prediction_for_speech_llm/](https://papernotes.org/AAAI2027/audio_speech/fast_training_faster_inference_mask-driven_multi-token_prediction_for_speech_llm/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2612.06192](https://arxiv.org/abs/2612.06192)  
 **领域**: 音频/语音  

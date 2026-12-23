@@ -13,8 +13,12 @@ tags:
   - "浅层特征对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/learning_physics-based_full-body_human_reaching_and_grasping_from_brief_walking_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Physics-Based Full-Body Human Reaching and Grasping from Brief Walking References
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/learning_physics-based_full-body_human_reaching_and_grasping_from_brief_walking_/](https://papernotes.org/CVPR2025/robotics/learning_physics-based_full-body_human_reaching_and_grasping_from_brief_walking_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.07481](https://arxiv.org/abs/2503.07481)  
 **代码**: [https://liyitang22.github.io/phys-reach-grasp/](https://liyitang22.github.io/phys-reach-grasp/)  

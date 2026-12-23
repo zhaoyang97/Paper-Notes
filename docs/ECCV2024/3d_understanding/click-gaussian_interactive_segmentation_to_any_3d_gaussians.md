@@ -13,8 +13,12 @@ tags:
   - "视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/click-gaussian_interactive_segmentation_to_any_3d_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Click-Gaussian: Interactive Segmentation to Any 3D Gaussians
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/click-gaussian_interactive_segmentation_to_any_3d_gaussians/](https://papernotes.org/ECCV2024/3d_understanding/click-gaussian_interactive_segmentation_to_any_3d_gaussians/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.11793](https://arxiv.org/abs/2407.11793)  
 **代码**: [https://seokhunchoi.github.io/Click-Gaussian](https://seokhunchoi.github.io/Click-Gaussian) (项目页面)  

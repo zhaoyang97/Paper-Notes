@@ -13,8 +13,12 @@ tags:
   - "模型合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/composable_sparse_subnetworks_via_maximum-entropy_principle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composable Sparse Subnetworks via Maximum-Entropy Principle
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/composable_sparse_subnetworks_via_maximum-entropy_principle/](https://papernotes.org/ICLR2026/interpretability/composable_sparse_subnetworks_via_maximum-entropy_principle/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IHwx5ioIP2](https://openreview.net/forum?id=IHwx5ioIP2)  
 **代码**: https://github.com/FrancescoCaso/Composable-Sparse-Subnetworks-MaxEnt  

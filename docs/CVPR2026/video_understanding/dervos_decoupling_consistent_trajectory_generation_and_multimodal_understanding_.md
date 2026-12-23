@@ -13,8 +13,12 @@ tags:
   - "BEiT-3"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/dervos_decoupling_consistent_trajectory_generation_and_multimodal_understanding_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeRVOS: Decoupling Consistent Trajectory Generation and Multimodal Understanding for Referring Video Object Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/dervos_decoupling_consistent_trajectory_generation_and_multimodal_understanding_/](https://papernotes.org/CVPR2026/video_understanding/dervos_decoupling_consistent_trajectory_generation_and_multimodal_understanding_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_DeRVOS_Decoupling_Consistent_Trajectory_Generation_and_Multimodal_Understanding_for_Referring_CVPR_2026_paper.html)  
 **代码**: 未公开  

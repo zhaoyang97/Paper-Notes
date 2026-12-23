@@ -13,8 +13,12 @@ tags:
   - "自监督表征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/improving_autoregressive_video_modeling_with_history_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Autoregressive Video Modeling with History Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/improving_autoregressive_video_modeling_with_history_understanding/](https://papernotes.org/ICLR2026/video_generation/improving_autoregressive_video_modeling_with_history_understanding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kd2V5Bkw1D](https://openreview.net/forum?id=kd2V5Bkw1D)  
 **代码**: 待确认  

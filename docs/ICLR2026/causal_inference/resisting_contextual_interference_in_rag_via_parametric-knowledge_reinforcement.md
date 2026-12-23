@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resisting Contextual Interference in RAG via Parametric-Knowledge Reinforcement
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement/](https://papernotes.org/ICLR2026/causal_inference/resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement/)  
 **会议**: ICLR2026  
 **arXiv**: [2506.05154](https://arxiv.org/abs/2506.05154)  
 **代码**: [lcy80366872/knowledgeable-R1](https://github.com/lcy80366872/knowledgeable-R1)  

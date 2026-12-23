@@ -12,8 +12,12 @@ tags:
   - "双螺旋编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/helix_hybrid_encoding_with_learnable_identity_and_cross-dimensional_synthesis_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HELIX: Hybrid Encoding with Learnable Identity and Cross-dimensional Synthesis for Time Series Imputation
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/helix_hybrid_encoding_with_learnable_identity_and_cross-dimensional_synthesis_fo/](https://papernotes.org/ICML2026/time_series/helix_hybrid_encoding_with_learnable_identity_and_cross-dimensional_synthesis_fo/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.02278](https://arxiv.org/abs/2605.02278)  
 **代码**: https://github.com/milaogou/HELIX (已集成进 PyPOTS)  

@@ -13,8 +13,12 @@ tags:
   - "基准评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes
 
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes/](https://papernotes.org/ICLR2027/code_intelligence/4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.03715](https://arxiv.org/abs/2610.03715)  
 **代码**: [https://github.com/4DCodeBench/4DCodeBench](https://github.com/4DCodeBench/4DCodeBench)  

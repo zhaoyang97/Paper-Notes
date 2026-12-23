@@ -15,8 +15,12 @@ tags:
   - "可学习性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/davir_data_selection_via_implicit_reward_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DavIR: Data Selection via Implicit Reward for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/davir_data_selection_via_implicit_reward_for_large_language_models/](https://papernotes.org/ACL2025/llm_pretraining/davir_data_selection_via_implicit_reward_for_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2310.13008](https://arxiv.org/abs/2310.13008)  
 **代码**: 未公开  

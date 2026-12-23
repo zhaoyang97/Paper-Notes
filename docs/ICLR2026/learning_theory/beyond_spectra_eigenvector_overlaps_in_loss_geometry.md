@@ -17,8 +17,12 @@ tags:
   - "随机矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/beyond_spectra_eigenvector_overlaps_in_loss_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Spectra: Eigenvector Overlaps in Loss Geometry
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/beyond_spectra_eigenvector_overlaps_in_loss_geometry/](https://papernotes.org/ICLR2026/learning_theory/beyond_spectra_eigenvector_overlaps_in_loss_geometry/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ditBKIciC3](https://openreview.net/forum?id=ditBKIciC3)  
 **代码**: 待确认  

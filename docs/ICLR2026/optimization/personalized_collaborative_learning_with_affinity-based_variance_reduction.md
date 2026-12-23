@@ -13,8 +13,12 @@ tags:
   - "亲和度加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/personalized_collaborative_learning_with_affinity-based_variance_reduction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Collaborative Learning with Affinity-Based Variance Reduction
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/personalized_collaborative_learning_with_affinity-based_variance_reduction/](https://papernotes.org/ICLR2026/optimization/personalized_collaborative_learning_with_affinity-based_variance_reduction/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.16232](https://arxiv.org/abs/2510.16232)  
 **代码**: 无  

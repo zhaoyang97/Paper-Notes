@@ -13,8 +13,12 @@ tags:
   - "合成视图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DGazeNet: Generalizing 3D Gaze Estimation with Weak-Supervision from Synthetic Views
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/](https://papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/)  
 **会议**: ECCV 2024  
 **arXiv**: [2212.02997](https://arxiv.org/abs/2212.02997)  
 **代码**: [https://github.com/Vagver/3DGazeNet](https://github.com/Vagver/3DGazeNet)  

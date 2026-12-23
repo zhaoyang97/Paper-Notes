@@ -14,8 +14,12 @@ tags:
   - "多器官生物标记"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/marrying_generative_model_of_healthcare_events_with_digital_twin_of_social_deter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Marrying Generative Model of Healthcare Events with Digital Twin of Social Determinants of Health for Disease Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/marrying_generative_model_of_healthcare_events_with_digital_twin_of_social_deter/](https://papernotes.org/ICML2026/medical_imaging/marrying_generative_model_of_healthcare_events_with_digital_twin_of_social_deter/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09771](https://arxiv.org/abs/2605.09771)  
 **代码**: 无  

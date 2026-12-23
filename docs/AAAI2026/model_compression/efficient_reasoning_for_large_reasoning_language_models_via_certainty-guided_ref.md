@@ -13,8 +13,12 @@ tags:
   - "大型推理模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/efficient_reasoning_for_large_reasoning_language_models_via_certainty-guided_ref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Reasoning for Large Reasoning Language Models via Certainty-Guided Reflection Suppression
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/efficient_reasoning_for_large_reasoning_language_models_via_certainty-guided_ref/](https://papernotes.org/AAAI2026/model_compression/efficient_reasoning_for_large_reasoning_language_models_via_certainty-guided_ref/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.05337](https://arxiv.org/abs/2508.05337)  
 **代码**: 无  

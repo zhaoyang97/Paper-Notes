@@ -13,8 +13,12 @@ tags:
   - "量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/spiking_brain_compression_post-training_second-order_compression_for_spiking_neu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spiking Brain Compression: Post-Training Second-Order Compression for Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/spiking_brain_compression_post-training_second-order_compression_for_spiking_neu/](https://papernotes.org/NeurIPS2025/model_compression/spiking_brain_compression_post-training_second-order_compression_for_spiking_neu/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03996](https://arxiv.org/abs/2506.03996)  
 **代码**: 暂无  

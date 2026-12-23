@@ -13,8 +13,12 @@ tags:
   - "可微分渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/fluidnexus_3d_fluid_reconstruction_and_prediction_from_a_single_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FluidNexus: 3D Fluid Reconstruction and Prediction from a Single Video
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/fluidnexus_3d_fluid_reconstruction_and_prediction_from_a_single_video/](https://papernotes.org/CVPR2025/3d_reconstruction/fluidnexus_3d_fluid_reconstruction_and_prediction_from_a_single_video/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.04720](https://arxiv.org/abs/2503.04720)  
 **代码**: [https://yuegao.me/FluidNexus](https://yuegao.me/FluidNexus)  

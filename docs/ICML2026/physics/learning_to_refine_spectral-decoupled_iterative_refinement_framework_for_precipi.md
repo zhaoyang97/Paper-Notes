@@ -13,8 +13,12 @@ tags:
   - "功率谱密度损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/learning_to_refine_spectral-decoupled_iterative_refinement_framework_for_precipi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Refine: Spectral-Decoupled Iterative Refinement Framework for Precipitation Nowcasting
 
+**网页版**: [https://papernotes.org/ICML2026/physics/learning_to_refine_spectral-decoupled_iterative_refinement_framework_for_precipi/](https://papernotes.org/ICML2026/physics/learning_to_refine_spectral-decoupled_iterative_refinement_framework_for_precipi/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02661](https://arxiv.org/abs/2606.02661)  
 **代码**: https://github.com/RuntimeWarning/SDIR  

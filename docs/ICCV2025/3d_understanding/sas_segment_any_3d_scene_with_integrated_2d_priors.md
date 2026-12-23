@@ -13,8 +13,12 @@ tags:
   - "模型能力构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAS: Segment Any 3D Scene with Integrated 2D Priors
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/](https://papernotes.org/ICCV2025/3d_understanding/sas_segment_any_3d_scene_with_integrated_2d_priors/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.08512](https://arxiv.org/abs/2503.08512)  
 **代码**: [项目页面](https://peoplelu.github.io/SAS.github.io)  

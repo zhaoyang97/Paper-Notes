@@ -13,8 +13,12 @@ tags:
   - "Grid Pattern"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/vlm_efficiency/mminference_accelerating_pre-filling_for_long-context_vlms_via_modality-aware_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMInference: Accelerating Pre-filling for Long-Context VLMs via Modality-Aware Permutation Sparse Attention
 
+**网页版**: [https://papernotes.org/ICML2025/vlm_efficiency/mminference_accelerating_pre-filling_for_long-context_vlms_via_modality-aware_pe/](https://papernotes.org/ICML2025/vlm_efficiency/mminference_accelerating_pre-filling_for_long-context_vlms_via_modality-aware_pe/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.16083](https://arxiv.org/abs/2504.16083)  
 **代码**: [https://aka.ms/MMInference](https://aka.ms/MMInference)  

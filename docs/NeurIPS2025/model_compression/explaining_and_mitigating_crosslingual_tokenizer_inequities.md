@@ -14,8 +14,12 @@ tags:
   - "压缩率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/explaining_and_mitigating_crosslingual_tokenizer_inequities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining and Mitigating Crosslingual Tokenizer Inequities
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/explaining_and_mitigating_crosslingual_tokenizer_inequities/](https://papernotes.org/NeurIPS2025/model_compression/explaining_and_mitigating_crosslingual_tokenizer_inequities/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21909](https://arxiv.org/abs/2510.21909)  
 **代码**: [MonTok](https://huggingface.co/datasets/catherinearnett/montok)  

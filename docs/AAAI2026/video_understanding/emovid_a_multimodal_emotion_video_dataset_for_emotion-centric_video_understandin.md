@@ -13,8 +13,12 @@ tags:
   - "情感计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/emovid_a_multimodal_emotion_video_dataset_for_emotion-centric_video_understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmoVid: A Multimodal Emotion Video Dataset for Emotion-Centric Video Understanding and Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/emovid_a_multimodal_emotion_video_dataset_for_emotion-centric_video_understandin/](https://papernotes.org/AAAI2026/video_understanding/emovid_a_multimodal_emotion_video_dataset_for_emotion-centric_video_understandin/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.11002](https://arxiv.org/abs/2511.11002)  
 **代码**: [https://zane-zyqiu.github.io/EmoVid](https://zane-zyqiu.github.io/EmoVid) (Project Page)  

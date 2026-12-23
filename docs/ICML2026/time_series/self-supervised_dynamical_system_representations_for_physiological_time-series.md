@@ -13,8 +13,12 @@ tags:
   - "可迁移表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/self-supervised_dynamical_system_representations_for_physiological_time-series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Dynamical System Representations for Physiological Time-Series
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/self-supervised_dynamical_system_representations_for_physiological_time-series/](https://papernotes.org/ICML2026/time_series/self-supervised_dynamical_system_representations_for_physiological_time-series/)  
 **会议**: ICML2026  
 **arXiv**: [2512.00239](https://arxiv.org/abs/2512.00239)  
 **代码**: [github.com/yenhochen/PULSE](https://github.com/yenhochen/PULSE)  

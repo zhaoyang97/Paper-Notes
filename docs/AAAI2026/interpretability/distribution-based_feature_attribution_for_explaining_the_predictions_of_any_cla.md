@@ -13,8 +13,12 @@ tags:
   - "分布方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/distribution-based_feature_attribution_for_explaining_the_predictions_of_any_cla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution-Based Feature Attribution for Explaining the Predictions of Any Classifier
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/distribution-based_feature_attribution_for_explaining_the_predictions_of_any_cla/](https://papernotes.org/AAAI2026/interpretability/distribution-based_feature_attribution_for_explaining_the_predictions_of_any_cla/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2511.09332](https://arxiv.org/abs/2511.09332)  
 **代码**: 无  

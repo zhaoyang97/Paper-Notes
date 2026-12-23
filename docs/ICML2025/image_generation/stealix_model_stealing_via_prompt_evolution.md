@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/stealix_model_stealing_via_prompt_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stealix: Model Stealing via Prompt Evolution
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/stealix_model_stealing_via_prompt_evolution/](https://papernotes.org/ICML2025/image_generation/stealix_model_stealing_via_prompt_evolution/)  
 **会议**: ICML2025  
 **arXiv**: [2506.05867](https://arxiv.org/abs/2506.05867)  
 **代码**: [https://zhixiongzh.github.io/stealix/](https://zhixiongzh.github.io/stealix/) (项目页面)  

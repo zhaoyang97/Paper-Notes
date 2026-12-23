@@ -13,8 +13,12 @@ tags:
   - "集成模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/tackling_heavy-tailed_q-value_bias_in_offline-to-online_reinforcement_learning_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tackling Heavy-Tailed Q-Value Bias in Offline-to-Online Reinforcement Learning with Laplace-Robust Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/tackling_heavy-tailed_q-value_bias_in_offline-to-online_reinforcement_learning_w/](https://papernotes.org/ICLR2026/reinforcement_learning/tackling_heavy-tailed_q-value_bias_in_offline-to-online_reinforcement_learning_w/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I7UK5qHNBL](https://openreview.net/forum?id=I7UK5qHNBL)  
 **代码**: https://github.com/USTC-AI4EEE/LAROO  

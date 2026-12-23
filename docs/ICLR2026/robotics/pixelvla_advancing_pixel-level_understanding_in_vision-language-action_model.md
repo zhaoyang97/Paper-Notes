@@ -13,8 +13,12 @@ tags:
   - "视觉运动指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/pixelvla_advancing_pixel-level_understanding_in_vision-language-action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PixelVLA: Advancing Pixel-level Understanding in Vision-Language-Action Model
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/pixelvla_advancing_pixel-level_understanding_in_vision-language-action_model/](https://papernotes.org/ICLR2026/robotics/pixelvla_advancing_pixel-level_understanding_in_vision-language-action_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7M6ryCABIc](https://openreview.net/forum?id=7M6ryCABIc)  
 **论文**: [Project Page](https://wenqiliang.github.io/PixelVLA/)  

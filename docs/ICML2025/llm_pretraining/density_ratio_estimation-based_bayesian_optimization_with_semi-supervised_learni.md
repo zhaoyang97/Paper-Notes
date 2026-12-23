@@ -13,8 +13,12 @@ tags:
   - "Label Spreading"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/density_ratio_estimation-based_bayesian_optimization_with_semi-supervised_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Density Ratio Estimation-based Bayesian Optimization with Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/density_ratio_estimation-based_bayesian_optimization_with_semi-supervised_learni/](https://papernotes.org/ICML2025/llm_pretraining/density_ratio_estimation-based_bayesian_optimization_with_semi-supervised_learni/)  
 **会议**: ICML2025  
 **arXiv**: [2305.15612](https://arxiv.org/abs/2305.15612)  
 **代码**: [https://github.com/jungtaekkim/bayeso](https://github.com/jungtaekkim/bayeso)  

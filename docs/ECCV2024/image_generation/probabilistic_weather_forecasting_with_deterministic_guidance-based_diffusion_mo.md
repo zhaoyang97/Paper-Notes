@@ -13,8 +13,12 @@ tags:
   - "截断扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Weather Forecasting with Deterministic Guidance-Based Diffusion Model
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/](https://papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.02819](https://arxiv.org/abs/2312.02819)  
 **代码**: [https://github.com/DongGeun-Yoon/DGDM](https://github.com/DongGeun-Yoon/DGDM)  

@@ -12,8 +12,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/concept-based_unsupervised_domain_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-Based Unsupervised Domain Adaptation
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/concept-based_unsupervised_domain_adaptation/](https://papernotes.org/ICML2025/interpretability/concept-based_unsupervised_domain_adaptation/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.05195](https://arxiv.org/abs/2505.05195)  
 **代码**: 无  

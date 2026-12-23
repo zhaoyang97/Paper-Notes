@@ -13,8 +13,12 @@ tags:
   - "伪装目标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/uav-cb_a_complex-background_rgb-t_dataset_and_local_frequency_bridge_network_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UAV-CB: A Complex-Background RGB-T Dataset and Local Frequency Bridge Network for UAV Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/uav-cb_a_complex-background_rgb-t_dataset_and_local_frequency_bridge_network_for/](https://papernotes.org/CVPR2026/object_detection/uav-cb_a_complex-background_rgb-t_dataset_and_local_frequency_bridge_network_for/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_UAV-CB_A_Complex-Background_RGB-T_Dataset_and_Local_Frequency_Bridge_Network_CVPR_2026_paper.html)  
 **代码**: https://github.com/hye999/UAV-CB （数据集将公开）  

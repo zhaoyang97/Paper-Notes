@@ -13,8 +13,12 @@ tags:
   - "模仿学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/action-geometry_prediction_with_3d_geometric_prior_for_bimanual_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAP: Action-Geometry Prediction with 3D Geometric Prior for Bimanual Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/action-geometry_prediction_with_3d_geometric_prior_for_bimanual_manipulation/](https://papernotes.org/CVPR2026/robotics/action-geometry_prediction_with_3d_geometric_prior_for_bimanual_manipulation/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.23814](https://arxiv.org/abs/2602.23814)  
 **代码**: [https://github.com/Chongyang-99/GAP.git](https://github.com/Chongyang-99/GAP.git)  

@@ -13,8 +13,12 @@ tags:
   - "推理时对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/ethicmind_a_risk-aware_framework_for_ethical-emotional_alignment_in_multi-turn_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETHICMIND: A Risk-Aware Framework for Ethical-Emotional Alignment in Multi-Turn Dialogue
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/ethicmind_a_risk-aware_framework_for_ethical-emotional_alignment_in_multi-turn_d/](https://papernotes.org/ACL2026/llm_nlp/ethicmind_a_risk-aware_framework_for_ethical-emotional_alignment_in_multi-turn_d/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.09265](https://arxiv.org/abs/2604.09265)  
 **代码**: 无  

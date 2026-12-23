@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeCrash: Exposing LLM Fragility to Misleading Natural Language in Code Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin/](https://papernotes.org/NeurIPS2025/code_intelligence/codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.14119](https://arxiv.org/abs/2504.14119)  
 **代码**: [Website](https://cuhk-arise.github.io/CodeCrash/)  

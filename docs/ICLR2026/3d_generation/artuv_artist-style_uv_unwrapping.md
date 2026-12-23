@@ -13,8 +13,12 @@ tags:
   - "网格参数化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/artuv_artist-style_uv_unwrapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArtUV: Artist-style UV Unwrapping
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/artuv_artist-style_uv_unwrapping/](https://papernotes.org/ICLR2026/3d_generation/artuv_artist-style_uv_unwrapping/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LN7VQ3ed1t](https://openreview.net/forum?id=LN7VQ3ed1t)  
 **代码**: 待确认  

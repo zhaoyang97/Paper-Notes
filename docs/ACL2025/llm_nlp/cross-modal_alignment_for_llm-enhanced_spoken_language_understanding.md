@@ -13,8 +13,12 @@ tags:
   - "SLU"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cross-modal_alignment_for_llm-enhanced_spoken_language_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Alignment for LLM-Enhanced Spoken Language Understanding
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cross-modal_alignment_for_llm-enhanced_spoken_language_understanding/](https://papernotes.org/ACL2025/llm_nlp/cross-modal_alignment_for_llm-enhanced_spoken_language_understanding/)  
 **会议**: ACL 2025  
 **领域**: LLM/NLP  
 **关键词**: 跨模态对齐, 大语言模型, 口语理解, 语音-文本对齐, SLU

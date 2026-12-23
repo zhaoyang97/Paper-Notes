@@ -14,8 +14,12 @@ tags:
   - "自监督预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/geochemad_benchmarking_unsupervised_geochemical_anomaly_detection_for_mineral_ex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoChemAD: Benchmarking Unsupervised Geochemical Anomaly Detection for Mineral Exploration
 
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/geochemad_benchmarking_unsupervised_geochemical_anomaly_detection_for_mineral_ex/](https://papernotes.org/CVPR2025/remote_sensing/geochemad_benchmarking_unsupervised_geochemical_anomaly_detection_for_mineral_ex/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13068](https://arxiv.org/abs/2603.13068)  
 **代码**: [GitHub](https://github.com/yihaoding/geochemad)  

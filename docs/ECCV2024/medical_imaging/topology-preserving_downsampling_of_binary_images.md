@@ -13,8 +13,12 @@ tags:
   - "分割掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/topology-preserving_downsampling_of_binary_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topology-Preserving Downsampling of Binary Images
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/topology-preserving_downsampling_of_binary_images/](https://papernotes.org/ECCV2024/medical_imaging/topology-preserving_downsampling_of_binary_images/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.17786](https://arxiv.org/abs/2407.17786)  
 **代码**: [https://github.com/pengchihan/BinaryImageDownsampling](https://github.com/pengchihan/BinaryImageDownsampling)  

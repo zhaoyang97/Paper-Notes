@@ -13,8 +13,12 @@ tags:
   - "近等距"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/statistical_and_structural_identifiability_in_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical and Structural Identifiability in Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/statistical_and_structural_identifiability_in_representation_learning/](https://papernotes.org/ICLR2026/learning_theory/statistical_and_structural_identifiability_in_representation_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Wa3cfE3Iay](https://openreview.net/forum?id=Wa3cfE3Iay)  
 **领域**: 表示学习理论 / 可辨识性  

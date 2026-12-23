@@ -13,8 +13,12 @@ tags:
   - "LPIPS 感知隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Pixels to Privacy-Sensitive Features: An Information-Theoretic Framework for Reconstruction Bounds
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for/](https://papernotes.org/ICLR2027/llm_safety/from_pixels_to_privacy-sensitive_features_an_information-theoretic_framework_for/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.13768](https://arxiv.org/abs/2610.13768)  
 **OpenReview**: [https://openreview.net/forum?id=SRoOGSmAlw](https://openreview.net/forum?id=SRoOGSmAlw)  

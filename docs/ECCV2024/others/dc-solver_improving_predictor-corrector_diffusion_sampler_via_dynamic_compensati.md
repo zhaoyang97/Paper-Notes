@@ -12,8 +12,12 @@ tags:
   - "Dynamic Compensation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/dc-solver_improving_predictor-corrector_diffusion_sampler_via_dynamic_compensati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DC-Solver: Improving Predictor-Corrector Diffusion Sampler via Dynamic Compensation
 
+**网页版**: [https://papernotes.org/ECCV2024/others/dc-solver_improving_predictor-corrector_diffusion_sampler_via_dynamic_compensati/](https://papernotes.org/ECCV2024/others/dc-solver_improving_predictor-corrector_diffusion_sampler_via_dynamic_compensati/)  
 **会议**: ECCV2024  
 **arXiv**: [2409.03755](https://arxiv.org/abs/2409.03755)  
 **代码**: [wl-zhao/DC-Solver](https://github.com/wl-zhao/DC-Solver)  

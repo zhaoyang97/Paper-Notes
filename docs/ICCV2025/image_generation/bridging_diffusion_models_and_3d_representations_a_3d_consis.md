@@ -13,8 +13,12 @@ tags:
   - "去噪引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/bridging_diffusion_models_and_3d_representations_a_3d_consis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DSR: Bridging Diffusion Models and 3D Representations for 3D Consistent Super-Resolution
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/bridging_diffusion_models_and_3d_representations_a_3d_consis/](https://papernotes.org/ICCV2025/image_generation/bridging_diffusion_models_and_3d_representations_a_3d_consis/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.04090](https://arxiv.org/abs/2508.04090)  
 **代码**: [https://consistent3dsr.github.io/](https://consistent3dsr.github.io/)  

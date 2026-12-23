@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/latent_visual_diffusion_reasoning_with_monte_carlo_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Visual Diffusion Reasoning with Monte Carlo Tree Search
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/latent_visual_diffusion_reasoning_with_monte_carlo_tree_search/](https://papernotes.org/ECCV2026/vlm_reasoning/latent_visual_diffusion_reasoning_with_monte_carlo_tree_search/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.27988](https://arxiv.org/abs/2606.27988)  
 **代码**: [https://github.com/XiruiTeng/LVDR_Official.git](https://github.com/XiruiTeng/LVDR_Official.git)  

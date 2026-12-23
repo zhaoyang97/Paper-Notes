@@ -13,8 +13,12 @@ tags:
   - "分段感知3D旋转位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/bernini_latent_semantic_planning_for_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bernini: Latent Semantic Planning for Video Diffusion
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/bernini_latent_semantic_planning_for_video_diffusion/](https://papernotes.org/NeurIPS2026/video_generation/bernini_latent_semantic_planning_for_video_diffusion/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22344](https://arxiv.org/abs/2605.22344)  
 **OpenReview**: [https://openreview.net/forum?id=GDdIbzbPVF](https://openreview.net/forum?id=GDdIbzbPVF)  

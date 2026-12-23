@@ -13,8 +13,12 @@ tags:
   - "基准评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos
 
+**网页版**: [https://papernotes.org/ICLR2027/aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos/](https://papernotes.org/ICLR2027/aigc_detection/verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.30866](https://arxiv.org/abs/2610.30866)  
 **OpenReview**: [https://openreview.net/forum?id=vBotEFNJy9](https://openreview.net/forum?id=vBotEFNJy9)  

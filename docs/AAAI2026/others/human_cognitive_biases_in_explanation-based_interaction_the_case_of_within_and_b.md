@@ -12,8 +12,12 @@ tags:
   - "XIL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/human_cognitive_biases_in_explanation-based_interaction_the_case_of_within_and_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Cognitive Biases in Explanation-based Interaction: The Case of Within and Between Session Order Effect
 
+**网页版**: [https://papernotes.org/AAAI2026/others/human_cognitive_biases_in_explanation-based_interaction_the_case_of_within_and_b/](https://papernotes.org/AAAI2026/others/human_cognitive_biases_in_explanation-based_interaction_the_case_of_within_and_b/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.04764](https://arxiv.org/abs/2512.04764)  
 **代码**: 无  

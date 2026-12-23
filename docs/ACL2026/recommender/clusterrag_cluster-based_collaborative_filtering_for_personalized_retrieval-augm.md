@@ -13,8 +13,12 @@ tags:
   - "LaMP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClusterRAG: Cluster-Based Collaborative Filtering for Personalized Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm/](https://papernotes.org/ACL2026/recommender/clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm/)  
 **会议**: ACL2026  
 **arXiv**: [2605.18769](https://arxiv.org/abs/2605.18769)  
 **代码**: https://github.com/academicprojects44/anonymous  

@@ -13,8 +13,12 @@ tags:
   - "benchmark refinement"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/timelens_rethinking_video_temporal_grounding_with_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeLens: Rethinking Video Temporal Grounding with Multimodal LLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/timelens_rethinking_video_temporal_grounding_with_multimodal_llms/](https://papernotes.org/CVPR2026/multimodal_vlm/timelens_rethinking_video_temporal_grounding_with_multimodal_llms/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.14698](https://arxiv.org/abs/2512.14698)  
 **代码**: [timelens-arc-lab.github.io](https://timelens-arc-lab.github.io/)  

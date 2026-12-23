@@ -13,8 +13,12 @@ tags:
   - "IPCC报告"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/causal_inference/climatecause_complex_and_implicit_causal_structures_in_climate_reports/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClimateCause: Complex and Implicit Causal Structures in Climate Reports
 
+**网页版**: [https://papernotes.org/ACL2026/causal_inference/climatecause_complex_and_implicit_causal_structures_in_climate_reports/](https://papernotes.org/ACL2026/causal_inference/climatecause_complex_and_implicit_causal_structures_in_climate_reports/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.14856](https://arxiv.org/abs/2604.14856)  
 **代码**: [GitHub](https://github.com/laallein/ClimateCause)  

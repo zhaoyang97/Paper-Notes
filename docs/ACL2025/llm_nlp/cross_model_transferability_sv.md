@@ -13,8 +13,12 @@ tags:
   - "LLM interpretability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cross_model_transferability_sv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-model Transferability among Large Language Models on the Platonic Representations of Concepts
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cross_model_transferability_sv/](https://papernotes.org/ACL2025/llm_nlp/cross_model_transferability_sv/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.02009](https://arxiv.org/abs/2501.02009)  
 **代码**: 无  

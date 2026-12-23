@@ -13,8 +13,12 @@ tags:
   - "zCDP 组合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/mind_the_gap_mixtures_of_gaussians_in_approximate_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: Mixtures of Gaussians in Approximate Differential Privacy
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/mind_the_gap_mixtures_of_gaussians_in_approximate_differential_privacy/](https://papernotes.org/ICML2026/llm_safety/mind_the_gap_mixtures_of_gaussians_in_approximate_differential_privacy/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28078](https://arxiv.org/abs/2605.28078)  
 **代码**: https://github.com/selvi-aras/MindTheGap  

@@ -13,8 +13,12 @@ tags:
   - "音素嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/probing_subphonemes_in_morphology_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Subphonemes in Morphology Models
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/probing_subphonemes_in_morphology_models/](https://papernotes.org/ACL2025/interpretability/probing_subphonemes_in_morphology_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.11297](https://arxiv.org/abs/2505.11297)  
 **代码**: [有](https://github.com/MeLeLBGU/probing-subphonemes)  

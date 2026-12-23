@@ -13,8 +13,12 @@ tags:
   - "全局姿态感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Rotation-Invariant 3D Learning with Global Pose Awareness and Attention Mechanisms
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/](https://papernotes.org/AAAI2026/3d_understanding/enhancing_rotation-invariant_3d_learning_with_global_pose_awareness_and_attentio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08833](https://arxiv.org/abs/2511.08833)  
 **代码**: [GitHub](https://github.com/jiaxunguo/EnRI-GAM)  

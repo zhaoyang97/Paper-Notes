@@ -13,8 +13,12 @@ tags:
   - "二阶预条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/hippotune_a_hippocampal_associative_loopinspired_fine-tuning_method_for_continua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HippoTune: A Hippocampal Associative Loop–Inspired Fine-Tuning Method for Continual Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/others/hippotune_a_hippocampal_associative_loopinspired_fine-tuning_method_for_continua/](https://papernotes.org/ICLR2026/others/hippotune_a_hippocampal_associative_loopinspired_fine-tuning_method_for_continua/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MtDiLnnYgm](https://openreview.net/forum?id=MtDiLnnYgm)  
 **代码**: [https://github.com/yan4xi1/HippoTune](https://github.com/yan4xi1/HippoTune)  

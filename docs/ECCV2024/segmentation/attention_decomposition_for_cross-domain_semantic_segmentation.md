@@ -13,8 +13,12 @@ tags:
   - "域自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/attention_decomposition_for_cross-domain_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Decomposition for Cross-Domain Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/attention_decomposition_for_cross-domain_semantic_segmentation/](https://papernotes.org/ECCV2024/segmentation/attention_decomposition_for_cross-domain_semantic_segmentation/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/helq2612/ADFormer](https://github.com/helq2612/ADFormer)  
 **领域**: 语义分割 / 域自适应  

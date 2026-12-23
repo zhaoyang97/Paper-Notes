@@ -12,8 +12,12 @@ tags:
   - "校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/sampling_control_for_imbalanced_calibration_in_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sampling Control for Imbalanced Calibration in Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/others/sampling_control_for_imbalanced_calibration_in_semi-supervised_learning/](https://papernotes.org/AAAI2026/others/sampling_control_for_imbalanced_calibration_in_semi-supervised_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18773](https://arxiv.org/abs/2511.18773)  
 **代码**: [https://github.com/Sheldon04/SC-SSL](https://github.com/Sheldon04/SC-SSL)  

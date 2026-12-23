@@ -13,8 +13,12 @@ tags:
   - "层剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/activating_distributed_visual_region_within_llms_for_efficient_and_effective_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Activating Distributed Visual Region within LLMs for Efficient and Effective Vision-Language Training and Inference
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/activating_distributed_visual_region_within_llms_for_efficient_and_effective_vis/](https://papernotes.org/ACL2025/multimodal_vlm/activating_distributed_visual_region_within_llms_for_efficient_and_effective_vis/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.12785](https://arxiv.org/abs/2412.12785)  
 **代码**: 无  

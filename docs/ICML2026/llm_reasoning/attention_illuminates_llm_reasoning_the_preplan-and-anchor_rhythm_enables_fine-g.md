@@ -13,8 +13,12 @@ tags:
   - "token级优势"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/attention_illuminates_llm_reasoning_the_preplan-and-anchor_rhythm_enables_fine-g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Illuminates LLM Reasoning: The Preplan-and-Anchor Rhythm Enables Fine-Grained Policy Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/attention_illuminates_llm_reasoning_the_preplan-and-anchor_rhythm_enables_fine-g/](https://papernotes.org/ICML2026/llm_reasoning/attention_illuminates_llm_reasoning_the_preplan-and-anchor_rhythm_enables_fine-g/)  
 **会议**: ICML2026  
 **arXiv**: [2510.13554](https://arxiv.org/abs/2510.13554)  
 **代码**: 待确认  

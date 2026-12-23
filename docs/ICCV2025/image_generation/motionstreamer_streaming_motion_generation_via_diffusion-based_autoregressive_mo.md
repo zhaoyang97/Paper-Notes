@@ -7,8 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/motionstreamer_streaming_motion_generation_via_diffusion-based_autoregressive_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionStreamer: Streaming Motion Generation via Diffusion-based Autoregressive Model in Causal Latent Space
 
+> **网页版**: [https://papernotes.org/ICCV2025/image_generation/motionstreamer_streaming_motion_generation_via_diffusion-based_autoregressive_mo/](https://papernotes.org/ICCV2025/image_generation/motionstreamer_streaming_motion_generation_via_diffusion-based_autoregressive_mo/)  
 > **会议**: ICCV 2025
 > **arXiv**: [2503.15451](https://arxiv.org/abs/2503.15451)
 > **代码**: [项目页面](https://zju3dv.github.io/MotionStreamer/)

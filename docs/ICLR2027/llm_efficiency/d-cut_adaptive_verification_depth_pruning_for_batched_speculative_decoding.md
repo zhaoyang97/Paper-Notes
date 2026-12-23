@@ -13,8 +13,12 @@ tags:
   - "运行时自适应调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-cut: Adaptive Verification Depth Pruning for Batched Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/](https://papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.14647](https://arxiv.org/abs/2607.14647)  
 **OpenReview**: [https://openreview.net/forum?id=CacgTMv4l5](https://openreview.net/forum?id=CacgTMv4l5)  

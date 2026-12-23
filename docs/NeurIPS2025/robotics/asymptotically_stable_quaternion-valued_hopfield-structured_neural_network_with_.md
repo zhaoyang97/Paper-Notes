@@ -13,8 +13,12 @@ tags:
   - "robotic path planning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/asymptotically_stable_quaternion-valued_hopfield-structured_neural_network_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asymptotically Stable Quaternionic Hopfield Structured Neural Network with Supervised Projection-based Manifold Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/asymptotically_stable_quaternion-valued_hopfield-structured_neural_network_with_/](https://papernotes.org/NeurIPS2025/robotics/asymptotically_stable_quaternion-valued_hopfield-structured_neural_network_with_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16607](https://arxiv.org/abs/2510.16607)  
 **代码**: 无  

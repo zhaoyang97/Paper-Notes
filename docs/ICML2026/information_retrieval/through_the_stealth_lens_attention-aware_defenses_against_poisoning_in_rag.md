@@ -13,8 +13,12 @@ tags:
   - "自适应攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Through the Stealth Lens: Attention-Aware Defenses Against Poisoning in RAG
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag/](https://papernotes.org/ICML2026/information_retrieval/through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.04390](https://arxiv.org/abs/2506.04390)  
 **代码**: https://github.com/sarthak-choudhary/Stealthy_Attacks_Against_RAG (有)  

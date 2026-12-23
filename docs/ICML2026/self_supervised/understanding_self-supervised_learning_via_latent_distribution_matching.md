@@ -12,8 +12,12 @@ tags:
   - "Kalman 预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/understanding_self-supervised_learning_via_latent_distribution_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Self-Supervised Learning via Latent Distribution Matching
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/understanding_self-supervised_learning_via_latent_distribution_matching/](https://papernotes.org/ICML2026/self_supervised/understanding_self-supervised_learning_via_latent_distribution_matching/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.03517](https://arxiv.org/abs/2605.03517)  
 **代码**: 无  

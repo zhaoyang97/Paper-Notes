@@ -13,8 +13,12 @@ tags:
   - "主动查询"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/bayesian_inference_for_correlated_human_experts_and_classifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Inference for Correlated Human Experts and Classifiers
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/bayesian_inference_for_correlated_human_experts_and_classifiers/](https://papernotes.org/ICML2025/medical_imaging/bayesian_inference_for_correlated_human_experts_and_classifiers/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.05636](https://arxiv.org/abs/2506.05636)  
 **代码**: [https://github.com/markellekelly/consensus](https://github.com/markellekelly/consensus)  

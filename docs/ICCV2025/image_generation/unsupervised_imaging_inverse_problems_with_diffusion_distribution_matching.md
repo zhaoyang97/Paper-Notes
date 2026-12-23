@@ -13,8 +13,12 @@ tags:
   - "前向模型学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/unsupervised_imaging_inverse_problems_with_diffusion_distribution_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Imaging Inverse Problems with Diffusion Distribution Matching
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/unsupervised_imaging_inverse_problems_with_diffusion_distribution_matching/](https://papernotes.org/ICCV2025/image_generation/unsupervised_imaging_inverse_problems_with_diffusion_distribution_matching/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.14605](https://arxiv.org/abs/2506.14605)  
 **代码**: [https://github.com/inria-thoth/ddm4ip](https://github.com/inria-thoth/ddm4ip)  

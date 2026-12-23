@@ -13,8 +13,12 @@ tags:
   - "张量积耦合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/rotation-invariant_spherical_watermarking_via_third-order_so3_representation_cou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rotation-Invariant Spherical Watermarking via Third-Order SO(3) Representation Coupling
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/rotation-invariant_spherical_watermarking_via_third-order_so3_representation_cou/](https://papernotes.org/ICML2026/llm_safety/rotation-invariant_spherical_watermarking_via_third-order_so3_representation_cou/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26702](https://arxiv.org/abs/2605.26702)  
 **代码**: 论文中标注 "Code is available here"，arXiv 页待确认  

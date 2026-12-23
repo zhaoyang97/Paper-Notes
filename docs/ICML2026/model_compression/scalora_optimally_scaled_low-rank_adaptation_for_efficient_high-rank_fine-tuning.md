@@ -13,8 +13,12 @@ tags:
   - "ScaLoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/scalora_optimally_scaled_low-rank_adaptation_for_efficient_high-rank_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaLoRA: Optimally Scaled Low-Rank Adaptation for Efficient High-Rank Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/scalora_optimally_scaled_low-rank_adaptation_for_efficient_high-rank_fine-tuning/](https://papernotes.org/ICML2026/model_compression/scalora_optimally_scaled_low-rank_adaptation_for_efficient_high-rank_fine-tuning/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.23818](https://arxiv.org/abs/2510.23818)  
 **代码**: 论文未明示（无）  

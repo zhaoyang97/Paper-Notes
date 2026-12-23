@@ -12,8 +12,12 @@ tags:
   - "细胞类型解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/know_thyself_by_knowing_others_learning_neuron_identity_from_population_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Know Thyself by Knowing Others: Learning Neuron Identity from Population Context
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/know_thyself_by_knowing_others_learning_neuron_identity_from_population_context/](https://papernotes.org/NeurIPS2025/self_supervised/know_thyself_by_knowing_others_learning_neuron_identity_from_population_context/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.01199](https://arxiv.org/abs/2512.01199)  
 **代码**: [GitHub](https://github.com/nerdslab/nuclr)  

@@ -14,8 +14,12 @@ tags:
   - "组件级鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/exposing_and_defending_the_achilles_heel_of_video_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing and Defending the Achilles' Heel of Video Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/exposing_and_defending_the_achilles_heel_of_video_mixture-of-experts/](https://papernotes.org/ICLR2026/video_understanding/exposing_and_defending_the_achilles_heel_of_video_mixture-of-experts/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8voly42rKo](https://openreview.net/forum?id=8voly42rKo)  
 **代码**: [https://github.com/DeepSota/J-TLAT](https://github.com/DeepSota/J-TLAT)  

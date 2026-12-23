@@ -13,8 +13,12 @@ tags:
   - "LLM 条件推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/truthsplit_operationalizing_conditional_validity_in_arguments_through_multi-pers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TruthSplit: Operationalizing Conditional Validity in Arguments Through Multi-Perspective Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/truthsplit_operationalizing_conditional_validity_in_arguments_through_multi-pers/](https://papernotes.org/ACL2026/llm_reasoning/truthsplit_operationalizing_conditional_validity_in_arguments_through_multi-pers/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.09251](https://arxiv.org/abs/2606.09251)  
 **代码**: https://github.com/unisg-ics-dsnlp/truthsplit （有）  

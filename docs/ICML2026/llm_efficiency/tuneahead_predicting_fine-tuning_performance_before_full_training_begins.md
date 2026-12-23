@@ -13,8 +13,12 @@ tags:
   - "SHAP诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/tuneahead_predicting_fine-tuning_performance_before_full_training_begins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TuneAhead: Predicting Fine-tuning Performance Before Full Training Begins
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/tuneahead_predicting_fine-tuning_performance_before_full_training_begins/](https://papernotes.org/ICML2026/llm_efficiency/tuneahead_predicting_fine-tuning_performance_before_full_training_begins/)  
 **会议**: ICML2026  
 **arXiv**: [2606.17660](https://arxiv.org/abs/2606.17660)  
 **代码**: 待确认  

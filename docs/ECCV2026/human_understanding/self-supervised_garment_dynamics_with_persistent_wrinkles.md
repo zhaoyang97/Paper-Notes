@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/self-supervised_garment_dynamics_with_persistent_wrinkles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-supervised Garment Dynamics with Persistent Wrinkles
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/self-supervised_garment_dynamics_with_persistent_wrinkles/](https://papernotes.org/ECCV2026/human_understanding/self-supervised_garment_dynamics_with_persistent_wrinkles/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.25065](https://arxiv.org/abs/2606.25065)  
 **代码**: [https://github.com/realcrane/EPNet](https://github.com/realcrane/EPNet) (有)  

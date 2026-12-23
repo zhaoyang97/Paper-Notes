@@ -13,8 +13,12 @@ tags:
   - "粒子梯度流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vertical Sliced Wasserstein Distances for Meta-Measures
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/](https://papernotes.org/ICLR2027/optimization/vertical_sliced_wasserstein_distances_for_meta-measures/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.20743](https://arxiv.org/abs/2610.20743)  
 **OpenReview**: [https://openreview.net/forum?id=dyRAZ3n57Z](https://openreview.net/forum?id=dyRAZ3n57Z)  

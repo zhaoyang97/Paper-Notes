@@ -13,8 +13,12 @@ tags:
   - "幻觉检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/vc-inspector_advancing_reference-free_evaluation_of_video_captions_with_factual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VC-Inspector: Advancing Reference-free Evaluation of Video Captions with Factual Analysis
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/vc-inspector_advancing_reference-free_evaluation_of_video_captions_with_factual_/](https://papernotes.org/ACL2026/llm_evaluation/vc-inspector_advancing_reference-free_evaluation_of_video_captions_with_factual_/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.16538](https://arxiv.org/abs/2509.16538)  
 **代码**: [https://dipta007.github.io/VC-Inspector](https://dipta007.github.io/VC-Inspector)  

@@ -13,8 +13,12 @@ tags:
   - "截断时序反传"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/context-driven_incremental_compression_for_multi-turn_dialogue_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Driven Incremental Compression for Multi-Turn Dialogue Generation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/context-driven_incremental_compression_for_multi-turn_dialogue_generation/](https://papernotes.org/ICML2026/llm_nlp/context-driven_incremental_compression_for_multi-turn_dialogue_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.12411](https://arxiv.org/abs/2606.12411)  
 **代码**: 待确认  

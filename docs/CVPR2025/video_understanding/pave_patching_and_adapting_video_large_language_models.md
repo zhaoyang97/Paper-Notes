@@ -13,8 +13,12 @@ tags:
   - "3D场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/pave_patching_and_adapting_video_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAVE: Patching and Adapting Video Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/pave_patching_and_adapting_video_large_language_models/](https://papernotes.org/CVPR2025/video_understanding/pave_patching_and_adapting_video_large_language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19794](https://arxiv.org/abs/2503.19794)  
 **代码**: [https://github.com/dragonlzm/PAVE](https://github.com/dragonlzm/PAVE)  

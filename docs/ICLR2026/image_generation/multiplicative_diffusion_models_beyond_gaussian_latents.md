@@ -15,8 +15,12 @@ tags:
   - "物理启发"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/multiplicative_diffusion_models_beyond_gaussian_latents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiplicative Diffusion Models: Beyond Gaussian Latents
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/multiplicative_diffusion_models_beyond_gaussian_latents/](https://papernotes.org/ICLR2026/image_generation/multiplicative_diffusion_models_beyond_gaussian_latents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=F6w8LcJJFA](https://openreview.net/forum?id=F6w8LcJJFA)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "几何保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/rcpu_rotation-constrained_error_compensation_for_structured_pruning_of_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RCPU: Rotation-Constrained Error Compensation for Structured Pruning of Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/rcpu_rotation-constrained_error_compensation_for_structured_pruning_of_large_lan/](https://papernotes.org/ICLR2026/model_compression/rcpu_rotation-constrained_error_compensation_for_structured_pruning_of_large_lan/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t6xiPRvynD](https://openreview.net/forum?id=t6xiPRvynD)  
 **代码**: https://github.com/harutaro/rcpu  

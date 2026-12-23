@@ -13,8 +13,12 @@ tags:
   - "人口统计学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_third_parties_read_our_emotions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Third-parties Read Our Emotions?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_third_parties_read_our_emotions/](https://papernotes.org/ACL2025/llm_nlp/can_third_parties_read_our_emotions/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.18673](https://arxiv.org/abs/2504.18673)  
 **代码**: 无  

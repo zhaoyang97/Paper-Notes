@@ -14,8 +14,12 @@ tags:
   - "层次化视频表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/videominer_iteratively_grounding_key_frames_of_hour-long_videos_via_tree-based_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoMiner: Iteratively Grounding Key Frames of Hour-Long Videos via Tree-based Group Relative Policy Optimization
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/videominer_iteratively_grounding_key_frames_of_hour-long_videos_via_tree-based_g/](https://papernotes.org/ICCV2025/video_understanding/videominer_iteratively_grounding_key_frames_of_hour-long_videos_via_tree-based_g/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.06040](https://arxiv.org/abs/2510.06040)  
 **代码**: [GitHub](https://github.com/caoxinye/VideoMiner)  

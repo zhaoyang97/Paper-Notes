@@ -13,8 +13,12 @@ tags:
   - "奖励修正损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/towards_quantization-aware_training_for_ultra-low-bit_reasoning_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Quantization-Aware Training for Ultra-Low-Bit Reasoning LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/towards_quantization-aware_training_for_ultra-low-bit_reasoning_llms/](https://papernotes.org/ICLR2026/model_compression/towards_quantization-aware_training_for_ultra-low-bit_reasoning_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Azsd2qyK6C](https://openreview.net/forum?id=Azsd2qyK6C)  
 **代码**: https://github.com/yasu0001/ReasoningQAT  

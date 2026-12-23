@@ -13,8 +13,12 @@ tags:
   - "行为克隆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mobody_model-based_off-dynamics_offline_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOBODY: Model-Based Off-Dynamics Offline Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mobody_model-based_off-dynamics_offline_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/mobody_model-based_off-dynamics_offline_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7c0YS3cuno](https://openreview.net/forum?id=7c0YS3cuno)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "MLLM+SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/spot_spatiotemporal_prompt_optimization_for_motion-stabilized_mllm-guided_video_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPOT: Spatiotemporal Prompt Optimization for Motion-Stabilized MLLM-Guided Video Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/spot_spatiotemporal_prompt_optimization_for_motion-stabilized_mllm-guided_video_/](https://papernotes.org/CVPR2026/video_understanding/spot_spatiotemporal_prompt_optimization_for_motion-stabilized_mllm-guided_video_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_SPOT_Spatiotemporal_Prompt_Optimization_for_Motion-Stabilized_MLLM-Guided_Video_Segmentation_CVPR_2026_paper.html)  
 **代码**: 待确认  

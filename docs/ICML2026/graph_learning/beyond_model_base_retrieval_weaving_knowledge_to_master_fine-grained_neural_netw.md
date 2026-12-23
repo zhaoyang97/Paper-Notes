@@ -13,8 +13,12 @@ tags:
   - "贝叶斯优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/beyond_model_base_retrieval_weaving_knowledge_to_master_fine-grained_neural_netw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Model Base Retrieval: Weaving Knowledge to Master Fine-grained Neural Network Design
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/beyond_model_base_retrieval_weaving_knowledge_to_master_fine-grained_neural_netw/](https://papernotes.org/ICML2026/graph_learning/beyond_model_base_retrieval_weaving_knowledge_to_master_fine-grained_neural_netw/)  
 **会议**: ICML 2026  
 **arXiv**: [2507.15336](https://arxiv.org/abs/2507.15336)  
 **代码**: https://github.com/jilwang84/M-DESIGN  

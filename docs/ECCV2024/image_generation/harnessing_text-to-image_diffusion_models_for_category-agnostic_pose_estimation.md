@@ -13,8 +13,12 @@ tags:
   - "提示姿态匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/harnessing_text-to-image_diffusion_models_for_category-agnostic_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Text-to-Image Diffusion Models for Category-Agnostic Pose Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/harnessing_text-to-image_diffusion_models_for_category-agnostic_pose_estimation/](https://papernotes.org/ECCV2024/image_generation/harnessing_text-to-image_diffusion_models_for_category-agnostic_pose_estimation/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 扩散模型 / 姿态估计  

@@ -13,8 +13,12 @@ tags:
   - "Gemini"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/praise_enhancing_product_descriptions_with_llm-driven_structured_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRAISE: Enhancing Product Descriptions with LLM-Driven Structured Insights
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/praise_enhancing_product_descriptions_with_llm-driven_structured_insights/](https://papernotes.org/ACL2025/llm_nlp/praise_enhancing_product_descriptions_with_llm-driven_structured_insights/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.17314](https://arxiv.org/abs/2506.17314)  
 **代码**: 无  

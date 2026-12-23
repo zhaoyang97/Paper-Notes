@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/reimagining_anomalies_what_if_anomalies_were_normal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reimagining Anomalies: What if Anomalies Were Normal?
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/reimagining_anomalies_what_if_anomalies_were_normal/](https://papernotes.org/AAAI2026/object_detection/reimagining_anomalies_what_if_anomalies_were_normal/)  
 **会议**: AAAI2026  
 **arXiv**: [2402.14469](https://arxiv.org/abs/2402.14469)  
 **代码**: [liznerski/counterfactual-xad](https://github.com/liznerski/counterfactual-xad)  

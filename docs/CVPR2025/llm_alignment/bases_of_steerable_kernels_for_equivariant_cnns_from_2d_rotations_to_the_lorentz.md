@@ -15,8 +15,12 @@ tags:
   - "Lorentz群"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_alignment/bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bases of Steerable Kernels for Equivariant CNNs: From 2D Rotations to the Lorentz Group
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_alignment/bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz/](https://papernotes.org/CVPR2025/llm_alignment/bases_of_steerable_kernels_for_equivariant_cnns_from_2d_rotations_to_the_lorentz/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12459](https://arxiv.org/abs/2603.12459)  
 **代码**: 无  

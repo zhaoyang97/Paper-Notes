@@ -12,8 +12,12 @@ tags:
   - "H-ESIM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Event–Frame Sensors: Modeling, Calibration, and Simulation
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2511.18037](https://arxiv.org/abs/2511.18037)  
 **代码**: [https://yunfanlu.github.io/HESIM](https://yunfanlu.github.io/HESIM) (有)  

@@ -13,8 +13,12 @@ tags:
   - "前馈网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/efficient_concertormer_for_image_deblurring_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Concertormer for Image Deblurring and Beyond
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/efficient_concertormer_for_image_deblurring_and_beyond/](https://papernotes.org/ICCV2025/image_restoration/efficient_concertormer_for_image_deblurring_and_beyond/)  
 **会议**: ICCV 2025  
 **arXiv**: [2404.06135](https://arxiv.org/abs/2404.06135)  
 **代码**: 即将公开  

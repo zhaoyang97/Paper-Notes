@@ -13,8 +13,12 @@ tags:
   - "Follow-the-Leader"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dirichlet Follow-the-Leader Closes the Gap in Simultaneous Multiclass U-Calibration
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/](https://papernotes.org/ICLR2027/learning_theory/dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.06656](https://arxiv.org/abs/2608.06656)  
 **OpenReview**: [https://openreview.net/forum?id=Nw2Ay81op4](https://openreview.net/forum?id=Nw2Ay81op4)  

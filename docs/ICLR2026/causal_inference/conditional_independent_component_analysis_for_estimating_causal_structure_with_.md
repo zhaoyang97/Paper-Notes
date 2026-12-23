@@ -13,8 +13,12 @@ tags:
   - "可识别性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/conditional_independent_component_analysis_for_estimating_causal_structure_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional Independent Component Analysis for Estimating Causal Structure with Latent Variables
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/conditional_independent_component_analysis_for_estimating_causal_structure_with_/](https://papernotes.org/ICLR2026/causal_inference/conditional_independent_component_analysis_for_estimating_causal_structure_with_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TAOpnCPnjg](https://openreview.net/forum?id=TAOpnCPnjg)  
 **代码**: 待确认  

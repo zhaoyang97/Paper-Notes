@@ -12,8 +12,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/p3d_highly_scalable_3d_neural_surrogates_for_physics_simulations_with_global_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P3D: Highly Scalable 3D Neural Surrogates for Physics Simulations with Global Context
 
+**网页版**: [https://papernotes.org/ICLR2026/others/p3d_highly_scalable_3d_neural_surrogates_for_physics_simulations_with_global_con/](https://papernotes.org/ICLR2026/others/p3d_highly_scalable_3d_neural_surrogates_for_physics_simulations_with_global_con/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8UdCE5nhFl](https://openreview.net/forum?id=8UdCE5nhFl)  
 **代码**: https://github.com/tum-pbs/P3D  

@@ -13,8 +13,12 @@ tags:
   - "确定性等价"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When do data mixtures improve scaling laws? Insights from high-dimensional regression.
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres/](https://papernotes.org/ICLR2027/learning_theory/when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38011](https://arxiv.org/abs/2609.38011)  
 **OpenReview**: [https://openreview.net/forum?id=B7gpcboEWu](https://openreview.net/forum?id=B7gpcboEWu)  

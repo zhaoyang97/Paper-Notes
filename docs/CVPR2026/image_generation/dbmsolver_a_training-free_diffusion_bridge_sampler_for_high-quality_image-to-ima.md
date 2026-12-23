@@ -13,8 +13,12 @@ tags:
   - "高阶 ODE 求解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dbmsolver_a_training-free_diffusion_bridge_sampler_for_high-quality_image-to-ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DBMSolver: A Training-free Diffusion Bridge Sampler for High-Quality Image-to-Image Translation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dbmsolver_a_training-free_diffusion_bridge_sampler_for_high-quality_image-to-ima/](https://papernotes.org/CVPR2026/image_generation/dbmsolver_a_training-free_diffusion_bridge_sampler_for_high-quality_image-to-ima/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.05889](https://arxiv.org/abs/2605.05889)  
 **代码**: https://github.com/snumprlab/dbmsolver  

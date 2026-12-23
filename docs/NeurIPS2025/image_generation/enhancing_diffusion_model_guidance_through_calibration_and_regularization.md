@@ -13,8 +13,12 @@ tags:
   - "conditional generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/enhancing_diffusion_model_guidance_through_calibration_and_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Diffusion Model Guidance through Calibration and Regularization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/enhancing_diffusion_model_guidance_through_calibration_and_regularization/](https://papernotes.org/NeurIPS2025/image_generation/enhancing_diffusion_model_guidance_through_calibration_and_regularization/)  
 **会议**: NeurIPS 2025 (SPIGM Workshop)  
 **arXiv**: [2511.05844](https://arxiv.org/abs/2511.05844)  
 **代码**: [ajavid34/guided-info-diffusion](https://github.com/ajavid34/guided-info-diffusion)  

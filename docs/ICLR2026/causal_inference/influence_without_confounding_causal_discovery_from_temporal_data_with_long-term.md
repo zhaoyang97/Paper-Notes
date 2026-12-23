@@ -14,8 +14,12 @@ tags:
   - "结构汉明距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/influence_without_confounding_causal_discovery_from_temporal_data_with_long-term/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Influence without Confounding: Causal Discovery from Temporal Data with Long-term Carry-over Effects
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/influence_without_confounding_causal_discovery_from_temporal_data_with_long-term/](https://papernotes.org/ICLR2026/causal_inference/influence_without_confounding_causal_discovery_from_temporal_data_with_long-term/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=s0nYSwlV3I](https://openreview.net/forum?id=s0nYSwlV3I)  
 **代码**: 待确认  

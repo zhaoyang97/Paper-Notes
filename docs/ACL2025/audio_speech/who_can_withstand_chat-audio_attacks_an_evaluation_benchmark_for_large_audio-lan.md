@@ -12,8 +12,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/who_can_withstand_chat-audio_attacks_an_evaluation_benchmark_for_large_audio-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who Can Withstand Chat-Audio Attacks? An Evaluation Benchmark for Large Audio-Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/who_can_withstand_chat-audio_attacks_an_evaluation_benchmark_for_large_audio-lan/](https://papernotes.org/ACL2025/audio_speech/who_can_withstand_chat-audio_attacks_an_evaluation_benchmark_for_large_audio-lan/)  
 **会议**: ACL2025  
 **arXiv**: [2411.14842](https://arxiv.org/abs/2411.14842)  
 **作者**: Wanqi Yang, Yanda Li, Meng Fang, Yunchao Wei, Ling Chen (UTS, Liverpool, 北京交通大学)

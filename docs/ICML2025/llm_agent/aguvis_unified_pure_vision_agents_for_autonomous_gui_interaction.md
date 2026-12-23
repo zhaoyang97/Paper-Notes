@@ -13,8 +13,12 @@ tags:
   - "Two-Stage Training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/aguvis_unified_pure_vision_agents_for_autonomous_gui_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aguvis: Unified Pure Vision Agents for Autonomous GUI Interaction
 
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/aguvis_unified_pure_vision_agents_for_autonomous_gui_interaction/](https://papernotes.org/ICML2025/llm_agent/aguvis_unified_pure_vision_agents_for_autonomous_gui_interaction/)  
 **会议**: ICML 2025
 
 **arXiv**: [2412.04454](https://arxiv.org/abs/2412.04454)

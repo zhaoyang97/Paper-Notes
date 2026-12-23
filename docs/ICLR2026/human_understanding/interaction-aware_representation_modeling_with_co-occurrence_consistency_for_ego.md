@@ -13,8 +13,12 @@ tags:
   - "physical consistency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/interaction-aware_representation_modeling_with_co-occurrence_consistency_for_ego/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interaction-aware Representation Modeling With Co-Occurrence Consistency for Egocentric Hand-Object Parsing
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/interaction-aware_representation_modeling_with_co-occurrence_consistency_for_ego/](https://papernotes.org/ICLR2026/human_understanding/interaction-aware_representation_modeling_with_co-occurrence_consistency_for_ego/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RYwQ0xQcAh](https://openreview.net/forum?id=RYwQ0xQcAh)  
 **代码**: [https://github.com/yuggiehk/InterFormer](https://github.com/yuggiehk/InterFormer)  

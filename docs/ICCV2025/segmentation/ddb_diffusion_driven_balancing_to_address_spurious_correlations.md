@@ -13,8 +13,12 @@ tags:
   - "图像修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/ddb_diffusion_driven_balancing_to_address_spurious_correlations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DDB: Diffusion Driven Balancing to Address Spurious Correlations
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/ddb_diffusion_driven_balancing_to_address_spurious_correlations/](https://papernotes.org/ICCV2025/segmentation/ddb_diffusion_driven_balancing_to_address_spurious_correlations/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.17226](https://arxiv.org/abs/2503.17226)  
 **代码**: [https://github.com/ArianYp/DDB](https://github.com/ArianYp/DDB)  

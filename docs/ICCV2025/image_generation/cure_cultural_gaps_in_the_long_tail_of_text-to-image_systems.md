@@ -13,8 +13,12 @@ tags:
   - "长尾偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/cure_cultural_gaps_in_the_long_tail_of_text-to-image_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CURE: Cultural Gaps in the Long Tail of Text-to-Image Systems
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/cure_cultural_gaps_in_the_long_tail_of_text-to-image_systems/](https://papernotes.org/ICCV2025/image_generation/cure_cultural_gaps_in_the_long_tail_of_text-to-image_systems/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.08071](https://arxiv.org/abs/2506.08071)  
 **代码**: [https://aniketrege.github.io/cure/](https://aniketrege.github.io/cure/)  

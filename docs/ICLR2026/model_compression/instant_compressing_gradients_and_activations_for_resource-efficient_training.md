@@ -14,8 +14,12 @@ tags:
   - "校准子空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/instant_compressing_gradients_and_activations_for_resource-efficient_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INSTANT: Compressing Gradients and Activations for Resource-Efficient Training
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/instant_compressing_gradients_and_activations_for_resource-efficient_training/](https://papernotes.org/ICLR2026/model_compression/instant_compressing_gradients_and_activations_for_resource-efficient_training/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P2q6Y7UweV](https://openreview.net/forum?id=P2q6Y7UweV)  
 **代码**: 已开源（论文标注 INSTANT 链接）  

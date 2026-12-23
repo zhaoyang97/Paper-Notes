@@ -13,8 +13,12 @@ tags:
   - "像差校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/lens_component_deletion_based_on_differentiable_ray_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lens Component Deletion based on Differentiable Ray Tracing
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/lens_component_deletion_based_on_differentiable_ray_tracing/](https://papernotes.org/CVPR2026/physics/lens_component_deletion_based_on_differentiable_ray_tracing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Lens_Component_Deletion_based_on_Differentiable_Ray_Tracing_CVPR_2026_paper.html)  
 **代码**: https://github.com/WenguanZhang/HappyLens（项目页）  

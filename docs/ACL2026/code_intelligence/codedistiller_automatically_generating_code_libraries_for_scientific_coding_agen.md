@@ -13,8 +13,12 @@ tags:
   - "LLM-as-a-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/codedistiller_automatically_generating_code_libraries_for_scientific_coding_agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeDistiller: Automatically Generating Code Libraries for Scientific Coding Agents
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/codedistiller_automatically_generating_code_libraries_for_scientific_coding_agen/](https://papernotes.org/ACL2026/code_intelligence/codedistiller_automatically_generating_code_libraries_for_scientific_coding_agen/)  
 **会议**: ACL2026  
 **arXiv**: [2512.01089](https://arxiv.org/abs/2512.01089)  
 **代码**: https://github.com/cognitiveailab/codedistiller  

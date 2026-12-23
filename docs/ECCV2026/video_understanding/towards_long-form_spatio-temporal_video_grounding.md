@@ -13,8 +13,12 @@ tags:
   - "级联解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/towards_long-form_spatio-temporal_video_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Long-Form Spatio-Temporal Video Grounding
 
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/towards_long-form_spatio-temporal_video_grounding/](https://papernotes.org/ECCV2026/video_understanding/towards_long-form_spatio-temporal_video_grounding/)  
 **会议**: ECCV 2026  
 **arXiv**: [2602.23294](https://arxiv.org/abs/2602.23294)  
 **代码**: [https://github.com/HengLan/ART-STVG](https://github.com/HengLan/ART-STVG)  

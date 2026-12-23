@@ -13,8 +13,12 @@ tags:
   - "variational inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/a_differentiable_model_of_supply-chain_shocks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Differentiable Model of Supply-Chain Shocks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/a_differentiable_model_of_supply-chain_shocks/](https://papernotes.org/NeurIPS2025/others/a_differentiable_model_of_supply-chain_shocks/)  
 **会议**: NeurIPS 2025 (Workshop: Differentiable Systems and Scientific ML)  
 **arXiv**: [2511.05231](https://arxiv.org/abs/2511.05231)  
 **代码**: 无  

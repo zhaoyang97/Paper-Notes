@@ -13,8 +13,12 @@ tags:
   - "相对语义旋转位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/baton_explicit_semantic_blueprints_for_joint_video-audio_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Baton: Explicit Semantic Blueprints for Joint Video-Audio Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/baton_explicit_semantic_blueprints_for_joint_video-audio_generation/](https://papernotes.org/NeurIPS2026/audio_speech/baton_explicit_semantic_blueprints_for_joint_video-audio_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.25195](https://arxiv.org/abs/2605.25195)  
 **OpenReview**: [https://openreview.net/forum?id=JMIXvPCjrz](https://openreview.net/forum?id=JMIXvPCjrz)  

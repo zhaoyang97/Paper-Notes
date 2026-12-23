@@ -13,8 +13,12 @@ tags:
   - "容错训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/des-loc_desynced_low_communication_adaptive_optimizers_for_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DES-LOC: Desynced Low Communication Adaptive Optimizers for Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/des-loc_desynced_low_communication_adaptive_optimizers_for_foundation_models/](https://papernotes.org/ICLR2026/optimization/des-loc_desynced_low_communication_adaptive_optimizers_for_foundation_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6N2qFixxYZ](https://openreview.net/forum?id=6N2qFixxYZ)  
 **代码**: 待确认  

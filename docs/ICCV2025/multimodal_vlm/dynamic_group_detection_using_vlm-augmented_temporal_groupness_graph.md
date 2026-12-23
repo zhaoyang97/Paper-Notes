@@ -13,8 +13,12 @@ tags:
   - "Louvain算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/dynamic_group_detection_using_vlm-augmented_temporal_groupness_graph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Group Detection using VLM-augmented Temporal Groupness Graph
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/dynamic_group_detection_using_vlm-augmented_temporal_groupness_graph/](https://papernotes.org/ICCV2025/multimodal_vlm/dynamic_group_detection_using_vlm-augmented_temporal_groupness_graph/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.04758](https://arxiv.org/abs/2509.04758)  
 **代码**: [https://github.com/irajisamurai/VLM-GroupDetection.git](https://github.com/irajisamurai/VLM-GroupDetection.git)  

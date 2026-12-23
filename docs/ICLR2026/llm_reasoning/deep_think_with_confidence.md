@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/deep_think_with_confidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Think with Confidence
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/deep_think_with_confidence/](https://papernotes.org/ICLR2026/llm_reasoning/deep_think_with_confidence/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8LqHs0KIM7](https://openreview.net/forum?id=8LqHs0KIM7)  
 **代码**: https://github.com/facebookresearch/deepconf  

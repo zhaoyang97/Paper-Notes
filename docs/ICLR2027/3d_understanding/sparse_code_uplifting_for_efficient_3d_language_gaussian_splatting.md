@@ -13,8 +13,12 @@ tags:
   - "码本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Code Uplifting for Efficient 3D Language Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/](https://papernotes.org/ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.13600](https://arxiv.org/abs/2605.13600)  
 **OpenReview**: [https://openreview.net/forum?id=JdWL12Zoib](https://openreview.net/forum?id=JdWL12Zoib)  

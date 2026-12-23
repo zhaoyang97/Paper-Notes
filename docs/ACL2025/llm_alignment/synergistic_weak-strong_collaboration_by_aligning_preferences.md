@@ -13,8 +13,12 @@ tags:
   - "LLM 协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/synergistic_weak-strong_collaboration_by_aligning_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synergistic Weak-Strong Collaboration by Aligning Preferences
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/synergistic_weak-strong_collaboration_by_aligning_preferences/](https://papernotes.org/ACL2025/llm_alignment/synergistic_weak-strong_collaboration_by_aligning_preferences/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.15188](https://arxiv.org/abs/2504.15188)  
 **代码**: 公开可用（论文声明）  

@@ -13,8 +13,12 @@ tags:
   - "生物可信训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/hcl-ff_hierarchical_and_contrastive_learning_for_forward-forward_algorithm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HCL-FF: Hierarchical and Contrastive Learning for Forward-Forward Algorithm
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/hcl-ff_hierarchical_and_contrastive_learning_for_forward-forward_algorithm/](https://papernotes.org/CVPR2026/self_supervised/hcl-ff_hierarchical_and_contrastive_learning_for_forward-forward_algorithm/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.24797](https://arxiv.org/abs/2605.24797)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokenHand: Discrete Token Representation for Efficient Hand Mesh Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/](https://papernotes.org/CVPR2026/human_understanding/tokenhand_discrete_token_representation_for_efficient_hand_mesh_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_TokenHand_Discrete_Token_Representation_for_Efficient_Hand_Mesh_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 无  

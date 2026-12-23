@@ -13,8 +13,12 @@ tags:
   - "闭式解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/etgs_explicit_thermodynamics_gaussian_splatting_for_dynamic_thermal_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETGS: Explicit Thermodynamics Gaussian Splatting for Dynamic Thermal Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/etgs_explicit_thermodynamics_gaussian_splatting_for_dynamic_thermal_reconstructi/](https://papernotes.org/ICLR2026/3d_reconstruction/etgs_explicit_thermodynamics_gaussian_splatting_for_dynamic_thermal_reconstructi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P2Nw2LMkjH](https://openreview.net/forum?id=P2Nw2LMkjH)  
 **代码**: https://github.com/jankin-wang/ETGS  

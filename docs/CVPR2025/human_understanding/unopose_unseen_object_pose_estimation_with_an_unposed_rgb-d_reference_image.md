@@ -13,8 +13,12 @@ tags:
   - "重叠预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/unopose_unseen_object_pose_estimation_with_an_unposed_rgb-d_reference_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNOPose: Unseen Object Pose Estimation with an Unposed RGB-D Reference Image
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/unopose_unseen_object_pose_estimation_with_an_unposed_rgb-d_reference_image/](https://papernotes.org/CVPR2025/human_understanding/unopose_unseen_object_pose_estimation_with_an_unposed_rgb-d_reference_image/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16106](https://arxiv.org/abs/2411.16106)  
 **代码**: [GitHub](https://github.com/shanice-l/UNOPose)  

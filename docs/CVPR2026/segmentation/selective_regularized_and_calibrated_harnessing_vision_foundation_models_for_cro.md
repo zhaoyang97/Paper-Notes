@@ -13,8 +13,12 @@ tags:
   - "注意力正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/selective_regularized_and_calibrated_harnessing_vision_foundation_models_for_cro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selective, Regularized, and Calibrated: Harnessing Vision Foundation Models for Cross-Domain Few-Shot Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/selective_regularized_and_calibrated_harnessing_vision_foundation_models_for_cro/](https://papernotes.org/CVPR2026/segmentation/selective_regularized_and_calibrated_harnessing_vision_foundation_models_for_cro/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.19340](https://arxiv.org/abs/2605.19340)  
 **代码**: https://zhiyuan624.github.io/HERA-CDFSS/ (项目主页)  

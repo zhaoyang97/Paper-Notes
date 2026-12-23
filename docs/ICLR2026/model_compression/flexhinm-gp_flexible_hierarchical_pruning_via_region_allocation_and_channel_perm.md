@@ -14,8 +14,12 @@ tags:
   - "渐进剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/flexhinm-gp_flexible_hierarchical_pruning_via_region_allocation_and_channel_perm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexHiNM-GP: Flexible Hierarchical Pruning via Region Allocation and Channel Permutation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/flexhinm-gp_flexible_hierarchical_pruning_via_region_allocation_and_channel_perm/](https://papernotes.org/ICLR2026/model_compression/flexhinm-gp_flexible_hierarchical_pruning_via_region_allocation_and_channel_perm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YaZraqRsbB](https://openreview.net/forum?id=YaZraqRsbB)  
 **代码**: 待确认  

@@ -14,8 +14,12 @@ tags:
   - "OOD 指令"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/inverse_ifeval_can_llms_unlearn_stubborn_training_conventions_to_follow_real_ins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inverse IFEval: Can LLMs Unlearn Stubborn Training Conventions to Follow Real Instructions?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/inverse_ifeval_can_llms_unlearn_stubborn_training_conventions_to_follow_real_ins/](https://papernotes.org/ICLR2026/llm_evaluation/inverse_ifeval_can_llms_unlearn_stubborn_training_conventions_to_follow_real_ins/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sTwMHXReLc](https://openreview.net/forum?id=sTwMHXReLc)  
 **代码/数据**: [Inverse IFEval @ Hugging Face](https://huggingface.co/)（论文声明公开，具体链接见正文）  

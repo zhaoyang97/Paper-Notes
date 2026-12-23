@@ -13,8 +13,12 @@ tags:
   - "扩散规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/sgdrive_scene-to-goal_hierarchical_world_cognition_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGDrive: Scene-to-Goal Hierarchical World Cognition for Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/sgdrive_scene-to-goal_hierarchical_world_cognition_for_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/sgdrive_scene-to-goal_hierarchical_world_cognition_for_autonomous_driving/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SGDrive_Scene-to-Goal_Hierarchical_World_Cognition_for_Autonomous_Driving_CVPR_2026_paper.html)  
 **代码**: https://github.com/LogosRoboticsGroup/SGDrive  

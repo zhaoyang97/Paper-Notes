@@ -13,8 +13,12 @@ tags:
   - "跨文化泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/dvmap_fine-grained_pluralistic_value_alignment_via_high-consensus_demographic-va/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DVMap: Fine-Grained Pluralistic Value Alignment via High-Consensus Demographic-Value Mapping
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/dvmap_fine-grained_pluralistic_value_alignment_via_high-consensus_demographic-va/](https://papernotes.org/ACL2026/llm_reasoning/dvmap_fine-grained_pluralistic_value_alignment_via_high-consensus_demographic-va/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.14420](https://arxiv.org/abs/2605.14420)  
 **代码**: https://github.com/EnlightenedAI/DVMap  

@@ -13,8 +13,12 @@ tags:
   - "total_variation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_restoration/adaptive_estimation_and_learning_under_temporal_distribution_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Estimation and Learning under Temporal Distribution Shift
 
+**网页版**: [https://papernotes.org/ICML2025/image_restoration/adaptive_estimation_and_learning_under_temporal_distribution_shift/](https://papernotes.org/ICML2025/image_restoration/adaptive_estimation_and_learning_under_temporal_distribution_shift/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.15803](https://arxiv.org/abs/2505.15803)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "轮廓对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/lod-loc_v3_generalized_aerial_localization_in_dense_cities_using_instance_silhou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoD-Loc v3: Generalized Aerial Localization in Dense Cities using Instance Silhouette Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/lod-loc_v3_generalized_aerial_localization_in_dense_cities_using_instance_silhou/](https://papernotes.org/CVPR2026/segmentation/lod-loc_v3_generalized_aerial_localization_in_dense_cities_using_instance_silhou/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19609](https://arxiv.org/abs/2603.19609)  
 **代码**: [项目主页](https://nudt-sawlab.github.io/LoD-Locv3/)  

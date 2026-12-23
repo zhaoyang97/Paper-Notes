@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/real-time_motion-controllable_autoregressive_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Motion-Controllable Autoregressive Video Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/real-time_motion-controllable_autoregressive_video_diffusion/](https://papernotes.org/ICLR2026/video_generation/real-time_motion-controllable_autoregressive_video_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4Q55RwYte9](https://openreview.net/forum?id=4Q55RwYte9)  
 **代码**: 项目页 https://kesenzhao.github.io/AR-Drag.github.io/  

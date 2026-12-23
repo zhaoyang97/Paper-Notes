@@ -13,8 +13,12 @@ tags:
   - "组合性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/polysae_modeling_feature_interactions_in_sparse_autoencoders_via_polynomial_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolySAE: Modeling Feature Interactions in Sparse Autoencoders via Polynomial Decoding
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/polysae_modeling_feature_interactions_in_sparse_autoencoders_via_polynomial_deco/](https://papernotes.org/ICML2026/interpretability/polysae_modeling_feature_interactions_in_sparse_autoencoders_via_polynomial_deco/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.01322](https://arxiv.org/abs/2602.01322)  
 **代码**: https://github.com/pakoromilas/PolySAE (有)  

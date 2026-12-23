@@ -12,8 +12,12 @@ tags:
   - "注意力头专属化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/head-wise_adaptive_rotary_positional_encoding_for_fine-grained_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Head-wise Adaptive Rotary Positional Encoding for Fine-Grained Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/head-wise_adaptive_rotary_positional_encoding_for_fine-grained_image_generation/](https://papernotes.org/CVPR2026/image_generation/head-wise_adaptive_rotary_positional_encoding_for_fine-grained_image_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Head-wise_Adaptive_Rotary_Positional_Encoding_for_Fine-Grained_Image_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Studentxll/HARoPE  

@@ -13,8 +13,12 @@ tags:
   - "performance-cost trade-off"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/learning_query-aware_budget-tier_routing_for_runtime_agent_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/learning_query-aware_budget-tier_routing_for_runtime_agent_memory/](https://papernotes.org/ICML2026/reinforcement_learning/learning_query-aware_budget-tier_routing_for_runtime_agent_memory/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.06025](https://arxiv.org/abs/2602.06025)  
 **代码**: https://github.com/ViktorAxelsen/BudgetMem  

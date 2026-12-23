@@ -13,8 +13,12 @@ tags:
   - "确定性机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/persuasive_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persuasive Privacy
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/persuasive_privacy/](https://papernotes.org/ICML2026/llm_safety/persuasive_privacy/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22945](https://arxiv.org/abs/2601.22945)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dolphin_document_image_parsing_via_heterogeneous_anchor_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dolphin: Document Image Parsing via Heterogeneous Anchor Prompting
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dolphin_document_image_parsing_via_heterogeneous_anchor_prompting/](https://papernotes.org/ACL2025/llm_nlp/dolphin_document_image_parsing_via_heterogeneous_anchor_prompting/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.14059](https://arxiv.org/abs/2505.14059)  
 **代码**: [https://github.com/ByteDance/Dolphin](https://github.com/ByteDance/Dolphin)  

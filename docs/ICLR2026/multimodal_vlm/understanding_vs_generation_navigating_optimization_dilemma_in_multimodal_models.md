@@ -13,8 +13,12 @@ tags:
   - "自我反思"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/understanding_vs_generation_navigating_optimization_dilemma_in_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding vs. Generation: Navigating Optimization Dilemma in Multimodal Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/understanding_vs_generation_navigating_optimization_dilemma_in_multimodal_models/](https://papernotes.org/ICLR2026/multimodal_vlm/understanding_vs_generation_navigating_optimization_dilemma_in_multimodal_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1smez00sCm](https://openreview.net/forum?id=1smez00sCm)  
 **代码**: https://github.com/sen-ye/R3  

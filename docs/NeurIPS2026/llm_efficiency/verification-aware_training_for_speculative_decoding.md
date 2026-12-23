@@ -13,8 +13,12 @@ tags:
   - "早退出草稿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/verification-aware_training_for_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verification-Aware Training for Speculative Decoding
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/verification-aware_training_for_speculative_decoding/](https://papernotes.org/NeurIPS2026/llm_efficiency/verification-aware_training_for_speculative_decoding/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.30135](https://arxiv.org/abs/2608.30135)  
 **OpenReview**: [https://openreview.net/forum?id=qMv8q5WApK](https://openreview.net/forum?id=qMv8q5WApK)  

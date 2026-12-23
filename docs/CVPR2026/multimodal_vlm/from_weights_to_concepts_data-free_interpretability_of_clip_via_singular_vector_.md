@@ -13,8 +13,12 @@ tags:
   - "数据无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/from_weights_to_concepts_data-free_interpretability_of_clip_via_singular_vector_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Weights to Concepts: Data-Free Interpretability of CLIP via Singular Vector Decomposition
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/from_weights_to_concepts_data-free_interpretability_of_clip_via_singular_vector_/](https://papernotes.org/CVPR2026/multimodal_vlm/from_weights_to_concepts_data-free_interpretability_of_clip_via_singular_vector_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24653](https://arxiv.org/abs/2603.24653)  
 **代码**: [https://frangente.github.io/SITH](https://frangente.github.io/SITH)  

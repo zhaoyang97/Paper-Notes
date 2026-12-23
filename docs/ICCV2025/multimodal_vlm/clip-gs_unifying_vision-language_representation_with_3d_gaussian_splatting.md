@@ -13,8 +13,12 @@ tags:
   - "零样本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/clip-gs_unifying_vision-language_representation_with_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIP-GS: Unifying Vision-Language Representation with 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/clip-gs_unifying_vision-language_representation_with_3d_gaussian_splatting/](https://papernotes.org/ICCV2025/multimodal_vlm/clip-gs_unifying_vision-language_representation_with_3d_gaussian_splatting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.19142](https://arxiv.org/abs/2412.19142)  
 **代码**: 无  

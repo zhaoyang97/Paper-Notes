@@ -13,8 +13,12 @@ tags:
   - "LLM对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/condor_enhance_llm_alignment_with_knowledge-driven_data_synthesis_and_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Condor: Enhance LLM Alignment with Knowledge-Driven Data Synthesis and Refinement
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/condor_enhance_llm_alignment_with_knowledge-driven_data_synthesis_and_refinement/](https://papernotes.org/ACL2025/llm_nlp/condor_enhance_llm_alignment_with_knowledge-driven_data_synthesis_and_refinement/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.12273](https://arxiv.org/abs/2501.12273)  
 **代码**: [https://github.com/InternLM/Condor](https://github.com/InternLM/Condor)  

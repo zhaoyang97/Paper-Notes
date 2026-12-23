@@ -13,8 +13,12 @@ tags:
   - "联合评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/finegrain_evaluating_failure_modes_of_text-to-image_models_with_vision_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineGRAIN: Evaluating Failure Modes of Text-to-Image Models with Vision Language Model Judges
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/finegrain_evaluating_failure_modes_of_text-to-image_models_with_vision_language_/](https://papernotes.org/NeurIPS2025/image_generation/finegrain_evaluating_failure_modes_of_text-to-image_models_with_vision_language_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.02161](https://arxiv.org/abs/2512.02161)  
 **代码**: [finegrainbench.ai](https://finegrainbench.ai)  

@@ -13,8 +13,12 @@ tags:
   - "路径级几何监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/geometrically_constrained_stenosis_editing_in_coronary_angiography_via_entropic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OT-Bridge Editor: Geometrically Constrained Stenosis Editing in Coronary Angiography via Entropic Optimal Transport
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/geometrically_constrained_stenosis_editing_in_coronary_angiography_via_entropic_/](https://papernotes.org/ICML2026/medical_imaging/geometrically_constrained_stenosis_editing_in_coronary_angiography_via_entropic_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.08851](https://arxiv.org/abs/2605.08851)  
 **代码**: 论文未公开发布  

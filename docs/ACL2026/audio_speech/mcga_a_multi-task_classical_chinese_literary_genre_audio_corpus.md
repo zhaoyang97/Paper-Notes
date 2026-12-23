@@ -13,8 +13,12 @@ tags:
   - "中国古典文学研究"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/mcga_a_multi-task_classical_chinese_literary_genre_audio_corpus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCGA: A Multi-task Classical Chinese Literary Genre Audio Corpus
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/mcga_a_multi-task_classical_chinese_literary_genre_audio_corpus/](https://papernotes.org/ACL2026/audio_speech/mcga_a_multi-task_classical_chinese_literary_genre_audio_corpus/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.09270](https://arxiv.org/abs/2601.09270)  
 **代码**: [https://github.com/yxduir/MCGA](https://github.com/yxduir/MCGA)  

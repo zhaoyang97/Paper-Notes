@@ -13,8 +13,12 @@ tags:
   - "极小极大优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unigame_turning_a_unified_multimodal_model_into_its_own_adversary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniGame: Turning a Unified Multimodal Model Into Its Own Adversary
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unigame_turning_a_unified_multimodal_model_into_its_own_adversary/](https://papernotes.org/CVPR2026/llm_safety/unigame_turning_a_unified_multimodal_model_into_its_own_adversary/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.19413](https://arxiv.org/abs/2511.19413)  
 **代码**: [https://github.com/AIFrontierLab/TorchUMM](https://github.com/AIFrontierLab/TorchUMM)  

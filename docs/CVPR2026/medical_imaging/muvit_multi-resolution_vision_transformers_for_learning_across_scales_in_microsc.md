@@ -13,8 +13,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/muvit_multi-resolution_vision_transformers_for_learning_across_scales_in_microsc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuViT: Multi-Resolution Vision Transformers for Learning Across Scales in Microscopy
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/muvit_multi-resolution_vision_transformers_for_learning_across_scales_in_microsc/](https://papernotes.org/CVPR2026/medical_imaging/muvit_multi-resolution_vision_transformers_for_learning_across_scales_in_microsc/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.24222](https://arxiv.org/abs/2602.24222)  
 **代码**: [github.com/weigertlab/muvit](https://github.com/weigertlab/muvit)  

@@ -13,8 +13,12 @@ tags:
   - "原子语义"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/visualprompter_semantic-aware_prompt_optimization_with_visual_feedback_for_text-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisualPrompter: Semantic-Aware Prompt Optimization with Visual Feedback for Text-to-Image Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/visualprompter_semantic-aware_prompt_optimization_with_visual_feedback_for_text-/](https://papernotes.org/ICLR2026/image_generation/visualprompter_semantic-aware_prompt_optimization_with_visual_feedback_for_text-/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hIwVFRLaFy](https://openreview.net/forum?id=hIwVFRLaFy)  
 **代码**: https://github.com/teheperinko541/VisualPrompter  

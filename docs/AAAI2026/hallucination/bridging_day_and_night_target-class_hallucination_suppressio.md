@@ -13,8 +13,12 @@ tags:
   - "原型对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/bridging_day_and_night_target-class_hallucination_suppressio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Day and Night: Target-Class Hallucination Suppression in Unpaired Image Translation
 
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/bridging_day_and_night_target-class_hallucination_suppressio/](https://papernotes.org/AAAI2026/hallucination/bridging_day_and_night_target-class_hallucination_suppressio/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2602.15383](https://arxiv.org/abs/2602.15383)  
 **代码**: 暂无  

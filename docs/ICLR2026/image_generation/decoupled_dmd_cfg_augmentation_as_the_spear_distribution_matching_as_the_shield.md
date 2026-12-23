@@ -13,8 +13,12 @@ tags:
   - "分布匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/decoupled_dmd_cfg_augmentation_as_the_spear_distribution_matching_as_the_shield/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled DMD: CFG Augmentation as the Spear, Distribution Matching as the Shield
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/decoupled_dmd_cfg_augmentation_as_the_spear_distribution_matching_as_the_shield/](https://papernotes.org/ICLR2026/image_generation/decoupled_dmd_cfg_augmentation_as_the_spear_distribution_matching_as_the_shield/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jBztvOiCKE](https://openreview.net/forum?id=jBztvOiCKE)  
 **代码**: https://github.com/Tongyi-MAI/Z-Image  

@@ -13,8 +13,12 @@ tags:
   - "局部几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/mitigating_ambiguities_in_3d_classification_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Ambiguities in 3D Classification with Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/mitigating_ambiguities_in_3d_classification_with_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_understanding/mitigating_ambiguities_in_3d_classification_with_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08352](https://arxiv.org/abs/2503.08352)  
 **代码**: [https://ruiqi-nju.github.io/MACGS](https://ruiqi-nju.github.io/MACGS)  

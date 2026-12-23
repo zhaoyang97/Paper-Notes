@@ -13,8 +13,12 @@ tags:
   - "运动自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/mark4d_temporally-consistent_watermarking_for_4d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mark4D: Temporally-Consistent Watermarking for 4D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/mark4d_temporally-consistent_watermarking_for_4d_gaussian_splatting/](https://papernotes.org/CVPR2026/llm_safety/mark4d_temporally-consistent_watermarking_for_4d_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Mark4D_Temporally-Consistent_Watermarking_for_4D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "时空对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/delivr_differential_spatiotemporal_lie_bias_for_efficient_video_deraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeLiVR: Differential Spatiotemporal Lie Bias for Efficient Video Deraining
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/delivr_differential_spatiotemporal_lie_bias_for_efficient_video_deraining/](https://papernotes.org/ICLR2026/image_restoration/delivr_differential_spatiotemporal_lie_bias_for_efficient_video_deraining/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=W2eNfLmCHY](https://openreview.net/forum?id=W2eNfLmCHY)  
 **代码**: https://github.com/Shuning0312/ICLR-DeLiVR  

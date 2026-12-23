@@ -13,8 +13,12 @@ tags:
   - "预填充轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/deception_by_omission_language_models_knowingly_hide_their_mistakes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deception by Omission: Language Models Knowingly Hide Their Mistakes
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/deception_by_omission_language_models_knowingly_hide_their_mistakes/](https://papernotes.org/ICLR2027/llm_safety/deception_by_omission_language_models_knowingly_hide_their_mistakes/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.11351](https://arxiv.org/abs/2610.11351)  
 **OpenReview**: [https://openreview.net/forum?id=Vqq8ZO7yui](https://openreview.net/forum?id=Vqq8ZO7yui)  

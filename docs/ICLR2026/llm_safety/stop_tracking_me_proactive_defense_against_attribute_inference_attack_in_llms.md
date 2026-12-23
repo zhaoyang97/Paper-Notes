@@ -12,8 +12,12 @@ tags:
   - "优化防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/stop_tracking_me_proactive_defense_against_attribute_inference_attack_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Tracking Me! Proactive Defense Against Attribute Inference Attack in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/stop_tracking_me_proactive_defense_against_attribute_inference_attack_in_llms/](https://papernotes.org/ICLR2026/llm_safety/stop_tracking_me_proactive_defense_against_attribute_inference_attack_in_llms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.11528](https://arxiv.org/abs/2602.11528)  
 **代码**: [https://github.com/Jasper-Yan/TRACE-RPS](https://github.com/Jasper-Yan/TRACE-RPS)  

@@ -13,8 +13,12 @@ tags:
   - "放射性追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentcollabbench_diagnosing_when_good_agents_make_bad_collaborators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentcollabbench_diagnosing_when_good_agents_make_bad_collaborators/](https://papernotes.org/NeurIPS2026/llm_agent/agentcollabbench_diagnosing_when_good_agents_make_bad_collaborators/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08647](https://arxiv.org/abs/2605.08647)  
 **OpenReview**: [https://openreview.net/forum?id=P9qqypDzuC](https://openreview.net/forum?id=P9qqypDzuC)  

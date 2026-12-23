@@ -13,8 +13,12 @@ tags:
   - "泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/policy_contrastive_decoding_for_robotic_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Policy Contrastive Decoding for Robotic Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/policy_contrastive_decoding_for_robotic_foundation_models/](https://papernotes.org/ICLR2026/robotics/policy_contrastive_decoding_for_robotic_foundation_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P9PVdWyM3U](https://openreview.net/forum?id=P9PVdWyM3U)  
 **项目页**: [https://koorye.github.io/PCD](https://koorye.github.io/PCD)  

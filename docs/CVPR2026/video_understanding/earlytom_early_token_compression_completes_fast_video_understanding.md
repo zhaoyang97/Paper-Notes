@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/earlytom_early_token_compression_completes_fast_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EarlyTom: Early Token Compression Completes Fast Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/earlytom_early_token_compression_completes_fast_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/earlytom_early_token_compression_completes_fast_video_understanding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.30010](https://arxiv.org/abs/2605.30010)  
 **代码**: https://viridisgreen.github.io/EarlyTom (项目主页)  

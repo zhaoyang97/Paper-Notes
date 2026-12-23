@@ -13,8 +13,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/mamba-adaptor_state_space_model_adaptor_for_visual_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mamba-Adaptor: State Space Model Adaptor for Visual Recognition
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/mamba-adaptor_state_space_model_adaptor_for_visual_recognition/](https://papernotes.org/CVPR2025/model_compression/mamba-adaptor_state_space_model_adaptor_for_visual_recognition/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.12685](https://arxiv.org/abs/2505.12685)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "token压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/efficient_inference_for_large_vision-language_models_bottlenecks_techniques_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Inference for Large Vision-Language Models: Bottlenecks, Techniques, and Prospects
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/efficient_inference_for_large_vision-language_models_bottlenecks_techniques_and_/](https://papernotes.org/ACL2026/multimodal_vlm/efficient_inference_for_large_vision-language_models_bottlenecks_techniques_and_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05546](https://arxiv.org/abs/2604.05546)  
 **代码**: [https://github.com/SuDIS-ZJU/Efficient-LVLMs-Inference](https://github.com/SuDIS-ZJU/Efficient-LVLMs-Inference)  

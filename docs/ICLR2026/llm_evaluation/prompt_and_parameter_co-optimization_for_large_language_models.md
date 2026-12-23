@@ -13,8 +13,12 @@ tags:
   - "离散-连续优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/prompt_and_parameter_co-optimization_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt and Parameter Co-Optimization for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/prompt_and_parameter_co-optimization_for_large_language_models/](https://papernotes.org/ICLR2026/llm_evaluation/prompt_and_parameter_co-optimization_for_large_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.24245](https://arxiv.org/abs/2509.24245)  
 **代码**: [https://github.com/BoXiaohe/MetaTuner](https://github.com/BoXiaohe/MetaTuner)  

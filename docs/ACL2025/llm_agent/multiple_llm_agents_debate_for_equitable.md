@@ -13,8 +13,12 @@ tags:
   - "parity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/multiple_llm_agents_debate_for_equitable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiple LLM Agents Debate for Equitable Cultural Alignment
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/multiple_llm_agents_debate_for_equitable/](https://papernotes.org/ACL2025/llm_agent/multiple_llm_agents_debate_for_equitable/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24671](https://arxiv.org/abs/2505.24671)  
 **代码**: [https://github.com/dayeonki/cultural_debate](https://github.com/dayeonki/cultural_debate)  

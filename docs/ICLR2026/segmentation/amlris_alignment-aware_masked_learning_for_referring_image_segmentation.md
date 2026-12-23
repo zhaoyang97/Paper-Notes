@@ -12,8 +12,12 @@ tags:
   - "跨模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/amlris_alignment-aware_masked_learning_for_referring_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMLRIS: Alignment-aware Masked Learning for Referring Image Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/amlris_alignment-aware_masked_learning_for_referring_image_segmentation/](https://papernotes.org/ICLR2026/segmentation/amlris_alignment-aware_masked_learning_for_referring_image_segmentation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.22740](https://arxiv.org/abs/2602.22740)  
 **代码**: [GitHub](https://github.com/pipashu1/AMLRIS)  

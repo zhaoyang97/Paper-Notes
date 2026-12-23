@@ -13,8 +13,12 @@ tags:
   - "模型生命周期解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RPMem: Learning Long-Term Recurrent Parametric Memory Across Sessions for LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age/](https://papernotes.org/ICLR2027/llm_agent/rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.23466](https://arxiv.org/abs/2609.23466)  
 **OpenReview**: [https://openreview.net/forum?id=AULx4qdRPs](https://openreview.net/forum?id=AULx4qdRPs)  

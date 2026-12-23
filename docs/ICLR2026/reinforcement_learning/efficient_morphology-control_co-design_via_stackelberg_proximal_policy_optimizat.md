@@ -14,8 +14,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_morphology-control_co-design_via_stackelberg_proximal_policy_optimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Morphology-Control Co-Design via Stackelberg Proximal Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/efficient_morphology-control_co-design_via_stackelberg_proximal_policy_optimizat/](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_morphology-control_co-design_via_stackelberg_proximal_policy_optimizat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sJ0vOOkclw](https://openreview.net/forum?id=sJ0vOOkclw)  
 **代码**: [https://yanningdai.github.io/stackelberg-ppo-co-design](https://yanningdai.github.io/stackelberg-ppo-co-design)  

@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/representation-guided_parameter-efficient_llm_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation-Guided Parameter-Efficient LLM Unlearning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/representation-guided_parameter-efficient_llm_unlearning/](https://papernotes.org/ACL2026/llm_safety/representation-guided_parameter-efficient_llm_unlearning/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17396](https://arxiv.org/abs/2604.17396)  
 **代码**: [https://github.com/sustech-nlp/ReGLU](https://github.com/sustech-nlp/ReGLU)  

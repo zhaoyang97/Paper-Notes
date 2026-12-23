@@ -13,8 +13,12 @@ tags:
   - "仿真数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/sim2real_vla_zero-shot_generalization_of_synthesized_skills_to_realistic_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sim2Real VLA: Zero-Shot Generalization of Synthesized Skills to Realistic Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/sim2real_vla_zero-shot_generalization_of_synthesized_skills_to_realistic_manipul/](https://papernotes.org/ICLR2026/robotics/sim2real_vla_zero-shot_generalization_of_synthesized_skills_to_realistic_manipul/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H4SyKHjd4c](https://openreview.net/forum?id=H4SyKHjd4c)  
 **代码**: https://github.com/DexForce/EmbodiChain  

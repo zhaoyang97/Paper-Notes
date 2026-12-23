@@ -13,8 +13,12 @@ tags:
   - "paraphrasing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/unveiling_the_power_of_source_source-based_minimum_bayes_risk_decoding_for_neura/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Power of Source: Source-based Minimum Bayes Risk Decoding for Neural Machine Translation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/unveiling_the_power_of_source_source-based_minimum_bayes_risk_decoding_for_neura/](https://papernotes.org/ACL2025/multilingual_mt/unveiling_the_power_of_source_source-based_minimum_bayes_risk_decoding_for_neura/)  
 **会议**: ACL2025  
 **arXiv**: [2406.11632](https://arxiv.org/abs/2406.11632)  
 **作者**: Boxuan Lyu, Hidetaka Kamigaito, Kotaro Funakoshi, Manabu Okumura

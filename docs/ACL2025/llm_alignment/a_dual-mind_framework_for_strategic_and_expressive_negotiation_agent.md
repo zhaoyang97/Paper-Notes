@@ -13,8 +13,12 @@ tags:
   - "MCTS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/a_dual-mind_framework_for_strategic_and_expressive_negotiation_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Dual-Mind Framework for Strategic and Expressive Negotiation Agent
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/a_dual-mind_framework_for_strategic_and_expressive_negotiation_agent/](https://papernotes.org/ACL2025/llm_alignment/a_dual-mind_framework_for_strategic_and_expressive_negotiation_agent/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 其他  

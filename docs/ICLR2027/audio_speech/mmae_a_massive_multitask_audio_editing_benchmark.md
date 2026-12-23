@@ -13,8 +13,12 @@ tags:
   - "多模态大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/mmae_a_massive_multitask_audio_editing_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMAE: A Massive Multitask Audio Editing Benchmark
 
+**网页版**: [https://papernotes.org/ICLR2027/audio_speech/mmae_a_massive_multitask_audio_editing_benchmark/](https://papernotes.org/ICLR2027/audio_speech/mmae_a_massive_multitask_audio_editing_benchmark/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.07229](https://arxiv.org/abs/2606.07229)  
 **代码**: [https://github.com/ddlBoJack/MMAE](https://github.com/ddlBoJack/MMAE)  

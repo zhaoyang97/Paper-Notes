@@ -13,8 +13,12 @@ tags:
   - "混合分词"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/lost_in_translation_exploring_the_shift_in_grammatical_gender_from_latin_to_occi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Translation? Exploring the Shift in Grammatical Gender from Latin to Occitan
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/lost_in_translation_exploring_the_shift_in_grammatical_gender_from_latin_to_occi/](https://papernotes.org/ACL2026/interpretability/lost_in_translation_exploring_the_shift_in_grammatical_gender_from_latin_to_occi/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.09156](https://arxiv.org/abs/2605.09156)  
 **代码**: https://github.com/ahan-2000/Lost-in-Translation- (有)  

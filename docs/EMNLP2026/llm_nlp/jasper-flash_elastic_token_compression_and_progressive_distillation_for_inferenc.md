@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jasper-Flash: Elastic Token Compression and Progressive Distillation for Inference-Scalable Text Embedding Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/](https://papernotes.org/EMNLP2026/llm_nlp/jasper-flash_elastic_token_compression_and_progressive_distillation_for_inferenc/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1125/)  
 **代码**: [https://huggingface.co/infgrad/Jasper-Token-Compression-600M](https://huggingface.co/infgrad/Jasper-Token-Compression-600M)  

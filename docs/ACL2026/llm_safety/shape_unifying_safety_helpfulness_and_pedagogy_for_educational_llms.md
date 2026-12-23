@@ -13,8 +13,12 @@ tags:
   - "个性化辅导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/shape_unifying_safety_helpfulness_and_pedagogy_for_educational_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHAPE: Unifying Safety, Helpfulness and Pedagogy for Educational LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/shape_unifying_safety_helpfulness_and_pedagogy_for_educational_llms/](https://papernotes.org/ACL2026/llm_safety/shape_unifying_safety_helpfulness_and_pedagogy_for_educational_llms/)  
 **会议**: ACL2026  
 **arXiv**: [2604.22134](https://arxiv.org/abs/2604.22134)  
 **代码**: https://github.com/MAPS-research/SHaPE  

@@ -15,8 +15,12 @@ tags:
   - "Chamfer/Fillet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/pointer-cad_unifying_b-rep_and_command_sequences_via_pointer-based_edges_faces_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pointer-CAD: Unifying B-Rep and Command Sequences via Pointer-based Edges & Faces Selection
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/pointer-cad_unifying_b-rep_and_command_sequences_via_pointer-based_edges_faces_s/](https://papernotes.org/CVPR2026/segmentation/pointer-cad_unifying_b-rep_and_command_sequences_via_pointer-based_edges_faces_s/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.04337](https://arxiv.org/abs/2603.04337)  
 **代码**: [Snitro/Pointer-CAD](https://github.com/Snitro/Pointer-CAD)  

@@ -13,8 +13,12 @@ tags:
   - "共识纠错"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/trust-calibrated_collaborative_learning_for_long-tailed_visual_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trust-calibrated Collaborative Learning for Long-Tailed Visual Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/trust-calibrated_collaborative_learning_for_long-tailed_visual_recognition/](https://papernotes.org/CVPR2026/self_supervised/trust-calibrated_collaborative_learning_for_long-tailed_visual_recognition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Trust-calibrated_Collaborative_Learning_for_Long-Tailed_Visual_Recognition_CVPR_2026_paper.html)  
 **领域**: 长尾视觉识别 / 多专家协同学习  

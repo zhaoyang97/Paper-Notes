@@ -12,8 +12,12 @@ tags:
   - "人脸识别范式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/immeriris_a_large-scale_dataset_and_benchmark_for_off-axis_and_unconstrained_iri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImmerIris: A Large-Scale Dataset and Benchmark for Off-Axis and Unconstrained Iris Recognition in Immersive Applications
 
+**网页版**: [https://papernotes.org/CVPR2026/others/immeriris_a_large-scale_dataset_and_benchmark_for_off-axis_and_unconstrained_iri/](https://papernotes.org/CVPR2026/others/immeriris_a_large-scale_dataset_and_benchmark_for_off-axis_and_unconstrained_iri/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.10113](https://arxiv.org/abs/2510.10113)  
 **代码**: 待确认（论文承诺公开数据集）  

@@ -12,8 +12,12 @@ tags:
   - "Universal Translation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/universal_multi-domain_translation_via_diffusion_routers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Multi-Domain Translation via Diffusion Routers
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/universal_multi-domain_translation_via_diffusion_routers/](https://papernotes.org/ICLR2026/segmentation/universal_multi-domain_translation_via_diffusion_routers/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.03252](https://arxiv.org/abs/2510.03252)  
 **代码**: 无  

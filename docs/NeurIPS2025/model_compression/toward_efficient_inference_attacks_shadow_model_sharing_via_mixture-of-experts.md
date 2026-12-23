@@ -13,8 +13,12 @@ tags:
   - "隐私安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/toward_efficient_inference_attacks_shadow_model_sharing_via_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Efficient Inference Attacks: Shadow Model Sharing via Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/toward_efficient_inference_attacks_shadow_model_sharing_via_mixture-of-experts/](https://papernotes.org/NeurIPS2025/model_compression/toward_efficient_inference_attacks_shadow_model_sharing_via_mixture-of-experts/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.13451](https://arxiv.org/abs/2510.13451)  
 **代码**: 无  

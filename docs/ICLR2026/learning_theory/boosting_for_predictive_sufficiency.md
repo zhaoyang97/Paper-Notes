@@ -15,8 +15,12 @@ tags:
   - "参考类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/boosting_for_predictive_sufficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting for Predictive Sufficiency
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/boosting_for_predictive_sufficiency/](https://papernotes.org/ICLR2026/learning_theory/boosting_for_predictive_sufficiency/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1mQT8PXIy8](https://openreview.net/forum?id=1mQT8PXIy8)  
 **代码**: [https://github.com/gautam0707/Boosting_for_predictive_sufficiency](https://github.com/gautam0707/Boosting_for_predictive_sufficiency)  

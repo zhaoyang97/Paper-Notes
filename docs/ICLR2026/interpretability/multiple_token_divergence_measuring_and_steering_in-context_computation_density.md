@@ -13,8 +13,12 @@ tags:
   - "decoding steering"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/multiple_token_divergence_measuring_and_steering_in-context_computation_density/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiple Token Divergence: Measuring and Steering In-Context Computation Density
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/multiple_token_divergence_measuring_and_steering_in-context_computation_density/](https://papernotes.org/ICLR2026/interpretability/multiple_token_divergence_measuring_and_steering_in-context_computation_density/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ch0MxMvNHz](https://openreview.net/forum?id=Ch0MxMvNHz)  
 **代码**: [github.com/vincentherrmann/multiple-token-divergence](https://github.com/vincentherrmann/multiple-token-divergence)  

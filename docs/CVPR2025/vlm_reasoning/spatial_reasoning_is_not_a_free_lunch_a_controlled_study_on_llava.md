@@ -13,8 +13,12 @@ tags:
   - "LLaVA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/spatial_reasoning_is_not_a_free_lunch_a_controlled_study_on_llava/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Reasoning is Not a Free Lunch: A Controlled Study on LLaVA
 
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/spatial_reasoning_is_not_a_free_lunch_a_controlled_study_on_llava/](https://papernotes.org/CVPR2025/vlm_reasoning/spatial_reasoning_is_not_a_free_lunch_a_controlled_study_on_llava/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12545](https://arxiv.org/abs/2603.12545)  
 **代码**: 无  

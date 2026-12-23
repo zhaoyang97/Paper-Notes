@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/longvt_incentivizing_thinking_with_long_videos_via_native_tool_calling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongVT: Incentivizing "Thinking with Long Videos" via Native Tool Calling
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/longvt_incentivizing_thinking_with_long_videos_via_native_tool_calling/](https://papernotes.org/CVPR2026/vlm_reasoning/longvt_incentivizing_thinking_with_long_videos_via_native_tool_calling/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.20785](https://arxiv.org/abs/2511.20785)  
 **代码**: https://github.com/EvolvingLMMs-Lab/LongVT  

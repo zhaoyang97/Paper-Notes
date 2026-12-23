@@ -13,8 +13,12 @@ tags:
   - "factual consistency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_manytomany_summarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Study of Many-to-Many Summarization with Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_manytomany_summarization/](https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_manytomany_summarization/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.12983](https://arxiv.org/abs/2505.12983)  
 **代码**: 无  

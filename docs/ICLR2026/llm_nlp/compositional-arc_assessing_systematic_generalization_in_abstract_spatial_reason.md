@@ -13,8 +13,12 @@ tags:
   - "few-shot learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/compositional-arc_assessing_systematic_generalization_in_abstract_spatial_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional-ARC: Assessing Systematic Generalization in Abstract Spatial Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/compositional-arc_assessing_systematic_generalization_in_abstract_spatial_reason/](https://papernotes.org/ICLR2026/llm_nlp/compositional-arc_assessing_systematic_generalization_in_abstract_spatial_reason/)  
 **会议**: ICLR 2026  
 **arXiv**: [2504.01445](https://arxiv.org/abs/2504.01445)  
 **代码**: 待确认  

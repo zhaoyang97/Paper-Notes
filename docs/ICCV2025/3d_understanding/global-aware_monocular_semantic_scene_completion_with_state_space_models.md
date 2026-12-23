@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/global-aware_monocular_semantic_scene_completion_with_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global-Aware Monocular Semantic Scene Completion with State Space Models
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/global-aware_monocular_semantic_scene_completion_with_state_space_models/](https://papernotes.org/ICCV2025/3d_understanding/global-aware_monocular_semantic_scene_completion_with_state_space_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.06569](https://arxiv.org/abs/2503.06569)  
 **代码**: 即将公开  

@@ -13,8 +13,12 @@ tags:
   - "沙盒评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/redcodeagent_automatic_red-teaming_agent_against_diverse_code_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/redcodeagent_automatic_red-teaming_agent_against_diverse_code_agents/](https://papernotes.org/ICLR2026/llm_safety/redcodeagent_automatic_red-teaming_agent_against_diverse_code_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IyIaAOihmZ](https://openreview.net/forum?id=IyIaAOihmZ)  
 **代码**: https://github.com/1mocat/RedCodeAgent  

@@ -13,8 +13,12 @@ tags:
   - "motion tracking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/learning_to_assist_physics-grounded_human-human_control_via_multi-agent_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Assist: Physics-Grounded Human-Human Control via Multi-Agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/learning_to_assist_physics-grounded_human-human_control_via_multi-agent_reinforc/](https://papernotes.org/CVPR2026/video_understanding/learning_to_assist_physics-grounded_human-human_control_via_multi-agent_reinforc/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.11346](https://arxiv.org/abs/2603.11346)  
 **代码**: [AssistMimic](https://yutoshibata07.github.io/AssistMimic/)  

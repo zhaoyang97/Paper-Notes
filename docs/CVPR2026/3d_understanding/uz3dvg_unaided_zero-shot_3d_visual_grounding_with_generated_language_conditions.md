@@ -13,8 +13,12 @@ tags:
   - "几何感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UZ3DVG: Unaided Zero-Shot 3D Visual Grounding with Generated Language Conditions
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/](https://papernotes.org/CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_UZ3DVG_Unaided_Zero-Shot_3D_Visual_Grounding_with_Generated_Language_Conditions_CVPR_2026_paper.html)  
 **代码**: https://github.com/tanwb/UZ3DVG  

@@ -13,8 +13,12 @@ tags:
   - "Reflection-Aware RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/srpo_enhancing_multimodal_llm_reasoning_via_reflection-aware_reinforcement_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRPO: Enhancing Multimodal LLM Reasoning via Reflection-Aware Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/srpo_enhancing_multimodal_llm_reasoning_via_reflection-aware_reinforcement_learn/](https://papernotes.org/NeurIPS2025/llm_reasoning/srpo_enhancing_multimodal_llm_reasoning_via_reflection-aware_reinforcement_learn/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01713](https://arxiv.org/abs/2506.01713)  
 **代码**: [https://srpo.pages.dev/](https://srpo.pages.dev/)  

@@ -13,8 +13,12 @@ tags:
   - "数学问题合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mathfusion_instruction_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MathFusion: Enhancing Mathematical Problem-solving of LLM through Instruction Fusion
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mathfusion_instruction_fusion/](https://papernotes.org/ACL2025/llm_nlp/mathfusion_instruction_fusion/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.16212](https://arxiv.org/abs/2503.16212)  
 **代码**: [QizhiPei/MathFusion](https://github.com/QizhiPei/MathFusion)  

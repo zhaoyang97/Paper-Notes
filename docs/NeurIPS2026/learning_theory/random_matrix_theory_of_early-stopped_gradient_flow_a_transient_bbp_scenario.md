@@ -12,8 +12,12 @@ tags:
   - "各向异性协方差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Matrix Theory of Early-Stopped Gradient Flow: A Transient BBP Scenario
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/](https://papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.18450](https://arxiv.org/abs/2604.18450)  
 **OpenReview**: [https://openreview.net/forum?id=lycAOHlEXy](https://openreview.net/forum?id=lycAOHlEXy)  

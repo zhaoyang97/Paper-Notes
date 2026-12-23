@@ -13,8 +13,12 @@ tags:
   - "3D感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/rlgf_reinforcement_learning_with_geometric_feedback_for_autonomous_driving_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLGF: Reinforcement Learning with Geometric Feedback for Autonomous Driving Video Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/rlgf_reinforcement_learning_with_geometric_feedback_for_autonomous_driving_video/](https://papernotes.org/NeurIPS2025/video_generation/rlgf_reinforcement_learning_with_geometric_feedback_for_autonomous_driving_video/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16500](https://arxiv.org/abs/2509.16500)  
 **代码**: 无  

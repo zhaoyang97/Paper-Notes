@@ -13,8 +13,12 @@ tags:
   - "结构感知微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/graphlora_structure-aware_low-rank_adaptation_for_large_language_model_recommend/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphLoRA: Structure-Aware Low-Rank Adaptation for Large Language Model Recommendation
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/graphlora_structure-aware_low-rank_adaptation_for_large_language_model_recommend/](https://papernotes.org/ACL2026/recommender/graphlora_structure-aware_low-rank_adaptation_for_large_language_model_recommend/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.07526](https://arxiv.org/abs/2606.07526)  
 **代码**: https://github.com/wgj15965/GraphLoRA  

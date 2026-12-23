@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/contextif_enhancing_instruction-following_through_context_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ContextIF: Enhancing Instruction-Following through Context Reward
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/contextif_enhancing_instruction-following_through_context_reward/](https://papernotes.org/ICLR2026/llm_alignment/contextif_enhancing_instruction-following_through_context_reward/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IuscGSmfEf](https://openreview.net/forum?id=IuscGSmfEf)  
 **代码**: https://github.com/ECNU-Text-Computing/ContextIF  

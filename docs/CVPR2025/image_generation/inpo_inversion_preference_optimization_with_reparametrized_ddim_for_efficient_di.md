@@ -13,8 +13,12 @@ tags:
   - "高效训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_with_reparametrized_ddim_for_efficient_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InPO: Inversion Preference Optimization with Reparametrized DDIM for Efficient Diffusion Model Alignment
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_with_reparametrized_ddim_for_efficient_di/](https://papernotes.org/CVPR2025/image_generation/inpo_inversion_preference_optimization_with_reparametrized_ddim_for_efficient_di/)  
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: 模型对齐 / 扩散模型  

@@ -13,8 +13,12 @@ tags:
   - "条件扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/egoroc_towards_egocentric_robotic_control_via_task-agnostic_visual_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoRoC: Towards Egocentric Robotic Control via Task-Agnostic Visual Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/egoroc_towards_egocentric_robotic_control_via_task-agnostic_visual_alignment/](https://papernotes.org/CVPR2026/robotics/egoroc_towards_egocentric_robotic_control_via_task-agnostic_visual_alignment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_EgoRoC_Towards_Egocentric_Robotic_Control_via_Task-Agnostic_Visual_Alignment_CVPR_2026_paper.html)  
 **代码**: 未公开  

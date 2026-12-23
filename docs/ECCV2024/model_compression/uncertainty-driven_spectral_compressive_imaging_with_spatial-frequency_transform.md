@@ -13,8 +13,12 @@ tags:
   - "自注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Driven Spectral Compressive Imaging with Spatial-Frequency Transformer
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/](https://papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/bianlab/Specformer](https://github.com/bianlab/Specformer)  
 **领域**: 模型压缩 / 光谱成像  

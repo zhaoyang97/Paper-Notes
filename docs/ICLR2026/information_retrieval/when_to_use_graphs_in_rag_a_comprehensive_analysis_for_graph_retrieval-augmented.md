@@ -13,8 +13,12 @@ tags:
   - "图结构检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/when_to_use_graphs_in_rag_a_comprehensive_analysis_for_graph_retrieval-augmented/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/when_to_use_graphs_in_rag_a_comprehensive_analysis_for_graph_retrieval-augmented/](https://papernotes.org/ICLR2026/information_retrieval/when_to_use_graphs_in_rag_a_comprehensive_analysis_for_graph_retrieval-augmented/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i9q9xDMjG7](https://openreview.net/forum?id=i9q9xDMjG7)  
 **代码**: https://github.com/GraphRAG-Bench/GraphRAG-Benchmark  

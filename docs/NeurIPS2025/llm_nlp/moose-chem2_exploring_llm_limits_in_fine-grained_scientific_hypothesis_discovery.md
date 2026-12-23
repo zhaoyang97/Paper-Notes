@@ -13,8 +13,12 @@ tags:
   - "组合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/moose-chem2_exploring_llm_limits_in_fine-grained_scientific_hypothesis_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOOSE-Chem2: Exploring LLM Limits in Fine-Grained Scientific Hypothesis Discovery
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/moose-chem2_exploring_llm_limits_in_fine-grained_scientific_hypothesis_discovery/](https://papernotes.org/NeurIPS2025/llm_nlp/moose-chem2_exploring_llm_limits_in_fine-grained_scientific_hypothesis_discovery/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19209](https://arxiv.org/abs/2505.19209)  
 **代码**: [https://github.com/ZonglinY/MOOSE-Chem2](https://github.com/ZonglinY/MOOSE-Chem2)  

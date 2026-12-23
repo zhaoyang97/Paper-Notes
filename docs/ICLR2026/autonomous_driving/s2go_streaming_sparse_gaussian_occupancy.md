@@ -13,8 +13,12 @@ tags:
   - "去噪预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/s2go_streaming_sparse_gaussian_occupancy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2GO: Streaming Sparse Gaussian Occupancy
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/s2go_streaming_sparse_gaussian_occupancy/](https://papernotes.org/ICLR2026/autonomous_driving/s2go_streaming_sparse_gaussian_occupancy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z8ggdMlSco](https://openreview.net/forum?id=z8ggdMlSco)  
 **领域**: 3D视觉 / 自动驾驶 / 占据预测  

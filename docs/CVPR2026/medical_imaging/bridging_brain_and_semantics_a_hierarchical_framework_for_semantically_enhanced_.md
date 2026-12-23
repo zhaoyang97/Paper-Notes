@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/bridging_brain_and_semantics_a_hierarchical_framework_for_semantically_enhanced_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Brain and Semantics: A Hierarchical Framework for Semantically Enhanced fMRI-to-Video Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/bridging_brain_and_semantics_a_hierarchical_framework_for_semantically_enhanced_/](https://papernotes.org/CVPR2026/medical_imaging/bridging_brain_and_semantics_a_hierarchical_framework_for_semantically_enhanced_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.14569](https://arxiv.org/abs/2605.14569)  
 **代码**: 无（论文未提供）  

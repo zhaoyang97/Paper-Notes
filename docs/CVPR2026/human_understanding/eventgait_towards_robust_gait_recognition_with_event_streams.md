@@ -13,8 +13,12 @@ tags:
   - "双流网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/eventgait_towards_robust_gait_recognition_with_event_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EventGait: Towards Robust Gait Recognition with Event Streams
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/eventgait_towards_robust_gait_recognition_with_event_streams/](https://papernotes.org/CVPR2026/human_understanding/eventgait_towards_robust_gait_recognition_with_event_streams/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_EventGait_Towards_Robust_Gait_Recognition_with_Event_Streams_CVPR_2026_paper.html)  
 **代码**: https://github.com/QUEAHREN/EventGait  

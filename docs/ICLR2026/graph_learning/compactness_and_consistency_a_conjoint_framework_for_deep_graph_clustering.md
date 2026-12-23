@@ -13,8 +13,12 @@ tags:
   - "一致性学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compactness and Consistency: A Conjoint Framework for Deep Graph Clustering
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering/](https://papernotes.org/ICLR2026/graph_learning/compactness_and_consistency_a_conjoint_framework_for_deep_graph_clustering/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9jdQLmPUHW](https://openreview.net/forum?id=9jdQLmPUHW)  
 **代码**: https://github.com/juweipku/CoCo  

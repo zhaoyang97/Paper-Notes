@@ -13,8 +13,12 @@ tags:
   - "数值精度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Broken Symmetry in BF16 Attention: Why FlashAttention Gradients Blow Up Late in Training
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/](https://papernotes.org/ICLR2027/llm_pretraining/broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34272](https://arxiv.org/abs/2609.34272)  
 **OpenReview**: [https://openreview.net/forum?id=LJvGaCWmFh](https://openreview.net/forum?id=LJvGaCWmFh)  

@@ -13,8 +13,12 @@ tags:
   - "概率集合预报"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/sparse_attention_to_the_details_preserving_spectral_fidelity_in_ml-based_weather/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # (Sparse) Attention to the Details: Preserving Spectral Fidelity in ML-based Weather Forecasting Models
 
+**网页版**: [https://papernotes.org/ICML2026/physics/sparse_attention_to_the_details_preserving_spectral_fidelity_in_ml-based_weather/](https://papernotes.org/ICML2026/physics/sparse_attention_to_the_details_preserving_spectral_fidelity_in_ml-based_weather/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.16429](https://arxiv.org/abs/2604.16429)  
 **代码**: https://github.com/maxxxzdn/mosaic (有)  

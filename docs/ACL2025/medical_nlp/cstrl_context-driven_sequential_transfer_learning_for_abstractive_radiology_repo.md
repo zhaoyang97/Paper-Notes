@@ -13,8 +13,12 @@ tags:
   - "gap sentence generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/cstrl_context-driven_sequential_transfer_learning_for_abstractive_radiology_repo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSTRL: Context-Driven Sequential Transfer Learning for Abstractive Radiology Report Summarization
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/cstrl_context-driven_sequential_transfer_learning_for_abstractive_radiology_repo/](https://papernotes.org/ACL2025/medical_nlp/cstrl_context-driven_sequential_transfer_learning_for_abstractive_radiology_repo/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.05750](https://arxiv.org/abs/2503.05750)  
 **代码**: [GitHub](https://github.com/fahmidahossain/Report_Summarization)  

@@ -12,8 +12,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/aligning_llms_by_predicting_preferences_from_user_writing_samples/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning LLMs by Predicting Preferences from User Writing Samples
 
+**网页版**: [https://papernotes.org/ICML2025/recommender/aligning_llms_by_predicting_preferences_from_user_writing_samples/](https://papernotes.org/ICML2025/recommender/aligning_llms_by_predicting_preferences_from_user_writing_samples/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.23815](https://arxiv.org/abs/2505.23815)  
 **代码**: 无  

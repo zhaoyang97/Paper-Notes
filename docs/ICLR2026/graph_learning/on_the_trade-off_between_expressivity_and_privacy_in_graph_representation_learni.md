@@ -13,8 +13,12 @@ tags:
   - "隐私-表达力权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/on_the_trade-off_between_expressivity_and_privacy_in_graph_representation_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Trade-off Between Expressivity and Privacy in Graph Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/on_the_trade-off_between_expressivity_and_privacy_in_graph_representation_learni/](https://papernotes.org/ICLR2026/graph_learning/on_the_trade-off_between_expressivity_and_privacy_in_graph_representation_learni/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XXLDvwMwbe](https://openreview.net/forum?id=XXLDvwMwbe)  
 **代码**: [https://github.com/tamaramagdr/private-homcounts](https://github.com/tamaramagdr/private-homcounts)  

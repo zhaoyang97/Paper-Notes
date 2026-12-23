@@ -13,8 +13,12 @@ tags:
   - "VLM可信度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_reasoning/tri-bench_stress-testing_vlm_reliability_on_spatial_reasoning_under_camera_tilt_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tri-Bench: Stress-Testing VLM Reliability on Spatial Reasoning under Camera Tilt and Object Interference
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_reasoning/tri-bench_stress-testing_vlm_reliability_on_spatial_reasoning_under_camera_tilt_/](https://papernotes.org/AAAI2026/vlm_reasoning/tri-bench_stress-testing_vlm_reliability_on_spatial_reasoning_under_camera_tilt_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.08860](https://arxiv.org/abs/2512.08860)  
 **代码**: [https://github.com/Amiton7/Tri-Bench](https://github.com/Amiton7/Tri-Bench)  

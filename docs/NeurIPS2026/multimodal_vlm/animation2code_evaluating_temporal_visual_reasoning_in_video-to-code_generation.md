@@ -13,8 +13,12 @@ tags:
   - "时序动态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/animation2code_evaluating_temporal_visual_reasoning_in_video-to-code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Animation2Code: Evaluating Temporal Visual Reasoning in Video-to-Code Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/animation2code_evaluating_temporal_visual_reasoning_in_video-to-code_generation/](https://papernotes.org/NeurIPS2026/multimodal_vlm/animation2code_evaluating_temporal_visual_reasoning_in_video-to-code_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.28593](https://arxiv.org/abs/2606.28593)  
 **OpenReview**: [https://openreview.net/forum?id=veADXfstkO](https://openreview.net/forum?id=veADXfstkO)  

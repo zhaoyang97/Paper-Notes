@@ -13,8 +13,12 @@ tags:
   - "可复现工具箱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/routejudge_an_open_platform_for_reproducible_and_preference-aware_llm_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RouteJudge: An Open Platform for Reproducible and Preference-Aware LLM Routing
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/routejudge_an_open_platform_for_reproducible_and_preference-aware_llm_routing/](https://papernotes.org/ICML2026/llm_evaluation/routejudge_an_open_platform_for_reproducible_and_preference-aware_llm_routing/)  
 **会议**: ICML2026  
 **arXiv**: [2606.18774](https://arxiv.org/abs/2606.18774)  
 **代码**: https://github.com/AIGNLAI/LAMDA-ORBIT  

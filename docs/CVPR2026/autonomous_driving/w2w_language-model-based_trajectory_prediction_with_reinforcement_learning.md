@@ -13,8 +13,12 @@ tags:
   - "场景合规"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/w2w_language-model-based_trajectory_prediction_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # W2W: Language-Model-Based Trajectory Prediction with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/w2w_language-model-based_trajectory_prediction_with_reinforcement_learning/](https://papernotes.org/CVPR2026/autonomous_driving/w2w_language-model-based_trajectory_prediction_with_reinforcement_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_W2W_Language-Model-Based_Trajectory_Prediction_with_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/VoyagerXu21/W2W  

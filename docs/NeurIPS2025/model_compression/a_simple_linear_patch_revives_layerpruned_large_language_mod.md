@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/a_simple_linear_patch_revives_layerpruned_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Simple Linear Patch Revives Layer-Pruned Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/a_simple_linear_patch_revives_layerpruned_large_language_mod/](https://papernotes.org/NeurIPS2025/model_compression/a_simple_linear_patch_revives_layerpruned_large_language_mod/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24680](https://arxiv.org/abs/2505.24680)  
 **代码**: [https://github.com/chenxinrui-tsinghua/LinearPatch](https://github.com/chenxinrui-tsinghua/LinearPatch)  

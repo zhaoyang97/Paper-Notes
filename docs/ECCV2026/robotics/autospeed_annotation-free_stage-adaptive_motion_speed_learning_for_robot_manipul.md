@@ -13,8 +13,12 @@ tags:
   - "阶段感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/autospeed_annotation-free_stage-adaptive_motion_speed_learning_for_robot_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoSpeed: Annotation-Free Stage-Adaptive Motion Speed Learning for Robot Manipulation
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/autospeed_annotation-free_stage-adaptive_motion_speed_learning_for_robot_manipul/](https://papernotes.org/ECCV2026/robotics/autospeed_annotation-free_stage-adaptive_motion_speed_learning_for_robot_manipul/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.01051](https://arxiv.org/abs/2607.01051)  
 **代码**: [https://github.com/tinda24/autospeed](https://github.com/tinda24/autospeed)  

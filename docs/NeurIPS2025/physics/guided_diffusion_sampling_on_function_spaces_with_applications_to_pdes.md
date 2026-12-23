@@ -14,8 +14,12 @@ tags:
   - "分辨率无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/guided_diffusion_sampling_on_function_spaces_with_applications_to_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guided Diffusion Sampling on Function Spaces with Applications to PDEs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/guided_diffusion_sampling_on_function_spaces_with_applications_to_pdes/](https://papernotes.org/NeurIPS2025/physics/guided_diffusion_sampling_on_function_spaces_with_applications_to_pdes/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17004](https://arxiv.org/abs/2505.17004)  
 **代码**: [neuraloperator/FunDPS](https://github.com/neuraloperator/FunDPS)  

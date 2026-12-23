@@ -13,8 +13,12 @@ tags:
   - "推理成本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/route_to_rome_attack_directing_llm_routers_to_expensive_models_via_adversarial_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Route to Rome Attack: Directing LLM Routers to Expensive Models via Adversarial Suffixes
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/route_to_rome_attack_directing_llm_routers_to_expensive_models_via_adversarial_s/](https://papernotes.org/ACL2026/llm_safety/route_to_rome_attack_directing_llm_routers_to_expensive_models_via_adversarial_s/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.15022](https://arxiv.org/abs/2604.15022)  
 **代码**: [GitHub](https://github.com/thcxiker/R2A-Attack)  

@@ -13,8 +13,12 @@ tags:
   - "nuScenes-Text"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/visiontrap_vision-augmented_trajectory_prediction_guided_by_textual_descriptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionTrap: Vision-Augmented Trajectory Prediction Guided by Textual Descriptions
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/visiontrap_vision-augmented_trajectory_prediction_guided_by_textual_descriptions/](https://papernotes.org/ECCV2024/autonomous_driving/visiontrap_vision-augmented_trajectory_prediction_guided_by_textual_descriptions/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12345](https://arxiv.org/abs/2407.12345)  
 **代码**: [https://moonseokha.github.io/VisionTrap](https://moonseokha.github.io/VisionTrap) (有项目页)  

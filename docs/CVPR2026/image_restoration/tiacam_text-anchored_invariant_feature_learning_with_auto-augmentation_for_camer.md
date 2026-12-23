@@ -15,8 +15,12 @@ tags:
   - "不变特征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/tiacam_text-anchored_invariant_feature_learning_with_auto-augmentation_for_camer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIACam: Text-Anchored Invariant Feature Learning with Auto-Augmentation for Camera-Robust Zero-Watermarking
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/tiacam_text-anchored_invariant_feature_learning_with_auto-augmentation_for_camer/](https://papernotes.org/CVPR2026/image_restoration/tiacam_text-anchored_invariant_feature_learning_with_auto-augmentation_for_camer/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.18863](https://arxiv.org/abs/2602.18863)  
 **代码**: 待确认  

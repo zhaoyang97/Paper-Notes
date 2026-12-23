@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/understanding_and_improving_adversarial_robustness_of_neural_probabilistic_circu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Improving Adversarial Robustness of Neural Probabilistic Circuits
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/understanding_and_improving_adversarial_robustness_of_neural_probabilistic_circu/](https://papernotes.org/NeurIPS2025/llm_safety/understanding_and_improving_adversarial_robustness_of_neural_probabilistic_circu/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20549](https://arxiv.org/abs/2509.20549)  
 **代码**: [https://github.com/uiuctml/RNPC](https://github.com/uiuctml/RNPC)  

@@ -13,8 +13,12 @@ tags:
   - "语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/merit_maximum-normalized_element-wise_ratio_for_language_model_large-batch_train/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MERIT: Maximum-normalized Element-wise Ratio for Language Model Large-batch Training
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/merit_maximum-normalized_element-wise_ratio_for_language_model_large-batch_train/](https://papernotes.org/ICML2025/llm_nlp/merit_maximum-normalized_element-wise_ratio_for_language_model_large-batch_train/)  
 **会议**: ICML 2025  
 **arXiv**: [2508.20577](https://arxiv.org/abs/2508.20577)  
 **代码**: [GitHub](https://github.com/NUS-HPC-AI-Lab/MERIT)  

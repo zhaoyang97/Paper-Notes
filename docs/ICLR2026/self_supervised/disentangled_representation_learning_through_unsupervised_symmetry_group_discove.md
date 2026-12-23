@@ -13,8 +13,12 @@ tags:
   - "具身智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/disentangled_representation_learning_through_unsupervised_symmetry_group_discove/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangled representation learning through unsupervised symmetry group discovery
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/disentangled_representation_learning_through_unsupervised_symmetry_group_discove/](https://papernotes.org/ICLR2026/self_supervised/disentangled_representation_learning_through_unsupervised_symmetry_group_discove/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I6xjMoLY3j](https://openreview.net/forum?id=I6xjMoLY3j)  
 **代码**: 待确认  

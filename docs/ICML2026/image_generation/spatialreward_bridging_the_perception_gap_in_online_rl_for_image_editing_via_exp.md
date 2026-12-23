@@ -13,8 +13,12 @@ tags:
   - "空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/spatialreward_bridging_the_perception_gap_in_online_rl_for_image_editing_via_exp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialReward: Bridging the Perception Gap in Online RL for Image Editing via Explicit Spatial Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/spatialreward_bridging_the_perception_gap_in_online_rl_for_image_editing_via_exp/](https://papernotes.org/ICML2026/image_generation/spatialreward_bridging_the_perception_gap_in_online_rl_for_image_editing_via_exp/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.07458](https://arxiv.org/abs/2602.07458)  
 **代码**: 项目页 https://lorangan-ddup.github.io/SpatialReward/ (有)  

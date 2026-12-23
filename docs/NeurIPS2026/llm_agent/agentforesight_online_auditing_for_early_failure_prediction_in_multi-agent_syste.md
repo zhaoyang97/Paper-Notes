@@ -13,8 +13,12 @@ tags:
   - "责任归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08715](https://arxiv.org/abs/2605.08715)  
 **项目主页**: [https://zbox1005.github.io/agent-foresight/](https://zbox1005.github.io/agent-foresight/)  

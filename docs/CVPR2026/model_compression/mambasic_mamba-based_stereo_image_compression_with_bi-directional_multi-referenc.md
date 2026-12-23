@@ -13,8 +13,12 @@ tags:
   - "视角间冗余"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/mambasic_mamba-based_stereo_image_compression_with_bi-directional_multi-referenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaSIC: Mamba-based Stereo Image Compression with Bi-directional Multi-reference Entropy Model
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/mambasic_mamba-based_stereo_image_compression_with_bi-directional_multi-referenc/](https://papernotes.org/CVPR2026/model_compression/mambasic_mamba-based_stereo_image_compression_with_bi-directional_multi-referenc/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_MambaSIC_Mamba-based_Stereo_Image_Compression_with_Bi-directional_Multi-reference_Entropy_Model_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开链接）  

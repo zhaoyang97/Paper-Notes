@@ -13,8 +13,12 @@ tags:
   - "代理估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/toward_robust_in-context_learning_leveraging_out-of-distribution_proxies_for_tar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 面向稳健上下文学习的 OOD 代理演示检索方案
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/toward_robust_in-context_learning_leveraging_out-of-distribution_proxies_for_tar/](https://papernotes.org/ACL2026/llm_nlp/toward_robust_in-context_learning_leveraging_out-of-distribution_proxies_for_tar/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.00014](https://arxiv.org/abs/2606.00014)  
 **代码**: https://github.com/bort64/ood_code  

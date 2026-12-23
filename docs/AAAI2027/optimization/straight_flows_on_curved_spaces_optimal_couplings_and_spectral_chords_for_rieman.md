@@ -13,8 +13,12 @@ tags:
   - "谱弦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/straight_flows_on_curved_spaces_optimal_couplings_and_spectral_chords_for_rieman/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Straight Flows on Curved Spaces: Optimal Couplings and Spectral Chords for Riemannian Flow Matching
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/straight_flows_on_curved_spaces_optimal_couplings_and_spectral_chords_for_rieman/](https://papernotes.org/AAAI2027/optimization/straight_flows_on_curved_spaces_optimal_couplings_and_spectral_chords_for_rieman/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.10304](https://arxiv.org/abs/2612.10304)  
 **代码**: [https://github.com/wenjie-cai-cdqg/rocfm](https://github.com/wenjie-cai-cdqg/rocfm)  

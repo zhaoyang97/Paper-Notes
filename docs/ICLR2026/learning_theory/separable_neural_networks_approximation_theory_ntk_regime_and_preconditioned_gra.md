@@ -15,8 +15,12 @@ tags:
   - "预条件梯度下降"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/separable_neural_networks_approximation_theory_ntk_regime_and_preconditioned_gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Separable Neural Networks: Approximation Theory, NTK Regime, and Preconditioned Gradient Descent
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/separable_neural_networks_approximation_theory_ntk_regime_and_preconditioned_gra/](https://papernotes.org/ICLR2026/learning_theory/separable_neural_networks_approximation_theory_ntk_regime_and_preconditioned_gra/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FlcMckO6x5](https://openreview.net/forum?id=FlcMckO6x5)  
 **论文**: OpenReview  

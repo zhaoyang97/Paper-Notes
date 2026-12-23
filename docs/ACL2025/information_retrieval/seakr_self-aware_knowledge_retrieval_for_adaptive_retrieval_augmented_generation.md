@@ -13,8 +13,12 @@ tags:
   - "迭代推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/seakr_self-aware_knowledge_retrieval_for_adaptive_retrieval_augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeaKR: Self-aware Knowledge Retrieval for Adaptive Retrieval Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/seakr_self-aware_knowledge_retrieval_for_adaptive_retrieval_augmented_generation/](https://papernotes.org/ACL2025/information_retrieval/seakr_self-aware_knowledge_retrieval_for_adaptive_retrieval_augmented_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.19215](https://arxiv.org/abs/2406.19215)  
 **代码**: 已开源（GitHub）  

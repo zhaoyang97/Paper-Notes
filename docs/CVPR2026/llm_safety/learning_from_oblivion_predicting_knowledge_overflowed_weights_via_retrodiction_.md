@@ -15,8 +15,12 @@ tags:
   - "pre-trained weights"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/learning_from_oblivion_predicting_knowledge_overflowed_weights_via_retrodiction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Oblivion: Predicting Knowledge-Overflowed Weights via Retrodiction of Forgetting
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/learning_from_oblivion_predicting_knowledge_overflowed_weights_via_retrodiction_/](https://papernotes.org/CVPR2026/llm_safety/learning_from_oblivion_predicting_knowledge_overflowed_weights_via_retrodiction_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2508.05059](https://arxiv.org/abs/2508.05059)  
 **代码**: [jjh6297/KNOW](https://github.com/jjh6297/KNOW)  

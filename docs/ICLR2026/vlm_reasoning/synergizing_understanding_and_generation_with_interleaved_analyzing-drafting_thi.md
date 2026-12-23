@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/synergizing_understanding_and_generation_with_interleaved_analyzing-drafting_thi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synergizing Understanding and Generation with Interleaved Analyzing-Drafting Thinking
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/synergizing_understanding_and_generation_with_interleaved_analyzing-drafting_thi/](https://papernotes.org/ICLR2026/vlm_reasoning/synergizing_understanding_and_generation_with_interleaved_analyzing-drafting_thi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GtqmPJf00A](https://openreview.net/forum?id=GtqmPJf00A)  
 **代码**: 项目页 AD-Loop.io  

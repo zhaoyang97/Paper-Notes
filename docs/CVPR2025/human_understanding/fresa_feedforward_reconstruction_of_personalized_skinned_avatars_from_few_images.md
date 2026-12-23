@@ -13,8 +13,12 @@ tags:
   - "可动画化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/fresa_feedforward_reconstruction_of_personalized_skinned_avatars_from_few_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FRESA: Feedforward Reconstruction of Personalized Skinned Avatars from Few Images
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/fresa_feedforward_reconstruction_of_personalized_skinned_avatars_from_few_images/](https://papernotes.org/CVPR2025/human_understanding/fresa_feedforward_reconstruction_of_personalized_skinned_avatars_from_few_images/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19207](https://arxiv.org/abs/2503.19207)  
 **代码**: [https://github.com/rongakowang/FRESA](https://github.com/rongakowang/FRESA)  

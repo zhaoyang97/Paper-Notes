@@ -13,8 +13,12 @@ tags:
   - "人类感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/echoes_of_humanity_exploring_the_perceived_humanness_of_ai_music/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Echoes of Humanity: Exploring the Perceived Humanness of AI Music
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/echoes_of_humanity_exploring_the_perceived_humanness_of_ai_music/](https://papernotes.org/NeurIPS2025/audio_speech/echoes_of_humanity_exploring_the_perceived_humanness_of_ai_music/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25601](https://arxiv.org/abs/2509.25601)  
 **代码**: [GitHub](https://github.com/uai-ufmg/hp-study)  

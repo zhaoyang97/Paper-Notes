@@ -13,8 +13,12 @@ tags:
   - "SVD微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/learning_temporally_consistent_video_depth_from_video_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Temporally Consistent Video Depth from Video Diffusion Priors
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/learning_temporally_consistent_video_depth_from_video_diffusion_priors/](https://papernotes.org/CVPR2025/video_generation/learning_temporally_consistent_video_depth_from_video_diffusion_priors/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.01493](https://arxiv.org/abs/2406.01493)  
 **代码**: [https://xdimlab.github.io/ChronoDepth](https://xdimlab.github.io/ChronoDepth)  

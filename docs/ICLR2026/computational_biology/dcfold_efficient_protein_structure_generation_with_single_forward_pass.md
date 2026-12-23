@@ -13,8 +13,12 @@ tags:
   - "扩散蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/dcfold_efficient_protein_structure_generation_with_single_forward_pass/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCFold: Efficient Protein Structure Generation with Single Forward Pass
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/dcfold_efficient_protein_structure_generation_with_single_forward_pass/](https://papernotes.org/ICLR2026/computational_biology/dcfold_efficient_protein_structure_generation_with_single_forward_pass/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LMsdys7t1L](https://openreview.net/forum?id=LMsdys7t1L)  
 **代码**: 待确认  

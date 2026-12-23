@@ -13,8 +13,12 @@ tags:
   - "零样本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/zero-1-to-a_zero-shot_one_image_to_animatable_head_avatars_using_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-1-to-A: Zero-Shot One Image to Animatable Head Avatars Using Video Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/zero-1-to-a_zero-shot_one_image_to_animatable_head_avatars_using_video_diffusion/](https://papernotes.org/CVPR2025/video_generation/zero-1-to-a_zero-shot_one_image_to_animatable_head_avatars_using_video_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15851](https://arxiv.org/abs/2503.15851)  
 **代码**: [GitHub](https://github.com/ZhenglinZhou/Zero-1-to-A)  

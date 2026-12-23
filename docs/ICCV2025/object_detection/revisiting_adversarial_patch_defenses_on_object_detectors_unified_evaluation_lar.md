@@ -12,8 +12,12 @@ tags:
   - "自适应攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/revisiting_adversarial_patch_defenses_on_object_detectors_unified_evaluation_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Adversarial Patch Defenses on Object Detectors: Unified Evaluation, Large-Scale Dataset, and New Insights
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/revisiting_adversarial_patch_defenses_on_object_detectors_unified_evaluation_lar/](https://papernotes.org/ICCV2025/object_detection/revisiting_adversarial_patch_defenses_on_object_detectors_unified_evaluation_lar/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00649](https://arxiv.org/abs/2508.00649)  
 **代码**: [https://github.com/Gandolfczjh/APDE](https://github.com/Gandolfczjh/APDE)  

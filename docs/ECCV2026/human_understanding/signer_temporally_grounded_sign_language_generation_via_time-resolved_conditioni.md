@@ -13,8 +13,12 @@ tags:
   - "运动生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/signer_temporally_grounded_sign_language_generation_via_time-resolved_conditioni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGNER: Temporally Grounded Sign Language Generation via Time-Resolved Conditioning
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/signer_temporally_grounded_sign_language_generation_via_time-resolved_conditioni/](https://papernotes.org/ECCV2026/human_understanding/signer_temporally_grounded_sign_language_generation_via_time-resolved_conditioni/)  
 **会议**: ECCV 2026  
 **arXiv**: [2506.07460](https://arxiv.org/abs/2506.07460)  
 **代码**: 无  

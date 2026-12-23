@@ -13,8 +13,12 @@ tags:
   - "元评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faithfulness Metrics Don't Measure Faithfulness: A Meta-Evaluation with Ground Truth
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/](https://papernotes.org/NeurIPS2026/llm_evaluation/faithfulness_metrics_dont_measure_faithfulness_a_meta_evaluation_with_ground_tru/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.25052](https://arxiv.org/abs/2605.25052)  
 **代码**: [https://github.com/BonaFide](https://github.com/BonaFide)  

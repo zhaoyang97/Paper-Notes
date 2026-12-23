@@ -14,8 +14,12 @@ tags:
   - "model stealing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/coreguard_safeguarding_foundational_capabilities_of_llms_against_model_stealing_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoreGuard: Safeguarding Foundational Capabilities of LLMs Against Model Stealing in Edge Deployment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/coreguard_safeguarding_foundational_capabilities_of_llms_against_model_stealing_/](https://papernotes.org/NeurIPS2025/llm_safety/coreguard_safeguarding_foundational_capabilities_of_llms_against_model_stealing_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.13903](https://arxiv.org/abs/2410.13903)  
 **代码**: 未公开  

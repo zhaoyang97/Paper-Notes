@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/reliability-aware_adaptive_self-consistency_for_efficient_sampling_in_llm_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliability-Aware Adaptive Self-Consistency for Efficient Sampling in LLM Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/reliability-aware_adaptive_self-consistency_for_efficient_sampling_in_llm_reason/](https://papernotes.org/ACL2026/llm_reasoning/reliability-aware_adaptive_self-consistency_for_efficient_sampling_in_llm_reason/)  
 **会议**: ACL2026  
 **arXiv**: [2601.02970](https://arxiv.org/abs/2601.02970)  
 **代码**: 未公开  

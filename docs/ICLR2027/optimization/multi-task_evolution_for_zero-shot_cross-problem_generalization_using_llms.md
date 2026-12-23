@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Task Evolution for Zero-Shot Cross-Problem Generalization using LLMs
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms/](https://papernotes.org/ICLR2027/optimization/multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.03316](https://arxiv.org/abs/2610.03316)  
 **OpenReview**: [https://openreview.net/forum?id=LaiNhIg1kA](https://openreview.net/forum?id=LaiNhIg1kA)  

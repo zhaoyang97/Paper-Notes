@@ -13,8 +13,12 @@ tags:
   - "时序理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/video_finetuning_improves_reasoning_between_frames/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Finetuning Improves Reasoning Between Frames
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/video_finetuning_improves_reasoning_between_frames/](https://papernotes.org/NeurIPS2025/video_understanding/video_finetuning_improves_reasoning_between_frames/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.12868](https://arxiv.org/abs/2511.12868)  
 **代码**: 无  

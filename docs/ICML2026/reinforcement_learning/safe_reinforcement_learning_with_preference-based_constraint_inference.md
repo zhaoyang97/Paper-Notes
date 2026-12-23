@@ -13,8 +13,12 @@ tags:
   - "信噪比正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/safe_reinforcement_learning_with_preference-based_constraint_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe Reinforcement Learning with Preference-Based Constraint Inference
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/safe_reinforcement_learning_with_preference-based_constraint_inference/](https://papernotes.org/ICML2026/reinforcement_learning/safe_reinforcement_learning_with_preference-based_constraint_inference/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.23565](https://arxiv.org/abs/2603.23565)  
 **代码**: 无  

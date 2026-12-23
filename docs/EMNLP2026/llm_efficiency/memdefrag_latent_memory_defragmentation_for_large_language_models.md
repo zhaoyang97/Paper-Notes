@@ -7,8 +7,12 @@ tags:
   - "LLM效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_efficiency/memdefrag_latent_memory_defragmentation_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemDefrag: Latent Memory Defragmentation for Large Language Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_efficiency/memdefrag_latent_memory_defragmentation_for_large_language_models/](https://papernotes.org/EMNLP2026/llm_efficiency/memdefrag_latent_memory_defragmentation_for_large_language_models/)  
 **标题**: MemDefrag: Latent Memory Defragmentation for Large Language Models<br>
 **作者**: Ruiyi Yan, Zhuoyuan Mao, Yiwen Guo<br>
 **机构**: Kyoto University, LIGHTSPEED, Independent Researcher<br>

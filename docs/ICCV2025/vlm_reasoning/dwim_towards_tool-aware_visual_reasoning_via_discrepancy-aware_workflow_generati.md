@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/dwim_towards_tool-aware_visual_reasoning_via_discrepancy-aware_workflow_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DWIM: Towards Tool-aware Visual Reasoning via Discrepancy-aware Workflow Generation & Instruct-Masking Tuning
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/dwim_towards_tool-aware_visual_reasoning_via_discrepancy-aware_workflow_generati/](https://papernotes.org/ICCV2025/vlm_reasoning/dwim_towards_tool-aware_visual_reasoning_via_discrepancy-aware_workflow_generati/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.19263](https://arxiv.org/abs/2503.19263)  
 **代码**: 无  

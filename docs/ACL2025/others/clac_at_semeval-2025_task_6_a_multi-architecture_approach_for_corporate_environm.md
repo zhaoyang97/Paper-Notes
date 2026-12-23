@@ -12,8 +12,12 @@ tags:
   - "语言特征工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/clac_at_semeval-2025_task_6_a_multi-architecture_approach_for_corporate_environm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLaC at SemEval-2025 Task 6: A Multi-Architecture Approach for Corporate Environmental Promise Verification
 
+**网页版**: [https://papernotes.org/ACL2025/others/clac_at_semeval-2025_task_6_a_multi-architecture_approach_for_corporate_environm/](https://papernotes.org/ACL2025/others/clac_at_semeval-2025_task_6_a_multi-architecture_approach_for_corporate_environm/)  
 **会议**: ACL 2025 (SemEval Workshop)  
 **arXiv**: [2505.23538](https://arxiv.org/abs/2505.23538)  
 **代码**: [https://github.com/CLaC-Lab/SemEval-2025-Task6](https://github.com/CLaC-Lab/SemEval-2025-Task6)  

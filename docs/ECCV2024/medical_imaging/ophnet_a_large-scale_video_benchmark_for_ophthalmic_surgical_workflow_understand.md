@@ -13,8 +13,12 @@ tags:
   - "时序定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OphNet: A Large-Scale Video Benchmark for Ophthalmic Surgical Workflow Understanding
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/](https://papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/)  
 **会议**: ECCV 2024  
 **arXiv**: [2406.07471](https://arxiv.org/abs/2406.07471)  
 **代码**: [https://minghu0830.github.io/OphNet-benchmark/](https://minghu0830.github.io/OphNet-benchmark/)  

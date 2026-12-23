@@ -13,8 +13,12 @@ tags:
   - "扩散加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/proreflow_progressive_reflow_with_decomposed_velocity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProReflow: Progressive Reflow with Decomposed Velocity
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/proreflow_progressive_reflow_with_decomposed_velocity/](https://papernotes.org/CVPR2025/image_generation/proreflow_progressive_reflow_with_decomposed_velocity/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.04824](https://arxiv.org/abs/2503.04824)  
 **代码**: [GitHub](https://github.com/)  

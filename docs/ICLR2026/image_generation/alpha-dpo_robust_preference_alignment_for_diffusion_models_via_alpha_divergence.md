@@ -14,8 +14,12 @@ tags:
   - "动态调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/alpha-dpo_robust_preference_alignment_for_diffusion_models_via_alpha_divergence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\alpha$-DPO: Robust Preference Alignment for Diffusion Models via $\alpha$ Divergence
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/alpha-dpo_robust_preference_alignment_for_diffusion_models_via_alpha_divergence/](https://papernotes.org/ICLR2026/image_generation/alpha-dpo_robust_preference_alignment_for_diffusion_models_via_alpha_divergence/)  
 **会议**: ICLR 2026  
 **代码**: [github.com/yangli-lab/Diffusion_alpha-DPO_ICLR2026](https://github.com/yangli-lab/Diffusion_alpha-DPO_ICLR2026)  
 **领域**: image_generation  

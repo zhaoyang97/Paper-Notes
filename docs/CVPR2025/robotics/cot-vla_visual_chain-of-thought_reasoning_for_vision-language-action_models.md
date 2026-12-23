@@ -13,8 +13,12 @@ tags:
   - "子目标预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/cot-vla_visual_chain-of-thought_reasoning_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-VLA: Visual Chain-of-Thought Reasoning for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/cot-vla_visual_chain-of-thought_reasoning_for_vision-language-action_models/](https://papernotes.org/CVPR2025/robotics/cot-vla_visual_chain-of-thought_reasoning_for_vision-language-action_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.22020](https://arxiv.org/abs/2503.22020)  
 **代码**: [https://cot-vla.github.io/](https://cot-vla.github.io/)  

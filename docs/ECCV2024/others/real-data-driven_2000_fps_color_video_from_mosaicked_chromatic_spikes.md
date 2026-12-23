@@ -12,8 +12,12 @@ tags:
   - "Bayer模式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/real-data-driven_2000_fps_color_video_from_mosaicked_chromatic_spikes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Data-Driven 2000 FPS Color Video from Mosaicked Chromatic Spikes
 
+**网页版**: [https://papernotes.org/ECCV2024/others/real-data-driven_2000_fps_color_video_from_mosaicked_chromatic_spikes/](https://papernotes.org/ECCV2024/others/real-data-driven_2000_fps_color_video_from_mosaicked_chromatic_spikes/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 其他  

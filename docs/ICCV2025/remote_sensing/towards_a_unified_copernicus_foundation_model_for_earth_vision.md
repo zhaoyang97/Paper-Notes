@@ -13,8 +13,12 @@ tags:
   - "大气监测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/towards_a_unified_copernicus_foundation_model_for_earth_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Unified Copernicus Foundation Model for Earth Vision
 
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/towards_a_unified_copernicus_foundation_model_for_earth_vision/](https://papernotes.org/ICCV2025/remote_sensing/towards_a_unified_copernicus_foundation_model_for_earth_vision/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.11849](https://arxiv.org/abs/2503.11849)  
 **代码**: [GitHub](https://github.com/zhu-xlab/Copernicus-FM)  

@@ -13,8 +13,12 @@ tags:
   - "BAR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/card_coarse-to-fine_autoregressive_modeling_with_radix-based_decomposition_for_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARD: Coarse-to-fine Autoregressive Modeling with Radix-based Decomposition for Transferable Free Energy Estimation
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/card_coarse-to-fine_autoregressive_modeling_with_radix-based_decomposition_for_t/](https://papernotes.org/ICML2026/computational_biology/card_coarse-to-fine_autoregressive_modeling_with_radix-based_decomposition_for_t/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02657](https://arxiv.org/abs/2605.02657)  
 **代码**: 发表后公开  

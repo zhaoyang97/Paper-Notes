@@ -15,8 +15,12 @@ tags:
   - "UNet++"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/mfmamba_a_multi-function_network_for_panchromatic_image_resolution_restoration_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MFmamba: A Multi-function Network for Panchromatic Image Resolution Restoration Based on State-Space Model
 
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/mfmamba_a_multi-function_network_for_panchromatic_image_resolution_restoration_b/](https://papernotes.org/AAAI2026/image_restoration/mfmamba_a_multi-function_network_for_panchromatic_image_resolution_restoration_b/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18888](https://arxiv.org/abs/2511.18888)  
 **作者**: Qian Jiang, Qianqian Wang, Xin Jin, Michal Wozniak, Shaowen Yao, Wei Zhou  

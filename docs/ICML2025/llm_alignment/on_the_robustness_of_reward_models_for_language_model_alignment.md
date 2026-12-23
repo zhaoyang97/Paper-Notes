@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/on_the_robustness_of_reward_models_for_language_model_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Robustness of Reward Models for Language Model Alignment
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/on_the_robustness_of_reward_models_for_language_model_alignment/](https://papernotes.org/ICML2025/llm_alignment/on_the_robustness_of_reward_models_for_language_model_alignment/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.07271](https://arxiv.org/abs/2505.07271)  
 **代码**: [LinkedIn-XFACT/RM-Robustness](https://github.com/LinkedIn-XFACT/RM-Robustness)  

@@ -13,8 +13,12 @@ tags:
   - "first name representation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/on_the_mutual_influence_of_gender_and_occupation_in_llm_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Mutual Influence of Gender and Occupation in LLM Representations
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/on_the_mutual_influence_of_gender_and_occupation_in_llm_representations/](https://papernotes.org/ACL2025/llm_nlp/on_the_mutual_influence_of_gender_and_occupation_in_llm_representations/)  
 **会议**: ACL2025  
 **arXiv**: [2503.06792](https://arxiv.org/abs/2503.06792)  
 **代码**: 无公开代码  

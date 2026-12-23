@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReferSplat: Referring Segmentation in 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/](https://papernotes.org/ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting/)  
 **会议**: ICML 2025 Oral  
 **arXiv**: [2508.08252](https://arxiv.org/abs/2508.08252)  
 **代码**: [https://github.com/heshuting555/ReferSplat](https://github.com/heshuting555/ReferSplat)  

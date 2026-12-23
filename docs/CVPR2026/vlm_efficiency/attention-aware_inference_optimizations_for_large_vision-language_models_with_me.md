@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/attention-aware_inference_optimizations_for_large_vision-language_models_with_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention-aware Inference Optimizations for Large Vision-Language Models with Memory-efficient Decoding
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/attention-aware_inference_optimizations_for_large_vision-language_models_with_me/](https://papernotes.org/CVPR2026/vlm_efficiency/attention-aware_inference_optimizations_for_large_vision-language_models_with_me/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ilhan_Attention-aware_Inference_Optimizations_for_Large_Vision-Language_Models_with_Memory-efficient_Decoding_CVPR_2026_paper.html)  
 **代码**: 待确认  

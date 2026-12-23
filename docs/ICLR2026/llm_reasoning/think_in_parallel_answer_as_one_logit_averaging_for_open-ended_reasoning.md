@@ -13,8 +13,12 @@ tags:
   - "推理轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/think_in_parallel_answer_as_one_logit_averaging_for_open-ended_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think in Parallel, Answer as One: Logit Averaging for Open-Ended Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/think_in_parallel_answer_as_one_logit_averaging_for_open-ended_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/think_in_parallel_answer_as_one_logit_averaging_for_open-ended_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hvit36Dyzl](https://openreview.net/forum?id=hvit36Dyzl)  
 **代码**: 无（论文承诺待上游 vLLM v1 支持稳定后开源 one-step 变体）  

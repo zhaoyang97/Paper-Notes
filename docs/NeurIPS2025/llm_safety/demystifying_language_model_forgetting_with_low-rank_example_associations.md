@@ -13,8 +13,12 @@ tags:
   - "选择性回放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/demystifying_language_model_forgetting_with_low-rank_example_associations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying Language Model Forgetting with Low-Rank Example Associations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/demystifying_language_model_forgetting_with_low-rank_example_associations/](https://papernotes.org/NeurIPS2025/llm_safety/demystifying_language_model_forgetting_with_low-rank_example_associations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2406.14026](https://arxiv.org/abs/2406.14026)  
 **代码**: [GitHub](https://github.com/AuCson/low-rank-forgetting)  

@@ -14,8 +14,12 @@ tags:
   - "流水线调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/memory-efficient_partitioned_dnn_inference_on_resource-constrained_android_crowd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Efficient Partitioned DNN Inference on Resource-Constrained Android Crowds
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/memory-efficient_partitioned_dnn_inference_on_resource-constrained_android_crowd/](https://papernotes.org/ICML2026/model_compression/memory-efficient_partitioned_dnn_inference_on_resource-constrained_android_crowd/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.20723](https://arxiv.org/abs/2605.20723)  
 **代码**: 未公开（属 CROWDio 框架的 DNN 调度子系统）  

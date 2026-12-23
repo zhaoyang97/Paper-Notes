@@ -13,8 +13,12 @@ tags:
   - "可靠性评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Abstention: Do Agents Know When to Stop Instead of Act?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/](https://papernotes.org/NeurIPS2026/llm_agent/agentic_abstention_do_agents_know_when_to_stop_instead_of_act/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.28733](https://arxiv.org/abs/2606.28733)  
 **论文**: [https://arxiv.org/abs/2606.28733](https://arxiv.org/abs/2606.28733)  

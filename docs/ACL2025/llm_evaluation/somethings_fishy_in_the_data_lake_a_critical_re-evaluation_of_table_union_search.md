@@ -13,8 +13,12 @@ tags:
   - "语义理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/somethings_fishy_in_the_data_lake_a_critical_re-evaluation_of_table_union_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Something's Fishy In The Data Lake: A Critical Re-evaluation of Table Union Search Benchmarks
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/somethings_fishy_in_the_data_lake_a_critical_re-evaluation_of_table_union_search/](https://papernotes.org/ACL2025/llm_evaluation/somethings_fishy_in_the_data_lake_a_critical_re-evaluation_of_table_union_search/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21329](https://arxiv.org/abs/2505.21329)  
 **代码**: [有](https://github.com/Allaa-boutaleb/fishy-tus)  

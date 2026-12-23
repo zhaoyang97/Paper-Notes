@@ -13,8 +13,12 @@ tags:
   - "后验分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/variational_autoencoder_with_normalizing_flow_for_x-ray_spectral_fitting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Autoencoder with Normalizing Flow for X-ray Spectral Fitting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/variational_autoencoder_with_normalizing_flow_for_x-ray_spectral_fitting/](https://papernotes.org/NeurIPS2025/medical_imaging/variational_autoencoder_with_normalizing_flow_for_x-ray_spectral_fitting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.07440](https://arxiv.org/abs/2601.07440)  
 **代码**: [GitHub](https://github.com/fi-redmen/fspnet-var.git)  

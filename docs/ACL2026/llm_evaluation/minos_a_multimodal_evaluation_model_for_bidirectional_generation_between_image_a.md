@@ -13,8 +13,12 @@ tags:
   - "reference-free 打分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/minos_a_multimodal_evaluation_model_for_bidirectional_generation_between_image_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minos: A Multimodal Evaluation Model for Bidirectional Generation Between Image and Text
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/minos_a_multimodal_evaluation_model_for_bidirectional_generation_between_image_a/](https://papernotes.org/ACL2026/llm_evaluation/minos_a_multimodal_evaluation_model_for_bidirectional_generation_between_image_a/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2506.02494](https://arxiv.org/abs/2506.02494)  
 **代码**: https://github.com/reroze/MINOS  

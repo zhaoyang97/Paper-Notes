@@ -14,8 +14,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/from_reproduction_to_replication_evaluating_research_agents_with_progressive_cod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Reproduction to Replication: Evaluating Research Agents with Progressive Code Masking
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/from_reproduction_to_replication_evaluating_research_agents_with_progressive_cod/](https://papernotes.org/ICLR2026/llm_evaluation/from_reproduction_to_replication_evaluating_research_agents_with_progressive_cod/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qBcHWGBnIb](https://openreview.net/forum?id=qBcHWGBnIb)  
 **代码**: [https://github.com/j1mk1m/AutoExperiment](https://github.com/j1mk1m/AutoExperiment)  

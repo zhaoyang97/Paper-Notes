@@ -14,8 +14,12 @@ tags:
   - "POMDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/credit-budgeted_icpc-style_coding_when_agents_must_pay_for_every_decision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Credit-Budgeted ICPC-Style Coding: When Agents Must Pay for Every Decision
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/credit-budgeted_icpc-style_coding_when_agents_must_pay_for_every_decision/](https://papernotes.org/ICLR2026/llm_evaluation/credit-budgeted_icpc-style_coding_when_agents_must_pay_for_every_decision/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WC2g3zDF2o](https://openreview.net/forum?id=WC2g3zDF2o)  
 **代码**: [https://github.com/maple-zhou/USACOArena](https://github.com/maple-zhou/USACOArena)  

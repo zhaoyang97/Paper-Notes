@@ -13,8 +13,12 @@ tags:
   - "D4RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/online_pre-training_for_offline-to-online_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Pre-Training for Offline-to-Online Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/online_pre-training_for_offline-to-online_reinforcement_learning/](https://papernotes.org/ICML2025/reinforcement_learning/online_pre-training_for_offline-to-online_reinforcement_learning/)  
 **会议**: ICML2025  
 **arXiv**: [2507.08387](https://arxiv.org/abs/2507.08387)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "单次调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/dr_recovery-based_ai-generated_text_detection_via_a_single_black-box_llm_call/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D&R: Recovery-based AI-Generated Text Detection via a Single Black-box LLM Call
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/dr_recovery-based_ai-generated_text_detection_via_a_single_black-box_llm_call/](https://papernotes.org/ICLR2026/aigc_detection/dr_recovery-based_ai-generated_text_detection_via_a_single_black-box_llm_call/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FiMZSxo4DO](https://openreview.net/forum?id=FiMZSxo4DO)  
 **代码**: https://github.com/Yuxia-Sun/D-R  

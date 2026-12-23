@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClarifyVC: Clarifying Ambiguous Commands in Vehicle Control with a Hybrid Data Augmentation Pipeline
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/](https://papernotes.org/ICLR2026/llm_nlp/clarifyvc_clarifying_ambiguous_commands_in_vehicle_control_with_a_hybrid_data_au/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=afO3vnSNsS](https://openreview.net/forum?id=afO3vnSNsS)  
 **代码**: https://anonymous.4open.science/r/ClarifyVC  

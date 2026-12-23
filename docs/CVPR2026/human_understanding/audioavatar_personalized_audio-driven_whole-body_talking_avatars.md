@@ -13,8 +13,12 @@ tags:
   - "单图个性化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/audioavatar_personalized_audio-driven_whole-body_talking_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AudioAvatar: Personalized Audio-driven Whole-body Talking Avatars
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/audioavatar_personalized_audio-driven_whole-body_talking_avatars/](https://papernotes.org/CVPR2026/human_understanding/audioavatar_personalized_audio-driven_whole-body_talking_avatars/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_AudioAvatar_Personalized_Audio-driven_Whole-body_Talking_Avatars_CVPR_2026_paper.html)  
 **代码**: 无  

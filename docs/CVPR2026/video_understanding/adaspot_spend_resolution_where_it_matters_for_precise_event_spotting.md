@@ -13,8 +13,12 @@ tags:
   - "无监督裁剪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/adaspot_spend_resolution_where_it_matters_for_precise_event_spotting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaSpot: Spend Resolution Where It Matters for Precise Event Spotting
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/adaspot_spend_resolution_where_it_matters_for_precise_event_spotting/](https://papernotes.org/CVPR2026/video_understanding/adaspot_spend_resolution_where_it_matters_for_precise_event_spotting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xarles_AdaSpot_Spend_Resolution_Where_It_Matters_for_Precise_Event_Spotting_CVPR_2026_paper.html)  
 **代码**: https://github.com/arturxe2/AdaSpot  

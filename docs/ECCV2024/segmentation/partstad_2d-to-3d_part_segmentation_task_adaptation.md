@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PartSTAD: 2D-to-3D Part Segmentation Task Adaptation
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/](https://papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2401.05906](https://arxiv.org/abs/2401.05906)  
 **代码**: [https://github.com/KAIST-Visual-AI-Group/PartSTAD](https://github.com/KAIST-Visual-AI-Group/PartSTAD)  

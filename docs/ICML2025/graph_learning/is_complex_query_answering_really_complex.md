@@ -13,8 +13,12 @@ tags:
   - "数据泄露"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/is_complex_query_answering_really_complex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Complex Query Answering Really Complex?
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/is_complex_query_answering_really_complex/](https://papernotes.org/ICML2025/graph_learning/is_complex_query_answering_really_complex/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.12537](https://arxiv.org/abs/2410.12537)  
 **代码**: 未提及  

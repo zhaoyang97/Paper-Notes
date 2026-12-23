@@ -13,8 +13,12 @@ tags:
   - "Longitudinal Analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/association_of_radiologic_ppfe_change_with_mortality_in_lung_cancer_screening_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Association of Radiologic PPFE Change with Mortality in Lung Cancer Screening Cohorts
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/association_of_radiologic_ppfe_change_with_mortality_in_lung_cancer_screening_co/](https://papernotes.org/CVPR2025/medical_imaging/association_of_radiologic_ppfe_change_with_mortality_in_lung_cancer_screening_co/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.09531](https://arxiv.org/abs/2603.09531)  
 **代码**: 未公开  

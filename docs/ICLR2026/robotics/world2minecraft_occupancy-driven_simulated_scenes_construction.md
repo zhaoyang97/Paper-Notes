@@ -13,8 +13,12 @@ tags:
   - "数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/world2minecraft_occupancy-driven_simulated_scenes_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World2Minecraft: Occupancy-Driven Simulated Scenes Construction
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/world2minecraft_occupancy-driven_simulated_scenes_construction/](https://papernotes.org/ICLR2026/robotics/world2minecraft_occupancy-driven_simulated_scenes_construction/)  
 **会议**: ICLR 2026  
 **arXiv**: 无（Project page: https://world2minecraft.github.io/）  
 **论文**: [ICLR 2026 OpenReview](https://world2minecraft.github.io/)  

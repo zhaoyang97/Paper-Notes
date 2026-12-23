@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/what_layers_when_learning_to_skip_compute_in_llms_with_residual_gates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Layers When: Learning to Skip Compute in LLMs with Residual Gates
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/what_layers_when_learning_to_skip_compute_in_llms_with_residual_gates/](https://papernotes.org/ICLR2026/model_compression/what_layers_when_learning_to_skip_compute_in_llms_with_residual_gates/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.13876](https://arxiv.org/abs/2510.13876)  
 **领域**: 模型压缩  

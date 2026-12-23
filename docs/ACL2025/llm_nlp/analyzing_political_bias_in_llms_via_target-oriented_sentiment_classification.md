@@ -13,8 +13,12 @@ tags:
   - "偏差缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/analyzing_political_bias_in_llms_via_target-oriented_sentiment_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing Political Bias in LLMs via Target-Oriented Sentiment Classification
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/analyzing_political_bias_in_llms_via_target-oriented_sentiment_classification/](https://papernotes.org/ACL2025/llm_nlp/analyzing_political_bias_in_llms_via_target-oriented_sentiment_classification/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19776](https://arxiv.org/abs/2505.19776)  
 **代码**: 有 (即将发布)  

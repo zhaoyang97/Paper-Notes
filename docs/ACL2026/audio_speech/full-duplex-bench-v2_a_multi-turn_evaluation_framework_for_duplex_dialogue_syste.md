@@ -13,8 +13,12 @@ tags:
   - "turn-taking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/full-duplex-bench-v2_a_multi-turn_evaluation_framework_for_duplex_dialogue_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Full-Duplex-Bench-v2: A Multi-Turn Evaluation Framework for Duplex Dialogue Systems with an Automated Examiner
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/full-duplex-bench-v2_a_multi-turn_evaluation_framework_for_duplex_dialogue_syste/](https://papernotes.org/ACL2026/audio_speech/full-duplex-bench-v2_a_multi-turn_evaluation_framework_for_duplex_dialogue_syste/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.07838](https://arxiv.org/abs/2510.07838)  
 **代码**: <https://github.com/DanielLin94144/Full-Duplex-Bench>  

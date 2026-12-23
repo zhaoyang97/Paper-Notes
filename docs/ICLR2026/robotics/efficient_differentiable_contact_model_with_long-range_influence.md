@@ -14,8 +14,12 @@ tags:
   - "接触丰富操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/efficient_differentiable_contact_model_with_long-range_influence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Differentiable Contact Model with Long-range Influence
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/efficient_differentiable_contact_model_with_long-range_influence/](https://papernotes.org/ICLR2026/robotics/efficient_differentiable_contact_model_with_long-range_influence/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YSIHQy80Cr](https://openreview.net/forum?id=YSIHQy80Cr)  
 **代码**: 待确认  

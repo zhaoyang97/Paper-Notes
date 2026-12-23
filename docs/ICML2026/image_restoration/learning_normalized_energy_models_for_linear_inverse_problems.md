@@ -13,8 +13,12 @@ tags:
   - "盲逆问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/learning_normalized_energy_models_for_linear_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Normalized Energy Models for Linear Inverse Problems
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/learning_normalized_energy_models_for_linear_inverse_problems/](https://papernotes.org/ICML2026/image_restoration/learning_normalized_energy_models_for_linear_inverse_problems/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.15487](https://arxiv.org/abs/2605.15487)  
 **代码**: https://github.com/nzilberstein/Anisotropic-energy-Model (有)  

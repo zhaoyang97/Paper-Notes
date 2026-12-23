@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/srft_a_single-stage_method_with_supervised_and_reinforcement_fine-tuning_for_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRFT: A Single-Stage Method with Supervised and Reinforcement Fine-Tuning for Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/srft_a_single-stage_method_with_supervised_and_reinforcement_fine-tuning_for_rea/](https://papernotes.org/ICLR2026/reinforcement_learning/srft_a_single-stage_method_with_supervised_and_reinforcement_fine-tuning_for_rea/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n6E0r6kQWQ](https://openreview.net/forum?id=n6E0r6kQWQ)  
 **代码**: 有（论文正文给出链接，"The source code is available at here"）  

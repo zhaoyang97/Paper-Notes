@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/better_literary_translation_a_multi-aspect_data_generation_and_llm_training_appr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better Literary Translation: A Multi-Aspect Data Generation and LLM Training Approach
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/better_literary_translation_a_multi-aspect_data_generation_and_llm_training_appr/](https://papernotes.org/ACL2026/llm_alignment/better_literary_translation_a_multi-aspect_data_generation_and_llm_training_appr/)  
 **会议**: ACL2026  
 **arXiv**: [2606.05924](https://arxiv.org/abs/2606.05924)  
 **代码**: 无公开仓库，论文给出了数据生成与评测 prompt 细节  

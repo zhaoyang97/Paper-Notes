@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/correcting_false_alarms_from_unseen_adapting_graph_anomaly_detectors_at_test_tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correcting False Alarms from Unseen: Adapting Graph Anomaly Detectors at Test Time
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/correcting_false_alarms_from_unseen_adapting_graph_anomaly_detectors_at_test_tim/](https://papernotes.org/AAAI2026/object_detection/correcting_false_alarms_from_unseen_adapting_graph_anomaly_detectors_at_test_tim/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07023](https://arxiv.org/abs/2511.07023)  
 **代码**: [GitHub](https://github.com/CampanulaBells/TUNE)  

@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/niutranslmt_toward_inclusive_and_scalable_multilingual_machine_translation_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NiuTrans.LMT: Toward Inclusive and Scalable Multilingual Machine Translation with LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/niutranslmt_toward_inclusive_and_scalable_multilingual_machine_translation_with_/](https://papernotes.org/ACL2026/multilingual_mt/niutranslmt_toward_inclusive_and_scalable_multilingual_machine_translation_with_/)  
 **会议**: ACL 2026  
 **arXiv**: [2511.07003](https://arxiv.org/abs/2511.07003)  
 **代码**: <https://github.com/NiuTrans/LMT>  

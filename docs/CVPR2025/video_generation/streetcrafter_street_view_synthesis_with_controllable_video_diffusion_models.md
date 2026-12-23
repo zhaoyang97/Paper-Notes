@@ -13,8 +13,12 @@ tags:
   - "3DGS蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/streetcrafter_street_view_synthesis_with_controllable_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreetCrafter: Street View Synthesis with Controllable Video Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/streetcrafter_street_view_synthesis_with_controllable_video_diffusion_models/](https://papernotes.org/CVPR2025/video_generation/streetcrafter_street_view_synthesis_with_controllable_video_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.13188](https://arxiv.org/abs/2412.13188)  
 **代码**: [GitHub](https://zju3dv.github.io/street_crafter)  

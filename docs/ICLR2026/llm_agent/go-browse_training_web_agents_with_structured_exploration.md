@@ -14,8 +14,12 @@ tags:
   - "监督微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/go-browse_training_web_agents_with_structured_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Go-Browse: Training Web Agents with Structured Exploration
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/go-browse_training_web_agents_with_structured_exploration/](https://papernotes.org/ICLR2026/llm_agent/go-browse_training_web_agents_with_structured_exploration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IpzRWE52yw](https://openreview.net/forum?id=IpzRWE52yw)  
 **代码**: [https://github.com/ApGa/Go-Browse](https://github.com/ApGa/Go-Browse)  

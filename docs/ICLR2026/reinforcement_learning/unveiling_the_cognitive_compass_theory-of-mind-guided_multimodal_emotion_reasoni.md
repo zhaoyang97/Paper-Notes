@@ -7,7 +7,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/unveiling_the_cognitive_compass_theory-of-mind-guided_multimodal_emotion_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Cognitive Compass: Theory-of-Mind-Guided Multimodal Emotion Reasoning
+
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/unveiling_the_cognitive_compass_theory-of-mind-guided_multimodal_emotion_reasoni/](https://papernotes.org/ICLR2026/reinforcement_learning/unveiling_the_cognitive_compass_theory-of-mind-guided_multimodal_emotion_reasoni/)  
 
 ## 论文信息
 - **会议**: ICLR 2026

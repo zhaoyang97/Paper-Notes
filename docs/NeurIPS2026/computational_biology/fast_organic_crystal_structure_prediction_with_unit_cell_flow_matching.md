@@ -13,8 +13,12 @@ tags:
   - "虚拟筛选"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/fast_organic_crystal_structure_prediction_with_unit_cell_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Organic Crystal Structure Prediction with Unit Cell Flow Matching
 
+**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/fast_organic_crystal_structure_prediction_with_unit_cell_flow_matching/](https://papernotes.org/NeurIPS2026/computational_biology/fast_organic_crystal_structure_prediction_with_unit_cell_flow_matching/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.03199](https://arxiv.org/abs/2606.03199)  
 **OpenReview**: [https://openreview.net/forum?id=KD4i8hE0Rc](https://openreview.net/forum?id=KD4i8hE0Rc)  

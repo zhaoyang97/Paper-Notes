@@ -13,8 +13,12 @@ tags:
   - "生成式模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/multi-metric_preference_alignment_for_generative_speech_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Metric Preference Alignment for Generative Speech Restoration
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/multi-metric_preference_alignment_for_generative_speech_restoration/](https://papernotes.org/AAAI2026/image_generation/multi-metric_preference_alignment_for_generative_speech_restoration/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.17229](https://arxiv.org/abs/2508.17229)  
 **代码**: 待确认  

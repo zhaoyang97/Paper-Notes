@@ -13,8 +13,12 @@ tags:
   - "information bottleneck"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FERD: Fairness-Enhanced Data-Free Adversarial Robustness Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/](https://papernotes.org/ICLR2026/llm_safety/ferd_fairness-enhanced_data-free_adversarial_robustness_distillation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jGXTx64gal](https://openreview.net/forum?id=jGXTx64gal)  
 **代码**: [https://github.com/mayaobuduyao/FERD](https://github.com/mayaobuduyao/FERD)  

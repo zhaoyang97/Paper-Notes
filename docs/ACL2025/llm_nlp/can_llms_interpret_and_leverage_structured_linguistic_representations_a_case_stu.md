@@ -8,8 +8,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_llms_interpret_and_leverage_structured_linguistic_representations_a_case_stu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Interpret and Leverage Structured Linguistic Representations? A Case Study with AMRs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_llms_interpret_and_leverage_structured_linguistic_representations_a_case_stu/](https://papernotes.org/ACL2025/llm_nlp/can_llms_interpret_and_leverage_structured_linguistic_representations_a_case_stu/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM / NLP  

@@ -12,8 +12,12 @@ tags:
   - "Enterprise RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/hard_negative_mining_for_domain-specific_retrieval_in_enterprise_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hard Negative Mining for Domain-Specific Retrieval in Enterprise Systems
 
+**网页版**: [https://papernotes.org/ACL2025/others/hard_negative_mining_for_domain-specific_retrieval_in_enterprise_systems/](https://papernotes.org/ACL2025/others/hard_negative_mining_for_domain-specific_retrieval_in_enterprise_systems/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.18366](https://arxiv.org/abs/2505.18366)  
 **代码**: 无  

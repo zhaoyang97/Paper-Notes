@@ -13,8 +13,12 @@ date: 2026-10-30
 content_hash: 52f9b8c31e7a4b01
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/promptactivation_duality_improving_activation_steering_via_attention-level_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt–Activation Duality: Improving Activation Steering via Attention-Level Interventions
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/promptactivation_duality_improving_activation_steering_via_attention-level_inter/](https://papernotes.org/NeurIPS2026/llm_nlp/promptactivation_duality_improving_activation_steering_via_attention-level_inter/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10664](https://arxiv.org/abs/2605.10664)  
 **OpenReview**: [https://openreview.net/forum?id=Fi8p6Oc5Z5](https://openreview.net/forum?id=Fi8p6Oc5Z5)  

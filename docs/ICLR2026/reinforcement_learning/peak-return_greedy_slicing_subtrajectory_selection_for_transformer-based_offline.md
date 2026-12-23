@@ -13,8 +13,12 @@ tags:
   - "MMD回报估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/peak-return_greedy_slicing_subtrajectory_selection_for_transformer-based_offline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Peak-Return Greedy Slicing: Subtrajectory Selection for Transformer-based Offline RL
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/peak-return_greedy_slicing_subtrajectory_selection_for_transformer-based_offline/](https://papernotes.org/ICLR2026/reinforcement_learning/peak-return_greedy_slicing_subtrajectory_selection_for_transformer-based_offline/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7vpehpWnnY](https://openreview.net/forum?id=7vpehpWnnY)  
 **代码**: https://github.com/deligentfool/PRGS  

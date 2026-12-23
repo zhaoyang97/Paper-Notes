@@ -13,8 +13,12 @@ tags:
   - "生成模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/continualflow_learning_and_unlearning_with_neural_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ContinualFlow: Learning and Unlearning with Neural Flow Matching
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/continualflow_learning_and_unlearning_with_neural_flow_matching/](https://papernotes.org/ICML2025/image_generation/continualflow_learning_and_unlearning_with_neural_flow_matching/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.18747](https://arxiv.org/abs/2506.18747)  
 **代码**: 无  

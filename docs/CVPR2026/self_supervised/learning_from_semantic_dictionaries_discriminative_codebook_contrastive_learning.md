@@ -12,8 +12,12 @@ tags:
   - "GAN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/learning_from_semantic_dictionaries_discriminative_codebook_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Semantic Dictionaries: Discriminative Codebook Contrastive Learning for Unified Visual Representation and Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/learning_from_semantic_dictionaries_discriminative_codebook_contrastive_learning/](https://papernotes.org/CVPR2026/self_supervised/learning_from_semantic_dictionaries_discriminative_codebook_contrastive_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Estepa_Learning_from_Semantic_Dictionaries_Discriminative_Codebook_Contrastive_Learning_for_Unified_CVPR_2026_paper.html)  
 **代码**: https://github.com/ImaGonEs/LEASE  

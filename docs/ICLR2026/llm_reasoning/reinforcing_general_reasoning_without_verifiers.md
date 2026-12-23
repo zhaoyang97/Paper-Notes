@@ -13,8 +13,12 @@ tags:
   - "通用推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/reinforcing_general_reasoning_without_verifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcing General Reasoning without Verifiers
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/reinforcing_general_reasoning_without_verifiers/](https://papernotes.org/ICLR2026/llm_reasoning/reinforcing_general_reasoning_without_verifiers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nnwvwge40d](https://openreview.net/forum?id=nnwvwge40d)  
 **代码**: 有（论文标注 Code Link，Sea AI Lab）  

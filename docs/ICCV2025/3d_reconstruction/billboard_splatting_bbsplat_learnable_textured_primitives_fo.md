@@ -13,8 +13,12 @@ tags:
   - "网格提取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/billboard_splatting_bbsplat_learnable_textured_primitives_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BillBoard Splatting (BBSplat): Learnable Textured Primitives for Novel View Synthesis
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/billboard_splatting_bbsplat_learnable_textured_primitives_fo/](https://papernotes.org/ICCV2025/3d_reconstruction/billboard_splatting_bbsplat_learnable_textured_primitives_fo/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.08508](https://arxiv.org/abs/2411.08508)  
 **代码**: [GitHub](https://github.com/david-svitov/BBSplat)  

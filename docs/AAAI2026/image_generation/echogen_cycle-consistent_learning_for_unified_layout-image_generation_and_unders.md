@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/echogen_cycle-consistent_learning_for_unified_layout-image_generation_and_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoGen: Cycle-Consistent Learning for Unified Layout-Image Generation and Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/echogen_cycle-consistent_learning_for_unified_layout-image_generation_and_unders/](https://papernotes.org/AAAI2026/image_generation/echogen_cycle-consistent_learning_for_unified_layout-image_generation_and_unders/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.18001](https://arxiv.org/abs/2603.18001)  
 **代码**: 无  

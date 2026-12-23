@@ -13,8 +13,12 @@ tags:
   - "view synthesis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/beyond_the_frame_generating_360deg_panoramic_videos_from_perspective_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Frame: Generating 360° Panoramic Videos from Perspective Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/beyond_the_frame_generating_360deg_panoramic_videos_from_perspective_videos/](https://papernotes.org/ICCV2025/video_understanding/beyond_the_frame_generating_360deg_panoramic_videos_from_perspective_videos/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.07940](https://arxiv.org/abs/2504.07940)  
 **代码**: 无（有项目页面）  

@@ -13,8 +13,12 @@ tags:
   - "卫星图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/can_generative_geospatial_diffusion_models_excel_as_discriminative_geospatial_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Generative Geospatial Diffusion Models Excel as Discriminative Geospatial Foundation Models?
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/can_generative_geospatial_diffusion_models_excel_as_discriminative_geospatial_fo/](https://papernotes.org/ICCV2025/segmentation/can_generative_geospatial_diffusion_models_excel_as_discriminative_geospatial_fo/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07890](https://arxiv.org/abs/2503.07890)  
 **代码**: [https://github.com/yurujaja/SatDiFuser](https://github.com/yurujaja/SatDiFuser)  

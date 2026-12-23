@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAC: Advancing Video Reward Models via Hierarchical Spatiotemporal Concentrating
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/](https://papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11723](https://arxiv.org/abs/2605.11723)  
 **领域**: 多模态VLM  

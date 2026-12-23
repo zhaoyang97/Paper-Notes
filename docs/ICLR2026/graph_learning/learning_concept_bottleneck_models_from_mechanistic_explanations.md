@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/learning_concept_bottleneck_models_from_mechanistic_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Concept Bottleneck Models from Mechanistic Explanations
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/learning_concept_bottleneck_models_from_mechanistic_explanations/](https://papernotes.org/ICLR2026/graph_learning/learning_concept_bottleneck_models_from_mechanistic_explanations/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.07343](https://arxiv.org/abs/2603.07343)  
 **代码**: [GitHub](https://github.com/Antonio-Dee/M-CBM)  

@@ -13,8 +13,12 @@ tags:
   - "哈希网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sasnet_spatially_adaptive_sinusoidal_networks_for_inrs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SASNet: Spatially-Adaptive Sinusoidal Networks for INRs
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sasnet_spatially_adaptive_sinusoidal_networks_for_inrs/](https://papernotes.org/CVPR2026/3d_reconstruction/sasnet_spatially_adaptive_sinusoidal_networks_for_inrs/)  
 **会议**: CVPR 2026  
 **arXiv**: [2503.09750](https://arxiv.org/abs/2503.09750)  
 **代码**: [https://github.com/Fengyee/SASNet_inr](https://github.com/Fengyee/SASNet_inr)  

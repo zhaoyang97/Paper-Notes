@@ -14,8 +14,12 @@ tags:
   - "图像分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/regionreasoner_region-grounded_multi-round_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RegionReasoner: Region-Grounded Multi-Round Visual Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/regionreasoner_region-grounded_multi-round_visual_reasoning/](https://papernotes.org/ICLR2026/segmentation/regionreasoner_region-grounded_multi-round_visual_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.03733](https://arxiv.org/abs/2602.03733)  
 **代码**: [RegionReasoner](https://github.com/wenfangsun/RegionReasoner)  

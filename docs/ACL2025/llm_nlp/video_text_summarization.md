@@ -13,8 +13,12 @@ tags:
   - "dataset"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/video_text_summarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Is That Talk About? A Video-to-Text Summarization Dataset for Scientific Presentations
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/video_text_summarization/](https://papernotes.org/ACL2025/llm_nlp/video_text_summarization/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.08279](https://arxiv.org/abs/2502.08279)  
 **代码**: [dongqi.me/projects/VISTA](https://dongqi.me/projects/VISTA)  

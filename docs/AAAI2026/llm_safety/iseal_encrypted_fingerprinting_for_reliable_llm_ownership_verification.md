@@ -13,8 +13,12 @@ tags:
   - "验证鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/iseal_encrypted_fingerprinting_for_reliable_llm_ownership_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iSeal: Encrypted Fingerprinting for Reliable LLM Ownership Verification
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/iseal_encrypted_fingerprinting_for_reliable_llm_ownership_verification/](https://papernotes.org/AAAI2026/llm_safety/iseal_encrypted_fingerprinting_for_reliable_llm_ownership_verification/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08905](https://arxiv.org/abs/2511.08905)  
 **代码**: [kitaharasetusna/iSeal](https://github.com/kitaharasetusna/iSeal)  

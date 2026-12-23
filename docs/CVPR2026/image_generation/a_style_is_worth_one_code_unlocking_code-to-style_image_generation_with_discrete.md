@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/a_style_is_worth_one_code_unlocking_code-to-style_image_generation_with_discrete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Style is Worth One Code: Unlocking Code-to-Style Image Generation with Discrete Style Space
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/a_style_is_worth_one_code_unlocking_code-to-style_image_generation_with_discrete/](https://papernotes.org/CVPR2026/image_generation/a_style_is_worth_one_code_unlocking_code-to-style_image_generation_with_discrete/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_A_Style_is_Worth_One_Code_Unlocking_Code-to-Style_Image_Generation_CVPR_2026_paper.html)  
 **代码**: https://kwai-kolors.github.io/CoTyle/ （项目主页）  

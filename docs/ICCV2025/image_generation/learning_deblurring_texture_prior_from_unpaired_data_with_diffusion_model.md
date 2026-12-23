@@ -13,8 +13,12 @@ tags:
   - "自适应滤波"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/learning_deblurring_texture_prior_from_unpaired_data_with_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Deblurring Texture Prior from Unpaired Data with Diffusion Model
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/learning_deblurring_texture_prior_from_unpaired_data_with_diffusion_model/](https://papernotes.org/ICCV2025/image_generation/learning_deblurring_texture_prior_from_unpaired_data_with_diffusion_model/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.13599](https://arxiv.org/abs/2507.13599)  
 **代码**: 无  

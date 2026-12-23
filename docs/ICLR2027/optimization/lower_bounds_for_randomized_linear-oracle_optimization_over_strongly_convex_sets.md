@@ -13,8 +13,12 @@ tags:
   - "信息论复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lower Bounds for Randomized Linear-Oracle Optimization over Strongly Convex Sets
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets/](https://papernotes.org/ICLR2027/optimization/lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.13590](https://arxiv.org/abs/2610.13590)  
 **OpenReview**: [https://openreview.net/forum?id=X03jTvF5rH](https://openreview.net/forum?id=X03jTvF5rH)  

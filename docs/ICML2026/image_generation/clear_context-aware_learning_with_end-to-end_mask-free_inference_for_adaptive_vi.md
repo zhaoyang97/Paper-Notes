@@ -13,8 +13,12 @@ tags:
   - "mask-free 推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/clear_context-aware_learning_with_end-to-end_mask-free_inference_for_adaptive_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLEAR: Context-Aware Learning with End-to-End Mask-Free Inference for Adaptive Video Subtitle Removal
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/clear_context-aware_learning_with_end-to-end_mask-free_inference_for_adaptive_vi/](https://papernotes.org/ICML2026/image_generation/clear_context-aware_learning_with_end-to-end_mask-free_inference_for_adaptive_vi/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2603.21901](https://arxiv.org/abs/2603.21901)  
 **代码**: https://github.com/silent-commit/CLEAR (有)  

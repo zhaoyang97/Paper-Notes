@@ -13,8 +13,12 @@ tags:
   - "跨架构泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/balanced_dataset_distillation_via_modeling_multiple_visual_pattern_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balanced Dataset Distillation via Modeling Multiple Visual Pattern Distribution
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/balanced_dataset_distillation_via_modeling_multiple_visual_pattern_distribution/](https://papernotes.org/CVPR2026/model_compression/balanced_dataset_distillation_via_modeling_multiple_visual_pattern_distribution/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Balanced_Dataset_Distillation_via_Modeling_Multiple_Visual_Pattern_Distribution_CVPR_2026_paper.html)  
 **代码**: https://github.com/BeCarefulOfYournaoke/BPS  

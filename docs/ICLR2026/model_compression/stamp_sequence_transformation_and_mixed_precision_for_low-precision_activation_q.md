@@ -13,8 +13,12 @@ tags:
   - "能量集中"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/stamp_sequence_transformation_and_mixed_precision_for_low-precision_activation_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STaMP: Sequence Transformation and Mixed Precision for Low-Precision Activation Quantization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/stamp_sequence_transformation_and_mixed_precision_for_low-precision_activation_q/](https://papernotes.org/ICLR2026/model_compression/stamp_sequence_transformation_and_mixed_precision_for_low-precision_activation_q/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=suB4wYViDt](https://openreview.net/forum?id=suB4wYViDt)  
 **代码**: https://github.com/Qualcomm-AI-research/stamp-quantization  

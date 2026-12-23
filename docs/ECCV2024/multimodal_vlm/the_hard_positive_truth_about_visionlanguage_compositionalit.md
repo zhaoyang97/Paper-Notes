@@ -13,8 +13,12 @@ tags:
   - "视觉-语言对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Hard Positive Truth About Vision-Language Compositionality
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/](https://papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.17958](https://arxiv.org/abs/2409.17958)  
 **代码**: [https://github.com/amitakamath/hard_positives](https://github.com/amitakamath/hard_positives)  

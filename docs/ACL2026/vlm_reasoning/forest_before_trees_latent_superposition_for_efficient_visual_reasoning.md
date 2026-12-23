@@ -13,8 +13,12 @@ tags:
   - "token 效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/forest_before_trees_latent_superposition_for_efficient_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forest Before Trees: Latent Superposition for Efficient Visual Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/forest_before_trees_latent_superposition_for_efficient_visual_reasoning/](https://papernotes.org/ACL2026/vlm_reasoning/forest_before_trees_latent_superposition_for_efficient_visual_reasoning/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.06803](https://arxiv.org/abs/2601.06803)  
 **代码**: [GitHub](https://github.com/Laser-VLM/Laser)  

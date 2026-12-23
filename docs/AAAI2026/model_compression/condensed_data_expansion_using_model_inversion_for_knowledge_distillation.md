@@ -13,8 +13,12 @@ tags:
   - "无数据蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/condensed_data_expansion_using_model_inversion_for_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Condensed Data Expansion Using Model Inversion for Knowledge Distillation
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/condensed_data_expansion_using_model_inversion_for_knowledge_distillation/](https://papernotes.org/AAAI2026/model_compression/condensed_data_expansion_using_model_inversion_for_knowledge_distillation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2408.13850](https://arxiv.org/abs/2408.13850)  
 **代码**: 无  

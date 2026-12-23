@@ -13,8 +13,12 @@ tags:
   - "抗混叠"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting 3D Reconstruction Kernels as Low-Pass Filters
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/](https://papernotes.org/CVPR2026/3d_reconstruction/revisiting_3d_reconstruction_kernels_as_low-pass_filters/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Revisiting_3D_Reconstruction_Kernels_as_Low-Pass_Filters_CVPR_2026_paper.html)  
 **代码**: 缓存中未给出  

@@ -13,8 +13,12 @@ tags:
   - "REPA加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/d2c_diffusion_dataset_condensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D2C: Accelerating Diffusion Model Training under Minimal Budgets via Condensation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/d2c_diffusion_dataset_condensation/](https://papernotes.org/CVPR2026/image_generation/d2c_diffusion_dataset_condensation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2507.05914](https://arxiv.org/abs/2507.05914)  
 **代码**: 无（但方法完全可复现）  

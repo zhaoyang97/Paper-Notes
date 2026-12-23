@@ -13,8 +13,12 @@ tags:
   - "训练动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weighting Schedules Govern What and When Score-Based Generative Models Learn from Multimodal Data
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro/](https://papernotes.org/ICLR2027/learning_theory/weighting_schedules_govern_what_and_when_score-based_generative_models_learn_fro/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35322](https://arxiv.org/abs/2609.35322)  
 **OpenReview**: [https://openreview.net/forum?id=i92p25UnbU](https://openreview.net/forum?id=i92p25UnbU)  

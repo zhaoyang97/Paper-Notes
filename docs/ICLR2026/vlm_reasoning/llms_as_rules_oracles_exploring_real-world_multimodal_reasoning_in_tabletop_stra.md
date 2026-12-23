@@ -14,8 +14,12 @@ tags:
   - "短时程优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/llms_as_rules_oracles_exploring_real-world_multimodal_reasoning_in_tabletop_stra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs as Rules Oracles: Exploring Real-World Multimodal Reasoning in Tabletop Strategy Game Environments
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/llms_as_rules_oracles_exploring_real-world_multimodal_reasoning_in_tabletop_stra/](https://papernotes.org/ICLR2026/vlm_reasoning/llms_as_rules_oracles_exploring_real-world_multimodal_reasoning_in_tabletop_stra/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TOgQ00DEek](https://openreview.net/forum?id=TOgQ00DEek)  
 **代码**: [https://huggingface.co/spaces/launch/LudoBench](https://huggingface.co/spaces/launch/LudoBench)  

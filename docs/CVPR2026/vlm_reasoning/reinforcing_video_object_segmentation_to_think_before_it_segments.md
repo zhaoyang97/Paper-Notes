@@ -13,8 +13,12 @@ tags:
   - "可验证奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/reinforcing_video_object_segmentation_to_think_before_it_segments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcing Video Object Segmentation to Think before it Segments
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/reinforcing_video_object_segmentation_to_think_before_it_segments/](https://papernotes.org/CVPR2026/vlm_reasoning/reinforcing_video_object_segmentation_to_think_before_it_segments/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Reinforcing_Video_Object_Segmentation_to_Think_before_it_Segments_CVPR_2026_paper.html)  
 **代码**: 无  

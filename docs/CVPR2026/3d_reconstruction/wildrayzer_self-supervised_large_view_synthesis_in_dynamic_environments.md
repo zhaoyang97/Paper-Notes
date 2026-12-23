@@ -13,8 +13,12 @@ tags:
   - "残差分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/wildrayzer_self-supervised_large_view_synthesis_in_dynamic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildRayZer: Self-supervised Large View Synthesis in Dynamic Environments
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/wildrayzer_self-supervised_large_view_synthesis_in_dynamic_environments/](https://papernotes.org/CVPR2026/3d_reconstruction/wildrayzer_self-supervised_large_view_synthesis_in_dynamic_environments/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_WildRayZer_Self-supervised_Large_View_Synthesis_in_Dynamic_Environments_CVPR_2026_paper.html)  
 **代码**: 项目页 https://wild-rayzer.cs.virginia.edu/（数据集与代码承诺开源）  

@@ -13,8 +13,12 @@ tags:
   - "强化学习微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/progresslm_towards_progress_reasoning_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PROGRESSLM: Towards Progress Reasoning in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/progresslm_towards_progress_reasoning_in_vision-language_models/](https://papernotes.org/ACL2026/vlm_reasoning/progresslm_towards_progress_reasoning_in_vision-language_models/)  
 **会议**: ACL2026  
 **arXiv**: [2601.15224](https://arxiv.org/abs/2601.15224)  
 **代码**: 缓存中标注 Website / Code / Model / Dataset，但未展开具体 URL  

@@ -13,8 +13,12 @@ tags:
   - "自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/flow_autoencoders_are_effective_protein_tokenizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Autoencoders are Effective Protein Tokenizers
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/flow_autoencoders_are_effective_protein_tokenizers/](https://papernotes.org/ICLR2026/computational_biology/flow_autoencoders_are_effective_protein_tokenizers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5p9uled7JM](https://openreview.net/forum?id=5p9uled7JM)  
 **代码**: 开源软件包（独立仓库，论文中提供）  

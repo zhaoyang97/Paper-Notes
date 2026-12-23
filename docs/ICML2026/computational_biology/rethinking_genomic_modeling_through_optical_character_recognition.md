@@ -13,8 +13,12 @@ tags:
   - "eQTL 预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/rethinking_genomic_modeling_through_optical_character_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Genomic Modeling Through Optical Character Recognition
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/rethinking_genomic_modeling_through_optical_character_recognition/](https://papernotes.org/ICML2026/computational_biology/rethinking_genomic_modeling_through_optical_character_recognition/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02014](https://arxiv.org/abs/2602.02014)  
 **代码**: 见 OpenReview / 项目主页（论文标注有 Code 链接）  

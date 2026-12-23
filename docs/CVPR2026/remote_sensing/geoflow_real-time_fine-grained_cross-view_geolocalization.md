@@ -13,8 +13,12 @@ tags:
   - "概率位移预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/geoflow_real-time_fine-grained_cross-view_geolocalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoFlow: Real-Time Fine-Grained Cross-View Geolocalization via Iterative Flow Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/geoflow_real-time_fine-grained_cross-view_geolocalization/](https://papernotes.org/CVPR2026/remote_sensing/geoflow_real-time_fine-grained_cross-view_geolocalization/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21943](https://arxiv.org/abs/2603.21943)  
 **代码**: [GitHub](https://github.com/)  

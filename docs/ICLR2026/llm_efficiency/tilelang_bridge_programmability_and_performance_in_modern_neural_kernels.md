@@ -13,8 +13,12 @@ tags:
   - "自动调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/tilelang_bridge_programmability_and_performance_in_modern_neural_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TileLang：在现代神经网络算子中架起可编程性与性能的桥梁
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/tilelang_bridge_programmability_and_performance_in_modern_neural_kernels/](https://papernotes.org/ICLR2026/llm_efficiency/tilelang_bridge_programmability_and_performance_in_modern_neural_kernels/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Jb1WkNSfUB](https://openreview.net/forum?id=Jb1WkNSfUB)  
 **代码**: https://github.com/tile-ai/tilelang (有)  

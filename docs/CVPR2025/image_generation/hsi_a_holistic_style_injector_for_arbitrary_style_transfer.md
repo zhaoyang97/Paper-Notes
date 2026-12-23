@@ -13,8 +13,12 @@ tags:
   - "逐元素乘法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/hsi_a_holistic_style_injector_for_arbitrary_style_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSI: A Holistic Style Injector for Arbitrary Style Transfer
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/hsi_a_holistic_style_injector_for_arbitrary_style_transfer/](https://papernotes.org/CVPR2025/image_generation/hsi_a_holistic_style_injector_for_arbitrary_style_transfer/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.04369](https://arxiv.org/abs/2502.04369)  
 **代码**: 无  

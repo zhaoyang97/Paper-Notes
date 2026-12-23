@@ -13,8 +13,12 @@ tags:
   - "冻结LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/towards_improved_sentence_representations_using_token_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Improved Sentence Representations using Token Graphs
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/towards_improved_sentence_representations_using_token_graphs/](https://papernotes.org/ICLR2026/graph_learning/towards_improved_sentence_representations_using_token_graphs/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.03389](https://arxiv.org/abs/2603.03389)  
 **代码**: [https://github.com/ipsitmantri/GLOT](https://github.com/ipsitmantri/GLOT)  

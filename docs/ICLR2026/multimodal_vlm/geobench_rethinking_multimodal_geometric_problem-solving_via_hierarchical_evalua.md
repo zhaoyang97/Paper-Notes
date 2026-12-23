@@ -14,8 +14,12 @@ tags:
   - "Chain-of-Thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/geobench_rethinking_multimodal_geometric_problem-solving_via_hierarchical_evalua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoBench: Rethinking Multimodal Geometric Problem-Solving via Hierarchical Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/geobench_rethinking_multimodal_geometric_problem-solving_via_hierarchical_evalua/](https://papernotes.org/ICLR2026/multimodal_vlm/geobench_rethinking_multimodal_geometric_problem-solving_via_hierarchical_evalua/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/FrontierX-Lab/GeoBench](https://github.com/FrontierX-Lab/GeoBench)  
 **领域**: 多模态 / VLM 几何推理评测  

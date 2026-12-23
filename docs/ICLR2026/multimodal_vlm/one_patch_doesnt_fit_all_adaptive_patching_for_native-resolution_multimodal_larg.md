@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/one_patch_doesnt_fit_all_adaptive_patching_for_native-resolution_multimodal_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Patch Doesn't Fit All: Adaptive Patching for Native-Resolution Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/one_patch_doesnt_fit_all_adaptive_patching_for_native-resolution_multimodal_larg/](https://papernotes.org/ICLR2026/multimodal_vlm/one_patch_doesnt_fit_all_adaptive_patching_for_native-resolution_multimodal_larg/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=six75YUGgS](https://openreview.net/forum?id=six75YUGgS)  
 **代码**: 待确认  

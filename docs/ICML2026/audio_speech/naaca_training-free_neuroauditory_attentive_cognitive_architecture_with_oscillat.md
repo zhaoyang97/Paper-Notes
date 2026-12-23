@@ -12,8 +12,12 @@ tags:
   - "ALM 长音频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/naaca_training-free_neuroauditory_attentive_cognitive_architecture_with_oscillat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NAACA: Training-Free NeuroAuditory Attentive Cognitive Architecture with Oscillatory Working Memory for Salience-Driven Attention Gating
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/naaca_training-free_neuroauditory_attentive_cognitive_architecture_with_oscillat/](https://papernotes.org/ICML2026/audio_speech/naaca_training-free_neuroauditory_attentive_cognitive_architecture_with_oscillat/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.13651](https://arxiv.org/abs/2605.13651)  
 **代码**: https://github.com/zjyuan1208/NAACA-Oscillatory-Working-Memory (有)  

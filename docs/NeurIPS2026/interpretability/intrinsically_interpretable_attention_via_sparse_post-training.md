@@ -13,8 +13,12 @@ tags:
   - "交叉层转码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/intrinsically_interpretable_attention_via_sparse_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsically Interpretable Attention via Sparse Post-Training
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/intrinsically_interpretable_attention_via_sparse_post-training/](https://papernotes.org/NeurIPS2026/interpretability/intrinsically_interpretable_attention_via_sparse_post-training/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.05865](https://arxiv.org/abs/2512.05865)  
 **领域**: 可解释性  

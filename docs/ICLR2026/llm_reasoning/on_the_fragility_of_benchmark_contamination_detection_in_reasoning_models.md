@@ -13,8 +13,12 @@ tags:
   - "评估完整性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/on_the_fragility_of_benchmark_contamination_detection_in_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On The Fragility of Benchmark Contamination Detection in Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/on_the_fragility_of_benchmark_contamination_detection_in_reasoning_models/](https://papernotes.org/ICLR2026/llm_reasoning/on_the_fragility_of_benchmark_contamination_detection_in_reasoning_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.02386](https://arxiv.org/abs/2510.02386)  
 **代码**: [https://github.com/ASTRAL-Group/LRM_Conta_Detection_Arena.git](https://github.com/ASTRAL-Group/LRM_Conta_Detection_Arena.git)  

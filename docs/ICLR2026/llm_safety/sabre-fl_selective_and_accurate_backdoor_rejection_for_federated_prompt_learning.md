@@ -13,8 +13,12 @@ tags:
   - "Anomaly Detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/sabre-fl_selective_and_accurate_backdoor_rejection_for_federated_prompt_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SABRE-FL: Selective and Accurate Backdoor Rejection for Federated Prompt Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/sabre-fl_selective_and_accurate_backdoor_rejection_for_federated_prompt_learning/](https://papernotes.org/ICLR2026/llm_safety/sabre-fl_selective_and_accurate_backdoor_rejection_for_federated_prompt_learning/)  
 **会议**: ICLR2026  
 **arXiv**: [2506.22506](https://arxiv.org/abs/2506.22506)  
 **代码**: 待发布  

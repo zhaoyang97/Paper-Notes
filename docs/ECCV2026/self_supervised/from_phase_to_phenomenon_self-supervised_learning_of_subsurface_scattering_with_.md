@@ -12,8 +12,12 @@ tags:
   - "SimSiam"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/self_supervised/from_phase_to_phenomenon_self-supervised_learning_of_subsurface_scattering_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Phase to Phenomenon: Self-Supervised Learning of Subsurface Scattering with Minimal Phase-shift Inputs
 
+**网页版**: [https://papernotes.org/ECCV2026/self_supervised/from_phase_to_phenomenon_self-supervised_learning_of_subsurface_scattering_with_/](https://papernotes.org/ECCV2026/self_supervised/from_phase_to_phenomenon_self-supervised_learning_of_subsurface_scattering_with_/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.29461](https://arxiv.org/abs/2606.29461)  
 **代码**: 有（GitHub，论文内链接）  

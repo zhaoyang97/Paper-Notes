@@ -13,8 +13,12 @@ tags:
   - "生成建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/lift_latent_implicit_functions_for_task-_and_data-agnostic_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIFT: Latent Implicit Functions for Task- and Data-Agnostic Encoding
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/lift_latent_implicit_functions_for_task-_and_data-agnostic_encoding/](https://papernotes.org/ICCV2025/image_generation/lift_latent_implicit_functions_for_task-_and_data-agnostic_encoding/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.15420](https://arxiv.org/abs/2503.15420)  
 **代码**: [GitHub](https://amirhossein-kz.github.io/lift/)  

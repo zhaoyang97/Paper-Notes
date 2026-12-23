@@ -13,8 +13,12 @@ tags:
   - "学术诚信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/structurally_human_semantically_biased_detecting_llm-generated_references_with_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structurally Human, Semantically Biased: Detecting LLM-Generated References with Embeddings and GNNs
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/structurally_human_semantically_biased_detecting_llm-generated_references_with_e/](https://papernotes.org/ICLR2026/graph_learning/structurally_human_semantically_biased_detecting_llm-generated_references_with_e/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.20704](https://arxiv.org/abs/2601.20704)  
 **代码**: 无  

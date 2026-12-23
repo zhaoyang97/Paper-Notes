@@ -13,8 +13,12 @@ tags:
   - "闭环评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/flowad_ego-scene_interactive_modeling_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowAD: Ego-Scene Interactive Modeling for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/flowad_ego-scene_interactive_modeling_for_autonomous_driving/](https://papernotes.org/ICLR2026/autonomous_driving/flowad_ego-scene_interactive_modeling_for_autonomous_driving/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m4JpoJRgAr](https://openreview.net/forum?id=m4JpoJRgAr)  
 **代码**: 待开源（论文承诺 Code/model/configs 将释出）  

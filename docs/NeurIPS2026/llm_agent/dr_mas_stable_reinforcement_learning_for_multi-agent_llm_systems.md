@@ -13,8 +13,12 @@ tags:
   - "异构模型调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dr. MAS: Stable Reinforcement Learning for Multi-Agent LLM Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/](https://papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08847](https://arxiv.org/abs/2602.08847)  
 **项目页**: [https://langfengq.github.io/DrMAS](https://langfengq.github.io/DrMAS)  

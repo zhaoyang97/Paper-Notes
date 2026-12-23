@@ -13,8 +13,12 @@ tags:
   - "LlamaGen"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/understand_before_you_generate_self-guided_training_for_autoregressive_image_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understand Before You Generate: Self-Guided Training for Autoregressive Image Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/understand_before_you_generate_self-guided_training_for_autoregressive_image_gen/](https://papernotes.org/NeurIPS2025/image_generation/understand_before_you_generate_self-guided_training_for_autoregressive_image_gen/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15185](https://arxiv.org/abs/2509.15185)  
 **代码**: [https://github.com/yuexy/ST-AR](https://github.com/yuexy/ST-AR)  

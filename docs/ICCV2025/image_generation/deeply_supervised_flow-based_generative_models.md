@@ -13,8 +13,12 @@ tags:
   - "训练效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/deeply_supervised_flow-based_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deeply Supervised Flow-Based Generative Models
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/deeply_supervised_flow-based_generative_models/](https://papernotes.org/ICCV2025/image_generation/deeply_supervised_flow-based_generative_models/)  
 **会议**: ICCV 2025
 
 **arXiv**: [2503.14494](https://arxiv.org/abs/2503.14494)

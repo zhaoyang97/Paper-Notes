@@ -13,8 +13,12 @@ tags:
   - "端到端压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIFStream: 4D Gaussian-based Immersive Video with Feature Stream
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/](https://papernotes.org/CVPR2025/3d_reconstruction/gifstream_4d_gaussian-based_immersive_video_with_feature_stream/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.07539](https://arxiv.org/abs/2505.07539)  
 **代码**: [https://xdimlab.github.io/GIFStream](https://xdimlab.github.io/GIFStream)  

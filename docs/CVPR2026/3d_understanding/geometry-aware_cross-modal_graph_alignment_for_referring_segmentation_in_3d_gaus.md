@@ -13,8 +13,12 @@ tags:
   - "空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/geometry-aware_cross-modal_graph_alignment_for_referring_segmentation_in_3d_gaus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Aware Cross-Modal Graph Alignment for Referring Segmentation in 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/geometry-aware_cross-modal_graph_alignment_for_referring_segmentation_in_3d_gaus/](https://papernotes.org/CVPR2026/3d_understanding/geometry-aware_cross-modal_graph_alignment_for_referring_segmentation_in_3d_gaus/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tao_Geometry-Aware_Cross-Modal_Graph_Alignment_for_Referring_Segmentation_in_3D_Gaussian_CVPR_2026_paper.html)  
 **代码**: 无  

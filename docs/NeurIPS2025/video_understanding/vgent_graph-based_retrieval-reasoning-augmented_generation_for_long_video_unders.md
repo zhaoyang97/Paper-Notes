@@ -12,8 +12,12 @@ tags:
   - "video language model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/vgent_graph-based_retrieval-reasoning-augmented_generation_for_long_video_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGEnt: Graph-Based Retrieval-Reasoning-Augmented Generation for Long Video Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/vgent_graph-based_retrieval-reasoning-augmented_generation_for_long_video_unders/](https://papernotes.org/NeurIPS2025/video_understanding/vgent_graph-based_retrieval-reasoning-augmented_generation_for_long_video_unders/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.14032](https://arxiv.org/abs/2510.14032)  
 **代码**: [GitHub](https://xiaoqian-shen.github.io/Vgent)  

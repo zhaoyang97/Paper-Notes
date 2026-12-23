@@ -14,8 +14,12 @@ tags:
   - "身份保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaceLift: Learning Generalizable Single Image 3D Face Reconstruction from Synthetic Heads
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/](https://papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.17812](https://arxiv.org/abs/2412.17812)  
 **代码**: [weijielyu.github.io/FaceLift](https://weijielyu.github.io/FaceLift)  

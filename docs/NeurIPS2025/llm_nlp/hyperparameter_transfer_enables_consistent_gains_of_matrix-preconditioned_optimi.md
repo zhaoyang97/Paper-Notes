@@ -15,8 +15,12 @@ tags:
   - "matrix preconditioning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/hyperparameter_transfer_enables_consistent_gains_of_matrix-preconditioned_optimi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperparameter Transfer Enables Consistent Gains of Matrix-Preconditioned Optimizers Across Scales
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/hyperparameter_transfer_enables_consistent_gains_of_matrix-preconditioned_optimi/](https://papernotes.org/NeurIPS2025/llm_nlp/hyperparameter_transfer_enables_consistent_gains_of_matrix-preconditioned_optimi/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2512.05620](https://arxiv.org/abs/2512.05620)  
 **代码**: 待确认  

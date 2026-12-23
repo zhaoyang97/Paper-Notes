@@ -14,8 +14,12 @@ tags:
   - "DINO特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Congealing: 3D-Aware Image Alignment in the Wild
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/](https://papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.02125](https://arxiv.org/abs/2404.02125)  
 **代码**: [https://ai.stanford.edu/~yzzhang/projects/3d-congealing/](https://ai.stanford.edu/~yzzhang/projects/3d-congealing/) (项目页)  

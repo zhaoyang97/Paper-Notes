@@ -13,8 +13,12 @@ tags:
   - "干预效应估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/cats_and_dags_integrating_directed_acyclic_graphs_with_transformers_for_causally/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaTs and DAGs: Integrating Directed Acyclic Graphs with Transformers for Causally Constrained Predictions
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/cats_and_dags_integrating_directed_acyclic_graphs_with_transformers_for_causally/](https://papernotes.org/ICLR2026/causal_inference/cats_and_dags_integrating_directed_acyclic_graphs_with_transformers_for_causally/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZIQactmQxb](https://openreview.net/forum?id=ZIQactmQxb)  
 **代码**: [https://github.com/matthewvowels1/Causal_Transformer](https://github.com/matthewvowels1/Causal_Transformer)  

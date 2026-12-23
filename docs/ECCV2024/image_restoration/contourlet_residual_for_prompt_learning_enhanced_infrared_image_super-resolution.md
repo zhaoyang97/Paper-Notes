@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/contourlet_residual_for_prompt_learning_enhanced_infrared_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contourlet Residual for Prompt Learning Enhanced Infrared Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/contourlet_residual_for_prompt_learning_enhanced_infrared_image_super-resolution/](https://papernotes.org/ECCV2024/image_restoration/contourlet_residual_for_prompt_learning_enhanced_infrared_image_super-resolution/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/hey-it-s-me/CoRPLE](https://github.com/hey-it-s-me/CoRPLE)  
 **领域**: 图像超分辨率 / 红外图像增强  

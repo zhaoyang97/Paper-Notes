@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlloSpatial: Agentic Harness Framework for Spatial Reasoning in Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/](https://papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.08952](https://arxiv.org/abs/2606.08952)  
 **代码**: [https://github.com/Heathcliff-saku/AlloSpatial](https://github.com/Heathcliff-saku/AlloSpatial)  

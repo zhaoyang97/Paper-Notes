@@ -14,8 +14,12 @@ tags:
   - "LOF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/c-nav_towards_self-evolving_continual_object_navigation_in_open_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-NAV: Towards Self-Evolving Continual Object Navigation in Open World
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/c-nav_towards_self-evolving_continual_object_navigation_in_open_world/](https://papernotes.org/NeurIPS2025/robotics/c-nav_towards_self-evolving_continual_object_navigation_in_open_world/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20685](https://arxiv.org/abs/2510.20685)  
 **代码**: [https://bigtree765.github.io/C-Nav-project](https://bigtree765.github.io/C-Nav-project)  

@@ -14,8 +14,12 @@ tags:
   - "跨视窗串接"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/point4d_long-range_4d_motion_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point4D: Long-Range 4D Motion Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/point4d_long-range_4d_motion_reconstruction/](https://papernotes.org/NeurIPS2026/3d_reconstruction/point4d_long-range_4d_motion_reconstruction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2609.09145](https://arxiv.org/abs/2609.09145)  
 **OpenReview**: [https://openreview.net/forum?id=3L4DUaI1nh](https://openreview.net/forum?id=3L4DUaI1nh)  

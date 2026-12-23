@@ -13,8 +13,12 @@ tags:
   - "句法自然度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/multilingual_llm_english_accent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Large Language Models Have an English Accent? Evaluating and Improving the Naturalness of Multilingual LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/multilingual_llm_english_accent/](https://papernotes.org/ACL2025/multilingual_mt/multilingual_llm_english_accent/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.15956](https://arxiv.org/abs/2410.15956)  
 **代码**: 无  

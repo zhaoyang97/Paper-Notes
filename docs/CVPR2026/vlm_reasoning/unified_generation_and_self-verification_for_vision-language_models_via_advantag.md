@@ -13,8 +13,12 @@ tags:
   - "best-of-N"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/unified_generation_and_self-verification_for_vision-language_models_via_advantag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Generation and Self-Verification for Vision-Language Models via Advantage Decoupled Preference Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/unified_generation_and_self-verification_for_vision-language_models_via_advantag/](https://papernotes.org/CVPR2026/vlm_reasoning/unified_generation_and_self-verification_for_vision-language_models_via_advantag/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_Unified_Generation_and_Self-Verification_for_Vision-Language_Models_via_Advantage_Decoupled_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZJUSCL/ADPO  

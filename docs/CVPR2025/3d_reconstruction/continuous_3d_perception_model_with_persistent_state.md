@@ -13,8 +13,12 @@ tags:
   - "动态场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/continuous_3d_perception_model_with_persistent_state/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous 3D Perception Model with Persistent State
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/continuous_3d_perception_model_with_persistent_state/](https://papernotes.org/CVPR2025/3d_reconstruction/continuous_3d_perception_model_with_persistent_state/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.12387](https://arxiv.org/abs/2501.12387)  
 **代码**: [cut3r.github.io](https://cut3r.github.io/)  

@@ -12,8 +12,12 @@ tags:
   - "神经辐射场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free-Viewpoint Video of Outdoor Sports Using a Flying Camera
 
+**网页版**: [https://papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/](https://papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 其他  

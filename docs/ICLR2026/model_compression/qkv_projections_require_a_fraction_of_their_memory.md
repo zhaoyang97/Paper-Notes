@@ -13,8 +13,12 @@ tags:
   - "LLM训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/qkv_projections_require_a_fraction_of_their_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QKV Projections Require a Fraction of Their Memory
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/qkv_projections_require_a_fraction_of_their_memory/](https://papernotes.org/ICLR2026/model_compression/qkv_projections_require_a_fraction_of_their_memory/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.02939](https://arxiv.org/abs/2506.02939)  
 **代码**: 无  

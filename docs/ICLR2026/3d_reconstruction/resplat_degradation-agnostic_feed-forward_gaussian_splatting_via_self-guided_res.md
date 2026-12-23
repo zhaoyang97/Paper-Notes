@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/resplat_degradation-agnostic_feed-forward_gaussian_splatting_via_self-guided_res/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReSplat: Degradation-agnostic Feed-forward Gaussian Splatting via Self-guided Residual Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/resplat_degradation-agnostic_feed-forward_gaussian_splatting_via_self-guided_res/](https://papernotes.org/ICLR2026/3d_reconstruction/resplat_degradation-agnostic_feed-forward_gaussian_splatting_via_self-guided_res/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=461VpgnLsi](https://openreview.net/forum?id=461VpgnLsi)  
 **代码**: https://github.com/yh-yoon/ReSplat  

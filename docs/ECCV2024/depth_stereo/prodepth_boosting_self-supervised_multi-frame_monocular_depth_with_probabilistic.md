@@ -13,8 +13,12 @@ tags:
   - "动态物体处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/prodepth_boosting_self-supervised_multi-frame_monocular_depth_with_probabilistic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProDepth: Boosting Self-Supervised Multi-Frame Monocular Depth with Probabilistic Fusion
 
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/prodepth_boosting_self-supervised_multi-frame_monocular_depth_with_probabilistic/](https://papernotes.org/ECCV2024/depth_stereo/prodepth_boosting_self-supervised_multi-frame_monocular_depth_with_probabilistic/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.09303](https://arxiv.org/abs/2407.09303)  
 **代码**: [sungmin-woo.github.io/prodepth](https://sungmin-woo.github.io/prodepth/)  

@@ -13,8 +13,12 @@ tags:
   - "分数校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/bidirectional_likelihood_estimation_with_multi-modal_large_language_models_for_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bidirectional Likelihood Estimation with Multi-Modal Large Language Models for Text-Video Retrieval
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/bidirectional_likelihood_estimation_with_multi-modal_large_language_models_for_t/](https://papernotes.org/ICCV2025/multimodal_vlm/bidirectional_likelihood_estimation_with_multi-modal_large_language_models_for_t/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.23284](https://arxiv.org/abs/2507.23284)  
 **代码**: [github.com/mlvlab/BLiM](https://github.com/mlvlab/BLiM)  

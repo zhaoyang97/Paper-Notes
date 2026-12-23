@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/chamaevit_unifying_channelaware_masked_autoencoders_and_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChA-MAEViT: Unifying Channel-Aware Masked Autoencoders and Multi-Channel Vision Transformers for Improved Cross-Channel Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/chamaevit_unifying_channelaware_masked_autoencoders_and_mult/](https://papernotes.org/NeurIPS2025/remote_sensing/chamaevit_unifying_channelaware_masked_autoencoders_and_mult/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.19331](https://arxiv.org/abs/2503.19331)  
 **代码**: [GitHub](https://github.com/chaudatascience/cha_mae_vit)  

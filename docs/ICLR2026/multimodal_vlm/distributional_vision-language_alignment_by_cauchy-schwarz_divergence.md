@@ -13,8 +13,12 @@ tags:
   - "InfoNCE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/distributional_vision-language_alignment_by_cauchy-schwarz_divergence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional Vision-Language Alignment by Cauchy-Schwarz Divergence
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/distributional_vision-language_alignment_by_cauchy-schwarz_divergence/](https://papernotes.org/ICLR2026/multimodal_vlm/distributional_vision-language_alignment_by_cauchy-schwarz_divergence/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UUAjF4xL0e](https://openreview.net/forum?id=UUAjF4xL0e)  
 **代码**: 待确认  

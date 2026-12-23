@@ -13,8 +13,12 @@ tags:
   - "多运行评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/are_we_overconfident_in_models_and_results_for_semi-supervised_3d_medical_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are We Overconfident in Models and Results for Semi-Supervised 3D Medical Image Segmentation?
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/are_we_overconfident_in_models_and_results_for_semi-supervised_3d_medical_image_/](https://papernotes.org/ICML2026/medical_imaging/are_we_overconfident_in_models_and_results_for_semi-supervised_3d_medical_image_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25561](https://arxiv.org/abs/2605.25561)  
 **代码**: https://github.com/DirkLiii/TCSeg  

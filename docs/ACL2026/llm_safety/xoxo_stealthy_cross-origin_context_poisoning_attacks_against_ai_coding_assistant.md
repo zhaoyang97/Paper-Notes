@@ -13,8 +13,12 @@ tags:
   - "代码安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/xoxo_stealthy_cross-origin_context_poisoning_attacks_against_ai_coding_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XOXO: Stealthy Cross-Origin Context Poisoning Attacks against AI Coding Assistants
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/xoxo_stealthy_cross-origin_context_poisoning_attacks_against_ai_coding_assistant/](https://papernotes.org/ACL2026/llm_safety/xoxo_stealthy_cross-origin_context_poisoning_attacks_against_ai_coding_assistant/)  
 **会议**: ACL 2026  
 **arXiv**: [2503.14281](https://arxiv.org/abs/2503.14281)  
 **代码**: [https://github.com/adamstorek/cross-origin-context-poisoning](https://github.com/adamstorek/cross-origin-context-poisoning)  

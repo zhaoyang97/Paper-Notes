@@ -13,8 +13,12 @@ tags:
   - "逆高斯投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Augmented Radiance Field: A General Framework for Enhanced Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/augmented_radiance_field_a_general_framework_for_enhanced_gaussian_splatting/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.19916](https://arxiv.org/abs/2602.19916)  
 **代码**: [https://xiaoxinyyx.github.io/augs](https://xiaoxinyyx.github.io/augs)  

@@ -12,8 +12,12 @@ tags:
   - "端到端联合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/autoda-timeseries_automated_data_augmentation_for_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoDA-Timeseries: Automated Data Augmentation for Time Series
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/autoda-timeseries_automated_data_augmentation_for_time_series/](https://papernotes.org/ICLR2026/time_series/autoda-timeseries_automated_data_augmentation_for_time_series/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vTLmHAkoIW](https://openreview.net/forum?id=vTLmHAkoIW)  
 **代码**: https://github.com/NetManAIOps/AutoDA-Timeseries  

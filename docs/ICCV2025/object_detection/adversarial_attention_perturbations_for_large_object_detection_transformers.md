@@ -12,8 +12,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/adversarial_attention_perturbations_for_large_object_detection_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Attention Perturbations for Large Object Detection Transformers
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/adversarial_attention_perturbations_for_large_object_detection_transformers/](https://papernotes.org/ICCV2025/object_detection/adversarial_attention_perturbations_for_large_object_detection_transformers/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.02987](https://arxiv.org/abs/2508.02987)  
 **代码**: 有（论文注明 "Code is available at: Link"）  

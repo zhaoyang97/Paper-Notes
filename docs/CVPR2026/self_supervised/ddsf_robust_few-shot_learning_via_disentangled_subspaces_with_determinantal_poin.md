@@ -13,8 +13,12 @@ tags:
   - "原型网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/ddsf_robust_few-shot_learning_via_disentangled_subspaces_with_determinantal_poin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DDSF: Robust Few-Shot Learning via Disentangled Subspaces with Determinantal Point Process
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/ddsf_robust_few-shot_learning_via_disentangled_subspaces_with_determinantal_poin/](https://papernotes.org/CVPR2026/self_supervised/ddsf_robust_few-shot_learning_via_disentangled_subspaces_with_determinantal_poin/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_DDSF_Robust_Few-Shot_Learning_via_Disentangled_Subspaces_with_Determinantal_Point_CVPR_2026_paper.html)  
 **代码**: https://github.com/24sleeping90/DDSF  

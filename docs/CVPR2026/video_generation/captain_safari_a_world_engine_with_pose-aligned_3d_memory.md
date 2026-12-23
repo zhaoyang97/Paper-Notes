@@ -13,8 +13,12 @@ tags:
   - "FPV无人机数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/captain_safari_a_world_engine_with_pose-aligned_3d_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Captain Safari: A World Engine with Pose-Aligned 3D Memory
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/captain_safari_a_world_engine_with_pose-aligned_3d_memory/](https://papernotes.org/CVPR2026/video_generation/captain_safari_a_world_engine_with_pose-aligned_3d_memory/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chou_Captain_Safari_A_World_Engine_with_Pose-Aligned_3D_Memory_CVPR_2026_paper.html)  
 **代码**: https://johnson111788.github.io/open-safari/ （项目页）  

@@ -13,8 +13,12 @@ tags:
   - "temporal ensemble"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/flyprompt_brain-inspired_random-expanded_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlyPrompt: Brain-Inspired Random-Expanded Routing with Temporal-Ensemble Experts for General Continual Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/flyprompt_brain-inspired_random-expanded_routing/](https://papernotes.org/ICLR2026/model_compression/flyprompt_brain-inspired_random-expanded_routing/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01976](https://arxiv.org/abs/2602.01976)  
 **代码**: 无  

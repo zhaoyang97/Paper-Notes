@@ -13,8 +13,12 @@ tags:
   - "梯度收缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustify Spiking Neural Networks via Dominant Singular Deflation under Heterogeneous Training Vulnerability
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/](https://papernotes.org/ICLR2026/llm_safety/robustify_spiking_neural_networks_via_dominant_singular_deflation_under_heteroge/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EIYltBaUzL](https://openreview.net/forum?id=EIYltBaUzL)  
 **代码**: https://github.com/Apple26419/SNN_DSD  

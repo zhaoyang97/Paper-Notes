@@ -13,8 +13,12 @@ tags:
   - "因果推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/causal_inference/learning_subgroups_with_maximum_treatment_effects_without_causal_heuristics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Subgroups with Maximum Treatment Effects without Causal Heuristics
 
+**网页版**: [https://papernotes.org/AAAI2026/causal_inference/learning_subgroups_with_maximum_treatment_effects_without_causal_heuristics/](https://papernotes.org/AAAI2026/causal_inference/learning_subgroups_with_maximum_treatment_effects_without_causal_heuristics/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.20189](https://arxiv.org/abs/2511.20189)  
 **代码**: [https://github.com/ylincen/causal-subgroup](https://github.com/ylincen/causal-subgroup)  

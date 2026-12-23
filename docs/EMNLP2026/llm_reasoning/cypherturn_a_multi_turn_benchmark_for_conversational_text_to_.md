@@ -13,8 +13,12 @@ tags:
   - "自主性分流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/cypherturn_a_multi_turn_benchmark_for_conversational_text_to_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CYPHERTURN: A Multi-Turn Benchmark for Conversational Text-to-Cypher Evaluation and the Autonomy Divergence
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/cypherturn_a_multi_turn_benchmark_for_conversational_text_to_/](https://papernotes.org/EMNLP2026/llm_reasoning/cypherturn_a_multi_turn_benchmark_for_conversational_text_to_/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1186/)  
 **代码**: [https://github.com/BarryQ/CypherTurn](https://github.com/BarryQ/CypherTurn)  

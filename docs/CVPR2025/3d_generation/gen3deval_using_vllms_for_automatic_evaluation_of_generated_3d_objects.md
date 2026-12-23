@@ -13,8 +13,12 @@ tags:
   - "多视角渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/gen3deval_using_vllms_for_automatic_evaluation_of_generated_3d_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gen3DEval: Using vLLMs for Automatic Evaluation of Generated 3D Objects
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/gen3deval_using_vllms_for_automatic_evaluation_of_generated_3d_objects/](https://papernotes.org/CVPR2025/3d_generation/gen3deval_using_vllms_for_automatic_evaluation_of_generated_3d_objects/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.08125](https://arxiv.org/abs/2504.08125)  
 **代码**: [https://shalini-maiti.github.io/gen3deval.github.io/](https://shalini-maiti.github.io/gen3deval.github.io/) (项目页面)  

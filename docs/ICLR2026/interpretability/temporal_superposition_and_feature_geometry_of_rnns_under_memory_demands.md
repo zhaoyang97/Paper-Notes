@@ -13,8 +13,12 @@ tags:
   - "工作记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Superposition and Feature Geometry of RNNs under Memory Demands
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands/](https://papernotes.org/ICLR2026/interpretability/temporal_superposition_and_feature_geometry_of_rnns_under_memory_demands/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7cMzTpbJHC](https://openreview.net/forum?id=7cMzTpbJHC)  
 **代码**: https://github.com/kashparty/iclr-rnn-superposition  

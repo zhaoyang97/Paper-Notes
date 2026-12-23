@@ -14,8 +14,12 @@ tags:
   - "studio lighting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/bridging_the_gap_studio-like_avatar_creation_from_a_monocular_phone_capture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Gap: Studio-Like Avatar Creation from a Monocular Phone Capture
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/bridging_the_gap_studio-like_avatar_creation_from_a_monocular_phone_capture/](https://papernotes.org/ECCV2024/image_generation/bridging_the_gap_studio-like_avatar_creation_from_a_monocular_phone_capture/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.19593](https://arxiv.org/abs/2407.19593)  
 **代码**: 无公开代码  

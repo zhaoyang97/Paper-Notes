@@ -12,8 +12,12 @@ tags:
   - "single-step inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/energy-oriented_diffusion_bridge_for_image_restoration_with_foundational_diffusi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy-oriented Diffusion Bridge for Image Restoration with Foundational Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/energy-oriented_diffusion_bridge_for_image_restoration_with_foundational_diffusi/](https://papernotes.org/ICLR2026/image_restoration/energy-oriented_diffusion_bridge_for_image_restoration_with_foundational_diffusi/)  
 **会议**: ICLR 2026  
 **代码**: https://jinnh.github.io/E-Bridge/  
 **领域**: image_restoration  

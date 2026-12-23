@@ -13,8 +13,12 @@ tags:
   - "DreamBooth"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/proxy-tuning_tailoring_multimodal_autoregressive_models_for_subject-driven_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proxy-Tuning: Tailoring Multimodal Autoregressive Models for Subject-Driven Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/proxy-tuning_tailoring_multimodal_autoregressive_models_for_subject-driven_image/](https://papernotes.org/CVPR2026/image_generation/proxy-tuning_tailoring_multimodal_autoregressive_models_for_subject-driven_image/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Proxy-Tuning_Tailoring_Multimodal_Autoregressive_Models_for_Subject-Driven_Image_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  

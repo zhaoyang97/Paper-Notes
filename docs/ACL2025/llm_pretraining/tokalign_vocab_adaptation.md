@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/tokalign_vocab_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokAlign: Efficient Vocabulary Adaptation via Token Alignment
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/tokalign_vocab_adaptation/](https://papernotes.org/ACL2025/llm_pretraining/tokalign_vocab_adaptation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03523](https://arxiv.org/abs/2506.03523)  
 **领域**: LLM预训练  

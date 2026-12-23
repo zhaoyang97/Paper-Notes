@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/zero-shot_styled_text_image_generation_but_make_it_autoregressive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emuru: Zero-Shot Styled Text Image Generation, but Make It Autoregressive
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/zero-shot_styled_text_image_generation_but_make_it_autoregressive/](https://papernotes.org/CVPR2025/image_generation/zero-shot_styled_text_image_generation_but_make_it_autoregressive/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17074](https://arxiv.org/abs/2503.17074)  
 **代码**: [HuggingFace](https://huggingface.co/blowing-up-groundhogs/emuru)  

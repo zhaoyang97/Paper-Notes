@@ -13,8 +13,12 @@ tags:
   - "能源AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/exploring_variational_graph_autoencoders_for_distribution_grid_data_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Variational Graph Autoencoders for Distribution Grid Data Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/exploring_variational_graph_autoencoders_for_distribution_grid_data_generation/](https://papernotes.org/NeurIPS2025/image_generation/exploring_variational_graph_autoencoders_for_distribution_grid_data_generation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.02469](https://arxiv.org/abs/2509.02469)  
 **代码**: [GitHub](https://github.com/SyedZainAbbas/GridGEN)  

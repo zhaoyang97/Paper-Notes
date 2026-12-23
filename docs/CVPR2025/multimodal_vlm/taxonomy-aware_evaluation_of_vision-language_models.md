@@ -13,8 +13,12 @@ tags:
   - "文本-分类学对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/taxonomy-aware_evaluation_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taxonomy-Aware Evaluation of Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/taxonomy-aware_evaluation_of_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/taxonomy-aware_evaluation_of_vision-language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.05457](https://arxiv.org/abs/2504.05457)  
 **代码**: [https://github.com/vesteinn/vlm-eval](https://github.com/vesteinn/vlm-eval)  

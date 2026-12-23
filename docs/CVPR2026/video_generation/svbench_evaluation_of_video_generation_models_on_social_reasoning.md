@@ -13,8 +13,12 @@ tags:
   - "VLM 评判"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/svbench_evaluation_of_video_generation_models_on_social_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVBench: Evaluation of Video Generation Models on Social Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/svbench_evaluation_of_video_generation_models_on_social_reasoning/](https://papernotes.org/CVPR2026/video_generation/svbench_evaluation_of_video_generation_models_on_social_reasoning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_SVBench_Evaluation_of_Video_Generation_Models_on_Social_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://github.com/Gloria2tt/SVBench-Evaluation  

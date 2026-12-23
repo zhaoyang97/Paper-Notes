@@ -14,8 +14,12 @@ tags:
   - "外推预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/bayesian_neural_scaling_law_extrapolation_with_prior-data_fitted_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Neural Scaling Law Extrapolation with Prior-Data Fitted Networks
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/bayesian_neural_scaling_law_extrapolation_with_prior-data_fitted_networks/](https://papernotes.org/ICML2025/llm_pretraining/bayesian_neural_scaling_law_extrapolation_with_prior-data_fitted_networks/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.23032](https://arxiv.org/abs/2505.23032)  
 **代码**: [github.com/DongWooLee-Eli/nslpfn](https://github.com/DongWooLee-Eli/nslpfn)  

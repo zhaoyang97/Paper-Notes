@@ -14,8 +14,12 @@ tags:
   - "UI grounding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_pretraining/watch_and_learn_learning_to_use_computers_from_online_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Watch and Learn: Learning to Use Computers from Online Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_pretraining/watch_and_learn_learning_to_use_computers_from_online_videos/](https://papernotes.org/CVPR2026/llm_pretraining/watch_and_learn_learning_to_use_computers_from_online_videos/)  
 **会议**: CVPR2026  
 **arXiv**: [2510.04673](https://arxiv.org/abs/2510.04673)  
 **代码**: [项目主页](https://chanh.ee/wandl/)  

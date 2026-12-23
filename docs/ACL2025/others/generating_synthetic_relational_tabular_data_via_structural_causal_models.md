@@ -12,8 +12,12 @@ tags:
   - "tabular foundation model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/generating_synthetic_relational_tabular_data_via_structural_causal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Synthetic Relational Tabular Data via Structural Causal Models
 
+**网页版**: [https://papernotes.org/ACL2025/others/generating_synthetic_relational_tabular_data_via_structural_causal_models/](https://papernotes.org/ACL2025/others/generating_synthetic_relational_tabular_data_via_structural_causal_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.03528](https://arxiv.org/abs/2507.03528)  
 **代码**: 无  

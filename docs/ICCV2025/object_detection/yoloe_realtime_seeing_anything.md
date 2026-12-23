@@ -13,8 +13,12 @@ tags:
   - "real-time"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/yoloe_realtime_seeing_anything/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YOLOE: Real-Time Seeing Anything
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/yoloe_realtime_seeing_anything/](https://papernotes.org/ICCV2025/object_detection/yoloe_realtime_seeing_anything/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07465](https://arxiv.org/abs/2503.07465)  
 **代码**: [https://github.com/THU-MIG/yoloe](https://github.com/THU-MIG/yoloe)  

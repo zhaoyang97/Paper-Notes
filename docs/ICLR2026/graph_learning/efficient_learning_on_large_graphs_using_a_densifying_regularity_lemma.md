@@ -14,8 +14,12 @@ tags:
   - "IBG-NN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/efficient_learning_on_large_graphs_using_a_densifying_regularity_lemma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Learning on Large Graphs using a Densifying Regularity Lemma
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/efficient_learning_on_large_graphs_using_a_densifying_regularity_lemma/](https://papernotes.org/ICLR2026/graph_learning/efficient_learning_on_large_graphs_using_a_densifying_regularity_lemma/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kK7PbRzqGk](https://openreview.net/forum?id=kK7PbRzqGk)  
 **代码**: [https://anonymous.4open.science/r/IBGNN](https://anonymous.4open.science/r/IBGNN)  

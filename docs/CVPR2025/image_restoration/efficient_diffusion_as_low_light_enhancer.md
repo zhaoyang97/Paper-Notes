@@ -13,8 +13,12 @@ tags:
   - "快速推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/efficient_diffusion_as_low_light_enhancer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Diffusion as Low Light Enhancer (ReDDiT)
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/efficient_diffusion_as_low_light_enhancer/](https://papernotes.org/CVPR2025/image_restoration/efficient_diffusion_as_low_light_enhancer/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.12346](https://arxiv.org/abs/2410.12346)  
 **代码**: 有（项目页）  

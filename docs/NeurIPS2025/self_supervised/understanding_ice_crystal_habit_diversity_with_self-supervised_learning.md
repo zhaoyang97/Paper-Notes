@@ -12,8 +12,12 @@ tags:
   - "数据策化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/understanding_ice_crystal_habit_diversity_with_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Ice Crystal Habit Diversity with Self-Supervised Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/understanding_ice_crystal_habit_diversity_with_self-supervised_learning/](https://papernotes.org/NeurIPS2025/self_supervised/understanding_ice_crystal_habit_diversity_with_self-supervised_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.07688](https://arxiv.org/abs/2509.07688)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/aligning_tree-search_policies_with_fixed_token_budgets_in_test-time_scaling_of_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Tree-Search Policies with Fixed Token Budgets in Test-Time Scaling of LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/aligning_tree-search_policies_with_fixed_token_budgets_in_test-time_scaling_of_l/](https://papernotes.org/ICML2026/llm_reasoning/aligning_tree-search_policies_with_fixed_token_budgets_in_test-time_scaling_of_l/)  
 **会议**: ICML2026  
 **arXiv**: [2602.09574](https://arxiv.org/abs/2602.09574)  
 **代码**: https://github.com/Sora-Miyamoto/bg-mcts  

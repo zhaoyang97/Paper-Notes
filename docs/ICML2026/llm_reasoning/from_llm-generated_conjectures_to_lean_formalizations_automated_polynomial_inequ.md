@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/from_llm-generated_conjectures_to_lean_formalizations_automated_polynomial_inequ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From LLM-Generated Conjectures to Lean Formalizations: Automated Polynomial Inequality Proving via Sum-of-Squares Certificates
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/from_llm-generated_conjectures_to_lean_formalizations_automated_polynomial_inequ/](https://papernotes.org/ICML2026/llm_reasoning/from_llm-generated_conjectures_to_lean_formalizations_automated_polynomial_inequ/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.15445](https://arxiv.org/abs/2605.15445)  
 **代码**: 暂未公开  

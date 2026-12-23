@@ -13,8 +13,12 @@ tags:
   - "Text-to-SQL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/k-decore_facilitating_knowledge_transfer_in_continual_structured_knowledge_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # K-DeCore: Facilitating Knowledge Transfer in Continual Structured Knowledge Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/k-decore_facilitating_knowledge_transfer_in_continual_structured_knowledge_reaso/](https://papernotes.org/NeurIPS2025/human_understanding/k-decore_facilitating_knowledge_transfer_in_continual_structured_knowledge_reaso/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16929](https://arxiv.org/abs/2509.16929)  
 **代码**: 无  

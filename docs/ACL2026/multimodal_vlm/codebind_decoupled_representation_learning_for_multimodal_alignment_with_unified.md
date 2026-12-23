@@ -13,8 +13,12 @@ tags:
   - "跨模态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/codebind_decoupled_representation_learning_for_multimodal_alignment_with_unified/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeBind: Decoupled Representation Learning for Multimodal Alignment with Unified Compositional Codebook
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/codebind_decoupled_representation_learning_for_multimodal_alignment_with_unified/](https://papernotes.org/ACL2026/multimodal_vlm/codebind_decoupled_representation_learning_for_multimodal_alignment_with_unified/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.18257](https://arxiv.org/abs/2605.18257)  
 **代码**: https://visual-ai.github.io/codebind  

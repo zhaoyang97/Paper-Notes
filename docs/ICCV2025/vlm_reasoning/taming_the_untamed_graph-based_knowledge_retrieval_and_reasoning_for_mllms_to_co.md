@@ -13,8 +13,12 @@ tags:
   - "游戏认知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/taming_the_untamed_graph-based_knowledge_retrieval_and_reasoning_for_mllms_to_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming the Untamed: Graph-Based Knowledge Retrieval and Reasoning for MLLMs to Conquer the Unknown
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/taming_the_untamed_graph-based_knowledge_retrieval_and_reasoning_for_mllms_to_co/](https://papernotes.org/ICCV2025/vlm_reasoning/taming_the_untamed_graph-based_knowledge_retrieval_and_reasoning_for_mllms_to_co/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.17589](https://arxiv.org/abs/2506.17589)  
 **代码**: [github.com/wbw520/MH-MMKG](https://github.com/wbw520/MH-MMKG)  

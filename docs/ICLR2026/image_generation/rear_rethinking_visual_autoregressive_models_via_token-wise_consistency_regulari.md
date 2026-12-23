@@ -13,8 +13,12 @@ tags:
   - "ImageNet 生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/rear_rethinking_visual_autoregressive_models_via_token-wise_consistency_regulari/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # reAR: Rethinking Visual Autoregressive Models via Token-wise Consistency Regularization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/rear_rethinking_visual_autoregressive_models_via_token-wise_consistency_regulari/](https://papernotes.org/ICLR2026/image_generation/rear_rethinking_visual_autoregressive_models_via_token-wise_consistency_regulari/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9CpHEbtvA9](https://openreview.net/forum?id=9CpHEbtvA9)  
 **代码**: 待发布（论文提到匿名代码，录用后公开）  

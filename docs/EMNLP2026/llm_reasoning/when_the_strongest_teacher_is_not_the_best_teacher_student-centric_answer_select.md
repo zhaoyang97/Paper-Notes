@@ -13,8 +13,12 @@ tags:
   - "复杂推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/when_the_strongest_teacher_is_not_the_best_teacher_student-centric_answer_select/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/when_the_strongest_teacher_is_not_the_best_teacher_student-centric_answer_select/](https://papernotes.org/EMNLP2026/llm_reasoning/when_the_strongest_teacher_is_not_the_best_teacher_student-centric_answer_select/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1369/)  
 **代码**: [https://github.com/ppsmk388/Student-Centric-Answer-Selection](https://github.com/ppsmk388/Student-Centric-Answer-Selection)  

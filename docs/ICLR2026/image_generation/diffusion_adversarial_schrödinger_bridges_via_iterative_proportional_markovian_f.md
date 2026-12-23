@@ -14,8 +14,12 @@ tags:
   - "扩散桥"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffusion_adversarial_schrödinger_bridges_via_iterative_proportional_markovian_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion & Adversarial Schrödinger Bridges via Iterative Proportional Markovian Fitting
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffusion_adversarial_schrödinger_bridges_via_iterative_proportional_markovian_f/](https://papernotes.org/ICLR2026/image_generation/diffusion_adversarial_schrödinger_bridges_via_iterative_proportional_markovian_f/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=38fGCBhFF5](https://openreview.net/forum?id=38fGCBhFF5)  
 **代码**: [https://github.com/gregkseno/ipmf](https://github.com/gregkseno/ipmf)  

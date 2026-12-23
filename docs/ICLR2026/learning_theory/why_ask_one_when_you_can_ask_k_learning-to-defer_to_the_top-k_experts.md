@@ -14,8 +14,12 @@ tags:
   - "自适应基数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Ask One When You Can Ask k? Learning-to-Defer to the Top-k Experts
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts/](https://papernotes.org/ICLR2026/learning_theory/why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/)（⚠️ 具体链接以原文为准）  
 **代码**: 有（作者声明公开发布全部代码与配置，⚠️ 具体地址以原文为准）  

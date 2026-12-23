@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Avoiding Leakage Poisoning: Concept Interventions Under Distribution Shifts
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/](https://papernotes.org/ICML2025/llm_safety/avoiding_leakage_poisoning_concept_interventions_under_distribution_shifts/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.17921](https://arxiv.org/abs/2504.17921)  
 **代码**: [https://github.com/mateoespinosa/cem](https://github.com/mateoespinosa/cem)  

@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/exploring_multimodal_challenges_in_toxic_chinese_detection_taxonomy_benchmark_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Multimodal Challenges in Toxic Chinese Detection: Taxonomy, Benchmark, and Findings
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/exploring_multimodal_challenges_in_toxic_chinese_detection_taxonomy_benchmark_an/](https://papernotes.org/ACL2025/social_computing/exploring_multimodal_challenges_in_toxic_chinese_detection_taxonomy_benchmark_an/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24341](https://arxiv.org/abs/2505.24341)  
 **代码**: [https://github.com/thomasyyyoung/ToxiBenchCN](https://github.com/thomasyyyoung/ToxiBenchCN)  

@@ -13,8 +13,12 @@ tags:
   - "推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-VCD: Hallucination Mitigation in 3D-LLM Embodied Agents through Visual Contrastive Decoding
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/](https://papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ogunleye_3D-VCD_Hallucination_Mitigation_in_3D-LLM_Embodied_Agents_through_Visual_Contrastive_CVPR_2026_paper.html)  
 **代码**: https://plan-lab.github.io/3d-vcd （项目页）  

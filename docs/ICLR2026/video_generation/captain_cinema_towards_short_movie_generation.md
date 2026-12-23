@@ -13,8 +13,12 @@ tags:
   - "交错条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/captain_cinema_towards_short_movie_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Captain Cinema: Towards Short Movie Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/captain_cinema_towards_short_movie_generation/](https://papernotes.org/ICLR2026/video_generation/captain_cinema_towards_short_movie_generation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zlNZBxQZIC](https://openreview.net/forum?id=zlNZBxQZIC)  
 **代码**: 待确认  

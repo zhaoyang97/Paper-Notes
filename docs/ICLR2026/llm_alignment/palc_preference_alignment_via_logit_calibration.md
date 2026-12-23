@@ -13,8 +13,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/palc_preference_alignment_via_logit_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PALC: Preference Alignment via Logit Calibration
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/palc_preference_alignment_via_logit_calibration/](https://papernotes.org/ICLR2026/llm_alignment/palc_preference_alignment_via_logit_calibration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0cmuYj3WeG](https://openreview.net/forum?id=0cmuYj3WeG)  
 **代码**: https://github.com/s4n9hyun/PALC  

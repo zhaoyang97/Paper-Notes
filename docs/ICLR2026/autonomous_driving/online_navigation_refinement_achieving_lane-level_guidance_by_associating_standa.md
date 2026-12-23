@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/online_navigation_refinement_achieving_lane-level_guidance_by_associating_standa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Navigation Refinement: Achieving Lane-Level Guidance by Associating Standard-Definition and Online Perception Maps
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/online_navigation_refinement_achieving_lane-level_guidance_by_associating_standa/](https://papernotes.org/ICLR2026/autonomous_driving/online_navigation_refinement_achieving_lane-level_guidance_by_associating_standa/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=epbzV3FLcI](https://openreview.net/forum?id=epbzV3FLcI)  
 **代码**: https://github.com/WallelWan/OMA-MAT  

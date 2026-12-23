@@ -13,8 +13,12 @@ tags:
   - "解码策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/rethinking_repetition_problems_of_llms_in_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Repetition Problems of LLMs in Code Generation
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/rethinking_repetition_problems_of_llms_in_code_generation/](https://papernotes.org/ACL2025/code_intelligence/rethinking_repetition_problems_of_llms_in_code_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10402](https://arxiv.org/abs/2505.10402)  
 **代码**: 无  

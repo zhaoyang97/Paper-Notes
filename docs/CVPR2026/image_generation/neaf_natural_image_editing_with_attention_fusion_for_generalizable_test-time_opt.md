@@ -13,8 +13,12 @@ tags:
   - "非刚性编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/neaf_natural_image_editing_with_attention_fusion_for_generalizable_test-time_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NEAF: Natural Image Editing with Attention Fusion for Generalizable Test-time Optimization in Text-Guided Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/neaf_natural_image_editing_with_attention_fusion_for_generalizable_test-time_opt/](https://papernotes.org/CVPR2026/image_generation/neaf_natural_image_editing_with_attention_fusion_for_generalizable_test-time_opt/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_NEAF_Natural_Image_Editing_with_Attention_Fusion_for_Generalizable_Test-time_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称推理代码在补充材料）  

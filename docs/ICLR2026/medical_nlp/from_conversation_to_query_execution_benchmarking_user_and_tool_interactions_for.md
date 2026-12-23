@@ -13,8 +13,12 @@ tags:
   - "值不匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/from_conversation_to_query_execution_benchmarking_user_and_tool_interactions_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Conversation to Query Execution: Benchmarking User and Tool Interactions for EHR Database Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/from_conversation_to_query_execution_benchmarking_user_and_tool_interactions_for/](https://papernotes.org/ICLR2026/medical_nlp/from_conversation_to_query_execution_benchmarking_user_and_tool_interactions_for/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23415](https://arxiv.org/abs/2509.23415)  
 **代码**: [GitHub](https://github.com/glee4810/EHR-ChatQA)  

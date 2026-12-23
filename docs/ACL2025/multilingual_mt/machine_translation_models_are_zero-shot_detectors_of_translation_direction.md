@@ -13,8 +13,12 @@ tags:
   - "法证语言学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/machine_translation_models_are_zero-shot_detectors_of_translation_direction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Machine Translation Models are Zero-Shot Detectors of Translation Direction
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/machine_translation_models_are_zero-shot_detectors_of_translation_direction/](https://papernotes.org/ACL2025/multilingual_mt/machine_translation_models_are_zero-shot_detectors_of_translation_direction/)  
 **会议**: ACL 2025  
 **arXiv**: [2401.06769](https://arxiv.org/abs/2401.06769)  
 **代码**: [GitHub](https://github.com/ZurichNLP/translation-direction-detection)  

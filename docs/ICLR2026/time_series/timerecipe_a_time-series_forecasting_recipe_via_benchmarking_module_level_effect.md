@@ -13,8 +13,12 @@ tags:
   - "免训练模型选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/timerecipe_a_time-series_forecasting_recipe_via_benchmarking_module_level_effect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeRecipe: A Time-Series Forecasting Recipe via Benchmarking Module Level Effectiveness
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/timerecipe_a_time-series_forecasting_recipe_via_benchmarking_module_level_effect/](https://papernotes.org/ICLR2026/time_series/timerecipe_a_time-series_forecasting_recipe_via_benchmarking_module_level_effect/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CsoR8ztROC](https://openreview.net/forum?id=CsoR8ztROC)  
 **代码**: https://github.com/AdityaLab/TimeRecipe  

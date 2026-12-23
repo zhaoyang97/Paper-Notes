@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WIRE: Weight Space Implicit Representation Encoding of Frozen Video LLMs
 
+**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/](https://papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17355](https://arxiv.org/abs/2610.17355)  
 **OpenReview**: [https://openreview.net/forum?id=rf7VAHwOvJ](https://openreview.net/forum?id=rf7VAHwOvJ)  

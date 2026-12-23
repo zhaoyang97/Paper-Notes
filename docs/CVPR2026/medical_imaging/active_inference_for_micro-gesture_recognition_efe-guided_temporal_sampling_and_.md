@@ -13,8 +13,12 @@ tags:
   - "不确定性感知增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/active_inference_for_micro-gesture_recognition_efe-guided_temporal_sampling_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Inference for Micro-Gesture Recognition: EFE-Guided Temporal Sampling and Adaptive Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/active_inference_for_micro-gesture_recognition_efe-guided_temporal_sampling_and_/](https://papernotes.org/CVPR2026/medical_imaging/active_inference_for_micro-gesture_recognition_efe-guided_temporal_sampling_and_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.07559](https://arxiv.org/abs/2603.07559)  
 **作者**: Weijia Feng 等 (Tianjin Normal University, Shenzhen University, Zhejiang University, Tianjin University)  

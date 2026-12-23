@@ -13,8 +13,12 @@ tags:
   - "文档标识符"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/on_synthetic_data_strategies_for_domain-specific_generative_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Synthetic Data Strategies for Domain-Specific Generative Retrieval
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/on_synthetic_data_strategies_for_domain-specific_generative_retrieval/](https://papernotes.org/ACL2025/information_retrieval/on_synthetic_data_strategies_for_domain-specific_generative_retrieval/)  
 **会议**: ACL2025  
 **arXiv**: [2502.17957](https://arxiv.org/abs/2502.17957)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "Sim(3)配准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/laser_layer-wise_scale_alignment_for_training-free_streaming_4d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LASER: Layer-wise Scale Alignment for Training-Free Streaming 4D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/laser_layer-wise_scale_alignment_for_training-free_streaming_4d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/laser_layer-wise_scale_alignment_for_training-free_streaming_4d_reconstruction/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.13680](https://arxiv.org/abs/2512.13680)  
 **代码**: [项目主页](https://neu-vi.github.io/LASER/)  

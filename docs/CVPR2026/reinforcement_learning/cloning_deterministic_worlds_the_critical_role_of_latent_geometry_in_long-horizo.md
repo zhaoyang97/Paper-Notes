@@ -13,8 +13,12 @@ tags:
   - "确定性环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/cloning_deterministic_worlds_the_critical_role_of_latent_geometry_in_long-horizo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cloning Deterministic Worlds: The Critical Role of Latent Geometry in Long-Horizon World Models
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/cloning_deterministic_worlds_the_critical_role_of_latent_geometry_in_long-horizo/](https://papernotes.org/CVPR2026/reinforcement_learning/cloning_deterministic_worlds_the_critical_role_of_latent_geometry_in_long-horizo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_Cloning_Deterministic_Worlds_The_Critical_Role_of_Latent_Geometry_in_CVPR_2026_paper.html)  
 **代码**: [项目页](https://xiafire.github.io/grwm-project-page)  

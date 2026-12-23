@@ -14,8 +14,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/fantastic_tractor-dogs_and_how_not_to_find_them_with_open-vocabulary_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fantastic Tractor-Dogs and How Not to Find Them With Open-Vocabulary Detectors
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/fantastic_tractor-dogs_and_how_not_to_find_them_with_open-vocabulary_detectors/](https://papernotes.org/ICLR2026/object_detection/fantastic_tractor-dogs_and_how_not_to_find_them_with_open-vocabulary_detectors/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jUuXNrG7wh](https://openreview.net/forum?id=jUuXNrG7wh)  
 **代码**: 论文附录 A.1 提供独立代码片段（MM-Grounding DINO）  

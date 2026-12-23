@@ -13,8 +13,12 @@ tags:
   - "VGGT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOT-Edit: Geometry-Aware Generic Object Tracking via Online Model Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/](https://papernotes.org/ICLR2026/llm_nlp/got-edit_geometry-aware_generic_object_tracking_via_online_model_editing/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.08550](https://arxiv.org/abs/2602.08550)  
 **代码**: [https://github.com/chenshihfang/GOT](https://github.com/chenshihfang/GOT)  

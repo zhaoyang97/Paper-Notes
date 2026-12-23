@@ -13,8 +13,12 @@ tags:
   - "综述"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/music_audio-visual_question_answering_requires_specialized_multimodal_designs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Music Audio-Visual Question Answering Requires Specialized Multimodal Designs
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/music_audio-visual_question_answering_requires_specialized_multimodal_designs/](https://papernotes.org/ACL2026/audio_speech/music_audio-visual_question_answering_requires_specialized_multimodal_designs/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.20638](https://arxiv.org/abs/2505.20638)  
 **代码**: [https://github.com/WenhaoYou1/Survey4MusicAVQA](https://github.com/WenhaoYou1/Survey4MusicAVQA)  

@@ -13,8 +13,12 @@ tags:
   - "Equation of State"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/symbolic_regression_is_all_you_need_from_simulations_to_scaling_laws_in_binary_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symbolic Regression Is All You Need: From Simulations to Scaling Laws in Binary Neutron Star Mergers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/symbolic_regression_is_all_you_need_from_simulations_to_scaling_laws_in_binary_n/](https://papernotes.org/NeurIPS2025/physics/symbolic_regression_is_all_you_need_from_simulations_to_scaling_laws_in_binary_n/)  
 **会议**: NeurIPS 2025 (AI for Science Workshop)  
 **arXiv**: [2511.08784](https://arxiv.org/abs/2511.08784)  
 **代码**: 使用 PySR 和 PyOperon 开源框架  

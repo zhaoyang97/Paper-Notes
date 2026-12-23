@@ -13,8 +13,12 @@ tags:
   - "reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/revisiting_self-consistency_from_dynamic_distributional_alignment_perspective_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Self-Consistency from Dynamic Distributional Alignment Perspective on Answer Aggregation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/revisiting_self-consistency_from_dynamic_distributional_alignment_perspective_on/](https://papernotes.org/ACL2025/llm_reasoning/revisiting_self-consistency_from_dynamic_distributional_alignment_perspective_on/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.19830](https://arxiv.org/abs/2502.19830)  
 **代码**: 无  

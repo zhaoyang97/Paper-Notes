@@ -13,8 +13,12 @@ tags:
   - "单元测试奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/texocr_advancing_document_ocr_models_for_compilable_page-to-latex_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeXOCR: Advancing Document OCR Models for Compilable Page-to-LaTeX Reconstruction
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/texocr_advancing_document_ocr_models_for_compilable_page-to-latex_reconstruction/](https://papernotes.org/ACL2026/multimodal_vlm/texocr_advancing_document_ocr_models_for_compilable_page-to-latex_reconstruction/)  
 **会议**: ACL2026  
 **arXiv**: [2604.22880](https://arxiv.org/abs/2604.22880)  
 **代码**: 待确认（论文页面有 Data & Models / Code 锚点，但当前缓存与 arXiv abs 未保留具体链接）  

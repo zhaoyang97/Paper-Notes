@@ -14,8 +14,12 @@ tags:
   - "过拟合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/liteguard_efficient_task-agnostic_model_fingerprinting_with_enhanced_generalizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiteGuard: Efficient Task-Agnostic Model Fingerprinting with Enhanced Generalization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/liteguard_efficient_task-agnostic_model_fingerprinting_with_enhanced_generalizat/](https://papernotes.org/ICLR2026/llm_safety/liteguard_efficient_task-agnostic_model_fingerprinting_with_enhanced_generalizat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TFC25ZT9nI](https://openreview.net/forum?id=TFC25ZT9nI)  
 **代码**: 待确认  

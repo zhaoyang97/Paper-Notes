@@ -7,7 +7,12 @@ tags:
   - "LLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/androidlab_autonomous_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AndroidLab: Training and Systematic Benchmarking of Android Autonomous Agents
+
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/androidlab_autonomous_agent/](https://papernotes.org/ACL2025/llm_evaluation/androidlab_autonomous_agent/)  
 
 ## 论文信息
 

@@ -13,8 +13,12 @@ tags:
   - "时间一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/swift_sliding_window_reconstruction_for_few-shot_training-free_generated_video_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWIFT: Sliding Window Reconstruction for Few-Shot Training-Free Generated Video Attribution
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/swift_sliding_window_reconstruction_for_few-shot_training-free_generated_video_a/](https://papernotes.org/CVPR2026/video_generation/swift_sliding_window_reconstruction_for_few-shot_training-free_generated_video_a/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.08536](https://arxiv.org/abs/2603.08536)  
 **代码**: [GitHub](https://github.com/wangchao0708/SWIFT)  

@@ -13,8 +13,12 @@ tags:
   - "特征匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EV-CGNet: Co-visible Focused 3D-guided 2D Event Keypoint Detection Network
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/](https://papernotes.org/CVPR2026/localization_slam/ev-cgnet_co-visible_focused_3d-guided_2d_event_keypoint_detection_network/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_EV-CGNet_Co-visible_Focused_3D-guided_2D_Event_Keypoint_Detection_Network_CVPR_2026_paper.html)  
 **代码**: 无  

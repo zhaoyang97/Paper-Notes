@@ -13,8 +13,12 @@ tags:
   - "MRI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/cloe_expert_consistency_learning_for_missing_modality_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLoE: Expert Consistency Learning for Missing Modality Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/cloe_expert_consistency_learning_for_missing_modality_segmentation/](https://papernotes.org/CVPR2025/medical_imaging/cloe_expert_consistency_learning_for_missing_modality_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.09316](https://arxiv.org/abs/2603.09316)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "用户行为建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/tv-rec_time-variant_convolutional_filter_for_sequential_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TV-Rec: Time-Variant Convolutional Filter for Sequential Recommendation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/tv-rec_time-variant_convolutional_filter_for_sequential_recommendation/](https://papernotes.org/NeurIPS2025/recommender/tv-rec_time-variant_convolutional_filter_for_sequential_recommendation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25259](https://arxiv.org/abs/2510.25259)  
 **代码**: 无  

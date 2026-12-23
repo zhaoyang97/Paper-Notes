@@ -13,8 +13,12 @@ tags:
   - "misclassification detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/cupid_a_plug-in_framework_for_joint_aleatoric_and_epistemic_uncertainty_estimati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CUPID: A Plug-in Framework for Joint Aleatoric and Epistemic Uncertainty Estimation with a Single Model
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/cupid_a_plug-in_framework_for_joint_aleatoric_and_epistemic_uncertainty_estimati/](https://papernotes.org/ICLR2026/medical_imaging/cupid_a_plug-in_framework_for_joint_aleatoric_and_epistemic_uncertainty_estimati/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nF81AkEzXg](https://openreview.net/forum?id=nF81AkEzXg)  
 **代码**: [https://github.com/a-Fomalhaut-a/CUPID](https://github.com/a-Fomalhaut-a/CUPID)  

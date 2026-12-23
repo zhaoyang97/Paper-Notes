@@ -13,8 +13,12 @@ tags:
   - "帕累托最优部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/liftquant_continuous_bit-width_llm_via_dimensional_lifting_and_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiftQuant: Continuous Bit-Width LLM via Dimensional Lifting and Projection
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/liftquant_continuous_bit-width_llm_via_dimensional_lifting_and_projection/](https://papernotes.org/ICML2026/model_compression/liftquant_continuous_bit-width_llm_via_dimensional_lifting_and_projection/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2606.04050](https://arxiv.org/abs/2606.04050)  
 **代码**: https://github.com/Heliulu/LiftQuant  

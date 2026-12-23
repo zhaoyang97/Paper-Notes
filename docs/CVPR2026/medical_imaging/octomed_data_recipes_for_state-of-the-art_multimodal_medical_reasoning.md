@@ -13,8 +13,12 @@ tags:
   - "医学多模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/octomed_data_recipes_for_state-of-the-art_multimodal_medical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OctoMed: Data Recipes for State-of-the-Art Multimodal Medical Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/octomed_data_recipes_for_state-of-the-art_multimodal_medical_reasoning/](https://papernotes.org/CVPR2026/medical_imaging/octomed_data_recipes_for_state-of-the-art_multimodal_medical_reasoning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ossowski_OctoMed_Data_Recipes_for_State-of-the-Art_Multimodal_Medical_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://huggingface.co/OctoMed （数据与模型）  

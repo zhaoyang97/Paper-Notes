@@ -13,8 +13,12 @@ tags:
   - "层级化生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/scenesmith_agentic_generation_of_simulation-ready_indoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneSmith: Agentic Generation of Simulation-Ready Indoor Scenes
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/scenesmith_agentic_generation_of_simulation-ready_indoor_scenes/](https://papernotes.org/ICML2026/image_generation/scenesmith_agentic_generation_of_simulation-ready_indoor_scenes/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.09153](https://arxiv.org/abs/2602.09153)  
 **代码**: https://scenesmith.github.io/ (项目主页)  

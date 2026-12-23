@@ -13,8 +13,12 @@ tags:
   - "西班牙电子病历"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/reliable_automated_triage_in_spanish_clinical_notes_a_hybrid_framework_for_risk-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Automated Triage in Spanish Clinical Notes: A Hybrid Framework for Risk-Aware HIV Suspicion Identification
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/reliable_automated_triage_in_spanish_clinical_notes_a_hybrid_framework_for_risk-/](https://papernotes.org/ACL2026/medical_nlp/reliable_automated_triage_in_spanish_clinical_notes_a_hybrid_framework_for_risk-/)  
 **会议**: ACL2026  
 **arXiv**: [2605.21256](https://arxiv.org/abs/2605.21256)  
 **代码**: https://github.com/romorale/mil_uq_public  

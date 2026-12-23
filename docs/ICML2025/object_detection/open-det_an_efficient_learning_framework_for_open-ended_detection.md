@@ -13,8 +13,12 @@ tags:
   - "Masked Alignment Loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/object_detection/open-det_an_efficient_learning_framework_for_open-ended_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-Det: An Efficient Learning Framework for Open-Ended Detection
 
+**网页版**: [https://papernotes.org/ICML2025/object_detection/open-det_an_efficient_learning_framework_for_open-ended_detection/](https://papernotes.org/ICML2025/object_detection/open-det_an_efficient_learning_framework_for_open-ended_detection/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.20639](https://arxiv.org/abs/2505.20639)  
 **代码**: [https://github.com/Med-Process/Open-Det](https://github.com/Med-Process/Open-Det)  

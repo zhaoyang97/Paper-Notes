@@ -13,8 +13,12 @@ tags:
   - "跨数据集泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/beyond_classification_a_cough_regression_benchmark_for_respiratory_acoustic_foun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Classification: A Cough Regression Benchmark for Respiratory Acoustic Foundation Models
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/beyond_classification_a_cough_regression_benchmark_for_respiratory_acoustic_foun/](https://papernotes.org/ICML2026/audio_speech/beyond_classification_a_cough_regression_benchmark_for_respiratory_acoustic_foun/)  
 **会议**: ICML2026  
 **arXiv**: [2606.15436](https://arxiv.org/abs/2606.15436)  
 **代码**: 待确认  

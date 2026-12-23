@@ -13,8 +13,12 @@ tags:
   - "轨迹预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/h-v2x_a_large_scale_highway_dataset_for_bev_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H-V2X: A Large Scale Highway Dataset for BEV Perception
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/h-v2x_a_large_scale_highway_dataset_for_bev_perception/](https://papernotes.org/ECCV2024/autonomous_driving/h-v2x_a_large_scale_highway_dataset_for_bev_perception/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 自动驾驶 / BEV感知数据集  

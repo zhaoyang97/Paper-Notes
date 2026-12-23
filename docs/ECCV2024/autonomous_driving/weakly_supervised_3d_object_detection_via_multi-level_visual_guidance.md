@@ -13,8 +13,12 @@ tags:
   - "特征对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/weakly_supervised_3d_object_detection_via_multi-level_visual_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weakly Supervised 3D Object Detection via Multi-Level Visual Guidance
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/weakly_supervised_3d_object_detection_via_multi-level_visual_guidance/](https://papernotes.org/ECCV2024/autonomous_driving/weakly_supervised_3d_object_detection_via_multi-level_visual_guidance/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.07530](https://arxiv.org/abs/2312.07530)  
 **代码**: [https://github.com/kuanchihhuang/VG-W3D](https://github.com/kuanchihhuang/VG-W3D)  

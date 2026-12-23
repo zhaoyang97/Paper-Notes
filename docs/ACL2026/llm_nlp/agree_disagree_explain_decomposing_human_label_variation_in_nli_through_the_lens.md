@@ -13,8 +13,12 @@ tags:
   - "人类标注变异"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/agree_disagree_explain_decomposing_human_label_variation_in_nli_through_the_lens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agree, Disagree, Explain: Decomposing Human Label Variation in NLI through the Lens of Explanations
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/agree_disagree_explain_decomposing_human_label_variation_in_nli_through_the_lens/](https://papernotes.org/ACL2026/llm_nlp/agree_disagree_explain_decomposing_human_label_variation_in_nli_through_the_lens/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.16458](https://arxiv.org/abs/2510.16458)  
 **代码**: 无  

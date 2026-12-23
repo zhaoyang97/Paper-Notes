@@ -13,8 +13,12 @@ tags:
   - "人体动作生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align Your Rhythm: Generating Highly Aligned Dance Poses with Gating-Enhanced Rhythm-Aware Feature Representation
 
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy/](https://papernotes.org/ICCV2025/audio_speech/align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.17340](https://arxiv.org/abs/2503.17340)  
 **代码**: [https://danceba.github.io/](https://danceba.github.io/)  

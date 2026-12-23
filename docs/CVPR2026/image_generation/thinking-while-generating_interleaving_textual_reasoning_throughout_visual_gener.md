@@ -13,8 +13,12 @@ tags:
   - "on-the-fly 反思"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/thinking-while-generating_interleaving_textual_reasoning_throughout_visual_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking-while-Generating: Interleaving Textual Reasoning throughout Visual Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/thinking-while-generating_interleaving_textual_reasoning_throughout_visual_gener/](https://papernotes.org/CVPR2026/image_generation/thinking-while-generating_interleaving_textual_reasoning_throughout_visual_gener/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Thinking-while-Generating_Interleaving_Textual_Reasoning_throughout_Visual_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZiyuGuo99/Thinking-while-Generating  

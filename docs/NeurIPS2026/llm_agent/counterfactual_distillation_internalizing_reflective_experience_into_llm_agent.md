@@ -13,8 +13,12 @@ tags:
   - "树状探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Distillation: Internalizing Reflective Experience into LLM Agent
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/](https://papernotes.org/NeurIPS2026/llm_agent/counterfactual_distillation_internalizing_reflective_experience_into_llm_agent/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.16843](https://arxiv.org/abs/2603.16843)  
 **OpenReview**: [https://openreview.net/forum?id=Eme3GC4jGU](https://openreview.net/forum?id=Eme3GC4jGU)  

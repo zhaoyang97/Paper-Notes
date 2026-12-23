@@ -13,8 +13,12 @@ tags:
   - "逐步验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/clue_guided_re-assessment_to_improve_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clue Guided Re-Assessment to Improve Reasoning in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/clue_guided_re-assessment_to_improve_reasoning_in_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/clue_guided_re-assessment_to_improve_reasoning_in_large_language_models/)  
 **会议**: ACL 2025  
 **领域**: LLM/NLP  
 **关键词**: 线索引导, 反思推理, 自我修正, 推理增强, 逐步验证

@@ -13,8 +13,12 @@ tags:
   - "backdoor"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/mind_the_gap_a_practical_attack_on_gguf_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: A Practical Attack on GGUF Quantization
 
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/mind_the_gap_a_practical_attack_on_gguf_quantization/](https://papernotes.org/ICML2025/code_intelligence/mind_the_gap_a_practical_attack_on_gguf_quantization/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.23786](https://arxiv.org/abs/2505.23786)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "长视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoVA: Learning Asymmetric Dual Projections for Modular Long Video-Text Alignment
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00858](https://arxiv.org/abs/2607.00858)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/adaptive_initial_residual_connections_for_gnns_with_theoretical_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Initial Residual Connections for GNNs with Theoretical Guarantees
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/adaptive_initial_residual_connections_for_gnns_with_theoretical_guarantees/](https://papernotes.org/AAAI2026/graph_learning/adaptive_initial_residual_connections_for_gnns_with_theoretical_guarantees/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06598](https://arxiv.org/abs/2511.06598)  
 **代码**: [Adaptive-IRC](https://rb.gy/dlgx42)  

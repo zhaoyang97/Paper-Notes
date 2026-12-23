@@ -13,8 +13,12 @@ tags:
   - "训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/from_prototypes_to_general_distributions_an_efficient_curriculum_for_masked_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Prototypes to General Distributions: An Efficient Curriculum for Masked Image Modeling
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/from_prototypes_to_general_distributions_an_efficient_curriculum_for_masked_imag/](https://papernotes.org/CVPR2025/self_supervised/from_prototypes_to_general_distributions_an_efficient_curriculum_for_masked_imag/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.10685](https://arxiv.org/abs/2411.10685)  
 **代码**: 无  

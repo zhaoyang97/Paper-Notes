@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/surg-r1_a_hierarchical_reasoning_foundation_model_for_scalable_and_interpretable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Surg-R1: A Hierarchical Reasoning Foundation Model for Scalable and Interpretable Surgical Decision Support
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/surg-r1_a_hierarchical_reasoning_foundation_model_for_scalable_and_interpretable/](https://papernotes.org/CVPR2025/medical_imaging/surg-r1_a_hierarchical_reasoning_foundation_model_for_scalable_and_interpretable/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12430](https://arxiv.org/abs/2603.12430)  
 **代码**: [https://jianjiangkcl.github.io/Surg-R1/](https://jianjiangkcl.github.io/Surg-R1/)  

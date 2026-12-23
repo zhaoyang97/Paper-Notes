@@ -13,8 +13,12 @@ tags:
   - "物理着色分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/ssd-gs_scattering_and_shadow_decomposition_for_relightable_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSD-GS: Scattering and Shadow Decomposition for Relightable 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/ssd-gs_scattering_and_shadow_decomposition_for_relightable_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/ssd-gs_scattering_and_shadow_decomposition_for_relightable_3d_gaussian_splatting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7m2Dqz9g05](https://openreview.net/forum?id=7m2Dqz9g05)  
 **代码**: https://github.com/irisfreesiri/SSD-GS  

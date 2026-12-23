@@ -13,8 +13,12 @@ tags:
   - "Atari"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/see_symbolize_act_grounding_vlms_with_spatial_representations_for_better_gamepla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # See, Symbolize, Act: Grounding VLMs with Spatial Representations for Better Gameplay
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/see_symbolize_act_grounding_vlms_with_spatial_representations_for_better_gamepla/](https://papernotes.org/AAAI2026/multimodal_vlm/see_symbolize_act_grounding_vlms_with_spatial_representations_for_better_gamepla/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.11601](https://arxiv.org/abs/2603.11601)  
 **代码**: 无  

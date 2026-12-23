@@ -13,8 +13,12 @@ tags:
   - "语义原型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/alocc_adaptive_lifting-based_3d_semantic_occupancy_and_cost_volume-based_flow_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALOcc: Adaptive Lifting-Based 3D Semantic Occupancy and Cost Volume-Based Flow Predictions
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/alocc_adaptive_lifting-based_3d_semantic_occupancy_and_cost_volume-based_flow_pr/](https://papernotes.org/ICCV2025/autonomous_driving/alocc_adaptive_lifting-based_3d_semantic_occupancy_and_cost_volume-based_flow_pr/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.07725](https://arxiv.org/abs/2411.07725)  
 **代码**: [https://github.com/cdb342/ALOcc](https://github.com/cdb342/ALOcc)  

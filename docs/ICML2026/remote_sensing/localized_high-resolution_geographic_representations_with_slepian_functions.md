@@ -13,8 +13,12 @@ tags:
   - "地理机器学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/remote_sensing/localized_high-resolution_geographic_representations_with_slepian_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Localized, High-resolution Geographic Representations with Slepian Functions
 
+**网页版**: [https://papernotes.org/ICML2026/remote_sensing/localized_high-resolution_geographic_representations_with_slepian_functions/](https://papernotes.org/ICML2026/remote_sensing/localized_high-resolution_geographic_representations_with_slepian_functions/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.00392](https://arxiv.org/abs/2602.00392)  
 **代码**: https://github.com/arjunarao619/SlepianPosEnc (有)  

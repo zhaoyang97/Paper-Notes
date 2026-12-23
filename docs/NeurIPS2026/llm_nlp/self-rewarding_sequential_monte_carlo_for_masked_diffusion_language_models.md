@@ -13,9 +13,13 @@ tags:
   - "粒子重采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/self-rewarding_sequential_monte_carlo_for_masked_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 <!-- 由 src/gen_stubs.py 自动生成 -->
 # Self-Rewarding Sequential Monte Carlo for Masked Diffusion Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/self-rewarding_sequential_monte_carlo_for_masked_diffusion_language_models/](https://papernotes.org/NeurIPS2026/llm_nlp/self-rewarding_sequential_monte_carlo_for_masked_diffusion_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.01849](https://arxiv.org/abs/2602.01849)  
 **OpenReview**: [https://openreview.net/forum?id=gFBldFk335](https://openreview.net/forum?id=gFBldFk335)  

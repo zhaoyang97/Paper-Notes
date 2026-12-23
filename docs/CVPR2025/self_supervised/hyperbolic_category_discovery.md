@@ -13,8 +13,12 @@ tags:
   - "混合相似度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/hyperbolic_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Category Discovery
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/hyperbolic_category_discovery/](https://papernotes.org/CVPR2025/self_supervised/hyperbolic_category_discovery/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.06120](https://arxiv.org/abs/2504.06120)  
 **代码**: [https://visual-ai.github.io/hypcd/](https://visual-ai.github.io/hypcd/)  

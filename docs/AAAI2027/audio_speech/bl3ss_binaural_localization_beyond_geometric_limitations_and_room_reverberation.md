@@ -12,8 +12,12 @@ tags:
   - "对象槽"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BL3SS: Binaural Localization Beyond Geometric Limitations and Room Reverberation
 
+**网页版**: [https://papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/](https://papernotes.org/AAAI2027/audio_speech/bl3ss_binaural_localization_beyond_geometric_limitations_and_room_reverberation/)  
 **会议**: AAAI2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2612.03887](https://arxiv.org/abs/2612.03887)  
 **领域**: 音频/语音  

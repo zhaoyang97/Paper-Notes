@@ -13,8 +13,12 @@ tags:
   - "特征解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/taco_task-aware_contrastive_learning_for_joint_lidar_localization_and_3d_object_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TACO: Task-Aware Contrastive Learning for Joint LiDAR Localization and 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/taco_task-aware_contrastive_learning_for_joint_lidar_localization_and_3d_object_/](https://papernotes.org/CVPR2026/autonomous_driving/taco_task-aware_contrastive_learning_for_joint_lidar_localization_and_3d_object_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xing_TACO_Task-Aware_Contrastive_Learning_for_Joint_LiDAR_Localization_and_3D_CVPR_2026_paper.html)  
 **代码**: https://github.com/xmuxly/OxfoLD  

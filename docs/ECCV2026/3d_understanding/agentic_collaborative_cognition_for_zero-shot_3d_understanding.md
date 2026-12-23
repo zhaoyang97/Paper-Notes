@@ -13,8 +13,12 @@ tags:
   - "场景认知图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/agentic_collaborative_cognition_for_zero-shot_3d_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Collaborative Cognition for Zero-Shot 3D Understanding
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/agentic_collaborative_cognition_for_zero-shot_3d_understanding/](https://papernotes.org/ECCV2026/3d_understanding/agentic_collaborative_cognition_for_zero-shot_3d_understanding/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.24649](https://arxiv.org/abs/2606.24649)  
 **代码**: 未公开；项目页: [https://zhangbo135.github.io/agentic-collaborative-cognition/](https://zhangbo135.github.io/agentic-collaborative-cognition/)  

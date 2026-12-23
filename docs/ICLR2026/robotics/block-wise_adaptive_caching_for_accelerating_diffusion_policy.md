@@ -14,8 +14,12 @@ tags:
   - "误差传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/block-wise_adaptive_caching_for_accelerating_diffusion_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Block-wise Adaptive Caching for Accelerating Diffusion Policy
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/block-wise_adaptive_caching_for_accelerating_diffusion_policy/](https://papernotes.org/ICLR2026/robotics/block-wise_adaptive_caching_for_accelerating_diffusion_policy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c6ZWfQLOWD](https://openreview.net/forum?id=c6ZWfQLOWD)  
 **代码**: [https://block-wise-adaptive-caching.github.io](https://block-wise-adaptive-caching.github.io)  

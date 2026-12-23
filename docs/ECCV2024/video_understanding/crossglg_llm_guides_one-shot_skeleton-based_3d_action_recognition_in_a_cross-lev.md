@@ -13,8 +13,12 @@ tags:
   - "全局-局部-全局"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/crossglg_llm_guides_one-shot_skeleton-based_3d_action_recognition_in_a_cross-lev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossGLG: LLM Guides One-Shot Skeleton-Based 3D Action Recognition in a Cross-Level Manner
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/crossglg_llm_guides_one-shot_skeleton-based_3d_action_recognition_in_a_cross-lev/](https://papernotes.org/ECCV2024/video_understanding/crossglg_llm_guides_one-shot_skeleton-based_3d_action_recognition_in_a_cross-lev/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.10082](https://arxiv.org/abs/2403.10082)  
 **代码**: 有  

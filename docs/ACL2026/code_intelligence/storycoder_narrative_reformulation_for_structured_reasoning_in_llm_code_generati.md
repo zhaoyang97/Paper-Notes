@@ -13,8 +13,12 @@ tags:
   - "算法选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/storycoder_narrative_reformulation_for_structured_reasoning_in_llm_code_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StoryCoder: Narrative Reformulation for Structured Reasoning in LLM Code Generation
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/storycoder_narrative_reformulation_for_structured_reasoning_in_llm_code_generati/](https://papernotes.org/ACL2026/code_intelligence/storycoder_narrative_reformulation_for_structured_reasoning_in_llm_code_generati/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.14631](https://arxiv.org/abs/2604.14631)  
 **代码**: 有  

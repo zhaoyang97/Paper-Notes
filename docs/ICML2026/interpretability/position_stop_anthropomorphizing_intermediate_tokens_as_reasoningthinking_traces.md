@@ -12,8 +12,12 @@ tags:
   - "RLVR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/position_stop_anthropomorphizing_intermediate_tokens_as_reasoningthinking_traces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Stop Anthropomorphizing Intermediate Tokens as Reasoning/Thinking Traces!
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/position_stop_anthropomorphizing_intermediate_tokens_as_reasoningthinking_traces/](https://papernotes.org/ICML2026/interpretability/position_stop_anthropomorphizing_intermediate_tokens_as_reasoningthinking_traces/)  
 **会议**: ICML2026  
 **arXiv**: [2504.09762](https://arxiv.org/abs/2504.09762)  
 **代码**: 无（立场文，无代码）  

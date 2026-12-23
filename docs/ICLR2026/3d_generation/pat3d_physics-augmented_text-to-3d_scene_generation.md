@@ -13,8 +13,12 @@ tags:
   - "布局优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/pat3d_physics-augmented_text-to-3d_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAT3D: Physics-Augmented Text-to-3D Scene Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/pat3d_physics-augmented_text-to-3d_scene_generation/](https://papernotes.org/ICLR2026/3d_generation/pat3d_physics-augmented_text-to-3d_scene_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iIRxFkeCuY](https://openreview.net/forum?id=iIRxFkeCuY)  
 **代码**: https://github.com/Simulation-Intelligence/PAT3D  

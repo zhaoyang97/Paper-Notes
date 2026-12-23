@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/r1-vl_learning_to_reason_with_multimodal_large_language_models_via_step-wise_gro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R1-VL: Learning to Reason with Multimodal Large Language Models via Step-wise Group Relative Policy Optimization
+
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/r1-vl_learning_to_reason_with_multimodal_large_language_models_via_step-wise_gro/](https://papernotes.org/ICCV2025/vlm_reasoning/r1-vl_learning_to_reason_with_multimodal_large_language_models_via_step-wise_gro/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

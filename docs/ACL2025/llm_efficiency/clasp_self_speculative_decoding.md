@@ -13,8 +13,12 @@ tags:
   - "lossless acceleration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/clasp_self_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLaSp: In-Context Layer Skip for Self-Speculative Decoding
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/clasp_self_speculative_decoding/](https://papernotes.org/ACL2025/llm_efficiency/clasp_self_speculative_decoding/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24196](https://arxiv.org/abs/2505.24196)  
 **代码**: 无  

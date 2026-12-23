@@ -12,8 +12,12 @@ tags:
   - "泛化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TangleScore: Tangle-Guided Purge and Imprint for Unstructured Knowledge Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/](https://papernotes.org/ICLR2026/llm_nlp/tanglescore_tangle-guided_purge_and_imprint_for_unstructured_knowledge_editing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TbLkgJCGfc](https://openreview.net/forum?id=TbLkgJCGfc)  
 **代码**: https://github.com/famoustourist/TangleScore  

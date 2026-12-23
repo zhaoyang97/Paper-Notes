@@ -13,8 +13,12 @@ tags:
   - "概率映射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/tokentiming_a_dynamic_alignment_method_for_universal_speculative_decoding_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokenTiming: A Dynamic Alignment Method for Universal Speculative Decoding Model Pairs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/tokentiming_a_dynamic_alignment_method_for_universal_speculative_decoding_model_/](https://papernotes.org/ACL2026/llm_efficiency/tokentiming_a_dynamic_alignment_method_for_universal_speculative_decoding_model_/)  
 **会议**: ACL2026  
 **arXiv**: [2510.15545](https://arxiv.org/abs/2510.15545)  
 **代码**: 待确认  

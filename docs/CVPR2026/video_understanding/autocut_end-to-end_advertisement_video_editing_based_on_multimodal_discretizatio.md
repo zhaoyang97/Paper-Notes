@@ -13,8 +13,12 @@ tags:
   - "Controllable Generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/autocut_end-to-end_advertisement_video_editing_based_on_multimodal_discretizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoCut: End-to-end Advertisement Video Editing Based on Multimodal Discretization and Controllable Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/autocut_end-to-end_advertisement_video_editing_based_on_multimodal_discretizatio/](https://papernotes.org/CVPR2026/video_understanding/autocut_end-to-end_advertisement_video_editing_based_on_multimodal_discretizatio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.28366](https://arxiv.org/abs/2603.28366)  
 **代码**: [https://github.com/AdAutoCut/Autocut](https://github.com/AdAutoCut/Autocut)  

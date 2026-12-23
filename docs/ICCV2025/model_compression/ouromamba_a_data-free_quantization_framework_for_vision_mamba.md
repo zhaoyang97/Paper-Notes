@@ -12,8 +12,12 @@ tags:
   - "Mixed-Precision"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/ouromamba_a_data-free_quantization_framework_for_vision_mamba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OuroMamba: A Data-Free Quantization Framework for Vision Mamba
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/ouromamba_a_data-free_quantization_framework_for_vision_mamba/](https://papernotes.org/ICCV2025/model_compression/ouromamba_a_data-free_quantization_framework_for_vision_mamba/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.10959](https://arxiv.org/abs/2503.10959)  
 **代码**: [GitHub](https://github.com/georgia-tech-synergy-lab/ICCV-OuroMamba)  

@@ -13,8 +13,12 @@ tags:
   - "免训练干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/the_latent_color_subspace_emergent_order_in_high-dimensional_chaos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Latent Color Subspace: Emergent Order in High-Dimensional Chaos
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/the_latent_color_subspace_emergent_order_in_high-dimensional_chaos/](https://papernotes.org/ICML2026/image_generation/the_latent_color_subspace_emergent_order_in_high-dimensional_chaos/)  
 **会议**: ICML2026  
 **arXiv**: [2603.12261](https://arxiv.org/abs/2603.12261)  
 **代码**: https://github.com/ExplainableML/LCS  

@@ -13,8 +13,12 @@ tags:
   - "程序推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/the_natural_geometry_of_code_hyperbolic_representation_learning_for_program_reas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Natural Geometry of Code: Hyperbolic Representation Learning for Program Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/the_natural_geometry_of_code_hyperbolic_representation_learning_for_program_reas/](https://papernotes.org/ICLR2026/code_intelligence/the_natural_geometry_of_code_hyperbolic_representation_learning_for_program_reas/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oq4jXWaFyH](https://openreview.net/forum?id=oq4jXWaFyH)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "干预实验设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/theoretical_guarantees_for_causal_discovery_on_large_random_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretical Guarantees for Causal Discovery on Large Random Graphs
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/theoretical_guarantees_for_causal_discovery_on_large_random_graphs/](https://papernotes.org/ICLR2026/causal_inference/theoretical_guarantees_for_causal_discovery_on_large_random_graphs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V7pT2ZRoTB](https://openreview.net/forum?id=V7pT2ZRoTB)  
 **代码**: 随论文附补充材料（DiffIntersort，无独立公开 repo 链接）  

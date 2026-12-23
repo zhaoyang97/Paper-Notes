@@ -13,8 +13,12 @@ tags:
   - "后缀重写"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation
 
+**网页版**: [https://papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/](https://papernotes.org/AAAI2027/robotics/checkvla_execution-time_verification_with_action-conditioned_world_model_for_lon/)  
 **会议**: AAAI 2027（仅据 arXiv v2 作者自报录用，未经官方名单核验）  
 **arXiv**: [2607.26789](https://arxiv.org/abs/2607.26789)  
 **领域**: 机器人  

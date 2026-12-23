@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/locateandfocus_enhancing_terminology_translation_in_speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locate-and-Focus: Enhancing Terminology Translation in Speech Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/locateandfocus_enhancing_terminology_translation_in_speech/](https://papernotes.org/ACL2025/llm_nlp/locateandfocus_enhancing_terminology_translation_in_speech/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.18263](https://arxiv.org/abs/2507.18263)  
 **代码**: [https://github.com/DeepLearnXMU/Locate_and_Focus_ST](https://github.com/DeepLearnXMU/Locate_and_Focus_ST)  

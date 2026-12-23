@@ -13,8 +13,12 @@ tags:
   - "Hilbert 曲线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/point-focused_attention_meets_context-scan_state_space_robust_biological_visual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point-Focused Attention Meets Context-Scan State Space: Robust Biological Visual Perception for Point Cloud Representation
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/point-focused_attention_meets_context-scan_state_space_robust_biological_visual_/](https://papernotes.org/ICLR2026/3d_understanding/point-focused_attention_meets_context-scan_state_space_robust_biological_visual_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KQPoMbxInu](https://openreview.net/forum?id=KQPoMbxInu)  
 **代码**: https://github.com/Point-Cloud-Learning/PointLearner  

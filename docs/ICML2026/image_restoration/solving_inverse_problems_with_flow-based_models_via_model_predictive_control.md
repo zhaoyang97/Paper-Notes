@@ -13,8 +13,12 @@ tags:
   - "逆问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/solving_inverse_problems_with_flow-based_models_via_model_predictive_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Inverse Problems with Flow-based Models via Model Predictive Control
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/solving_inverse_problems_with_flow-based_models_via_model_predictive_control/](https://papernotes.org/ICML2026/image_restoration/solving_inverse_problems_with_flow-based_models_via_model_predictive_control/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.23231](https://arxiv.org/abs/2601.23231)  
 **代码**: https://github.com/alexdenker/MPCFlow  

@@ -13,8 +13,12 @@ tags:
   - "Frank–Wolfe"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/convex_distance_operator_transport_a_convex_and_geometry-preserving_formulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convex Distance Operator Transport: A Convex and Geometry-Preserving Formulation
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/convex_distance_operator_transport_a_convex_and_geometry-preserving_formulation/](https://papernotes.org/ICML2026/optimization/convex_distance_operator_transport_a_convex_and_geometry-preserving_formulation/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02047](https://arxiv.org/abs/2606.02047)  
 **代码**: 暂无  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/black-box_membership_inference_attacks_on_the_pre-training_data_of_image-generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Black-box Membership Inference Attacks on the Pre-training Data of Image-generation Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/black-box_membership_inference_attacks_on_the_pre-training_data_of_image-generat/](https://papernotes.org/CVPR2026/image_generation/black-box_membership_inference_attacks_on_the_pre-training_data_of_image-generat/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.27020](https://arxiv.org/abs/2605.27020)  
 **代码**: https://github.com/wanghl21/SD-MIA (有)  

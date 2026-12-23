@@ -13,8 +13,12 @@ tags:
   - "目标计数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/perception_tokens_enhance_visual_reasoning_in_multimodal_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perception Tokens Enhance Visual Reasoning in Multimodal Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/perception_tokens_enhance_visual_reasoning_in_multimodal_language_models/](https://papernotes.org/CVPR2025/vlm_reasoning/perception_tokens_enhance_visual_reasoning_in_multimodal_language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.03548](https://arxiv.org/abs/2412.03548)  
 **代码**: 无（将在项目页面发布）  

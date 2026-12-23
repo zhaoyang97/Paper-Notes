@@ -13,8 +13,12 @@ tags:
   - "人脸识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/vigface_virtual_identity_generation_for_privacy-free_face_recognition_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIGFace: Virtual Identity Generation for Privacy-Free Face Recognition Dataset
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/vigface_virtual_identity_generation_for_privacy-free_face_recognition_dataset/](https://papernotes.org/ICCV2025/image_generation/vigface_virtual_identity_generation_for_privacy-free_face_recognition_dataset/)  
 **会议**: ICCV 2025  
 **arXiv**: [2403.08277](https://arxiv.org/abs/2403.08277)  
 **代码**: [GitHub](https://github.com/kim1102/VIGFace)  

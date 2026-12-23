@@ -13,8 +13,12 @@ tags:
   - "identity-aware"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/pvchat_personalized_video_chat_with_one-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PVChat: Personalized Video Chat with One-Shot Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/pvchat_personalized_video_chat_with_one-shot_learning/](https://papernotes.org/ICCV2025/medical_imaging/pvchat_personalized_video_chat_with_one-shot_learning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.17069](https://arxiv.org/abs/2503.17069)  
 **代码**: [https://github.com/PVChat](https://github.com/PVChat)  

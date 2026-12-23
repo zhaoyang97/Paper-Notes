@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/finmme_benchmark_dataset_for_financial_multi-modal_reasoning_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinMME: Benchmark Dataset for Financial Multi-Modal Reasoning Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/finmme_benchmark_dataset_for_financial_multi-modal_reasoning_evaluation/](https://papernotes.org/ACL2025/vlm_reasoning/finmme_benchmark_dataset_for_financial_multi-modal_reasoning_evaluation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24714](https://arxiv.org/abs/2505.24714)  
 **代码**: [https://github.com/luo-junyu/FinMME](https://github.com/luo-junyu/FinMME)  

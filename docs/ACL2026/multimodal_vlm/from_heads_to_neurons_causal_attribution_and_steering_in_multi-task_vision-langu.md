@@ -13,8 +13,12 @@ tags:
   - "模型可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/from_heads_to_neurons_causal_attribution_and_steering_in_multi-task_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Heads to Neurons: Causal Attribution and Steering in Multi-Task Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/from_heads_to_neurons_causal_attribution_and_steering_in_multi-task_vision-langu/](https://papernotes.org/ACL2026/multimodal_vlm/from_heads_to_neurons_causal_attribution_and_steering_in_multi-task_vision-langu/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17941](https://arxiv.org/abs/2604.17941)  
 **代码**: [github](https://github.com/petergit1/HONES)  

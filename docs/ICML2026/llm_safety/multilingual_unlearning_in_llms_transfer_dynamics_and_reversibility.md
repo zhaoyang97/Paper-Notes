@@ -13,8 +13,12 @@ tags:
   - "可逆遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/multilingual_unlearning_in_llms_transfer_dynamics_and_reversibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multilingual Unlearning in LLMs: 转移、动力学与可逆性
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/multilingual_unlearning_in_llms_transfer_dynamics_and_reversibility/](https://papernotes.org/ICML2026/llm_safety/multilingual_unlearning_in_llms_transfer_dynamics_and_reversibility/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.03291](https://arxiv.org/abs/2606.03291)  
 **代码**: https://github.com/MLCY1/multilingual-unlearning-in-llms  

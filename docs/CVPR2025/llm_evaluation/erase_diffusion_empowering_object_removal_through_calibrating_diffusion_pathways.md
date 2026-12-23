@@ -13,8 +13,12 @@ tags:
   - "链式优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_evaluation/erase_diffusion_empowering_object_removal_through_calibrating_diffusion_pathways/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Erase Diffusion: Empowering Object Removal Through Calibrating Diffusion Pathways (EraDiff)
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_evaluation/erase_diffusion_empowering_object_removal_through_calibrating_diffusion_pathways/](https://papernotes.org/CVPR2025/llm_evaluation/erase_diffusion_empowering_object_removal_through_calibrating_diffusion_pathways/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.07026](https://arxiv.org/abs/2503.07026)  
 **代码**: 无  

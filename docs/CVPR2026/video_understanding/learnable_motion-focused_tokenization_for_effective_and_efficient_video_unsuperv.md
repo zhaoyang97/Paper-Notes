@@ -13,8 +13,12 @@ tags:
   - "强化学习阈值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/learnable_motion-focused_tokenization_for_effective_and_efficient_video_unsuperv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learnable Motion-Focused Tokenization for Effective and Efficient Video Unsupervised Domain Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/learnable_motion-focused_tokenization_for_effective_and_efficient_video_unsuperv/](https://papernotes.org/CVPR2026/video_understanding/learnable_motion-focused_tokenization_for_effective_and_efficient_video_unsuperv/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Learnable_Motion-Focused_Tokenization_for_Effective_and_Efficient_Video_Unsupervised_Domain_CVPR_2026_paper.html)  
 **代码**: 论文未给出（⚠️ 以原文为准）  

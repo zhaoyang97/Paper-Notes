@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/building_a_foundational_guardrail_for_general_agentic_systems_via_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building a Foundational Guardrail for General Agentic Systems via Synthetic Data
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/building_a_foundational_guardrail_for_general_agentic_systems_via_synthetic_data/](https://papernotes.org/ICLR2026/llm_safety/building_a_foundational_guardrail_for_general_agentic_systems_via_synthetic_data/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=M47SWYubR5](https://openreview.net/forum?id=M47SWYubR5)  
 **代码**: 待确认  

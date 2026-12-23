@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_fine-grained_conditions_and_semantics-preserving_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding Diffusion Models with Fine-Grained Conditions and Semantics-Preserving Sampling for One-Shot Federated Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_fine-grained_conditions_and_semantics-preserving_s/](https://papernotes.org/CVPR2026/image_generation/guiding_diffusion_models_with_fine-grained_conditions_and_semantics-preserving_s/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Guiding_Diffusion_Models_with_Fine-Grained_Conditions_and_Semantics-Preserving_Sampling_for_CVPR_2026_paper.html)  
 **代码**: 未公开  

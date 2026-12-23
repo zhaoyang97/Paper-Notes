@@ -13,8 +13,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/multinex_lightweight_low-light_image_enhancement_via_multi-prior_retinex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multinex: Lightweight Low-light Image Enhancement via Multi-prior Retinex
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/multinex_lightweight_low-light_image_enhancement_via_multi-prior_retinex/](https://papernotes.org/CVPR2026/image_restoration/multinex_lightweight_low-light_image_enhancement_via_multi-prior_retinex/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Brateanu_Multinex_Lightweight_Low-light_Image_Enhancement_via_Multi-prior_Retinex_CVPR_2026_paper.html)  
 **代码**: https://albrateanu.github.io/multinex （项目页）  

@@ -12,8 +12,12 @@ tags:
   - 任务规划
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/test-time_mixture_of_world_models_for_embodied_agents_in_dynamic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Mixture of World Models for Embodied Agents in Dynamic Environments
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/test-time_mixture_of_world_models_for_embodied_agents_in_dynamic_environments/](https://papernotes.org/ICLR2026/robotics/test-time_mixture_of_world_models_for_embodied_agents_in_dynamic_environments/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.22647](https://arxiv.org/abs/2601.22647)  
 **领域**: 机器人 / 具身智能

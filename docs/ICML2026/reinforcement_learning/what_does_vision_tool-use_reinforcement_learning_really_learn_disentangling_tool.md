@@ -12,8 +12,12 @@ tags:
   - "多模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/what_does_vision_tool-use_reinforcement_learning_really_learn_disentangling_tool/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 视觉工具使用强化学习究竟学到了什么？
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/what_does_vision_tool-use_reinforcement_learning_really_learn_disentangling_tool/](https://papernotes.org/ICML2026/reinforcement_learning/what_does_vision_tool-use_reinforcement_learning_really_learn_disentangling_tool/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.01334](https://arxiv.org/abs/2602.01334)  
 **代码**: https://github.com/GAIR-NLP/Med  

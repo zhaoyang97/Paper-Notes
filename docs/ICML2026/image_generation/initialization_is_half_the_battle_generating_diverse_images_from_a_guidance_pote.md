@@ -13,8 +13,12 @@ tags:
   - "引导势能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/initialization_is_half_the_battle_generating_diverse_images_from_a_guidance_pote/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Initialization is Half the Battle: Generating Diverse Images from a Guidance Potential Posterior
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/initialization_is_half_the_battle_generating_diverse_images_from_a_guidance_pote/](https://papernotes.org/ICML2026/image_generation/initialization_is_half_the_battle_generating_diverse_images_from_a_guidance_pote/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2606.02453](https://arxiv.org/abs/2606.02453)  
 **代码**: https://github.com/South7X/divin (有)  

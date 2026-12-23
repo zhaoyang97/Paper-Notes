@@ -13,8 +13,12 @@ tags:
   - "知识泄漏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/youtu-graphrag_vertically_unified_agents_for_graph_retrieval-augmented_complex_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Youtu-GraphRAG: Vertically Unified Agents for Graph Retrieval-Augmented Complex Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/youtu-graphrag_vertically_unified_agents_for_graph_retrieval-augmented_complex_r/](https://papernotes.org/ICLR2026/information_retrieval/youtu-graphrag_vertically_unified_agents_for_graph_retrieval-augmented_complex_r/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yCtgZ2G39E](https://openreview.net/forum?id=yCtgZ2G39E)  
 **代码**: https://github.com/TencentCloudADP/Youtu-GraphRAG  

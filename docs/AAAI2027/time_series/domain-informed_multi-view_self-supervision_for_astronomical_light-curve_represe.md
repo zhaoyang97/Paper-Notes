@@ -13,8 +13,12 @@ tags:
   - "测量不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/domain-informed_multi-view_self-supervision_for_astronomical_light-curve_represe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain-Informed Multi-View Self-Supervision for Astronomical Light-Curve Representation Learning with JEPA
 
+**网页版**: [https://papernotes.org/AAAI2027/time_series/domain-informed_multi-view_self-supervision_for_astronomical_light-curve_represe/](https://papernotes.org/AAAI2027/time_series/domain-informed_multi-view_self-supervision_for_astronomical_light-curve_represe/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2606.28446](https://arxiv.org/abs/2606.28446)  
 **代码**: [https://github.com/ruiyicheng/domain-informed-lightcurve-jepa](https://github.com/ruiyicheng/domain-informed-lightcurve-jepa)  

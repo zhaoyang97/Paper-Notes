@@ -13,8 +13,12 @@ tags:
   - "检索增强生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action2Sound: Ambient-Aware Generation of Action Sounds from Egocentric Videos
 
+**网页版**: [https://papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/](https://papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/)  
 **会议**: ECCV 2024  
 **arXiv**: [2406.09272](https://arxiv.org/abs/2406.09272)  
 **代码**: [https://github.com/ChanganVR/action2sound](https://github.com/ChanganVR/action2sound)  

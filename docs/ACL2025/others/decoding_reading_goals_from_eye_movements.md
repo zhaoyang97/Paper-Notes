@@ -7,8 +7,12 @@ tags:
   - "ACL 2025"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/decoding_reading_goals_from_eye_movements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding Reading Goals from Eye Movements
 
+**网页版**: [https://papernotes.org/ACL2025/others/decoding_reading_goals_from_eye_movements/](https://papernotes.org/ACL2025/others/decoding_reading_goals_from_eye_movements/)  
 **会议**: ACL 2025  
 **作者**: Omer Shubi, Cfir Avraham Hadar, Yevgeni Berzak
 **机构**: Technion - Israel Institute of Technology; MIT

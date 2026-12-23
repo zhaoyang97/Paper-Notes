@@ -13,8 +13,12 @@ tags:
   - "3DMM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/freeuv_ground-truth-free_realistic_facial_uv_texture_recovery_via_cross-assembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeUV: Ground-Truth-Free Realistic Facial UV Texture Recovery via Cross-Assembly
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/freeuv_ground-truth-free_realistic_facial_uv_texture_recovery_via_cross-assembly/](https://papernotes.org/CVPR2025/human_understanding/freeuv_ground-truth-free_realistic_facial_uv_texture_recovery_via_cross-assembly/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17197](https://arxiv.org/abs/2503.17197)  
 **代码**: 无  

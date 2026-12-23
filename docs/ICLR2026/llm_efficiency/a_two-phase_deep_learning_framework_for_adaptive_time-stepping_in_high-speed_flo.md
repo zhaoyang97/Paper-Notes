@@ -13,8 +13,12 @@ tags:
   - "时间步条件化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Two-Phase Deep Learning Framework for Adaptive Time-Stepping in High-Speed Flow Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo/](https://papernotes.org/ICLR2026/llm_efficiency/a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=d4gzLgGl7I](https://openreview.net/forum?id=d4gzLgGl7I)  
 **代码**: https://github.com/divelab/AIRS （ShockCast 作为 AIRS 库一部分开源）  

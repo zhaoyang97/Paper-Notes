@@ -13,8 +13,12 @@ tags:
   - "表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/latent-to-data_cascaded_diffusion_models_for_unconditional_time_series_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent-to-Data Cascaded Diffusion Models for Unconditional Time Series Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/latent-to-data_cascaded_diffusion_models_for_unconditional_time_series_generatio/](https://papernotes.org/ICLR2026/time_series/latent-to-data_cascaded_diffusion_models_for_unconditional_time_series_generatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nAyeE7cAS0](https://openreview.net/forum?id=nAyeE7cAS0)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "BehaviorLens"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/to_see_or_to_read_user_behavior_reasoning_in_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To See or To Read: User Behavior Reasoning in Multimodal LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/to_see_or_to_read_user_behavior_reasoning_in_multimodal_llms/](https://papernotes.org/NeurIPS2025/vlm_reasoning/to_see_or_to_read_user_behavior_reasoning_in_multimodal_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03845](https://arxiv.org/abs/2511.03845)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "多轮对抗"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/into_the_gray_zone_domain_contexts_can_blur_llm_safety_boundaries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Into the Gray Zone: Domain Contexts Can Blur LLM Safety Boundaries
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/into_the_gray_zone_domain_contexts_can_blur_llm_safety_boundaries/](https://papernotes.org/ACL2026/llm_safety/into_the_gray_zone_domain_contexts_can_blur_llm_safety_boundaries/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.15717](https://arxiv.org/abs/2604.15717)  
 **代码**: [https://github.com/JerryHung1103/JARGON](https://github.com/JerryHung1103/JARGON)  

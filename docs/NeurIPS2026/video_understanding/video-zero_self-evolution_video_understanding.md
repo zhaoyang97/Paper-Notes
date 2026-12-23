@@ -12,8 +12,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/video-zero_self-evolution_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-Zero: Self-Evolution Video Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/video-zero_self-evolution_video_understanding/](https://papernotes.org/NeurIPS2026/video_understanding/video-zero_self-evolution_video_understanding/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14733](https://arxiv.org/abs/2605.14733)  
 **OpenReview**: [https://openreview.net/forum?id=aoXXt7fcDl](https://openreview.net/forum?id=aoXXt7fcDl)  

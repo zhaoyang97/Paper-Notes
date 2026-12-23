@@ -13,8 +13,12 @@ tags:
   - "情感分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/self_supervised/whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WhiSPA: Semantically and Psychologically Aligned Whisper with Self-Supervised Contrastive and Student-Teacher Learning
 
+**网页版**: [https://papernotes.org/ACL2025/self_supervised/whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con/](https://papernotes.org/ACL2025/self_supervised/whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.16344](https://arxiv.org/abs/2501.16344)  
 **代码**: [https://github.com/humanlab/WhiSPA](https://github.com/humanlab/WhiSPA)  

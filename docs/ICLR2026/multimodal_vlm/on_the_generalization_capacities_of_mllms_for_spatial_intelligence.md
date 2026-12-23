@@ -13,8 +13,12 @@ tags:
   - "几何先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/on_the_generalization_capacities_of_mllms_for_spatial_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Generalization Capacities of MLLMs for Spatial Intelligence
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/on_the_generalization_capacities_of_mllms_for_spatial_intelligence/](https://papernotes.org/ICLR2026/multimodal_vlm/on_the_generalization_capacities_of_mllms_for_spatial_intelligence/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2603.06704](https://arxiv.org/abs/2603.06704)  
 **代码**: [github.com/Vegetebird/CA-MLLM](https://github.com/Vegetebird/CA-MLLM)  

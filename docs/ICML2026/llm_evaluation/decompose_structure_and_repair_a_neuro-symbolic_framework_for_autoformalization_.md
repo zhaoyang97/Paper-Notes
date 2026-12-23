@@ -13,8 +13,12 @@ tags:
   - "树引导修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/decompose_structure_and_repair_a_neuro-symbolic_framework_for_autoformalization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decompose, Structure, and Repair: A Neuro-Symbolic Framework for Autoformalization via Operator Trees
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/decompose_structure_and_repair_a_neuro-symbolic_framework_for_autoformalization_/](https://papernotes.org/ICML2026/llm_evaluation/decompose_structure_and_repair_a_neuro-symbolic_framework_for_autoformalization_/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.19000](https://arxiv.org/abs/2604.19000)  
 **代码**: https://github.com/XiaoyangLiu-sjtu/DSR  

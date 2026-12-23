@@ -13,8 +13,12 @@ tags:
   - "表征探针"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/beyond_urls_metadata_diversity_and_position_for_efficient_llm_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond URLs: Metadata Diversity and Position for Efficient LLM Pretraining
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/beyond_urls_metadata_diversity_and_position_for_efficient_llm_pretraining/](https://papernotes.org/ICLR2026/llm_pretraining/beyond_urls_metadata_diversity_and_position_for_efficient_llm_pretraining/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fZ64NwiBpt](https://openreview.net/forum?id=fZ64NwiBpt)  
 **代码**: 待确认  

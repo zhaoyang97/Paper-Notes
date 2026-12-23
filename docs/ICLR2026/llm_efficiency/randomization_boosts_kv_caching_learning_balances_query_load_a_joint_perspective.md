@@ -13,8 +13,12 @@ tags:
   - "竞争比分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Randomization Boosts KV Caching, Learning Balances Query Load: A Joint Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective/](https://papernotes.org/ICLR2026/llm_efficiency/randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.18999](https://arxiv.org/abs/2601.18999)  
 **代码**: [GitHub](https://github.com/fzwark/KVRouting)  

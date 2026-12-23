@@ -13,8 +13,12 @@ tags:
   - "highlight detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/number_it_temporal_grounding_videos_like_flipping_manga/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Number it: Temporal Grounding Videos like Flipping Manga
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/number_it_temporal_grounding_videos_like_flipping_manga/](https://papernotes.org/CVPR2025/video_understanding/number_it_temporal_grounding_videos_like_flipping_manga/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.10332](https://arxiv.org/abs/2411.10332)  
 **代码**: [https://github.com/yongliang-wu/NumPro](https://github.com/yongliang-wu/NumPro)  

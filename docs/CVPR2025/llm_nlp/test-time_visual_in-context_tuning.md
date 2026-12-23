@@ -13,8 +13,12 @@ tags:
   - "Painter"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/test-time_visual_in-context_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Visual In-Context Tuning
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/test-time_visual_in-context_tuning/](https://papernotes.org/CVPR2025/llm_nlp/test-time_visual_in-context_tuning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21777](https://arxiv.org/abs/2503.21777)  
 **代码**: [https://github.com/Jiahao000/VICT](https://github.com/Jiahao000/VICT)  

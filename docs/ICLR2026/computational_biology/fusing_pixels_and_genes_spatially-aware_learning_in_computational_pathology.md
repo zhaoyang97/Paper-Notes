@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/fusing_pixels_and_genes_spatially-aware_learning_in_computational_pathology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fusing Pixels and Genes: Spatially-Aware Learning in Computational Pathology
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/fusing_pixels_and_genes_spatially-aware_learning_in_computational_pathology/](https://papernotes.org/ICLR2026/computational_biology/fusing_pixels_and_genes_spatially-aware_learning_in_computational_pathology/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.13944](https://arxiv.org/abs/2602.13944)  
 **代码**: [https://github.com/Hanminghao/STAMP](https://github.com/Hanminghao/STAMP)  

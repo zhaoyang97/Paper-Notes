@@ -13,8 +13,12 @@ tags:
   - "多轮推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/a_fano-style_accuracy_upper_bound_for_llm_single-pass_reasoning_in_multi-hop_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Fano-Style Accuracy Upper Bound for LLM Single-Pass Reasoning in Multi-Hop QA
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/a_fano-style_accuracy_upper_bound_for_llm_single-pass_reasoning_in_multi-hop_qa/](https://papernotes.org/ICLR2026/model_compression/a_fano-style_accuracy_upper_bound_for_llm_single-pass_reasoning_in_multi-hop_qa/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21199](https://arxiv.org/abs/2509.21199)  
 **代码**: 有 (InfoQA)  

@@ -13,8 +13,12 @@ tags:
   - "报告生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/profbench_multi-domain_rubrics_requiring_professional_knowledge_to_answer_and_ju/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProfBench: Multi-Domain Rubrics requiring Professional Knowledge to Answer and Judge
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/profbench_multi-domain_rubrics_requiring_professional_knowledge_to_answer_and_ju/](https://papernotes.org/ICLR2026/llm_evaluation/profbench_multi-domain_rubrics_requiring_professional_knowledge_to_answer_and_ju/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VwNzKPqBxk](https://openreview.net/forum?id=VwNzKPqBxk)  
 **代码**: https://github.com/NVlabs/ProfBench （数据 [HuggingFace](https://huggingface.co/datasets/nvidia/ProfBench)）  

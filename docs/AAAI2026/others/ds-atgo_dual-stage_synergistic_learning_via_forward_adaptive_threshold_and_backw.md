@@ -12,8 +12,12 @@ tags:
   - "低时延推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/ds-atgo_dual-stage_synergistic_learning_via_forward_adaptive_threshold_and_backw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DS-ATGO: Dual-Stage Synergistic Learning via Forward Adaptive Threshold and Backward Gradient Optimization for Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/others/ds-atgo_dual-stage_synergistic_learning_via_forward_adaptive_threshold_and_backw/](https://papernotes.org/AAAI2026/others/ds-atgo_dual-stage_synergistic_learning_via_forward_adaptive_threshold_and_backw/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13050](https://arxiv.org/abs/2511.13050)  
 **代码**: [github.com/jqjiang1999/DS-ATGO](https://github.com/jqjiang1999/DS-ATGO)  

@@ -13,8 +13,12 @@ tags:
   - "图像去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/mambair_a_simple_baseline_for_image_restoration_with_state-space_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaIR: A Simple Baseline for Image Restoration with State-Space Model
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/mambair_a_simple_baseline_for_image_restoration_with_state-space_model/](https://papernotes.org/ECCV2024/image_restoration/mambair_a_simple_baseline_for_image_restoration_with_state-space_model/)  
 **会议**: ECCV 2024  
 **arXiv**: [2402.15648](https://arxiv.org/abs/2402.15648)  
 **代码**: [https://github.com/csguoh/MambaIR](https://github.com/csguoh/MambaIR)  

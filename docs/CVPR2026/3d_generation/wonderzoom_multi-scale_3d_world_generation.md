@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/wonderzoom_multi-scale_3d_world_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WonderZoom: Multi-Scale 3D World Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/wonderzoom_multi-scale_3d_world_generation/](https://papernotes.org/CVPR2026/3d_generation/wonderzoom_multi-scale_3d_world_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_WonderZoom_Multi-Scale_3D_World_Generation_CVPR_2026_paper.html)  
 **代码**: [wonderzoom.github.io](https://wonderzoom.github.io/)（项目主页，承诺开源）  

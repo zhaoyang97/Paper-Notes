@@ -13,8 +13,12 @@ tags:
   - "整数线性规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/primacpp_fast_30-70b_llm_inference_on_heterogeneous_and_low-resource_home_cluste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prima.cpp: Fast 30-70B LLM Inference on Heterogeneous and Low-Resource Home Clusters
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/primacpp_fast_30-70b_llm_inference_on_heterogeneous_and_low-resource_home_cluste/](https://papernotes.org/ICLR2026/llm_efficiency/primacpp_fast_30-70b_llm_inference_on_heterogeneous_and_low-resource_home_cluste/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=h0LjpOG1jq](https://openreview.net/forum?id=h0LjpOG1jq)  
 **代码**: https://gitee.com/zonghang-li/prima.cpp  

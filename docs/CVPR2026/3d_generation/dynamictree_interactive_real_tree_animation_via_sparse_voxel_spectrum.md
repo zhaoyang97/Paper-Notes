@@ -13,8 +13,12 @@ tags:
   - "4D生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/dynamictree_interactive_real_tree_animation_via_sparse_voxel_spectrum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynamicTree: Interactive Real Tree Animation via Sparse Voxel Spectrum
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/dynamictree_interactive_real_tree_animation_via_sparse_voxel_spectrum/](https://papernotes.org/CVPR2026/3d_generation/dynamictree_interactive_real_tree_animation_via_sparse_voxel_spectrum/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DynamicTree_Interactive_Real_Tree_Animation_via_Sparse_Voxel_Spectrum_CVPR_2026_paper.html)  
 **代码**: 项目主页 https://dynamictree-dev.github.io/DynamicTree.github.io/ （代码待确认）  

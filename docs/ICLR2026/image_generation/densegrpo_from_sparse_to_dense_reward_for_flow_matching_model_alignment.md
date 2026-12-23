@@ -13,8 +13,12 @@ tags:
   - "exploration calibration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/densegrpo_from_sparse_to_dense_reward_for_flow_matching_model_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenseGRPO: From Sparse to Dense Reward for Flow Matching Model Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/densegrpo_from_sparse_to_dense_reward_for_flow_matching_model_alignment/](https://papernotes.org/ICLR2026/image_generation/densegrpo_from_sparse_to_dense_reward_for_flow_matching_model_alignment/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.20218](https://arxiv.org/abs/2601.20218)  
 **代码**: 无  

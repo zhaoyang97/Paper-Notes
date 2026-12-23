@@ -15,8 +15,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/simple_and_critical_iterative_denoising_a_recasting_of_discrete_diffusion_in_gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simple and Critical Iterative Denoising: A Recasting of Discrete Diffusion in Graph Generation
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/simple_and_critical_iterative_denoising_a_recasting_of_discrete_diffusion_in_gra/](https://papernotes.org/ICML2025/image_generation/simple_and_critical_iterative_denoising_a_recasting_of_discrete_diffusion_in_gra/)  
 **会议**: ICML2025  
 **arXiv**: [2503.21592](https://arxiv.org/abs/2503.21592)  
 **代码**: [github.com/yoboget/sid](https://github.com/yoboget/sid)  

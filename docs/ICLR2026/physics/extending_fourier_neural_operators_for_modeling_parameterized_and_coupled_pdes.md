@@ -13,8 +13,12 @@ tags:
   - "等离子体模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/extending_fourier_neural_operators_for_modeling_parameterized_and_coupled_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extending Fourier Neural Operators for Modeling Parameterized and Coupled PDEs
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/extending_fourier_neural_operators_for_modeling_parameterized_and_coupled_pdes/](https://papernotes.org/ICLR2026/physics/extending_fourier_neural_operators_for_modeling_parameterized_and_coupled_pdes/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rtUT5Wic10](https://openreview.net/forum?id=rtUT5Wic10)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "特征工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/which_anatomy_matters_under_limited_labels_a_data-efficient_anatomy-aware_benchm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Anatomy Matters Under Limited Labels? A Data-Efficient Anatomy-Aware Benchmark for Cardiac Pathology Prediction
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/which_anatomy_matters_under_limited_labels_a_data-efficient_anatomy-aware_benchm/](https://papernotes.org/ICML2026/medical_imaging/which_anatomy_matters_under_limited_labels_a_data-efficient_anatomy-aware_benchm/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.06509](https://arxiv.org/abs/2606.06509)  
 **代码**: 待确认  

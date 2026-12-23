@@ -13,8 +13,12 @@ tags:
   - "对抗负样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/snaphard_contrast_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SnaPhArd Contrast Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/snaphard_contrast_learning/](https://papernotes.org/ICLR2026/self_supervised/snaphard_contrast_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4cZvjp8Iwk](https://openreview.net/forum?id=4cZvjp8Iwk)  
 **领域**: 自监督 / 表示学习  

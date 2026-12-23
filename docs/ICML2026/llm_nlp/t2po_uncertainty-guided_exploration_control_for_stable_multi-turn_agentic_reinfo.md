@@ -13,8 +13,12 @@ tags:
   - "turn-level 动态重采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/t2po_uncertainty-guided_exploration_control_for_stable_multi-turn_agentic_reinfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T$^2$PO: Uncertainty-Guided Exploration Control for Stable Multi-Turn Agentic Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/t2po_uncertainty-guided_exploration_control_for_stable_multi-turn_agentic_reinfo/](https://papernotes.org/ICML2026/llm_nlp/t2po_uncertainty-guided_exploration_control_for_stable_multi-turn_agentic_reinfo/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.02178](https://arxiv.org/abs/2605.02178)  
 **代码**: https://github.com/WillDreamer/T2PO (有)  

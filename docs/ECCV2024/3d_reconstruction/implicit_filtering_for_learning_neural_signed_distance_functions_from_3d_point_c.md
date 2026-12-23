@@ -13,8 +13,12 @@ tags:
   - "特征保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Filtering for Learning Neural Signed Distance Functions from 3D Point Clouds
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/](https://papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13342](https://arxiv.org/abs/2407.13342)  
 **代码**: [https://list17.github.io/ImplicitFilter](https://list17.github.io/ImplicitFilter) (有项目页)  

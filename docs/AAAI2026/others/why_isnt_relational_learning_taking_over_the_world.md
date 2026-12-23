@@ -12,8 +12,12 @@ tags:
   - "实体预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/why_isnt_relational_learning_taking_over_the_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Isn't Relational Learning Taking Over the World?
 
+**网页版**: [https://papernotes.org/AAAI2026/others/why_isnt_relational_learning_taking_over_the_world/](https://papernotes.org/AAAI2026/others/why_isnt_relational_learning_taking_over_the_world/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.13558](https://arxiv.org/abs/2507.13558)  
 **代码**: 无  

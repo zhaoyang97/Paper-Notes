@@ -13,8 +13,12 @@ tags:
   - "教师引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/teacher-guided_routing_for_sparse_vision_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teacher-Guided Routing for Sparse Vision Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/teacher-guided_routing_for_sparse_vision_mixture-of-experts/](https://papernotes.org/CVPR2026/model_compression/teacher-guided_routing_for_sparse_vision_mixture-of-experts/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kada_Teacher-Guided_Routing_for_Sparse_Vision_Mixture-of-Experts_CVPR_2026_paper.html)  
 **代码**: 无  

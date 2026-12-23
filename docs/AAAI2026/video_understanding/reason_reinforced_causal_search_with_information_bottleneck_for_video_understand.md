@@ -13,8 +13,12 @@ tags:
   - "视频问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/reason_reinforced_causal_search_with_information_bottleneck_for_video_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReaSon: Reinforced Causal Search with Information Bottleneck for Video Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/reason_reinforced_causal_search_with_information_bottleneck_for_video_understand/](https://papernotes.org/AAAI2026/video_understanding/reason_reinforced_causal_search_with_information_bottleneck_for_video_understand/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12530](https://arxiv.org/abs/2511.12530)  
 **代码**: [github.com/robin-hlt/AAAI26-ReaSon](https://github.com/robin-hlt/AAAI26-ReaSon)  

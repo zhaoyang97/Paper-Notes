@@ -13,8 +13,12 @@ tags:
   - "SpookyBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/time_blindness_why_video-language_models_cant_see_what_humans_can/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time Blindness: Why Video-Language Models Can't See What Humans Can?
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/time_blindness_why_video-language_models_cant_see_what_humans_can/](https://papernotes.org/CVPR2026/video_understanding/time_blindness_why_video-language_models_cant_see_what_humans_can/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Upadhyay_Time_Blindness_Why_Video-Language_Models_Cant_See_What_Humans_Can_CVPR_2026_paper.html)  
 **代码**: https://timeblindness.github.io/ (项目页含数据集与生成器)  

@@ -13,8 +13,12 @@ tags:
   - "minimax 下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/on_the_learnability_of_test-time_adaptation_a_recovery_complexity_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Learnability of Test-Time Adaptation: A Recovery Complexity Perspective
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/on_the_learnability_of_test-time_adaptation_a_recovery_complexity_perspective/](https://papernotes.org/ICML2026/learning_theory/on_the_learnability_of_test-time_adaptation_a_recovery_complexity_perspective/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28057](https://arxiv.org/abs/2605.28057)  
 **代码**: 无  

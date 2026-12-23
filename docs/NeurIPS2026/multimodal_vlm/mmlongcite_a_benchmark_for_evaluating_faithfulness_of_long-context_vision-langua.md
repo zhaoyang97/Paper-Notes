@@ -13,8 +13,12 @@ tags:
   - "视觉幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmlongcite_a_benchmark_for_evaluating_faithfulness_of_long-context_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMLongCite: A Benchmark for Evaluating Faithfulness of Long-Context Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mmlongcite_a_benchmark_for_evaluating_faithfulness_of_long-context_vision-langua/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmlongcite_a_benchmark_for_evaluating_faithfulness_of_long-context_vision-langua/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.13276](https://arxiv.org/abs/2510.13276)  
 **代码**: [https://github.com/bytedance/MMLongCite](https://github.com/bytedance/MMLongCite)  

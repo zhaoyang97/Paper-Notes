@@ -13,8 +13,12 @@ tags:
   - "logit空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/min-k_sampling_decoupling_truncation_from_temperature_scaling_via_relative_logit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Min-k Sampling: Decoupling Truncation from Temperature Scaling via Relative Logit Dynamics
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/min-k_sampling_decoupling_truncation_from_temperature_scaling_via_relative_logit/](https://papernotes.org/ACL2026/llm_nlp/min-k_sampling_decoupling_truncation_from_temperature_scaling_via_relative_logit/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.11012](https://arxiv.org/abs/2604.11012)  
 **代码**: [https://github.com/YecanLee/Mink](https://github.com/YecanLee/Mink)  

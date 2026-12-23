@@ -13,8 +13,12 @@ tags:
   - "MiniGPT4-Video"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/goldfish_vision-language_understanding_of_arbitrarily_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Goldfish: Vision-Language Understanding of Arbitrarily Long Videos
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/goldfish_vision-language_understanding_of_arbitrarily_long_videos/](https://papernotes.org/ECCV2024/video_understanding/goldfish_vision-language_understanding_of_arbitrarily_long_videos/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12679](https://arxiv.org/abs/2407.12679)  
 **代码**: [有 (GitHub)](https://github.com/Vision-CAIR/Goldfish)  

@@ -14,8 +14,12 @@ tags:
   - "entropy control"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/scale-invariant_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scale-invariant Attention
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/scale-invariant_attention/](https://papernotes.org/NeurIPS2025/llm_efficiency/scale-invariant_attention/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17083](https://arxiv.org/abs/2505.17083)  
 **代码**: 无  

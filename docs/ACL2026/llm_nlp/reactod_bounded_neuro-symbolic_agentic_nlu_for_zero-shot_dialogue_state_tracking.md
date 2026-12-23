@@ -13,8 +13,12 @@ tags:
   - "符号校验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/reactod_bounded_neuro-symbolic_agentic_nlu_for_zero-shot_dialogue_state_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReacTOD: Bounded Neuro-Symbolic Agentic NLU for Zero-Shot Dialogue State Tracking
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/reactod_bounded_neuro-symbolic_agentic_nlu_for_zero-shot_dialogue_state_tracking/](https://papernotes.org/ACL2026/llm_nlp/reactod_bounded_neuro-symbolic_agentic_nlu_for_zero-shot_dialogue_state_tracking/)  
 **会议**: ACL2026  
 **arXiv**: [2605.19077](https://arxiv.org/abs/2605.19077)  
 **代码**: 未在缓存中提供  

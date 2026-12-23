@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/bofa_bridge-layer_orthogonal_low-rank_fusion_for_clip-based_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BOFA: Bridge-Layer Orthogonal Low-Rank Fusion for CLIP-Based Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/bofa_bridge-layer_orthogonal_low-rank_fusion_for_clip-based_/](https://papernotes.org/AAAI2026/multimodal_vlm/bofa_bridge-layer_orthogonal_low-rank_fusion_for_clip-based_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11421](https://arxiv.org/abs/2511.11421)  
 **代码**: 未公开  

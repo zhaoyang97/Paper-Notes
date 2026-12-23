@@ -13,8 +13,12 @@ tags:
   - "证据格式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/format_matters_the_robustness_of_multimodal_llms_in_reviewing_evidence_from_tabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Format Matters: The Robustness of Multimodal LLMs in Reviewing Evidence from Tables and Charts
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/format_matters_the_robustness_of_multimodal_llms_in_reviewing_evidence_from_tabl/](https://papernotes.org/AAAI2026/multimodal_vlm/format_matters_the_robustness_of_multimodal_llms_in_reviewing_evidence_from_tabl/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10075](https://arxiv.org/abs/2511.10075)  
 **代码**: [https://github.com/Alab-NII/tables-vs-charts](https://github.com/Alab-NII/tables-vs-charts)  

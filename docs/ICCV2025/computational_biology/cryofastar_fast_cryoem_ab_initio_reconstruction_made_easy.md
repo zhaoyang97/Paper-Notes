@@ -13,8 +13,12 @@ tags:
   - "Fourier planar map"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/computational_biology/cryofastar_fast_cryoem_ab_initio_reconstruction_made_easy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CryoFastAR: Fast Cryo-EM Ab initio Reconstruction Made Easy
 
+**网页版**: [https://papernotes.org/ICCV2025/computational_biology/cryofastar_fast_cryoem_ab_initio_reconstruction_made_easy/](https://papernotes.org/ICCV2025/computational_biology/cryofastar_fast_cryoem_ab_initio_reconstruction_made_easy/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.05864](https://arxiv.org/abs/2506.05864)  
 **代码**: 无  

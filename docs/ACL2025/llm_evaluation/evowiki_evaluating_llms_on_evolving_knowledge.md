@@ -14,8 +14,12 @@ tags:
   - "多跳推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/evowiki_evaluating_llms_on_evolving_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoWiki: Evaluating LLMs on Evolving Knowledge
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/evowiki_evaluating_llms_on_evolving_knowledge/](https://papernotes.org/ACL2025/llm_evaluation/evowiki_evaluating_llms_on_evolving_knowledge/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.13582](https://arxiv.org/abs/2412.13582)  
 **代码**: [GitHub](https://github.com/wtangdev/EvoWiki)  

@@ -13,8 +13,12 @@ tags:
   - "spatio-temporal tube"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classification Matters: Improving Video Action Detection with Class-Specific Attention
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/](https://papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.19698](https://arxiv.org/abs/2407.19698)  
 **代码**: [jinsingsangsung/ClassificationMatters](https://jinsingsangsung.github.io/ClassificationMatters/)  

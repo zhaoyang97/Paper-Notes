@@ -13,8 +13,12 @@ tags:
   - "免训练推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/dont_settle_at_the_mode_mitigating_diversity_collapse_in_pretrained_flow_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Settle at the Mode! Mitigating Diversity Collapse in Pretrained Flow Models via Feature Self-Guidance
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/dont_settle_at_the_mode_mitigating_diversity_collapse_in_pretrained_flow_models_/](https://papernotes.org/ECCV2026/image_generation/dont_settle_at_the_mode_mitigating_diversity_collapse_in_pretrained_flow_models_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.27371](https://arxiv.org/abs/2606.27371)  
 **项目页**: [dont-settle-at-the-mode.github.io](https://dont-settle-at-the-mode.github.io/)  

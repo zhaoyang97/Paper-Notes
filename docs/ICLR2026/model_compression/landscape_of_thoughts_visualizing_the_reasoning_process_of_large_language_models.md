@@ -13,8 +13,12 @@ tags:
   - "轻量验证器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/landscape_of_thoughts_visualizing_the_reasoning_process_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Landscape of Thoughts: Visualizing the Reasoning Process of Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/landscape_of_thoughts_visualizing_the_reasoning_process_of_large_language_models/](https://papernotes.org/ICLR2026/model_compression/landscape_of_thoughts_visualizing_the_reasoning_process_of_large_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.22165](https://arxiv.org/abs/2503.22165)  
 **代码**: [GitHub](https://github.com/tmlr-group/landscape-of-thoughts)  

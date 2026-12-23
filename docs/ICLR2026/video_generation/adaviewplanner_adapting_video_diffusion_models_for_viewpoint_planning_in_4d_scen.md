@@ -13,8 +13,12 @@ tags:
   - "世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/adaviewplanner_adapting_video_diffusion_models_for_viewpoint_planning_in_4d_scen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaViewPlanner: Adapting Video Diffusion Models for Viewpoint Planning in 4D Scenes
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/adaviewplanner_adapting_video_diffusion_models_for_viewpoint_planning_in_4d_scen/](https://papernotes.org/ICLR2026/video_generation/adaviewplanner_adapting_video_diffusion_models_for_viewpoint_planning_in_4d_scen/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=c2EfS9E5CJ](https://openreview.net/forum?id=c2EfS9E5CJ)  
 **代码**: [项目主页](https://yuli0103.github.io/AdaViewPlanner/)  

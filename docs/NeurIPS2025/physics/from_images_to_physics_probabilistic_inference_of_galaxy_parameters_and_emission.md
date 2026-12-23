@@ -13,8 +13,12 @@ tags:
   - "probabilistic inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/from_images_to_physics_probabilistic_inference_of_galaxy_parameters_and_emission/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Images to Physics: Probabilistic Inference of Galaxy Parameters and Emission Lines via VAE & Normalizing Flows
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/from_images_to_physics_probabilistic_inference_of_galaxy_parameters_and_emission/](https://papernotes.org/NeurIPS2025/physics/from_images_to_physics_probabilistic_inference_of_galaxy_parameters_and_emission/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2511.12737](https://arxiv.org/abs/2511.12737)  
 **代码**: 待确认  

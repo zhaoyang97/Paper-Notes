@@ -13,8 +13,12 @@ tags:
   - "CLIP 图像编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/adpo_enhancing_the_adversarial_robustness_of_large_vision-language_models_with_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdPO: Enhancing the Adversarial Robustness of Large Vision-Language Models with Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/adpo_enhancing_the_adversarial_robustness_of_large_vision-language_models_with_p/](https://papernotes.org/ICLR2026/llm_safety/adpo_enhancing_the_adversarial_robustness_of_large_vision-language_models_with_p/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FEMv4lHJ2C](https://openreview.net/forum?id=FEMv4lHJ2C)  
 **代码**: 待确认  

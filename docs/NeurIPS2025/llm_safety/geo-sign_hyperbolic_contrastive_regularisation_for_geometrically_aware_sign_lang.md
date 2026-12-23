@@ -13,8 +13,12 @@ tags:
   - "骨架表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/geo-sign_hyperbolic_contrastive_regularisation_for_geometrically_aware_sign_lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geo-Sign: Hyperbolic Contrastive Regularisation for Geometrically Aware Sign Language Translation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/geo-sign_hyperbolic_contrastive_regularisation_for_geometrically_aware_sign_lang/](https://papernotes.org/NeurIPS2025/llm_safety/geo-sign_hyperbolic_contrastive_regularisation_for_geometrically_aware_sign_lang/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.00129](https://arxiv.org/abs/2506.00129)  
 **代码**: [GitHub](https://github.com/ed-fish/geo-sign)  

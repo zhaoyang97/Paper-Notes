@@ -13,8 +13,12 @@ tags:
   - "维度相关性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/variational_autoencoding_discrete_diffusion_with_enhanced_dimensional_correlatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Autoencoding Discrete Diffusion with Enhanced Dimensional Correlations Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/variational_autoencoding_discrete_diffusion_with_enhanced_dimensional_correlatio/](https://papernotes.org/ICLR2026/image_generation/variational_autoencoding_discrete_diffusion_with_enhanced_dimensional_correlatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yh7MV2V0ba](https://openreview.net/forum?id=yh7MV2V0ba)  
 **代码**: https://github.com/tyuxie/VADD  

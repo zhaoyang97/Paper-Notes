@@ -12,8 +12,12 @@ tags:
   - "分层检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PERA: Polarity-Aware Example Retrieval-Augmented Framework for Peer Review Rebuttal Generation
 
+**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/](https://papernotes.org/AAAI2027/information_retrieval/pera_polarity-aware_example_retrieval-augmented_framework_for_peer_review_rebutt/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.10478](https://arxiv.org/abs/2612.10478)  
 **领域**: 信息检索/RAG  

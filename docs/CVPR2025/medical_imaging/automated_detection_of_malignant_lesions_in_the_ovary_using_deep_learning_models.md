@@ -14,8 +14,12 @@ tags:
   - "Integrated Gradients"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/automated_detection_of_malignant_lesions_in_the_ovary_using_deep_learning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Detection of Malignant Lesions in the Ovary Using Deep Learning Models and XAI
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/automated_detection_of_malignant_lesions_in_the_ovary_using_deep_learning_models/](https://papernotes.org/CVPR2025/medical_imaging/automated_detection_of_malignant_lesions_in_the_ovary_using_deep_learning_models/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.11818](https://arxiv.org/abs/2603.11818)  
 **代码**: 未公开  

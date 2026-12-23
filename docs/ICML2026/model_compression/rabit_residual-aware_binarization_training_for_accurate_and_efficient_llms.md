@@ -13,8 +13,12 @@ tags:
   - "matmul-free 推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/rabit_residual-aware_binarization_training_for_accurate_and_efficient_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RaBiT: Residual-Aware Binarization Training for Accurate and Efficient LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/rabit_residual-aware_binarization_training_for_accurate_and_efficient_llms/](https://papernotes.org/ICML2026/model_compression/rabit_residual-aware_binarization_training_for_accurate_and_efficient_llms/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.05367](https://arxiv.org/abs/2602.05367)  
 **代码**: 待确认  

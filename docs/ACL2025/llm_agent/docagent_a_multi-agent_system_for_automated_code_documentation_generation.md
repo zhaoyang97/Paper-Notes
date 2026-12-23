@@ -13,8 +13,12 @@ tags:
   - "代码理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/docagent_a_multi-agent_system_for_automated_code_documentation_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DocAgent: A Multi-Agent System for Automated Code Documentation Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/docagent_a_multi-agent_system_for_automated_code_documentation_generation/](https://papernotes.org/ACL2025/llm_agent/docagent_a_multi-agent_system_for_automated_code_documentation_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.08725](https://arxiv.org/abs/2504.08725)  
 **代码**: [有](https://github.com/facebookresearch/DocAgent)  

@@ -13,8 +13,12 @@ tags:
   - "数据质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/stabilizing_self-consuming_diffusion_models_with_latent_space_filtering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stabilizing Self-Consuming Diffusion Models with Latent Space Filtering
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/stabilizing_self-consuming_diffusion_models_with_latent_space_filtering/](https://papernotes.org/AAAI2026/image_generation/stabilizing_self-consuming_diffusion_models_with_latent_space_filtering/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.12742](https://arxiv.org/abs/2511.12742)  
 **作者**: Zhongteng Cai, Yaxuan Wang, Yang Liu, Xueru Zhang  

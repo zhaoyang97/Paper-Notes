@@ -13,8 +13,12 @@ tags:
   - "参考模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/sstoken_self-modulated_and_semantic-aware_token_selection_for_llm_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ssToken: Self-modulated and Semantic-aware Token Selection for LLM Fine-tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/sstoken_self-modulated_and_semantic-aware_token_selection_for_llm_fine-tuning/](https://papernotes.org/ICLR2026/llm_pretraining/sstoken_self-modulated_and_semantic-aware_token_selection_for_llm_fine-tuning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wZ4UoRKDNa](https://openreview.net/forum?id=wZ4UoRKDNa)  
 **代码**: https://github.com/jianke0604/ssToken  

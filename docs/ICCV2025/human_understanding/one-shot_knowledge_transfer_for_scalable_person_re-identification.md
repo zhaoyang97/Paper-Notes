@@ -13,8 +13,12 @@ tags:
   - "一次性计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/one-shot_knowledge_transfer_for_scalable_person_re-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Shot Knowledge Transfer for Scalable Person Re-Identification
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/one-shot_knowledge_transfer_for_scalable_person_re-identification/](https://papernotes.org/ICCV2025/human_understanding/one-shot_knowledge_transfer_for_scalable_person_re-identification/)  
 **会议**: ICCV 2025  
 **arXiv**: [2511.06016](https://arxiv.org/abs/2511.06016)  
 **代码**: 无  

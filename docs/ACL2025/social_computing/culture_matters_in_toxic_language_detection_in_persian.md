@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/culture_matters_in_toxic_language_detection_in_persian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Culture Matters in Toxic Language Detection in Persian
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/culture_matters_in_toxic_language_detection_in_persian/](https://papernotes.org/ACL2025/social_computing/culture_matters_in_toxic_language_detection_in_persian/)  
 **会议**: ACL 2025 (Main Track)  
 **arXiv**: [2506.03458](https://arxiv.org/abs/2506.03458)  
 **代码**: 无  

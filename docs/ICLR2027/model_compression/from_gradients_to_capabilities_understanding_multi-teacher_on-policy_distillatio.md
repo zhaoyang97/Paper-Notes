@@ -13,8 +13,12 @@ tags:
   - "参数更新分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Gradients to Capabilities: Understanding Multi-Teacher On-Policy Distillation
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/](https://papernotes.org/ICLR2027/model_compression/from_gradients_to_capabilities_understanding_multi-teacher_on-policy_distillatio/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02179](https://arxiv.org/abs/2610.02179)  
 **OpenReview**: [https://openreview.net/forum?id=kqCLUujaMh](https://openreview.net/forum?id=kqCLUujaMh)  

@@ -13,8 +13,12 @@ tags:
   - "符号接地"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/enc-bench_a_benchmark_for_evaluating_multimodal_large_language_models_in_electro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ENC-Bench: A Benchmark for Evaluating MLLMs in Electronic Navigational Chart Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/enc-bench_a_benchmark_for_evaluating_multimodal_large_language_models_in_electro/](https://papernotes.org/CVPR2026/multimodal_vlm/enc-bench_a_benchmark_for_evaluating_multimodal_large_language_models_in_electro/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22763](https://arxiv.org/abs/2603.22763)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "约束分类系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/cfbench_a_comprehensive_constraints-following_benchmark_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CFBench: A Comprehensive Constraints-Following Benchmark for LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/cfbench_a_comprehensive_constraints-following_benchmark_for_llms/](https://papernotes.org/ACL2025/llm_evaluation/cfbench_a_comprehensive_constraints-following_benchmark_for_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.01122](https://arxiv.org/abs/2408.01122)  
 **代码**: 未公开（论文称将发布）  

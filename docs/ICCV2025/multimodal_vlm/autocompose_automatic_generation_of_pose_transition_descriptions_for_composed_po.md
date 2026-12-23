@@ -13,8 +13,12 @@ tags:
   - "Data Annotation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/autocompose_automatic_generation_of_pose_transition_descriptions_for_composed_po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoComPose: Automatic Generation of Pose Transition Descriptions for Composed Pose Retrieval Using Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/autocompose_automatic_generation_of_pose_transition_descriptions_for_composed_po/](https://papernotes.org/ICCV2025/multimodal_vlm/autocompose_automatic_generation_of_pose_transition_descriptions_for_composed_po/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.22884](https://arxiv.org/abs/2503.22884)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "绝对可解释指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/enhanced_generative_model_evaluation_with_clipped_density_and_coverage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhanced Generative Model Evaluation with Clipped Density and Coverage
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/enhanced_generative_model_evaluation_with_clipped_density_and_coverage/](https://papernotes.org/ICLR2026/image_generation/enhanced_generative_model_evaluation_with_clipped_density_and_coverage/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cwOSdyuNh6](https://openreview.net/forum?id=cwOSdyuNh6)  
 **代码**: https://github.com/nicolassalvy/ClippedDensityCoverage  

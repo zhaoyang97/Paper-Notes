@@ -12,8 +12,12 @@ tags:
   - "反事实引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/physvid_physics_aware_local_conditioning_for_generative_video_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysVid: Physics Aware Local Conditioning for Generative Video
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/physvid_physics_aware_local_conditioning_for_generative_video_models/](https://papernotes.org/CVPR2026/video_generation/physvid_physics_aware_local_conditioning_for_generative_video_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26285](https://arxiv.org/abs/2603.26285)  
 **代码**: [项目页](https://5aurabhpathak.github.io/PhysVid)  

@@ -13,8 +13,12 @@ tags:
   - "SE(3) 等变扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_joint_diffusion_model_with_pre-trained_priors_for_rna_sequence-structure_co-de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Joint Diffusion Model with Pre-Trained Priors for RNA Sequence-Structure Co-Design
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_joint_diffusion_model_with_pre-trained_priors_for_rna_sequence-structure_co-de/](https://papernotes.org/ICLR2026/computational_biology/a_joint_diffusion_model_with_pre-trained_priors_for_rna_sequence-structure_co-de/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cpc63YrVWN](https://openreview.net/forum?id=cpc63YrVWN)  
 **代码**: 待确认  

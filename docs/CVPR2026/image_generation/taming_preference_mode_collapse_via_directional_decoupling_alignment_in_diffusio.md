@@ -13,8 +13,12 @@ tags:
   - "生成多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/taming_preference_mode_collapse_via_directional_decoupling_alignment_in_diffusio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Preference Mode Collapse via Directional Decoupling Alignment in Diffusion Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/taming_preference_mode_collapse_via_directional_decoupling_alignment_in_diffusio/](https://papernotes.org/CVPR2026/image_generation/taming_preference_mode_collapse_via_directional_decoupling_alignment_in_diffusio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.24146](https://arxiv.org/abs/2512.24146)  
 **代码**: 无  

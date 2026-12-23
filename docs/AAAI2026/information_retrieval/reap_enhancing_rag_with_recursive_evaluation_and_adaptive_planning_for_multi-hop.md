@@ -13,8 +13,12 @@ tags:
   - "多任务微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/reap_enhancing_rag_with_recursive_evaluation_and_adaptive_planning_for_multi-hop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REAP: Enhancing RAG with Recursive Evaluation and Adaptive Planning for Multi-Hop Question Answering
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/reap_enhancing_rag_with_recursive_evaluation_and_adaptive_planning_for_multi-hop/](https://papernotes.org/AAAI2026/information_retrieval/reap_enhancing_rag_with_recursive_evaluation_and_adaptive_planning_for_multi-hop/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09966](https://arxiv.org/abs/2511.09966)  
 **代码**: [https://github.com/Deus-Glen/REAP](https://github.com/Deus-Glen/REAP)  

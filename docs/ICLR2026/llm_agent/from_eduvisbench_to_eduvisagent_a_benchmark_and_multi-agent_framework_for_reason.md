@@ -13,8 +13,12 @@ tags:
   - "LVLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/from_eduvisbench_to_eduvisagent_a_benchmark_and_multi-agent_framework_for_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From EduVisBench to EduVisAgent: A Benchmark and Multi-Agent Framework for Reasoning-Driven Pedagogical Visualization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/from_eduvisbench_to_eduvisagent_a_benchmark_and_multi-agent_framework_for_reason/](https://papernotes.org/ICLR2026/llm_agent/from_eduvisbench_to_eduvisagent_a_benchmark_and_multi-agent_framework_for_reason/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FVCpV04ZRe](https://openreview.net/forum?id=FVCpV04ZRe)  
 **代码**: [github.com/aiming-lab/EduVisBench](https://github.com/aiming-lab/EduVisBench) / [github.com/aiming-lab/EduVisAgent](https://github.com/aiming-lab/EduVisAgent)  

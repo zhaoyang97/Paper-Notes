@@ -15,8 +15,12 @@ tags:
   - "算法多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/rethinking_code_similarity_for_automated_algorithm_design_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Code Similarity for Automated Algorithm Design with LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/rethinking_code_similarity_for_automated_algorithm_design_with_llms/](https://papernotes.org/ICLR2026/llm_nlp/rethinking_code_similarity_for_automated_algorithm_design_with_llms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.02787](https://arxiv.org/abs/2603.02787) ⚠️ arXiv 号与代码链接存疑，以原文为准  
 **代码**: [https://github.com/RayZhhh/behavesim](https://github.com/RayZhhh/behavesim)  

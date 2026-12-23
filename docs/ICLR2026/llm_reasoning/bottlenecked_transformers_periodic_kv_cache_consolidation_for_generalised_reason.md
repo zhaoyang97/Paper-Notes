@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/bottlenecked_transformers_periodic_kv_cache_consolidation_for_generalised_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bottlenecked Transformers: Periodic KV Cache Consolidation for Generalised Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/bottlenecked_transformers_periodic_kv_cache_consolidation_for_generalised_reason/](https://papernotes.org/ICLR2026/llm_reasoning/bottlenecked_transformers_periodic_kv_cache_consolidation_for_generalised_reason/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fWgKnl4itC](https://openreview.net/forum?id=fWgKnl4itC)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "位姿估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/magshield_towards_better_robustness_in_sparse_inertial_motion_capture_under_magn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagShield: Towards Better Robustness in Sparse Inertial Motion Capture Under Magnetic Disturbances
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/magshield_towards_better_robustness_in_sparse_inertial_motion_capture_under_magn/](https://papernotes.org/ICCV2025/human_understanding/magshield_towards_better_robustness_in_sparse_inertial_motion_capture_under_magn/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.22907](https://arxiv.org/abs/2506.22907)  
 **代码**: 即将公开  

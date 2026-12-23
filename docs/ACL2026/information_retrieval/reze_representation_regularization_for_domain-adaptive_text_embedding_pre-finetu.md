@@ -13,8 +13,12 @@ tags:
   - "负迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/reze_representation_regularization_for_domain-adaptive_text_embedding_pre-finetu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REZE: Representation Regularization for Domain-adaptive Text Embedding Pre-finetuning
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/reze_representation_regularization_for_domain-adaptive_text_embedding_pre-finetu/](https://papernotes.org/ACL2026/information_retrieval/reze_representation_regularization_for_domain-adaptive_text_embedding_pre-finetu/)  
 **会议**: ACL2026  
 **arXiv**: [2604.17257](https://arxiv.org/abs/2604.17257)  
 **代码**: 论文正文未给出公开仓库链接  

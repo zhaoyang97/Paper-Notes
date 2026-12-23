@@ -13,8 +13,12 @@ tags:
   - "Wasserstein gradient flow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/condition_errors_refinement_in_autoregressive_image_generation_with_diffusion_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Condition Errors Refinement in Autoregressive Image Generation with Diffusion Loss
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/condition_errors_refinement_in_autoregressive_image_generation_with_diffusion_lo/](https://papernotes.org/ICLR2026/image_generation/condition_errors_refinement_in_autoregressive_image_generation_with_diffusion_lo/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.07022](https://arxiv.org/abs/2602.07022)  
 **代码**: 无  

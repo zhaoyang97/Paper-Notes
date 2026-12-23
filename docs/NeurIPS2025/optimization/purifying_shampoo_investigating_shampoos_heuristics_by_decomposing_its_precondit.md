@@ -13,8 +13,12 @@ tags:
   - "特征基自适应更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/purifying_shampoo_investigating_shampoos_heuristics_by_decomposing_its_precondit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Purifying Shampoo: Investigating Shampoo's Heuristics by Decomposing its Preconditioner
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/purifying_shampoo_investigating_shampoos_heuristics_by_decomposing_its_precondit/](https://papernotes.org/NeurIPS2025/optimization/purifying_shampoo_investigating_shampoos_heuristics_by_decomposing_its_precondit/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03595](https://arxiv.org/abs/2506.03595)  
 **代码**: 暂无  

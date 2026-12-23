@@ -14,8 +14,12 @@ tags:
   - "Top-p路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/how_many_experts_are_enough_towards_optimal_semantic_specialization_for_mixture-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Many Experts Are Enough? Towards Optimal Semantic Specialization for Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/how_many_experts_are_enough_towards_optimal_semantic_specialization_for_mixture-/](https://papernotes.org/AAAI2026/llm_efficiency/how_many_experts_are_enough_towards_optimal_semantic_specialization_for_mixture-/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.19765](https://arxiv.org/abs/2512.19765)  
 **作者**: Sumin Park, Noseong Park  

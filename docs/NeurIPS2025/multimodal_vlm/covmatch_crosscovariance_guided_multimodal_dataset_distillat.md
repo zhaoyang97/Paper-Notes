@@ -14,8 +14,12 @@ tags:
   - "data efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/covmatch_crosscovariance_guided_multimodal_dataset_distillat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CovMatch: Cross-Covariance Guided Multimodal Dataset Distillation with Trainable Text Encoder
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/covmatch_crosscovariance_guided_multimodal_dataset_distillat/](https://papernotes.org/NeurIPS2025/multimodal_vlm/covmatch_crosscovariance_guided_multimodal_dataset_distillat/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18583](https://arxiv.org/abs/2510.18583)  
 **代码**: 未提及  

@@ -13,8 +13,12 @@ tags:
   - "可解释表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/spatially_informed_autoencoders_for_interpretable_visual_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatially Informed Autoencoders for Interpretable Visual Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/spatially_informed_autoencoders_for_interpretable_visual_representation_learning/](https://papernotes.org/ICLR2026/self_supervised/spatially_informed_autoencoders_for_interpretable_visual_representation_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=09YSBymX6O](https://openreview.net/forum?id=09YSBymX6O)  
 **代码**: https://git.mpi-cbg.de/mosaic/software/machine-learning/si-vae  

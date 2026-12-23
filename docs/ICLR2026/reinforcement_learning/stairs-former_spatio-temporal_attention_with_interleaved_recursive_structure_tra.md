@@ -13,8 +13,12 @@ tags:
   - "部分可观测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/stairs-former_spatio-temporal_attention_with_interleaved_recursive_structure_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAIRS-Former: Spatio-Temporal Attention with Interleaved Recursive Structure Transformer for Offline Multi-Task Multi-Agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/stairs-former_spatio-temporal_attention_with_interleaved_recursive_structure_tra/](https://papernotes.org/ICLR2026/reinforcement_learning/stairs-former_spatio-temporal_attention_with_interleaved_recursive_structure_tra/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Biz1vpQeLI](https://openreview.net/forum?id=Biz1vpQeLI)  
 **代码**: [https://github.com/Jiwonjeon9603/Stairs-Former](https://github.com/Jiwonjeon9603/Stairs-Former)  

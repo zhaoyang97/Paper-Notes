@@ -14,8 +14,12 @@ tags:
   - "拓扑熵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/gradient_descent_with_large_step_sizes_chaos_and_fractal_convergence_region/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Descent with Large Step Sizes: Chaos and Fractal Convergence Region
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/gradient_descent_with_large_step_sizes_chaos_and_fractal_convergence_region/](https://papernotes.org/ICLR2026/optimization/gradient_descent_with_large_step_sizes_chaos_and_fractal_convergence_region/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wsxGCaBjWC](https://openreview.net/forum?id=wsxGCaBjWC)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "DINOv2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/harnessing_the_power_of_foundation_models_for_accurate_material_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing the Power of Foundation Models for Accurate Material Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/harnessing_the_power_of_foundation_models_for_accurate_material_classification/](https://papernotes.org/CVPR2026/self_supervised/harnessing_the_power_of_foundation_models_for_accurate_material_classification/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Harnessing_the_Power_of_Foundation_Models_for_Accurate_Material_Classification_CVPR_2026_paper.html)  
 **代码**: 无  

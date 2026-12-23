@@ -13,8 +13,12 @@ tags:
   - "特征解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/divide_and_conquer_decoupled_representation_alignment_for_multimodal_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide and Conquer: Decoupled Representation Alignment for Multimodal World Models
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/divide_and_conquer_decoupled_representation_alignment_for_multimodal_world_model/](https://papernotes.org/ECCV2026/image_generation/divide_and_conquer_decoupled_representation_alignment_for_multimodal_world_model/)  
 **会议**: ECCV 2026  
 **arXiv**: [2605.01896](https://arxiv.org/abs/2605.01896)  
 **代码**: 暂无  

@@ -13,8 +13,12 @@ tags:
   - "Pareto optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/beyond_majority_voting_towards_fine-grained_and_more_reliable_reward_signal_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Majority Voting: Towards Fine-grained and More Reliable Reward Signal for Test-Time Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/beyond_majority_voting_towards_fine-grained_and_more_reliable_reward_signal_for_/](https://papernotes.org/ACL2026/reinforcement_learning/beyond_majority_voting_towards_fine-grained_and_more_reliable_reward_signal_for_/)  
 **会议**: ACL 2026  
 **arXiv**: [2512.15146](https://arxiv.org/abs/2512.15146)  
 **代码**: <https://github.com/szu-tera/SCOPE>  

@@ -14,8 +14,12 @@ tags:
   - "pass^4"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCPMark: A Benchmark for Stress-Testing Realistic and Comprehensive MCP Use
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use/](https://papernotes.org/ICLR2026/llm_agent/mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uobROwBsJm](https://openreview.net/forum?id=uobROwBsJm)  
 **代码**: [eval-sys/mcpmark](https://github.com/eval-sys/mcpmark) · [mcpmark.ai](https://mcpmark.ai)  

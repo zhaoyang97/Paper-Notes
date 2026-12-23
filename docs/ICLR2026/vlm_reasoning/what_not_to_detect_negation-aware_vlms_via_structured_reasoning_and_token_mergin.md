@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What "Not" to Detect: Negation-Aware VLMs via Structured Reasoning and Token Merging
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin/](https://papernotes.org/ICLR2026/vlm_reasoning/what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin/)  
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: 暂未提供  

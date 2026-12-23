@@ -13,8 +13,12 @@ tags:
   - "BEIR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/unite_uncertainty-based_iterative_document_sampling_for_domain_adaptation_in_inf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnIte: Uncertainty-based Iterative Document Sampling for Domain Adaptation in Information Retrieval
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/unite_uncertainty-based_iterative_document_sampling_for_domain_adaptation_in_inf/](https://papernotes.org/ACL2026/information_retrieval/unite_uncertainty-based_iterative_document_sampling_for_domain_adaptation_in_inf/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.25142](https://arxiv.org/abs/2604.25142)  
 **代码**: https://github.com/ldilab/UnIte  

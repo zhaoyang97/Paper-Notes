@@ -12,8 +12,12 @@ tags:
   - "谱聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TANGO: Clustering with Typicality-Aware Nonlocal Mode-Seeking and Graph-Cut Optimization
 
+**网页版**: [https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/](https://papernotes.org/ICML2025/others/tango_clustering_with_typicality-aware_nonlocal_mode-seeking_and_graph-cut_optim/)  
 **会议**: ICML2025  
 **arXiv**: [2408.10084](https://arxiv.org/abs/2408.10084)  
 **代码**: [GitHub](https://github.com/SWJTU-ML/TANGO_code)  

@@ -13,8 +13,12 @@ tags:
   - "大视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/causally-grounded_dual-path_attention_intervention_for_objec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causally-Grounded Dual-Path Attention Intervention for Object Hallucination Mitigation in LVLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/causally-grounded_dual-path_attention_intervention_for_objec/](https://papernotes.org/AAAI2026/hallucination/causally-grounded_dual-path_attention_intervention_for_objec/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09018](https://arxiv.org/abs/2511.09018)  
 **代码**: [https://github.com/CikZ2023/OWL](https://github.com/CikZ2023/OWL)  

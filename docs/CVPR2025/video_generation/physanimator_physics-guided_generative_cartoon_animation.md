@@ -13,8 +13,12 @@ tags:
   - "草图引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/physanimator_physics-guided_generative_cartoon_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysAnimator: Physics-Guided Generative Cartoon Animation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/physanimator_physics-guided_generative_cartoon_animation/](https://papernotes.org/CVPR2025/video_generation/physanimator_physics-guided_generative_cartoon_animation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.16550](https://arxiv.org/abs/2501.16550)  
 **代码**: [项目页面](https://xpandora.github.io/PhysAnimator/)  

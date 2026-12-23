@@ -13,8 +13,12 @@ tags:
   - "style debiasing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/social_computing/factguard_event-centric_and_commonsense-guided_fake_news_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FactGuard: Event-Centric and Commonsense-Guided Fake News Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/social_computing/factguard_event-centric_and_commonsense-guided_fake_news_detection/](https://papernotes.org/AAAI2026/social_computing/factguard_event-centric_and_commonsense-guided_fake_news_detection/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.10281](https://arxiv.org/abs/2511.10281)  
 **代码**: [ryliu68/FACTGUARD](https://github.com/ryliu68/FACTGUARD)  

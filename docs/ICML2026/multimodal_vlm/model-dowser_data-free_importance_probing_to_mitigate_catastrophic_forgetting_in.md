@@ -13,8 +13,12 @@ tags:
   - "数据无关探测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/model-dowser_data-free_importance_probing_to_mitigate_catastrophic_forgetting_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model-Dowser: Data-Free Importance Probing to Mitigate Catastrophic Forgetting in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/model-dowser_data-free_importance_probing_to_mitigate_catastrophic_forgetting_in/](https://papernotes.org/ICML2026/multimodal_vlm/model-dowser_data-free_importance_probing_to_mitigate_catastrophic_forgetting_in/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.04509](https://arxiv.org/abs/2602.04509)  
 **代码**: 暂无  

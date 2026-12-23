@@ -13,8 +13,12 @@ tags:
   - "logit操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/decovec_building_decoding_space_based_task_vector_for_large_language_models_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeCoVec: Building Decoding Space based Task Vector for Large Language Models via In-Context Learning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/decovec_building_decoding_space_based_task_vector_for_large_language_models_via_/](https://papernotes.org/ACL2026/llm_nlp/decovec_building_decoding_space_based_task_vector_for_large_language_models_via_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.11129](https://arxiv.org/abs/2604.11129)  
 **代码**: [GitHub](https://github.com/szu-tera/DeCoVec)  

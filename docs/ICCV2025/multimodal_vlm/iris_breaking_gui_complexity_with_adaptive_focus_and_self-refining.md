@@ -13,8 +13,12 @@ tags:
   - "元素定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/iris_breaking_gui_complexity_with_adaptive_focus_and_self-refining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iris: Breaking GUI Complexity with Adaptive Focus and Self-Refining
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/iris_breaking_gui_complexity_with_adaptive_focus_and_self-refining/](https://papernotes.org/ICCV2025/multimodal_vlm/iris_breaking_gui_complexity_with_adaptive_focus_and_self-refining/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.10342](https://arxiv.org/abs/2412.10342)  
 **代码**: 无  

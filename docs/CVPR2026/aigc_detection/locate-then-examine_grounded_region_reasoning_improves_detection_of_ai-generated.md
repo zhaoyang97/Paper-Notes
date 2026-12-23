@@ -13,8 +13,12 @@ tags:
   - "可解释取证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/locate-then-examine_grounded_region_reasoning_improves_detection_of_ai-generated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locate-Then-Examine: Grounded Region Reasoning Improves Detection of AI-Generated Images
 
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/locate-then-examine_grounded_region_reasoning_improves_detection_of_ai-generated/](https://papernotes.org/CVPR2026/aigc_detection/locate-then-examine_grounded_region_reasoning_improves_detection_of_ai-generated/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Locate-Then-Examine_Grounded_Region_Reasoning_Improves_Detection_of_AI-Generated_Images_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "记忆压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/rmaat_astrocyte-inspired_memory_compression_and_replay_for_efficient_long-contex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RMAAT: Astrocyte-Inspired Memory Compression and Replay for Efficient Long-Context Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/rmaat_astrocyte-inspired_memory_compression_and_replay_for_efficient_long-contex/](https://papernotes.org/ICLR2026/llm_efficiency/rmaat_astrocyte-inspired_memory_compression_and_replay_for_efficient_long-contex/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sTkJdbVxsI](https://openreview.net/forum?id=sTkJdbVxsI)  
 **代码**: https://github.com/NeuroCompLab-psu/RMAAT.git  

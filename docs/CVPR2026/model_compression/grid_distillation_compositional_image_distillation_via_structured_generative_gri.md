@@ -13,8 +13,12 @@ tags:
   - "网格构图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/grid_distillation_compositional_image_distillation_via_structured_generative_gri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grid Distillation: Compositional Image Distillation via Structured Generative Grids
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/grid_distillation_compositional_image_distillation_via_structured_generative_gri/](https://papernotes.org/CVPR2026/model_compression/grid_distillation_compositional_image_distillation_via_structured_generative_gri/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Das_Grid_Distillation_Compositional_Image_Distillation_via_Structured_Generative_Grids_CVPR_2026_paper.html)  
 **代码**: 待确认  

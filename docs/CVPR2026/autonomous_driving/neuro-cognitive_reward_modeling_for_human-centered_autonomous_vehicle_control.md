@@ -13,8 +13,12 @@ tags:
   - "碰撞避免"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/neuro-cognitive_reward_modeling_for_human-centered_autonomous_vehicle_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neuro-Cognitive Reward Modeling for Human-Centered Autonomous Vehicle Control
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/neuro-cognitive_reward_modeling_for_human-centered_autonomous_vehicle_control/](https://papernotes.org/CVPR2026/autonomous_driving/neuro-cognitive_reward_modeling_for_human-centered_autonomous_vehicle_control/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_Neuro-Cognitive_Reward_Modeling_for_Human-Centered_Autonomous_Vehicle_Control_CVPR_2026_paper.html)  
 **代码**: 项目页 https://alex95gogo.github.io/Cognitive-Reward/  

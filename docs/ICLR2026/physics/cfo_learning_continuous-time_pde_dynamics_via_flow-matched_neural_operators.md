@@ -13,8 +13,12 @@ tags:
   - "时间分辨率不变性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/cfo_learning_continuous-time_pde_dynamics_via_flow-matched_neural_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CFO: Learning Continuous-Time PDE Dynamics via Flow-Matched Neural Operators
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/cfo_learning_continuous-time_pde_dynamics_via_flow-matched_neural_operators/](https://papernotes.org/ICLR2026/physics/cfo_learning_continuous-time_pde_dynamics_via_flow-matched_neural_operators/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IQhaeSzyup](https://openreview.net/forum?id=IQhaeSzyup)  
 **代码**: https://github.com/shannon-hou/CFO_official  

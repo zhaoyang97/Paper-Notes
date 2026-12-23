@@ -13,8 +13,12 @@ tags:
   - "companding变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/learning_grouped_lattice_vector_quantizers_for_low-bit_llm_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Grouped Lattice Vector Quantizers for Low-Bit LLM Compression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/learning_grouped_lattice_vector_quantizers_for_low-bit_llm_compression/](https://papernotes.org/NeurIPS2025/model_compression/learning_grouped_lattice_vector_quantizers_for_low-bit_llm_compression/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20984](https://arxiv.org/abs/2510.20984)  
 **代码**: [GitHub](https://github.com/xzhang9308/GLVQ)  

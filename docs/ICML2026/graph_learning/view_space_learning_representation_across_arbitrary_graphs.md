@@ -12,8 +12,12 @@ tags:
   - "视图空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/view_space_learning_representation_across_arbitrary_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # View Space：跨任意图的表示学习
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/view_space_learning_representation_across_arbitrary_graphs/](https://papernotes.org/ICML2026/graph_learning/view_space_learning_representation_across_arbitrary_graphs/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.11561](https://arxiv.org/abs/2512.11561)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/agentic_monte_carlo_simulating_reinforcement_learning_for_black-box_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Monte Carlo: Simulating Reinforcement Learning for Black-Box Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/agentic_monte_carlo_simulating_reinforcement_learning_for_black-box_agents/](https://papernotes.org/ICML2026/llm_agent/agentic_monte_carlo_simulating_reinforcement_learning_for_black-box_agents/)  
 **会议**: ICML2026  
 **arXiv**: [2606.05296](https://arxiv.org/abs/2606.05296)  
 **代码**: https://github.com/layer6ai-labs/Agentic-Monte-Carlo  

@@ -13,8 +13,12 @@ tags:
   - "多模态数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/humaps-4d_a_multimodal_dataset_for_human_motion_analysis_with_physiological_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HUMAPS-4D: A Multimodal Dataset for HUman Motion Analysis with Physiological and Semantic informations
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/humaps-4d_a_multimodal_dataset_for_human_motion_analysis_with_physiological_and_/](https://papernotes.org/CVPR2026/human_understanding/humaps-4d_a_multimodal_dataset_for_human_motion_analysis_with_physiological_and_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dabrowski_HUMAPS-4D_A_Multimodal_Dataset_for_HUman_Motion_Analysis_with_Physiological_CVPR_2026_paper.html)  
 **代码**: 数据集主页 https://humaps4d.wp.imt.fr/（受控授权访问）  

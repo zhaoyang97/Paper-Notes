@@ -13,8 +13,12 @@ tags:
   - "维度无关性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/learning_dynamics_of_zeroth-order_optimization_a_kernel_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Dynamics of Zeroth-Order Optimization: A Kernel Perspective
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/learning_dynamics_of_zeroth-order_optimization_a_kernel_perspective/](https://papernotes.org/ICML2026/optimization/learning_dynamics_of_zeroth-order_optimization_a_kernel_perspective/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.03373](https://arxiv.org/abs/2605.03373)  
 **代码**: 未提及  

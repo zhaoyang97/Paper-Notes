@@ -12,8 +12,12 @@ tags:
   - "频谱自回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/dctdiff_intriguing_properties_of_image_generative_modeling_in_the_dct_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCTdiff: Intriguing Properties of Image Generative Modeling in the DCT Space
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/dctdiff_intriguing_properties_of_image_generative_modeling_in_the_dct_space/](https://papernotes.org/ICML2025/image_generation/dctdiff_intriguing_properties_of_image_generative_modeling_in_the_dct_space/)  
 **会议**: ICML2025  
 **arXiv**: [2412.15032](https://arxiv.org/abs/2412.15032)  
 **代码**: [forever208/DCTdiff](https://github.com/forever208/DCTdiff)  

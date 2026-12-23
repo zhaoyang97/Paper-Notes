@@ -7,7 +7,12 @@ tags:
   - "时间序列"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/rating_quality_of_diverse_time_series_data_by_meta-learning_from_llm_judgment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rating Quality of Diverse Time Series Data by Meta-learning from LLM Judgment
+
+**网页版**: [https://papernotes.org/ICLR2026/time_series/rating_quality_of_diverse_time_series_data_by_meta-learning_from_llm_judgment/](https://papernotes.org/ICLR2026/time_series/rating_quality_of_diverse_time_series_data_by_meta-learning_from_llm_judgment/)  
 
 ## 一句话总结
 

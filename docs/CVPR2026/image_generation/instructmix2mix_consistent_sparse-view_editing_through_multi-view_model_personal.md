@@ -13,8 +13,12 @@ tags:
   - "跨视角注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/instructmix2mix_consistent_sparse-view_editing_through_multi-view_model_personal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InstructMix2Mix: Consistent Sparse-View Editing Through Multi-View Model Personalization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/instructmix2mix_consistent_sparse-view_editing_through_multi-view_model_personal/](https://papernotes.org/CVPR2026/image_generation/instructmix2mix_consistent_sparse-view_editing_through_multi-view_model_personal/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gilo_InstructMix2Mix_Consistent_Sparse-View_Editing_Through_Multi-View_Model_Personalization_CVPR_2026_paper.html)  
 **代码**: 项目页（论文提及，具体地址⚠️以原文为准）  

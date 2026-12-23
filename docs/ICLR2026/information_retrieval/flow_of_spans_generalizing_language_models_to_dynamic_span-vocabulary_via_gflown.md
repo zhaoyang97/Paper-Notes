@@ -13,8 +13,12 @@ tags:
   - "文本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/flow_of_spans_generalizing_language_models_to_dynamic_span-vocabulary_via_gflown/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow of Spans: Generalizing Language Models to Dynamic Span-Vocabulary via GFlowNets
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/flow_of_spans_generalizing_language_models_to_dynamic_span-vocabulary_via_gflown/](https://papernotes.org/ICLR2026/information_retrieval/flow_of_spans_generalizing_language_models_to_dynamic_span-vocabulary_via_gflown/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.10583](https://arxiv.org/abs/2602.10583)  
 **代码**: [GitHub](https://github.com/sappho-x/Flow-of-Spans)  

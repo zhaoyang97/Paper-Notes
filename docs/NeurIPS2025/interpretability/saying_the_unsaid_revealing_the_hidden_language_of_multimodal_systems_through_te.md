@@ -13,8 +13,12 @@ tags:
   - "测试时探测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/saying_the_unsaid_revealing_the_hidden_language_of_multimodal_systems_through_te/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saying the Unsaid: Revealing the Hidden Language of Multimodal Systems Through Telephone Games
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/saying_the_unsaid_revealing_the_hidden_language_of_multimodal_systems_through_te/](https://papernotes.org/NeurIPS2025/interpretability/saying_the_unsaid_revealing_the_hidden_language_of_multimodal_systems_through_te/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10690](https://arxiv.org/abs/2511.10690)  
 **代码**: 无  

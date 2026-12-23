@@ -13,8 +13,12 @@ tags:
   - "LLM-as-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/wildifeval_instruction_following_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildIFEval: Instruction Following in the Wild
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/wildifeval_instruction_following_in_the_wild/](https://papernotes.org/ACL2026/llm_evaluation/wildifeval_instruction_following_in_the_wild/)  
 **会议**: ACL2026  
 **arXiv**: [2503.06573](https://arxiv.org/abs/2503.06573)  
 **代码**: https://github.com/gililior/wild-if-eval-code  

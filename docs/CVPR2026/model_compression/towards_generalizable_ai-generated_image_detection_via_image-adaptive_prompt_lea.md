@@ -13,8 +13,12 @@ tags:
   - "伪造检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/towards_generalizable_ai-generated_image_detection_via_image-adaptive_prompt_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Generalizable AI-Generated Image Detection via Image-Adaptive Prompt Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/towards_generalizable_ai-generated_image_detection_via_image-adaptive_prompt_lea/](https://papernotes.org/CVPR2026/model_compression/towards_generalizable_ai-generated_image_detection_via_image-adaptive_prompt_lea/)  
 **会议**: CVPR 2026  
 **arXiv**: [2508.01603](https://arxiv.org/abs/2508.01603)  
 **代码**: 有  

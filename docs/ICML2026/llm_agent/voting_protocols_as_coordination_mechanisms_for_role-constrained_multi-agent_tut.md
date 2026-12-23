@@ -13,8 +13,12 @@ tags:
   - "协作 AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/voting_protocols_as_coordination_mechanisms_for_role-constrained_multi-agent_tut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Voting Protocols as Coordination Mechanisms for Role-Constrained Multi-Agent Tutoring Systems
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/voting_protocols_as_coordination_mechanisms_for_role-constrained_multi-agent_tut/](https://papernotes.org/ICML2026/llm_agent/voting_protocols_as_coordination_mechanisms_for_role-constrained_multi-agent_tut/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08030](https://arxiv.org/abs/2606.08030)  
 **代码**: 待确认  

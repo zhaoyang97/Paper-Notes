@@ -13,8 +13,12 @@ tags:
   - "遍历策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/spectral_informed_mamba_for_robust_point_cloud_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Informed Mamba for Robust Point Cloud Processing
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/spectral_informed_mamba_for_robust_point_cloud_processing/](https://papernotes.org/CVPR2025/3d_understanding/spectral_informed_mamba_for_robust_point_cloud_processing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.04953](https://arxiv.org/abs/2503.04953)  
 **代码**: [GitHub](https://github.com/AliBahri94/SI-Mamba.git)  

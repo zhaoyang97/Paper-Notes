@@ -15,8 +15,12 @@ tags:
   - "MiniCPM4.1"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/infllm-v2_dense-sparse_switchable_attention_for_seamless_short-to-long_adaptatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfLLM-V2: Dense-Sparse Switchable Attention for Seamless Short-to-Long Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/infllm-v2_dense-sparse_switchable_attention_for_seamless_short-to-long_adaptatio/](https://papernotes.org/ICLR2026/llm_efficiency/infllm-v2_dense-sparse_switchable_attention_for_seamless_short-to-long_adaptatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZzF9V0H6Vi](https://openreview.net/forum?id=ZzF9V0H6Vi)  
 **代码**: [https://github.com/OpenBMB/infllmv2_cuda_impl](https://github.com/OpenBMB/infllmv2_cuda_impl)  

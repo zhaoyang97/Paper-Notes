@@ -13,8 +13,12 @@ tags:
   - "无位姿重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/off_the_grid_detection_of_primitives_for_feed-forward_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Off The Grid: Detection of Primitives for Feed-Forward 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/off_the_grid_detection_of_primitives_for_feed-forward_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/off_the_grid_detection_of_primitives_for_feed-forward_3d_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.15508](https://arxiv.org/abs/2512.15508)  
 **代码**: [项目页面](https://arthurmoreau.github.io/OffTheGrid/)  

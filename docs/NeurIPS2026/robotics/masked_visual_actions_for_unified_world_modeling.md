@@ -13,8 +13,12 @@ tags:
   - "视频生成控制接口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/masked_visual_actions_for_unified_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Visual Actions for Unified World Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/masked_visual_actions_for_unified_world_modeling/](https://papernotes.org/NeurIPS2026/robotics/masked_visual_actions_for_unified_world_modeling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.19343](https://arxiv.org/abs/2607.19343)  
 **OpenReview**: [https://openreview.net/forum?id=VHMcZoypoo](https://openreview.net/forum?id=VHMcZoypoo)  

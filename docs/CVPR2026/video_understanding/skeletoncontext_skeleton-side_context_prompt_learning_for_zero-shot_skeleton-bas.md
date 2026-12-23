@@ -13,8 +13,12 @@ tags:
   - "关键部位解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/skeletoncontext_skeleton-side_context_prompt_learning_for_zero-shot_skeleton-bas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkeletonContext: Skeleton-side Context Prompt Learning for Zero-Shot Skeleton-based Action Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/skeletoncontext_skeleton-side_context_prompt_learning_for_zero-shot_skeleton-bas/](https://papernotes.org/CVPR2026/video_understanding/skeletoncontext_skeleton-side_context_prompt_learning_for_zero-shot_skeleton-bas/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.29692](https://arxiv.org/abs/2603.29692)  
 **代码**: [https://github.com/NingWang2049/skeletoncontext](https://github.com/NingWang2049/skeletoncontext)  

@@ -13,8 +13,12 @@ tags:
   - "长时序任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/flattening_hierarchies_with_policy_bootstrapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flattening Hierarchies with Policy Bootstrapping
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/flattening_hierarchies_with_policy_bootstrapping/](https://papernotes.org/NeurIPS2025/image_generation/flattening_hierarchies_with_policy_bootstrapping/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.14975](https://arxiv.org/abs/2505.14975)  
 **代码**: [https://johnlyzhou.github.io/saw/](https://johnlyzhou.github.io/saw/)  

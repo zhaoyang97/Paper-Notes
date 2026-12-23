@@ -13,8 +13,12 @@ tags:
   - "CIF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/end-to-end_contrastive_language-speech_pretraining_model_for_long-form_spoken_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-end Contrastive Language-Speech Pretraining Model For Long-form Spoken Question Answering
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/end-to-end_contrastive_language-speech_pretraining_model_for_long-form_spoken_qu/](https://papernotes.org/AAAI2026/audio_speech/end-to-end_contrastive_language-speech_pretraining_model_for_long-form_spoken_qu/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.09282](https://arxiv.org/abs/2511.09282)  
 **代码**: [193746/CLSR](https://github.com/193746/CLSR)  

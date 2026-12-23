@@ -13,8 +13,12 @@ tags:
   - "KL 代理目标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/fair-calib_frontier-aware_instability-reweighted_calibration_for_post-training_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAIR-Calib: Frontier-Aware Instability-Reweighted Calibration for Post-Training Quantization of Diffusion Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/fair-calib_frontier-aware_instability-reweighted_calibration_for_post-training_q/](https://papernotes.org/ICML2026/model_compression/fair-calib_frontier-aware_instability-reweighted_calibration_for_post-training_q/)  
 **会议**: ICML2026  
 **arXiv**: [2606.06547](https://arxiv.org/abs/2606.06547)  
 **代码**: 待确认  

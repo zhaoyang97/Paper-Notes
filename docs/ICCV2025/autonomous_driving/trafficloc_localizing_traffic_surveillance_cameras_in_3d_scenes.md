@@ -13,8 +13,12 @@ tags:
   - "6-DoF位姿估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/trafficloc_localizing_traffic_surveillance_cameras_in_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrafficLoc: Localizing Traffic Surveillance Cameras in 3D Scenes
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/trafficloc_localizing_traffic_surveillance_cameras_in_3d_scenes/](https://papernotes.org/ICCV2025/autonomous_driving/trafficloc_localizing_traffic_surveillance_cameras_in_3d_scenes/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.10308](https://arxiv.org/abs/2412.10308)  
 **代码**: [GitHub](https://tum-luk.github.io/projects/trafficloc/)  

@@ -13,8 +13,12 @@ tags:
   - "视觉推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/choice_benchmarking_the_remote_sensing_capabilities_of_large_vision-language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHOICE: Benchmarking the Remote Sensing Capabilities of Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/choice_benchmarking_the_remote_sensing_capabilities_of_large_vision-language_mod/](https://papernotes.org/NeurIPS2025/multimodal_vlm/choice_benchmarking_the_remote_sensing_capabilities_of_large_vision-language_mod/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.18145](https://arxiv.org/abs/2411.18145)  
 **代码**: [GitHub](https://github.com/xiaoan-whu/CHOICE)  

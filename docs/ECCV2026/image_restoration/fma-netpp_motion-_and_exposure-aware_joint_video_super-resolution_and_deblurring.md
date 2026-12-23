@@ -13,8 +13,12 @@ tags:
   - "层次化精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/fma-netpp_motion-_and_exposure-aware_joint_video_super-resolution_and_deblurring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FMA-Net++: Motion- and Exposure-Aware Joint Video Super-Resolution and Deblurring
 
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/fma-netpp_motion-_and_exposure-aware_joint_video_super-resolution_and_deblurring/](https://papernotes.org/ECCV2026/image_restoration/fma-netpp_motion-_and_exposure-aware_joint_video_super-resolution_and_deblurring/)  
 **会议**: ECCV 2026  
 **arXiv**: [2512.04390](https://arxiv.org/abs/2512.04390)  
 **代码**: 未开源  

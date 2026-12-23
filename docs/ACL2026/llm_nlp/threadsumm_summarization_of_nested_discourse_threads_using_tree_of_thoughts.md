@@ -13,8 +13,12 @@ tags:
   - "连贯性与覆盖性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/threadsumm_summarization_of_nested_discourse_threads_using_tree_of_thoughts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThreadSumm: Summarization of Nested Discourse Threads Using Tree of Thoughts
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/threadsumm_summarization_of_nested_discourse_threads_using_tree_of_thoughts/](https://papernotes.org/ACL2026/llm_nlp/threadsumm_summarization_of_nested_discourse_threads_using_tree_of_thoughts/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17648](https://arxiv.org/abs/2604.17648)  
 **代码**: 无  

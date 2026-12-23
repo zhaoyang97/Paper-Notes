@@ -13,8 +13,12 @@ tags:
   - "实例级控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CustomTex: High-fidelity Indoor Scene Texturing via Multi-Reference Customization
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/](https://papernotes.org/CVPR2026/3d_generation/customtex_high-fidelity_indoor_scene_texturing_via_multi-reference_customization/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19121](https://arxiv.org/abs/2603.19121)  
 **代码**: [https://chenweilinx.github.io/CustomTex/](https://chenweilinx.github.io/CustomTex/)  

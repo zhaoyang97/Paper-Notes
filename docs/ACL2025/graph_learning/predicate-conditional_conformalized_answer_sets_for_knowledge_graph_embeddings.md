@@ -13,8 +13,12 @@ tags:
   - "link prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/predicate-conditional_conformalized_answer_sets_for_knowledge_graph_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicate-Conditional Conformalized Answer Sets for Knowledge Graph Embeddings
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/predicate-conditional_conformalized_answer_sets_for_knowledge_graph_embeddings/](https://papernotes.org/ACL2025/graph_learning/predicate-conditional_conformalized_answer_sets_for_knowledge_graph_embeddings/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2505.16877](https://arxiv.org/abs/2505.16877)  
 **代码**: 有  

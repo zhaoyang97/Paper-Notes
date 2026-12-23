@@ -13,8 +13,12 @@ tags:
   - "关键点关联"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCAPE: A Simple and Strong Category-Agnostic Pose Estimator
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/](https://papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13483](https://arxiv.org/abs/2407.13483)  
 **代码**: [https://github.com/tiny-smart/SCAPE](https://github.com/tiny-smart/SCAPE)  

@@ -13,8 +13,12 @@ tags:
   - "冻结编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vfm-vae_vision_foundation_models_can_be_good_tokenizers_for_latent_diffusion_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VFM-VAE: Vision Foundation Models Can Be Good Tokenizers for Latent Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vfm-vae_vision_foundation_models_can_be_good_tokenizers_for_latent_diffusion_mod/](https://papernotes.org/CVPR2026/image_generation/vfm-vae_vision_foundation_models_can_be_good_tokenizers_for_latent_diffusion_mod/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.18457](https://arxiv.org/abs/2510.18457)  
 **代码**: 无  

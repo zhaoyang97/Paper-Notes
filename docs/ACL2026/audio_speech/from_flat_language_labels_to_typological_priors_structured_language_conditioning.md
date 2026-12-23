@@ -13,8 +13,12 @@ tags:
   - "低资源适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/from_flat_language_labels_to_typological_priors_structured_language_conditioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Flat Language Labels to Typological Priors: Structured Language Conditioning for Multilingual Speech-to-Speech Translation
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/from_flat_language_labels_to_typological_priors_structured_language_conditioning/](https://papernotes.org/ACL2026/audio_speech/from_flat_language_labels_to_typological_priors_structured_language_conditioning/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.16026](https://arxiv.org/abs/2605.16026)  
 **代码**: 无公开代码（缓存未提供仓库）  

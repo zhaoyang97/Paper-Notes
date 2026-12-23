@@ -13,8 +13,12 @@ tags:
   - "equidistribution"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/ugm2n_an_unsupervised_and_generalizable_mesh_movement_network_via_m-uniform_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UGM2N: An Unsupervised and Generalizable Mesh Movement Network via M-Uniform Loss
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/ugm2n_an_unsupervised_and_generalizable_mesh_movement_network_via_m-uniform_loss/](https://papernotes.org/NeurIPS2025/physics/ugm2n_an_unsupervised_and_generalizable_mesh_movement_network_via_m-uniform_loss/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.08615](https://arxiv.org/abs/2508.08615)  
 **代码**: 无  

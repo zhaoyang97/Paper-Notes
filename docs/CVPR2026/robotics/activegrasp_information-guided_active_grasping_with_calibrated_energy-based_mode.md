@@ -13,8 +13,12 @@ tags:
   - "模型校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/activegrasp_information-guided_active_grasping_with_calibrated_energy-based_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActiveGrasp: Information-Guided Active Grasping with Calibrated Energy-based Model
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/activegrasp_information-guided_active_grasping_with_calibrated_energy-based_mode/](https://papernotes.org/CVPR2026/robotics/activegrasp_information-guided_active_grasping_with_calibrated_energy-based_mode/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.12795](https://arxiv.org/abs/2511.12795)  
 **代码**: https://rpfey.github.io/activegrasp/ (项目主页)  

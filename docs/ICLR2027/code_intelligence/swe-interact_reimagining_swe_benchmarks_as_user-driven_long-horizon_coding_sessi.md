@@ -13,8 +13,12 @@ tags:
   - "长程编程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE-Interact: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions
 
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/](https://papernotes.org/ICLR2027/code_intelligence/swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.30573](https://arxiv.org/abs/2606.30573)  
 **代码**: [https://github.com/scaleapi/SWE-Interact](https://github.com/scaleapi/SWE-Interact)  

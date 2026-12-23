@@ -14,8 +14,12 @@ tags:
   - "自蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/granvit_a_fine-grained_vision_model_for_autoregressive_multimodal_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GranViT: A Fine-Grained Vision Model For Autoregressive Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/granvit_a_fine-grained_vision_model_for_autoregressive_multimodal_large_language/](https://papernotes.org/ICLR2026/multimodal_vlm/granvit_a_fine-grained_vision_model_for_autoregressive_multimodal_large_language/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dQ6LWE0LnG](https://openreview.net/forum?id=dQ6LWE0LnG)  
 **代码**: 待确认  

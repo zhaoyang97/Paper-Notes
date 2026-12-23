@@ -13,8 +13,12 @@ tags:
   - "块稀疏注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Addressing Corpus Knowledge Poisoning Attacks on RAG Using Sparse Attention
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/](https://papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/)  
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.1399/](https://aclanthology.org/2026.emnlp-main.1399/)  
 **代码**: [https://github.com/sagiede/SDAG](https://github.com/sagiede/SDAG)  

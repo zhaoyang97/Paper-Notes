@@ -13,8 +13,12 @@ tags:
   - "自适应质心"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/mind_the_gap_confidence_discrepancy_can_guide_federated_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: Confidence Discrepancy Can Guide Federated Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/optimization/mind_the_gap_confidence_discrepancy_can_guide_federated_semi-supervised_learning/](https://papernotes.org/CVPR2025/optimization/mind_the_gap_confidence_discrepancy_can_guide_federated_semi-supervised_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.13227](https://arxiv.org/abs/2503.13227)  
 **代码**: [https://github.com/Wakings/TABASCO](https://github.com/Wakings/TABASCO)  

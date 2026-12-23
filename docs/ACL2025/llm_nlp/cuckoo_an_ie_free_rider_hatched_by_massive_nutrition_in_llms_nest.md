@@ -13,8 +13,12 @@ tags:
   - "免费搭便车"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cuckoo_an_ie_free_rider_hatched_by_massive_nutrition_in_llms_nest/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cuckoo: An IE Free Rider Hatched by Massive Nutrition in LLM's Nest
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cuckoo_an_ie_free_rider_hatched_by_massive_nutrition_in_llms_nest/](https://papernotes.org/ACL2025/llm_nlp/cuckoo_an_ie_free_rider_hatched_by_massive_nutrition_in_llms_nest/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11275](https://arxiv.org/abs/2502.11275)  
 **代码**: [github](https://github.com/KomeijiForce/Cuckoo)  

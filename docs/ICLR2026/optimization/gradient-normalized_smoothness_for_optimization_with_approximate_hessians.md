@@ -14,8 +14,12 @@ tags:
   - "Fisher/Gauss-Newton"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/gradient-normalized_smoothness_for_optimization_with_approximate_hessians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Normalized Smoothness for Optimization with Approximate Hessians
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/gradient-normalized_smoothness_for_optimization_with_approximate_hessians/](https://papernotes.org/ICLR2026/optimization/gradient-normalized_smoothness_for_optimization_with_approximate_hessians/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Epu8Lm6VMK](https://openreview.net/forum?id=Epu8Lm6VMK)  
 **代码**: [https://github.com/epfml/grad-norm-smooth](https://github.com/epfml/grad-norm-smooth)  

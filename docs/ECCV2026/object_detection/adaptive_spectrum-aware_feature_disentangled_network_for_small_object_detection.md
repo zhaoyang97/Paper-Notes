@@ -13,8 +13,12 @@ tags:
   - "背景抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/adaptive_spectrum-aware_feature_disentangled_network_for_small_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Spectrum-Aware Feature Disentangled Network for Small Object Detection
 
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/adaptive_spectrum-aware_feature_disentangled_network_for_small_object_detection/](https://papernotes.org/ECCV2026/object_detection/adaptive_spectrum-aware_feature_disentangled_network_for_small_object_detection/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.29029](https://arxiv.org/abs/2606.29029)  
 **代码**: [https://github.com/ManOfStory/SFDNet](https://github.com/ManOfStory/SFDNet)  

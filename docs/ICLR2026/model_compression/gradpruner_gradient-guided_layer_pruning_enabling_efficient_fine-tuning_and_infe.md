@@ -13,8 +13,12 @@ tags:
   - "层合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/gradpruner_gradient-guided_layer_pruning_enabling_efficient_fine-tuning_and_infe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GradPruner: Gradient-guided Layer Pruning Enabling Efficient Fine-Tuning and Inference for LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/gradpruner_gradient-guided_layer_pruning_enabling_efficient_fine-tuning_and_infe/](https://papernotes.org/ICLR2026/model_compression/gradpruner_gradient-guided_layer_pruning_enabling_efficient_fine-tuning_and_infe/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bxzJorqyYM](https://openreview.net/forum?id=bxzJorqyYM)  
 **代码**: [https://github.com/secretflow/ACoLab/tree/main/PaperCode/GradPrune](https://github.com/secretflow/ACoLab/tree/main/PaperCode/GradPrune)  

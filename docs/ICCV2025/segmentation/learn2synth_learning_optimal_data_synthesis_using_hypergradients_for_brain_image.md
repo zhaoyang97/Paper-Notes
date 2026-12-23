@@ -13,8 +13,12 @@ tags:
   - "领域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/learn2synth_learning_optimal_data_synthesis_using_hypergradients_for_brain_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn2Synth: Learning Optimal Data Synthesis Using Hypergradients for Brain Image Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/learn2synth_learning_optimal_data_synthesis_using_hypergradients_for_brain_image/](https://papernotes.org/ICCV2025/segmentation/learn2synth_learning_optimal_data_synthesis_using_hypergradients_for_brain_image/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.16719](https://arxiv.org/abs/2411.16719)  
 **代码**: [https://github.com/HuXiaoling/Learn2Synth](https://github.com/HuXiaoling/Learn2Synth)  

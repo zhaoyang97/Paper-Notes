@@ -13,8 +13,12 @@ tags:
   - "优先级感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/turbo-ddcm_fast_and_flexible_zero-shot_diffusion-based_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turbo-DDCM: Fast and Flexible Zero-Shot Diffusion-Based Image Compression
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/turbo-ddcm_fast_and_flexible_zero-shot_diffusion-based_image_compression/](https://papernotes.org/ICLR2026/image_restoration/turbo-ddcm_fast_and_flexible_zero-shot_diffusion-based_image_compression/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eIF1QvC94Z](https://openreview.net/forum?id=eIF1QvC94Z)  
 **代码**: 见论文项目主页（有）  

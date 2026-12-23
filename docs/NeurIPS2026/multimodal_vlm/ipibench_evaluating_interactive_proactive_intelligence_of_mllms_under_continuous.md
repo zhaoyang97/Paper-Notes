@@ -13,8 +13,12 @@ tags:
   - "时间门控机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/ipibench_evaluating_interactive_proactive_intelligence_of_mllms_under_continuous/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IPIBench: Evaluating Interactive Proactive Intelligence of MLLMs under Continuous Streams
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/ipibench_evaluating_interactive_proactive_intelligence_of_mllms_under_continuous/](https://papernotes.org/NeurIPS2026/multimodal_vlm/ipibench_evaluating_interactive_proactive_intelligence_of_mllms_under_continuous/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.27074](https://arxiv.org/abs/2605.27074)  
 **论文**: [https://arxiv.org/abs/2605.27074](https://arxiv.org/abs/2605.27074)  

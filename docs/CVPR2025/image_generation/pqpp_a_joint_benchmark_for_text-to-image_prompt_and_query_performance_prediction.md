@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/pqpp_a_joint_benchmark_for_text-to-image_prompt_and_query_performance_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PQPP: A Joint Benchmark for Text-to-Image Prompt and Query Performance Prediction
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/pqpp_a_joint_benchmark_for_text-to-image_prompt_and_query_performance_prediction/](https://papernotes.org/CVPR2025/image_generation/pqpp_a_joint_benchmark_for_text-to-image_prompt_and_query_performance_prediction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.04746](https://arxiv.org/abs/2406.04746)  
 **代码**: [GitHub](https://github.com/Eduard6421/PQPP)  

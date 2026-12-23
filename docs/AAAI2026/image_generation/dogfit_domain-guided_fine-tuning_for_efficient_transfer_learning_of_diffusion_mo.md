@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/dogfit_domain-guided_fine-tuning_for_efficient_transfer_learning_of_diffusion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DogFit: Domain-guided Fine-tuning for Efficient Transfer Learning of Diffusion Models
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/dogfit_domain-guided_fine-tuning_for_efficient_transfer_learning_of_diffusion_mo/](https://papernotes.org/AAAI2026/image_generation/dogfit_domain-guided_fine-tuning_for_efficient_transfer_learning_of_diffusion_mo/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.05685](https://arxiv.org/abs/2508.05685)  
 **代码**: [GitHub](https://github.com/yaramohamadi/DogFit)  

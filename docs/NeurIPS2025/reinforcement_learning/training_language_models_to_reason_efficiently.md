@@ -12,8 +12,12 @@ tags:
   - "推理时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/training_language_models_to_reason_efficiently/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Language Models to Reason Efficiently
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/training_language_models_to_reason_efficiently/](https://papernotes.org/NeurIPS2025/reinforcement_learning/training_language_models_to_reason_efficiently/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.04463](https://arxiv.org/abs/2502.04463)  
 **代码**: [github.com/Zanette-Labs/efficient-reasoning](https://github.com/Zanette-Labs/efficient-reasoning)  

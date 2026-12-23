@@ -13,8 +13,12 @@ tags:
   - "学习型分类器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/no_one_fits_all_from_fixed_prompting_to_learned_routing_in_multilingual_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No One Fits All: From Fixed Prompting to Learned Routing in Multilingual LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/no_one_fits_all_from_fixed_prompting_to_learned_routing_in_multilingual_llms/](https://papernotes.org/ACL2026/multilingual_mt/no_one_fits_all_from_fixed_prompting_to_learned_routing_in_multilingual_llms/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.16937](https://arxiv.org/abs/2604.16937)  
 **代码**: 无  

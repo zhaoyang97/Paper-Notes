@@ -13,8 +13,12 @@ tags:
   - "思维链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/fevos_foresight_expression_video_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FeVOS: Foresight Expression Video Object Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/fevos_foresight_expression_video_object_segmentation/](https://papernotes.org/ECCV2026/segmentation/fevos_foresight_expression_video_object_segmentation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.25585](https://arxiv.org/abs/2606.25585)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "互信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/aligning_text_to_image_in_diffusion_models_is_easier_than_you_think/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Text to Image in Diffusion Models is Easier Than You Think
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/aligning_text_to_image_in_diffusion_models_is_easier_than_you_think/](https://papernotes.org/NeurIPS2025/image_generation/aligning_text_to_image_in_diffusion_models_is_easier_than_you_think/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.08250](https://arxiv.org/abs/2503.08250)  
 **代码**: [https://softrepa.github.io/](https://softrepa.github.io/) (项目页)  

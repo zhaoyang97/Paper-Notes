@@ -13,8 +13,12 @@ tags:
   - "R1-style training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/acecoder_acing_coder_rl_via_automated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AceCoder: Acing Coder RL via Automated Test-Case Synthesis
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/acecoder_acing_coder_rl_via_automated/](https://papernotes.org/ACL2025/llm_alignment/acecoder_acing_coder_rl_via_automated/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.01718](https://arxiv.org/abs/2502.01718)  
 **代码**: [https://tiger-ai-lab.github.io/AceCoder](https://tiger-ai-lab.github.io/AceCoder)  

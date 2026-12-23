@@ -14,8 +14,12 @@ tags:
   - "多属性偏见"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/multi-feature_quantized_self-attention_for_fair_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Feature Quantized Self-Attention for Fair Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/multi-feature_quantized_self-attention_for_fair_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/multi-feature_quantized_self-attention_for_fair_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0UvgQxsi7S](https://openreview.net/forum?id=0UvgQxsi7S)  
 **代码**: 待确认  

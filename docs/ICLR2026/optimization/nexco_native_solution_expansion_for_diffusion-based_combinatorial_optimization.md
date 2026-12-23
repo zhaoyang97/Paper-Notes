@@ -13,8 +13,12 @@ tags:
   - "Time-agnostic Denoiser"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/nexco_native_solution_expansion_for_diffusion-based_combinatorial_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NExCO: Native Solution Expansion for Diffusion-based Combinatorial Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/nexco_native_solution_expansion_for_diffusion-based_combinatorial_optimization/](https://papernotes.org/ICLR2026/optimization/nexco_native_solution_expansion_for_diffusion-based_combinatorial_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=084SvT55yk](https://openreview.net/forum?id=084SvT55yk)  
 **代码**: [https://github.com/yuuuuwang/NExCO](https://github.com/yuuuuwang/NExCO)  

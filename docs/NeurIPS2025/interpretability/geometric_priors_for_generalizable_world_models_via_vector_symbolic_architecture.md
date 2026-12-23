@@ -14,8 +14,12 @@ tags:
   - "Neurosymbolic AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/geometric_priors_for_generalizable_world_models_via_vector_symbolic_architecture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Priors for Generalizable World Models via Vector Symbolic Architecture
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/geometric_priors_for_generalizable_world_models_via_vector_symbolic_architecture/](https://papernotes.org/NeurIPS2025/interpretability/geometric_priors_for_generalizable_world_models_via_vector_symbolic_architecture/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.21467](https://arxiv.org/abs/2602.21467)  
 **作者**: William Youngwoo Chung, Calvin Yeung, Hansen Jin Lillemark, Zhuowen Zou, Xiangjian Liu, Mohsen Imani (UC Irvine & UC San Diego)  

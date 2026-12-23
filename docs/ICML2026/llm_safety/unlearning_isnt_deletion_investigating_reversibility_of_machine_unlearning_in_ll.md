@@ -13,8 +13,12 @@ tags:
   - "隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 遗忘并非删除：大语言模型机器遗忘中的可逆性调查
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/](https://papernotes.org/ICML2026/llm_safety/unlearning_isnt_deletion_investigating_reversibility_of_machine_unlearning_in_ll/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.16831](https://arxiv.org/abs/2505.16831)  
 **代码**: https://github.com/XiaoyuXU1/Representational_Analysis_Tools  

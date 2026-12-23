@@ -13,8 +13,12 @@ tags:
   - "天文观测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/remote_sensing/causal_foundation_models_disentangling_physics_from_instrument_properties/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Foundation Models: Disentangling Physics from Instrument Properties
 
+**网页版**: [https://papernotes.org/ICML2025/remote_sensing/causal_foundation_models_disentangling_physics_from_instrument_properties/](https://papernotes.org/ICML2025/remote_sensing/causal_foundation_models_disentangling_physics_from_instrument_properties/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.05333](https://arxiv.org/abs/2507.05333)  
 **代码**: 无  

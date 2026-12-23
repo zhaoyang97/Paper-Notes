@@ -13,8 +13,12 @@ tags:
   - "注意力掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/shotadapter_text-to-multi-shot_video_generation_with_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShotAdapter: Text-to-Multi-Shot Video Generation with Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/shotadapter_text-to-multi-shot_video_generation_with_diffusion_models/](https://papernotes.org/CVPR2025/video_generation/shotadapter_text-to-multi-shot_video_generation_with_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.07652](https://arxiv.org/abs/2505.07652)  
 **代码**: [https://shotadapter.github.io/](https://shotadapter.github.io/)  

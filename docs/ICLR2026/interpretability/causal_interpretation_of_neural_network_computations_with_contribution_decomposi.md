@@ -13,8 +13,12 @@ tags:
   - "retinal modeling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/causal_interpretation_of_neural_network_computations_with_contribution_decomposi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Interpretation of Neural Network Computations with Contribution Decomposition
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/causal_interpretation_of_neural_network_computations_with_contribution_decomposi/](https://papernotes.org/ICLR2026/interpretability/causal_interpretation_of_neural_network_computations_with_contribution_decomposi/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.06557](https://arxiv.org/abs/2603.06557)  
 **代码**: [https://github.com/baccuslab/CODEC_ICLR_2026](https://github.com/baccuslab/CODEC_ICLR_2026)  

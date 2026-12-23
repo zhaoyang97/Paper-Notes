@@ -13,8 +13,12 @@ tags:
   - "神经算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/towards_generalizable_pde_dynamics_forecasting_via_physics-guided_invariant_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Generalizable PDE Dynamics Forecasting via Physics-Guided Invariant Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/towards_generalizable_pde_dynamics_forecasting_via_physics-guided_invariant_lear/](https://papernotes.org/ICLR2026/time_series/towards_generalizable_pde_dynamics_forecasting_via_physics-guided_invariant_lear/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.24332](https://arxiv.org/abs/2509.24332)  
 **代码**: [GitHub](https://github.com/LSY-Cython/iMOOE)  

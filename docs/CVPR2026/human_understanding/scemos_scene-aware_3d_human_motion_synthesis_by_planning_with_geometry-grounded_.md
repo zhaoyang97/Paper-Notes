@@ -13,8 +13,12 @@ tags:
   - "几何接地分词"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/scemos_scene-aware_3d_human_motion_synthesis_by_planning_with_geometry-grounded_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceMoS: Scene-Aware 3D Human Motion Synthesis by Planning with Geometry-Grounded Tokens
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/scemos_scene-aware_3d_human_motion_synthesis_by_planning_with_geometry-grounded_/](https://papernotes.org/CVPR2026/human_understanding/scemos_scene-aware_3d_human_motion_synthesis_by_planning_with_geometry-grounded_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ghosh_SceMoS_Scene-Aware_3D_Human_Motion_Synthesis_by_Planning_with_Geometry-Grounded_CVPR_2026_paper.html)  
 **代码**: https://anindita127.github.io/SceMoS  

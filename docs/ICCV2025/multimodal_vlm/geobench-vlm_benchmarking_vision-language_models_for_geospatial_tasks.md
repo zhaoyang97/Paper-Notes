@@ -13,8 +13,12 @@ tags:
   - "时序分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/geobench-vlm_benchmarking_vision-language_models_for_geospatial_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEOBench-VLM: Benchmarking Vision-Language Models for Geospatial Tasks
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/geobench-vlm_benchmarking_vision-language_models_for_geospatial_tasks/](https://papernotes.org/ICCV2025/multimodal_vlm/geobench-vlm_benchmarking_vision-language_models_for_geospatial_tasks/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.19325](https://arxiv.org/abs/2411.19325)  
 **代码**: [https://github.com/The-AI-Alliance/GEO-Bench-VLM](https://github.com/The-AI-Alliance/GEO-Bench-VLM)  

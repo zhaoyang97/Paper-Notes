@@ -13,8 +13,12 @@ tags:
   - "时间加权先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/cross-timestep_3d_diffusion_model_with_trans-temporal_memory_lstm_and_adaptive_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Timestep: 3D Diffusion Model with Trans-temporal Memory LSTM and Adaptive Priori Decoding Strategy for Medical Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/cross-timestep_3d_diffusion_model_with_trans-temporal_memory_lstm_and_adaptive_p/](https://papernotes.org/ICLR2026/medical_imaging/cross-timestep_3d_diffusion_model_with_trans-temporal_memory_lstm_and_adaptive_p/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TE3asYO8PQ](https://openreview.net/forum?id=TE3asYO8PQ)  
 **代码**: https://github.com/Wushangqian404/Cross-Timestep  

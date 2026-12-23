@@ -13,8 +13,12 @@ tags:
   - "视觉基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/com_pt_chain_of_models_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Models Pre-Training: Rethinking Training Acceleration of Vision Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/com_pt_chain_of_models_pretraining/](https://papernotes.org/CVPR2026/self_supervised/com_pt_chain_of_models_pretraining/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.12391](https://arxiv.org/abs/2604.12391)  
 **代码**: [https://github.com/deep-optimization/CoM-PT](https://github.com/deep-optimization/CoM-PT)  

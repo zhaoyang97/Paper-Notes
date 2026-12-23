@@ -15,8 +15,12 @@ tags:
   - "计算成本权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_computational_limits_of_ai4s-rl_a_unified_varepsilon-n_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Computational Limits of AI4S-RL：A Unified $\varepsilon$-$N$ Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_computational_limits_of_ai4s-rl_a_unified_varepsilon-n_analysis/](https://papernotes.org/ICLR2026/learning_theory/on_the_computational_limits_of_ai4s-rl_a_unified_varepsilon-n_analysis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BZnnIeeQox](https://openreview.net/forum?id=BZnnIeeQox)  
 **代码**: 待确认  

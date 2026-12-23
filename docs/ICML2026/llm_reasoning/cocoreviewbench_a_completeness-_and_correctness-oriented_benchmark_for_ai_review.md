@@ -13,8 +13,12 @@ tags:
   - "Meta-Review"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/cocoreviewbench_a_completeness-_and_correctness-oriented_benchmark_for_ai_review/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCoReviewBench: A Completeness- and Correctness-Oriented Benchmark for AI Reviewers
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/cocoreviewbench_a_completeness-_and_correctness-oriented_benchmark_for_ai_review/](https://papernotes.org/ICML2026/llm_reasoning/cocoreviewbench_a_completeness-_and_correctness-oriented_benchmark_for_ai_review/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.07905](https://arxiv.org/abs/2605.07905)  
 **代码**: https://github.com/hexuandeng/CoCoReviewBench (有)  

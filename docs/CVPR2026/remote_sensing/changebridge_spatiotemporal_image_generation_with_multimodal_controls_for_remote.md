@@ -12,8 +12,12 @@ tags:
   - "变化检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/changebridge_spatiotemporal_image_generation_with_multimodal_controls_for_remote/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChangeBridge: Spatiotemporal Image Generation with Multimodal Controls for Remote Sensing
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/changebridge_spatiotemporal_image_generation_with_multimodal_controls_for_remote/](https://papernotes.org/CVPR2026/remote_sensing/changebridge_spatiotemporal_image_generation_with_multimodal_controls_for_remote/)  
 **会议**: CVPR 2026  
 **arXiv**: [2507.04678](https://arxiv.org/abs/2507.04678)  
 **代码**: [https://github.com/zhenghuizhao/ChangeBridge](https://github.com/zhenghuizhao/ChangeBridge)  

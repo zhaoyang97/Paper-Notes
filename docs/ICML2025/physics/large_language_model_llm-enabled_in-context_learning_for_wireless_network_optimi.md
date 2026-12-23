@@ -13,8 +13,12 @@ tags:
   - "经验池"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/large_language_model_llm-enabled_in-context_learning_for_wireless_network_optimi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Model (LLM)-enabled In-context Learning for Wireless Network Optimization
 
+**网页版**: [https://papernotes.org/ICML2025/physics/large_language_model_llm-enabled_in-context_learning_for_wireless_network_optimi/](https://papernotes.org/ICML2025/physics/large_language_model_llm-enabled_in-context_learning_for_wireless_network_optimi/)  
 **会议**: ICML 2025 (Workshop on ML4Wireless)  
 **arXiv**: [2408.00214](https://arxiv.org/abs/2408.00214)  
 **代码**: 无  

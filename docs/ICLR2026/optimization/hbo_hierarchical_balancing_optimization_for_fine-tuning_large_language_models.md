@@ -13,8 +13,12 @@ tags:
   - "动态课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/hbo_hierarchical_balancing_optimization_for_fine-tuning_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HBO: Hierarchical Balancing Optimization for Fine-Tuning Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/hbo_hierarchical_balancing_optimization_for_fine-tuning_large_language_models/](https://papernotes.org/ICLR2026/optimization/hbo_hierarchical_balancing_optimization_for_fine-tuning_large_language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JnhahbMvRE](https://openreview.net/forum?id=JnhahbMvRE)  
 **代码**: https://github.com/weixuan-wang123/HBO  

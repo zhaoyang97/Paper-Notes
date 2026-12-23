@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/mmboundary_reasoning_step_confidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMBoundary: Advancing MLLM Knowledge Boundary Awareness through Reasoning Step Confidence Calibration
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/mmboundary_reasoning_step_confidence/](https://papernotes.org/ACL2025/vlm_reasoning/mmboundary_reasoning_step_confidence/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23224](https://arxiv.org/abs/2505.23224)  
 **代码**: [https://github.com/Zhitao-He/MMBoundary](https://github.com/Zhitao-He/MMBoundary)  

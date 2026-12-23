@@ -12,8 +12,12 @@ tags:
   - "EgoExo4D"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/fiction_4d_future_interaction_prediction_from_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FIction: 4D Future Interaction Prediction from Video
 
+**网页版**: [https://papernotes.org/CVPR2025/others/fiction_4d_future_interaction_prediction_from_video/](https://papernotes.org/CVPR2025/others/fiction_4d_future_interaction_prediction_from_video/)  
 **会议**: CVPR 2025 (Highlight)  
 **arXiv**: [2412.00932](https://arxiv.org/abs/2412.00932)  
 **代码**: 无  

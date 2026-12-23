@@ -13,8 +13,12 @@ tags:
   - "监督微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/on_data_engineering_for_scaling_llm_terminal_capabilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Data Engineering for Scaling LLM Terminal Capabilities
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/on_data_engineering_for_scaling_llm_terminal_capabilities/](https://papernotes.org/NeurIPS2026/llm_nlp/on_data_engineering_for_scaling_llm_terminal_capabilities/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.21193](https://arxiv.org/abs/2602.21193)  
 **代码**: [https://huggingface.co/collections/nvidia/nemotron-terminal](https://huggingface.co/collections/nvidia/nemotron-terminal)  

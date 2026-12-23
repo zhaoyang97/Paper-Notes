@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/lvtino_latent_video_consistency_inverse_solver_for_high_definition_video_restora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LVTINO: LAtent Video consisTency INverse sOlver for High Definition Video Restoration
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/lvtino_latent_video_consistency_inverse_solver_for_high_definition_video_restora/](https://papernotes.org/ICLR2026/image_generation/lvtino_latent_video_consistency_inverse_solver_for_high_definition_video_restora/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.01339](https://arxiv.org/abs/2510.01339)  
 **代码**: [GitHub](https://github.com/aspagnoletti/LVTINO)  

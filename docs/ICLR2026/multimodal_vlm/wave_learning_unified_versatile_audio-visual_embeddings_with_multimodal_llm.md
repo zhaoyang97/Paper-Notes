@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/wave_learning_unified_versatile_audio-visual_embeddings_with_multimodal_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WAVE: Learning Unified & Versatile Audio-Visual Embeddings with Multimodal LLM
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/wave_learning_unified_versatile_audio-visual_embeddings_with_multimodal_llm/](https://papernotes.org/ICLR2026/multimodal_vlm/wave_learning_unified_versatile_audio-visual_embeddings_with_multimodal_llm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MiV3WXDYJb](https://openreview.net/forum?id=MiV3WXDYJb)  
 **代码**: https://github.com/TCL606/WAVE （有）  

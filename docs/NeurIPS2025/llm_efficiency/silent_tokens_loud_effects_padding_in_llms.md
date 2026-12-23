@@ -13,8 +13,12 @@ tags:
   - "推理部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/silent_tokens_loud_effects_padding_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Silent Tokens, Loud Effects: Padding in LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/silent_tokens_loud_effects_padding_in_llms/](https://papernotes.org/NeurIPS2025/llm_efficiency/silent_tokens_loud_effects_padding_in_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.01238](https://arxiv.org/abs/2510.01238)  
 **代码**: 有（参考实现）  

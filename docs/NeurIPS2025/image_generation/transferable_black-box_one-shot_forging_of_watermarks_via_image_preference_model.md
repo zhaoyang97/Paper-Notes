@@ -13,8 +13,12 @@ tags:
   - "后处理水印"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/transferable_black-box_one-shot_forging_of_watermarks_via_image_preference_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transferable Black-Box One-Shot Forging of Watermarks via Image Preference Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/transferable_black-box_one-shot_forging_of_watermarks_via_image_preference_model/](https://papernotes.org/NeurIPS2025/image_generation/transferable_black-box_one-shot_forging_of_watermarks_via_image_preference_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20468](https://arxiv.org/abs/2510.20468)  
 **代码**: [https://github.com/facebookresearch/videoseal/tree/main/wmforger](https://github.com/facebookresearch/videoseal/tree/main/wmforger)  

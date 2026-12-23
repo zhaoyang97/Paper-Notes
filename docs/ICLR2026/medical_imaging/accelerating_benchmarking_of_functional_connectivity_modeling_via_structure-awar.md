@@ -13,8 +13,12 @@ tags:
   - "注意力结构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/accelerating_benchmarking_of_functional_connectivity_modeling_via_structure-awar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Benchmarking of Functional Connectivity Modeling via Structure-aware Core-set Selection
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/accelerating_benchmarking_of_functional_connectivity_modeling_via_structure-awar/](https://papernotes.org/ICLR2026/medical_imaging/accelerating_benchmarking_of_functional_connectivity_modeling_via_structure-awar/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0RYazbfSzW](https://openreview.net/forum?id=0RYazbfSzW)  
 **代码**: https://github.com/lzhan94swu/SCLCS  

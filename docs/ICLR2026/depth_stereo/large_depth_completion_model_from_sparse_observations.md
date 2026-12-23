@@ -14,8 +14,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/large_depth_completion_model_from_sparse_observations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Depth Completion Model from Sparse Observations
 
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/large_depth_completion_model_from_sparse_observations/](https://papernotes.org/ICLR2026/depth_stereo/large_depth_completion_model_from_sparse_observations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I9o2OkPwCX](https://openreview.net/forum?id=I9o2OkPwCX)  
 **代码**: [https://pkqbajng.github.io/ldcm/](https://pkqbajng.github.io/ldcm/)（Project Page）  

@@ -13,8 +13,12 @@ tags:
   - "模型基强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_be_uncertain_pre-training_world_models_with_horizon-calibrated_uncer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Be Uncertain: Pre-training World Models with Horizon-Calibrated Uncertainty
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_be_uncertain_pre-training_world_models_with_horizon-calibrated_uncer/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_be_uncertain_pre-training_world_models_with_horizon-calibrated_uncer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pZuZWRuPyi](https://openreview.net/forum?id=pZuZWRuPyi)  
 **代码**: 待确认  

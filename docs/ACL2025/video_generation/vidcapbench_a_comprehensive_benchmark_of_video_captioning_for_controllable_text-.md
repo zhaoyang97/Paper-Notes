@@ -13,8 +13,12 @@ tags:
   - "多维度评价"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/video_generation/vidcapbench_a_comprehensive_benchmark_of_video_captioning_for_controllable_text-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VidCapBench: A Comprehensive Benchmark of Video Captioning for Controllable Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/ACL2025/video_generation/vidcapbench_a_comprehensive_benchmark_of_video_captioning_for_controllable_text-/](https://papernotes.org/ACL2025/video_generation/vidcapbench_a_comprehensive_benchmark_of_video_captioning_for_controllable_text-/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12782](https://arxiv.org/abs/2502.12782)  
 **代码**: [https://github.com/VidCapBench/VidCapBench](https://github.com/VidCapBench/VidCapBench)  

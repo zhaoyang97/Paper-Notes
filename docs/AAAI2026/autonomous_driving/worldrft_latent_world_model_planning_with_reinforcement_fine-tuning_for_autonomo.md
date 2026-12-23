@@ -14,8 +14,12 @@ tags:
   - "碰撞感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/worldrft_latent_world_model_planning_with_reinforcement_fine-tuning_for_autonomo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldRFT: Latent World Model Planning with Reinforcement Fine-Tuning for Autonomous Driving
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/worldrft_latent_world_model_planning_with_reinforcement_fine-tuning_for_autonomo/](https://papernotes.org/AAAI2026/autonomous_driving/worldrft_latent_world_model_planning_with_reinforcement_fine-tuning_for_autonomo/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.19133](https://arxiv.org/abs/2512.19133)  
 **代码**: [pengxuanyang/WorldRFT](https://github.com/pengxuanyang/WorldRFT)  

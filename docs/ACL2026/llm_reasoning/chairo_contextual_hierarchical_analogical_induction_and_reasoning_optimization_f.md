@@ -13,8 +13,12 @@ tags:
   - "端到端优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/chairo_contextual_hierarchical_analogical_induction_and_reasoning_optimization_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChAIRO: Contextual Hierarchical Analogical Induction and Reasoning Optimization for LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/chairo_contextual_hierarchical_analogical_induction_and_reasoning_optimization_f/](https://papernotes.org/ACL2026/llm_reasoning/chairo_contextual_hierarchical_analogical_induction_and_reasoning_optimization_f/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10502](https://arxiv.org/abs/2604.10502)  
 **代码**: 无  

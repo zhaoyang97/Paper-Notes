@@ -12,8 +12,12 @@ tags:
   - "噪声容忍"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/joint_asymmetric_loss_for_learning_with_noisy_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Asymmetric Loss for Learning with Noisy Labels
 
+**网页版**: [https://papernotes.org/ICCV2025/others/joint_asymmetric_loss_for_learning_with_noisy_labels/](https://papernotes.org/ICCV2025/others/joint_asymmetric_loss_for_learning_with_noisy_labels/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.17692](https://arxiv.org/abs/2507.17692)  
 **代码**: [github.com/cswjl/joint-asymmetric-loss](https://github.com/cswjl/joint-asymmetric-loss)  

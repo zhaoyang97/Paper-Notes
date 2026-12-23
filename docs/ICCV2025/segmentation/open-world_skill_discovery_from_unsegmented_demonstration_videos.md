@@ -13,8 +13,12 @@ tags:
   - "Minecraft"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/open-world_skill_discovery_from_unsegmented_demonstration_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-World Skill Discovery from Unsegmented Demonstration Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/open-world_skill_discovery_from_unsegmented_demonstration_videos/](https://papernotes.org/ICCV2025/segmentation/open-world_skill_discovery_from_unsegmented_demonstration_videos/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.10684](https://arxiv.org/abs/2503.10684)  
 **代码**: [craftjarvis.github.io/SkillDiscovery](https://craftjarvis.github.io/SkillDiscovery/)  

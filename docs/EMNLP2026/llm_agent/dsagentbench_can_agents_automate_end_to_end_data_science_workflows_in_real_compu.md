@@ -12,8 +12,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/dsagentbench_can_agents_automate_end_to_end_data_science_workflows_in_real_compu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSAgentBench: Can Agents Automate End-to-End Data-Science Workflows in Real Computer Environments?
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/dsagentbench_can_agents_automate_end_to_end_data_science_workflows_in_real_compu/](https://papernotes.org/EMNLP2026/llm_agent/dsagentbench_can_agents_automate_end_to_end_data_science_workflows_in_real_compu/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.107/)  
 **代码**: [https://github.com/vis-nlp/DSAgentBench](https://github.com/vis-nlp/DSAgentBench)  

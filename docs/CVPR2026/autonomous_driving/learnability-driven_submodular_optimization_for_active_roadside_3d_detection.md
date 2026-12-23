@@ -15,8 +15,12 @@ tags:
   - "数据选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/learnability-driven_submodular_optimization_for_active_roadside_3d_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learnability-Driven Submodular Optimization for Active Roadside 3D Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/learnability-driven_submodular_optimization_for_active_roadside_3d_detection/](https://papernotes.org/CVPR2026/autonomous_driving/learnability-driven_submodular_optimization_for_active_roadside_3d_detection/)  
 **会议**: CVPR2026  
 **arXiv**: [2601.01695](https://arxiv.org/abs/2601.01695)  
 **代码**: 未公开  

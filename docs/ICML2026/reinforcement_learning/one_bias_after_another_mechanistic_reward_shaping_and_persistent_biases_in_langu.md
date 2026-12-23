@@ -13,8 +13,12 @@ tags:
   - "RM 偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/one_bias_after_another_mechanistic_reward_shaping_and_persistent_biases_in_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Bias After Another: Mechanistic Reward Shaping and Persistent Biases in Language Reward Models
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/one_bias_after_another_mechanistic_reward_shaping_and_persistent_biases_in_langu/](https://papernotes.org/ICML2026/reinforcement_learning/one_bias_after_another_mechanistic_reward_shaping_and_persistent_biases_in_langu/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.03291](https://arxiv.org/abs/2603.03291)  
 **代码**: https://github.com/drfein/OneBiasAfterAnother (有)  

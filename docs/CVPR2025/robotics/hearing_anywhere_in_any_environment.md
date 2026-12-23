@@ -13,8 +13,12 @@ tags:
   - "仿真到真实迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/hearing_anywhere_in_any_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hearing Anywhere in Any Environment
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/hearing_anywhere_in_any_environment/](https://papernotes.org/CVPR2025/robotics/hearing_anywhere_in_any_environment/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.10746](https://arxiv.org/abs/2504.10746)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "LLM 安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/proxyprompt_securing_system_prompts_against_prompt_extraction_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProxyPrompt: Securing System Prompts against Prompt Extraction Attacks
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/proxyprompt_securing_system_prompts_against_prompt_extraction_attacks/](https://papernotes.org/ACL2026/llm_safety/proxyprompt_securing_system_prompts_against_prompt_extraction_attacks/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2505.11459](https://arxiv.org/abs/2505.11459)  
 **代码**: [GitHub](https://github.com/boschresearch/proxyprompt)  

@@ -13,8 +13,12 @@ tags:
   - "token冗余"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/what_do_visual_tokens_really_encode_uncovering_sparsity_and_redundancy_in_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Do Visual Tokens Really Encode? Uncovering Sparsity and Redundancy in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/what_do_visual_tokens_really_encode_uncovering_sparsity_and_redundancy_in_multim/](https://papernotes.org/CVPR2026/vlm_efficiency/what_do_visual_tokens_really_encode_uncovering_sparsity_and_redundancy_in_multim/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00510](https://arxiv.org/abs/2603.00510)  
 **代码**: [https://github.com/EIT-NLP/EmbedLens](https://github.com/EIT-NLP/EmbedLens)  

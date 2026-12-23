@@ -12,8 +12,12 @@ tags:
   - "逐点异常评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/drep_diffusion_response_and_evolution_profiles_for_multivariate_time_series_anom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection
 
+**网页版**: [https://papernotes.org/AAAI2027/time_series/drep_diffusion_response_and_evolution_profiles_for_multivariate_time_series_anom/](https://papernotes.org/AAAI2027/time_series/drep_diffusion_response_and_evolution_profiles_for_multivariate_time_series_anom/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.05681](https://arxiv.org/abs/2612.05681)  
 **领域**: 时间序列  

@@ -13,8 +13,12 @@ tags:
   - "PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reevaluating_policy_gradient_methods_for_imperfect-information_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reevaluating Policy Gradient Methods for Imperfect-Information Games
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reevaluating_policy_gradient_methods_for_imperfect-information_games/](https://papernotes.org/ICLR2026/reinforcement_learning/reevaluating_policy_gradient_methods_for_imperfect-information_games/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vClBDezZUo](https://openreview.net/forum?id=vClBDezZUo)  
 **代码**: [IIG-RL-Benchmark](https://github.com/nathanlct/IIG-RL-Benchmark) / [exp-a-spiel](https://github.com/gabrfarina/exp-a-spiel)  

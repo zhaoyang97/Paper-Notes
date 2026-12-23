@@ -13,8 +13,12 @@ tags:
   - "车辆纵向控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 单调最小调节时间PI整定：基于切触恒等式的FOTD系统无超调控制
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.22217](https://arxiv.org/abs/2606.22217)  
 **代码**: 无  

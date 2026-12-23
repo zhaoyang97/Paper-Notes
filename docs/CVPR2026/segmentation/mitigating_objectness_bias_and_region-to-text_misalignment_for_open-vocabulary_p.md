@@ -13,8 +13,12 @@ tags:
   - "FC-CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/mitigating_objectness_bias_and_region-to-text_misalignment_for_open-vocabulary_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Objectness Bias and Region-to-Text Misalignment for Open-Vocabulary Panoptic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/mitigating_objectness_bias_and_region-to-text_misalignment_for_open-vocabulary_p/](https://papernotes.org/CVPR2026/segmentation/mitigating_objectness_bias_and_region-to-text_misalignment_for_open-vocabulary_p/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kormushev_Mitigating_Objectness_Bias_and_Region-to-Text_Misalignment_for_Open-Vocabulary_Panoptic_Segmentation_CVPR_2026_paper.html)  
 **代码**: 有（论文称已开源，仓库地址原文未给出，⚠️ 以原文为准）  

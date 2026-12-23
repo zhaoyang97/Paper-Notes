@@ -13,8 +13,12 @@ tags:
   - "无多视角监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-view Consistent 3D Gaussian Head Avatars 'without' Multi-view Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/](https://papernotes.org/CVPR2026/3d_generation/multi-view_consistent_3d_gaussian_head_avatars_without_multi-view_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.25220](https://arxiv.org/abs/2605.25220)  
 **代码**: https://humansensinglab.github.io/MVCHead/ (有，项目页+代码)  

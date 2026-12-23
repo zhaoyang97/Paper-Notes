@@ -13,8 +13,12 @@ tags:
   - "黑盒攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fractal_camouflage_a_bio-inspired_approach_for_multi-scale_adversarial_attacks_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fractal Camouflage: A Bio-Inspired Approach for Multi-Scale Adversarial Attacks in the Infrared Domain
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fractal_camouflage_a_bio-inspired_approach_for_multi-scale_adversarial_attacks_i/](https://papernotes.org/CVPR2026/llm_safety/fractal_camouflage_a_bio-inspired_approach_for_multi-scale_adversarial_attacks_i/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Fractal_Camouflage_A_Bio-Inspired_Approach_for_Multi-Scale_Adversarial_Attacks_in_CVPR_2026_paper.html)  
 **代码**: https://github.com/wangxinwangxin123/AdvFractal  

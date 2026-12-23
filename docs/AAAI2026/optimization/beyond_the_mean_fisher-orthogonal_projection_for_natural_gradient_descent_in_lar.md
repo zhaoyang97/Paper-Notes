@@ -13,8 +13,12 @@ tags:
   - "Second-Order Optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/beyond_the_mean_fisher-orthogonal_projection_for_natural_gradient_descent_in_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Mean: Fisher-Orthogonal Projection for Natural Gradient Descent in Large Batch Training
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/beyond_the_mean_fisher-orthogonal_projection_for_natural_gradient_descent_in_lar/](https://papernotes.org/AAAI2026/optimization/beyond_the_mean_fisher-orthogonal_projection_for_natural_gradient_descent_in_lar/)  
 **会议**: AAAI2026  
 **arXiv**: [2508.13898](https://arxiv.org/abs/2508.13898)  
 **代码**: [yishunlu-222/fop](https://github.com/yishunlu-222/fop)  

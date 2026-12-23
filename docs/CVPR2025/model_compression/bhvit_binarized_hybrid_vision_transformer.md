@@ -13,8 +13,12 @@ tags:
   - "权重振荡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/bhvit_binarized_hybrid_vision_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BHViT: Binarized Hybrid Vision Transformer
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/bhvit_binarized_hybrid_vision_transformer/](https://papernotes.org/CVPR2025/model_compression/bhvit_binarized_hybrid_vision_transformer/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.02394](https://arxiv.org/abs/2503.02394)  
 **代码**: [GitHub](https://github.com/IMRL/BHViT)  

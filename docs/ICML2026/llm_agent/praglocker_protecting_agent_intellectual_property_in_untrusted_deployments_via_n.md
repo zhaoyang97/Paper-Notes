@@ -13,8 +13,12 @@ tags:
   - "随机搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/praglocker_protecting_agent_intellectual_property_in_untrusted_deployments_via_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PragLocker: Protecting Agent Intellectual Property in Untrusted Deployments via Non-Portable Prompts
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/praglocker_protecting_agent_intellectual_property_in_untrusted_deployments_via_n/](https://papernotes.org/ICML2026/llm_agent/praglocker_protecting_agent_intellectual_property_in_untrusted_deployments_via_n/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05974](https://arxiv.org/abs/2605.05974)  
 **代码**: 无  

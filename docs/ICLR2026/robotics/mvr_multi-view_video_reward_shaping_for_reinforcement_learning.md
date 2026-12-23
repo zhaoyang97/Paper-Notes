@@ -13,8 +13,12 @@ tags:
   - "状态相关性学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/mvr_multi-view_video_reward_shaping_for_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVR: Multi-view Video Reward Shaping for Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/mvr_multi-view_video_reward_shaping_for_reinforcement_learning/](https://papernotes.org/ICLR2026/robotics/mvr_multi-view_video_reward_shaping_for_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01694](https://arxiv.org/abs/2603.01694)  
 **代码**: [https://mvr-rl.github.io/](https://mvr-rl.github.io/)  

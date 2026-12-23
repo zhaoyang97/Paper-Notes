@@ -13,8 +13,12 @@ tags:
   - "自投机解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/fast_scenescript_fast_and_accurate_language-based_3d_scene_understanding_via_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast SceneScript: Fast and Accurate Language-Based 3D Scene Understanding via Multi-Token Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/fast_scenescript_fast_and_accurate_language-based_3d_scene_understanding_via_mul/](https://papernotes.org/CVPR2026/3d_understanding/fast_scenescript_fast_and_accurate_language-based_3d_scene_understanding_via_mul/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.05597](https://arxiv.org/abs/2512.05597)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "演化搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/astraea_a_token-wise_acceleration_framework_for_video_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Astraea: A Token-wise Acceleration Framework for Video Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/astraea_a_token-wise_acceleration_framework_for_video_diffusion_transformers/](https://papernotes.org/ICLR2026/video_generation/astraea_a_token-wise_acceleration_framework_for_video_diffusion_transformers/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=e8P4Oo8S6U](https://openreview.net/forum?id=e8P4Oo8S6U)  
 **论文**: [Project Site](https://astraea-project.github.io/ASTRAEA/)  

@@ -13,8 +13,12 @@ tags:
   - "图像保真度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_model_by_swapping_its_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding a Diffusion Model by Swapping Its Tokens
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_model_by_swapping_its_tokens/](https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_model_by_swapping_its_tokens/)  
 **会议**: CVPR 2026 Oral  
 **arXiv**: [2604.08048](https://arxiv.org/abs/2604.08048)  
 **代码**: [https://github.com/VISION-SJTU/SSG](https://github.com/VISION-SJTU/SSG)  

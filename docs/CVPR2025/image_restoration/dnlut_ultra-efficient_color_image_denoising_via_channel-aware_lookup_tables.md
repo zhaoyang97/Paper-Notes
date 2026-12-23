@@ -13,8 +13,12 @@ tags:
   - "轻量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/dnlut_ultra-efficient_color_image_denoising_via_channel-aware_lookup_tables/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DnLUT: Ultra-Efficient Color Image Denoising via Channel-Aware Lookup Tables
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/dnlut_ultra-efficient_color_image_denoising_via_channel-aware_lookup_tables/](https://papernotes.org/CVPR2025/image_restoration/dnlut_ultra-efficient_color_image_denoising_via_channel-aware_lookup_tables/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15931](https://arxiv.org/abs/2503.15931)  
 **代码**: [GitHub](https://github.com/Stephen0808/DnLUT)  

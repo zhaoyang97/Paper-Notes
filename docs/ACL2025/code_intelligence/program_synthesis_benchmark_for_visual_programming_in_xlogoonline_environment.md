@@ -13,8 +13,12 @@ tags:
   - "模拟器反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/program_synthesis_benchmark_for_visual_programming_in_xlogoonline_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Program Synthesis Benchmark for Visual Programming in XLogoOnline Environment
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/program_synthesis_benchmark_for_visual_programming_in_xlogoonline_environment/](https://papernotes.org/ACL2025/code_intelligence/program_synthesis_benchmark_for_visual_programming_in_xlogoonline_environment/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.11334](https://arxiv.org/abs/2406.11334)  
 **代码**: 无（将公开）  

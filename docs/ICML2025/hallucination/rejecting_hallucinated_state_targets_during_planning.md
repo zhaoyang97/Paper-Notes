@@ -14,8 +14,12 @@ tags:
   - "可行性评估器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/hallucination/rejecting_hallucinated_state_targets_during_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rejecting Hallucinated State Targets during Planning
 
+**网页版**: [https://papernotes.org/ICML2025/hallucination/rejecting_hallucinated_state_targets_during_planning/](https://papernotes.org/ICML2025/hallucination/rejecting_hallucinated_state_targets_during_planning/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.07096](https://arxiv.org/abs/2410.07096)  
 **代码**: [https://github.com/mila-iqia/delusions](https://github.com/mila-iqia/delusions)  

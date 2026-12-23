@@ -13,8 +13,12 @@ tags:
   - "符号规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/simulation_to_rules_a_dual-vlm_framework_for_formal_visual_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simulation to Rules: A Dual-VLM Framework for Formal Visual Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/simulation_to_rules_a_dual-vlm_framework_for_formal_visual_planning/](https://papernotes.org/ICLR2026/multimodal_vlm/simulation_to_rules_a_dual-vlm_framework_for_formal_visual_planning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7tlLpQpGlx](https://openreview.net/forum?id=7tlLpQpGlx)  
 **论文**: [Project Page](https://sites.google.com/view/vlmfp)  

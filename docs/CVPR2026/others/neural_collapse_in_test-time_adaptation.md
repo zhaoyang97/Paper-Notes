@@ -12,8 +12,12 @@ tags:
   - "混合目标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/neural_collapse_in_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Collapse in Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/others/neural_collapse_in_test-time_adaptation/](https://papernotes.org/CVPR2026/others/neural_collapse_in_test-time_adaptation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.10421](https://arxiv.org/abs/2512.10421)  
 **代码**: [https://github.com/Cevaaa/NCTTA](https://github.com/Cevaaa/NCTTA)  

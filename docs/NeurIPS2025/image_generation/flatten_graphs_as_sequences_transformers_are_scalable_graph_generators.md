@@ -13,8 +13,12 @@ tags:
   - "scalability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/flatten_graphs_as_sequences_transformers_are_scalable_graph_generators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flatten Graphs as Sequences: Transformers are Scalable Graph Generators
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/flatten_graphs_as_sequences_transformers_are_scalable_graph_generators/](https://papernotes.org/NeurIPS2025/image_generation/flatten_graphs_as_sequences_transformers_are_scalable_graph_generators/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.02216](https://arxiv.org/abs/2502.02216)  
 **代码**: [AutoGraph](https://github.com/BorgwardtLab/AutoGraph)  

@@ -14,8 +14,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/r-zero_self-evolving_reasoning_llm_from_zero_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R-Zero: Self-Evolving Reasoning LLM from Zero Data
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/r-zero_self-evolving_reasoning_llm_from_zero_data/](https://papernotes.org/ICLR2026/reinforcement_learning/r-zero_self-evolving_reasoning_llm_from_zero_data/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=96apU6YzSO](https://openreview.net/forum?id=96apU6YzSO)  
 **代码**: https://github.com/Chengsong-Huang/R-Zero  

@@ -14,8 +14,12 @@ tags:
   - "confidence interval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/change_point_localization_and_inference_in_dynamic_multilayer_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Change Point Localization and Inference in Dynamic Multilayer Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/others/change_point_localization_and_inference_in_dynamic_multilayer_networks/](https://papernotes.org/ICLR2026/others/change_point_localization_and_inference_in_dynamic_multilayer_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bwtiK0yjuK](https://openreview.net/forum?id=bwtiK0yjuK)  
 **代码**: 待确认  

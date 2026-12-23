@@ -14,8 +14,12 @@ tags:
   - "存储容量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/dynamical_properties_of_dense_associative_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamical properties of dense associative memory
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/dynamical_properties_of_dense_associative_memory/](https://papernotes.org/ICLR2026/learning_theory/dynamical_properties_of_dense_associative_memory/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TeDkzf34hs](https://openreview.net/forum?id=TeDkzf34hs)  
 **代码**: 无  

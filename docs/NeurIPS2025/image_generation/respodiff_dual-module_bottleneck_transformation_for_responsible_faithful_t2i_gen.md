@@ -13,8 +13,12 @@ tags:
   - "分数匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/respodiff_dual-module_bottleneck_transformation_for_responsible_faithful_t2i_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RespoDiff: Dual-Module Bottleneck Transformation for Responsible & Faithful T2I Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/respodiff_dual-module_bottleneck_transformation_for_responsible_faithful_t2i_gen/](https://papernotes.org/NeurIPS2025/image_generation/respodiff_dual-module_bottleneck_transformation_for_responsible_faithful_t2i_gen/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15257](https://arxiv.org/abs/2509.15257)  
 **代码**: [项目页面](https://vssilpa.github.io/respodiff_project_page)  

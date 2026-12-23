@@ -13,8 +13,12 @@ tags:
   - "有限阿贝尔群"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping the Solution-Set Structure of Grokking on Latin Squares
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/](https://papernotes.org/ICLR2027/optimization/mapping_the_solution-set_structure_of_grokking_on_latin_squares/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.35036](https://arxiv.org/abs/2610.35036)  
 **OpenReview**: [https://openreview.net/forum?id=UqYarTBVar](https://openreview.net/forum?id=UqYarTBVar)  

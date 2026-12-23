@@ -13,8 +13,12 @@ tags:
   - "ALFWorld"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/reflexgrad_within-episode_failure_recovery_in_llm_agents_via_progress-gated_dual/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReflexGrad: Within-Episode Failure Recovery in LLM Agents via Progress-Gated Dual-Process Routing
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/reflexgrad_within-episode_failure_recovery_in_llm_agents_via_progress-gated_dual/](https://papernotes.org/ICML2026/llm_agent/reflexgrad_within-episode_failure_recovery_in_llm_agents_via_progress-gated_dual/)  
 **会议**: ICML 2026 Workshop (FoGen)  
 **arXiv**: [2511.14584](https://arxiv.org/abs/2511.14584)  
 **代码**: https://github.com/qpiai/reflexgrad (有)  

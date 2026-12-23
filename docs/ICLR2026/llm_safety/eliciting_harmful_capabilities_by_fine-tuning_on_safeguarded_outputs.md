@@ -14,8 +14,12 @@ tags:
   - "红队"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eliciting Harmful Capabilities by Fine-Tuning on Safeguarded Outputs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/](https://papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=viBAbg9ihM](https://openreview.net/forum?id=viBAbg9ihM)  
 **代码**: 未公开  

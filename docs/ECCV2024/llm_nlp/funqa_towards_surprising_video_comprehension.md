@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/funqa_towards_surprising_video_comprehension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FunQA: Towards Surprising Video Comprehension
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/funqa_towards_surprising_video_comprehension/](https://papernotes.org/ECCV2024/llm_nlp/funqa_towards_surprising_video_comprehension/)  
 **会议**: ECCV 2024  
 **arXiv**: [2306.14899](https://arxiv.org/abs/2306.14899)  
 **代码**: [https://github.com/Jingkang50/FunQA](https://github.com/Jingkang50/FunQA)  

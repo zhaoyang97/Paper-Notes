@@ -13,8 +13,12 @@ tags:
   - "跨模态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/semantic_noise_reduction_via_teacher-guided_dual-path_audio-visual_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Noise Reduction via Teacher-Guided Dual-Path Audio-Visual Representation Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/semantic_noise_reduction_via_teacher-guided_dual-path_audio-visual_representatio/](https://papernotes.org/CVPR2026/multimodal_vlm/semantic_noise_reduction_via_teacher-guided_dual-path_audio-visual_representatio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Semantic_Noise_Reduction_via_Teacher-Guided_Dual-Path_Audio-Visual_Representation_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/wanglg20/TG-DP  

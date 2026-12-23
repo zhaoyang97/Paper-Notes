@@ -13,8 +13,12 @@ tags:
   - "嵌入空间正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/towards_universal_offline_black-box_optimization_via_learning_language_model_emb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Universal Offline Black-Box Optimization via Learning Language Model Embeddings
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/towards_universal_offline_black-box_optimization_via_learning_language_model_emb/](https://papernotes.org/ICML2025/llm_nlp/towards_universal_offline_black-box_optimization_via_learning_language_model_emb/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.07109](https://arxiv.org/abs/2506.07109)  
 **代码**: [https://github.com/lamda-bbo/universal-offline-bbo](https://github.com/lamda-bbo/universal-offline-bbo)  

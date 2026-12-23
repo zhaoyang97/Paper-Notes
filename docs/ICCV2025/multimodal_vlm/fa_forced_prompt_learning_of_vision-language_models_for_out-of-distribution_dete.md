@@ -13,8 +13,12 @@ tags:
   - "强制提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/fa_forced_prompt_learning_of_vision-language_models_for_out-of-distribution_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FA: Forced Prompt Learning of Vision-Language Models for Out-of-Distribution Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/fa_forced_prompt_learning_of_vision-language_models_for_out-of-distribution_dete/](https://papernotes.org/ICCV2025/multimodal_vlm/fa_forced_prompt_learning_of_vision-language_models_for_out-of-distribution_dete/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04511](https://arxiv.org/abs/2507.04511)  
 **代码**: [https://github.com/0xFAFA/FA](https://github.com/0xFAFA/FA)  

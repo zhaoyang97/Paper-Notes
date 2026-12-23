@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/detecting_referring_expressions_in_visually_grounded_dialogue_with_autoregressiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Referring Expressions in Visually Grounded Dialogue with Autoregressive Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/detecting_referring_expressions_in_visually_grounded_dialogue_with_autoregressiv/](https://papernotes.org/ACL2025/llm_nlp/detecting_referring_expressions_in_visually_grounded_dialogue_with_autoregressiv/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.21294](https://arxiv.org/abs/2506.21294)  
 **代码**: [GitHub](https://github.com/willemsenbram/mention-detection-vgd)  

@@ -12,8 +12,12 @@ tags:
   - "研究者策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/the_publication_choice_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Publication Choice Problem
 
+**网页版**: [https://papernotes.org/AAAI2026/others/the_publication_choice_problem/](https://papernotes.org/AAAI2026/others/the_publication_choice_problem/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13678](https://arxiv.org/abs/2511.13678)  
 **代码**: 无  

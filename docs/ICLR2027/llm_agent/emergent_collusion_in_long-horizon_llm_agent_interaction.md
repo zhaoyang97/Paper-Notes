@@ -13,8 +13,12 @@ tags:
   - "同伴影响"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/emergent_collusion_in_long-horizon_llm_agent_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent Collusion in Long-Horizon LLM Agent Interaction
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/emergent_collusion_in_long-horizon_llm_agent_interaction/](https://papernotes.org/ICLR2027/llm_agent/emergent_collusion_in_long-horizon_llm_agent_interaction/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.24967](https://arxiv.org/abs/2609.24967)  
 **代码**: [https://github.com/SALT-NLP/agent-collusion](https://github.com/SALT-NLP/agent-collusion)  

@@ -13,8 +13,12 @@ tags:
   - "被遗忘权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/do_not_mimic_my_voice_speaker_identity_unlearning_for_zero-shot_text-to-speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Not Mimic My Voice: Speaker Identity Unlearning for Zero-Shot Text-to-Speech
 
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/do_not_mimic_my_voice_speaker_identity_unlearning_for_zero-shot_text-to-speech/](https://papernotes.org/ICML2025/audio_speech/do_not_mimic_my_voice_speaker_identity_unlearning_for_zero-shot_text-to-speech/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.20140](https://arxiv.org/abs/2507.20140)  
 **代码**: [Demo](https://speechunlearn.github.io/)  

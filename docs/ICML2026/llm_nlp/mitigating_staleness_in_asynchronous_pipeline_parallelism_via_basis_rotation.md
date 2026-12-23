@@ -13,8 +13,12 @@ tags:
   - "Hessian 特征基"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/mitigating_staleness_in_asynchronous_pipeline_parallelism_via_basis_rotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Staleness in Asynchronous Pipeline Parallelism via Basis Rotation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/mitigating_staleness_in_asynchronous_pipeline_parallelism_via_basis_rotation/](https://papernotes.org/ICML2026/llm_nlp/mitigating_staleness_in_asynchronous_pipeline_parallelism_via_basis_rotation/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.03515](https://arxiv.org/abs/2602.03515)  
 **代码**: https://github.com/LOG-postech/basis-rotation (有)  

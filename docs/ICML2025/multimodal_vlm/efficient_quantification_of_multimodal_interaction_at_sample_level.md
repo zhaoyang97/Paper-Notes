@@ -13,8 +13,12 @@ tags:
   - "熵估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/efficient_quantification_of_multimodal_interaction_at_sample_level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Quantification of Multimodal Interaction at Sample Level
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/efficient_quantification_of_multimodal_interaction_at_sample_level/](https://papernotes.org/ICML2025/multimodal_vlm/efficient_quantification_of_multimodal_interaction_at_sample_level/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.17248](https://arxiv.org/abs/2506.17248)  
 **代码**: [GeWu-Lab/LSMI_Estimator](https://github.com/GeWu-Lab/LSMI_Estimator)  

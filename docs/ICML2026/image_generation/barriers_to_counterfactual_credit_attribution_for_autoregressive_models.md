@@ -13,8 +13,12 @@ tags:
   - "不可行性下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/barriers_to_counterfactual_credit_attribution_for_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Barriers to Counterfactual Credit Attribution for Autoregressive Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/barriers_to_counterfactual_credit_attribution_for_autoregressive_models/](https://papernotes.org/ICML2026/image_generation/barriers_to_counterfactual_credit_attribution_for_autoregressive_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01425](https://arxiv.org/abs/2605.01425)  
 **代码**: 暂未公开（理论论文）  

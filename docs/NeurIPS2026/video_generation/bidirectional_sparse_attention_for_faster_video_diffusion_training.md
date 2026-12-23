@@ -9,8 +9,12 @@ tags:
   - "双向稀疏注意力 / 视频扩散模型 / DiT训练加速 / 动态统计阈值 / 查询剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bidirectional Sparse Attention for Faster Video Diffusion Training
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/](https://papernotes.org/NeurIPS2026/video_generation/bidirectional_sparse_attention_for_faster_video_diffusion_training/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.01085](https://arxiv.org/abs/2509.01085)  
 **领域**: 视频生成  

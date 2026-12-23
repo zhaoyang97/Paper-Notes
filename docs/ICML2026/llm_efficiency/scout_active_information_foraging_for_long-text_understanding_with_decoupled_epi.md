@@ -13,8 +13,12 @@ tags:
   - "ReAct 解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/scout_active_information_foraging_for_long-text_understanding_with_decoupled_epi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scout: Active Information Foraging for Long-Text Understanding with Decoupled Epistemic States
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/scout_active_information_foraging_for_long-text_understanding_with_decoupled_epi/](https://papernotes.org/ICML2026/llm_efficiency/scout_active_information_foraging_for_long-text_understanding_with_decoupled_epi/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.04496](https://arxiv.org/abs/2605.04496)  
 **代码**: 项目页公开（论文 Project Page）  

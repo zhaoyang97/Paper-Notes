@@ -13,8 +13,12 @@ tags:
   - "防遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/affordance-first_decomposition_for_continual_learning_in_video-language_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Affordance-First Decomposition for Continual Learning in Video–Language Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/affordance-first_decomposition_for_continual_learning_in_video-language_understa/](https://papernotes.org/CVPR2026/video_understanding/affordance-first_decomposition_for_continual_learning_in_video-language_understa/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/xu_Affordance-First_Decomposition_for_Continual_Learning_in_Video-Language_Understanding_CVPR_2026_paper.html)  
 **代码**: 无  

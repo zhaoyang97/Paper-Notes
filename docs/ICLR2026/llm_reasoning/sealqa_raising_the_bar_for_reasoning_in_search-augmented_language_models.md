@@ -14,8 +14,12 @@ tags:
   - "knowledge conflict"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/sealqa_raising_the_bar_for_reasoning_in_search-augmented_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SealQA: Raising the Bar for Reasoning in Search-Augmented Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/sealqa_raising_the_bar_for_reasoning_in_search-augmented_language_models/](https://papernotes.org/ICLR2026/llm_reasoning/sealqa_raising_the_bar_for_reasoning_in_search-augmented_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.01062](https://arxiv.org/abs/2506.01062)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/vtllms/sealqa)  

@@ -13,8 +13,12 @@ tags:
   - "偏差-方差权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/theory_of_optimal_learning_rate_schedules_and_scaling_laws_for_a_random_feature_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theory of Optimal Learning Rate Schedules and Scaling Laws for a Random Feature Model
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/theory_of_optimal_learning_rate_schedules_and_scaling_laws_for_a_random_feature_/](https://papernotes.org/NeurIPS2026/llm_pretraining/theory_of_optimal_learning_rate_schedules_and_scaling_laws_for_a_random_feature_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.04774](https://arxiv.org/abs/2602.04774)  
 **领域**: 预训练  

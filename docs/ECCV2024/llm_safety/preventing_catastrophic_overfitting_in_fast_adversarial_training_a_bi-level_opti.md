@@ -13,8 +13,12 @@ tags:
   - "adversarial examples"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preventing Catastrophic Overfitting in Fast Adversarial Training: A Bi-level Optimization Perspective
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/](https://papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.12443](https://arxiv.org/abs/2407.12443)  
 **代码**: [HandingWangXDGroup/FGSM-PCO](https://github.com/HandingWangXDGroup/FGSM-PCO)  

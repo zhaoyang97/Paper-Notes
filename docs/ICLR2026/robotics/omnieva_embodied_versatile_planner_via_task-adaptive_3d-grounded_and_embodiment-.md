@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/omnieva_embodied_versatile_planner_via_task-adaptive_3d-grounded_and_embodiment-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniEVA: Embodied Versatile Planner via Task-Adaptive 3D-Grounded and Embodiment-aware Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/omnieva_embodied_versatile_planner_via_task-adaptive_3d-grounded_and_embodiment-/](https://papernotes.org/ICLR2026/robotics/omnieva_embodied_versatile_planner_via_task-adaptive_3d-grounded_and_embodiment-/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.09332](https://arxiv.org/abs/2509.09332)  
 **代码**: [项目页面](https://github.com/OmniEVA-Project)  

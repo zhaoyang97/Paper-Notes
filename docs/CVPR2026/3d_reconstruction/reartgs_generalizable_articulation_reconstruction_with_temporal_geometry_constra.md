@@ -13,8 +13,12 @@ tags:
   - "时序几何约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REArtGS++: Generalizable Articulation Reconstruction with Temporal Geometry Constraint via Planar Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/](https://papernotes.org/CVPR2026/3d_reconstruction/reartgs_generalizable_articulation_reconstruction_with_temporal_geometry_constra/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_REArtGS_Generalizable_Articulation_Reconstruction_with_Temporal_Geometry_Constraint_via_Planar_CVPR_2026_paper.html)  
 **代码**: 项目页 https://sites.google.com/view/reartgs2/home  

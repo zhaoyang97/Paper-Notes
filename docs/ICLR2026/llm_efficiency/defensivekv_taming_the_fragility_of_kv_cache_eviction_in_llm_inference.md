@@ -13,8 +13,12 @@ tags:
   - "层间预算分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DefensiveKV: Taming the Fragility of KV Cache Eviction in LLM Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference/](https://papernotes.org/ICLR2026/llm_efficiency/defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nJgS06sX3O](https://openreview.net/forum?id=nJgS06sX3O)  
 **代码**: https://github.com/FFY0/DefensiveKV  

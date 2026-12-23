@@ -13,8 +13,12 @@ tags:
   - "认知状态解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/decoding_open-ended_information_seeking_goals_from_eye_movements_in_reading/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding Open-Ended Information Seeking Goals from Eye Movements in Reading
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/decoding_open-ended_information_seeking_goals_from_eye_movements_in_reading/](https://papernotes.org/ICLR2026/multimodal_vlm/decoding_open-ended_information_seeking_goals_from_eye_movements_in_reading/)  
 **会议**: ICLR2026  
 **arXiv**: [2505.02872](https://arxiv.org/abs/2505.02872)  
 **代码**: 待确认  

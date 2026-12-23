@@ -12,8 +12,12 @@ tags:
   - "改写攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/revealing_weaknesses_in_text_watermarking_through_self-information_rewrite_attac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revealing Weaknesses in Text Watermarking Through Self-Information Rewrite Attacks
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/revealing_weaknesses_in_text_watermarking_through_self-information_rewrite_attac/](https://papernotes.org/ICML2025/llm_safety/revealing_weaknesses_in_text_watermarking_through_self-information_rewrite_attac/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.05190](https://arxiv.org/abs/2505.05190)  
 **代码**: [SIRA](https://github.com/YixinCheng/SIRA)  

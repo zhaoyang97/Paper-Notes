@@ -13,8 +13,12 @@ tags:
   - "RefineCode"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/opencoder_the_open_cookbook_for_top-tier_code_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenCoder: The Open Cookbook for Top-Tier Code Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/opencoder_the_open_cookbook_for_top-tier_code_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/opencoder_the_open_cookbook_for_top-tier_code_large_language_models/)  
 **会议**: ACL2025  
 **arXiv**: [2411.04905](https://arxiv.org/abs/2411.04905)  
 **代码**: [OpenCoder](https://opencoder-llm.github.io)  

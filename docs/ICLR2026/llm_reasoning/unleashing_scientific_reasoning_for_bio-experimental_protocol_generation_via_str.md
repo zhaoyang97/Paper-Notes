@@ -13,8 +13,12 @@ tags:
   - "生物医学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/unleashing_scientific_reasoning_for_bio-experimental_protocol_generation_via_str/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Scientific Reasoning for Bio-Experimental Protocol Generation via Structured Component-based Reward Mechanism
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/unleashing_scientific_reasoning_for_bio-experimental_protocol_generation_via_str/](https://papernotes.org/ICLR2026/llm_reasoning/unleashing_scientific_reasoning_for_bio-experimental_protocol_generation_via_str/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5BRMteyNOp](https://openreview.net/forum?id=5BRMteyNOp)  
 **代码**: https://github.com/InternScience/Thoth  

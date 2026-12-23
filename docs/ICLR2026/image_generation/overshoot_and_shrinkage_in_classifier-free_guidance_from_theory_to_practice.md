@@ -13,8 +13,12 @@ tags:
   - "方差收缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/overshoot_and_shrinkage_in_classifier-free_guidance_from_theory_to_practice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overshoot and Shrinkage in Classifier-Free Guidance: From Theory to Practice
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/overshoot_and_shrinkage_in_classifier-free_guidance_from_theory_to_practice/](https://papernotes.org/ICLR2026/image_generation/overshoot_and_shrinkage_in_classifier-free_guidance_from_theory_to_practice/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cNsoOr1hTH](https://openreview.net/forum?id=cNsoOr1hTH)  
 **代码**: 无  

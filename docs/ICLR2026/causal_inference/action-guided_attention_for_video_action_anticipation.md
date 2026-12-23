@@ -13,8 +13,12 @@ tags:
   - "EPIC-Kitchens"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/action-guided_attention_for_video_action_anticipation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action-Guided Attention for Video Action Anticipation
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/action-guided_attention_for_video_action_anticipation/](https://papernotes.org/ICLR2026/causal_inference/action-guided_attention_for_video_action_anticipation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01743](https://arxiv.org/abs/2603.01743)  
 **代码**: 无  

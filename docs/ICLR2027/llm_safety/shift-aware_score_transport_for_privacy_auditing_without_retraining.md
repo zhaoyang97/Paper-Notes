@@ -13,8 +13,12 @@ tags:
   - "差分隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shift-Aware Score Transport for Privacy Auditing Without Retraining
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/](https://papernotes.org/ICLR2027/llm_safety/shift-aware_score_transport_for_privacy_auditing_without_retraining/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31549](https://arxiv.org/abs/2610.31549)  
 **OpenReview**: [https://openreview.net/forum?id=ruNZQYtXsp](https://openreview.net/forum?id=ruNZQYtXsp)  

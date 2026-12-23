@@ -13,8 +13,12 @@ tags:
   - "z-order致密化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faster-GS: Analyzing and Improving Gaussian Splatting Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/](https://papernotes.org/CVPR2026/3d_reconstruction/faster-gs_analyzing_and_improving_gaussian_splatting_optimization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hahlbohm_Faster-GS_Analyzing_and_Improving_Gaussian_Splatting_Optimization_CVPR_2026_paper.html)  
 **代码**: https://github.com/nerficgproject/faster-gaussian-splatting  

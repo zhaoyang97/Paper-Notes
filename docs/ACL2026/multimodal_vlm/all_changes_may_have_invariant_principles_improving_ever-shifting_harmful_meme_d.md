@@ -13,8 +13,12 @@ tags:
   - "类型漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/all_changes_may_have_invariant_principles_improving_ever-shifting_harmful_meme_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Changes May Have Invariant Principles: Improving Ever-Shifting Harmful Meme Detection via Design Concept Reproduction
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/all_changes_may_have_invariant_principles_improving_ever-shifting_harmful_meme_d/](https://papernotes.org/ACL2026/multimodal_vlm/all_changes_may_have_invariant_principles_improving_ever-shifting_harmful_meme_d/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.04567](https://arxiv.org/abs/2601.04567)  
 **代码**: [GitHub](https://github.com/jzySaber1996/RepMD)  

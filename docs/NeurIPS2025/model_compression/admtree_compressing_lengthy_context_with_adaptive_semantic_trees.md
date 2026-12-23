@@ -13,8 +13,12 @@ tags:
   - "长上下文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/admtree_compressing_lengthy_context_with_adaptive_semantic_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdmTree: Compressing Lengthy Context with Adaptive Semantic Trees
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/admtree_compressing_lengthy_context_with_adaptive_semantic_trees/](https://papernotes.org/NeurIPS2025/model_compression/admtree_compressing_lengthy_context_with_adaptive_semantic_trees/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.04550](https://arxiv.org/abs/2512.04550)  
 **代码**: 无（论文中未提供链接）  

@@ -12,8 +12,12 @@ tags:
   - "PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/opponent_shaping_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Opponent Shaping in LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/opponent_shaping_in_llm_agents/](https://papernotes.org/ICLR2026/llm_agent/opponent_shaping_in_llm_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yJoHTqUNry](https://openreview.net/forum?id=yJoHTqUNry)  
 **代码**: https://github.com/martaemili/shape-llm  

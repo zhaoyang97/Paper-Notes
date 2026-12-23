@@ -13,8 +13,12 @@ tags:
   - "多模态理解-生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/muse_resolving_manifold_misalignment_in_visual_tokenization_via_topological_orth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUSE: Resolving Manifold Misalignment in Visual Tokenization via Topological Orthogonality
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/muse_resolving_manifold_misalignment_in_visual_tokenization_via_topological_orth/](https://papernotes.org/ICML2026/interpretability/muse_resolving_manifold_misalignment_in_visual_tokenization_via_topological_orth/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05646](https://arxiv.org/abs/2605.05646)  
 **代码**: 有（论文标注 GitHub，仓库地址需查正文）  

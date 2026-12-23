@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rubric-Guided Process Reward for Stepwise Model Routing
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/](https://papernotes.org/EMNLP2026/llm_reasoning/rubric-guided_process_reward_for_stepwise_model_routing/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1222/)  
 **领域**: LLM推理  

@@ -13,8 +13,12 @@ tags:
   - "校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/do_time_series_foundation_model_benchmarks_hide_regime-dependent_failures_eviden/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Time Series Foundation Model Benchmarks Hide Regime-Dependent Failures? Evidence from Traffic Speed Forecasting
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/do_time_series_foundation_model_benchmarks_hide_regime-dependent_failures_eviden/](https://papernotes.org/ICML2026/time_series/do_time_series_foundation_model_benchmarks_hide_regime-dependent_failures_eviden/)  
 **会议**: ICML2026  
 **arXiv**: [2606.18367](https://arxiv.org/abs/2606.18367)  
 **代码**: 待确认  

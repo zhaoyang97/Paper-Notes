@@ -13,8 +13,12 @@ tags:
   - "方向估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoDistill: Geometry-Guided Self-Distillation for Weakly Supervised Cross-View Localization
 
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo/](https://papernotes.org/ICCV2025/remote_sensing/geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.10935](https://arxiv.org/abs/2507.10935)  
 **代码**: [https://github.com/tongshw/GeoDistill](https://github.com/tongshw/GeoDistill)  

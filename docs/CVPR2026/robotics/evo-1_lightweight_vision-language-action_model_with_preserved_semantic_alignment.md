@@ -13,8 +13,12 @@ tags:
   - "两阶段训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/evo-1_lightweight_vision-language-action_model_with_preserved_semantic_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evo-1: Lightweight Vision-Language-Action Model with Preserved Semantic Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/evo-1_lightweight_vision-language-action_model_with_preserved_semantic_alignment/](https://papernotes.org/CVPR2026/robotics/evo-1_lightweight_vision-language-action_model_with_preserved_semantic_alignment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Evo-1_Lightweight_Vision-Language-Action_Model_with_Preserved_Semantic_Alignment_CVPR_2026_paper.html)  
 **代码**: https://github.com/MINT-SJTU/Evo-1 (有)  

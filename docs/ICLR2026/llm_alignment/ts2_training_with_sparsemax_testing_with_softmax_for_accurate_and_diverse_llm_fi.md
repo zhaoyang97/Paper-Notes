@@ -13,8 +13,12 @@ tags:
   - "对齐税"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/ts2_training_with_sparsemax_testing_with_softmax_for_accurate_and_diverse_llm_fi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TS²：训练用 Sparsemax+、测试用 Softmax，让 LLM 微调既准又多样
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/ts2_training_with_sparsemax_testing_with_softmax_for_accurate_and_diverse_llm_fi/](https://papernotes.org/ICLR2026/llm_alignment/ts2_training_with_sparsemax_testing_with_softmax_for_accurate_and_diverse_llm_fi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CylRqa82Rk](https://openreview.net/forum?id=CylRqa82Rk)  
 **代码**: https://github.com/xzy-bit/TS-2-ICLR-2026  

@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/free_energy_mixer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free Energy Mixer
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/free_energy_mixer/](https://papernotes.org/ICLR2026/time_series/free_energy_mixer/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.07160](https://arxiv.org/abs/2602.07160)  
 **代码**: 有（论文中链接）  

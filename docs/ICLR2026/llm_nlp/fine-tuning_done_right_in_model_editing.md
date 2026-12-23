@@ -12,8 +12,12 @@ tags:
   - "局部化微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/fine-tuning_done_right_in_model_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-tuning Done Right in Model Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/fine-tuning_done_right_in_model_editing/](https://papernotes.org/ICLR2026/llm_nlp/fine-tuning_done_right_in_model_editing/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.22072](https://arxiv.org/abs/2509.22072)  
 **代码**: [https://github.com/ICT-STAR/LocFT](https://github.com/ICT-STAR/LocFT)  

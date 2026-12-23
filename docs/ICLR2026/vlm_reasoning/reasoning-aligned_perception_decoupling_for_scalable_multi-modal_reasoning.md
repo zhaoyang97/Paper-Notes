@@ -13,8 +13,12 @@ tags:
   - "字幕生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-aligned_perception_decoupling_for_scalable_multi-modal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning-Aligned Perception Decoupling for Scalable Multi-modal Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-aligned_perception_decoupling_for_scalable_multi-modal_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-aligned_perception_decoupling_for_scalable_multi-modal_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hlLXvyz5iP](https://openreview.net/forum?id=hlLXvyz5iP)  
 **代码**: https://github.com/gyhdog99/RAPID/  

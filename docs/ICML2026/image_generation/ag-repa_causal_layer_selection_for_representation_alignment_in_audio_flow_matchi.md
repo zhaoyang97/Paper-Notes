@@ -13,8 +13,12 @@ tags:
   - "层选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/ag-repa_causal_layer_selection_for_representation_alignment_in_audio_flow_matchi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AG-REPA: Causal Layer Selection for Representation Alignment in Audio Flow Matching
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/ag-repa_causal_layer_selection_for_representation_alignment_in_audio_flow_matchi/](https://papernotes.org/ICML2026/image_generation/ag-repa_causal_layer_selection_for_representation_alignment_in_audio_flow_matchi/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.01006](https://arxiv.org/abs/2603.01006)  
 **代码**: https://github.com/zpforlove/AG-REPA  

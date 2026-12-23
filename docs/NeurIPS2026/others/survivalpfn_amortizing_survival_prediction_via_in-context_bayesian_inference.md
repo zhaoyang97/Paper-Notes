@@ -12,8 +12,12 @@ tags:
   - "贝叶斯推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SurvivalPFN: Amortizing Survival Prediction via In-Context Bayesian Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/](https://papernotes.org/NeurIPS2026/others/survivalpfn_amortizing_survival_prediction_via_in-context_bayesian_inference/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15488](https://arxiv.org/abs/2605.15488)  
 **OpenReview**: [https://openreview.net/forum?id=bJ348fNOVg](https://openreview.net/forum?id=bJ348fNOVg)  

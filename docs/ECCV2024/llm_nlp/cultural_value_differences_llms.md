@@ -13,8 +13,12 @@ tags:
   - "模型行为分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cultural Value Differences of LLMs: Prompt, Language, and Model Size
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/](https://papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.16891](https://arxiv.org/abs/2407.16891)  
 **代码**: 无  

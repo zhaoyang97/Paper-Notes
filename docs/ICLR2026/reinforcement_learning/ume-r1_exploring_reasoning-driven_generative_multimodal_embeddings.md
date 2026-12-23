@@ -13,8 +13,12 @@ tags:
   - "inference-time scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/ume-r1_exploring_reasoning-driven_generative_multimodal_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UME-R1: Exploring Reasoning-Driven Generative Multimodal Embeddings
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/ume-r1_exploring_reasoning-driven_generative_multimodal_embeddings/](https://papernotes.org/ICLR2026/reinforcement_learning/ume-r1_exploring_reasoning-driven_generative_multimodal_embeddings/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.00405](https://arxiv.org/abs/2511.00405)  
 **代码**: [GitHub](https://github.com/XMUDeepLIT/UME-R1)  

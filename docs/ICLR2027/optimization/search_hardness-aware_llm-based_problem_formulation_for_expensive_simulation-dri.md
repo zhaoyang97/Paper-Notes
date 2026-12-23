@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Search Hardness-Aware LLM-Based Problem Formulation for Expensive Simulation-Driven Design
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri/](https://papernotes.org/ICLR2027/optimization/search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.21220](https://arxiv.org/abs/2607.21220)  
 **领域**: 优化/理论  

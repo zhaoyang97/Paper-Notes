@@ -13,8 +13,12 @@ tags:
   - "KV-cache优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/task-related_token_compression_in_multimodal_large_language_models_from_an_expla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Related Token Compression in Multimodal Large Language Models from an Explainability Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/task-related_token_compression_in_multimodal_large_language_models_from_an_expla/](https://papernotes.org/ICLR2026/vlm_efficiency/task-related_token_compression_in_multimodal_large_language_models_from_an_expla/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YULeQtSyiW](https://openreview.net/forum?id=YULeQtSyiW)  
 **代码**: 未公开  

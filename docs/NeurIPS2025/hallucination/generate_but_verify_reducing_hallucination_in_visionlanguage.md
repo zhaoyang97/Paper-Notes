@@ -13,8 +13,12 @@ tags:
   - "置信度token"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/generate_but_verify_reducing_hallucination_in_visionlanguage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generate, but Verify: Reducing Hallucination in Vision-Language Models with Retrospective Resampling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/generate_but_verify_reducing_hallucination_in_visionlanguage/](https://papernotes.org/NeurIPS2025/hallucination/generate_but_verify_reducing_hallucination_in_visionlanguage/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.13169](https://arxiv.org/abs/2504.13169)  
 **代码**: [GitHub](https://github.com/tsunghan-wu/REVERSE)  

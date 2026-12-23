@@ -12,8 +12,12 @@ tags:
   - "非参与客户端"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/deploying_models_to_non-participating_clients_in_federated_learning_without_fine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deploying Models to Non-participating Clients in Federated Learning without Fine-tuning: A Hypernetwork-based Approach
 
+**网页版**: [https://papernotes.org/ICLR2026/others/deploying_models_to_non-participating_clients_in_federated_learning_without_fine/](https://papernotes.org/ICLR2026/others/deploying_models_to_non-participating_clients_in_federated_learning_without_fine/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9XkmuBR0r1](https://openreview.net/forum?id=9XkmuBR0r1)  
 **代码**: https://github.com/Soptq/hyperfedzero-public  

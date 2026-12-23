@@ -13,8 +13,12 @@ tags:
   - "视觉工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenSearch-VL: An Open Recipe for Frontier Multimodal Search Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/](https://papernotes.org/NeurIPS2026/multimodal_vlm/opensearch-vl_an_open_recipe_for_frontier_multimodal_search_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05185](https://arxiv.org/abs/2605.05185)  
 **OpenReview**: [https://openreview.net/forum?id=V30OG7luk1](https://openreview.net/forum?id=V30OG7luk1)  

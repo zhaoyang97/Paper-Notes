@@ -13,8 +13,12 @@ tags:
   - "贝叶斯跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/training-free_generation_of_temporally_consistent_rewards_from_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-free Generation of Temporally Consistent Rewards from VLMs
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/training-free_generation_of_temporally_consistent_rewards_from_vlms/](https://papernotes.org/ICCV2025/multimodal_vlm/training-free_generation_of_temporally_consistent_rewards_from_vlms/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04789](https://arxiv.org/abs/2507.04789)  
 **代码**: [https://github.com/nuomizai/T2VLM](https://github.com/nuomizai/T2VLM)  

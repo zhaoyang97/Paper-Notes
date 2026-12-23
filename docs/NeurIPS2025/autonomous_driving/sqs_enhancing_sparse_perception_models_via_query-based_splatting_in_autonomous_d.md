@@ -12,8 +12,12 @@ tags:
   - "查询交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/sqs_enhancing_sparse_perception_models_via_query-based_splatting_in_autonomous_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SQS: Enhancing Sparse Perception Models via Query-based Splatting in Autonomous Driving
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/sqs_enhancing_sparse_perception_models_via_query-based_splatting_in_autonomous_d/](https://papernotes.org/NeurIPS2025/autonomous_driving/sqs_enhancing_sparse_perception_models_via_query-based_splatting_in_autonomous_d/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.16588](https://arxiv.org/abs/2509.16588)  
 **代码**: 无  

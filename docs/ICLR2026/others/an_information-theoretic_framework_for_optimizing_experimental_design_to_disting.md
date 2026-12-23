@@ -12,8 +12,12 @@ tags:
   - "最优实验设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/an_information-theoretic_framework_for_optimizing_experimental_design_to_disting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Information-Theoretic Framework For Optimizing Experimental Design To Distinguish Probabilistic Neural Codes
 
+**网页版**: [https://papernotes.org/ICLR2026/others/an_information-theoretic_framework_for_optimizing_experimental_design_to_disting/](https://papernotes.org/ICLR2026/others/an_information-theoretic_framework_for_optimizing_experimental_design_to_disting/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01387](https://arxiv.org/abs/2603.01387)  
 **代码**: [https://github.com/walkerlab/information-gap-probabilistic-neural-codes](https://github.com/walkerlab/information-gap-probabilistic-neural-codes)  

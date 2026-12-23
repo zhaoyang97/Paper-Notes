@@ -14,8 +14,12 @@ tags:
   - "协同效应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/beyond_parallelism_synergistic_computational_graph_effects_in_multi-head_attenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Parallelism: Synergistic Computational Graph Effects in Multi-Head Attention
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/beyond_parallelism_synergistic_computational_graph_effects_in_multi-head_attenti/](https://papernotes.org/NeurIPS2025/robotics/beyond_parallelism_synergistic_computational_graph_effects_in_multi-head_attenti/)  
 **会议**: NeurIPS 2025 (Workshop: Symmetry and Geometry in Neural Representations)  
 **arXiv**: [2507.02944](https://arxiv.org/abs/2507.02944)  
 **代码**: [https://github.com/haitzsaezdeocariz/beyondparallelism](https://github.com/haitzsaezdeocariz/beyondparallelism)  

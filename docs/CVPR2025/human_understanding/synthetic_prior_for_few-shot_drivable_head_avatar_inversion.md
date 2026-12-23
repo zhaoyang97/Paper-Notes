@@ -13,8 +13,12 @@ tags:
   - "VQ-VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Prior for Few-Shot Drivable Head Avatar Inversion
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/](https://papernotes.org/CVPR2025/human_understanding/synthetic_prior_for_few-shot_drivable_head_avatar_inversion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.06903](https://arxiv.org/abs/2501.06903)  
 **代码**: [项目页面](https://zielon.github.io/synshot/)  

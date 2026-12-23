@@ -13,8 +13,12 @@ tags:
   - "symbolic reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/edit-as-act_goal-regressive_planning_for_open-vocabulary_3d_indoor_scene_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit-As-Act: Goal-Regressive Planning for Open-Vocabulary 3D Indoor Scene Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/edit-as-act_goal-regressive_planning_for_open-vocabulary_3d_indoor_scene_editing/](https://papernotes.org/CVPR2026/interpretability/edit-as-act_goal-regressive_planning_for_open-vocabulary_3d_indoor_scene_editing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.17583](https://arxiv.org/abs/2603.17583)  
 **代码**: [GitHub](https://seongraenoh.github.io/edit-as-act/)  

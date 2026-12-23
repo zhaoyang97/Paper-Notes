@@ -13,8 +13,12 @@ tags:
   - "表征几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/beyond_steering_vector_flow-based_activation_steering_for_inference-time_interve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Steering Vector: Flow-based Activation Steering for Inference-Time Intervention
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/beyond_steering_vector_flow-based_activation_steering_for_inference-time_interve/](https://papernotes.org/NeurIPS2026/interpretability/beyond_steering_vector_flow-based_activation_steering_for_inference-time_interve/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05892](https://arxiv.org/abs/2605.05892)  
 **OpenReview**: [https://openreview.net/forum?id=4edRXBSyRO](https://openreview.net/forum?id=4edRXBSyRO)  

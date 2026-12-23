@@ -13,8 +13,12 @@ tags:
   - "多模态VQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/webwatcher_breaking_new_frontiers_of_vision-language_deep_research_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebWatcher: Breaking New Frontiers of Vision-Language Deep Research Agent
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/webwatcher_breaking_new_frontiers_of_vision-language_deep_research_agent/](https://papernotes.org/ICLR2026/multimodal_vlm/webwatcher_breaking_new_frontiers_of_vision-language_deep_research_agent/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8jsaazdAb3](https://openreview.net/forum?id=8jsaazdAb3)  
 **代码**: https://github.com/Alibaba-NLP/DeepResearch/tree/main/WebAgent/WebWatcher  

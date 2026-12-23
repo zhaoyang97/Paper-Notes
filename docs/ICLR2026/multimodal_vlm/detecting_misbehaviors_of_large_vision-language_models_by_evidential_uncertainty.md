@@ -13,8 +13,12 @@ tags:
   - "hallucination"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/detecting_misbehaviors_of_large_vision-language_models_by_evidential_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Misbehaviors of Large Vision-Language Models by Evidential Uncertainty Quantification
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/detecting_misbehaviors_of_large_vision-language_models_by_evidential_uncertainty/](https://papernotes.org/ICLR2026/multimodal_vlm/detecting_misbehaviors_of_large_vision-language_models_by_evidential_uncertainty/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.05535](https://arxiv.org/abs/2602.05535)  
 **代码**: [HT86159/EUQ](https://github.com/HT86159/EUQ)  

@@ -13,8 +13,12 @@ tags:
   - "HJB"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/direction-conditioned_policies_via_compositional_subgoal_scoring_for_online_goal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direction-Conditioned Policies via Compositional Subgoal Scoring for Online Goal-Conditioned Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/direction-conditioned_policies_via_compositional_subgoal_scoring_for_online_goal/](https://papernotes.org/ICML2026/reinforcement_learning/direction-conditioned_policies_via_compositional_subgoal_scoring_for_online_goal/)  
 **会议**: ICML2026  
 **arXiv**: [2606.16515](https://arxiv.org/abs/2606.16515)  
 **代码**: 基于 JaxGCRL（Bortkiewicz et al., 2024）实现  

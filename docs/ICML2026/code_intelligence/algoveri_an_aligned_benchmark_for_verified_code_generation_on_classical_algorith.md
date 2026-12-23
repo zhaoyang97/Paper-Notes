@@ -14,8 +14,12 @@ tags:
   - "算法基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/algoveri_an_aligned_benchmark_for_verified_code_generation_on_classical_algorith/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlgoVeri: An Aligned Benchmark for Verified Code Generation on Classical Algorithms
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/algoveri_an_aligned_benchmark_for_verified_code_generation_on_classical_algorith/](https://papernotes.org/ICML2026/code_intelligence/algoveri_an_aligned_benchmark_for_verified_code_generation_on_classical_algorith/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.09464](https://arxiv.org/abs/2602.09464)  
 **代码**: https://github.com/haoyuzhao123/algoveri  

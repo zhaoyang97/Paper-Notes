@@ -14,8 +14,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCR-GS: COLMAP-Free 3D Gaussian Splatting via Pose Co-Regularizations
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/](https://papernotes.org/ICCV2025/localization_slam/pcr-gs_colmap-free_3d_gaussian_splatting_via_pose_co-regularizations/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.13891](https://arxiv.org/abs/2507.13891)  
 **作者**: Yu Wei, Jiahui Zhang, Xiaoqin Zhang, Ling Shao, Shijian Lu (NTU, 浙工大, UCAS)

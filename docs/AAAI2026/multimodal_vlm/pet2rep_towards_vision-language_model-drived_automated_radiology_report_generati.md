@@ -13,8 +13,12 @@ tags:
   - "临床效能指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/pet2rep_towards_vision-language_model-drived_automated_radiology_report_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PET2Rep: Towards Vision-Language Model-Driven Automated Radiology Report Generation for Positron Emission Tomography
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/pet2rep_towards_vision-language_model-drived_automated_radiology_report_generati/](https://papernotes.org/AAAI2026/multimodal_vlm/pet2rep_towards_vision-language_model-drived_automated_radiology_report_generati/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.04062](https://arxiv.org/abs/2508.04062)  
 **代码**: [https://github.com/YichiZhang98/PET2Rep](https://github.com/YichiZhang98/PET2Rep)  

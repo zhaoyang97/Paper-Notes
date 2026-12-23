@@ -13,8 +13,12 @@ tags:
   - "时空推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_reasoning/crossvid_a_comprehensive_benchmark_for_evaluating_cross-vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossVid: A Comprehensive Benchmark for Evaluating Cross-Video Reasoning in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_reasoning/crossvid_a_comprehensive_benchmark_for_evaluating_cross-vide/](https://papernotes.org/AAAI2026/vlm_reasoning/crossvid_a_comprehensive_benchmark_for_evaluating_cross-vide/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12263](https://arxiv.org/abs/2511.12263)  
 **代码**: [https://github.com/chuntianli666/CrossVid](https://github.com/chuntianli666/CrossVid)  

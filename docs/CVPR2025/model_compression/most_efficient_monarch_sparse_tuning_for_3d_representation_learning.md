@@ -14,8 +14,12 @@ tags:
   - "K-Rectify"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/most_efficient_monarch_sparse_tuning_for_3d_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoST: Efficient Monarch Sparse Tuning for 3D Representation Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/most_efficient_monarch_sparse_tuning_for_3d_representation_learning/](https://papernotes.org/CVPR2025/model_compression/most_efficient_monarch_sparse_tuning_for_3d_representation_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18368](https://arxiv.org/abs/2503.18368)  
 **代码**: 待确认  

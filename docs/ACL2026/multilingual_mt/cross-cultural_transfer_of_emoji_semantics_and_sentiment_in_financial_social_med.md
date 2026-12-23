@@ -13,8 +13,12 @@ tags:
   - "跨平台泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/cross-cultural_transfer_of_emoji_semantics_and_sentiment_in_financial_social_med/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Cultural Transfer of Emoji Semantics and Sentiment in Financial Social Media
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/cross-cultural_transfer_of_emoji_semantics_and_sentiment_in_financial_social_med/](https://papernotes.org/ACL2026/multilingual_mt/cross-cultural_transfer_of_emoji_semantics_and_sentiment_in_financial_social_med/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.09414](https://arxiv.org/abs/2605.09414)  
 **代码**: 无  

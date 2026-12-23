@@ -12,8 +12,12 @@ tags:
   - "虚警率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/wait_theres_a_way_out_a_decision_mechanism_for_forecasting_conversational_derail/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 等等，还有出路：一个对话脱轨预测的决策机制
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/wait_theres_a_way_out_a_decision_mechanism_for_forecasting_conversational_derail/](https://papernotes.org/ACL2026/llm_nlp/wait_theres_a_way_out_a_decision_mechanism_for_forecasting_conversational_derail/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.29243](https://arxiv.org/abs/2605.29243)  
 **代码**: https://github.com/CornellNLP/ConvoKit  

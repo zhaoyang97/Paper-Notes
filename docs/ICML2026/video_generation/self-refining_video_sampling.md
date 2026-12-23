@@ -13,8 +13,12 @@ tags:
   - "物理一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/self-refining_video_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Refining Video Sampling
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/self-refining_video_sampling/](https://papernotes.org/ICML2026/video_generation/self-refining_video_sampling/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.18577](https://arxiv.org/abs/2601.18577)  
 **代码**: https://agwmon.github.io/self-refine-video/ (项目页)  

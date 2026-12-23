@@ -14,8 +14,12 @@ tags:
   - "拉格朗日松弛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/polynomial-time_algorithm_for_thiele_voting_rules_with_voter_interval_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polynomial-Time Algorithm for Thiele Voting Rules with Voter Interval Preferences
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/polynomial-time_algorithm_for_thiele_voting_rules_with_voter_interval_preference/](https://papernotes.org/NeurIPS2026/optimization/polynomial-time_algorithm_for_thiele_voting_rules_with_voter_interval_preference/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.05953](https://arxiv.org/abs/2604.05953)  
 **OpenReview**: [https://openreview.net/forum?id=tk5UFZich8](https://openreview.net/forum?id=tk5UFZich8)  

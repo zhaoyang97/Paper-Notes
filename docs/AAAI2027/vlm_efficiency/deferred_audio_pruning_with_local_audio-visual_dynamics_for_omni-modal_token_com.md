@@ -13,8 +13,12 @@ tags:
   - "KV 缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/deferred_audio_pruning_with_local_audio-visual_dynamics_for_omni-modal_token_com/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deferred Audio Pruning with Local Audio-Visual Dynamics for Omni-Modal Token Compression
 
+**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/deferred_audio_pruning_with_local_audio-visual_dynamics_for_omni-modal_token_com/](https://papernotes.org/AAAI2027/vlm_efficiency/deferred_audio_pruning_with_local_audio-visual_dynamics_for_omni-modal_token_com/)  
 **会议**: AAAI2027（录用状态据作者自报）  
 **arXiv**: [2608.08794](https://arxiv.org/abs/2608.08794)  
 **领域**: VLM Efficiency  

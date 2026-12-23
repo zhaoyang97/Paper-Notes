@@ -13,8 +13,12 @@ tags:
   - "隐函数定理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/differentiable_model_predictive_control_on_the_gpu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Model Predictive Control on the GPU
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/differentiable_model_predictive_control_on_the_gpu/](https://papernotes.org/ICLR2026/optimization/differentiable_model_predictive_control_on_the_gpu/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bFYfV6c9zu](https://openreview.net/forum?id=bFYfV6c9zu)  
 **代码**: https://github.com/ToyotaResearchInstitute/diffmpc  

@@ -13,8 +13,12 @@ tags:
   - "少样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/rethinking_feature_alignment_in_generalist_graph_anomaly_detection_a_relational_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Feature Alignment in Generalist Graph Anomaly Detection: A Relational Fingerprint-based Approach
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/rethinking_feature_alignment_in_generalist_graph_anomaly_detection_a_relational_/](https://papernotes.org/ICML2026/graph_learning/rethinking_feature_alignment_in_generalist_graph_anomaly_detection_a_relational_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25429](https://arxiv.org/abs/2605.25429)  
 **代码**: https://github.com/Yujingcn/REFI-GAD-code (有)  

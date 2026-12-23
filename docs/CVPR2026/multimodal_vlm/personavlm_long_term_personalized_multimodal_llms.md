@@ -13,8 +13,12 @@ tags:
   - "智能体框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/personavlm_long_term_personalized_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PersonaVLM: Long-Term Personalized Multimodal LLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/personavlm_long_term_personalized_multimodal_llms/](https://papernotes.org/CVPR2026/multimodal_vlm/personavlm_long_term_personalized_multimodal_llms/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.13074](https://arxiv.org/abs/2604.13074)  
 **代码**: [项目主页](https://PersonaVLM.github.io)  

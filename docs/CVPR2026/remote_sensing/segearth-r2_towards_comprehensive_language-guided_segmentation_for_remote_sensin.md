@@ -13,8 +13,12 @@ tags:
   - "注意力监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/segearth-r2_towards_comprehensive_language-guided_segmentation_for_remote_sensin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegEarth-R2: Towards Comprehensive Language-guided Segmentation for Remote Sensing Images
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/segearth-r2_towards_comprehensive_language-guided_segmentation_for_remote_sensin/](https://papernotes.org/CVPR2026/remote_sensing/segearth-r2_towards_comprehensive_language-guided_segmentation_for_remote_sensin/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xin_SegEarth-R2_Towards_Comprehensive_Language-guided_Segmentation_for_Remote_Sensing_Images_CVPR_2026_paper.html)  
 **代码**: https://github.com/earth-insights/SegEarth-R2  

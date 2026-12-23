@@ -13,8 +13,12 @@ tags:
   - "幻觉风险"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/question_difficulty_estimation_for_large_language_models_via_answer_plausibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Question Difficulty Estimation for Large Language Models via Answer Plausibility Scoring
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/question_difficulty_estimation_for_large_language_models_via_answer_plausibility/](https://papernotes.org/ACL2026/llm_evaluation/question_difficulty_estimation_for_large_language_models_via_answer_plausibility/)  
 **会议**: ACL2026  
 **arXiv**: [2605.12398](https://arxiv.org/abs/2605.12398)  
 **代码**: https://github.com/DataScienceUIBK/Q-DAPS  

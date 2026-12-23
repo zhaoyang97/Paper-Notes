@@ -14,8 +14,12 @@ tags:
   - "detectability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/improved_unbiased_watermark_for_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Unbiased Watermark for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/improved_unbiased_watermark_for_large_language/](https://papernotes.org/ACL2025/llm_safety/improved_unbiased_watermark_for_large_language/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11268](https://arxiv.org/abs/2502.11268)  
 **代码**: [https://github.com/RayRuiboChen/MCMark](https://github.com/RayRuiboChen/MCMark)  

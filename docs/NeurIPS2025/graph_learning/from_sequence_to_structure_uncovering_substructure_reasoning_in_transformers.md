@@ -13,8 +13,12 @@ tags:
   - "LLM图理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/from_sequence_to_structure_uncovering_substructure_reasoning_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Sequence to Structure: Uncovering Substructure Reasoning in Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/from_sequence_to_structure_uncovering_substructure_reasoning_in_transformers/](https://papernotes.org/NeurIPS2025/graph_learning/from_sequence_to_structure_uncovering_substructure_reasoning_in_transformers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.10435](https://arxiv.org/abs/2507.10435)  
 **代码**: [https://github.com/DDigimon/From_Sequence_to_Structure](https://github.com/DDigimon/From_Sequence_to_Structure)  

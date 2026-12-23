@@ -12,8 +12,12 @@ tags:
   - "自训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/flexevent_towards_flexible_event-frame_object_detection_at_varying_operational_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexEvent: Towards Flexible Event-Frame Object Detection at Varying Operational Frequencies
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/flexevent_towards_flexible_event-frame_object_detection_at_varying_operational_f/](https://papernotes.org/NeurIPS2025/object_detection/flexevent_towards_flexible_event-frame_object_detection_at_varying_operational_f/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.06708](https://arxiv.org/abs/2412.06708)  
 **作者**: Dongyue Lu, Lingdong Kong, Gim Hee Lee, Camille Simon Chane, Wei Tsang Ooi (NUS, CNRS, CY Cergy Paris University)

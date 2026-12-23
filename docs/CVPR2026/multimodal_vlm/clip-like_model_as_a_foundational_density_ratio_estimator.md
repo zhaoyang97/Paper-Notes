@@ -13,8 +13,12 @@ tags:
   - "数据筛选"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/clip-like_model_as_a_foundational_density_ratio_estimator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIP-like Model as a Foundational Density Ratio Estimator
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/clip-like_model_as_a_foundational_density_ratio_estimator/](https://papernotes.org/CVPR2026/multimodal_vlm/clip-like_model_as_a_foundational_density_ratio_estimator/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.22881](https://arxiv.org/abs/2506.22881)  
 **代码**: https://github.com/fumiyauchiyama/CLIP_Density_Ratio (有)  

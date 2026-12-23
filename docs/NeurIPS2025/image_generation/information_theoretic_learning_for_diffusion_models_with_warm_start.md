@@ -13,8 +13,12 @@ tags:
   - "Warm Start"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/information_theoretic_learning_for_diffusion_models_with_warm_start/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information Theoretic Learning for Diffusion Models with Warm Start
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/information_theoretic_learning_for_diffusion_models_with_warm_start/](https://papernotes.org/NeurIPS2025/image_generation/information_theoretic_learning_for_diffusion_models_with_warm_start/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20903](https://arxiv.org/abs/2510.20903)  
 **代码**: 无  

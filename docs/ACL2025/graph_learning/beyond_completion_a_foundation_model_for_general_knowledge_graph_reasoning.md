@@ -13,8 +13,12 @@ tags:
   - "文本-结构融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/beyond_completion_a_foundation_model_for_general_knowledge_graph_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Completion: A Foundation Model for General Knowledge Graph Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/beyond_completion_a_foundation_model_for_general_knowledge_graph_reasoning/](https://papernotes.org/ACL2025/graph_learning/beyond_completion_a_foundation_model_for_general_knowledge_graph_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21926](https://arxiv.org/abs/2505.21926)  
 **代码**: [https://github.com/zjukg/MERRY](https://github.com/zjukg/MERRY)  

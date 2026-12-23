@@ -13,8 +13,12 @@ tags:
   - "Cerebras"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/scaling_with_collapse_efficient_and_predictable_training_of_llm_families/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling with Collapse: Efficient and Predictable Training of LLM Families
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/scaling_with_collapse_efficient_and_predictable_training_of_llm_families/](https://papernotes.org/ICLR2026/llm_pretraining/scaling_with_collapse_efficient_and_predictable_training_of_llm_families/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25087](https://arxiv.org/abs/2509.25087)  
 **代码**: 无  

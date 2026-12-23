@@ -13,8 +13,12 @@ tags:
   - "深度补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/murre_sfm_guided_depth_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Murre: Multi-view Reconstruction via SfM-guided Monocular Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/murre_sfm_guided_depth_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/murre_sfm_guided_depth_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14483](https://arxiv.org/abs/2503.14483)  
 **代码**: [https://zju3dv.github.io/murre/](https://zju3dv.github.io/murre/)  

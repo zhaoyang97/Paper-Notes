@@ -13,8 +13,12 @@ tags:
   - "物理攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/trap_hijacking_vla_cot-reasoning_via_adversarial_patches/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRAP: 用对抗 patch 劫持 VLA 的 CoT 推理实现目标行为攻击
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/trap_hijacking_vla_cot-reasoning_via_adversarial_patches/](https://papernotes.org/ICML2026/multimodal_vlm/trap_hijacking_vla_cot-reasoning_via_adversarial_patches/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.23117](https://arxiv.org/abs/2603.23117)  
 **代码**: TRAP-website（项目页）  

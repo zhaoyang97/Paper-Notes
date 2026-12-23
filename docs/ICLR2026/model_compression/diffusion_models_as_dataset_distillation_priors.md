@@ -13,8 +13,12 @@ tags:
   - "引导采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/diffusion_models_as_dataset_distillation_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Models as Dataset Distillation Priors
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/diffusion_models_as_dataset_distillation_priors/](https://papernotes.org/ICLR2026/model_compression/diffusion_models_as_dataset_distillation_priors/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Hvge3NzkJN](https://openreview.net/forum?id=Hvge3NzkJN)  
 **论文**: [项目主页](https://suduo94.github.io/Diffusion-As-Priors)  

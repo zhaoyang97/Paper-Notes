@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rematch_boosting_representation_through_matching_for_multimodal_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReMatch: Boosting Representation through Matching for Multimodal Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rematch_boosting_representation_through_matching_for_multimodal_retrieval/](https://papernotes.org/CVPR2026/multimodal_vlm/rematch_boosting_representation_through_matching_for_multimodal_retrieval/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ReMatch_Boosting_Representation_through_Matching_for_Multimodal_Retrieval_CVPR_2026_paper.html)  
 **代码**: https://github.com/FireRedTeam/ReMatch  

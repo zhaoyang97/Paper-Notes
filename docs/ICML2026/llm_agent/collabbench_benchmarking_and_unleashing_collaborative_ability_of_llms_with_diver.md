@@ -13,8 +13,12 @@ tags:
   - "情感对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/collabbench_benchmarking_and_unleashing_collaborative_ability_of_llms_with_diver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CollabBench: Benchmarking and Unleashing Collaborative Ability of LLMs with Diverse Players via Proactive Engagement
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/collabbench_benchmarking_and_unleashing_collaborative_ability_of_llms_with_diver/](https://papernotes.org/ICML2026/llm_agent/collabbench_benchmarking_and_unleashing_collaborative_ability_of_llms_with_diver/)  
 **会议**: ICML2026  
 **arXiv**: [2606.05793](https://arxiv.org/abs/2606.05793)  
 **代码**: https://github.com/BW297/CollabBench  

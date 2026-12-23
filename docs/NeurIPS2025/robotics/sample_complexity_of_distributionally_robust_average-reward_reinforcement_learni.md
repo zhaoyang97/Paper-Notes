@@ -13,8 +13,12 @@ tags:
   - "KL散度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/sample_complexity_of_distributionally_robust_average-reward_reinforcement_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample Complexity of Distributionally Robust Average-Reward Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/sample_complexity_of_distributionally_robust_average-reward_reinforcement_learni/](https://papernotes.org/NeurIPS2025/robotics/sample_complexity_of_distributionally_robust_average-reward_reinforcement_learni/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.10007](https://arxiv.org/abs/2505.10007)  
 **作者**: Zijun Chen (HKUST), Shengbo Wang (USC), Nian Si (HKUST)  

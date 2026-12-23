@@ -13,8 +13,12 @@ tags:
   - "似然训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/towards_reliable_detection_of_empty_space_conditional_marked_point_processes_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reliable Detection of Empty Space: Conditional Marked Point Processes for Object Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/towards_reliable_detection_of_empty_space_conditional_marked_point_processes_for/](https://papernotes.org/ICLR2026/object_detection/towards_reliable_detection_of_empty_space_conditional_marked_point_processes_for/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=M2KLWLHzX0](https://openreview.net/forum?id=M2KLWLHzX0)  
 **代码**: https://github.com/CMPPP-CV/cmpppnet  

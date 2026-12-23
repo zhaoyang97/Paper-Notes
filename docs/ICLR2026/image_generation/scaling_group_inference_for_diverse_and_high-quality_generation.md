@@ -13,8 +13,12 @@ tags:
   - "推理时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/scaling_group_inference_for_diverse_and_high-quality_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Group Inference for Diverse and High-Quality Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/scaling_group_inference_for_diverse_and_high-quality_generation/](https://papernotes.org/ICLR2026/image_generation/scaling_group_inference_for_diverse_and_high-quality_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IyTNxjTuWT](https://openreview.net/forum?id=IyTNxjTuWT)  
 **代码**: 无（补充材料含匿名代码）  

@@ -13,8 +13,12 @@ tags:
   - "推理偏见"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multilingual_mt/mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Content Effects on Reasoning in Language Models through Fine-Grained Activation Steering
 
+**网页版**: [https://papernotes.org/AAAI2026/multilingual_mt/mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_/](https://papernotes.org/AAAI2026/multilingual_mt/mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.12189](https://arxiv.org/abs/2505.12189)  
 **代码**: [https://github.com/neuro-symbolic-ai/steering_content_effects](https://github.com/neuro-symbolic-ai/steering_content_effects)  

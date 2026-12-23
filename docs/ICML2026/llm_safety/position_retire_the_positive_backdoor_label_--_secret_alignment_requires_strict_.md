@@ -13,8 +13,12 @@ tags:
   - "行为密度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_retire_the_positive_backdoor_label_--_secret_alignment_requires_strict_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Retire the "Positive Backdoor" Label -- Secret Alignment Requires Strict and Systematic Evaluation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_retire_the_positive_backdoor_label_--_secret_alignment_requires_strict_/](https://papernotes.org/ICML2026/llm_safety/position_retire_the_positive_backdoor_label_--_secret_alignment_requires_strict_/)  
 **会议**: ICML2026  
 **arXiv**: [2605.28597](https://arxiv.org/abs/2605.28597)  
 **代码**: 待确认  

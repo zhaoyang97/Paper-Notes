@@ -12,8 +12,12 @@ tags:
   - "safety verification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/a_new_strategy_for_verifying_reach-avoid_specifications_in_neural_feedback_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A New Strategy for Verifying Reach-Avoid Specifications in Neural Feedback Systems
 
+**网页版**: [https://papernotes.org/AAAI2026/others/a_new_strategy_for_verifying_reach-avoid_specifications_in_neural_feedback_syste/](https://papernotes.org/AAAI2026/others/a_new_strategy_for_verifying_reach-avoid_specifications_in_neural_feedback_syste/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.08065](https://arxiv.org/abs/2601.08065)  
 **代码**: 无  

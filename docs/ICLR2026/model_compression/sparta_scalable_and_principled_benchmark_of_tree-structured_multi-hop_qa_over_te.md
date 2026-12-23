@@ -13,8 +13,12 @@ tags:
   - "跨模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sparta_scalable_and_principled_benchmark_of_tree-structured_multi-hop_qa_over_te/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPARTA: Scalable and Principled Benchmark of Tree-Structured Multi-hop QA over Text and Tables
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/sparta_scalable_and_principled_benchmark_of_tree-structured_multi-hop_qa_over_te/](https://papernotes.org/ICLR2026/model_compression/sparta_scalable_and_principled_benchmark_of_tree-structured_multi-hop_qa_over_te/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.23286](https://arxiv.org/abs/2602.23286)  
 **代码**: [github.com/pshlego/SPARTA](https://github.com/pshlego/SPARTA)  

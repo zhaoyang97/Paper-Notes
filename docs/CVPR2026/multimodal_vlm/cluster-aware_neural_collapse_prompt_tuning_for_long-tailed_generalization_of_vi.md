@@ -13,8 +13,12 @@ tags:
   - "语义聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_neural_collapse_prompt_tuning_for_long-tailed_generalization_of_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cluster-Aware Neural Collapse Prompt Tuning for Long-Tailed Generalization of Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_neural_collapse_prompt_tuning_for_long-tailed_generalization_of_vi/](https://papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_neural_collapse_prompt_tuning_for_long-tailed_generalization_of_vi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Cluster-Aware_Neural_Collapse_Prompt_Tuning_for_Long-Tailed_Generalization_of_Vision-Language_CVPR_2026_paper.html)  
 **代码**: 无  

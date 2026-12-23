@@ -13,8 +13,12 @@ tags:
   - "生成模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dr-sac_distributionally_robust_soft_actor-critic_for_reinforcement_learning_unde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DR-SAC: Distributionally Robust Soft Actor-Critic for Reinforcement Learning under Uncertainty
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dr-sac_distributionally_robust_soft_actor-critic_for_reinforcement_learning_unde/](https://papernotes.org/ICLR2026/reinforcement_learning/dr-sac_distributionally_robust_soft_actor-critic_for_reinforcement_learning_unde/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=a19MA0ksbc](https://openreview.net/forum?id=a19MA0ksbc)  
 **代码**: https://github.com/Lemutisme/DR-SAC  

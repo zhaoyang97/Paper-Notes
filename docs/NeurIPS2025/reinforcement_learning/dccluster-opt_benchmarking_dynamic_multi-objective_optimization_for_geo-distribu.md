@@ -12,8 +12,12 @@ tags:
   - "工作负载调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/dccluster-opt_benchmarking_dynamic_multi-objective_optimization_for_geo-distribu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCcluster-Opt: Benchmarking Dynamic Multi-Objective Optimization for Geo-Distributed Data Center Workloads
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/dccluster-opt_benchmarking_dynamic_multi-objective_optimization_for_geo-distribu/](https://papernotes.org/NeurIPS2025/reinforcement_learning/dccluster-opt_benchmarking_dynamic_multi-objective_optimization_for_geo-distribu/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00117](https://arxiv.org/abs/2511.00117)  
 **代码**: [GitHub (dc-rl)](https://github.com/HewlettPackard/dc-rl)  

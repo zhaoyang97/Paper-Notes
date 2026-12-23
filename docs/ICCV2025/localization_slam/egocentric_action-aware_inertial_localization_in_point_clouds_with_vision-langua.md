@@ -7,7 +7,12 @@ tags:
   - "几何匹配与定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Egocentric Action-aware Inertial Localization in Point Clouds with Vision-Language Guidance
+
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/](https://papernotes.org/ICCV2025/localization_slam/egocentric_action-aware_inertial_localization_in_point_clouds_with_vision-langua/)  
 
 ## 元信息
 - **会议**: ICCV 2025

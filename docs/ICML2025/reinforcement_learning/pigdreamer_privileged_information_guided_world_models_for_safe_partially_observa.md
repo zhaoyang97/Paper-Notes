@@ -13,8 +13,12 @@ tags:
   - "非对称Actor-Critic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/pigdreamer_privileged_information_guided_world_models_for_safe_partially_observa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIGDreamer: Privileged Information Guided World Models for Safe Partially Observable RL
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/pigdreamer_privileged_information_guided_world_models_for_safe_partially_observa/](https://papernotes.org/ICML2025/reinforcement_learning/pigdreamer_privileged_information_guided_world_models_for_safe_partially_observa/)  
 **会议**: ICML 2025  
 **arXiv**: [2508.02159](https://arxiv.org/abs/2508.02159)  
 **代码**: [https://github.com/hggforget/PIGDreamer](https://github.com/hggforget/PIGDreamer)  

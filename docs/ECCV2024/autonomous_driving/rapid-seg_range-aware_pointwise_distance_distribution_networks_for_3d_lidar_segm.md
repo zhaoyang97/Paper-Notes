@@ -13,8 +13,12 @@ tags:
   - "注意力融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/rapid-seg_range-aware_pointwise_distance_distribution_networks_for_3d_lidar_segm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAPiD-Seg: Range-Aware Pointwise Distance Distribution Networks for 3D LiDAR Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/rapid-seg_range-aware_pointwise_distance_distribution_networks_for_3d_lidar_segm/](https://papernotes.org/ECCV2024/autonomous_driving/rapid-seg_range-aware_pointwise_distance_distribution_networks_for_3d_lidar_segm/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10159](https://arxiv.org/abs/2407.10159)  
 **代码**: [https://github.com/l1997i/rapid_seg](https://github.com/l1997i/rapid_seg)  

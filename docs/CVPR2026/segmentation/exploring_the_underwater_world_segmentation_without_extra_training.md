@@ -13,8 +13,12 @@ tags:
   - "MLLM 推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/exploring_the_underwater_world_segmentation_without_extra_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring the Underwater World Segmentation without Extra Training
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/exploring_the_underwater_world_segmentation_without_extra_training/](https://papernotes.org/CVPR2026/segmentation/exploring_the_underwater_world_segmentation_without_extra_training/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Exploring_the_Underwater_World_Segmentation_without_Extra_Training_CVPR_2026_paper.html)  
 **代码**: https://github.com/LiBingyu01/Earth2Ocean  

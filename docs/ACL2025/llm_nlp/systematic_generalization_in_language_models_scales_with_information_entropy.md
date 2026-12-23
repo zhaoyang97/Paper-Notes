@@ -13,8 +13,12 @@ tags:
   - "序列到序列"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/systematic_generalization_in_language_models_scales_with_information_entropy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Systematic Generalization in Language Models Scales with Information Entropy
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/systematic_generalization_in_language_models_scales_with_information_entropy/](https://papernotes.org/ACL2025/llm_nlp/systematic_generalization_in_language_models_scales_with_information_entropy/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.13089](https://arxiv.org/abs/2505.13089)  
 **代码**: 有  

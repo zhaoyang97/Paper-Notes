@@ -13,8 +13,12 @@ tags:
   - "Table QA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/table_as_a_modality_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Table as a Modality for Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/table_as_a_modality_for_large_language_models/](https://papernotes.org/NeurIPS2025/interpretability/table_as_a_modality_for_large_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00947](https://arxiv.org/abs/2512.00947)  
 **代码**: [有](https://github.com/liyaooi/TAMO)  

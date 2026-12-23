@@ -7,7 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/dolphin_moving_towards_closed-loop_auto-research_through_thinking_practice_and_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dolphin: Moving Towards Closed-loop Auto-research through Thinking, Practice, and Feedback
+
+**网页版**: [https://papernotes.org/ACL2025/others/dolphin_moving_towards_closed-loop_auto-research_through_thinking_practice_and_f/](https://papernotes.org/ACL2025/others/dolphin_moving_towards_closed-loop_auto-research_through_thinking_practice_and_f/)  
 
 | 信息 | 内容 |
 |------|------|

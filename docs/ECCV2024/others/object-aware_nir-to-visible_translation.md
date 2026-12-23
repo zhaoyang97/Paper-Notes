@@ -12,8 +12,12 @@ tags:
   - "配对数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/object-aware_nir-to-visible_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-Aware NIR-to-Visible Translation
 
+**网页版**: [https://papernotes.org/ECCV2024/others/object-aware_nir-to-visible_translation/](https://papernotes.org/ECCV2024/others/object-aware_nir-to-visible_translation/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/Yiiclass/Sherry](https://github.com/Yiiclass/Sherry)  
 **领域**: 其他  

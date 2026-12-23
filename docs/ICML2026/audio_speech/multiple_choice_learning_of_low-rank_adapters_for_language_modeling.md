@@ -13,8 +13,12 @@ tags:
   - "混合分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/multiple_choice_learning_of_low-rank_adapters_for_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiple Choice Learning of Low-Rank Adapters for Language Modeling
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/multiple_choice_learning_of_low-rank_adapters_for_language_modeling/](https://papernotes.org/ICML2026/audio_speech/multiple_choice_learning_of_low-rank_adapters_for_language_modeling/)  
 **会议**: ICML 2026  
 **arXiv**: [2507.10419](https://arxiv.org/abs/2507.10419)  
 **代码**: https://github.com/Victorletzelter/LoRA-MCL (有)  

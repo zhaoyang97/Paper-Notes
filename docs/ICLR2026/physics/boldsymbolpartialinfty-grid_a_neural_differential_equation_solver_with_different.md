@@ -14,8 +14,12 @@ tags:
   - "PINN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/boldsymbolpartialinfty-grid_a_neural_differential_equation_solver_with_different/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\partial^\infty$-Grid: A Neural Differential Equation Solver with Differentiable Feature Grids
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/boldsymbolpartialinfty-grid_a_neural_differential_equation_solver_with_different/](https://papernotes.org/ICLR2026/physics/boldsymbolpartialinfty-grid_a_neural_differential_equation_solver_with_different/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7G0L4cj452](https://openreview.net/forum?id=7G0L4cj452)  
 **代码/项目页**: [https://4dqv.mpi-inf.mpg.de/DInf-Grid/](https://4dqv.mpi-inf.mpg.de/DInf-Grid/)  

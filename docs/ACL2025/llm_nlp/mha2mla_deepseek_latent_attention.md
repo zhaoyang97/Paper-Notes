@@ -13,8 +13,12 @@ tags:
   - "reasoning efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mha2mla_deepseek_latent_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MHA2MLA: Towards Economical Inference by Enabling DeepSeek's Multi-Head Latent Attention in Any Transformer-based LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mha2mla_deepseek_latent_attention/](https://papernotes.org/ACL2025/llm_nlp/mha2mla_deepseek_latent_attention/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14837](https://arxiv.org/abs/2502.14837)  
 **代码**: [https://github.com/JT-Ushio/MHA2MLA](https://github.com/JT-Ushio/MHA2MLA)  

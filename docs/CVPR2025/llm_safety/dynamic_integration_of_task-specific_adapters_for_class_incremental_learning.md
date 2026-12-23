@@ -13,8 +13,12 @@ tags:
   - "forgetting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/dynamic_integration_of_task-specific_adapters_for_class_incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Integration of Task-Specific Adapters for Class Incremental Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/dynamic_integration_of_task-specific_adapters_for_class_incremental_learning/](https://papernotes.org/CVPR2025/llm_safety/dynamic_integration_of_task-specific_adapters_for_class_incremental_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.14983](https://arxiv.org/abs/2409.14983)  
 **代码**: 无  

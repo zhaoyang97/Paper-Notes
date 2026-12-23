@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Explainable Industrial Anomaly Detection via Knowledge-Guided Latent Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/](https://papernotes.org/NeurIPS2026/object_detection/towards_explainable_industrial_anomaly_detection_via_knowledge-guided_latent_rea/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.09850](https://arxiv.org/abs/2602.09850)  
 **OpenReview**: [https://openreview.net/forum?id=aMYVuzvH3g](https://openreview.net/forum?id=aMYVuzvH3g)  

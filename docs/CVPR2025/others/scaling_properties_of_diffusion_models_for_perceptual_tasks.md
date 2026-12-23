@@ -13,8 +13,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/scaling_properties_of_diffusion_models_for_perceptual_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Properties of Diffusion Models for Perceptual Tasks
 
+**网页版**: [https://papernotes.org/CVPR2025/others/scaling_properties_of_diffusion_models_for_perceptual_tasks/](https://papernotes.org/CVPR2025/others/scaling_properties_of_diffusion_models_for_perceptual_tasks/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.08034](https://arxiv.org/abs/2411.08034)  
 **代码**: [https://scaling-diffusion-perception.github.io](https://scaling-diffusion-perception.github.io)  

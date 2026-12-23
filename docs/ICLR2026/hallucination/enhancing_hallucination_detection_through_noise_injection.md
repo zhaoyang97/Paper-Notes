@@ -12,8 +12,12 @@ tags:
   - "中间表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/enhancing_hallucination_detection_through_noise_injection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Hallucination Detection through Noise Injection
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/enhancing_hallucination_detection_through_noise_injection/](https://papernotes.org/ICLR2026/hallucination/enhancing_hallucination_detection_through_noise_injection/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.03799](https://arxiv.org/abs/2502.03799)  
 **代码**: 未公开  

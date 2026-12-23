@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VCP-Attack: Visual-Contrastive Projection for Transferable Black-Box Targeted Attacks on Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/](https://papernotes.org/CVPR2026/llm_safety/vcp-attack_visual-contrastive_projection_for_transferable_black-box_targeted_att/)  
 **会议**: CVPR 2026  
 **代码**: 待确认  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_VCP-Attack_Visual-Contrastive_Projection_for_Transferable_Black-Box_Targeted_Attacks_on_Large_Vision-Language_Models_CVPR_2026_paper.html)  

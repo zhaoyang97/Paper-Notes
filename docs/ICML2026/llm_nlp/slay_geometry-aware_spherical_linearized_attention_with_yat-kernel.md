@@ -13,8 +13,12 @@ tags:
   - "Gauss–Laguerre 求积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/slay_geometry-aware_spherical_linearized_attention_with_yat-kernel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLAY: Geometry-Aware Spherical Linearized Attention with Yat-Kernel
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/slay_geometry-aware_spherical_linearized_attention_with_yat-kernel/](https://papernotes.org/ICML2026/llm_nlp/slay_geometry-aware_spherical_linearized_attention_with_yat-kernel/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.04915](https://arxiv.org/abs/2602.04915)  
 **代码**: 无  

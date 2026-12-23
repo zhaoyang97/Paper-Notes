@@ -13,8 +13,12 @@ tags:
   - "对抗安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/x_hacking_the_threat_of_misguided_automl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-Hacking: The Threat of Misguided AutoML
 
+**网页版**: [https://papernotes.org/ICML2025/robotics/x_hacking_the_threat_of_misguided_automl/](https://papernotes.org/ICML2025/robotics/x_hacking_the_threat_of_misguided_automl/)  
 **会议**: ICML2025  
 **arXiv**: [2401.08513](https://arxiv.org/abs/2401.08513)  
 **代码**: 无  

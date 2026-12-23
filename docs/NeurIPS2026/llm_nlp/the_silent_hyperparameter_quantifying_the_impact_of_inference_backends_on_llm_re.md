@@ -13,8 +13,12 @@ tags:
   - "误差级联"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/the_silent_hyperparameter_quantifying_the_impact_of_inference_backends_on_llm_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Silent Hyperparameter: Quantifying the Impact of Inference Backends on LLM Reproducibility
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/the_silent_hyperparameter_quantifying_the_impact_of_inference_backends_on_llm_re/](https://papernotes.org/NeurIPS2026/llm_nlp/the_silent_hyperparameter_quantifying_the_impact_of_inference_backends_on_llm_re/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.19537](https://arxiv.org/abs/2605.19537)  
 **OpenReview**: [https://openreview.net/forum?id=1gtJHlEFQQ](https://openreview.net/forum?id=1gtJHlEFQQ)  

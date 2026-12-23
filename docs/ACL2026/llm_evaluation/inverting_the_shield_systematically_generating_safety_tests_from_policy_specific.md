@@ -13,8 +13,12 @@ tags:
   - "覆盖率驱动生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/inverting_the_shield_systematically_generating_safety_tests_from_policy_specific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inverting the Shield: Systematically Generating Safety Tests from Policy Specifications
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/inverting_the_shield_systematically_generating_safety_tests_from_policy_specific/](https://papernotes.org/ACL2026/llm_evaluation/inverting_the_shield_systematically_generating_safety_tests_from_policy_specific/)  
 **会议**: ACL2026  
 **arXiv**: [2605.24883](https://arxiv.org/abs/2605.24883)  
 **代码**: https://github.com/huac-lxy/POLARIS  

@@ -12,8 +12,12 @@ tags:
 - 数据重构
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Framework for Adversary-Aware Differential Privacy Bounds
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/](https://papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.08158](https://arxiv.org/abs/2507.08158)  
 **论文**: [arXiv PDF](https://arxiv.org/pdf/2507.08158)  

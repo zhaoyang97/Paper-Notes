@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/when_semantics_mislead_vision_mitigating_large_multimodal_models_hallucinations_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Semantics Mislead Vision: Mitigating Large Multimodal Models Hallucinations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/when_semantics_mislead_vision_mitigating_large_multimodal_models_hallucinations_/](https://papernotes.org/NeurIPS2025/hallucination/when_semantics_mislead_vision_mitigating_large_multimodal_models_hallucinations_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05551](https://arxiv.org/abs/2506.05551)  
 **代码**: [GitHub](https://github.com/shuyansy/MLLM-Semantic-Hallucination)  

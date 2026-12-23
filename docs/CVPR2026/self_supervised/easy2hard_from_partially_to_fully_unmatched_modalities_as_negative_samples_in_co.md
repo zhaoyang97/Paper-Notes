@@ -13,8 +13,12 @@ tags:
   - "total correlation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/easy2hard_from_partially_to_fully_unmatched_modalities_as_negative_samples_in_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Easy2Hard: From Partially to Fully Unmatched Modalities as Negative Samples in Contrastive Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/easy2hard_from_partially_to_fully_unmatched_modalities_as_negative_samples_in_co/](https://papernotes.org/CVPR2026/self_supervised/easy2hard_from_partially_to_fully_unmatched_modalities_as_negative_samples_in_co/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Easy2Hard_From_Partially_to_Fully_Unmatched_Modalities_as_Negative_Samples_CVPR_2026_paper.html)  
 **代码**: 无  

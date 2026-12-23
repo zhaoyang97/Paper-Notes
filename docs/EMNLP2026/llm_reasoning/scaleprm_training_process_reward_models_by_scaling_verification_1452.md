@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScalePRM: Training Process Reward Models by Scaling Verification Compute Without Ground Truth
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/](https://papernotes.org/EMNLP2026/llm_reasoning/scaleprm_training_process_reward_models_by_scaling_verification_1452/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1452/)  
 **领域**: LLM推理  

@@ -13,8 +13,12 @@ tags:
   - "时空关系解析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/pointrepar_spatiotemporal_point_relation_parsing_for_robust_category-unified_3d_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointRePar: SpatioTemporal Point Relation Parsing for Robust Category-Unified 3D Tracking
 
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/pointrepar_spatiotemporal_point_relation_parsing_for_robust_category-unified_3d_/](https://papernotes.org/ICLR2026/localization_slam/pointrepar_spatiotemporal_point_relation_parsing_for_robust_category-unified_3d_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DLcnrY5Uqo](https://openreview.net/forum?id=DLcnrY5Uqo)  
 **代码**: 待确认  

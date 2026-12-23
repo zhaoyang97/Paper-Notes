@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/accelerating_online_mapping_and_behavior_prediction_via_dire/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Online Mapping and Behavior Prediction via Direct BEV Feature Attention
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/accelerating_online_mapping_and_behavior_prediction_via_dire/](https://papernotes.org/ECCV2024/autonomous_driving/accelerating_online_mapping_and_behavior_prediction_via_dire/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.06683](https://arxiv.org/abs/2407.06683)  
 **代码**: 无公开代码  

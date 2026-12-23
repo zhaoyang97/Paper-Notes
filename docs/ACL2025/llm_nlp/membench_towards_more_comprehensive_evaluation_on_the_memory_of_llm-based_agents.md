@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/membench_towards_more_comprehensive_evaluation_on_the_memory_of_llm-based_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/membench_towards_more_comprehensive_evaluation_on_the_memory_of_llm-based_agents/](https://papernotes.org/ACL2025/llm_nlp/membench_towards_more_comprehensive_evaluation_on_the_memory_of_llm-based_agents/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.21605](https://arxiv.org/abs/2506.21605)  
 **代码**: [https://github.com/import-myself/Membench](https://github.com/import-myself/Membench)  

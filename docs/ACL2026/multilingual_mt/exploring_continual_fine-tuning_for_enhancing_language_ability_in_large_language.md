@@ -13,8 +13,12 @@ tags:
   - "表示漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/exploring_continual_fine-tuning_for_enhancing_language_ability_in_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Two-Phase Continual Instruction Fine-tuning for Multilingual Adaptation in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/exploring_continual_fine-tuning_for_enhancing_language_ability_in_large_language/](https://papernotes.org/ACL2026/multilingual_mt/exploring_continual_fine-tuning_for_enhancing_language_ability_in_large_language/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2410.16006](https://arxiv.org/abs/2410.16006)  
 **代码**: 无  

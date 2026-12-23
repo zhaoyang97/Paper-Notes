@@ -13,8 +13,12 @@ tags:
   - "Cross-lingual"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/msqad_multilingual_ethical_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delving into Multilingual Ethical Bias: The MSQAD with Statistical Hypothesis Tests for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/msqad_multilingual_ethical_bias/](https://papernotes.org/ACL2025/multilingual_mt/msqad_multilingual_ethical_bias/)  
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2505.19121](https://arxiv.org/abs/2505.19121)  
 **代码**: [https://github.com/seungukyu/MSQAD](https://github.com/seungukyu/MSQAD)  

@@ -13,8 +13,12 @@ tags:
   - "数据集与基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/extending_embodied_question_answering_from_perception_to_decision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extending Embodied Question Answering from Perception to Decision
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/extending_embodied_question_answering_from_perception_to_decision/](https://papernotes.org/CVPR2026/robotics/extending_embodied_question_answering_from_perception_to_decision/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Extending_Embodied_Question_Answering_from_Perception_to_Decision_CVPR_2026_paper.html)  
 **代码**: 待确认  

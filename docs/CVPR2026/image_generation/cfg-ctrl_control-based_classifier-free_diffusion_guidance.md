@@ -13,8 +13,12 @@ tags:
   - "文本到图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/cfg-ctrl_control-based_classifier-free_diffusion_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CFG-Ctrl: Control-Based Classifier-Free Diffusion Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/cfg-ctrl_control-based_classifier-free_diffusion_guidance/](https://papernotes.org/CVPR2026/image_generation/cfg-ctrl_control-based_classifier-free_diffusion_guidance/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.03281](https://arxiv.org/abs/2603.03281)  
 **代码**: [项目页面](https://hanyang-21.github.io/CFG-Ctrl)  

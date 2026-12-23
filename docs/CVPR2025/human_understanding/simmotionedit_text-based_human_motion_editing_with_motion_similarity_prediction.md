@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/simmotionedit_text-based_human_motion_editing_with_motion_similarity_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimMotionEdit: Text-Based Human Motion Editing with Motion Similarity Prediction
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/simmotionedit_text-based_human_motion_editing_with_motion_similarity_prediction/](https://papernotes.org/CVPR2025/human_understanding/simmotionedit_text-based_human_motion_editing_with_motion_similarity_prediction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18211](https://arxiv.org/abs/2503.18211)  
 **代码**: [https://github.com/lzhyu/SimMotionEdit](https://github.com/lzhyu/SimMotionEdit)  

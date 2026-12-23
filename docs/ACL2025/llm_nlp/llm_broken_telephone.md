@@ -13,8 +13,12 @@ tags:
   - "事实性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llm_broken_telephone/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM as a Broken Telephone: Iterative Generation Distorts Information
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llm_broken_telephone/](https://papernotes.org/ACL2025/llm_nlp/llm_broken_telephone/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.20258](https://arxiv.org/abs/2502.20258)  
 **代码**: [https://github.com/amr-mohamedd/LLM-as-a-Broken-Telephone](https://github.com/amr-mohamedd/LLM-as-a-Broken-Telephone)  

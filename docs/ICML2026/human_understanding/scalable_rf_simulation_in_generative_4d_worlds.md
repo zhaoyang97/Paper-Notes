@@ -13,8 +13,12 @@ tags:
   - "人体动作生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/human_understanding/scalable_rf_simulation_in_generative_4d_worlds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WaveVerse: Scalable RF Simulation in Generative 4D Worlds
 
+**网页版**: [https://papernotes.org/ICML2026/human_understanding/scalable_rf_simulation_in_generative_4d_worlds/](https://papernotes.org/ICML2026/human_understanding/scalable_rf_simulation_in_generative_4d_worlds/)  
 **会议**: ICML 2026  
 **arXiv**: [2508.12176](https://arxiv.org/abs/2508.12176)  
 **代码**: 已开源（论文 webpage 提供）  

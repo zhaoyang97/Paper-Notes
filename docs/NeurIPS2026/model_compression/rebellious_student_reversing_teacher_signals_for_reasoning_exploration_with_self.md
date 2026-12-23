@@ -13,8 +13,12 @@ tags:
   - "优势重加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/rebellious_student_reversing_teacher_signals_for_reasoning_exploration_with_self/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rebellious Student: Reversing Teacher Signals for Reasoning Exploration with Self-Distilled RLVR
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/rebellious_student_reversing_teacher_signals_for_reasoning_exploration_with_self/](https://papernotes.org/NeurIPS2026/model_compression/rebellious_student_reversing_teacher_signals_for_reasoning_exploration_with_self/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10781](https://arxiv.org/abs/2605.10781)  
 **论文**: [https://arxiv.org/abs/2605.10781](https://arxiv.org/abs/2605.10781)  

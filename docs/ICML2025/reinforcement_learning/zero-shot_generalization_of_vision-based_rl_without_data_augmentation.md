@@ -14,8 +14,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/zero-shot_generalization_of_vision-based_rl_without_data_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Generalization of Vision-Based RL Without Data Augmentation
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/zero-shot_generalization_of_vision-based_rl_without_data_augmentation/](https://papernotes.org/ICML2025/reinforcement_learning/zero-shot_generalization_of_vision-based_rl_without_data_augmentation/)  
 **会议**: ICML2025  
 **arXiv**: [2410.07441](https://arxiv.org/abs/2410.07441)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "多模态循环"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/doracycle_domain-oriented_adaptation_of_unified_generative_model_in_multimodal_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DoraCycle: Domain-Oriented Adaptation of Unified Generative Model in Multimodal Cycles
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/doracycle_domain-oriented_adaptation_of_unified_generative_model_in_multimodal_c/](https://papernotes.org/CVPR2025/image_generation/doracycle_domain-oriented_adaptation_of_unified_generative_model_in_multimodal_c/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.03651](https://arxiv.org/abs/2503.03651)  
 **代码**: [https://github.com/showlab/DoraCycle](https://github.com/showlab/DoraCycle)  

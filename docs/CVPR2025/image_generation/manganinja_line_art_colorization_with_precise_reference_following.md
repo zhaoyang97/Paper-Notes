@@ -13,8 +13,12 @@ tags:
   - "Patch Shuffling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/manganinja_line_art_colorization_with_precise_reference_following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MangaNinja: Line Art Colorization with Precise Reference Following
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/manganinja_line_art_colorization_with_precise_reference_following/](https://papernotes.org/CVPR2025/image_generation/manganinja_line_art_colorization_with_precise_reference_following/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.08332](https://arxiv.org/abs/2501.08332)  
 **代码**: 暂未公开  

@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Solution to Video Fusion: From Multi-Frame Learning to Benchmarking
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/](https://papernotes.org/NeurIPS2025/medical_imaging/a_unified_solution_to_video_fusion_from_multi-frame_learning_to_benchmarking/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.19858](https://arxiv.org/abs/2505.19858)  
 **代码**: [vfbench.github.io](https://vfbench.github.io)  

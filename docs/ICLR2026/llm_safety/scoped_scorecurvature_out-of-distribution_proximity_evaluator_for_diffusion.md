@@ -14,8 +14,12 @@ tags:
   - "信息几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCOPED: Score–Curvature Out-of-Distribution Proximity Evaluator for Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/](https://papernotes.org/ICLR2026/llm_safety/scoped_scorecurvature_out-of-distribution_proximity_evaluator_for_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TMLiG9Rk2J](https://openreview.net/forum?id=TMLiG9Rk2J)  
 **代码**: https://github.com/CLeARoboticsLab/SCOPED  

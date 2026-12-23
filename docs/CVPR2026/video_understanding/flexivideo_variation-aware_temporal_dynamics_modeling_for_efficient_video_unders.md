@@ -13,8 +13,12 @@ tags:
   - "自适应分段"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/flexivideo_variation-aware_temporal_dynamics_modeling_for_efficient_video_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexiVideo: Variation-Aware Temporal Dynamics Modeling for Efficient Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/flexivideo_variation-aware_temporal_dynamics_modeling_for_efficient_video_unders/](https://papernotes.org/CVPR2026/video_understanding/flexivideo_variation-aware_temporal_dynamics_modeling_for_efficient_video_unders/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_FlexiVideo_Variation-Aware_Temporal_Dynamics_Modeling_for_Efficient_Video_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/AI9Stars/FlexiVideo  

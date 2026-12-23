@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/distilling_causal_signals_for_one-shot_directed_evolution_of_antibodies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Causal Signals for One-Shot Directed Evolution of Antibodies
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/distilling_causal_signals_for_one-shot_directed_evolution_of_antibodies/](https://papernotes.org/ICLR2026/computational_biology/distilling_causal_signals_for_one-shot_directed_evolution_of_antibodies/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=M7PDJTrqcS](https://openreview.net/forum?id=M7PDJTrqcS)  
 **代码**: https://github.com/prescient-design/AffinityEnhancer  

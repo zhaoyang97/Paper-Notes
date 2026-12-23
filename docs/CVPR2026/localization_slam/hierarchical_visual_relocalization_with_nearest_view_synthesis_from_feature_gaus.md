@@ -13,8 +13,12 @@ tags:
   - "分层定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Visual Relocalization with Nearest View Synthesis from Feature Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/](https://papernotes.org/CVPR2026/localization_slam/hierarchical_visual_relocalization_with_nearest_view_synthesis_from_feature_gaus/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.29185](https://arxiv.org/abs/2603.29185)  
 **代码**: [https://hqitao.github.io/SplatHLoc](https://hqitao.github.io/SplatHLoc)  

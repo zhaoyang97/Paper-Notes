@@ -13,8 +13,12 @@ tags:
   - "表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/self_supervised/explore_expert_patch-level_loss_routing_for_multi-objective_masked_image_modelin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExPLoRe: Expert Patch-Level Loss Routing for Multi-Objective Masked Image Modeling
 
+**网页版**: [https://papernotes.org/ECCV2026/self_supervised/explore_expert_patch-level_loss_routing_for_multi-objective_masked_image_modelin/](https://papernotes.org/ECCV2026/self_supervised/explore_expert_patch-level_loss_routing_for_multi-objective_masked_image_modelin/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31201](https://arxiv.org/abs/2606.31201)  
 **代码**: [https://github.com/aicip/ExPLoRe](https://github.com/aicip/ExPLoRe)  

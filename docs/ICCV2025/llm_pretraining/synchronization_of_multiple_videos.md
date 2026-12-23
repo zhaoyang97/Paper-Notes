@@ -13,8 +13,12 @@ tags:
   - "生成式AI视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_pretraining/synchronization_of_multiple_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synchronization of Multiple Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_pretraining/synchronization_of_multiple_videos/](https://papernotes.org/ICCV2025/llm_pretraining/synchronization_of_multiple_videos/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.14051](https://arxiv.org/abs/2510.14051)  
 **代码**: [github.com/BGU-CS-VIL/TPL](https://github.com/BGU-CS-VIL/TPL)  

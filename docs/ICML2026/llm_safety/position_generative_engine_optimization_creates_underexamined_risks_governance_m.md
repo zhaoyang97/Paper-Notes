@@ -13,8 +13,12 @@ tags:
   - "RAG 操纵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_generative_engine_optimization_creates_underexamined_risks_governance_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Generative Engine Optimization Creates Underexamined Risks, Governance Must Target Concentration, Disclosure, and Academic Blind Spots
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_generative_engine_optimization_creates_underexamined_risks_governance_m/](https://papernotes.org/ICML2026/llm_safety/position_generative_engine_optimization_creates_underexamined_risks_governance_m/)  
 **会议**: ICML2026  
 **arXiv**: [2606.12439](https://arxiv.org/abs/2606.12439)  
 **代码**: 无（立场论文）  

@@ -13,8 +13,12 @@ tags:
   - "值多样性坍缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LETHE: Defending against Unauthorized Image-to-Video Generation via Value Diversity Collapse
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/](https://papernotes.org/ICLR2027/llm_safety/lethe_defending_against_unauthorized_image-to-video_generation_via_value_diversi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.13333](https://arxiv.org/abs/2610.13333)  
 **OpenReview**: [https://openreview.net/forum?id=Lp8CoFiT2L](https://openreview.net/forum?id=Lp8CoFiT2L)  

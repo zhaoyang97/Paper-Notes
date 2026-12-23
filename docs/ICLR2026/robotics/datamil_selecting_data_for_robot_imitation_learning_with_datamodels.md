@@ -13,8 +13,12 @@ tags:
   - "协同训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/datamil_selecting_data_for_robot_imitation_learning_with_datamodels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DataMIL: Selecting Data for Robot Imitation Learning with Datamodels
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/datamil_selecting_data_for_robot_imitation_learning_with_datamodels/](https://papernotes.org/ICLR2026/robotics/datamil_selecting_data_for_robot_imitation_learning_with_datamodels/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AcTsKglDdh](https://openreview.net/forum?id=AcTsKglDdh)  
 **代码**: 待确认  

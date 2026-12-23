@@ -14,8 +14,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/robust_and_efficient_3d_gaussian_splatting_for_urban_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust and Efficient 3D Gaussian Splatting for Urban Scene Reconstruction
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/robust_and_efficient_3d_gaussian_splatting_for_urban_scene_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/robust_and_efficient_3d_gaussian_splatting_for_urban_scene_reconstruction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.23006](https://arxiv.org/abs/2507.23006)  
 **代码**: [https://yzslab.github.io/REUrbanGS](https://yzslab.github.io/REUrbanGS)  

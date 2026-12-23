@@ -12,8 +12,12 @@ tags:
   - "案例推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/formal_abductive_latent_explanations_for_prototype-based_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Formal Abductive Latent Explanations for Prototype-Based Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/others/formal_abductive_latent_explanations_for_prototype-based_networks/](https://papernotes.org/AAAI2026/others/formal_abductive_latent_explanations_for_prototype-based_networks/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16588](https://arxiv.org/abs/2511.16588)  
 **代码**: [GitHub](https://github.com/julsoria/ale)  

@@ -13,8 +13,12 @@ tags:
   - "手术视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/a_stitch_in_time_learning_procedural_workflow_via_self_supervised_plackett_luce_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Stitch in Time: Learning Procedural Workflow via Self-Supervised Plackett-Luce Ranking
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/a_stitch_in_time_learning_procedural_workflow_via_self_supervised_plackett_luce_r/](https://papernotes.org/CVPR2026/video_understanding/a_stitch_in_time_learning_procedural_workflow_via_self_supervised_plackett_luce_r/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.17805](https://arxiv.org/abs/2511.17805)  
 **代码**: [https://github.com/visurg-ai/PL-Stitch](https://github.com/visurg-ai/PL-Stitch)  

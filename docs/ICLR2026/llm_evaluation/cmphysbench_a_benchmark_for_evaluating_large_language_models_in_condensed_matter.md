@@ -13,8 +13,12 @@ tags:
   - "物理推理评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/cmphysbench_a_benchmark_for_evaluating_large_language_models_in_condensed_matter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMPhysBench: A Benchmark for Evaluating Large Language Models in Condensed Matter Physics
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/cmphysbench_a_benchmark_for_evaluating_large_language_models_in_condensed_matter/](https://papernotes.org/ICLR2026/llm_evaluation/cmphysbench_a_benchmark_for_evaluating_large_language_models_in_condensed_matter/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3d0FRYx0D0](https://openreview.net/forum?id=3d0FRYx0D0)  
 **代码**: [https://github.com/CMPhysBench/CMPhysBench](https://github.com/CMPhysBench/CMPhysBench)  

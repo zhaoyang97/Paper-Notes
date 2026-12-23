@@ -13,8 +13,12 @@ tags:
   - "组合生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/multi-object_sketch_animation_by_scene_decomposition_and_motion_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Object Sketch Animation by Scene Decomposition and Motion Planning
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/multi-object_sketch_animation_by_scene_decomposition_and_motion_planning/](https://papernotes.org/ICCV2025/model_compression/multi-object_sketch_animation_by_scene_decomposition_and_motion_planning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.19351](https://arxiv.org/abs/2503.19351)  
 **代码**: 无（计划开源）  

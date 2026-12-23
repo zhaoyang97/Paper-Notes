@@ -13,8 +13,12 @@ tags:
   - "部分最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Test-Time Training for Predicting Need for Invasive Mechanical Ventilation in Multi-Center Cohorts
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat/](https://papernotes.org/ICLR2026/self_supervised/adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.06652](https://arxiv.org/abs/2512.06652)  
 **代码**: 待公开  

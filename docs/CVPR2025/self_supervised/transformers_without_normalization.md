@@ -13,8 +13,12 @@ tags:
   - "激活压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/transformers_without_normalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers without Normalization
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/transformers_without_normalization/](https://papernotes.org/CVPR2025/self_supervised/transformers_without_normalization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.10622](https://arxiv.org/abs/2503.10622)  
 **代码**: [https://jiachenzhu.github.io/DyT](https://jiachenzhu.github.io/DyT)  

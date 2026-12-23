@@ -13,8 +13,12 @@ tags:
   - "遥感"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/clippan_adapting_clip_as_a_supervisor_for_unsupervised_pansharpening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIPPan: Adapting CLIP as A Supervisor for Unsupervised Pansharpening
 
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/clippan_adapting_clip_as_a_supervisor_for_unsupervised_pansharpening/](https://papernotes.org/AAAI2026/image_restoration/clippan_adapting_clip_as_a_supervisor_for_unsupervised_pansharpening/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10896](https://arxiv.org/abs/2511.10896)  
 **代码**: [Jiabo-Liu/CLIPPan](https://github.com/Jiabo-Liu/CLIPPan)  

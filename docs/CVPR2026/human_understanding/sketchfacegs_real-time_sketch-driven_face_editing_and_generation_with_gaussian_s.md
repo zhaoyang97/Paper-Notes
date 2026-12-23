@@ -13,8 +13,12 @@ tags:
   - "UV特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/sketchfacegs_real-time_sketch-driven_face_editing_and_generation_with_gaussian_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchFaceGS: Real-Time Sketch-Driven Face Editing and Generation with Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/sketchfacegs_real-time_sketch-driven_face_editing_and_generation_with_gaussian_s/](https://papernotes.org/CVPR2026/human_understanding/sketchfacegs_real-time_sketch-driven_face_editing_and_generation_with_gaussian_s/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.19202](https://arxiv.org/abs/2604.19202)  
 **代码**: 无  

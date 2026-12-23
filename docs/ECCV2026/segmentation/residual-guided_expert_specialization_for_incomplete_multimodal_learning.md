@@ -13,8 +13,12 @@ tags:
   - "表征偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/residual-guided_expert_specialization_for_incomplete_multimodal_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual-Guided Expert Specialization for Incomplete Multimodal Learning
 
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/residual-guided_expert_specialization_for_incomplete_multimodal_learning/](https://papernotes.org/ECCV2026/segmentation/residual-guided_expert_specialization_for_incomplete_multimodal_learning/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30355](https://arxiv.org/abs/2606.30355)  
 **代码**: [https://github.com/seunghub/MARS](https://github.com/seunghub/MARS)  

@@ -13,8 +13,12 @@ tags:
   - "Information Flow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/goal-aware_identification_and_rectification_of_misinformation_in_multi-agent_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Goal-Aware Identification and Rectification of Misinformation in Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/goal-aware_identification_and_rectification_of_misinformation_in_multi-agent_sys/](https://papernotes.org/ICLR2026/llm_agent/goal-aware_identification_and_rectification_of_misinformation_in_multi-agent_sys/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6Y9NP1qhoM](https://openreview.net/forum?id=6Y9NP1qhoM)  
 **代码**: [https://github.com/zhrli324/ARGUS](https://github.com/zhrli324/ARGUS)  

@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/countsteer_steering_attention_for_object_counting_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CountSteer: Steering Attention for Object Counting in Diffusion Models
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/countsteer_steering_attention_for_object_counting_in_diffusion_models/](https://papernotes.org/AAAI2026/object_detection/countsteer_steering_attention_for_object_counting_in_diffusion_models/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.11253](https://arxiv.org/abs/2511.11253)  
 **代码**: 待确认  

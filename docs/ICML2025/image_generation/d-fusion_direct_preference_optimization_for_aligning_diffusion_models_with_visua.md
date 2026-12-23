@@ -13,8 +13,12 @@ tags:
   - "文本-图像对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/d-fusion_direct_preference_optimization_for_aligning_diffusion_models_with_visua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-Fusion: Direct Preference Optimization for Aligning Diffusion Models with Visually Consistent Samples
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/d-fusion_direct_preference_optimization_for_aligning_diffusion_models_with_visua/](https://papernotes.org/ICML2025/image_generation/d-fusion_direct_preference_optimization_for_aligning_diffusion_models_with_visua/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.22002](https://arxiv.org/abs/2505.22002)  
 **代码**: [https://github.com/hu-zijing/D-Fusion](https://github.com/hu-zijing/D-Fusion)  

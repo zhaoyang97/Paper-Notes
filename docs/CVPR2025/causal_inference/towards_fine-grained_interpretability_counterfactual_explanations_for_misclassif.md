@@ -13,8 +13,12 @@ tags:
   - "误分类分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/causal_inference/towards_fine-grained_interpretability_counterfactual_explanations_for_misclassif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FG-VCE: Towards Fine-Grained Interpretability — Counterfactual Explanations for Misclassification with Saliency Partition
 
+**网页版**: [https://papernotes.org/CVPR2025/causal_inference/towards_fine-grained_interpretability_counterfactual_explanations_for_misclassif/](https://papernotes.org/CVPR2025/causal_inference/towards_fine-grained_interpretability_counterfactual_explanations_for_misclassif/)  
 **会议**: CVPR 2025  
 **arXiv**: [2511.07974](https://arxiv.org/abs/2511.07974)  
 **代码**: 无  

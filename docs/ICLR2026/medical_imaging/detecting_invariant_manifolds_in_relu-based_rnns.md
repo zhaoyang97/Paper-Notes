@@ -13,8 +13,12 @@ tags:
   - "混沌"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/detecting_invariant_manifolds_in_relu-based_rnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Invariant Manifolds in ReLU-Based RNNs
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/detecting_invariant_manifolds_in_relu-based_rnns/](https://papernotes.org/ICLR2026/medical_imaging/detecting_invariant_manifolds_in_relu-based_rnns/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EAwLAwHvhk](https://openreview.net/forum?id=EAwLAwHvhk)  
 **代码**: https://github.com/DurstewitzLab/DetectingManifolds  

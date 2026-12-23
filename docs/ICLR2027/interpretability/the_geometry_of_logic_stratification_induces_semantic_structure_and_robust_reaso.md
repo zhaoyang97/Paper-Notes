@@ -13,8 +13,12 @@ tags:
   - "符号推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Geometry of Logic: Stratification Induces Semantic Structure and Robust Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/](https://papernotes.org/ICLR2027/interpretability/the_geometry_of_logic_stratification_induces_semantic_structure_and_robust_reaso/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32927](https://arxiv.org/abs/2609.32927)  
 **OpenReview**: [https://openreview.net/forum?id=kNE7WNxuZK](https://openreview.net/forum?id=kNE7WNxuZK)  

@@ -14,8 +14,12 @@ tags:
   - "轻量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/prompt-driven_lightweight_foundation_model_for_instance_segmentation-based_fault/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-Driven Lightweight Foundation Model for Instance Segmentation-Based Fault Detection in Freight Trains
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/prompt-driven_lightweight_foundation_model_for_instance_segmentation-based_fault/](https://papernotes.org/CVPR2025/segmentation/prompt-driven_lightweight_foundation_model_for_instance_segmentation-based_fault/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12624](https://arxiv.org/abs/2603.12624)  
 **代码**: [GitHub](https://github.com/MVME-HBUT/SAM_FTI-FDet.git)  

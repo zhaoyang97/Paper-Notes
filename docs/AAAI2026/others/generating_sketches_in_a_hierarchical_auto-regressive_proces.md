@@ -12,8 +12,12 @@ tags:
   - "草图编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/generating_sketches_in_a_hierarchical_auto-regressive_proces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Sketches in a Hierarchical Auto-Regressive Process for Flexible Sketch Drawing Manipulation at Stroke-Level
 
+**网页版**: [https://papernotes.org/AAAI2026/others/generating_sketches_in_a_hierarchical_auto-regressive_proces/](https://papernotes.org/AAAI2026/others/generating_sketches_in_a_hierarchical_auto-regressive_proces/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07889](https://arxiv.org/abs/2511.07889)  
 **代码**: [https://github.com/SCZang/Sketch-HARP](https://github.com/SCZang/Sketch-HARP)  

@@ -13,8 +13,12 @@ tags:
   - "Python"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/mldebugging_towards_benchmarking_code_debugging_across_multi-library_scenarios/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MLDebugging: Towards Benchmarking Code Debugging Across Multi-Library Scenarios
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/mldebugging_towards_benchmarking_code_debugging_across_multi-library_scenarios/](https://papernotes.org/ACL2025/code_intelligence/mldebugging_towards_benchmarking_code_debugging_across_multi-library_scenarios/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.13824](https://arxiv.org/abs/2506.13824)  
 **代码**: [有 (GitHub)](https://github.com/hjyTsuki/MLDebugging)  

@@ -13,8 +13,12 @@ tags:
   - "偏微分方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/iterative_training_of_physics-informed_neural_networks_with_fourier-enhanced_fea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iterative Training of Physics-Informed Neural Networks with Fourier-enhanced Features
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/iterative_training_of_physics-informed_neural_networks_with_fourier-enhanced_fea/](https://papernotes.org/ICLR2026/physics/iterative_training_of_physics-informed_neural_networks_with_fourier-enhanced_fea/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ybffyf7LE7](https://openreview.net/forum?id=ybffyf7LE7)  
 **代码**: https://github.com/CyberAltrumi/IFeF-PINN  

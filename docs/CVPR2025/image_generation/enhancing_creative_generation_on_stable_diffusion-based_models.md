@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/enhancing_creative_generation_on_stable_diffusion-based_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Creative Generation on Stable Diffusion-based Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/enhancing_creative_generation_on_stable_diffusion-based_models/](https://papernotes.org/CVPR2025/image_generation/enhancing_creative_generation_on_stable_diffusion-based_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23538](https://arxiv.org/abs/2503.23538)  
 **代码**: 无  

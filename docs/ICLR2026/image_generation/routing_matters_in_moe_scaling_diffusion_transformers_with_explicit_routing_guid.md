@@ -13,8 +13,12 @@ tags:
   - "路由对比损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/routing_matters_in_moe_scaling_diffusion_transformers_with_explicit_routing_guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Routing Matters in MoE: Scaling Diffusion Transformers with Explicit Routing Guidance
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/routing_matters_in_moe_scaling_diffusion_transformers_with_explicit_routing_guid/](https://papernotes.org/ICLR2026/image_generation/routing_matters_in_moe_scaling_diffusion_transformers_with_explicit_routing_guid/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.24711](https://arxiv.org/abs/2510.24711)  
 **代码**: [https://github.com/ali-vilab/ProMoE](https://github.com/ali-vilab/ProMoE)  

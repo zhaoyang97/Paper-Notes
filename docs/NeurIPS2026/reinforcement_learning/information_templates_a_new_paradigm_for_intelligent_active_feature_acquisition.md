@@ -13,8 +13,12 @@ tags:
   - "可解释决策树蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information Templates: A New Paradigm for Intelligent Active Feature Acquisition
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/](https://papernotes.org/NeurIPS2026/reinforcement_learning/information_templates_a_new_paradigm_for_intelligent_active_feature_acquisition/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2508.18380](https://arxiv.org/abs/2508.18380)  
 **领域**: 强化学习  

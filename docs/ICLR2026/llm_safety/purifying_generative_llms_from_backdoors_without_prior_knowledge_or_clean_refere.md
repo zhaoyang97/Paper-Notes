@@ -13,8 +13,12 @@ tags:
   - "免疫类比签名提取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/purifying_generative_llms_from_backdoors_without_prior_knowledge_or_clean_refere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Purifying Generative LLMs from Backdoors without Prior Knowledge or Clean Reference
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/purifying_generative_llms_from_backdoors_without_prior_knowledge_or_clean_refere/](https://papernotes.org/ICLR2026/llm_safety/purifying_generative_llms_from_backdoors_without_prior_knowledge_or_clean_refere/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.13461](https://arxiv.org/abs/2603.13461)  
 **代码**: [https://bd-vax.github.io/](https://bd-vax.github.io/)  

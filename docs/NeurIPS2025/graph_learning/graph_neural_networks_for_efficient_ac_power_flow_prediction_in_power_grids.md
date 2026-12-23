@@ -13,8 +13,12 @@ tags:
   - "最优潮流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_efficient_ac_power_flow_prediction_in_power_grids/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Neural Networks for Efficient AC Power Flow Prediction in Power Grids
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_efficient_ac_power_flow_prediction_in_power_grids/](https://papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_efficient_ac_power_flow_prediction_in_power_grids/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.05702](https://arxiv.org/abs/2502.05702)  
 **代码**: [GitHub](https://github.com/Amirtalebi83/GNN-OptimalPowerFlow)  

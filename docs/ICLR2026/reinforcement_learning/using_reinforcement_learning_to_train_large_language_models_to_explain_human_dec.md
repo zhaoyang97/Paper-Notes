@@ -12,8 +12,12 @@ tags:
   - "风险决策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/using_reinforcement_learning_to_train_large_language_models_to_explain_human_dec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Using Reinforcement Learning to Train Large Language Models to Explain Human Decisions
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/using_reinforcement_learning_to_train_large_language_models_to_explain_human_dec/](https://papernotes.org/ICLR2026/reinforcement_learning/using_reinforcement_learning_to_train_large_language_models_to_explain_human_dec/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=coJPBEZ9Te](https://openreview.net/forum?id=coJPBEZ9Te)  
 **领域**: 强化学习 / 认知建模  

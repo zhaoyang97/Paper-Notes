@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZR-0: Training Vision-Language-Action Models with Dense Embodied Chain-of-Thought Supervision
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30552](https://arxiv.org/abs/2606.30552)  
 **代码**: [https://github.com/RUCKBReasoning/ZR-0](https://github.com/RUCKBReasoning/ZR-0) (有)  

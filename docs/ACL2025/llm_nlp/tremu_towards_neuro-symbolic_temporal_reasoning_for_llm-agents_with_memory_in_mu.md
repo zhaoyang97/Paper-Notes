@@ -13,8 +13,12 @@ tags:
   - "时间线摘要"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/tremu_towards_neuro-symbolic_temporal_reasoning_for_llm-agents_with_memory_in_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TReMu: Towards Neuro-Symbolic Temporal Reasoning for LLM-Agents with Memory in Multi-Session Dialogues
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/tremu_towards_neuro-symbolic_temporal_reasoning_for_llm-agents_with_memory_in_mu/](https://papernotes.org/ACL2025/llm_nlp/tremu_towards_neuro-symbolic_temporal_reasoning_for_llm-agents_with_memory_in_mu/)  
 **会议**: ACL2025  
 **arXiv**: [2502.01630](https://arxiv.org/abs/2502.01630)  
 **代码**: 待确认  

@@ -7,8 +7,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UFO-4D: Unposed Feedforward 4D Reconstruction from Two Images
 
+- **网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/](https://papernotes.org/ICLR2026/3d_reconstruction/ufo-4d_unposed_feedforward_4d_reconstruction_from_two_images/)
 - **会议**: ICLR 2026
 - **arXiv**: [2602.24290](https://arxiv.org/abs/2602.24290)
 - **代码**: [项目页面](https://ufo-4d.github.io/)

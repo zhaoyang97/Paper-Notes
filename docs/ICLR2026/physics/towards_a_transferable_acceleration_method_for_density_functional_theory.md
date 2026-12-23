@@ -13,8 +13,12 @@ tags:
   - "E(3) 等变网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/towards_a_transferable_acceleration_method_for_density_functional_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Transferable Acceleration Method for Density Functional Theory
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/towards_a_transferable_acceleration_method_for_density_functional_theory/](https://papernotes.org/ICLR2026/physics/towards_a_transferable_acceleration_method_for_density_functional_theory/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JNuk3yGDKE](https://openreview.net/forum?id=JNuk3yGDKE)  
 **代码**: [SCFbench 数据集](https://huggingface.co/datasets/ByteDance-Seed/SCFbench)（含配套代码）  

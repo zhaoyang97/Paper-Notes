@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/adversarial_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Flow Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/adversarial_flow_models/](https://papernotes.org/ICML2026/image_generation/adversarial_flow_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.22475](https://arxiv.org/abs/2511.22475)  
 **代码**: 论文末提到 "The code is available at this repository"（有）  

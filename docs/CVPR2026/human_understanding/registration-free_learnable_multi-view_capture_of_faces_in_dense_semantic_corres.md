@@ -13,8 +13,12 @@ tags:
   - "测试时优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Registration-Free Learnable Multi-View Capture of Faces in Dense Semantic Correspondence
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/](https://papernotes.org/CVPR2026/human_understanding/registration-free_learnable_multi-view_capture_of_faces_in_dense_semantic_corres/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.01450](https://arxiv.org/abs/2605.01450)  
 **代码**: https://filby89.github.io/mochi (有)  

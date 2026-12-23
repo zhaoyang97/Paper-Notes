@@ -12,8 +12,12 @@ tags:
   - "Poincaré 球"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/riemannian_networks_over_full-rank_correlation_matrices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Networks over Full-Rank Correlation Matrices
 
+**网页版**: [https://papernotes.org/ICML2026/others/riemannian_networks_over_full-rank_correlation_matrices/](https://papernotes.org/ICML2026/others/riemannian_networks_over_full-rank_correlation_matrices/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.19073](https://arxiv.org/abs/2605.19073)  
 **代码**: 待确认  

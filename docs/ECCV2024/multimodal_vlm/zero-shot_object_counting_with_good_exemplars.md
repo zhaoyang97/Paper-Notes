@@ -13,8 +13,12 @@ tags:
   - "噪声抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/zero-shot_object_counting_with_good_exemplars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-shot Object Counting with Good Exemplars (VA-Count)
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/zero-shot_object_counting_with_good_exemplars/](https://papernotes.org/ECCV2024/multimodal_vlm/zero-shot_object_counting_with_good_exemplars/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.04948](https://arxiv.org/abs/2407.04948)  
 **代码**: [GitHub](https://github.com/HopooLinZ/VA-Count)  

@@ -13,8 +13,12 @@ tags:
   - "接受长度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not-a-Bandit: Provably No-Regret Drafter Selection in Speculative Decoding for LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll/](https://papernotes.org/ICLR2026/llm_efficiency/not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll/)  
 **会议**: ICLR 2026  
 **代码**: 有（论文提供链接，"Code available here"）  
 **领域**: LLM效率 / 投机解码 / 在线学习  

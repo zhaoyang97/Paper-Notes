@@ -13,8 +13,12 @@ tags:
   - "可变形注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/seed_a_simple_and_effective_3d_detr_in_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEED: A Simple and Effective 3D DETR in Point Clouds
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/seed_a_simple_and_effective_3d_detr_in_point_clouds/](https://papernotes.org/ECCV2024/autonomous_driving/seed_a_simple_and_effective_3d_detr_in_point_clouds/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10749](https://arxiv.org/abs/2407.10749)  
 **代码**: [https://github.com/happinesslz/SEED](https://github.com/happinesslz/SEED)  

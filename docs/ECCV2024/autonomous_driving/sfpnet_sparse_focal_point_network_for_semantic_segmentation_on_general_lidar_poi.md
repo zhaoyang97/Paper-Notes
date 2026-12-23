@@ -13,8 +13,12 @@ tags:
   - "跨LiDAR泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/sfpnet_sparse_focal_point_network_for_semantic_segmentation_on_general_lidar_poi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SFPNet: Sparse Focal Point Network for Semantic Segmentation on General LiDAR Point Clouds
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/sfpnet_sparse_focal_point_network_for_semantic_segmentation_on_general_lidar_poi/](https://papernotes.org/ECCV2024/autonomous_driving/sfpnet_sparse_focal_point_network_for_semantic_segmentation_on_general_lidar_poi/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.11569](https://arxiv.org/abs/2407.11569)  
 **代码**: [https://github.com/Cavendish518/SFPNet](https://github.com/Cavendish518/SFPNet)  

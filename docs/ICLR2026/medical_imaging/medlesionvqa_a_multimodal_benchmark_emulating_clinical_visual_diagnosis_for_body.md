@@ -14,8 +14,12 @@ tags:
   - "临床评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/medlesionvqa_a_multimodal_benchmark_emulating_clinical_visual_diagnosis_for_body/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedLesionVQA: A Multimodal Benchmark Emulating Clinical Visual Diagnosis for Body Surface Health
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/medlesionvqa_a_multimodal_benchmark_emulating_clinical_visual_diagnosis_for_body/](https://papernotes.org/ICLR2026/medical_imaging/medlesionvqa_a_multimodal_benchmark_emulating_clinical_visual_diagnosis_for_body/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BYtqk6AVuL](https://openreview.net/forum?id=BYtqk6AVuL)  
 **代码**: [https://github.com/bytedance/MedLesionVQA](https://github.com/bytedance/MedLesionVQA)  

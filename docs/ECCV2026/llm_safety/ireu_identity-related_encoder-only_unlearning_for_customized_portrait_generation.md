@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/ireu_identity-related_encoder-only_unlearning_for_customized_portrait_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IREU: Identity-Related Encoder-Only Unlearning for Customized Portrait Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/ireu_identity-related_encoder-only_unlearning_for_customized_portrait_generation/](https://papernotes.org/ECCV2026/llm_safety/ireu_identity-related_encoder-only_unlearning_for_customized_portrait_generation/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.29880](https://arxiv.org/abs/2606.29880)  
 **代码**: 待确认  

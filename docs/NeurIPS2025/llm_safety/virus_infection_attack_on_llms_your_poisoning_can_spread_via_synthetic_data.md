@@ -12,8 +12,12 @@ tags:
   - "投毒传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/virus_infection_attack_on_llms_your_poisoning_can_spread_via_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Virus Infection Attack on LLMs: Your Poisoning Can Spread "VIA" Synthetic Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/virus_infection_attack_on_llms_your_poisoning_can_spread_via_synthetic_data/](https://papernotes.org/NeurIPS2025/llm_safety/virus_infection_attack_on_llms_your_poisoning_can_spread_via_synthetic_data/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.23041](https://arxiv.org/abs/2509.23041)  
 **代码**: [GitHub](https://github.com/liangzid/VirusInfectionAttack)  

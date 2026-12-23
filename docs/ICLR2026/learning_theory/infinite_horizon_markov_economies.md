@@ -16,8 +16,12 @@ tags:
   - "生成对抗策略网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/infinite_horizon_markov_economies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Infinite Horizon Markov Economies
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/infinite_horizon_markov_economies/](https://papernotes.org/ICLR2026/learning_theory/infinite_horizon_markov_economies/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S0jIiiMtf4](https://openreview.net/forum?id=S0jIiiMtf4)  
 **代码**: 论文中提供（GAPNet 实现）  

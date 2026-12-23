@@ -14,8 +14,12 @@ tags:
   - "scaling law"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/all-atom_diffusion_transformers_unified_generative_modelling_of_molecules_and_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All-atom Diffusion Transformers: Unified Generative Modelling of Molecules and Materials
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/all-atom_diffusion_transformers_unified_generative_modelling_of_molecules_and_ma/](https://papernotes.org/ICML2025/image_generation/all-atom_diffusion_transformers_unified_generative_modelling_of_molecules_and_ma/)  
 **会议**: ICML2025  
 **arXiv**: [2503.03965](https://arxiv.org/abs/2503.03965)  
 **作者**: Chaitanya K. Joshi, Xiang Fu, Yi-Lun Liao, Vahe Gharakhanyan, Benjamin Kurt Miller, Anuroop Sriram, Zachary W. Ulissi (Meta FAIR, Cambridge, MIT)

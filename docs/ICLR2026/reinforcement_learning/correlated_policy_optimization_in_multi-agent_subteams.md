@@ -13,8 +13,12 @@ tags:
   - "可分解性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/correlated_policy_optimization_in_multi-agent_subteams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correlated Policy Optimization in Multi-Agent Subteams
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/correlated_policy_optimization_in_multi-agent_subteams/](https://papernotes.org/ICLR2026/reinforcement_learning/correlated_policy_optimization_in_multi-agent_subteams/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Tke3BVwUz6](https://openreview.net/forum?id=Tke3BVwUz6)  
 **代码**: 待确认  

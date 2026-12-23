@@ -13,8 +13,12 @@ tags:
   - "部分可观测强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hidden States as Value Gradients: The Pontryagin Structure of Recurrent Policies
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/](https://papernotes.org/ICLR2027/reinforcement_learning/hidden_states_as_value_gradients_the_pontryagin_structure_of_recurrent_policies/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.05373](https://arxiv.org/abs/2605.05373)  
 **OpenReview**: [https://openreview.net/forum?id=LZRD6K72HI](https://openreview.net/forum?id=LZRD6K72HI)  

@@ -13,8 +13,12 @@ tags:
   - "图像过滤防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/jailbreaking_multimodal_large_language_models_using_multi-clip_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreaking Multimodal Large Language Models using Multi-Clip Video
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/jailbreaking_multimodal_large_language_models_using_multi-clip_video/](https://papernotes.org/ACL2026/multimodal_vlm/jailbreaking_multimodal_large_language_models_using_multi-clip_video/)  
 **会议**: ACL2026  
 **arXiv**: [2606.02111](https://arxiv.org/abs/2606.02111)  
 **代码**: https://github.com/ChoongwonKang/MCV_Jailbreak.git  

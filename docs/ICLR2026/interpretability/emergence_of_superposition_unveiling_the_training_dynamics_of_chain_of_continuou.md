@@ -13,8 +13,12 @@ tags:
   - "图可达性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/emergence_of_superposition_unveiling_the_training_dynamics_of_chain_of_continuou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergence of Superposition: Unveiling the Training Dynamics of Chain of Continuous Thought
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/emergence_of_superposition_unveiling_the_training_dynamics_of_chain_of_continuou/](https://papernotes.org/ICLR2026/interpretability/emergence_of_superposition_unveiling_the_training_dynamics_of_chain_of_continuou/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23365](https://arxiv.org/abs/2509.23365)  
 **代码**: 无  

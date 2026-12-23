@@ -13,8 +13,12 @@ tags:
   - "线性近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/sonic_spectral_optimization_of_noise_for_inpainting_with_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SONIC: Spectral Optimization of Noise for Inpainting with Consistency
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/sonic_spectral_optimization_of_noise_for_inpainting_with_consistency/](https://papernotes.org/ECCV2026/image_generation/sonic_spectral_optimization_of_noise_for_inpainting_with_consistency/)  
 **会议**: ECCV 2026  
 **arXiv**: [2511.19985](https://arxiv.org/abs/2511.19985)  
 **代码**: [https://ubc-vision.github.io/sonic/](https://ubc-vision.github.io/sonic/) (项目页)  

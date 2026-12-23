@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/action-aware_dynamic_pruning_for_efficient_vision-language-action_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action-aware Dynamic Pruning for Efficient Vision-Language-Action Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/action-aware_dynamic_pruning_for_efficient_vision-language-action_manipulation/](https://papernotes.org/ICLR2026/robotics/action-aware_dynamic_pruning_for_efficient_vision-language-action_manipulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ea6j8k8Rnw](https://openreview.net/forum?id=ea6j8k8Rnw)  
 **代码**: 待确认（论文标注 Project 页可用）  

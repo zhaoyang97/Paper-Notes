@@ -13,8 +13,12 @@ tags:
   - "统一理解生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/generative_multimodal_pretraining_with_discrete_diffusion_timestep_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Multimodal Pretraining with Discrete Diffusion Timestep Tokens
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/generative_multimodal_pretraining_with_discrete_diffusion_timestep_tokens/](https://papernotes.org/CVPR2025/image_generation/generative_multimodal_pretraining_with_discrete_diffusion_timestep_tokens/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.14666](https://arxiv.org/abs/2504.14666)  
 **代码**: [https://DDT-LLaMA.github.io/](https://DDT-LLaMA.github.io/) (项目页)  

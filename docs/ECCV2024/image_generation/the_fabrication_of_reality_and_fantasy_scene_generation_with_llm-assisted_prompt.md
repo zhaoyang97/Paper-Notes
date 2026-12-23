@@ -13,8 +13,12 @@ tags:
   - "创意场景生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/the_fabrication_of_reality_and_fantasy_scene_generation_with_llm-assisted_prompt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Fabrication of Reality and Fantasy: Scene Generation with LLM-Assisted Prompt Interpretation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/the_fabrication_of_reality_and_fantasy_scene_generation_with_llm-assisted_prompt/](https://papernotes.org/ECCV2024/image_generation/the_fabrication_of_reality_and_fantasy_scene_generation_with_llm-assisted_prompt/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12579](https://arxiv.org/abs/2407.12579)  
 **代码**: [有](https://leo81005.github.io/Reality-and-Fantasy/)  

@@ -13,8 +13,12 @@ tags:
   - "后训练影响"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/how_large_language_models_balance_internal_knowledge_with_user_and_document_asse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Large Language Models Balance Internal Knowledge with User and Document Assertions
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/how_large_language_models_balance_internal_knowledge_with_user_and_document_asse/](https://papernotes.org/ACL2026/information_retrieval/how_large_language_models_balance_internal_knowledge_with_user_and_document_asse/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.22193](https://arxiv.org/abs/2604.22193)  
 **代码**: https://github.com/shuowl/llm-source-balancing (有)  

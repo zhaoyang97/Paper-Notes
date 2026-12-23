@@ -13,8 +13,12 @@ tags:
   - "质量感知对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/from_detection_to_association_learning_discriminative_object_embeddings_for_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Detection to Association: Learning Discriminative Object Embeddings for Multi-Object Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/from_detection_to_association_learning_discriminative_object_embeddings_for_mult/](https://papernotes.org/CVPR2026/object_detection/from_detection_to_association_learning_discriminative_object_embeddings_for_mult/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_From_Detection_to_Association_Learning_Discriminative_Object_Embeddings_for_Multi-Object_CVPR_2026_paper.html)  
 **代码**: https://github.com/Spongebobbbbbbbb/FDTA  

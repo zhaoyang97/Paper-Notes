@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/mathflow_enhancing_the_perceptual_flow_of_mllms_for_visual_mathematical_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MathFlow: Enhancing the Perceptual Flow of MLLMs for Visual Mathematical Problems
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/mathflow_enhancing_the_perceptual_flow_of_mllms_for_visual_mathematical_problems/](https://papernotes.org/ACL2026/multimodal_vlm/mathflow_enhancing_the_perceptual_flow_of_mllms_for_visual_mathematical_problems/)  
 **会议**: ACL 2026  
 **arXiv**: [2503.16549](https://arxiv.org/abs/2503.16549)  
 **代码**: [GitHub](https://github.com/MathFlow-zju/MathFlow)  

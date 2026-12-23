@@ -13,8 +13,12 @@ tags:
   - "跨被试解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/semvideo_reconstructs_what_you_watch_from_brain_activity_via_hierarchical_semant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemVideo: Reconstructs What You Watch from Brain Activity via Hierarchical Semantic Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/semvideo_reconstructs_what_you_watch_from_brain_activity_via_hierarchical_semant/](https://papernotes.org/CVPR2026/video_generation/semvideo_reconstructs_what_you_watch_from_brain_activity_via_hierarchical_semant/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SemVideo_Reconstructs_What_You_Watch_from_Brain_Activity_via_Hierarchical_CVPR_2026_paper.html)  
 **代码**: https://github.com/yang-minghan/SemVideo  

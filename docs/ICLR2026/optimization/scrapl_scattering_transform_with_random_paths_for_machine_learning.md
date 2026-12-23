@@ -13,8 +13,12 @@ tags:
   - "方差缩减"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/scrapl_scattering_transform_with_random_paths_for_machine_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCRAPL: Scattering Transform with Random Paths for Machine Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/scrapl_scattering_transform_with_random_paths_for_machine_learning/](https://papernotes.org/ICLR2026/optimization/scrapl_scattering_transform_with_random_paths_for_machine_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.11145](https://arxiv.org/abs/2602.11145)  
 **代码**: 有 (Python包，[项目网站](https://christhetree.github.io/scrapl/))  

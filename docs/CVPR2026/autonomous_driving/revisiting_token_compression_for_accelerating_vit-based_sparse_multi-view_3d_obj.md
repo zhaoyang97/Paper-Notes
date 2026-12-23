@@ -13,8 +13,12 @@ tags:
   - "熵选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Token Compression for Accelerating ViT-based Sparse Multi-View 3D Object Detectors
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/](https://papernotes.org/CVPR2026/autonomous_driving/revisiting_token_compression_for_accelerating_vit-based_sparse_multi-view_3d_obj/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Revisiting_Token_Compression_for_Accelerating_ViT-based_Sparse_Multi-View_3D_Object_CVPR_2026_paper.html)  
 **代码**: https://github.com/Mingqj/SEPatch3D  

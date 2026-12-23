@@ -13,8 +13,12 @@ tags:
   - "Fisher信息矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Motion Forecasting in Dynamic Domain Shifts: A Homeostatic Continual Test-Time Adaptation Framework
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/](https://papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 人体理解  

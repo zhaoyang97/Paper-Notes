@@ -15,8 +15,12 @@ tags:
   - "text-to-video"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mapreduce_lora_advancing_the_pareto_front_in_multi-preference_optimization_for_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapReduce LoRA: Advancing the Pareto Front in Multi-Preference Optimization for Generative Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mapreduce_lora_advancing_the_pareto_front_in_multi-preference_optimization_for_g/](https://papernotes.org/CVPR2026/image_generation/mapreduce_lora_advancing_the_pareto_front_in_multi-preference_optimization_for_g/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.20629](https://arxiv.org/abs/2511.20629)  
 **代码**: [https://github.com/SHI-Labs/MapReduce-LoRA](https://github.com/SHI-Labs/MapReduce-LoRA)  

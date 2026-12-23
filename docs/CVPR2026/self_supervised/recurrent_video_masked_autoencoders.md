@@ -13,8 +13,12 @@ tags:
   - "通用视觉编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/recurrent_video_masked_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recurrent Video Masked Autoencoders
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/recurrent_video_masked_autoencoders/](https://papernotes.org/CVPR2026/self_supervised/recurrent_video_masked_autoencoders/)  
 **会议**: CVPR 2026  
 **arXiv**: 无  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zoran_Recurrent_Video_Masked_Autoencoders_CVPR_2026_paper.html)  

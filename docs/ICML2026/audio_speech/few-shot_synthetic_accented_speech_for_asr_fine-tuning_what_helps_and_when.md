@@ -13,8 +13,12 @@ tags:
   - "真实-合成混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/few-shot_synthetic_accented_speech_for_asr_fine-tuning_what_helps_and_when/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Synthetic Accented Speech for ASR Fine-Tuning: What Helps and When?
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/few-shot_synthetic_accented_speech_for_asr_fine-tuning_what_helps_and_when/](https://papernotes.org/ICML2026/audio_speech/few-shot_synthetic_accented_speech_for_asr_fine-tuning_what_helps_and_when/)  
 **会议**: ICML2026  
 **arXiv**: [2604.27273](https://arxiv.org/abs/2604.27273)  
 **代码**: 待确认  

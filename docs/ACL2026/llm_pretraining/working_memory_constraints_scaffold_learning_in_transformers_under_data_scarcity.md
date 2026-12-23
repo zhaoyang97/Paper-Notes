@@ -13,8 +13,12 @@ tags:
   - "认知对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/working_memory_constraints_scaffold_learning_in_transformers_under_data_scarcity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Working Memory Constraints Scaffold Learning in Transformers under Data Scarcity
 
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/working_memory_constraints_scaffold_learning_in_transformers_under_data_scarcity/](https://papernotes.org/ACL2026/llm_pretraining/working_memory_constraints_scaffold_learning_in_transformers_under_data_scarcity/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.20789](https://arxiv.org/abs/2604.20789)  
 **代码**: 无  

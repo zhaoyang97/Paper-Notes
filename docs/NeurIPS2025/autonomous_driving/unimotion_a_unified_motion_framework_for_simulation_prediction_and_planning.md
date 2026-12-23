@@ -13,8 +13,12 @@ tags:
   - "GPT式模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/unimotion_a_unified_motion_framework_for_simulation_prediction_and_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniMotion: A Unified Motion Framework for Simulation, Prediction and Planning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/unimotion_a_unified_motion_framework_for_simulation_prediction_and_planning/](https://papernotes.org/NeurIPS2025/autonomous_driving/unimotion_a_unified_motion_framework_for_simulation_prediction_and_planning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.00566](https://arxiv.org/abs/2602.00566)  
 **代码**: [https://github.com/LogosRoboticsGroup/UniMotion](https://github.com/LogosRoboticsGroup/UniMotion)  

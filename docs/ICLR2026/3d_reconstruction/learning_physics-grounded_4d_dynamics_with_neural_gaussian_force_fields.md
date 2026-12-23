@@ -13,8 +13,12 @@ tags:
   - "神经算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/learning_physics-grounded_4d_dynamics_with_neural_gaussian_force_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Physics-Grounded 4D Dynamics with Neural Gaussian Force Fields
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/learning_physics-grounded_4d_dynamics_with_neural_gaussian_force_fields/](https://papernotes.org/ICLR2026/3d_reconstruction/learning_physics-grounded_4d_dynamics_with_neural_gaussian_force_fields/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.00148](https://arxiv.org/abs/2602.00148)  
 **代码**: [项目页面](https://neuralgaussianforcefield.github.io/)  

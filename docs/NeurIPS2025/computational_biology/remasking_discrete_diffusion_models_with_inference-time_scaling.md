@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/remasking_discrete_diffusion_models_with_inference-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Remasking Discrete Diffusion Models with Inference-Time Scaling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/remasking_discrete_diffusion_models_with_inference-time_scaling/](https://papernotes.org/NeurIPS2025/computational_biology/remasking_discrete_diffusion_models_with_inference-time_scaling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.00307](https://arxiv.org/abs/2503.00307)  
 **代码**: [https://github.com/guanghanwang/remdm](https://github.com/guanghanwang/remdm)  

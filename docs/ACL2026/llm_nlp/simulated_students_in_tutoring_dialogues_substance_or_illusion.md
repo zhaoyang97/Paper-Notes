@@ -13,8 +13,12 @@ tags:
   - "学习科学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/simulated_students_in_tutoring_dialogues_substance_or_illusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simulated Students in Tutoring Dialogues: Substance or Illusion?
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/simulated_students_in_tutoring_dialogues_substance_or_illusion/](https://papernotes.org/ACL2026/llm_nlp/simulated_students_in_tutoring_dialogues_substance_or_illusion/)  
 **会议**: ACL2026  
 **arXiv**: [2601.04025](https://arxiv.org/abs/2601.04025)  
 **代码**: https://github.com/umass-ml4ed/sim-student-eval  

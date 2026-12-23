@@ -13,8 +13,12 @@ tags:
   - "占据先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEA-GS: BEyond RAdiance Supervision in 3DGS for Precise Object Extraction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/](https://papernotes.org/CVPR2026/3d_understanding/bea-gs_beyond_radiance_supervision_in_3dgs_for_precise_object_extraction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.09662](https://arxiv.org/abs/2605.09662)  
 **代码**: 无（论文未公开）  

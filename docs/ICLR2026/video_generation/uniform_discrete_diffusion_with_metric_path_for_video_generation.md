@@ -12,8 +12,12 @@ tags:
   - "异步时间步调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/uniform_discrete_diffusion_with_metric_path_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uniform Discrete Diffusion with Metric Path for Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/uniform_discrete_diffusion_with_metric_path_for_video_generation/](https://papernotes.org/ICLR2026/video_generation/uniform_discrete_diffusion_with_metric_path_for_video_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GFU5yCbILk](https://openreview.net/forum?id=GFU5yCbILk)  
 **论文**: OpenReview  

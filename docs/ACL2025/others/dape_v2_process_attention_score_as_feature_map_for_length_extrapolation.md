@@ -12,8 +12,12 @@ tags:
   - "特征图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/dape_v2_process_attention_score_as_feature_map_for_length_extrapolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAPE V2: Process Attention Score as Feature Map for Length Extrapolation
 
+**网页版**: [https://papernotes.org/ACL2025/others/dape_v2_process_attention_score_as_feature_map_for_length_extrapolation/](https://papernotes.org/ACL2025/others/dape_v2_process_attention_score_as_feature_map_for_length_extrapolation/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.04798](https://arxiv.org/abs/2410.04798)  
 **代码**: [https://github.com/chuanyang-Zheng/DAPE](https://github.com/chuanyang-Zheng/DAPE)  

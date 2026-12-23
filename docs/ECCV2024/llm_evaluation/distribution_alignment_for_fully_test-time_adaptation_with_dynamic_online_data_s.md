@@ -13,8 +13,12 @@ tags:
   - "批归一化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/distribution_alignment_for_fully_test-time_adaptation_with_dynamic_online_data_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution Alignment for Fully Test-Time Adaptation with Dynamic Online Data Streams
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/distribution_alignment_for_fully_test-time_adaptation_with_dynamic_online_data_s/](https://papernotes.org/ECCV2024/llm_evaluation/distribution_alignment_for_fully_test-time_adaptation_with_dynamic_online_data_s/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12128](https://arxiv.org/abs/2407.12128)  
 **代码**: [有](https://github.com/WZq975/DA-TTA)  

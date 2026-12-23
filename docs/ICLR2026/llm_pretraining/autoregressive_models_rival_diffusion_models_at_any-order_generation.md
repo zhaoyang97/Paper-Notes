@@ -13,8 +13,12 @@ tags:
   - "渐进式适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/autoregressive_models_rival_diffusion_models_at_any-order_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive Models Rival Diffusion Models at Any-Order Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/autoregressive_models_rival_diffusion_models_at_any-order_generation/](https://papernotes.org/ICLR2026/llm_pretraining/autoregressive_models_rival_diffusion_models_at_any-order_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vtDUomlazQ](https://openreview.net/forum?id=vtDUomlazQ)  
 **代码**: [https://github.com/PKU-ML/Any-order-Any-subset-AR](https://github.com/PKU-ML/Any-order-Any-subset-AR)  

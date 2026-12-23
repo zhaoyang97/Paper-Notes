@@ -13,8 +13,12 @@ tags:
   - "蒙特卡罗"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/vi3nr_variance_informed_initialization_for_implicit_neural_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VI3NR: Variance Informed Initialization for Implicit Neural Representations
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/vi3nr_variance_informed_initialization_for_implicit_neural_representations/](https://papernotes.org/CVPR2025/human_understanding/vi3nr_variance_informed_initialization_for_implicit_neural_representations/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.19270](https://arxiv.org/abs/2504.19270)  
 **代码**: 待公开  

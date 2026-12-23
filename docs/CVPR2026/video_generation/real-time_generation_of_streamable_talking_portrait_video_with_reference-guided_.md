@@ -13,8 +13,12 @@ tags:
   - "实时生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/real-time_generation_of_streamable_talking_portrait_video_with_reference-guided_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Generation of Streamable Talking Portrait Video with Reference-Guided Deep Compression VAEs
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/real-time_generation_of_streamable_talking_portrait_video_with_reference-guided_/](https://papernotes.org/CVPR2026/video_generation/real-time_generation_of_streamable_talking_portrait_video_with_reference-guided_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.01620](https://arxiv.org/abs/2606.01620)  
 **代码**: 无  

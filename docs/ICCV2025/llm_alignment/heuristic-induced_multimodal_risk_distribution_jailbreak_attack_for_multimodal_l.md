@@ -13,8 +13,12 @@ tags:
   - "黑盒攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_alignment/heuristic-induced_multimodal_risk_distribution_jailbreak_attack_for_multimodal_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heuristic-Induced Multimodal Risk Distribution Jailbreak Attack for Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_alignment/heuristic-induced_multimodal_risk_distribution_jailbreak_attack_for_multimodal_l/](https://papernotes.org/ICCV2025/llm_alignment/heuristic-induced_multimodal_risk_distribution_jailbreak_attack_for_multimodal_l/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.05934](https://arxiv.org/abs/2412.05934)  
 **代码**: [GitHub](https://github.com/MaTengSYSU/HIMRD-jailbreak)  

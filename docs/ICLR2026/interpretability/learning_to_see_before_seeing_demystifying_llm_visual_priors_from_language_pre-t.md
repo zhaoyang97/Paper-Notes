@@ -14,8 +14,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to See Before Seeing: Demystifying LLM Visual Priors from Language Pre-training
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t/](https://papernotes.org/ICLR2026/interpretability/learning_to_see_before_seeing_demystifying_llm_visual_priors_from_language_pre-t/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pfw176o1YJ](https://openreview.net/forum?id=pfw176o1YJ)  
 **代码**: 待确认（承诺开源 MLE-Bench）  

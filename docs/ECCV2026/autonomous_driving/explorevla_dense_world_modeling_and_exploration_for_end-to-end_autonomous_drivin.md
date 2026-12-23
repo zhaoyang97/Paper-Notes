@@ -14,8 +14,12 @@ tags:
   - "端到端驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/explorevla_dense_world_modeling_and_exploration_for_end-to-end_autonomous_drivin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExploreVLA: Dense World Modeling and Exploration for End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/explorevla_dense_world_modeling_and_exploration_for_end-to-end_autonomous_drivin/](https://papernotes.org/ECCV2026/autonomous_driving/explorevla_dense_world_modeling_and_exploration_for_end-to-end_autonomous_drivin/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.02714](https://arxiv.org/abs/2604.02714)  
 **代码**: [https://zihaosheng.github.io/ExploreVLA/](https://zihaosheng.github.io/ExploreVLA/)  

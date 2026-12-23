@@ -13,8 +13,12 @@ tags:
   - "RL效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/on_effectiveness_and_efficiency_of_agentic_tool-calling_and_rl_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Effectiveness and Efficiency of Agentic Tool-calling and RL Training
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/on_effectiveness_and_efficiency_of_agentic_tool-calling_and_rl_training/](https://papernotes.org/ICML2026/llm_evaluation/on_effectiveness_and_efficiency_of_agentic_tool-calling_and_rl_training/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00135](https://arxiv.org/abs/2606.00135)  
 **代码**: 待确认  

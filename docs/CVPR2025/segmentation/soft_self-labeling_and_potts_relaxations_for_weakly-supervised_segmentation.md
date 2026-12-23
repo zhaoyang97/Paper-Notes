@@ -13,8 +13,12 @@ tags:
   - "涂鸦监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/soft_self-labeling_and_potts_relaxations_for_weakly-supervised_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Self-Labeling and Potts Relaxations for Weakly-Supervised Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/soft_self-labeling_and_potts_relaxations_for_weakly-supervised_segmentation/](https://papernotes.org/CVPR2025/segmentation/soft_self-labeling_and_potts_relaxations_for_weakly-supervised_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2507.01721](https://arxiv.org/abs/2507.01721)  
 **代码**: [https://vision.cs.uwaterloo.ca/code](https://vision.cs.uwaterloo.ca/code)  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/cmt_mid-training_for_efficient_learning_of_consistency_mean_flow_and_flow_map_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMT: Mid-Training for Efficient Learning of Consistency, Mean Flow, and Flow Map Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/cmt_mid-training_for_efficient_learning_of_consistency_mean_flow_and_flow_map_mo/](https://papernotes.org/ICLR2026/image_generation/cmt_mid-training_for_efficient_learning_of_consistency_mean_flow_and_flow_map_mo/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.24526](https://arxiv.org/abs/2509.24526)  
 **代码**: [https://github.com/sony/cmt](https://github.com/sony/cmt)  

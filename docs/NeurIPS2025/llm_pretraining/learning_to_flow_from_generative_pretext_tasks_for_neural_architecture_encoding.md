@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/learning_to_flow_from_generative_pretext_tasks_for_neural_architecture_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Flow from Generative Pretext Tasks for Neural Architecture Encoding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/learning_to_flow_from_generative_pretext_tasks_for_neural_architecture_encoding/](https://papernotes.org/NeurIPS2025/llm_pretraining/learning_to_flow_from_generative_pretext_tasks_for_neural_architecture_encoding/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18360](https://arxiv.org/abs/2510.18360)  
 **代码**: [GitHub](https://github.com/kswoo97/FGPAnom)  

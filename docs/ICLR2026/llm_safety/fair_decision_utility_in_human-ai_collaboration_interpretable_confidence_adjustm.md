@@ -13,8 +13,12 @@ tags:
   - "认知异质性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Decision Utility in Human-AI Collaboration: Interpretable Confidence Adjustment for Humans with Cognitive Disparities
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/](https://papernotes.org/ICLR2026/llm_safety/fair_decision_utility_in_human-ai_collaboration_interpretable_confidence_adjustm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hqq6GyYISN](https://openreview.net/forum?id=hqq6GyYISN)  
 **代码**: [AI-Ethics-Safety-PaperCode/Fair_HAI](https://github.com/WEILaboratory/AI-Ethics-Safety-PaperCode/tree/main/Fair%20HAI%20(ICLR2026))  

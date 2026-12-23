@@ -14,8 +14,12 @@ tags:
   - "NoPE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/frequency_bands_in_rope_base_frequency_and_context_length_shape_the_interpolatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency Bands in RoPE: Base Frequency and Context Length Shape the Interpolation–Extrapolation Trade-off
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/frequency_bands_in_rope_base_frequency_and_context_length_shape_the_interpolatio/](https://papernotes.org/ICLR2026/interpretability/frequency_bands_in_rope_base_frequency_and_context_length_shape_the_interpolatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PR1PPxvG9Q](https://openreview.net/forum?id=PR1PPxvG9Q)  
 **代码**: 待确认  

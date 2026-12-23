@@ -13,8 +13,12 @@ tags:
   - "事实准确性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/rageval_scenario_specific_rag_evaluation_dataset_generation_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAGEval: Scenario Specific RAG Evaluation Dataset Generation Framework
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/rageval_scenario_specific_rag_evaluation_dataset_generation_framework/](https://papernotes.org/ACL2025/information_retrieval/rageval_scenario_specific_rag_evaluation_dataset_generation_framework/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.01262](https://arxiv.org/abs/2408.01262)  
 **代码**: [https://github.com/OpenBMB/RAGEval](https://github.com/OpenBMB/RAGEval)  

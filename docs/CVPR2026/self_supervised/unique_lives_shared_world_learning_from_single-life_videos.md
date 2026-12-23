@@ -13,8 +13,12 @@ tags:
   - "表示对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/unique_lives_shared_world_learning_from_single-life_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unique Lives, Shared World: Learning from Single-Life Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/unique_lives_shared_world_learning_from_single-life_videos/](https://papernotes.org/CVPR2026/self_supervised/unique_lives_shared_world_learning_from_single-life_videos/)  
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Unique_Lives_Shared_World_Learning_from_Single-Life_Videos_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://sites.google.com/view/learn-from-single-life）  

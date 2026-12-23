@@ -12,8 +12,12 @@ tags:
   - "DOM Masking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/untrusted_content_masking_for_web_agents_with_security/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Untrusted Content Masking for Web Agents with Security Guarantees
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/untrusted_content_masking_for_web_agents_with_security/](https://papernotes.org/NeurIPS2026/llm_agent/untrusted_content_masking_for_web_agents_with_security/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.05277](https://arxiv.org/abs/2607.05277)  
 **代码**: [https://github.com/ethz-spylab/untrusted-content-masking](https://github.com/ethz-spylab/untrusted-content-masking)  

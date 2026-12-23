@@ -13,8 +13,12 @@ tags:
   - "Light Stage"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ICTPolarReal: A Polarized Reflection and Material Dataset of Real World Objects
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/](https://papernotes.org/CVPR2026/3d_reconstruction/ictpolarreal_a_polarized_reflection_and_material_dataset_of_real_world_objects/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24912](https://arxiv.org/abs/2603.24912)  
 **代码**: [https://jingyangcarl.github.io/ICTPolarReal](https://jingyangcarl.github.io/ICTPolarReal) (项目页)  

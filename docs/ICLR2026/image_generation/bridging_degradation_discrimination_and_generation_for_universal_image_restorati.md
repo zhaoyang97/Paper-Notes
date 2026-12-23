@@ -13,8 +13,12 @@ tags:
   - "all-in-one restoration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/bridging_degradation_discrimination_and_generation_for_universal_image_restorati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Degradation Discrimination and Generation for Universal Image Restoration
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/bridging_degradation_discrimination_and_generation_for_universal_image_restorati/](https://papernotes.org/ICLR2026/image_generation/bridging_degradation_discrimination_and_generation_for_universal_image_restorati/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.00579](https://arxiv.org/abs/2602.00579)  
 **代码**: 无  

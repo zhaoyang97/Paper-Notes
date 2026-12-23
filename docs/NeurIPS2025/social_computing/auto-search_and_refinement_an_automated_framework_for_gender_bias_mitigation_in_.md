@@ -13,8 +13,12 @@ tags:
   - "LLM公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-Search and Refinement: An Automated Framework for Gender Bias Mitigation in LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_/](https://papernotes.org/NeurIPS2025/social_computing/auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.11559](https://arxiv.org/abs/2502.11559)  
 **代码**: [GitHub](https://github.com/SavannahXu79/FaIRMaker)  

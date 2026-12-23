@@ -13,8 +13,12 @@ tags:
   - "推理模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/trigreason_trigger-based_collaboration_between_small_and_large_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrigReason: Trigger-Based Collaboration between Small and Large Reasoning Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/trigreason_trigger-based_collaboration_between_small_and_large_reasoning_models/](https://papernotes.org/ACL2026/llm_reasoning/trigreason_trigger-based_collaboration_between_small_and_large_reasoning_models/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.14847](https://arxiv.org/abs/2604.14847)  
 **代码**: [https://github.com/QQQ-yi/TrigReason](https://github.com/QQQ-yi/TrigReason)  

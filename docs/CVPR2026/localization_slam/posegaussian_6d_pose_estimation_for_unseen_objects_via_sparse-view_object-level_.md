@@ -13,8 +13,12 @@ tags:
   - "可微渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseGaussian: 6D Pose Estimation for Unseen Objects via Sparse-View Object-Level 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/](https://papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_PoseGaussian_6D_Pose_Estimation_for_Unseen_Objects_via_Sparse-View_Object-Level_CVPR_2026_paper.html)  
 **代码**: 待确认  

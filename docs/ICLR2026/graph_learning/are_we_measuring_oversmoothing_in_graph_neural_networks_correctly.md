@@ -14,8 +14,12 @@ tags:
   - "rank collapse"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/are_we_measuring_oversmoothing_in_graph_neural_networks_correctly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are We Measuring Oversmoothing in Graph Neural Networks Correctly?
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/are_we_measuring_oversmoothing_in_graph_neural_networks_correctly/](https://papernotes.org/ICLR2026/graph_learning/are_we_measuring_oversmoothing_in_graph_neural_networks_correctly/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.04591](https://arxiv.org/abs/2502.04591)  
 **领域**: 图神经网络 / 理论分析  

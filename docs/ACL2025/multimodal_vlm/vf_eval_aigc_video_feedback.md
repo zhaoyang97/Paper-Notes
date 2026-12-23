@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/vf_eval_aigc_video_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VF-Eval: Evaluating Multimodal LLMs for Generating Feedback on AIGC Videos
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/vf_eval_aigc_video_feedback/](https://papernotes.org/ACL2025/multimodal_vlm/vf_eval_aigc_video_feedback/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23693](https://arxiv.org/abs/2505.23693)  
 **代码**: [https://github.com/SighingSnow/VF-Eval](https://github.com/SighingSnow/VF-Eval)  

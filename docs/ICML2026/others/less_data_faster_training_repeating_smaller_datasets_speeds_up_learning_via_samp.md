@@ -12,8 +12,12 @@ tags:
   - "多轮重复训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/less_data_faster_training_repeating_smaller_datasets_speeds_up_learning_via_samp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less Data, Faster Training: Repeating Smaller Datasets Speeds Up Learning via Sampling Biases
 
+**网页版**: [https://papernotes.org/ICML2026/others/less_data_faster_training_repeating_smaller_datasets_speeds_up_learning_via_samp/](https://papernotes.org/ICML2026/others/less_data_faster_training_repeating_smaller_datasets_speeds_up_learning_via_samp/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.20314](https://arxiv.org/abs/2605.20314)  
 **代码**: 待确认  

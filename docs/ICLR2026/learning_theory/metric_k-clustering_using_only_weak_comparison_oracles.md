@@ -15,8 +15,12 @@ tags:
   - "查询复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/metric_k-clustering_using_only_weak_comparison_oracles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metric $k$-Clustering using only Weak Comparison Oracles
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/metric_k-clustering_using_only_weak_comparison_oracles/](https://papernotes.org/ICLR2026/learning_theory/metric_k-clustering_using_only_weak_comparison_oracles/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KmMEQOtXAy](https://openreview.net/forum?id=KmMEQOtXAy)  
 **代码**: 待确认  

@@ -14,8 +14,12 @@ tags:
   - "安全性保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/multi-task_linear_regression_without_eigenvalue_lower_bounds_adaptivity_robustne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-task Linear Regression without Eigenvalue Lower Bounds: Adaptivity, Robustness and Safety
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/multi-task_linear_regression_without_eigenvalue_lower_bounds_adaptivity_robustne/](https://papernotes.org/ICML2026/learning_theory/multi-task_linear_regression_without_eigenvalue_lower_bounds_adaptivity_robustne/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.17126](https://arxiv.org/abs/2605.17126)  
 **代码**: https://github.com/seokjinkim0428/Multi-task-Linear-Regression  

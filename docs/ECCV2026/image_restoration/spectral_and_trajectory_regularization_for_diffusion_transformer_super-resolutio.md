@@ -13,8 +13,12 @@ tags:
   - "判别蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/spectral_and_trajectory_regularization_for_diffusion_transformer_super-resolutio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral and Trajectory Regularization for Diffusion Transformer Super-Resolution
 
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/spectral_and_trajectory_regularization_for_diffusion_transformer_super-resolutio/](https://papernotes.org/ECCV2026/image_restoration/spectral_and_trajectory_regularization_for_diffusion_transformer_super-resolutio/)  
 **会议**: ECCV2026  
 **arXiv**: [2603.06275](https://arxiv.org/abs/2603.06275)  
 **代码**: [https://github.com/jkwang28/StrSR](https://github.com/jkwang28/StrSR)  

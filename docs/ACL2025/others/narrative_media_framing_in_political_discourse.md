@@ -12,8 +12,12 @@ tags:
   - "气候变化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/narrative_media_framing_in_political_discourse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Narrative Media Framing in Political Discourse
 
+**网页版**: [https://papernotes.org/ACL2025/others/narrative_media_framing_in_political_discourse/](https://papernotes.org/ACL2025/others/narrative_media_framing_in_political_discourse/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00737](https://arxiv.org/abs/2506.00737)  
 **代码**: [有 (GitHub)](https://github.com/julia-nixie/narratives)  

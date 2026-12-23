@@ -13,8 +13,12 @@ tags:
   - "动量重启"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/derandomized_online-to-non-convex_conversion_for_stochastic_weakly_convex_optimi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Derandomized Online-to-Non-convex Conversion for Stochastic Weakly Convex Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/derandomized_online-to-non-convex_conversion_for_stochastic_weakly_convex_optimi/](https://papernotes.org/ICLR2026/optimization/derandomized_online-to-non-convex_conversion_for_stochastic_weakly_convex_optimi/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Snfqe4lU3G](https://openreview.net/forum?id=Snfqe4lU3G)  
 **代码**: 无  

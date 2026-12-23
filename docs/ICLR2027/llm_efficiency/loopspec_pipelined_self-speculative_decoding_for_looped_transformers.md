@@ -13,8 +13,12 @@ tags:
   - "残差采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/](https://papernotes.org/ICLR2027/llm_efficiency/loopspec_pipelined_self-speculative_decoding_for_looped_transformers/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.17184](https://arxiv.org/abs/2609.17184)  
 **OpenReview**: [https://openreview.net/forum?id=4skcCpqFmE](https://openreview.net/forum?id=4skcCpqFmE)  

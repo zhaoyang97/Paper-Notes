@@ -14,8 +14,12 @@ tags:
   - "代码切换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/batayan_a_filipino_nlp_benchmark_for_evaluating_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Batayan: A Filipino NLP Benchmark for Evaluating Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/batayan_a_filipino_nlp_benchmark_for_evaluating_large_language_models/](https://papernotes.org/ACL2025/llm_evaluation/batayan_a_filipino_nlp_benchmark_for_evaluating_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14911](https://arxiv.org/abs/2502.14911)  
 **代码**: [https://github.com/aisingapore/sea-helm](https://github.com/aisingapore/sea-helm)  

@@ -13,8 +13,12 @@ tags:
   - "闪光灯记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controlling Underestimation Bias in Constrained Reinforcement Learning for Safe Exploration
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_/](https://papernotes.org/ICML2025/reinforcement_learning/controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_/)  
 **会议**: ICML 2025 Oral  
 **arXiv**: [2601.11953](https://arxiv.org/abs/2601.11953)  
 **代码**: [https://github.com/ShiqingGao/MICE](https://github.com/ShiqingGao/MICE)  

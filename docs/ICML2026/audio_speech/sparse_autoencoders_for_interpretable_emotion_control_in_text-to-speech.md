@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/sparse_autoencoders_for_interpretable_emotion_control_in_text-to-speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Autoencoders for Interpretable Emotion Control in Text-to-Speech
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/sparse_autoencoders_for_interpretable_emotion_control_in_text-to-speech/](https://papernotes.org/ICML2026/audio_speech/sparse_autoencoders_for_interpretable_emotion_control_in_text-to-speech/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01479](https://arxiv.org/abs/2606.01479)  
 **代码**: 有 (GitHub-Demo 链接)  

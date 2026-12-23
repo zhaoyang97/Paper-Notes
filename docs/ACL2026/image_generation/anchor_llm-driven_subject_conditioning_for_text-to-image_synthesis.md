@@ -13,8 +13,12 @@ tags:
   - "SAFE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/image_generation/anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ANCHOR: LLM-driven Subject Conditioning for Text-to-Image Synthesis
 
+**网页版**: [https://papernotes.org/ACL2026/image_generation/anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis/](https://papernotes.org/ACL2026/image_generation/anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis/)  
 **会议**: ACL2026  
 **arXiv**: [2404.10141](https://arxiv.org/abs/2404.10141)  
 **代码**: 摘要缓存中未确认  

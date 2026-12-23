@@ -14,8 +14,12 @@ tags:
   - "药物发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/designing_cyclic_peptides_via_harmonic_sde_with_atom-bond_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Designing Cyclic Peptides via Harmonic SDE with Atom-Bond Modeling
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/designing_cyclic_peptides_via_harmonic_sde_with_atom-bond_modeling/](https://papernotes.org/ICML2025/computational_biology/designing_cyclic_peptides_via_harmonic_sde_with_atom-bond_modeling/)  
 **会议**: ICML2025  
 **arXiv**: [2505.21452](https://arxiv.org/abs/2505.21452)  
 **代码**: 待确认  

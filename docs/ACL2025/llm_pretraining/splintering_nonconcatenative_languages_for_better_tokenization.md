@@ -13,8 +13,12 @@ tags:
   - "预分词"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/splintering_nonconcatenative_languages_for_better_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splintering Nonconcatenative Languages for Better Tokenization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/splintering_nonconcatenative_languages_for_better_tokenization/](https://papernotes.org/ACL2025/llm_pretraining/splintering_nonconcatenative_languages_for_better_tokenization/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.14433](https://arxiv.org/abs/2503.14433)  
 **代码**: https://github.com/MeLeLBGU/Splintering  

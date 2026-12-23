@@ -13,8 +13,12 @@ tags:
   - "VLM基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/can_vision-language_models_evaluate_handwritten_math/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Vision-Language Models Evaluate Handwritten Math?
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/can_vision-language_models_evaluate_handwritten_math/](https://papernotes.org/ACL2025/multimodal_vlm/can_vision-language_models_evaluate_handwritten_math/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.07244](https://arxiv.org/abs/2501.07244)  
 **代码**: [AI4Bharat/FERMAT](https://github.com/AI4Bharat/FERMAT)  

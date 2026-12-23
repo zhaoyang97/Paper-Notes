@@ -13,8 +13,12 @@ tags:
   - "动态重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplatFields: Neural Gaussian Splats for Sparse 3D and 4D Reconstruction
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/](https://papernotes.org/ECCV2024/3d_reconstruction/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.11211](https://arxiv.org/abs/2409.11211)  
 **代码**: [https://github.com/markomih/SplatFields](https://github.com/markomih/SplatFields)  

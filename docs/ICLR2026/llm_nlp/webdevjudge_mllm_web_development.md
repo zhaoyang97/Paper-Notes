@@ -13,8 +13,12 @@ tags:
   - "agentic workflow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/webdevjudge_mllm_web_development/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebDevJudge: Evaluating (M)LLMs as Critiques for Web Development Quality
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/webdevjudge_mllm_web_development/](https://papernotes.org/ICLR2026/llm_nlp/webdevjudge_mllm_web_development/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.18560](https://arxiv.org/abs/2510.18560)  
 **代码**: [github.com/lcy2723/WebDevJudge](https://github.com/lcy2723/WebDevJudge)  

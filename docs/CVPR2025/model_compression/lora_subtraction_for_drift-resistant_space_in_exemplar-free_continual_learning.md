@@ -13,8 +13,12 @@ tags:
   - "漂移抵抗空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/lora_subtraction_for_drift-resistant_space_in_exemplar-free_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRA Subtraction for Drift-Resistant Space in Exemplar-Free Continual Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/lora_subtraction_for_drift-resistant_space_in_exemplar-free_continual_learning/](https://papernotes.org/CVPR2025/model_compression/lora_subtraction_for_drift-resistant_space_in_exemplar-free_continual_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18985](https://arxiv.org/abs/2503.18985)  
 **代码**: [https://github.com/scarlet0703/LoRA-Sub-DRS](https://github.com/scarlet0703/LoRA-Sub-DRS)  

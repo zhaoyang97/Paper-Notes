@@ -14,8 +14,12 @@ tags:
   - "SLAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/mac-ego3d_multi-agent_gaussian_consensus_for_real-time_collaborative_ego-motion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAC-Ego3D: Multi-Agent Gaussian Consensus for Real-Time Collaborative Ego-Motion and Photorealistic 3D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/mac-ego3d_multi-agent_gaussian_consensus_for_real-time_collaborative_ego-motion_/](https://papernotes.org/CVPR2025/localization_slam/mac-ego3d_multi-agent_gaussian_consensus_for_real-time_collaborative_ego-motion_/)  
 **会议**: CVPR 2025  
 **代码**: 待确认  
 **领域**: 几何匹配与定位  

@@ -13,8 +13,12 @@ tags:
   - "POMDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/think_less_act_early_reinforced_latent_reasoning_with_early_exit_in_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Less, Act Early: Reinforced Latent Reasoning with Early Exit in Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/think_less_act_early_reinforced_latent_reasoning_with_early_exit_in_vision-langu/](https://papernotes.org/ICML2026/robotics/think_less_act_early_reinforced_latent_reasoning_with_early_exit_in_vision-langu/)  
 **会议**: ICML2026  
 **arXiv**: [2606.15099](https://arxiv.org/abs/2606.15099)  
 **代码**: 待确认  

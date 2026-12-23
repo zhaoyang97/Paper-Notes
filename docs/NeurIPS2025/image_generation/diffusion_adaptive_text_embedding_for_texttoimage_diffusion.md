@@ -13,8 +13,12 @@ tags:
   - "自适应条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/diffusion_adaptive_text_embedding_for_texttoimage_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Adaptive Text Embedding for Text-to-Image Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/diffusion_adaptive_text_embedding_for_texttoimage_diffusion/](https://papernotes.org/NeurIPS2025/image_generation/diffusion_adaptive_text_embedding_for_texttoimage_diffusion/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23974](https://arxiv.org/abs/2510.23974)  
 **代码**: [https://github.com/aailab-kaist/DATE](https://github.com/aailab-kaist/DATE)  

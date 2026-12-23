@@ -13,8 +13,12 @@ tags:
   - "工业/医学异常"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/aa-clip_enhancing_zero-shot_anomaly_detection_via_anomaly-aware_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AA-CLIP: Enhancing Zero-Shot Anomaly Detection via Anomaly-Aware CLIP
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/aa-clip_enhancing_zero-shot_anomaly_detection_via_anomaly-aware_clip/](https://papernotes.org/CVPR2025/object_detection/aa-clip_enhancing_zero-shot_anomaly_detection_via_anomaly-aware_clip/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.06661](https://arxiv.org/abs/2503.06661)  
 **代码**: [https://github.com/Mwxinnn/AA-CLIP](https://github.com/Mwxinnn/AA-CLIP)  

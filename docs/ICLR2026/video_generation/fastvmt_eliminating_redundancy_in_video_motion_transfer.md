@@ -13,8 +13,12 @@ tags:
   - "Gradient Reuse"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/fastvmt_eliminating_redundancy_in_video_motion_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastVMT: Eliminating Redundancy in Video Motion Transfer
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/fastvmt_eliminating_redundancy_in_video_motion_transfer/](https://papernotes.org/ICLR2026/video_generation/fastvmt_eliminating_redundancy_in_video_motion_transfer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ILdBjlgibb](https://openreview.net/forum?id=ILdBjlgibb)  
 **代码**: 待确认  

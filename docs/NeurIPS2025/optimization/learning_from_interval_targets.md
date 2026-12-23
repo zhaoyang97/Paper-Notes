@@ -13,8 +13,12 @@ tags:
   - "minmax learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/learning_from_interval_targets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Interval Targets
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/learning_from_interval_targets/](https://papernotes.org/NeurIPS2025/optimization/learning_from_interval_targets/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20925](https://arxiv.org/abs/2510.20925)  
 **代码**: [bloomberg/interval_targets](https://github.com/bloomberg/interval_targets)  

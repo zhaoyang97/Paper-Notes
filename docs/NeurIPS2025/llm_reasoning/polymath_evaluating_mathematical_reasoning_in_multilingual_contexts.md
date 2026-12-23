@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/polymath_evaluating_mathematical_reasoning_in_multilingual_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolyMath: Evaluating Mathematical Reasoning in Multilingual Contexts
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/polymath_evaluating_mathematical_reasoning_in_multilingual_contexts/](https://papernotes.org/NeurIPS2025/llm_reasoning/polymath_evaluating_mathematical_reasoning_in_multilingual_contexts/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.18428](https://arxiv.org/abs/2504.18428)  
 **代码**: [GitHub](https://github.com/kaiwenw/value-guided-search)  

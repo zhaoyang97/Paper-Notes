@@ -7,7 +7,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/who_taught_you_that_tracing_teachers_in_model_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who Taught You That? Tracing Teachers in Model Distillation
+
+**网页版**: [https://papernotes.org/ACL2025/model_compression/who_taught_you_that_tracing_teachers_in_model_distillation/](https://papernotes.org/ACL2025/model_compression/who_taught_you_that_tracing_teachers_in_model_distillation/)  
 
 | 会议 | arXiv | 代码 | 领域 | 关键词 |
 |------|-------|------|------|--------|

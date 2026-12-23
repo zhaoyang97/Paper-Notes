@@ -13,8 +13,12 @@ tags:
   - "高斯渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/planarsplatting_accurate_planar_surface_reconstruction_in_3_minutes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlanarSplatting: Accurate Planar Surface Reconstruction in 3 Minutes
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/planarsplatting_accurate_planar_surface_reconstruction_in_3_minutes/](https://papernotes.org/CVPR2025/llm_pretraining/planarsplatting_accurate_planar_surface_reconstruction_in_3_minutes/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.03451](https://arxiv.org/abs/2412.03451)  
 **代码**: 无（CUDA 实现将公开）  

@@ -13,8 +13,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/beyond_binary_reframing_gui_critique_as_continuous_semantic_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Binary: Reframing GUI Critique as Continuous Semantic Alignment
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_agent/beyond_binary_reframing_gui_critique_as_continuous_semantic_alignment/](https://papernotes.org/AAAI2027/llm_agent/beyond_binary_reframing_gui_critique_as_continuous_semantic_alignment/)  
 **会议**: AAAI2027（作者自报录用，未独立核验）  
 **arXiv**: [2605.14311](https://arxiv.org/abs/2605.14311)  
 **领域**: LLM Agent  

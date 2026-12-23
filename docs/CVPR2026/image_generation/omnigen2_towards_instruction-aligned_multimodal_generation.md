@@ -13,8 +13,12 @@ tags:
   - "渐进式强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/omnigen2_towards_instruction-aligned_multimodal_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniGen2: Towards Instruction-Aligned Multimodal Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/omnigen2_towards_instruction-aligned_multimodal_generation/](https://papernotes.org/CVPR2026/image_generation/omnigen2_towards_instruction-aligned_multimodal_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_OmniGen2_Towards_Instruction-Aligned_Multimodal_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/VectorSpaceLab/OmniGen2  

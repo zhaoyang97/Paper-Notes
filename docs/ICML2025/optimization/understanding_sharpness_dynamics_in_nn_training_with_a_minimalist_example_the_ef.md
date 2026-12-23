@@ -13,8 +13,12 @@ tags:
   - "dataset difficulty"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/understanding_sharpness_dynamics_in_nn_training_with_a_minimalist_example_the_ef/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Sharpness Dynamics in NN Training with a Minimalist Example: The Effects of Dataset Difficulty, Depth, Stochasticity, and More
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/understanding_sharpness_dynamics_in_nn_training_with_a_minimalist_example_the_ef/](https://papernotes.org/ICML2025/optimization/understanding_sharpness_dynamics_in_nn_training_with_a_minimalist_example_the_ef/)  
 **会议**: ICML2025  
 **arXiv**: [2506.06940](https://arxiv.org/abs/2506.06940)  
 **代码**: 未提供  

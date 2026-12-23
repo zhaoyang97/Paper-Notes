@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Curse of Helpfulness: Inverse Scaling Law in Robustness to Distractor Instructions via DistractionIF
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/](https://papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2605.29491](https://arxiv.org/abs/2605.29491)  
 **领域**: 安全  

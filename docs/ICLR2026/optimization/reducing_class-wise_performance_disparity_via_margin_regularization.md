@@ -7,7 +7,12 @@ tags:
   - "优化/理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reducing Class-Wise Performance Disparity via Margin Regularization
+
+**网页版**: [https://papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/](https://papernotes.org/ICLR2026/optimization/reducing_class-wise_performance_disparity_via_margin_regularization/)  
 
 ## 元信息
 - **会议**: ICLR 2026

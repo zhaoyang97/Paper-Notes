@@ -13,8 +13,12 @@ tags:
   - "近似比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/dynamic_algorithm_for_explainable_k-medians_clustering_under_lp_norm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Algorithm for Explainable k-medians Clustering under lp Norm
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/dynamic_algorithm_for_explainable_k-medians_clustering_under_lp_norm/](https://papernotes.org/NeurIPS2025/interpretability/dynamic_algorithm_for_explainable_k-medians_clustering_under_lp_norm/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.01150](https://arxiv.org/abs/2512.01150)  
 **代码**: 无  

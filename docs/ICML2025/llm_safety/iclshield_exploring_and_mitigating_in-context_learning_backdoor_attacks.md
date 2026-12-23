@@ -13,8 +13,12 @@ tags:
   - "防御机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/iclshield_exploring_and_mitigating_in-context_learning_backdoor_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ICLShield: Exploring and Mitigating In-Context Learning Backdoor Attacks
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/iclshield_exploring_and_mitigating_in-context_learning_backdoor_attacks/](https://papernotes.org/ICML2025/llm_safety/iclshield_exploring_and_mitigating_in-context_learning_backdoor_attacks/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.01321](https://arxiv.org/abs/2507.01321)  
 **代码**: 无  

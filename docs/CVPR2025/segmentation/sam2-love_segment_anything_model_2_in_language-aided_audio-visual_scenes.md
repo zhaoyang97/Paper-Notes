@@ -13,8 +13,12 @@ tags:
   - "时空一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/sam2-love_segment_anything_model_2_in_language-aided_audio-visual_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM2-LOVE: Segment Anything Model 2 in Language-Aided Audio-Visual Scenes
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/sam2-love_segment_anything_model_2_in_language-aided_audio-visual_scenes/](https://papernotes.org/CVPR2025/segmentation/sam2-love_segment_anything_model_2_in_language-aided_audio-visual_scenes/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.01558](https://arxiv.org/abs/2506.01558)  
 **代码**: [https://github.com/yuji-wang/SAM2-LOVE](https://github.com/yuji-wang/SAM2-LOVE)  

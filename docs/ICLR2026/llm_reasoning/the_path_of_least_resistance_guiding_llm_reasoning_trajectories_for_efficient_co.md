@@ -12,8 +12,12 @@ tags:
   - "token reduction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_for_efficient_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Path of Least Resistance: Guiding LLM Reasoning Trajectories for Efficient Consistency
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_for_efficient_co/](https://papernotes.org/ICLR2026/llm_reasoning/the_path_of_least_resistance_guiding_llm_reasoning_trajectories_for_efficient_co/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.21494](https://arxiv.org/abs/2601.21494)  
 **代码**: 无  

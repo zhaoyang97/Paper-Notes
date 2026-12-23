@@ -13,8 +13,12 @@ tags:
   - "模型控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/activationreasoning_logical_reasoning_in_latent_activation_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActivationReasoning: Logical Reasoning in Latent Activation Spaces
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/activationreasoning_logical_reasoning_in_latent_activation_spaces/](https://papernotes.org/ICLR2026/llm_reasoning/activationreasoning_logical_reasoning_in_latent_activation_spaces/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.18184](https://arxiv.org/abs/2510.18184)  
 **代码**: [https://github.com/ml-research/ActivationReasoning](https://github.com/ml-research/ActivationReasoning)  

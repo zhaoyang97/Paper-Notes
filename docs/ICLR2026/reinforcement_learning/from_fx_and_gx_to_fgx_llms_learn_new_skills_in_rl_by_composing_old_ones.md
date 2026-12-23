@@ -14,8 +14,12 @@ tags:
   - "跨任务迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/from_fx_and_gx_to_fgx_llms_learn_new_skills_in_rl_by_composing_old_ones/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From f(x) and g(x) to f(g(x)): LLMs Learn New Skills in RL by Composing Old Ones
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/from_fx_and_gx_to_fgx_llms_learn_new_skills_in_rl_by_composing_old_ones/](https://papernotes.org/ICLR2026/reinforcement_learning/from_fx_and_gx_to_fgx_llms_learn_new_skills_in_rl_by_composing_old_ones/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jt7oCtYqHE](https://openreview.net/forum?id=jt7oCtYqHE)  
 **代码**: 待确认  

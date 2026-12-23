@@ -13,8 +13,12 @@ tags:
   - "分辨率感知特征提取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/facemoe_mixture_of_experts_for_low-resolution_face_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaceMoE: Mixture of Experts for Low-Resolution Face Recognition
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/facemoe_mixture_of_experts_for_low-resolution_face_recognition/](https://papernotes.org/ECCV2026/human_understanding/facemoe_mixture_of_experts_for_low-resolution_face_recognition/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.32040](https://arxiv.org/abs/2606.32040)  
 **代码**: [https://github.com/Kartik-3004/FaceMoE](https://github.com/Kartik-3004/FaceMoE)  

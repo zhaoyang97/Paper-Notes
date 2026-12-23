@@ -13,8 +13,12 @@ tags:
   - "文生图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/nextstep-1_toward_autoregressive_image_generation_with_continuous_tokens_at_scal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NextStep-1: Toward Autoregressive Image Generation with Continuous Tokens at Scale
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/nextstep-1_toward_autoregressive_image_generation_with_continuous_tokens_at_scal/](https://papernotes.org/ICLR2026/image_generation/nextstep-1_toward_autoregressive_image_generation_with_continuous_tokens_at_scal/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ndnwg9oOQO](https://openreview.net/forum?id=Ndnwg9oOQO)  
 **代码**: [https://github.com/stepfun-ai/NextStep-1](https://github.com/stepfun-ai/NextStep-1)  

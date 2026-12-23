@@ -13,8 +13,12 @@ tags:
   - "proactive defense"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/voicecloak_a_multi-dimensional_defense_framework_against_unauthorized_diffusion-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoiceCloak: A Multi-Dimensional Defense Framework against Unauthorized Diffusion-based Voice Cloning
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/voicecloak_a_multi-dimensional_defense_framework_against_unauthorized_diffusion-/](https://papernotes.org/AAAI2026/image_generation/voicecloak_a_multi-dimensional_defense_framework_against_unauthorized_diffusion-/)  
 **会议**: AAAI2026  
 **arXiv**: [2505.12332](https://arxiv.org/abs/2505.12332)  
 **代码**: [Demo](https://voice-cloak.github.io/VoiceCloak/)  

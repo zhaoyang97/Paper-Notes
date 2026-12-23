@@ -13,8 +13,12 @@ tags:
   - "潜空间扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/cross-chirality_generalization_by_axial_vectors_for_hetero-chiral_protein-peptid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Chirality Generalization by Axial Vectors for Hetero-Chiral Protein-Peptide Interaction Design
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/cross-chirality_generalization_by_axial_vectors_for_hetero-chiral_protein-peptid/](https://papernotes.org/ICML2026/computational_biology/cross-chirality_generalization_by_axial_vectors_for_hetero-chiral_protein-peptid/)  
 **会议**: ICML2026  
 **arXiv**: [2602.20176](https://arxiv.org/abs/2602.20176)  
 **代码**: https://github.com/YZY010418/PepMirror  

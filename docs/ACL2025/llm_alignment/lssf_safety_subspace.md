@@ -14,8 +14,12 @@ tags:
   - "singular value entropy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/lssf_safety_subspace/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LSSF: Safety Alignment via Low-Rank Safety Subspace Fusion
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/lssf_safety_subspace/](https://papernotes.org/ACL2025/llm_alignment/lssf_safety_subspace/)  
 **会议**: ACL 2025  
 **arXiv**: [2602.00038](https://arxiv.org/abs/2602.00038)  
 **代码**: 无  

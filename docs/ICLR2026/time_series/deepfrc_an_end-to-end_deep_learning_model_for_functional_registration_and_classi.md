@@ -13,8 +13,12 @@ tags:
   - "对比对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/deepfrc_an_end-to-end_deep_learning_model_for_functional_registration_and_classi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepFRC: An End-to-End Deep Learning Model for Functional Registration and Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/deepfrc_an_end-to-end_deep_learning_model_for_functional_registration_and_classi/](https://papernotes.org/ICLR2026/time_series/deepfrc_an_end-to-end_deep_learning_model_for_functional_registration_and_classi/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5vdw8Qmrre](https://openreview.net/forum?id=5vdw8Qmrre)  
 **代码**: https://github.com/Drivergo-93589/DeepFRC  

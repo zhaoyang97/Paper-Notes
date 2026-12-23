@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/vpn_visual_prompt_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VPN: Visual Prompt Navigation
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/vpn_visual_prompt_navigation/](https://papernotes.org/AAAI2026/robotics/vpn_visual_prompt_navigation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.01766](https://arxiv.org/abs/2508.01766)  
 **代码**: [github.com/farlit/VPN](https://github.com/farlit/VPN)  

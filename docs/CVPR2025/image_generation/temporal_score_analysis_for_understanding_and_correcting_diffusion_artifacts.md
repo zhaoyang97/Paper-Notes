@@ -13,8 +13,12 @@ tags:
   - "生成质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/temporal_score_analysis_for_understanding_and_correcting_diffusion_artifacts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Score Analysis for Understanding and Correcting Diffusion Artifacts
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/temporal_score_analysis_for_understanding_and_correcting_diffusion_artifacts/](https://papernotes.org/CVPR2025/image_generation/temporal_score_analysis_for_understanding_and_correcting_diffusion_artifacts/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16218](https://arxiv.org/abs/2503.16218)  
 **代码**: [项目主页](https://YuCao16.github.io/ASCED)  

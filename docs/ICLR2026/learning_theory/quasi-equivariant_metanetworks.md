@@ -14,8 +14,12 @@ tags:
   - "拟等变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/quasi-equivariant_metanetworks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quasi-Equivariant Metanetworks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/quasi-equivariant_metanetworks/](https://papernotes.org/ICLR2026/learning_theory/quasi-equivariant_metanetworks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XMiDpi2mWY](https://openreview.net/forum?id=XMiDpi2mWY)  
 **代码**: 待确认  

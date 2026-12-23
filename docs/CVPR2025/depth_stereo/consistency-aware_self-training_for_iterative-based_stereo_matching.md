@@ -13,8 +13,12 @@ tags:
   - "迭代优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/consistency-aware_self-training_for_iterative-based_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistency-aware Self-Training for Iterative-based Stereo Matching
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/consistency-aware_self-training_for_iterative-based_stereo_matching/](https://papernotes.org/CVPR2025/depth_stereo/consistency-aware_self-training_for_iterative-based_stereo_matching/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23747](https://arxiv.org/abs/2503.23747)  
 **代码**: 无  

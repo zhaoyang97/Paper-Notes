@@ -12,8 +12,12 @@ tags:
   - "无训练转换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/faster_and_stronger_when_ann-snn_conversion_meets_parallel_spiking_calculation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faster and Stronger: When ANN-SNN Conversion Meets Parallel Spiking Calculation
 
+**网页版**: [https://papernotes.org/ICML2025/others/faster_and_stronger_when_ann-snn_conversion_meets_parallel_spiking_calculation/](https://papernotes.org/ICML2025/others/faster_and_stronger_when_ann-snn_conversion_meets_parallel_spiking_calculation/)  
 **会议**: ICML2025  
 **arXiv**: [2412.13610](https://arxiv.org/abs/2412.13610)  
 **代码**: [GitHub](https://github.com/hzc1208/Parallel_Conversion)  

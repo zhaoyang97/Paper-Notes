@@ -13,8 +13,12 @@ tags:
   - "数据生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/insight-v_exploring_long-chain_visual_reasoning_with_multimodal_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Insight-V: Exploring Long-Chain Visual Reasoning with Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/insight-v_exploring_long-chain_visual_reasoning_with_multimodal_large_language_m/](https://papernotes.org/CVPR2025/vlm_reasoning/insight-v_exploring_long-chain_visual_reasoning_with_multimodal_large_language_m/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.14432](https://arxiv.org/abs/2411.14432)  
 **代码**: [https://github.com/dongyh20/Insight-V](https://github.com/dongyh20/Insight-V)  

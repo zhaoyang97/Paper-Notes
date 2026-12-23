@@ -12,8 +12,12 @@ tags:
   - "教师-学生框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_teachers_of_test_time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning Teachers of Test Time Scaling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_teachers_of_test_time_scaling/](https://papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_teachers_of_test_time_scaling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.08388](https://arxiv.org/abs/2506.08388)  
 **代码**: [GitHub](https://github.com/SakanaAI/RLT)  

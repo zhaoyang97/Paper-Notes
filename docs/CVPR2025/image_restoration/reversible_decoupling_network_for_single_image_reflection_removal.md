@@ -13,8 +13,12 @@ tags:
   - "传输率感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/reversible_decoupling_network_for_single_image_reflection_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reversible Decoupling Network for Single Image Reflection Removal
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/reversible_decoupling_network_for_single_image_reflection_removal/](https://papernotes.org/CVPR2025/image_restoration/reversible_decoupling_network_for_single_image_reflection_removal/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.08063](https://arxiv.org/abs/2410.08063)  
 **代码**: [https://github.com/lime-j/RDNet](https://github.com/lime-j/RDNet)  

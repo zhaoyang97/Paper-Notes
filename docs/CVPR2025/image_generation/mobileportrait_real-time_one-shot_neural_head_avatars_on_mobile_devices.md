@@ -13,8 +13,12 @@ tags:
   - "lightweight U-Net"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mobileportrait_real-time_one-shot_neural_head_avatars_on_mobile_devices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobilePortrait: Real-Time One-Shot Neural Head Avatars on Mobile Devices
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mobileportrait_real-time_one-shot_neural_head_avatars_on_mobile_devices/](https://papernotes.org/CVPR2025/image_generation/mobileportrait_real-time_one-shot_neural_head_avatars_on_mobile_devices/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.05712](https://arxiv.org/abs/2407.05712)  
 **代码**: 待确认  

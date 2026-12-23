@@ -13,8 +13,12 @@ tags:
   - "目标条件行为克隆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Guidance Is a Controllable Policy Improvement Operator
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/](https://papernotes.org/NeurIPS2026/image_generation/diffusion_guidance_is_a_controllable_policy_improvement_operator/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.23458](https://arxiv.org/abs/2505.23458)  
 **代码**: [https://github.com/kvfrans/cfgrl](https://github.com/kvfrans/cfgrl)  

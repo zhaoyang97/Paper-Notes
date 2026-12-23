@@ -13,8 +13,12 @@ tags:
   - "Conflict-Combating"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alternate Diverse Teaching for Semi-supervised Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/](https://papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.17325](https://arxiv.org/abs/2311.17325)  
 **代码**: [https://github.com/zhenzhao/AD-MT](https://github.com/zhenzhao/AD-MT)  

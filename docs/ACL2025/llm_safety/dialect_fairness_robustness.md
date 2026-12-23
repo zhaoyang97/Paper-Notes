@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/dialect_fairness_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReDial: Assessing Dialect Fairness and Robustness of Large Language Models in Reasoning Tasks
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/dialect_fairness_robustness/](https://papernotes.org/ACL2025/llm_safety/dialect_fairness_robustness/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.11005](https://arxiv.org/abs/2410.11005)  
 **代码**: 有  

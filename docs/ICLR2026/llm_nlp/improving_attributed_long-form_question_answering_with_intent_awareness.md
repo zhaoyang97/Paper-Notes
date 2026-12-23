@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/improving_attributed_long-form_question_answering_with_intent_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Attributed Long-form Question Answering with Intent Awareness
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/improving_attributed_long-form_question_answering_with_intent_awareness/](https://papernotes.org/ICLR2026/llm_nlp/improving_attributed_long-form_question_answering_with_intent_awareness/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fRCm5c8x0j](https://openreview.net/forum?id=fRCm5c8x0j)  
 **代码**: https://github.com/colinzhaoust/intent-aware-deep-research  

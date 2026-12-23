@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/lr-sgs_robust_lidar-reflectance-guided_salient_gaussian_splatting_for_self-drivi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LR-SGS: Robust LiDAR-Reflectance-Guided Salient Gaussian Splatting for Self-Driving Scene Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/lr-sgs_robust_lidar-reflectance-guided_salient_gaussian_splatting_for_self-drivi/](https://papernotes.org/CVPR2025/autonomous_driving/lr-sgs_robust_lidar-reflectance-guided_salient_gaussian_splatting_for_self-drivi/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12647](https://arxiv.org/abs/2603.12647)  
 **代码**: 无  

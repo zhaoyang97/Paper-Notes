@@ -12,8 +12,12 @@ tags:
   - "图抽取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/llms_struggle_to_balance_reasoning_and_world_knowledge_in_causal_narrative_under/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Struggle to Balance Reasoning and World Knowledge in Causal Narrative Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/llms_struggle_to_balance_reasoning_and_world_knowledge_in_causal_narrative_under/](https://papernotes.org/ICLR2026/causal_inference/llms_struggle_to_balance_reasoning_and_world_knowledge_in_causal_narrative_under/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GfVKK5sKit](https://openreview.net/forum?id=GfVKK5sKit)  
 **代码**: 论文随附（narratives 与 prompt 模板见附录与 linked code）  

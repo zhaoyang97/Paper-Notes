@@ -12,8 +12,12 @@ tags:
   - "推理增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/targeted_exploration_via_unified_entropy_control_for_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Targeted Exploration via Unified Entropy Control for Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/targeted_exploration_via_unified_entropy_control_for_reinforcement_learning/](https://papernotes.org/ACL2026/reinforcement_learning/targeted_exploration_via_unified_entropy_control_for_reinforcement_learning/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.14646](https://arxiv.org/abs/2604.14646)  
 **代码**: [GitHub](https://github.com/597358816/UEC-RL)  

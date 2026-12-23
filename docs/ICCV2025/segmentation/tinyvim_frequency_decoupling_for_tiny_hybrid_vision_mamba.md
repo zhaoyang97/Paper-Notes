@@ -13,8 +13,12 @@ tags:
   - "高低频分离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/tinyvim_frequency_decoupling_for_tiny_hybrid_vision_mamba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TinyViM: Frequency Decoupling for Tiny Hybrid Vision Mamba
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/tinyvim_frequency_decoupling_for_tiny_hybrid_vision_mamba/](https://papernotes.org/ICCV2025/segmentation/tinyvim_frequency_decoupling_for_tiny_hybrid_vision_mamba/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.17473](https://arxiv.org/abs/2411.17473)  
 **代码**: [GitHub](https://github.com/xwmaxwma/TinyViM)  

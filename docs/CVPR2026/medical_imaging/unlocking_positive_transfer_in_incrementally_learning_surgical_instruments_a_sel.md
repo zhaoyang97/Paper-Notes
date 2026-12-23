@@ -13,8 +13,12 @@ tags:
   - "反向迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/unlocking_positive_transfer_in_incrementally_learning_surgical_instruments_a_sel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Positive Transfer in Incrementally Learning Surgical Instruments: A Self-reflection Hierarchical Prompt Framework
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/unlocking_positive_transfer_in_incrementally_learning_surgical_instruments_a_sel/](https://papernotes.org/CVPR2026/medical_imaging/unlocking_positive_transfer_in_incrementally_learning_surgical_instruments_a_sel/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02877](https://arxiv.org/abs/2604.02877)  
 **代码**: 未见公开代码  

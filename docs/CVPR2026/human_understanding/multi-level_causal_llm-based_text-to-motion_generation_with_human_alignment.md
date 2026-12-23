@@ -13,8 +13,12 @@ tags:
   - "动作生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/multi-level_causal_llm-based_text-to-motion_generation_with_human_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-level Causal LLM-based Text-to-Motion Generation with Human Alignment (MoTiGA)
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/multi-level_causal_llm-based_text-to-motion_generation_with_human_alignment/](https://papernotes.org/CVPR2026/human_understanding/multi-level_causal_llm-based_text-to-motion_generation_with_human_alignment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Multi-level_Causal_LLM-based_Text-to-Motion_Generation_with_Human_Alignment_CVPR_2026_paper.html)  
 **代码**: 无（论文未给明确仓库）  

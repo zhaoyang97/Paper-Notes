@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/fvar_next-focus_prediction_for_visual_autoregressive_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FVAR: Next-Focus Prediction for Visual Autoregressive Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/fvar_next-focus_prediction_for_visual_autoregressive_modeling/](https://papernotes.org/CVPR2026/image_generation/fvar_next-focus_prediction_for_visual_autoregressive_modeling/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_FVAR_Next-Focus_Prediction_for_Visual_Autoregressive_Modeling_CVPR_2026_paper.html)  
 **代码**: 未公开  

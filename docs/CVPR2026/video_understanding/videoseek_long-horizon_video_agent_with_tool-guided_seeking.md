@@ -13,8 +13,12 @@ tags:
   - "think-act-observe"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/videoseek_long-horizon_video_agent_with_tool-guided_seeking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoSeek: Long-Horizon Video Agent with Tool-Guided Seeking
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/videoseek_long-horizon_video_agent_with_tool-guided_seeking/](https://papernotes.org/CVPR2026/video_understanding/videoseek_long-horizon_video_agent_with_tool-guided_seeking/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.20185](https://arxiv.org/abs/2603.20185)  
 **代码**: [https://github.com/jylins/videoseek](https://github.com/jylins/videoseek)  

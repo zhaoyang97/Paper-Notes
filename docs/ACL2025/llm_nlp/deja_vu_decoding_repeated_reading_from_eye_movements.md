@@ -13,8 +13,12 @@ tags:
   - "预测建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/deja_vu_decoding_repeated_reading_from_eye_movements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Déjà Vu? Decoding Repeated Reading from Eye Movements
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/deja_vu_decoding_repeated_reading_from_eye_movements/](https://papernotes.org/ACL2025/llm_nlp/deja_vu_decoding_repeated_reading_from_eye_movements/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11061](https://arxiv.org/abs/2502.11061)  
 **代码**: 无  

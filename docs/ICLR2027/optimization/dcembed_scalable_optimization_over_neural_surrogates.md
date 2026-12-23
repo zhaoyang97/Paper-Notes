@@ -13,8 +13,12 @@ tags:
   - "代理嵌入式优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/dcembed_scalable_optimization_over_neural_surrogates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCEmbed: Scalable Optimization over Neural Surrogates
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/dcembed_scalable_optimization_over_neural_surrogates/](https://papernotes.org/ICLR2027/optimization/dcembed_scalable_optimization_over_neural_surrogates/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33879](https://arxiv.org/abs/2609.33879)  
 **OpenReview**: [https://openreview.net/forum?id=UYTo08D2eN](https://openreview.net/forum?id=UYTo08D2eN)  

@@ -13,8 +13,12 @@ tags:
   - "流式视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/ovg-hq_online_video_grounding_with_hybrid-modal_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OVG-HQ: Online Video Grounding with Hybrid-modal Queries
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/ovg-hq_online_video_grounding_with_hybrid-modal_queries/](https://papernotes.org/ICCV2025/video_understanding/ovg-hq_online_video_grounding_with_hybrid-modal_queries/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.11903](https://arxiv.org/abs/2508.11903)  
 **代码**: [GitHub](https://github.com/maojiaqi2324/OVG-HQ)  

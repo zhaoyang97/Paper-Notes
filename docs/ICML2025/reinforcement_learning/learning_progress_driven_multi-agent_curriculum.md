@@ -13,8 +13,12 @@ tags:
   - "自步学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/learning_progress_driven_multi-agent_curriculum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Progress Driven Multi-Agent Curriculum
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/learning_progress_driven_multi-agent_curriculum/](https://papernotes.org/ICML2025/reinforcement_learning/learning_progress_driven_multi-agent_curriculum/)  
 **会议**: ICML2025  
 **arXiv**: [2205.10016](https://arxiv.org/abs/2205.10016)  
 **代码**: [GitHub](https://github.com/wenshuaizhao/spmarl)  

@@ -12,8 +12,12 @@ tags:
   - "perturbation sensitivity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/guided_perturbation_sensitivity_gps_detecting_adversarial_text_via_embedding_sta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guided Perturbation Sensitivity (GPS): Detecting Adversarial Text via Embedding Stability and Word Importance
 
+**网页版**: [https://papernotes.org/AAAI2026/others/guided_perturbation_sensitivity_gps_detecting_adversarial_text_via_embedding_sta/](https://papernotes.org/AAAI2026/others/guided_perturbation_sensitivity_gps_detecting_adversarial_text_via_embedding_sta/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.11667](https://arxiv.org/abs/2508.11667)  
 **代码**: [GitHub](https://github.com/ReDASers/Guided-Perturbation-Sensitivity)  

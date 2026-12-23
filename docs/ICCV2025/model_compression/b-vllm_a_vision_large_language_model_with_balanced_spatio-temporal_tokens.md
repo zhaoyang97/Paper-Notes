@@ -13,8 +13,12 @@ tags:
   - "Token合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/b-vllm_a_vision_large_language_model_with_balanced_spatio-temporal_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # B-VLLM: A Vision Large Language Model with Balanced Spatio-Temporal Tokens
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/b-vllm_a_vision_large_language_model_with_balanced_spatio-temporal_tokens/](https://papernotes.org/ICCV2025/model_compression/b-vllm_a_vision_large_language_model_with_balanced_spatio-temporal_tokens/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.09919](https://arxiv.org/abs/2412.09919)  
 **代码**: [https://github.com/zhuqiangLu/B-VLLM.git](https://github.com/zhuqiangLu/B-VLLM.git)  

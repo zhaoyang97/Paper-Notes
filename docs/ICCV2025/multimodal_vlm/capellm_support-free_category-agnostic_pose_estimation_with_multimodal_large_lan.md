@@ -13,8 +13,12 @@ tags:
   - "分布建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/capellm_support-free_category-agnostic_pose_estimation_with_multimodal_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CapeLLM: Support-Free Category-Agnostic Pose Estimation with Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/capellm_support-free_category-agnostic_pose_estimation_with_multimodal_large_lan/](https://papernotes.org/ICCV2025/multimodal_vlm/capellm_support-free_category-agnostic_pose_estimation_with_multimodal_large_lan/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.06869](https://arxiv.org/abs/2411.06869)  
 **代码**: 有（论文提供链接）  

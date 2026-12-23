@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/motus_a_unified_latent_action_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motus: A Unified Latent Action World Model
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/motus_a_unified_latent_action_world_model/](https://papernotes.org/CVPR2026/robotics/motus_a_unified_latent_action_world_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bi_Motus_A_Unified_Latent_Action_World_Model_CVPR_2026_paper.html)  
 **领域**: 机器人 / 具身智能  

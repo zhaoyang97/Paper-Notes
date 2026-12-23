@@ -13,8 +13,12 @@ tags:
   - "data valuation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/bayesian_influence_functions_for_hessian-free_data_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Influence Functions for Hessian-Free Data Attribution
 
+**网页版**: [https://papernotes.org/ICLR2026/others/bayesian_influence_functions_for_hessian-free_data_attribution/](https://papernotes.org/ICLR2026/others/bayesian_influence_functions_for_hessian-free_data_attribution/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.26544](https://arxiv.org/abs/2509.26544)  
 **代码**: 无  

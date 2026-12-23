@@ -13,8 +13,12 @@ tags:
   - "无监督时序聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/temporal_rate_reduction_clustering_for_human_motion_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Rate Reduction Clustering for Human Motion Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/temporal_rate_reduction_clustering_for_human_motion_segmentation/](https://papernotes.org/ICCV2025/segmentation/temporal_rate_reduction_clustering_for_human_motion_segmentation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.21249](https://arxiv.org/abs/2506.21249)  
 **代码**: [GitHub](https://github.com/mengxianghan123/TR2C)  

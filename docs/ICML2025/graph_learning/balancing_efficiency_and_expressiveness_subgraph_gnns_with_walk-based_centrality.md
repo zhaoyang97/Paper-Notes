@@ -13,8 +13,12 @@ tags:
   - "图表达力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/balancing_efficiency_and_expressiveness_subgraph_gnns_with_walk-based_centrality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing Efficiency and Expressiveness: Subgraph GNNs with Walk-Based Centrality
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/balancing_efficiency_and_expressiveness_subgraph_gnns_with_walk-based_centrality/](https://papernotes.org/ICML2025/graph_learning/balancing_efficiency_and_expressiveness_subgraph_gnns_with_walk-based_centrality/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.03113](https://arxiv.org/abs/2501.03113)  
 **代码**: 无  

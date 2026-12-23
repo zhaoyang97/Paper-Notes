@@ -13,8 +13,12 @@ tags:
   - "自适应融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/rotation-equivariant_self-supervised_method_in_image_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rotation-Equivariant Self-Supervised Method in Image Denoising
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/rotation-equivariant_self-supervised_method_in_image_denoising/](https://papernotes.org/CVPR2025/image_restoration/rotation-equivariant_self-supervised_method_in_image_denoising/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.19618](https://arxiv.org/abs/2505.19618)  
 **代码**: [https://github.com/liuhanze623/AdaReNet](https://github.com/liuhanze623/AdaReNet)  

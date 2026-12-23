@@ -13,8 +13,12 @@ tags:
   - "状态化环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/continual_learning_bench_evaluating_frontier_ai_systems_in_real_world_stateful_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Learning Bench: Evaluating Frontier AI Systems in Real-World Stateful Environments
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/continual_learning_bench_evaluating_frontier_ai_systems_in_real_world_stateful_e/](https://papernotes.org/NeurIPS2026/llm_evaluation/continual_learning_bench_evaluating_frontier_ai_systems_in_real_world_stateful_e/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.05661](https://arxiv.org/abs/2606.05661)  
 **代码**: [https://www.continual-learning-bench.com](https://www.continual-learning-bench.com)  

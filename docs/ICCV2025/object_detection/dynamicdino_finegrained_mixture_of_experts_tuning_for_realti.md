@@ -13,8 +13,12 @@ tags:
   - "动态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/dynamicdino_finegrained_mixture_of_experts_tuning_for_realti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic-DINO: Fine-Grained Mixture of Experts Tuning for Real-time Open-Vocabulary Object Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/dynamicdino_finegrained_mixture_of_experts_tuning_for_realti/](https://papernotes.org/ICCV2025/object_detection/dynamicdino_finegrained_mixture_of_experts_tuning_for_realti/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.17436](https://arxiv.org/abs/2507.17436)  
 **代码**: [https://github.com/wengminghe/Dynamic-DINO](https://github.com/wengminghe/Dynamic-DINO)  

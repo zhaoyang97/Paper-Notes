@@ -13,8 +13,12 @@ tags:
   - "molecular property prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/can_you_hear_me_now_a_benchmark_for_long-range_graph_propagation_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can You Hear Me Now? A Benchmark for Long-Range Graph Propagation and Beyond
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/can_you_hear_me_now_a_benchmark_for_long-range_graph_propagation_and_beyond/](https://papernotes.org/ICLR2026/llm_evaluation/can_you_hear_me_now_a_benchmark_for_long-range_graph_propagation_and_beyond/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.17762](https://arxiv.org/abs/2512.17762)  
 **代码**: [GitHub](https://github.com/Graph-ECHO-Benchmark/ECHO)  

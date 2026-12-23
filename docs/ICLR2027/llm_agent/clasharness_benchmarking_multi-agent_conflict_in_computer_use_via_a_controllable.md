@@ -13,8 +13,12 @@ tags:
   - "协调协议"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLASHarness: Benchmarking Multi-Agent Conflict in Computer Use via a Controllable and Verifiable Generation Pipeline
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/](https://papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.19128](https://arxiv.org/abs/2610.19128)  
 **OpenReview**: [https://openreview.net/forum?id=zlF4nBSJba](https://openreview.net/forum?id=zlF4nBSJba)  

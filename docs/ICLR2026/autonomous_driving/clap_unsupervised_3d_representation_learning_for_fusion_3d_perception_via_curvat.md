@@ -13,8 +13,12 @@ tags:
   - "原型学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/clap_unsupervised_3d_representation_learning_for_fusion_3d_perception_via_curvat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLAP: Unsupervised 3D Representation Learning for Fusion 3D Perception via Curvature Sampling and Prototype Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/clap_unsupervised_3d_representation_learning_for_fusion_3d_perception_via_curvat/](https://papernotes.org/ICLR2026/autonomous_driving/clap_unsupervised_3d_representation_learning_for_fusion_3d_perception_via_curvat/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3qF8HeAVAO](https://openreview.net/forum?id=3qF8HeAVAO)  
 **代码**: 待确认  

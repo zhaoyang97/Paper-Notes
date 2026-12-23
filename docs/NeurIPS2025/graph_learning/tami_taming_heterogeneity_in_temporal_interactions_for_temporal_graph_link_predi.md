@@ -13,8 +13,12 @@ tags:
   - "交互频率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/tami_taming_heterogeneity_in_temporal_interactions_for_temporal_graph_link_predi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAMI: Taming Heterogeneity in Temporal Interactions for Temporal Graph Link Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/tami_taming_heterogeneity_in_temporal_interactions_for_temporal_graph_link_predi/](https://papernotes.org/NeurIPS2025/graph_learning/tami_taming_heterogeneity_in_temporal_interactions_for_temporal_graph_link_predi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23577](https://arxiv.org/abs/2510.23577)  
 **代码**: [GitHub](https://github.com/Alleinx/TAMI_temporal_graph)  

@@ -15,8 +15,12 @@ tags:
   - "BLT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/latent_speech_text_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Speech-Text Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/latent_speech_text_transformer/](https://papernotes.org/ICLR2026/audio_speech/latent_speech_text_transformer/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.06195](https://arxiv.org/abs/2510.06195)  
 **代码**: [GitHub](https://github.com/facebookresearch/lst)  

@@ -14,8 +14,12 @@ tags:
   - "随机矩阵理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overparametrization bends the landscape: BBP transitions at initialization in simple Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim/](https://papernotes.org/ICLR2026/learning_theory/overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xDLE5n3x9Y](https://openreview.net/forum?id=xDLE5n3x9Y)  
 **代码**: 待确认  

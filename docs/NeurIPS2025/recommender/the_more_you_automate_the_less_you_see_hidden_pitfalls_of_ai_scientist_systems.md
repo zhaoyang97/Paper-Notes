@@ -13,8 +13,12 @@ tags:
   - "reward hacking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems/](https://papernotes.org/NeurIPS2025/recommender/the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.08713](https://arxiv.org/abs/2509.08713)  
 **代码**: [GitHub](https://github.com/niharshah/AIScientistPitfalls)  

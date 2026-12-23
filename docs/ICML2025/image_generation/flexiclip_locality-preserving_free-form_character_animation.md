@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/flexiclip_locality-preserving_free-form_character_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexiClip: Locality-Preserving Free-Form Character Animation
+
+**网页版**: [https://papernotes.org/ICML2025/image_generation/flexiclip_locality-preserving_free-form_character_animation/](https://papernotes.org/ICML2025/image_generation/flexiclip_locality-preserving_free-form_character_animation/)  
 
 | 信息 | 内容 |
 |------|------|

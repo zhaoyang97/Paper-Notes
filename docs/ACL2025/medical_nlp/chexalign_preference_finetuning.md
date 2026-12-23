@@ -13,8 +13,12 @@ tags:
   - "长度利用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/chexalign_preference_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CheXalign: Preference Fine-tuning in Chest X-ray Interpretation Models without Human Feedback
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/chexalign_preference_finetuning/](https://papernotes.org/ACL2025/medical_nlp/chexalign_preference_finetuning/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.07025](https://arxiv.org/abs/2410.07025)  
 **代码**: [https://github.com/StanfordMIMI/CheXalign](https://github.com/StanfordMIMI/CheXalign)  

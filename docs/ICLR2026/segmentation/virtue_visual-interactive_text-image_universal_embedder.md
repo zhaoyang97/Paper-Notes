@@ -14,8 +14,12 @@ tags:
   - "retrieval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/virtue_visual-interactive_text-image_universal_embedder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIRTUE: Visual-Interactive Text-Image Universal Embedder
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/virtue_visual-interactive_text-image_universal_embedder/](https://papernotes.org/ICLR2026/segmentation/virtue_visual-interactive_text-image_universal_embedder/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00523](https://arxiv.org/abs/2510.00523)  
 **代码**: [GitHub](https://github.com/sony/virtue)  

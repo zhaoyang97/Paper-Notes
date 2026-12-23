@@ -13,8 +13,12 @@ tags:
   - "评估指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/synctrack_rhythmic_stability_and_synchronization_in_multi-track_music_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SyncTrack: Rhythmic Stability and Synchronization in Multi-Track Music Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/synctrack_rhythmic_stability_and_synchronization_in_multi-track_music_generation/](https://papernotes.org/ICLR2026/audio_speech/synctrack_rhythmic_stability_and_synchronization_in_multi-track_music_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01101](https://arxiv.org/abs/2603.01101)  
 **代码**: [https://synctrack-v1.github.io](https://synctrack-v1.github.io)  

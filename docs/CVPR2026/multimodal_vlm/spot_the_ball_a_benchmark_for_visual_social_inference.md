@@ -13,8 +13,12 @@ tags:
   - "人机差距"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/spot_the_ball_a_benchmark_for_visual_social_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spot The Ball: A Benchmark for Visual Social Inference
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/spot_the_ball_a_benchmark_for_visual_social_inference/](https://papernotes.org/CVPR2026/multimodal_vlm/spot_the_ball_a_benchmark_for_visual_social_inference/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Balamurugan_Spot_The_Ball_A_Benchmark_for_Visual_Social_Inference_CVPR_2026_paper.html)  
 **代码**: 无（原文称推理与评测代码在 GitHub、3,000 张扩展图在 HuggingFace，但未给出具体 URL，⚠️ 以原文为准）  

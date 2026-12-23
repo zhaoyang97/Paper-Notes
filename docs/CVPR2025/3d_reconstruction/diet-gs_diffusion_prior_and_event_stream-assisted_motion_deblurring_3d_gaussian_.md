@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/diet-gs_diffusion_prior_and_event_stream-assisted_motion_deblurring_3d_gaussian_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiET-GS: Diffusion Prior and Event Stream-Assisted Motion Deblurring 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/diet-gs_diffusion_prior_and_event_stream-assisted_motion_deblurring_3d_gaussian_/](https://papernotes.org/CVPR2025/3d_reconstruction/diet-gs_diffusion_prior_and_event_stream-assisted_motion_deblurring_3d_gaussian_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.24210](https://arxiv.org/abs/2503.24210)  
 **代码**: [https://diet-gs.github.io](https://diet-gs.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "域泄漏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/realiz3d_3d_generation_made_photorealistic_via_domain-aware_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Realiz3D: 3D Generation Made Photorealistic via Domain-Aware Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/realiz3d_3d_generation_made_photorealistic_via_domain-aware_learning/](https://papernotes.org/CVPR2026/3d_generation/realiz3d_3d_generation_made_photorealistic_via_domain-aware_learning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.13852](https://arxiv.org/abs/2605.13852)  
 **代码**: 无（项目主页有可视化结果）  

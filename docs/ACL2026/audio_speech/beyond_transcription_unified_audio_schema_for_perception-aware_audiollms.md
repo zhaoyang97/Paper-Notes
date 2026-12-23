@@ -13,8 +13,12 @@ tags:
   - "ASR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/beyond_transcription_unified_audio_schema_for_perception-aware_audiollms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Transcription: Unified Audio Schema for Perception-Aware AudioLLMs
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/beyond_transcription_unified_audio_schema_for_perception-aware_audiollms/](https://papernotes.org/ACL2026/audio_speech/beyond_transcription_unified_audio_schema_for_perception-aware_audiollms/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12506](https://arxiv.org/abs/2604.12506)  
 **代码**: [GitHub](https://github.com/Tencent/Unified_Audio_Schema)  

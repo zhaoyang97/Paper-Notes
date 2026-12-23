@@ -13,8 +13,12 @@ tags:
   - "批次级奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/injecting_distributional_awareness_into_mllms_via_reinforcement_learning_for_dee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Injecting Distributional Awareness into MLLMs via Reinforcement Learning for Deep Imbalanced Regression
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/injecting_distributional_awareness_into_mllms_via_reinforcement_learning_for_dee/](https://papernotes.org/ICML2026/multimodal_vlm/injecting_distributional_awareness_into_mllms_via_reinforcement_learning_for_dee/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01402](https://arxiv.org/abs/2605.01402)  
 **代码**: 论文称会接收后释放（暂无）  

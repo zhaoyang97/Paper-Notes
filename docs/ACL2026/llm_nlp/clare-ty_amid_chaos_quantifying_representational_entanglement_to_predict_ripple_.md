@@ -13,8 +13,12 @@ tags:
   - "纠缠图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/clare-ty_amid_chaos_quantifying_representational_entanglement_to_predict_ripple_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLaRE-ty Amid Chaos: Quantifying Representational Entanglement to Predict Ripple Effects in LLM Editing
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/clare-ty_amid_chaos_quantifying_representational_entanglement_to_predict_ripple_/](https://papernotes.org/ACL2026/llm_nlp/clare-ty_amid_chaos_quantifying_representational_entanglement_to_predict_ripple_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.19297](https://arxiv.org/abs/2603.19297)  
 **代码**: [https://github.com/manitbaser/CLaRE](https://github.com/manitbaser/CLaRE)  

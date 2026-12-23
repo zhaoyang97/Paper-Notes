@@ -12,8 +12,12 @@ tags:
   - "非参数估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/a_representer_theorem_for_hawkes_processes_via_penalized_least_squares_minimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Representer Theorem for Hawkes Processes via Penalized Least Squares Minimization
 
+**网页版**: [https://papernotes.org/ICLR2026/others/a_representer_theorem_for_hawkes_processes_via_penalized_least_squares_minimizat/](https://papernotes.org/ICLR2026/others/a_representer_theorem_for_hawkes_processes_via_penalized_least_squares_minimizat/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.08916](https://arxiv.org/abs/2510.08916)  
 **代码**: 无  

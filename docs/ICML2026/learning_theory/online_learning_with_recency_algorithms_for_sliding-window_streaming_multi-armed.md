@@ -14,8 +14,12 @@ tags:
   - "纯探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/online_learning_with_recency_algorithms_for_sliding-window_streaming_multi-armed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Learning with Recency: Algorithms for Sliding-window Streaming Multi-armed Bandits
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/online_learning_with_recency_algorithms_for_sliding-window_streaming_multi-armed/](https://papernotes.org/ICML2026/learning_theory/online_learning_with_recency_algorithms_for_sliding-window_streaming_multi-armed/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.08977](https://arxiv.org/abs/2606.08977)  
 **代码**: https://github.com/jhwjhw0123/sliding-window-streaming-MABs  

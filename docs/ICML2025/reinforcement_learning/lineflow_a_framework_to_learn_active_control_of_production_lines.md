@@ -13,8 +13,12 @@ tags:
   - "open-source framework"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LineFlow: A Framework to Learn Active Control of Production Lines
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/](https://papernotes.org/ICML2025/reinforcement_learning/lineflow_a_framework_to_learn_active_control_of_production_lines/)  
 **会议**: ICML2025  
 **arXiv**: [2505.06744](https://arxiv.org/abs/2505.06744)  
 **代码**: [hs-kempten/lineflow](https://github.com/hs-kempten/lineflow)  

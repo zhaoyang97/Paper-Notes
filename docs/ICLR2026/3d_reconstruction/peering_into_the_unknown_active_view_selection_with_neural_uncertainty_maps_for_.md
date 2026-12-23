@@ -13,8 +13,12 @@ tags:
   - "3DGS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Peering into the Unknown: Active View Selection with Neural Uncertainty Maps for 3D Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/](https://papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.14856](https://arxiv.org/abs/2506.14856)  
 **代码**: [https://github.com/ZhangLab-DeepNeuroCogLab/PUN](https://github.com/ZhangLab-DeepNeuroCogLab/PUN)  

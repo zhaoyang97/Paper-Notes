@@ -13,8 +13,12 @@ tags:
   - "空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/learning_gui_grounding_with_spatial_reasoning_from_visual_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning GUI Grounding with Spatial Reasoning from Visual Feedback
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/learning_gui_grounding_with_spatial_reasoning_from_visual_feedback/](https://papernotes.org/ICML2026/vlm_reasoning/learning_gui_grounding_with_spatial_reasoning_from_visual_feedback/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.21552](https://arxiv.org/abs/2509.21552)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Potential of Diffusion Large Language Model in Controllable Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/](https://papernotes.org/ICLR2026/llm_nlp/unveiling_the_potential_of_diffusion_large_language_model_in_controllable_genera/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qhd0qv6L0k](https://openreview.net/forum?id=qhd0qv6L0k)  
 **项目页**: [eric2i.github.io/dLLM-CtrlGen](https://eric2i.github.io/dLLM-CtrlGen)  

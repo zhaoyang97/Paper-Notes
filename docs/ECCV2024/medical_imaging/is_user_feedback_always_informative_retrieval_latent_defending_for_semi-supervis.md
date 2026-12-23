@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/is_user_feedback_always_informative_retrieval_latent_defending_for_semi-supervis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is User Feedback Always Informative? Retrieval Latent Defending for Semi-Supervised Domain Adaptation without Source Data
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/is_user_feedback_always_informative_retrieval_latent_defending_for_semi-supervis/](https://papernotes.org/ECCV2024/medical_imaging/is_user_feedback_always_informative_retrieval_latent_defending_for_semi-supervis/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.15383](https://arxiv.org/abs/2407.15383)  
 **代码**: [有](https://github.com/junha1125/RLD-SemiSDA)  

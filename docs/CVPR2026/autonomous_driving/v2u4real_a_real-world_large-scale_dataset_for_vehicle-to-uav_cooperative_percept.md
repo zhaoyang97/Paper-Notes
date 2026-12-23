@@ -13,8 +13,12 @@ tags:
   - "多智能体跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/v2u4real_a_real-world_large-scale_dataset_for_vehicle-to-uav_cooperative_percept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V2U4Real: A Real-world Large-scale Dataset for Vehicle-to-UAV Cooperative Perception
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/v2u4real_a_real-world_large-scale_dataset_for_vehicle-to-uav_cooperative_percept/](https://papernotes.org/CVPR2026/autonomous_driving/v2u4real_a_real-world_large-scale_dataset_for_vehicle-to-uav_cooperative_percept/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.html)  
 **代码**: https://github.com/VjiaLi/V2U4Real  

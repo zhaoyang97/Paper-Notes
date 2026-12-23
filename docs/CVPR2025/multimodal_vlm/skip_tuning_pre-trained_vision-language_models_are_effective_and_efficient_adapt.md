@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/skip_tuning_pre-trained_vision-language_models_are_effective_and_efficient_adapt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skip Tuning: Pre-trained Vision-Language Models are Effective and Efficient Adapters Themselves
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/skip_tuning_pre-trained_vision-language_models_are_effective_and_efficient_adapt/](https://papernotes.org/CVPR2025/multimodal_vlm/skip_tuning_pre-trained_vision-language_models_are_effective_and_efficient_adapt/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.11509](https://arxiv.org/abs/2412.11509)  
 **代码**: [https://github.com/Koorye/SkipTuning](https://github.com/Koorye/SkipTuning)  

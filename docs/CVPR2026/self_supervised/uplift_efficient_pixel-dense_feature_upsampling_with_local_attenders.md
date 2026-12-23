@@ -13,8 +13,12 @@ tags:
   - "VAE 特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/uplift_efficient_pixel-dense_feature_upsampling_with_local_attenders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UPLiFT: Efficient Pixel-Dense Feature Upsampling with Local Attenders
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/uplift_efficient_pixel-dense_feature_upsampling_with_local_attenders/](https://papernotes.org/CVPR2026/self_supervised/uplift_efficient_pixel-dense_feature_upsampling_with_local_attenders/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Walmer_UPLiFT_Efficient_Pixel-Dense_Feature_Upsampling_with_Local_Attenders_CVPR_2026_paper.html)  
 **代码**: https://github.com/mwalmer-umd/UPLiFT/ （有）  

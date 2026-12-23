@@ -13,8 +13,12 @@ tags:
   - "各向同性子空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/isoclip_decomposing_clip_projectors_for_efficient_intramodal_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IsoCLIP: Decomposing CLIP Projectors for Efficient Intra-modal Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/isoclip_decomposing_clip_projectors_for_efficient_intramodal_alignment/](https://papernotes.org/CVPR2026/multimodal_vlm/isoclip_decomposing_clip_projectors_for_efficient_intramodal_alignment/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19862](https://arxiv.org/abs/2603.19862)  
 **代码**: [https://github.com/simomagi/IsoCLIP](https://github.com/simomagi/IsoCLIP)  

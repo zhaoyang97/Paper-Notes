@@ -13,8 +13,12 @@ tags:
   - "双教师框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/dualfete_revisiting_teacher-student_interactions_from_a_feedback_perspective_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualFete: Revisiting Teacher-Student Interactions from a Feedback Perspective for Semi-supervised Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/dualfete_revisiting_teacher-student_interactions_from_a_feedback_perspective_for/](https://papernotes.org/AAAI2026/medical_imaging/dualfete_revisiting_teacher-student_interactions_from_a_feedback_perspective_for/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09319](https://arxiv.org/abs/2511.09319)  
 **代码**: [github.com/lyricsyee/dualfete](https://github.com/lyricsyee/dualfete)  

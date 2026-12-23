@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/beyond_magic_words_sharpness-aware_prompt_evolving_for_robust_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Magic Words: Sharpness-Aware Prompt Evolving for Robust Large Language Models with TARE
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/beyond_magic_words_sharpness-aware_prompt_evolving_for_robust_large_language_mod/](https://papernotes.org/ICLR2026/llm_nlp/beyond_magic_words_sharpness-aware_prompt_evolving_for_robust_large_language_mod/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YEBDvqsniH](https://openreview.net/forum?id=YEBDvqsniH)  
 **代码**: https://github.com/GuanchengWan/TARE  

@@ -14,8 +14,12 @@ tags:
   - "mixture-of-experts"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/rectification_reimagined_a_unified_mamba_model_for_image_cor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectification Reimagined: A Unified Mamba Model for Image Correction and Rectangling with Prompts
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/rectification_reimagined_a_unified_mamba_model_for_image_cor/](https://papernotes.org/AAAI2026/llm_nlp/rectification_reimagined_a_unified_mamba_model_for_image_cor/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.18718](https://arxiv.org/abs/2512.18718)  
 **代码**: [https://github.com/yyywxk/UniRect](https://github.com/yyywxk/UniRect)  

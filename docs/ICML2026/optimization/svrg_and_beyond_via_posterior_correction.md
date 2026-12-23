@@ -13,8 +13,12 @@ tags:
   - "自然梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/svrg_and_beyond_via_posterior_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVRG and Beyond via Posterior Correction
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/svrg_and_beyond_via_posterior_correction/](https://papernotes.org/ICML2026/optimization/svrg_and_beyond_via_posterior_correction/)  
 **会议**: ICML2026  
 **arXiv**: [2512.01930](https://arxiv.org/abs/2512.01930)  
 **代码**: 有（论文称公开于 GitHub，正文未给具体地址 ⚠️ 以原文为准）  

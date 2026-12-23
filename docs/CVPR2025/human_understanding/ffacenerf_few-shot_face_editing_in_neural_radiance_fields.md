@@ -14,8 +14,12 @@ tags:
   - "mask layout adaptation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/ffacenerf_few-shot_face_editing_in_neural_radiance_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FFaceNeRF: Few-Shot Face Editing in Neural Radiance Fields
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/ffacenerf_few-shot_face_editing_in_neural_radiance_fields/](https://papernotes.org/CVPR2025/human_understanding/ffacenerf_few-shot_face_editing_in_neural_radiance_fields/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17095](https://arxiv.org/abs/2503.17095)  
 **代码**: 见项目页（project-page）  

@@ -12,8 +12,12 @@ tags:
   - "表征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/beyond_world_models_rethinking_understanding_in_ai_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond World Models: Rethinking Understanding in AI Models
 
+**网页版**: [https://papernotes.org/AAAI2026/others/beyond_world_models_rethinking_understanding_in_ai_models/](https://papernotes.org/AAAI2026/others/beyond_world_models_rethinking_understanding_in_ai_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12239](https://arxiv.org/abs/2511.12239)  
 **代码**: 无  

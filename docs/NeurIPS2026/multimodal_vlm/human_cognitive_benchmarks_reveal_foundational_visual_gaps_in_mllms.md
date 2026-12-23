@@ -13,8 +13,12 @@ tags:
   - "空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/human_cognitive_benchmarks_reveal_foundational_visual_gaps_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Cognitive Benchmarks Reveal Foundational Visual Gaps in MLLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/human_cognitive_benchmarks_reveal_foundational_visual_gaps_in_mllms/](https://papernotes.org/NeurIPS2026/multimodal_vlm/human_cognitive_benchmarks_reveal_foundational_visual_gaps_in_mllms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2502.16435](https://arxiv.org/abs/2502.16435)  
 **代码**: [https://github.com/jwxwang/VisFactor](https://github.com/jwxwang/VisFactor)  

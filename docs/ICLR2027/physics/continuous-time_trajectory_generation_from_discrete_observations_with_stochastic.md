@@ -13,8 +13,12 @@ tags:
   - "无得分变分目标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/continuous-time_trajectory_generation_from_discrete_observations_with_stochastic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous-Time Trajectory Generation from Discrete Observations with Stochasticity
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/continuous-time_trajectory_generation_from_discrete_observations_with_stochastic/](https://papernotes.org/ICLR2027/physics/continuous-time_trajectory_generation_from_discrete_observations_with_stochastic/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32026](https://arxiv.org/abs/2609.32026)  
 **OpenReview**: [https://openreview.net/forum?id=2xgXkok1NY](https://openreview.net/forum?id=2xgXkok1NY)  

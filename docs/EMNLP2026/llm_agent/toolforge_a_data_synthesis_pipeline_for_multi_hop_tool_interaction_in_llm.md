@@ -13,8 +13,12 @@ tags:
   - "虚拟工具"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/toolforge_a_data_synthesis_pipeline_for_multi_hop_tool_interaction_in_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolForge: A Data Synthesis Pipeline for Multi-Hop Tool Interaction in LLM Agents
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/toolforge_a_data_synthesis_pipeline_for_multi_hop_tool_interaction_in_llm/](https://papernotes.org/EMNLP2026/llm_agent/toolforge_a_data_synthesis_pipeline_for_multi_hop_tool_interaction_in_llm/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1250/)  
 **代码**: [https://github.com/Buycar-arb/ToolForge](https://github.com/Buycar-arb/ToolForge)  

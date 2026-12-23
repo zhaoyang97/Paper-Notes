@@ -13,8 +13,12 @@ tags:
   - "masked image feature"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/brushnet_a_plug-and-play_image_inpainting_model_with_decomposed_dual-branch_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrushNet: A Plug-and-Play Image Inpainting Model with Decomposed Dual-Branch Diffusion
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/brushnet_a_plug-and-play_image_inpainting_model_with_decomposed_dual-branch_diff/](https://papernotes.org/ECCV2024/image_restoration/brushnet_a_plug-and-play_image_inpainting_model_with_decomposed_dual-branch_diff/)  
 **会议**: ECCV2024  
 **arXiv**: [2403.06976](https://arxiv.org/abs/2403.06976)  
 **代码**: [TencentARC/BrushNet](https://github.com/TencentARC/BrushNet)  

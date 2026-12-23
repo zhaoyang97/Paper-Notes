@@ -13,8 +13,12 @@ tags:
   - "LRM 安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/autoran_automated_hijacking_of_safety_reasoning_in_large_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoRAN: Automated Hijacking of Safety Reasoning in Large Reasoning Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/autoran_automated_hijacking_of_safety_reasoning_in_large_reasoning_models/](https://papernotes.org/ACL2026/llm_safety/autoran_automated_hijacking_of_safety_reasoning_in_large_reasoning_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.10846](https://arxiv.org/abs/2505.10846)  
 **代码**: https://github.com/JACKPURCELL/AutoRAN-public  

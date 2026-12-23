@@ -13,8 +13,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/frugalrag_less_is_more_in_rl_finetuning_for_multi-hop_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FrugalRAG: Less is More in RL Finetuning for Multi-hop Question Answering
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/frugalrag_less_is_more_in_rl_finetuning_for_multi-hop_question_answering/](https://papernotes.org/ICLR2026/information_retrieval/frugalrag_less_is_more_in_rl_finetuning_for_multi-hop_question_answering/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uQKtwdJN0o](https://openreview.net/forum?id=uQKtwdJN0o)  
 **代码**: 待确认  

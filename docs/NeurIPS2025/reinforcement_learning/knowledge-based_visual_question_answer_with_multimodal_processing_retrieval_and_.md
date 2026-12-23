@@ -12,8 +12,12 @@ tags:
   - "工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/knowledge-based_visual_question_answer_with_multimodal_processing_retrieval_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge-based Visual Question Answer with Multimodal Processing, Retrieval and Filtering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/knowledge-based_visual_question_answer_with_multimodal_processing_retrieval_and_/](https://papernotes.org/NeurIPS2025/reinforcement_learning/knowledge-based_visual_question_answer_with_multimodal_processing_retrieval_and_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.14605](https://arxiv.org/abs/2510.14605)  
 **代码**: [GitHub](https://github.com/cqu-student/Wiki-PRF)  

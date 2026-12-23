@@ -12,8 +12,12 @@ tags:
   - "实时视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/from_slow_bidirectional_to_fast_autoregressive_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Slow Bidirectional to Fast Autoregressive Video Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/from_slow_bidirectional_to_fast_autoregressive_video_diffusion_models/](https://papernotes.org/CVPR2025/video_generation/from_slow_bidirectional_to_fast_autoregressive_video_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.07772](https://arxiv.org/abs/2412.07772)  
 **代码**: [https://causvid.github.io/](https://causvid.github.io/) (项目页+代码)  

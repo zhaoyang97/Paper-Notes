@@ -13,8 +13,12 @@ tags:
   - "安全性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/trade-offs_in_large_reasoning_models_an_empirical_analysis_of_deliberative_and_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trade-offs in Large Reasoning Models: An Empirical Analysis of Deliberative and Adaptive Reasoning over Foundational Capabilities
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/trade-offs_in_large_reasoning_models_an_empirical_analysis_of_deliberative_and_a/](https://papernotes.org/AAAI2026/llm_reasoning/trade-offs_in_large_reasoning_models_an_empirical_analysis_of_deliberative_and_a/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.17979](https://arxiv.org/abs/2503.17979)  
 **代码**: [https://github.com/SCIR-SC-Qiaoban-Team/FreeEvalLM](https://github.com/SCIR-SC-Qiaoban-Team/FreeEvalLM)  

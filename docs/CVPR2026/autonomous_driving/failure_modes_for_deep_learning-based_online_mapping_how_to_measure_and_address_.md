@@ -13,8 +13,12 @@ tags:
   - "地图几何多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/failure_modes_for_deep_learning-based_online_mapping_how_to_measure_and_address_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Failure Modes for Deep Learning-Based Online Mapping: How to Measure and Address Them
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/failure_modes_for_deep_learning-based_online_mapping_how_to_measure_and_address_/](https://papernotes.org/CVPR2026/autonomous_driving/failure_modes_for_deep_learning-based_online_mapping_how_to_measure_and_address_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19852](https://arxiv.org/abs/2603.19852)  
 **代码**: 有（GitHub Page）  

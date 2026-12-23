@@ -13,8 +13,12 @@ tags:
   - "激活函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/preconditioners_for_the_stochastic_training_of_neural_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preconditioners for the Stochastic Training of Neural Fields
 
+**网页版**: [https://papernotes.org/CVPR2025/optimization/preconditioners_for_the_stochastic_training_of_neural_fields/](https://papernotes.org/CVPR2025/optimization/preconditioners_for_the_stochastic_training_of_neural_fields/)  
 **会议**: CVPR 2025  
 **arXiv**: [2402.08784](https://arxiv.org/abs/2402.08784)  
 **代码**: [https://github.com/sfchng/preconditioner_neural_fields](https://github.com/sfchng/preconditioner_neural_fields)  

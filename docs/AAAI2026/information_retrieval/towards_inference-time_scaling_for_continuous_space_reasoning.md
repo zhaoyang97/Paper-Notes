@@ -13,8 +13,12 @@ tags:
   - "process reward model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/towards_inference-time_scaling_for_continuous_space_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Inference-Time Scaling for Continuous Space Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/towards_inference-time_scaling_for_continuous_space_reasoning/](https://papernotes.org/AAAI2026/information_retrieval/towards_inference-time_scaling_for_continuous_space_reasoning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2510.12167](https://arxiv.org/abs/2510.12167)  
 **代码**: 待发布  

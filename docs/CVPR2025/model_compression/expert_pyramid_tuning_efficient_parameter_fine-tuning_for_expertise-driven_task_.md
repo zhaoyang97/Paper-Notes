@@ -13,8 +13,12 @@ tags:
   - "任务嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/expert_pyramid_tuning_efficient_parameter_fine-tuning_for_expertise-driven_task_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expert Pyramid Tuning: Efficient Parameter Fine-Tuning for Expertise-Driven Task Allocation
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/expert_pyramid_tuning_efficient_parameter_fine-tuning_for_expertise-driven_task_/](https://papernotes.org/CVPR2025/model_compression/expert_pyramid_tuning_efficient_parameter_fine-tuning_for_expertise-driven_task_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12577](https://arxiv.org/abs/2603.12577)  
 **代码**: [GitHub](https://anonymous.4open.science/r/EPT-B0E4)  

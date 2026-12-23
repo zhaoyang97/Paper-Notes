@@ -12,8 +12,12 @@ tags:
   - "位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/fq-petr_fully_quantized_position_embedding_transformation_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FQ-PETR: Fully Quantized Position Embedding Transformation for Multi-View 3D Object Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/fq-petr_fully_quantized_position_embedding_transformation_fo/](https://papernotes.org/AAAI2026/autonomous_driving/fq-petr_fully_quantized_position_embedding_transformation_fo/)  
 **会议**: AAAI 2026  
 **arXiv**: [2502.15488](https://arxiv.org/abs/2502.15488)  
 **代码**: [https://github.com/JiangYongYu1/FQ-PETR](https://github.com/JiangYongYu1/FQ-PETR)  

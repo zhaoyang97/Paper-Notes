@@ -13,8 +13,12 @@ tags:
   - "DNA序列设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/split_gibbs_discrete_diffusion_posterior_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Split Gibbs Discrete Diffusion Posterior Sampling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/split_gibbs_discrete_diffusion_posterior_sampling/](https://papernotes.org/NeurIPS2025/computational_biology/split_gibbs_discrete_diffusion_posterior_sampling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.01161](https://arxiv.org/abs/2503.01161)  
 **代码**: [GitHub](https://github.com/chuwd19/Split-Gibbs-Discrete-Diffusion-Posterior-Sampling)  

@@ -13,8 +13,12 @@ tags:
   - "三维物理场表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tadpole: Autoencoders as Foundation Models for 3D PDEs with Online Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/](https://papernotes.org/NeurIPS2026/self_supervised/tadpole_autoencoders_as_foundation_models_for_3d_pdes_with_online_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15284](https://arxiv.org/abs/2605.15284)  
 **OpenReview**: [https://openreview.net/forum?id=sfkDy7Tri4](https://openreview.net/forum?id=sfkDy7Tri4)  

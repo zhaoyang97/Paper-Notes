@@ -13,8 +13,12 @@ tags:
   - "长序列推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/inference-time_hyper-scaling_with_kv_cache_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Hyper-Scaling with KV Cache Compression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/inference-time_hyper-scaling_with_kv_cache_compression/](https://papernotes.org/NeurIPS2025/model_compression/inference-time_hyper-scaling_with_kv_cache_compression/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05345](https://arxiv.org/abs/2506.05345)  
 **代码**: [HuggingFace Models](https://huggingface.co/nvidia/Qwen3-8B-DMS-8x)（NVIDIA开源）  

@@ -7,7 +7,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/sl2a-inr_single-layer_learnable_activation_for_implicit_neural_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SL2A-INR: Single-Layer Learnable Activation for Implicit Neural Representation
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/sl2a-inr_single-layer_learnable_activation_for_implicit_neural_representation/](https://papernotes.org/ICCV2025/3d_reconstruction/sl2a-inr_single-layer_learnable_activation_for_implicit_neural_representation/)  
 
 | 信息 | 内容 |
 |------|------|

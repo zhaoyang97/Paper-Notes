@@ -13,8 +13,12 @@ tags:
   - "线性可扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/linearrag_linear_graph_retrieval_augmented_generation_on_large-scale_corpora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LinearRAG: Linear Graph Retrieval Augmented Generation on Large-scale Corpora
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/linearrag_linear_graph_retrieval_augmented_generation_on_large-scale_corpora/](https://papernotes.org/ICLR2026/information_retrieval/linearrag_linear_graph_retrieval_augmented_generation_on_large-scale_corpora/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mCtfkypdm6](https://openreview.net/forum?id=mCtfkypdm6)  
 **代码**: [https://github.com/DEEP-PolyU/LinearRAG](https://github.com/DEEP-PolyU/LinearRAG)  

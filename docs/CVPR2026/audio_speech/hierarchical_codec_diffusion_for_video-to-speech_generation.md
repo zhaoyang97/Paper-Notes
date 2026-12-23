@@ -13,8 +13,12 @@ tags:
   - "AdaLN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/hierarchical_codec_diffusion_for_video-to-speech_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Codec Diffusion for Video-to-Speech Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/hierarchical_codec_diffusion_for_video-to-speech_generation/](https://papernotes.org/CVPR2026/audio_speech/hierarchical_codec_diffusion_for_video-to-speech_generation/)  
 **会议**: CVPR2026  
 **arXiv**: [2604.15923](https://arxiv.org/abs/2604.15923)  
 **代码**: https://github.com/Jiaxin-Ye/HiCoDiT (有)  

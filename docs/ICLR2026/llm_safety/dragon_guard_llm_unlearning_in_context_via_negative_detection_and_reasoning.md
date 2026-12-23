@@ -13,8 +13,12 @@ tags:
   - "连续去学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRAGON: Guard LLM Unlearning in Context via Negative Detection and Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/](https://papernotes.org/ICLR2026/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vQLUAkl5SG](https://openreview.net/forum?id=vQLUAkl5SG)  
 **代码**: 待确认  

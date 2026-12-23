@@ -13,8 +13,12 @@ tags:
   - "信息论训练目标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/latent-guided_reasoning_empowering_small_llms_with_large-model_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent-Guided Reasoning: Empowering Small LLMs with Large-Model Thinking
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/latent-guided_reasoning_empowering_small_llms_with_large-model_thinking/](https://papernotes.org/ICLR2026/llm_reasoning/latent-guided_reasoning_empowering_small_llms_with_large-model_thinking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jqGWLxbghD](https://openreview.net/forum?id=jqGWLxbghD)  
 **代码**: 待确认  

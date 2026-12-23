@@ -13,8 +13,12 @@ tags:
   - "DINOv2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P2P-Bridge: Diffusion Bridges for 3D Point Cloud Denoising
 
+**网页版**: [https://papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/](https://papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.16325](https://arxiv.org/abs/2408.16325)  
 **代码**: [项目页](https://p2p-bridge.github.io)  

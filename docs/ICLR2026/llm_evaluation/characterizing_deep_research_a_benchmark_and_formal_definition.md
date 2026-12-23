@@ -13,8 +13,12 @@ tags:
   - "信息合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/characterizing_deep_research_a_benchmark_and_formal_definition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing Deep Research: A Benchmark and Formal Definition
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/characterizing_deep_research_a_benchmark_and_formal_definition/](https://papernotes.org/ICLR2026/llm_evaluation/characterizing_deep_research_a_benchmark_and_formal_definition/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5EmpOCq1Ql](https://openreview.net/forum?id=5EmpOCq1Ql)  
 **代码**: https://github.com/microsoft/LiveDRBench  

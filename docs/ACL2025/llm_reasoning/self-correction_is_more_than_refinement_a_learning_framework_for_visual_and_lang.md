@@ -13,8 +13,12 @@ tags:
   - "多模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/self-correction_is_more_than_refinement_a_learning_framework_for_visual_and_lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Correction is More than Refinement: A Learning Framework for Visual and Language Reasoning Tasks
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/self-correction_is_more_than_refinement_a_learning_framework_for_visual_and_lang/](https://papernotes.org/ACL2025/llm_reasoning/self-correction_is_more_than_refinement_a_learning_framework_for_visual_and_lang/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.04055](https://arxiv.org/abs/2410.04055)  
 **代码**: [有](https://github.com/ivy3h/SCL)  

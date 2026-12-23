@@ -13,8 +13,12 @@ tags:
   - "视觉表征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Vision Transformers Need All-to-All Attention? Global Communication Through Elastic Learned Cores
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/](https://papernotes.org/ICLR2027/model_compression/do_vision_transformers_need_all-to-all_attention_global_communication_through_el/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.12491](https://arxiv.org/abs/2605.12491)  
 **OpenReview**: [https://openreview.net/forum?id=oYxVTGVK6I](https://openreview.net/forum?id=oYxVTGVK6I)  

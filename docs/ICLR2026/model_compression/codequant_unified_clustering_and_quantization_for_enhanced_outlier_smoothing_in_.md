@@ -13,8 +13,12 @@ tags:
   - "LUT 内核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/codequant_unified_clustering_and_quantization_for_enhanced_outlier_smoothing_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeQuant: Unified Clustering and Quantization for Enhanced Outlier Smoothing in Low-Precision Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/codequant_unified_clustering_and_quantization_for_enhanced_outlier_smoothing_in_/](https://papernotes.org/ICLR2026/model_compression/codequant_unified_clustering_and_quantization_for_enhanced_outlier_smoothing_in_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ATpchFiBQi](https://openreview.net/forum?id=ATpchFiBQi)  
 **代码**: https://github.com/SAI-Lab-NYU/CodeQuant  

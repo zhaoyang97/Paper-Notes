@@ -13,8 +13,12 @@ tags:
   - "主题驱动生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/transformed_low-rank_adaptation_via_tensor_decomposition_and_its_applications_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformed Low-rank Adaptation via Tensor Decomposition and Its Applications to Text-to-image Models
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/transformed_low-rank_adaptation_via_tensor_decomposition_and_its_applications_to/](https://papernotes.org/ICCV2025/image_generation/transformed_low-rank_adaptation_via_tensor_decomposition_and_its_applications_to/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.08727](https://arxiv.org/abs/2501.08727)  
 **代码**: [https://github.com/taozerui/tlora_diffusion](https://github.com/taozerui/tlora_diffusion)  

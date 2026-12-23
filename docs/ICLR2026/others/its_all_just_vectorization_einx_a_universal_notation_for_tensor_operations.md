@@ -13,8 +13,12 @@ tags:
   - "形状错误"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/its_all_just_vectorization_einx_a_universal_notation_for_tensor_operations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's All Just Vectorization: einx, a Universal Notation for Tensor Operations
 
+**网页版**: [https://papernotes.org/ICLR2026/others/its_all_just_vectorization_einx_a_universal_notation_for_tensor_operations/](https://papernotes.org/ICLR2026/others/its_all_just_vectorization_einx_a_universal_notation_for_tensor_operations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QqvQ3iAdpC](https://openreview.net/forum?id=QqvQ3iAdpC)  
 **代码**: [https://github.com/fferflo/einx](https://github.com/fferflo/einx)  

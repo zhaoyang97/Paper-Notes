@@ -13,8 +13,12 @@ tags:
   - "加速采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/accelerated_likelihood_maximization_for_diffusion-based_versatile_content_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerated Likelihood Maximization for Diffusion-based Versatile Content Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/accelerated_likelihood_maximization_for_diffusion-based_versatile_content_genera/](https://papernotes.org/ECCV2026/image_generation/accelerated_likelihood_maximization_for_diffusion-based_versatile_content_genera/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31323](https://arxiv.org/abs/2606.31323)  
 **代码**: [http://hleephilip.github.io/ALM](http://hleephilip.github.io/ALM) (项目网站，代码待发布)  

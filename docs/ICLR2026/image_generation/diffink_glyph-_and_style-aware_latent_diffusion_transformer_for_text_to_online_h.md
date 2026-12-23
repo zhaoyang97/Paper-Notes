@@ -13,8 +13,12 @@ tags:
   - "Chinese handwriting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffink_glyph-_and_style-aware_latent_diffusion_transformer_for_text_to_online_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffInk: Glyph- and Style-Aware Latent Diffusion Transformer for Text to Online Handwriting Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffink_glyph-_and_style-aware_latent_diffusion_transformer_for_text_to_online_h/](https://papernotes.org/ICLR2026/image_generation/diffink_glyph-_and_style-aware_latent_diffusion_transformer_for_text_to_online_h/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23624](https://arxiv.org/abs/2509.23624)  
 **代码**: [https://github.com/awei669/DiffInk](https://github.com/awei669/DiffInk)  

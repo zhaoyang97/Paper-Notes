@@ -13,8 +13,12 @@ tags:
   - "视频理解效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_multimodal_llms_token_merging_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIM: Adaptive Inference of Multi-Modal LLMs via Token Merging and Pruning
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_multimodal_llms_token_merging_pruning/](https://papernotes.org/ICCV2025/video_understanding/aim_adaptive_inference_multimodal_llms_token_merging_pruning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.03248](https://arxiv.org/abs/2412.03248)  
 **代码**: [https://github.com/LaVi-Lab/AIM](https://github.com/LaVi-Lab/AIM)  

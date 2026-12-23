@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/learning_robust_stereo_matching_in_the_wild_with_selective_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Robust Stereo Matching in the Wild with Selective Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/learning_robust_stereo_matching_in_the_wild_with_selective_mixture-of-experts/](https://papernotes.org/ICCV2025/depth_stereo/learning_robust_stereo_matching_in_the_wild_with_selective_mixture-of-experts/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04631](https://arxiv.org/abs/2507.04631)  
 **代码**: [GitHub](https://github.com/cocowy1/SMoE-Stereo)  

@@ -12,8 +12,12 @@ tags:
   - "工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/cellagent_llm-driven_multi-agent_framework_for_natural_language-based_single-cel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CellAgent: LLM-Driven Multi-Agent Framework for Natural Language-Based Single-Cell Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/cellagent_llm-driven_multi-agent_framework_for_natural_language-based_single-cel/](https://papernotes.org/ICLR2026/llm_agent/cellagent_llm-driven_multi-agent_framework_for_natural_language-based_single-cel/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BsA2GNkJhz](https://openreview.net/forum?id=BsA2GNkJhz)  
 **代码**: 待确认  

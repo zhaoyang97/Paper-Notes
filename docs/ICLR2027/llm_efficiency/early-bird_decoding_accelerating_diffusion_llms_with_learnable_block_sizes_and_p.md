@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/early-bird_decoding_accelerating_diffusion_llms_with_learnable_block_sizes_and_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Early-Bird Decoding: Accelerating Diffusion LLMs with Learnable Block Sizes and Parallel Sampling
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/early-bird_decoding_accelerating_diffusion_llms_with_learnable_block_sizes_and_p/](https://papernotes.org/ICLR2027/llm_efficiency/early-bird_decoding_accelerating_diffusion_llms_with_learnable_block_sizes_and_p/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.16450](https://arxiv.org/abs/2609.16450)  
 **OpenReview**: [https://openreview.net/forum?id=WcUj2Wloi5](https://openreview.net/forum?id=WcUj2Wloi5)  

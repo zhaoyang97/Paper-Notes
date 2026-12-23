@@ -13,8 +13,12 @@ tags:
   - "推理轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/collabcoder_plan-code_co-evolution_via_collaborative_decision-making_for_efficie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CollabCoder: Plan-Code Co-Evolution via Collaborative Decision-Making for Efficient Code Generation
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/collabcoder_plan-code_co-evolution_via_collaborative_decision-making_for_efficie/](https://papernotes.org/ACL2026/code_intelligence/collabcoder_plan-code_co-evolution_via_collaborative_decision-making_for_efficie/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.13946](https://arxiv.org/abs/2604.13946)  
 **代码**: [https://github.com/ihbkaiser/CollabCoder](https://github.com/ihbkaiser/CollabCoder)  

@@ -14,8 +14,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/lcdb_11_a_database_illustrating_learning_curves_are_more_ill-behaved_than_previo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LCDB 1.1: A Database Illustrating Learning Curves Are More Ill-Behaved Than Previously Thought
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/lcdb_11_a_database_illustrating_learning_curves_are_more_ill-behaved_than_previo/](https://papernotes.org/NeurIPS2025/llm_pretraining/lcdb_11_a_database_illustrating_learning_curves_are_more_ill-behaved_than_previo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15657](https://arxiv.org/abs/2505.15657)  
 **代码**: [GitHub](https://github.com/learning-curve-research/LCDB-1.1)  

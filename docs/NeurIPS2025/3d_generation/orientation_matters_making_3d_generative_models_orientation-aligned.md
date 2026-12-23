@@ -13,8 +13,12 @@ tags:
   - "姿态估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/orientation_matters_making_3d_generative_models_orientation-aligned/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Orientation Matters: Making 3D Generative Models Orientation-Aligned
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/orientation_matters_making_3d_generative_models_orientation-aligned/](https://papernotes.org/NeurIPS2025/3d_generation/orientation_matters_making_3d_generative_models_orientation-aligned/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.08640](https://arxiv.org/abs/2506.08640)  
 **代码**: [项目主页](https://xdimlab.github.io/Orientation_Matters)  

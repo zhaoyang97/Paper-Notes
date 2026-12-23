@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_understanding/distilling_neuro-symbolic_programs_into_3d_multi-modal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APEIRIA: Distilling Neuro-Symbolic Programs into 3D Multi-modal LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/3d_understanding/distilling_neuro-symbolic_programs_into_3d_multi-modal_llms/](https://papernotes.org/ICML2026/3d_understanding/distilling_neuro-symbolic_programs_into_3d_multi-modal_llms/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01215](https://arxiv.org/abs/2606.01215)  
 **代码**: https://github.com/oceanflowlab/APEIRIA  

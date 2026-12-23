@@ -14,8 +14,12 @@ tags:
   - "分水岭"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/point2rbox-v3_self-bootstrapping_from_point_annotations_via_integrated_pseudo-la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point2RBox-v3: Self-Bootstrapping from Point Annotations via Integrated Pseudo-Label Refinement and Utilization
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/point2rbox-v3_self-bootstrapping_from_point_annotations_via_integrated_pseudo-la/](https://papernotes.org/ICLR2026/object_detection/point2rbox-v3_self-bootstrapping_from_point_annotations_via_integrated_pseudo-la/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9vlS8PSGG7](https://openreview.net/forum?id=9vlS8PSGG7)  
 **代码**: https://github.com/VisionXLab/Point2RBox-v3  

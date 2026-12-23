@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/the_devil_is_in_temporal_token_high_quality_video_reasoning_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil is in Temporal Token: High Quality Video Reasoning Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/the_devil_is_in_temporal_token_high_quality_video_reasoning_segmentation/](https://papernotes.org/CVPR2025/segmentation/the_devil_is_in_temporal_token_high_quality_video_reasoning_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.08549](https://arxiv.org/abs/2501.08549)  
 **代码**: [VRS-HQ](https://github.com/sitong-gong/VRS-HQ)  

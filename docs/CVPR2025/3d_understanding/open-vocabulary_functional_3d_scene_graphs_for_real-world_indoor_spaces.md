@@ -13,8 +13,12 @@ tags:
   - "开放词汇"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/open-vocabulary_functional_3d_scene_graphs_for_real-world_indoor_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-Vocabulary Functional 3D Scene Graphs for Real-World Indoor Spaces
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/open-vocabulary_functional_3d_scene_graphs_for_real-world_indoor_spaces/](https://papernotes.org/CVPR2025/3d_understanding/open-vocabulary_functional_3d_scene_graphs_for_real-world_indoor_spaces/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19199](https://arxiv.org/abs/2503.19199)  
 **代码**: [https://openfungraph.github.io](https://openfungraph.github.io)  

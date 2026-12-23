@@ -14,8 +14,12 @@ tags:
   - "拒答率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/uaqfact_evaluating_factual_knowledge_utilization_of_llms_on_unanswerable_questio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UAQFact: Evaluating Factual Knowledge Utilization of LLMs on Unanswerable Questions
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/uaqfact_evaluating_factual_knowledge_utilization_of_llms_on_unanswerable_questio/](https://papernotes.org/ACL2025/llm_nlp/uaqfact_evaluating_factual_knowledge_utilization_of_llms_on_unanswerable_questio/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23461](https://arxiv.org/abs/2505.23461)  
 **作者**: Chuanyuan Tan, Wenbiao Shao, Hao Xiong, Tong Zhu, Zhenhua Liu, Kai Shi, Wenliang Chen (苏州大学 & OPPO AI Center)  

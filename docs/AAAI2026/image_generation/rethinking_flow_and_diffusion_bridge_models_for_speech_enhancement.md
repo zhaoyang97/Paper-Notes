@@ -13,8 +13,12 @@ tags:
   - "统一框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/rethinking_flow_and_diffusion_bridge_models_for_speech_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Flow and Diffusion Bridge Models for Speech Enhancement
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/rethinking_flow_and_diffusion_bridge_models_for_speech_enhancement/](https://papernotes.org/AAAI2026/image_generation/rethinking_flow_and_diffusion_bridge_models_for_speech_enhancement/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.18355](https://arxiv.org/abs/2602.18355)  
 **代码**: [GitHub](https://github.com/Dahan-Wang/Rethinking-Flow-and-Diffusion-Bridge-Models-for-Speech-Enhancement)  

@@ -13,8 +13,12 @@ tags:
   - "因果掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/seeing_is_understanding_unlocking_causal_attention_into_modality-mutual_attentio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing is Understanding: Unlocking Causal Attention into Modality-Mutual Attention for Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/seeing_is_understanding_unlocking_causal_attention_into_modality-mutual_attentio/](https://papernotes.org/ICML2026/multimodal_vlm/seeing_is_understanding_unlocking_causal_attention_into_modality-mutual_attentio/)  
 **会议**: ICML 2026  
 **arXiv**: [2503.02597](https://arxiv.org/abs/2503.02597)  
 **代码**: https://github.com/sony/aki  

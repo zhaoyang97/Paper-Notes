@@ -13,8 +13,12 @@ tags:
   - "推理模式分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/mtr-bench_a_comprehensive_benchmark_for_multi-turn_reasoning_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTR-Bench: A Comprehensive Benchmark for Multi-Turn Reasoning Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/mtr-bench_a_comprehensive_benchmark_for_multi-turn_reasoning_evaluation/](https://papernotes.org/ACL2026/llm_reasoning/mtr-bench_a_comprehensive_benchmark_for_multi-turn_reasoning_evaluation/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.17123](https://arxiv.org/abs/2505.17123)  
 **代码**: https://github.com/LittleCirc1e/mtr_bench  

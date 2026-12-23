@@ -13,8 +13,12 @@ tags:
   - "稀疏注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshRipple: Structured Autoregressive Generation of Artist-Meshes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/](https://papernotes.org/CVPR2026/3d_generation/meshripple_structured_autoregressive_generation_of_artist-meshes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_MeshRipple_Structured_Autoregressive_Generation_of_Artist-Meshes_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://maymhappy.github.io/MeshRipple/ ）  

@@ -13,8 +13,12 @@ tags:
   - "衣物不变特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/barbiegait_an_identity-consistent_synthetic_human_dataset_with_versatile_cloth-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BarbieGait: An Identity-Consistent Synthetic Human Dataset with Versatile Cloth-Changing for Gait Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/barbiegait_an_identity-consistent_synthetic_human_dataset_with_versatile_cloth-c/](https://papernotes.org/CVPR2026/human_understanding/barbiegait_an_identity-consistent_synthetic_human_dataset_with_versatile_cloth-c/)  
 **会议**: CVPR2026  
 **arXiv**: [2604.12221](https://arxiv.org/abs/2604.12221)  
 **代码**: https://github.com/BarbieGait/BarbieGait  

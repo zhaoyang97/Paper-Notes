@@ -13,8 +13,12 @@ tags:
   - "graphic design"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/can_vision_language_models_assess_graphic_design_aesthetics_a_benchmark_evaluati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Vision–Language Models Assess Graphic Design Aesthetics? A Benchmark, Evaluation, and Dataset Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/can_vision_language_models_assess_graphic_design_aesthetics_a_benchmark_evaluati/](https://papernotes.org/ICLR2026/llm_evaluation/can_vision_language_models_assess_graphic_design_aesthetics_a_benchmark_evaluati/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.01083](https://arxiv.org/abs/2603.01083)  
 **代码**: [https://github.com/arctanxarc/AesEval-Bench](https://github.com/arctanxarc/AesEval-Bench)  

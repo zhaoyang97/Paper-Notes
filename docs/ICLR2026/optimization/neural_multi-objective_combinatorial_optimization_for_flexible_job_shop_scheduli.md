@@ -14,8 +14,12 @@ tags:
   - "PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/neural_multi-objective_combinatorial_optimization_for_flexible_job_shop_scheduli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Multi-Objective Combinatorial Optimization for Flexible Job Shop Scheduling Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/neural_multi-objective_combinatorial_optimization_for_flexible_job_shop_scheduli/](https://papernotes.org/ICLR2026/optimization/neural_multi-objective_combinatorial_optimization_for_flexible_job_shop_scheduli/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YAgOaYedLQ](https://openreview.net/forum?id=YAgOaYedLQ)  
 **代码**: [https://github.com/ai-for-decision-making-tue/Neural_Multi-Objective_CO_for_FJSP](https://github.com/ai-for-decision-making-tue/Neural_Multi-Objective_CO_for_FJSP)  

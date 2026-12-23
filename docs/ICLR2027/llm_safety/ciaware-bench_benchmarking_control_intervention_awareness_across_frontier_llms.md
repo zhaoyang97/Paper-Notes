@@ -13,8 +13,12 @@ tags:
   - "前沿大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CIAware-Bench: Benchmarking Control Intervention Awareness Across Frontier LLMs
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms/](https://papernotes.org/ICLR2027/llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.11063](https://arxiv.org/abs/2606.11063)  
 **OpenReview**: [https://openreview.net/forum?id=H2Vu07MLhq](https://openreview.net/forum?id=H2Vu07MLhq)  

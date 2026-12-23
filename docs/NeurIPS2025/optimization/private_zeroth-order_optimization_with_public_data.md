@@ -13,8 +13,12 @@ tags:
   - "隐私-效用权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/private_zeroth-order_optimization_with_public_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Private Zeroth-Order Optimization with Public Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/private_zeroth-order_optimization_with_public_data/](https://papernotes.org/NeurIPS2025/optimization/private_zeroth-order_optimization_with_public_data/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2511.10859](https://arxiv.org/abs/2511.10859)

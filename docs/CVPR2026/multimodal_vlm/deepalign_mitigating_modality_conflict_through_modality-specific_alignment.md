@@ -9,8 +9,12 @@ tags:
   - "模态冲突 / 表征干预 / 结构诱导蒸馏 / MLLM后训练 / DINOv2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/deepalign_mitigating_modality_conflict_through_modality-specific_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepAlign: Mitigating Modality Conflict through Modality-Specific Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/deepalign_mitigating_modality_conflict_through_modality-specific_alignment/](https://papernotes.org/CVPR2026/multimodal_vlm/deepalign_mitigating_modality_conflict_through_modality-specific_alignment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DeepAlign_Mitigating_Modality_Conflict_through_Modality-Specific_Alignment_CVPR_2026_paper.html)  
 **代码**: 无  

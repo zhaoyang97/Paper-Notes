@@ -7,7 +7,12 @@ tags:
   - "视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/enhancing_temporal_understanding_in_videollms_through_stacke/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Temporal Understanding in Video-LLMs through Stacked Temporal Attention in Vision Encoders
+
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/enhancing_temporal_understanding_in_videollms_through_stacke/](https://papernotes.org/NeurIPS2025/video_understanding/enhancing_temporal_understanding_in_videollms_through_stacke/)  
 
 ## 基本信息
 - **arXiv**: 2510.26027

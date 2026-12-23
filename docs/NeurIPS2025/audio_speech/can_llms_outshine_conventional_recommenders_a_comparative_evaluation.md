@@ -14,8 +14,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/can_llms_outshine_conventional_recommenders_a_comparative_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Outshine Conventional Recommenders? A Comparative Evaluation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/can_llms_outshine_conventional_recommenders_a_comparative_evaluation/](https://papernotes.org/NeurIPS2025/audio_speech/can_llms_outshine_conventional_recommenders_a_comparative_evaluation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.05493](https://arxiv.org/abs/2503.05493)  
 **代码**: [RecBench](https://recbench.github.io)  

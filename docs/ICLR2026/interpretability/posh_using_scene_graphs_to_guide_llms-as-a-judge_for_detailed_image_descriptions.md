@@ -13,8 +13,12 @@ tags:
   - "assistive text"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/posh_using_scene_graphs_to_guide_llms-as-a-judge_for_detailed_image_descriptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoSh: Using Scene Graphs to Guide LLMs-as-a-Judge for Detailed Image Descriptions
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/posh_using_scene_graphs_to_guide_llms-as-a-judge_for_detailed_image_descriptions/](https://papernotes.org/ICLR2026/interpretability/posh_using_scene_graphs_to_guide_llms-as-a-judge_for_detailed_image_descriptions/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.19060](https://arxiv.org/abs/2510.19060)  
 **代码**: [GitHub](https://github.com/amith-ananthram/posh)  

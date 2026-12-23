@@ -13,8 +13,12 @@ tags:
   - "部分奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_for_machine_learning_engineering_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning for Machine Learning Engineering Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_for_machine_learning_engineering_agents/](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_for_machine_learning_engineering_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mfIbSouoaZ](https://openreview.net/forum?id=mfIbSouoaZ)  
 **代码**: https://github.com/sherryy/rl4mle  

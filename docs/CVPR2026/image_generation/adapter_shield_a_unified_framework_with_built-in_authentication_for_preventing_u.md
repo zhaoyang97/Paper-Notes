@@ -13,8 +13,12 @@ tags:
   - "可认证加密"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/adapter_shield_a_unified_framework_with_built-in_authentication_for_preventing_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapter Shield: A Unified Framework with Built-in Authentication for Preventing Unauthorized Zero-Shot Image-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/adapter_shield_a_unified_framework_with_built-in_authentication_for_preventing_u/](https://papernotes.org/CVPR2026/image_generation/adapter_shield_a_unified_framework_with_built-in_authentication_for_preventing_u/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Adapter_Shield_A_Unified_Framework_with_Built-in_Authentication_for_Preventing_CVPR_2026_paper.html)  
 **代码**: 待确认  

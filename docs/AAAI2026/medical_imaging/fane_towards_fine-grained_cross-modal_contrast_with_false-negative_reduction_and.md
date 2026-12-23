@@ -7,7 +7,12 @@ tags:
   - "医学图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/fane_towards_fine-grained_cross-modal_contrast_with_false-negative_reduction_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaNe: Towards Fine-Grained Cross-Modal Contrast with False-Negative Reduction and Text-Conditioned Sparse Attention
+
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/fane_towards_fine-grained_cross-modal_contrast_with_false-negative_reduction_and/](https://papernotes.org/AAAI2026/medical_imaging/fane_towards_fine-grained_cross-modal_contrast_with_false-negative_reduction_and/)  
 
 ## 论文信息
 

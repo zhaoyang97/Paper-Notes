@@ -13,8 +13,12 @@ tags:
   - "重编程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/hop_heterogeneous_topology-based_multimodal_entanglement_for_co-speech_gesture_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOP: Heterogeneous Topology-based Multimodal Entanglement for Co-Speech Gesture Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/hop_heterogeneous_topology-based_multimodal_entanglement_for_co-speech_gesture_g/](https://papernotes.org/CVPR2025/audio_speech/hop_heterogeneous_topology-based_multimodal_entanglement_for_co-speech_gesture_g/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01175](https://arxiv.org/abs/2503.01175)  
 **代码**: [https://star-uu-wang.github.io/HOP/](https://star-uu-wang.github.io/HOP/)  

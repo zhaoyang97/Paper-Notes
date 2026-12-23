@@ -13,8 +13,12 @@ tags:
   - "reward tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/efficient_stochastic_optimisation_via_sequential_monte_carlo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Stochastic Optimisation via Sequential Monte Carlo
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/efficient_stochastic_optimisation_via_sequential_monte_carlo/](https://papernotes.org/ICML2026/optimization/efficient_stochastic_optimisation_via_sequential_monte_carlo/)  
 **会议**: ICML2026  
 **arXiv**: [2601.22003](https://arxiv.org/abs/2601.22003)  
 **代码**: https://github.com/akyildiz-group/SOSMC  

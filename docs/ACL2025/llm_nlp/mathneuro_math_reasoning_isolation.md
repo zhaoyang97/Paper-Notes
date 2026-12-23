@@ -13,8 +13,12 @@ tags:
   - "neuron isolation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mathneuro_math_reasoning_isolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Math Neurosurgery: Isolating Language Models' Math Reasoning Abilities Using Only Forward Passes
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mathneuro_math_reasoning_isolation/](https://papernotes.org/ACL2025/llm_nlp/mathneuro_math_reasoning_isolation/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.16930](https://arxiv.org/abs/2410.16930)  
 **代码**: [https://github.com/bryanchrist/MathNeuro](https://github.com/bryanchrist/MathNeuro)  

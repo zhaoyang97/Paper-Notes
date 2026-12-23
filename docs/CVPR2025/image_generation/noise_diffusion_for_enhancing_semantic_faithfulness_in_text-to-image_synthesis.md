@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/noise_diffusion_for_enhancing_semantic_faithfulness_in_text-to-image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noise Diffusion for Enhancing Semantic Faithfulness in Text-to-Image Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/noise_diffusion_for_enhancing_semantic_faithfulness_in_text-to-image_synthesis/](https://papernotes.org/CVPR2025/image_generation/noise_diffusion_for_enhancing_semantic_faithfulness_in_text-to-image_synthesis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16503](https://arxiv.org/abs/2411.16503)  
 **代码**: [https://github.com/Bomingmiao/NoiseDiffusion](https://github.com/Bomingmiao/NoiseDiffusion)  

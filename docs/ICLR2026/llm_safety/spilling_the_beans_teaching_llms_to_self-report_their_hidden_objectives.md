@@ -13,8 +13,12 @@ tags:
   - "在策略错误认领"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/spilling_the_beans_teaching_llms_to_self-report_their_hidden_objectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spilling the Beans: Teaching LLMs to Self-Report Their Hidden Objectives
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/spilling_the_beans_teaching_llms_to_self-report_their_hidden_objectives/](https://papernotes.org/ICLR2026/llm_safety/spilling_the_beans_teaching_llms_to_self-report_their_hidden_objectives/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sWs0cCuM8I](https://openreview.net/forum?id=sWs0cCuM8I)  
 **代码**: https://github.com/chloeli-15/spilling_the_beans  

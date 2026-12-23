@@ -13,8 +13,12 @@ tags:
   - "rejection sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/atts_asynchronous_test-time_scaling_via_conformal_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATTS: Asynchronous Test-Time Scaling via Conformal Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/atts_asynchronous_test-time_scaling_via_conformal_prediction/](https://papernotes.org/ICLR2026/llm_reasoning/atts_asynchronous_test-time_scaling_via_conformal_prediction/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.15148](https://arxiv.org/abs/2509.15148)  
 **代码**: [https://github.com/menik1126/Asynchronous-Test-Time-Scaling](https://github.com/menik1126/Asynchronous-Test-Time-Scaling)  

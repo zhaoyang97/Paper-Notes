@@ -13,8 +13,12 @@ tags:
   - "LLM tutoring"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/letting_tutor_personas_speak_up_for_llms_learning_steering_vectors_from_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Letting Tutor Personas Speak Up for LLMs: Learning Steering Vectors from Dialogue via Preference Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/letting_tutor_personas_speak_up_for_llms_learning_steering_vectors_from_dialogue/](https://papernotes.org/ACL2026/interpretability/letting_tutor_personas_speak_up_for_llms_learning_steering_vectors_from_dialogue/)  
 **会议**: ACL2026  
 **arXiv**: [2602.07639](https://arxiv.org/abs/2602.07639)  
 **代码**: 未在缓存中看到本文专属公开代码链接  

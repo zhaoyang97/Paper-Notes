@@ -13,8 +13,12 @@ tags:
   - "资源异构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/pubsub-vfl_towards_efficient_two-party_split_learning_in_heterogeneous_environme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PubSub-VFL: Towards Efficient Two-Party Split Learning in Heterogeneous Environments via Publisher/Subscriber Architecture
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/pubsub-vfl_towards_efficient_two-party_split_learning_in_heterogeneous_environme/](https://papernotes.org/NeurIPS2025/llm_safety/pubsub-vfl_towards_efficient_two-party_split_learning_in_heterogeneous_environme/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12494](https://arxiv.org/abs/2510.12494)  
 **代码**: 暂无  

@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/exploring_how_generative_mllms_perceive_more/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring How Generative MLLMs Perceive More Than CLIP with the Same Vision Encoder
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/exploring_how_generative_mllms_perceive_more/](https://papernotes.org/ACL2025/multimodal_vlm/exploring_how_generative_mllms_perceive_more/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.05195](https://arxiv.org/abs/2411.05195)  
 **代码**: [GitHub](https://github.com/lst627/CLIP-Embeds)  

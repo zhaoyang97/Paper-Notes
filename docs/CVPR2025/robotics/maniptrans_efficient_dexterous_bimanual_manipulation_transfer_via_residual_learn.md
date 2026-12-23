@@ -13,8 +13,12 @@ tags:
   - "接触力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/maniptrans_efficient_dexterous_bimanual_manipulation_transfer_via_residual_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManipTrans: Efficient Dexterous Bimanual Manipulation Transfer via Residual Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/maniptrans_efficient_dexterous_bimanual_manipulation_transfer_via_residual_learn/](https://papernotes.org/CVPR2025/robotics/maniptrans_efficient_dexterous_bimanual_manipulation_transfer_via_residual_learn/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21860](https://arxiv.org/abs/2503.21860)  
 **代码**: 待公开  

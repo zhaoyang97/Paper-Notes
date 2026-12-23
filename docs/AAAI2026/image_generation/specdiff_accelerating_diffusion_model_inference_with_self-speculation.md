@@ -13,8 +13,12 @@ tags:
   - "信息利用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/specdiff_accelerating_diffusion_model_inference_with_self-speculation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpecDiff: Accelerating Diffusion Model Inference with Self-Speculation
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/specdiff_accelerating_diffusion_model_inference_with_self-speculation/](https://papernotes.org/AAAI2026/image_generation/specdiff_accelerating_diffusion_model_inference_with_self-speculation/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2509.13848](https://arxiv.org/abs/2509.13848)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "情感推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mme-emotion_a_holistic_evaluation_benchmark_for_emotional_intelligence_in_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MME-Emotion: A Holistic Evaluation Benchmark for Emotional Intelligence in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mme-emotion_a_holistic_evaluation_benchmark_for_emotional_intelligence_in_multim/](https://papernotes.org/ICLR2026/multimodal_vlm/mme-emotion_a_holistic_evaluation_benchmark_for_emotional_intelligence_in_multim/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oSX9aenbea](https://openreview.net/forum?id=oSX9aenbea)  
 **代码**: [https://mme-emotion.github.io/](https://mme-emotion.github.io/)  

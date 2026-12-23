@@ -12,8 +12,12 @@ tags:
   - "联合双边滤波"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/naf_zero-shot_feature_upsampling_via_neighborhood_attention_filtering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NAF: Zero-Shot Feature Upsampling via Neighborhood Attention Filtering
 
+**网页版**: [https://papernotes.org/CVPR2026/others/naf_zero-shot_feature_upsampling_via_neighborhood_attention_filtering/](https://papernotes.org/CVPR2026/others/naf_zero-shot_feature_upsampling_via_neighborhood_attention_filtering/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chambon_NAF_Zero-Shot_Feature_Upsampling_via_Neighborhood_Attention_Filtering_CVPR_2026_paper.html)  
 **代码**: https://github.com/valeoai/NAF  

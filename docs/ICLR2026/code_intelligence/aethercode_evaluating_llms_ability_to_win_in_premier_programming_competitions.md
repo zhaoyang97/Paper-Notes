@@ -13,8 +13,12 @@ tags:
   - "LLM Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/aethercode_evaluating_llms_ability_to_win_in_premier_programming_competitions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AetherCode: Evaluating LLMs' Ability to Win In Premier Programming Competitions
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/aethercode_evaluating_llms_ability_to_win_in_premier_programming_competitions/](https://papernotes.org/ICLR2026/code_intelligence/aethercode_evaluating_llms_ability_to_win_in_premier_programming_competitions/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lSM6MtjQcM](https://openreview.net/forum?id=lSM6MtjQcM)  
 **代码**: 待确认（论文提及有 online leaderboard）  

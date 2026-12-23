@@ -13,8 +13,12 @@ tags:
   - "表征漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/privacy_collapse_benign_fine-tuning_can_break_contextual_privacy_in_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Privacy Collapse: Benign Fine-Tuning Can Break Contextual Privacy in Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/privacy_collapse_benign_fine-tuning_can_break_contextual_privacy_in_language_mod/](https://papernotes.org/ACL2026/llm_safety/privacy_collapse_benign_fine-tuning_can_break_contextual_privacy_in_language_mod/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.15220](https://arxiv.org/abs/2601.15220)  
 **代码**: [https://github.com/parameterlab/privacy-collapse](https://github.com/parameterlab/privacy-collapse)  

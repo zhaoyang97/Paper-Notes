@@ -13,8 +13,12 @@ tags:
   - "embodied reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/praxisvlm_visiongrounded_decision_making_via_textdriven_rein/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Praxis-VLM: Vision-Grounded Decision Making via Text-Driven Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/praxisvlm_visiongrounded_decision_making_via_textdriven_rein/](https://papernotes.org/NeurIPS2025/multimodal_vlm/praxisvlm_visiongrounded_decision_making_via_textdriven_rein/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.16965](https://arxiv.org/abs/2503.16965)  
 **代码**: [https://github.com/Derekkk/Praxis-VLM](https://github.com/Derekkk/Praxis-VLM)  

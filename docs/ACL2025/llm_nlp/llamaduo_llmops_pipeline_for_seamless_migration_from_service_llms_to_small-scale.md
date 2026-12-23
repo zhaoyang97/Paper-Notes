@@ -14,8 +14,12 @@ tags:
   - "QLoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llamaduo_llmops_pipeline_for_seamless_migration_from_service_llms_to_small-scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LlamaDuo: LLMOps Pipeline for Seamless Migration from Service LLMs to Small-Scale Local LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llamaduo_llmops_pipeline_for_seamless_migration_from_service_llms_to_small-scale/](https://papernotes.org/ACL2025/llm_nlp/llamaduo_llmops_pipeline_for_seamless_migration_from_service_llms_to_small-scale/)  
 **会议**: ACL2025  
 **arXiv**: [2408.13467](https://arxiv.org/abs/2408.13467)  
 **代码**: [deep-diver/llamaduo](https://github.com/deep-diver/llamaduo)  

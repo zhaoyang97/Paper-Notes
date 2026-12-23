@@ -13,8 +13,12 @@ tags:
   - "即插即用分类器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/orion_orthonormal_text_encoding_for_universal_vlm_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORION: ORthonormal Text Encoding for Universal VLM Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/orion_orthonormal_text_encoding_for_universal_vlm_adaptation/](https://papernotes.org/CVPR2026/multimodal_vlm/orion_orthonormal_text_encoding_for_universal_vlm_adaptation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chakraborty_ORION_ORthonormal_Text_Encoding_for_Universal_VLM_AdaptatION_CVPR_2026_paper.html)  
 **代码**: https://github.com/ORION ⚠️ 缓存中仅给出占位链接，以原文为准  

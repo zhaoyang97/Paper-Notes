@@ -16,8 +16,12 @@ tags:
   - "EEG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/riemannian_flow_matching_for_brain_connectivity_matrices_via_pullback_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Flow Matching for Brain Connectivity Matrices via Pullback Geometry
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/riemannian_flow_matching_for_brain_connectivity_matrices_via_pullback_geometry/](https://papernotes.org/NeurIPS2025/medical_imaging/riemannian_flow_matching_for_brain_connectivity_matrices_via_pullback_geometry/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18193](https://arxiv.org/abs/2505.18193)  
 **作者**: Antoine Collas (Inria), Ce Ju (Inria), Nicolas Salvy (Inria), Bertrand Thirion (Inria, CEA, Université Paris-Saclay)  

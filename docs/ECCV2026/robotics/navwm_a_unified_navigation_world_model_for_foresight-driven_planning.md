@@ -13,8 +13,12 @@ tags:
   - "潜在世界推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/navwm_a_unified_navigation_world_model_for_foresight-driven_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NavWM: A Unified Navigation World Model for Foresight-Driven Planning
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/navwm_a_unified_navigation_world_model_for_foresight-driven_planning/](https://papernotes.org/ECCV2026/robotics/navwm_a_unified_navigation_world_model_for_foresight-driven_planning/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.24101](https://arxiv.org/abs/2606.24101)  
 **代码**: 无  

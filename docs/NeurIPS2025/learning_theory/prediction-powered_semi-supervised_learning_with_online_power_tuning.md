@@ -13,8 +13,12 @@ tags:
   - "AdaGrad"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/prediction-powered_semi-supervised_learning_with_online_power_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prediction-Powered Semi-Supervised Learning with Online Power Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/prediction-powered_semi-supervised_learning_with_online_power_tuning/](https://papernotes.org/NeurIPS2025/learning_theory/prediction-powered_semi-supervised_learning_with_online_power_tuning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22586](https://arxiv.org/abs/2510.22586)  
 **代码**: [GitHub](https://github.com/noashoham/PP-SSL)  

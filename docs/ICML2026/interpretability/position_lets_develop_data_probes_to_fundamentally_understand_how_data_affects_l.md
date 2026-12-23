@@ -13,8 +13,12 @@ tags:
   - "位置论文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/position_lets_develop_data_probes_to_fundamentally_understand_how_data_affects_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Let's Develop Data Probes to Fundamentally Understand How Data Affects LLM Performance
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/position_lets_develop_data_probes_to_fundamentally_understand_how_data_affects_l/](https://papernotes.org/ICML2026/interpretability/position_lets_develop_data_probes_to_fundamentally_understand_how_data_affects_l/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.18801](https://arxiv.org/abs/2605.18801)  
 **代码**: 无（position paper，仅给出 GPT-2 + Markov 链的示例性实验）  

@@ -13,8 +13,12 @@ tags:
   - "离线到在线强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/measuring_empowerment_from_offline_data_for_intrinsically_motivated_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Empowerment from Offline Data for Intrinsically Motivated Exploration
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/measuring_empowerment_from_offline_data_for_intrinsically_motivated_exploration/](https://papernotes.org/ICLR2027/reinforcement_learning/measuring_empowerment_from_offline_data_for_intrinsically_motivated_exploration/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.24461](https://arxiv.org/abs/2610.24461)  
 **OpenReview**: [https://openreview.net/forum?id=9djgJUGgkg](https://openreview.net/forum?id=9djgJUGgkg)  

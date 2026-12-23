@@ -13,8 +13,12 @@ tags:
   - "正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/kitcat_knowledge_injection_via_input_corruption_for_auto-regressive_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KItCAT: Knowledge Injection via Input Corruption for Auto-regressive Training
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/kitcat_knowledge_injection_via_input_corruption_for_auto-regressive_training/](https://papernotes.org/EMNLP2026/llm_reasoning/kitcat_knowledge_injection_via_input_corruption_for_auto-regressive_training/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1278/)  
 **代码**: [https://github.com/meghanadhpulivarthi/KItCAT](https://github.com/meghanadhpulivarthi/KItCAT)  

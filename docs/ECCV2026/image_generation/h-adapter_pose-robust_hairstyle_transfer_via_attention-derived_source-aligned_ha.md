@@ -13,8 +13,12 @@ tags:
   - "姿态鲁棒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/h-adapter_pose-robust_hairstyle_transfer_via_attention-derived_source-aligned_ha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H-Adapter: Pose-Robust Hairstyle Transfer via Attention-Derived, Source-Aligned Hair Masks
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/h-adapter_pose-robust_hairstyle_transfer_via_attention-derived_source-aligned_ha/](https://papernotes.org/ECCV2026/image_generation/h-adapter_pose-robust_hairstyle_transfer_via_attention-derived_source-aligned_ha/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.25578](https://arxiv.org/abs/2606.25578)  
 **代码**: 无  

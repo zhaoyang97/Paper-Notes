@@ -13,8 +13,12 @@ tags:
   - "Token剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_generation/fast-sam3d_3dfy_anything_in_images_but_faster/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-SAM3D: 3Dfy Anything in Images but Faster
 
+**网页版**: [https://papernotes.org/ICML2026/3d_generation/fast-sam3d_3dfy_anything_in_images_but_faster/](https://papernotes.org/ICML2026/3d_generation/fast-sam3d_3dfy_anything_in_images_but_faster/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.05293](https://arxiv.org/abs/2602.05293)  
 **代码**: https://github.com/wlfeng0509/Fast-SAM3D  

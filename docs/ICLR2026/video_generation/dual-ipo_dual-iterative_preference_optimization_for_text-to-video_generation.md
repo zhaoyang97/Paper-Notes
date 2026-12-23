@@ -12,8 +12,12 @@ tags:
   - "迭代训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/dual-ipo_dual-iterative_preference_optimization_for_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-IPO: Dual-Iterative Preference Optimization for Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/dual-ipo_dual-iterative_preference_optimization_for_text-to-video_generation/](https://papernotes.org/ICLR2026/video_generation/dual-ipo_dual-iterative_preference_optimization_for_text-to-video_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.02088](https://arxiv.org/abs/2502.02088)  
 **代码**: [https://github.com/SAIS-FUXI/IPO](https://github.com/SAIS-FUXI/IPO)  

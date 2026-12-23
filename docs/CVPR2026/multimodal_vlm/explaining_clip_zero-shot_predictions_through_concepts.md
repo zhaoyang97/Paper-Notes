@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/explaining_clip_zero-shot_predictions_through_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining CLIP Zero-shot Predictions Through Concepts
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/explaining_clip_zero-shot_predictions_through_concepts/](https://papernotes.org/CVPR2026/multimodal_vlm/explaining_clip_zero-shot_predictions_through_concepts/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.28211](https://arxiv.org/abs/2603.28211)  
 **代码**: [https://github.com/oonat/ezpc](https://github.com/oonat/ezpc)  

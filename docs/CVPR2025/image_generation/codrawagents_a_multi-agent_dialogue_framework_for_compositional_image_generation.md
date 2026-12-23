@@ -13,8 +13,12 @@ tags:
   - "闭环推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/codrawagents_a_multi-agent_dialogue_framework_for_compositional_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # coDrawAgents: A Multi-Agent Dialogue Framework for Compositional Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/codrawagents_a_multi-agent_dialogue_framework_for_compositional_image_generation/](https://papernotes.org/CVPR2025/image_generation/codrawagents_a_multi-agent_dialogue_framework_for_compositional_image_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12829](https://arxiv.org/abs/2603.12829)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "相机可控性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/scendi_3d-to-2d_scene_diffusion_cascades_for_urban_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScenDi: 3D-to-2D Scene Diffusion Cascades for Urban Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/scendi_3d-to-2d_scene_diffusion_cascades_for_urban_generation/](https://papernotes.org/CVPR2026/image_generation/scendi_3d-to-2d_scene_diffusion_cascades_for_urban_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_ScenDi_3D-to-2D_Scene_Diffusion_Cascades_for_Urban_Generation_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 https://xdimlab.github.io/ScenDi）  

@@ -13,8 +13,12 @@ tags:
   - "MLLM诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/fine-grained_multi_image_object_hallucination_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Multi-Image Object Hallucination Benchmark
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/fine-grained_multi_image_object_hallucination_benchmark/](https://papernotes.org/CVPR2026/hallucination/fine-grained_multi_image_object_hallucination_benchmark/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Min_Fine-Grained_Multi_Image_Object_Hallucination_Benchmark_CVPR_2026_paper.html)  
 **代码**: 待确认  

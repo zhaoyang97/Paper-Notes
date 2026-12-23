@@ -13,8 +13,12 @@ tags:
   - "评分模板"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/align_to_misalign_automatic_llm_jailbreak_with_meta-optimized_llm_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align to Misalign: Automatic LLM Jailbreak with Meta-Optimized LLM Judges
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/align_to_misalign_automatic_llm_jailbreak_with_meta-optimized_llm_judges/](https://papernotes.org/ICLR2026/llm_safety/align_to_misalign_automatic_llm_jailbreak_with_meta-optimized_llm_judges/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gGjwMNAYAr](https://openreview.net/forum?id=gGjwMNAYAr)  
 **代码**: https://github.com/hamin2065/AMIS  

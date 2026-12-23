@@ -13,8 +13,12 @@ tags:
   - "自回归扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memento: Reconstruct to Remember for Consistent Long Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/](https://papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.14667](https://arxiv.org/abs/2606.14667)  
 **OpenReview**: [https://openreview.net/forum?id=rW0pCo2qvE](https://openreview.net/forum?id=rW0pCo2qvE)  

@@ -13,8 +13,12 @@ tags:
   - "覆盖选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/cleaning_the_pool_progressive_filtering_of_unlabeled_pools_in_deep_active_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cleaning the Pool: Progressive Filtering of Unlabeled Pools in Deep Active Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/cleaning_the_pool_progressive_filtering_of_unlabeled_pools_in_deep_active_learni/](https://papernotes.org/CVPR2026/audio_speech/cleaning_the_pool_progressive_filtering_of_unlabeled_pools_in_deep_active_learni/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.22344](https://arxiv.org/abs/2511.22344)  
 **代码**: [GitHub](https://github.com/dhuseljic/dal-toolbox)  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/why_prompt_design_matters_and_works_a_complexity_analysis_of_prompt_search_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Prompt Design Matters and Works: A Complexity Analysis of Prompt Search Space in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/why_prompt_design_matters_and_works_a_complexity_analysis_of_prompt_search_space/](https://papernotes.org/ACL2025/llm_nlp/why_prompt_design_matters_and_works_a_complexity_analysis_of_prompt_search_space/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.10084](https://arxiv.org/abs/2503.10084)  
 **代码**: 无  

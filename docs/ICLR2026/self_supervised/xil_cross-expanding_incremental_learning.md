@@ -13,8 +13,12 @@ tags:
   - "原型分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/xil_cross-expanding_incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XIL: Cross-Expanding Incremental Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/xil_cross-expanding_incremental_learning/](https://papernotes.org/ICLR2026/self_supervised/xil_cross-expanding_incremental_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [Published as a conference paper at ICLR 2026](https://openreview.net/)（⚠️ 链接以原文为准）  
 **代码**: 未提及  

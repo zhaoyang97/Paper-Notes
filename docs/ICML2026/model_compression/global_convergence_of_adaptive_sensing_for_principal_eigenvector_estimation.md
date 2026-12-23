@@ -13,8 +13,12 @@ tags:
   - "收敛性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/global_convergence_of_adaptive_sensing_for_principal_eigenvector_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Convergence of Adaptive Sensing for Principal Eigenvector Estimation
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/global_convergence_of_adaptive_sensing_for_principal_eigenvector_estimation/](https://papernotes.org/ICML2026/model_compression/global_convergence_of_adaptive_sensing_for_principal_eigenvector_estimation/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.10882](https://arxiv.org/abs/2505.10882)  
 **代码**: 待确认  

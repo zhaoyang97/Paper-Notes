@@ -13,8 +13,12 @@ tags:
   - "图结构推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/graph_counselor_multiagent_graphrag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Counselor: Adaptive Graph Exploration via Multi-Agent Synergy to Enhance LLM Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/graph_counselor_multiagent_graphrag/](https://papernotes.org/ACL2025/llm_nlp/graph_counselor_multiagent_graphrag/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03939](https://arxiv.org/abs/2506.03939)  
 **代码**: [https://github.com/Graph-Counselor](https://github.com/Graph-Counselor)  

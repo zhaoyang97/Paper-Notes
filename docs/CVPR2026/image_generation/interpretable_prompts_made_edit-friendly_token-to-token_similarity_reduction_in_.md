@@ -13,8 +13,12 @@ tags:
   - "文生图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/interpretable_prompts_made_edit-friendly_token-to-token_similarity_reduction_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Prompts made Edit-Friendly: Token-to-Token Similarity Reduction in dLLMs for Edit-Friendly Hard Prompt Inversion
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/interpretable_prompts_made_edit-friendly_token-to-token_similarity_reduction_in_/](https://papernotes.org/CVPR2026/image_generation/interpretable_prompts_made_edit-friendly_token-to-token_similarity_reduction_in_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Devulapally_Interpretable_Prompts_made_Edit-Friendly_Token-to-Token_Similarity_Reduction_in_dLLMs_for_CVPR_2026_paper.html)  
 **代码**: 无  

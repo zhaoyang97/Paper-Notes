@@ -14,8 +14,12 @@ tags:
   - "Cross-Trajectory Abstraction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/from_storage_to_experience_a_survey_on_the_evolution_of_llm_agent_memory_mechani/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/from_storage_to_experience_a_survey_on_the_evolution_of_llm_agent_memory_mechani/](https://papernotes.org/ACL2026/llm_agent/from_storage_to_experience_a_survey_on_the_evolution_of_llm_agent_memory_mechani/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.06716](https://arxiv.org/abs/2605.06716)  
 **代码**: https://github.com/FeishuLuo/Evolving-LLM-Agent-Memory-Survey  

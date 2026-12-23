@@ -13,8 +13,12 @@ tags:
   - "可解释推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/decomposition_of_concept-level_rules_in_visual_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposition of Concept-Level Rules in Visual Scenes
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/decomposition_of_concept-level_rules_in_visual_scenes/](https://papernotes.org/ICLR2026/interpretability/decomposition_of_concept-level_rules_in_visual_scenes/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=huEYU44Ax4](https://openreview.net/forum?id=huEYU44Ax4)  
 **代码**: 待确认  

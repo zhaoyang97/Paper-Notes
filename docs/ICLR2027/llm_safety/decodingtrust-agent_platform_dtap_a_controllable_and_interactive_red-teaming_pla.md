@@ -13,8 +13,12 @@ tags:
   - "安全评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla/](https://papernotes.org/ICLR2027/llm_safety/decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.04808](https://arxiv.org/abs/2605.04808)  
 **OpenReview**: [https://openreview.net/forum?id=q1jd5DsPfx](https://openreview.net/forum?id=q1jd5DsPfx)  

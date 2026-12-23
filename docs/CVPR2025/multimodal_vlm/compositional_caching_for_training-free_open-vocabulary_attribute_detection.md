@@ -13,8 +13,12 @@ tags:
   - "缓存机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/compositional_caching_for_training-free_open-vocabulary_attribute_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Caching for Training-free Open-vocabulary Attribute Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/compositional_caching_for_training-free_open-vocabulary_attribute_detection/](https://papernotes.org/CVPR2025/multimodal_vlm/compositional_caching_for_training-free_open-vocabulary_attribute_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19145](https://arxiv.org/abs/2503.19145)  
 **代码**: 有（项目网页）  

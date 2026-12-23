@@ -12,8 +12,12 @@ tags:
   - "中间代理任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/vidbridge-r1_bridging_qa_and_captioning_for_rl-based_video_understanding_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VidBridge-R1: Bridging QA and Captioning for RL-based Video Understanding Models with Intermediate Proxy Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/vidbridge-r1_bridging_qa_and_captioning_for_rl-based_video_understanding_models_/](https://papernotes.org/ICLR2026/video_understanding/vidbridge-r1_bridging_qa_and_captioning_for_rl-based_video_understanding_models_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=K7SdrTobcY](https://openreview.net/forum?id=K7SdrTobcY)  
 **代码**: https://github.com/VidBridge-R1/VidBridge-R1  

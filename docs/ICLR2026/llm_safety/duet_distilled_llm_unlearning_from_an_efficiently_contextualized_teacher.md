@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/duet_distilled_llm_unlearning_from_an_efficiently_contextualized_teacher/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DUET: Distilled LLM Unlearning from an Efficiently Contextualized Teacher
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/duet_distilled_llm_unlearning_from_an_efficiently_contextualized_teacher/](https://papernotes.org/ICLR2026/llm_safety/duet_distilled_llm_unlearning_from_an_efficiently_contextualized_teacher/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Xa6QRrXrKX](https://openreview.net/forum?id=Xa6QRrXrKX)  
 **代码**: 待确认  

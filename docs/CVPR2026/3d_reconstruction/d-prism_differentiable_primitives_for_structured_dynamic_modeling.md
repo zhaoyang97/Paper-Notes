@@ -13,8 +13,12 @@ tags:
   - "3D Gaussian"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-Prism: Differentiable Primitives for Structured Dynamic Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/](https://papernotes.org/CVPR2026/3d_reconstruction/d-prism_differentiable_primitives_for_structured_dynamic_modeling/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.17082](https://arxiv.org/abs/2604.17082)  
 **代码**: https://zju3dv.github.io/d-prism/ (项目主页)  

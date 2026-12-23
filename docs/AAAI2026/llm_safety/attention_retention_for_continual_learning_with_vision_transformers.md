@@ -13,8 +13,12 @@ tags:
   - "梯度掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/attention_retention_for_continual_learning_with_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Retention for Continual Learning with Vision Transformers
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/attention_retention_for_continual_learning_with_vision_transformers/](https://papernotes.org/AAAI2026/llm_safety/attention_retention_for_continual_learning_with_vision_transformers/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.05454](https://arxiv.org/abs/2602.05454)  
 **代码**: 无  

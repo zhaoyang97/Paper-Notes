@@ -14,8 +14,12 @@ tags:
   - "参数调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/hyperstyler_low_resource_authorship_style_transfer_via_context_aware_style_navig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperStyler: Low-resource Authorship Style Transfer via Context-aware Style Navigation and Hypernetworks
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/hyperstyler_low_resource_authorship_style_transfer_via_context_aware_style_navig/](https://papernotes.org/EMNLP2026/llm_nlp/hyperstyler_low_resource_authorship_style_transfer_via_context_aware_style_navig/)  
 **会议**: EMNLP 2026  
 **论文**: https://aclanthology.org/2026.emnlp-main.1045/  
 **代码**: [https://github.com/JK-SHIN-PG/HyperStyler](https://github.com/JK-SHIN-PG/HyperStyler)  

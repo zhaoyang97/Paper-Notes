@@ -13,8 +13,12 @@ tags:
   - "双层优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/model-based_offline_rl_via_robust_value-aware_model_learning_with_implicitly_dif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROMI: Model-based Offline RL via Robust Value-Aware Model Learning with Implicitly Differentiable Adaptive Weighting
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/model-based_offline_rl_via_robust_value-aware_model_learning_with_implicitly_dif/](https://papernotes.org/ICLR2026/reinforcement_learning/model-based_offline_rl_via_robust_value-aware_model_learning_with_implicitly_dif/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.08118](https://arxiv.org/abs/2603.08118)  
 **代码**: 无  

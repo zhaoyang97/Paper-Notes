@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/memory-augmented_scene_understanding_and_exploration_for_open-world_aerial_objec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Augmented Scene Understanding and Exploration for Open-World Aerial Object-Goal Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/memory-augmented_scene_understanding_and_exploration_for_open-world_aerial_objec/](https://papernotes.org/CVPR2026/robotics/memory-augmented_scene_understanding_and_exploration_for_open-world_aerial_objec/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Memory-Augmented_Scene_Understanding_and_Exploration_for_Open-World_Aerial_Object-Goal_Navigation_CVPR_2026_paper.html)  
 **领域**: 具身导航 / 机器人 / 视觉语言导航  

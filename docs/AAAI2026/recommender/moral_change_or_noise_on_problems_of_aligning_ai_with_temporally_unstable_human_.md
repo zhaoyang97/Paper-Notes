@@ -13,8 +13,12 @@ tags:
   - "肾脏分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/moral_change_or_noise_on_problems_of_aligning_ai_with_temporally_unstable_human_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Moral Change or Noise? On Problems of Aligning AI With Temporally Unstable Human Feedback
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/moral_change_or_noise_on_problems_of_aligning_ai_with_temporally_unstable_human_/](https://papernotes.org/AAAI2026/recommender/moral_change_or_noise_on_problems_of_aligning_ai_with_temporally_unstable_human_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10032](https://arxiv.org/abs/2511.10032)  
 **代码**: 无  

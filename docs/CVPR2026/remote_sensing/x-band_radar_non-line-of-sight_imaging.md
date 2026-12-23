@@ -13,8 +13,12 @@ tags:
   - "自动驾驶感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/x-band_radar_non-line-of-sight_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-band Radar Non-Line-of-Sight Imaging
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/x-band_radar_non-line-of-sight_imaging/](https://papernotes.org/CVPR2026/remote_sensing/x-band_radar_non-line-of-sight_imaging/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_X-band_Radar_Non-Line-of-Sight_Imaging_CVPR_2026_paper.html)  
 **代码**: 待确认  

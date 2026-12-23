@@ -13,8 +13,12 @@ tags:
   - "迷宫导航"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Necessity of Lengthy Chain-of-Thought in Vision-centric Reasoning Generalization
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning/](https://papernotes.org/CVPR2026/llm_reasoning/revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_Revisiting_the_Necessity_of_Lengthy_Chain-of-Thought_in_Vision-centric_Reasoning_Generalization_CVPR_2026_paper.html)  
 **代码**: https://github.com/RUCAIBox/Revisiting-Visual-CoT  

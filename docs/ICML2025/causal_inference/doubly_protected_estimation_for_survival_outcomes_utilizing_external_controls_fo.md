@@ -13,8 +13,12 @@ tags:
   - "选择性借用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/doubly_protected_estimation_for_survival_outcomes_utilizing_external_controls_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doubly Protected Estimation for Survival Outcomes Utilizing External Controls for Randomized Clinical Trials
 
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/doubly_protected_estimation_for_survival_outcomes_utilizing_external_controls_fo/](https://papernotes.org/ICML2025/causal_inference/doubly_protected_estimation_for_survival_outcomes_utilizing_external_controls_fo/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.18409](https://arxiv.org/abs/2410.18409)  
 **代码**: 待公开（论文提及接受后开源）  

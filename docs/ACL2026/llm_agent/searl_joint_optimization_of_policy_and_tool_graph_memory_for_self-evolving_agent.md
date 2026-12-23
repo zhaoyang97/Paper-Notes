@@ -13,8 +13,12 @@ tags:
   - "MCP工具"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/searl_joint_optimization_of_policy_and_tool_graph_memory_for_self-evolving_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEARL: Joint Optimization of Policy and Tool Graph Memory for Self-Evolving Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/searl_joint_optimization_of_policy_and_tool_graph_memory_for_self-evolving_agent/](https://papernotes.org/ACL2026/llm_agent/searl_joint_optimization_of_policy_and_tool_graph_memory_for_self-evolving_agent/)  
 **会议**: ACL2026  
 **arXiv**: [2604.07791](https://arxiv.org/abs/2604.07791)  
 **代码**: https://github.com/circles-post/SEARL  

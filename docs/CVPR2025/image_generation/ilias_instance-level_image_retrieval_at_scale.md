@@ -13,8 +13,12 @@ tags:
   - "数据集基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/ilias_instance-level_image_retrieval_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ILIAS: Instance-Level Image Retrieval At Scale
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/ilias_instance-level_image_retrieval_at_scale/](https://papernotes.org/CVPR2025/image_generation/ilias_instance-level_image_retrieval_at_scale/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.11748](https://arxiv.org/abs/2502.11748)  
 **代码**: [https://github.com/ilias-vrg/ilias](https://github.com/ilias-vrg/ilias)  

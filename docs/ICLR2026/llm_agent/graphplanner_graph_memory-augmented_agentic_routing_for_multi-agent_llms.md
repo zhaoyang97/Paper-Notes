@@ -13,8 +13,12 @@ tags:
   - "工作流生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphPlanner: Graph Memory-Augmented Agentic Routing for Multi-Agent LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/](https://papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/ulab-uiuc/GraphPlanner](https://github.com/ulab-uiuc/GraphPlanner)  
 **领域**: LLM Agent  

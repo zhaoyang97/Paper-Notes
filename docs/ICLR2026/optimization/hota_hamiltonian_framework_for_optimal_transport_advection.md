@@ -13,8 +13,12 @@ tags:
   - "非光滑势函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/hota_hamiltonian_framework_for_optimal_transport_advection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOTA: Hamiltonian Framework for Optimal Transport Advection
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/hota_hamiltonian_framework_for_optimal_transport_advection/](https://papernotes.org/ICLR2026/optimization/hota_hamiltonian_framework_for_optimal_transport_advection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Og1klGbvlM](https://openreview.net/forum?id=Og1klGbvlM)  
 **代码**: [https://github.com/nazarblch/HOTA](https://github.com/nazarblch/HOTA)  

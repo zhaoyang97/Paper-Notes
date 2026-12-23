@@ -13,8 +13,12 @@ tags:
   - "插值变形场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/dlgstream_dynamic_language-embedded_guassian_splatting_for_open-vocabulary_enabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DLGStream: Dynamic Language-embedded Gaussian Splatting for Open-vocabulary Enabled Free-viewpoint Video Streaming
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/dlgstream_dynamic_language-embedded_guassian_splatting_for_open-vocabulary_enabl/](https://papernotes.org/ECCV2026/3d_reconstruction/dlgstream_dynamic_language-embedded_guassian_splatting_for_open-vocabulary_enabl/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.28840](https://arxiv.org/abs/2606.28840)  
 **代码**: [https://github.com/kkkzh/DLGStream](https://github.com/kkkzh/DLGStream)  

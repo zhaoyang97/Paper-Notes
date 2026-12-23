@@ -13,8 +13,12 @@ tags:
   - "错误分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mmsi-bench_a_benchmark_for_multi-image_spatial_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMSI-Bench: A Benchmark for Multi-Image Spatial Intelligence
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mmsi-bench_a_benchmark_for_multi-image_spatial_intelligence/](https://papernotes.org/ICLR2026/multimodal_vlm/mmsi-bench_a_benchmark_for_multi-image_spatial_intelligence/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gHRoX4vXm3](https://openreview.net/forum?id=gHRoX4vXm3)  
 **代码**: 待确认  

@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/can_vision_language_models_understand_mimed_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Vision Language Models Understand Mimed Actions?
+
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/can_vision_language_models_understand_mimed_actions/](https://papernotes.org/ACL2025/multimodal_vlm/can_vision_language_models_understand_mimed_actions/)  
 
 | 信息 | 内容 |
 |------|------|

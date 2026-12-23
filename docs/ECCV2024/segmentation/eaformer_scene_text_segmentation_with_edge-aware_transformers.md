@@ -13,8 +13,12 @@ tags:
   - "数据集重标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EAFormer: Scene Text Segmentation with Edge-Aware Transformers
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/](https://papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.17020](https://arxiv.org/abs/2407.17020)  
 **代码**: [https://hyangyu.github.io/EAFormer/](https://hyangyu.github.io/EAFormer/)  

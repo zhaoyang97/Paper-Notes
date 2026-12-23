@@ -13,8 +13,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/alpha-sql_zero-shot_text-to-sql_using_monte_carlo_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alpha-SQL: Zero-Shot Text-to-SQL using Monte Carlo Tree Search
 
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/alpha-sql_zero-shot_text-to-sql_using_monte_carlo_tree_search/](https://papernotes.org/ICML2025/self_supervised/alpha-sql_zero-shot_text-to-sql_using_monte_carlo_tree_search/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.17248](https://arxiv.org/abs/2502.17248)  
 **代码**: [HKUSTDial/Alpha-SQL](https://github.com/HKUSTDial/Alpha-SQL)  

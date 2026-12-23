@@ -13,8 +13,12 @@ tags:
   - "推理能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/riskpo_risk-based_policy_optimization_with_verifiable_reward_for_llm_post-traini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RiskPO: Risk-based Policy Optimization with Verifiable Reward for LLM Post-Training
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/riskpo_risk-based_policy_optimization_with_verifiable_reward_for_llm_post-traini/](https://papernotes.org/ICLR2026/reinforcement_learning/riskpo_risk-based_policy_optimization_with_verifiable_reward_for_llm_post-traini/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KjHB7rebQO](https://openreview.net/forum?id=KjHB7rebQO)  
 **代码**: https://github.com/RTkenny/RiskPO  

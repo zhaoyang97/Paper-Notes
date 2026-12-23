@@ -13,8 +13,12 @@ tags:
   - "求解器无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/a_fully_first-order_layer_for_differentiable_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Fully First-Order Layer for Differentiable Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/a_fully_first-order_layer_for_differentiable_optimization/](https://papernotes.org/ICML2026/optimization/a_fully_first-order_layer_for_differentiable_optimization/)  
 **会议**: ICML2026  
 **arXiv**: [2512.02494](https://arxiv.org/abs/2512.02494)  
 **代码**: https://github.com/GT-KOALA/FFOLayer  

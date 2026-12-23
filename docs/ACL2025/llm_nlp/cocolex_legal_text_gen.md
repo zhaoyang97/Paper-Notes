@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cocolex_legal_text_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCoLex: Confidence-guided Copy-based Decoding for Grounded Legal Text Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cocolex_legal_text_gen/](https://papernotes.org/ACL2025/llm_nlp/cocolex_legal_text_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2508.05534](https://arxiv.org/abs/2508.05534)  
 **代码**: 无 (JPMorgan AI Research)  

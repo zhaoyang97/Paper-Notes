@@ -13,8 +13,12 @@ tags:
   - "生成-表示缩放律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/scaling_language-centric_omnimodal_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Language-Centric Omnimodal Representation Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/scaling_language-centric_omnimodal_representation_learning/](https://papernotes.org/NeurIPS2025/information_retrieval/scaling_language-centric_omnimodal_representation_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11693](https://arxiv.org/abs/2510.11693)  
 **代码**: [GitHub](https://github.com/LCO-Embedding/LCO-Embedding)  

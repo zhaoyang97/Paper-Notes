@@ -13,8 +13,12 @@ tags:
   - "power law"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/from_data_to_knowledge_evaluating_how_efficiently_language_models_learn_facts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Data to Knowledge: Evaluating How Efficiently Language Models Learn Facts
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/from_data_to_knowledge_evaluating_how_efficiently_language_models_learn_facts/](https://papernotes.org/ACL2025/llm_nlp/from_data_to_knowledge_evaluating_how_efficiently_language_models_learn_facts/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.16912](https://arxiv.org/abs/2506.16912)  
 **代码**: [https://github.com/Jabbawukis/sample-efficiency-evaluation](https://github.com/Jabbawukis/sample-efficiency-evaluation)  

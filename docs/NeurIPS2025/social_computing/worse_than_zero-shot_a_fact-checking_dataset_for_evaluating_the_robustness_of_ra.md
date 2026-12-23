@@ -13,8 +13,12 @@ tags:
   - "misinformation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/worse_than_zero-shot_a_fact-checking_dataset_for_evaluating_the_robustness_of_ra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Worse than Zero-shot? A Fact-Checking Dataset for Evaluating the Robustness of RAG Against Misleading Retrievals
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/worse_than_zero-shot_a_fact-checking_dataset_for_evaluating_the_robustness_of_ra/](https://papernotes.org/NeurIPS2025/social_computing/worse_than_zero-shot_a_fact-checking_dataset_for_evaluating_the_robustness_of_ra/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.16101](https://arxiv.org/abs/2502.16101)  
 **代码**: [HuggingFace Dataset](https://huggingface.co/datasets/UCSC-IRKM/RAGuard)  

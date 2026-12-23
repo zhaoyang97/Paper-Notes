@@ -13,8 +13,12 @@ tags:
   - "生成式数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/](https://papernotes.org/ICLR2027/robotics/beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.01565](https://arxiv.org/abs/2611.01565)  
 **OpenReview**: [https://openreview.net/forum?id=XQ4fu2Go1z](https://openreview.net/forum?id=XQ4fu2Go1z)  

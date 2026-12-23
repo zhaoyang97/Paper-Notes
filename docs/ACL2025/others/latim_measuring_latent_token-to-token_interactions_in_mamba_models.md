@@ -12,8 +12,12 @@ tags:
   - "注意力归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/latim_measuring_latent_token-to-token_interactions_in_mamba_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaTIM: Measuring Latent Token-to-Token Interactions in Mamba Models
 
+**网页版**: [https://papernotes.org/ACL2025/others/latim_measuring_latent_token-to-token_interactions_in_mamba_models/](https://papernotes.org/ACL2025/others/latim_measuring_latent_token-to-token_interactions_in_mamba_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.15612](https://arxiv.org/abs/2502.15612)  
 **代码**: [https://github.com/deep-spin/latim](https://github.com/deep-spin/latim)  

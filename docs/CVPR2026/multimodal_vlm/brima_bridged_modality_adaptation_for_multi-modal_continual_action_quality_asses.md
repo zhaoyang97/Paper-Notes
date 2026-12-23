@@ -13,8 +13,12 @@ tags:
   - "记忆回放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/brima_bridged_modality_adaptation_for_multi-modal_continual_action_quality_asses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BriMA: Bridged Modality Adaptation for Multi-Modal Continual Action Quality Assessment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/brima_bridged_modality_adaptation_for_multi-modal_continual_action_quality_asses/](https://papernotes.org/CVPR2026/multimodal_vlm/brima_bridged_modality_adaptation_for_multi-modal_continual_action_quality_asses/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.19170](https://arxiv.org/abs/2602.19170)  
 **代码**: [github.com/ZhouKanglei/BriMA](https://github.com/ZhouKanglei/BriMA)  

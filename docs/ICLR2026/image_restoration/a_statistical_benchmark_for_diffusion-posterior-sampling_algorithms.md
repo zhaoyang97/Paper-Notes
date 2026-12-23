@@ -13,8 +13,12 @@ tags:
   - "MMSE 最优性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Statistical Benchmark for Diffusion-Posterior-Sampling Algorithms
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms/](https://papernotes.org/ICLR2026/image_restoration/a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zDI2G8t0of](https://openreview.net/forum?id=zDI2G8t0of)  
 **代码**: https://github.com/zacmar/dps-benchmark  

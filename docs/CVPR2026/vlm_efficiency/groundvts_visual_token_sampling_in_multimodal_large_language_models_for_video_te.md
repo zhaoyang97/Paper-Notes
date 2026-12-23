@@ -13,8 +13,12 @@ tags:
   - "时序推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/groundvts_visual_token_sampling_in_multimodal_large_language_models_for_video_te/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GroundVTS: Visual Token Sampling in Multimodal Large Language Models for Video Temporal Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/groundvts_visual_token_sampling_in_multimodal_large_language_models_for_video_te/](https://papernotes.org/CVPR2026/vlm_efficiency/groundvts_visual_token_sampling_in_multimodal_large_language_models_for_video_te/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02093](https://arxiv.org/abs/2604.02093)  
 **代码**: 有（GitHub）  

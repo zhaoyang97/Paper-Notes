@@ -13,8 +13,12 @@ tags:
   - "自回归语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/autoregressive_speech_synthesis_without_vq/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive Speech Synthesis without Vector Quantization
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/autoregressive_speech_synthesis_without_vq/](https://papernotes.org/ACL2025/audio_speech/autoregressive_speech_synthesis_without_vq/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.08551](https://arxiv.org/abs/2407.08551)  
 **代码**: [https://aka.ms/melle](https://aka.ms/melle) (Demo)  

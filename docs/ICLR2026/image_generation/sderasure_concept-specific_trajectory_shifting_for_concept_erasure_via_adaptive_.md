@@ -13,8 +13,12 @@ tags:
   - "时间步选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sderasure_concept-specific_trajectory_shifting_for_concept_erasure_via_adaptive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDErasure: Concept-Specific Trajectory Shifting for Concept Erasure via Adaptive Diffusion Classifier
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sderasure_concept-specific_trajectory_shifting_for_concept_erasure_via_adaptive_/](https://papernotes.org/ICLR2026/image_generation/sderasure_concept-specific_trajectory_shifting_for_concept_erasure_via_adaptive_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EWM9JQ6gX7](https://openreview.net/forum?id=EWM9JQ6gX7)  
 **领域**: 扩散模型 / 概念擦除  

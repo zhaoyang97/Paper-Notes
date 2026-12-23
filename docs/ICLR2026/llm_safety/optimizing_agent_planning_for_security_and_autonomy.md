@@ -13,8 +13,12 @@ tags:
   - "Agent 自主性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/optimizing_agent_planning_for_security_and_autonomy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Agent Planning for Security and Autonomy
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/optimizing_agent_planning_for_security_and_autonomy/](https://papernotes.org/ICLR2026/llm_safety/optimizing_agent_planning_for_security_and_autonomy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g0aVCDY3gS](https://openreview.net/forum?id=g0aVCDY3gS)  
 **代码**: 待确认  

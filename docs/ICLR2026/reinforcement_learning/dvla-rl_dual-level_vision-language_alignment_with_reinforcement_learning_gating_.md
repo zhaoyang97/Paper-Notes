@@ -13,8 +13,12 @@ tags:
   - "跨模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dvla-rl_dual-level_vision-language_alignment_with_reinforcement_learning_gating_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DVLA-RL: Dual-Level Vision-Language Alignment with Reinforcement Learning Gating for Few-Shot Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dvla-rl_dual-level_vision-language_alignment_with_reinforcement_learning_gating_/](https://papernotes.org/ICLR2026/reinforcement_learning/dvla-rl_dual-level_vision-language_alignment_with_reinforcement_learning_gating_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.00795](https://arxiv.org/abs/2602.00795)  
 **代码**: 无  

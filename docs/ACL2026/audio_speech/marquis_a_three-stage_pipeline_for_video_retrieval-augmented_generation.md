@@ -13,8 +13,12 @@ tags:
   - "RLM 控制器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/marquis_a_three-stage_pipeline_for_video_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARQUIS: A Three-Stage Pipeline for Video Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/marquis_a_three-stage_pipeline_for_video_retrieval-augmented_generation/](https://papernotes.org/ACL2026/audio_speech/marquis_a_three-stage_pipeline_for_video_retrieval-augmented_generation/)  
 **会议**: ACL2026  
 **arXiv**: [2605.17640](https://arxiv.org/abs/2605.17640)  
 **代码**: https://github.com/debashishc/marquis  

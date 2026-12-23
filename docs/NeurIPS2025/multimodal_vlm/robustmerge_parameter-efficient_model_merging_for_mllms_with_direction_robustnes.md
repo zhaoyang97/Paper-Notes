@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/robustmerge_parameter-efficient_model_merging_for_mllms_with_direction_robustnes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RobustMerge: Parameter-Efficient Model Merging for MLLMs with Direction Robustness
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/robustmerge_parameter-efficient_model_merging_for_mllms_with_direction_robustnes/](https://papernotes.org/NeurIPS2025/multimodal_vlm/robustmerge_parameter-efficient_model_merging_for_mllms_with_direction_robustnes/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.17159](https://arxiv.org/abs/2502.17159)  
 **代码**: [GitHub](https://github.com/AuroraZengfh/RobustMerge)  

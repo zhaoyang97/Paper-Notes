@@ -13,8 +13,12 @@ tags:
   - "假阳性假阴性校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/domesticating_sam_for_breast_ultrasound_image_segmentation_via_spatial-frequency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domesticating SAM for Breast Ultrasound Image Segmentation via Spatial-Frequency Fusion and Uncertainty Correction
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/domesticating_sam_for_breast_ultrasound_image_segmentation_via_spatial-frequency/](https://papernotes.org/ECCV2024/medical_imaging/domesticating_sam_for_breast_ultrasound_image_segmentation_via_spatial-frequency/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/dodooo1/SFRecSAM](https://github.com/dodooo1/SFRecSAM)  
 **领域**: 医学图像  

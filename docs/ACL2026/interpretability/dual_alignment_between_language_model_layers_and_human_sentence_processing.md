@@ -13,8 +13,12 @@ tags:
   - "双重对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/dual_alignment_between_language_model_layers_and_human_sentence_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Alignment Between Language Model Layers and Human Sentence Processing
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/dual_alignment_between_language_model_layers_and_human_sentence_processing/](https://papernotes.org/ACL2026/interpretability/dual_alignment_between_language_model_layers_and_human_sentence_processing/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18563](https://arxiv.org/abs/2604.18563)  
 **代码**: https://github.com/kuribayashi4/internal_surprisal_targeted_assessment （有）  

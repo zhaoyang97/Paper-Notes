@@ -13,8 +13,12 @@ tags:
   - "条件生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/llm_meets_diffusion_a_hybrid_framework_for_crystal_material_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Meets Diffusion: A Hybrid Framework for Crystal Material Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/llm_meets_diffusion_a_hybrid_framework_for_crystal_material_generation/](https://papernotes.org/NeurIPS2025/image_generation/llm_meets_diffusion_a_hybrid_framework_for_crystal_material_generation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23040](https://arxiv.org/abs/2510.23040)  
 **代码**: [GitHub](https://github.com/kdmsit/crysllmgen)  

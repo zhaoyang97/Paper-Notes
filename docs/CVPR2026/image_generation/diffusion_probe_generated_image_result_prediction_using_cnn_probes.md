@@ -13,8 +13,12 @@ tags:
   - "生成加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diffusion_probe_generated_image_result_prediction_using_cnn_probes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Probe: Generated Image Result Prediction Using CNN Probes
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diffusion_probe_generated_image_result_prediction_using_cnn_probes/](https://papernotes.org/CVPR2026/image_generation/diffusion_probe_generated_image_result_prediction_using_cnn_probes/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.23783](https://arxiv.org/abs/2602.23783)  
 **代码**: 无  

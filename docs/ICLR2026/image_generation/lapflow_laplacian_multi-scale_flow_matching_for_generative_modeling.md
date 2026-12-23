@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/lapflow_laplacian_multi-scale_flow_matching_for_generative_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LapFlow: Laplacian Multi-scale Flow Matching for Generative Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/lapflow_laplacian_multi-scale_flow_matching_for_generative_modeling/](https://papernotes.org/ICLR2026/image_generation/lapflow_laplacian_multi-scale_flow_matching_for_generative_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kdrc4o6okz](https://openreview.net/forum?id=kdrc4o6okz)  
 **代码**: [https://github.com/sjtuytc/gen](https://github.com/sjtuytc/gen)  

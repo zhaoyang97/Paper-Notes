@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/reasoning_with_a_star_a_heliophysics_dataset_and_benchmark_for_agentic_scientifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning With a Star: A Heliophysics Dataset and Benchmark for Agentic Scientific Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/reasoning_with_a_star_a_heliophysics_dataset_and_benchmark_for_agentic_scientifi/](https://papernotes.org/NeurIPS2025/remote_sensing/reasoning_with_a_star_a_heliophysics_dataset_and_benchmark_for_agentic_scientifi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.20694](https://arxiv.org/abs/2511.20694)  
 **代码**: HuggingFace - SpaceML/ReasoningWithAStar  

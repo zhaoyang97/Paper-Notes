@@ -13,8 +13,12 @@ tags:
   - "线索锚定评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/av-reasoner_improving_and_benchmarking_clue-grounded_audio-visual_counting_for_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AV-Reasoner: Improving and Benchmarking Clue-Grounded Audio-Visual Counting for MLLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/av-reasoner_improving_and_benchmarking_clue-grounded_audio-visual_counting_for_m/](https://papernotes.org/CVPR2026/vlm_reasoning/av-reasoner_improving_and_benchmarking_clue-grounded_audio-visual_counting_for_m/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_AV-Reasoner_Improving_and_Benchmarking_Clue-Grounded_Audio-Visual_Counting_for_MLLMs_CVPR_2026_paper.html)  
 **代码**: 论文未给出（待确认）  

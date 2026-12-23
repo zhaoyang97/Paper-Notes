@@ -15,8 +15,12 @@ tags:
   - "mode coverage"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/motionmap_representing_multimodality_in_human_pose_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionMap: Representing Multimodality in Human Pose Forecasting
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/motionmap_representing_multimodality_in_human_pose_forecasting/](https://papernotes.org/CVPR2025/human_understanding/motionmap_representing_multimodality_in_human_pose_forecasting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.18883](https://arxiv.org/abs/2412.18883)  
 **代码**: [https://github.com/vita-epfl/MotionMap](https://github.com/vita-epfl/MotionMap)  

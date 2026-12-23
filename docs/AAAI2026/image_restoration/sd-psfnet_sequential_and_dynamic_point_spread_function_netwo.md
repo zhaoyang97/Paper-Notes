@@ -13,8 +13,12 @@ tags:
   - "dynamic filtering"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/sd-psfnet_sequential_and_dynamic_point_spread_function_netwo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SD-PSFNet: Sequential and Dynamic Point Spread Function Network for Image Deraining
 
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/sd-psfnet_sequential_and_dynamic_point_spread_function_netwo/](https://papernotes.org/AAAI2026/image_restoration/sd-psfnet_sequential_and_dynamic_point_spread_function_netwo/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.17993](https://arxiv.org/abs/2511.17993)  
 **代码**: [https://github.com/Aster-1024/SD-PSFNet](https://github.com/Aster-1024/SD-PSFNet)  

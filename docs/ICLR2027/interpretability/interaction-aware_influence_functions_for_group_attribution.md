@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interaction-Aware Influence Functions for Group Attribution
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/](https://papernotes.org/ICLR2027/interpretability/interaction-aware_influence_functions_for_group_attribution/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.15675](https://arxiv.org/abs/2605.15675)  
 **OpenReview**: [https://openreview.net/forum?id=aZ4BU8bGIL](https://openreview.net/forum?id=aZ4BU8bGIL)  

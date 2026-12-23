@@ -13,8 +13,12 @@ tags:
   - "组合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/fast_markov_random_field_optimisation_for_topologically_noisy_3d_shape_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Markov Random Field Optimisation for Topologically Noisy 3D Shape Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/fast_markov_random_field_optimisation_for_topologically_noisy_3d_shape_matching/](https://papernotes.org/CVPR2026/localization_slam/fast_markov_random_field_optimisation_for_topologically_noisy_3d_shape_matching/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Roetzer_Fast_Markov_Random_Field_Optimisation_for_Topologically_Noisy_3D_Shape_CVPR_2026_paper.html)  
 **代码**: https://github.com/paul0noah/sm-mrf  

@@ -13,8 +13,12 @@ tags:
   - "长上下文位置偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/bridgeeqa_virtual_embodied_agents_for_real_bridge_inspections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BridgeEQA: Virtual Embodied Agents for Real Bridge Inspections
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/bridgeeqa_virtual_embodied_agents_for_real_bridge_inspections/](https://papernotes.org/CVPR2026/llm_agent/bridgeeqa_virtual_embodied_agents_for_real_bridge_inspections/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Varghese_BridgeEQA_Virtual_Embodied_Agents_for_Real_Bridge_Inspections_CVPR_2026_paper.html)  
 **代码**: https://drags99.github.io/bridge-eqa/  

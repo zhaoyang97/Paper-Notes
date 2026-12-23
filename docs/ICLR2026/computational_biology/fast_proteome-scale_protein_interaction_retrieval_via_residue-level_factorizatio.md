@@ -13,8 +13,12 @@ tags:
   - "hard negative weighting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/fast_proteome-scale_protein_interaction_retrieval_via_residue-level_factorizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Proteome-Scale Protein Interaction Retrieval via Residue-Level Factorization
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/fast_proteome-scale_protein_interaction_retrieval_via_residue-level_factorizatio/](https://papernotes.org/ICLR2026/computational_biology/fast_proteome-scale_protein_interaction_retrieval_via_residue-level_factorizatio/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Dp1RM3gPg8](https://openreview.net/forum?id=Dp1RM3gPg8)  
 **论文**: [OpenReview](https://openreview.net/forum?id=Dp1RM3gPg8)  

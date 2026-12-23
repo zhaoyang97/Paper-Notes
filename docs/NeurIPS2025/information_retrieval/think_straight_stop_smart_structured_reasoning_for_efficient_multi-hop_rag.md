@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/think_straight_stop_smart_structured_reasoning_for_efficient_multi-hop_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Straight, Stop Smart: Structured Reasoning for Efficient Multi-Hop RAG
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/think_straight_stop_smart_structured_reasoning_for_efficient_multi-hop_rag/](https://papernotes.org/NeurIPS2025/information_retrieval/think_straight_stop_smart_structured_reasoning_for_efficient_multi-hop_rag/)  
 **会议**: NeurIPS 2025 Workshop  
 **arXiv**: [2510.19171](https://arxiv.org/abs/2510.19171)  
 **代码**: 无  

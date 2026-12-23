@@ -13,8 +13,12 @@ tags:
   - "智能体评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/agenttime_can_agents_estimate_and_control_their_own_runtime/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentTime: Can Agents Estimate and Control Their Own Runtime?
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/agenttime_can_agents_estimate_and_control_their_own_runtime/](https://papernotes.org/ICLR2027/llm_agent/agenttime_can_agents_estimate_and_control_their_own_runtime/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.09944](https://arxiv.org/abs/2610.09944)  
 **OpenReview**: [https://openreview.net/forum?id=yUZKHTlbNE](https://openreview.net/forum?id=yUZKHTlbNE)  

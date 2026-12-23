@@ -13,8 +13,12 @@ tags:
   - "模仿学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/rodrigues_network_for_learning_robot_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rodrigues Network for Learning Robot Actions
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/rodrigues_network_for_learning_robot_actions/](https://papernotes.org/ICLR2026/robotics/rodrigues_network_for_learning_robot_actions/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IZHk6BXBST](https://openreview.net/forum?id=IZHk6BXBST)  
 **代码**: 无  

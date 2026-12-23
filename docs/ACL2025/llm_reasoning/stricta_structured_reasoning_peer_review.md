@@ -13,8 +13,12 @@ tags:
   - "人机协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/stricta_structured_reasoning_peer_review/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRICTA: Structured Reasoning in Critical Text Assessment for Peer Review and Beyond
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/stricta_structured_reasoning_peer_review/](https://papernotes.org/ACL2025/llm_reasoning/stricta_structured_reasoning_peer_review/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.05367](https://arxiv.org/abs/2409.05367)  
 **代码**: [https://github.com/UKPLab/acl2025-stricta](https://github.com/UKPLab/acl2025-stricta)  

@@ -13,8 +13,12 @@ tags:
   - "气体动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/hybrid_physical-neural_simulator_for_fast_cosmological_hydrodynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Physical-Neural Simulator for Fast Cosmological Hydrodynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/hybrid_physical-neural_simulator_for_fast_cosmological_hydrodynamics/](https://papernotes.org/NeurIPS2025/physics/hybrid_physical-neural_simulator_for_fast_cosmological_hydrodynamics/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26593](https://arxiv.org/abs/2510.26593)  
 **代码**: 基于 JaxPM（开源），神经压力模型代码待确认  

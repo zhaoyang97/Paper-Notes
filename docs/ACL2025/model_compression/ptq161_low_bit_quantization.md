@@ -13,8 +13,12 @@ tags:
   - "structured mask"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/ptq161_low_bit_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PTQ1.61: Push the Real Limit of Extremely Low-Bit Post-Training Quantization Methods for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/ptq161_low_bit_quantization/](https://papernotes.org/ACL2025/model_compression/ptq161_low_bit_quantization/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13179](https://arxiv.org/abs/2502.13179)  
 **代码**: [zjq0455/PTQ1.61](https://github.com/zjq0455/PTQ1.61)  

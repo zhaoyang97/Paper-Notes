@@ -15,8 +15,12 @@ tags:
   - "GPT-2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/on_the_role_of_hidden_states_of_modern_hopfield_network_in_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Role of Hidden States of Modern Hopfield Network in Transformer
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/on_the_role_of_hidden_states_of_modern_hopfield_network_in_transformer/](https://papernotes.org/NeurIPS2025/llm_nlp/on_the_role_of_hidden_states_of_modern_hopfield_network_in_transformer/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.20698](https://arxiv.org/abs/2511.20698)  
 **代码**: 待确认  

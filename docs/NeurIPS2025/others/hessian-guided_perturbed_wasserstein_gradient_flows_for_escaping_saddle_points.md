@@ -12,8 +12,12 @@ tags:
   - "非凸优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/hessian-guided_perturbed_wasserstein_gradient_flows_for_escaping_saddle_points/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hessian-guided Perturbed Wasserstein Gradient Flows for Escaping Saddle Points
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/hessian-guided_perturbed_wasserstein_gradient_flows_for_escaping_saddle_points/](https://papernotes.org/NeurIPS2025/others/hessian-guided_perturbed_wasserstein_gradient_flows_for_escaping_saddle_points/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16974](https://arxiv.org/abs/2509.16974)  
 **作者**: Naoya Yamamoto, Juno Kim, Taiji Suzuki

@@ -13,8 +13,12 @@ tags:
   - "数据高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/spare_single-pass_annotation_with_reference-guided_evaluation_for_automatic_proc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPARE: Single-Pass Annotation with Reference-Guided Evaluation for Automatic Process Supervision
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/spare_single-pass_annotation_with_reference-guided_evaluation_for_automatic_proc/](https://papernotes.org/AAAI2026/llm_reasoning/spare_single-pass_annotation_with_reference-guided_evaluation_for_automatic_proc/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2506.15498](https://arxiv.org/abs/2506.15498)  
 **代码**: [https://github.com/UKPLab/aaai2026-spare-prm](https://github.com/UKPLab/aaai2026-spare-prm)  

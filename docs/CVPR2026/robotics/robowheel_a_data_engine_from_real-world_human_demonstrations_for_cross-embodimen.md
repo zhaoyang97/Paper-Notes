@@ -13,8 +13,12 @@ tags:
   - "VLA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/robowheel_a_data_engine_from_real-world_human_demonstrations_for_cross-embodimen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/robowheel_a_data_engine_from_real-world_human_demonstrations_for_cross-embodimen/](https://papernotes.org/CVPR2026/robotics/robowheel_a_data_engine_from_real-world_human_demonstrations_for_cross-embodimen/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_RoboWheel_A_Data_Engine_from_Real-World_Human_Demonstrations_for_Cross-Embodiment_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://zhangyuhong01.github.io/Robowheel）  

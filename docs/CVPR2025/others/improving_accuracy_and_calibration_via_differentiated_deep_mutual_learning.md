@@ -12,8 +12,12 @@ tags:
   - "过度自信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/improving_accuracy_and_calibration_via_differentiated_deep_mutual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Accuracy and Calibration via Differentiated Deep Mutual Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/others/improving_accuracy_and_calibration_via_differentiated_deep_mutual_learning/](https://papernotes.org/CVPR2025/others/improving_accuracy_and_calibration_via_differentiated_deep_mutual_learning/)  
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: 模型校准与集成学习  

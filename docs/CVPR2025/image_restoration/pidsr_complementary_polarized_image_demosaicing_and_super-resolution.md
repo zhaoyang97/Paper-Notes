@@ -13,8 +13,12 @@ tags:
   - "偏振度与偏振角"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/pidsr_complementary_polarized_image_demosaicing_and_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIDSR: Complementary Polarized Image Demosaicing and Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/pidsr_complementary_polarized_image_demosaicing_and_super-resolution/](https://papernotes.org/CVPR2025/image_restoration/pidsr_complementary_polarized_image_demosaicing_and_super-resolution/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.07758](https://arxiv.org/abs/2504.07758)  
 **代码**: [https://github.com/PRIS-CV/PIDSR](https://github.com/PRIS-CV/PIDSR)  

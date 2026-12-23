@@ -13,8 +13,12 @@ tags:
   - "大规模基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/simbench_benchmarking_the_ability_of_large_language_models_to_simulate_human_beh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimBench: Benchmarking the Ability of Large Language Models to Simulate Human Behaviors
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/simbench_benchmarking_the_ability_of_large_language_models_to_simulate_human_beh/](https://papernotes.org/ICLR2026/llm_evaluation/simbench_benchmarking_the_ability_of_large_language_models_to_simulate_human_beh/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PL51SpN6ZJ](https://openreview.net/forum?id=PL51SpN6ZJ)  
 **代码**: 有（GitHub + HuggingFace，论文附 Project Website）  

@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/thinksafe_self_generated_safety_alignment_for_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkSafe: Self-Generated Safety Alignment for Reasoning Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/thinksafe_self_generated_safety_alignment_for_reasoning_models/](https://papernotes.org/NeurIPS2026/llm_reasoning/thinksafe_self_generated_safety_alignment_for_reasoning_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.23143](https://arxiv.org/abs/2601.23143)  
 **OpenReview**: [https://openreview.net/forum?id=j99oLs1zyq](https://openreview.net/forum?id=j99oLs1zyq)  

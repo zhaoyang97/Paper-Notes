@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/editctrl_disentangled_local_and_global_control_for_real-time_generative_video_ed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditCtrl: Disentangled Local and Global Control for Real-Time Generative Video Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/editctrl_disentangled_local_and_global_control_for_real-time_generative_video_ed/](https://papernotes.org/CVPR2026/video_generation/editctrl_disentangled_local_and_global_control_for_real-time_generative_video_ed/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Litman_EditCtrl_Disentangled_Local_and_Global_Control_for_Real-Time_Generative_Video_CVPR_2026_paper.html)  
 **代码**: 待确认  

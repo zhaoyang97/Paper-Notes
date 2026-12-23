@@ -13,8 +13,12 @@ tags:
   - "深度从散焦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/blurry-edges_photon-limited_depth_estimation_from_defocused_boundaries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blurry-Edges: Photon-Limited Depth Estimation from Defocused Boundaries
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/blurry-edges_photon-limited_depth_estimation_from_defocused_boundaries/](https://papernotes.org/CVPR2025/depth_stereo/blurry-edges_photon-limited_depth_estimation_from_defocused_boundaries/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23606](https://arxiv.org/abs/2503.23606)  
 **代码**: [https://blurry-edges.qiguo.org/](https://blurry-edges.qiguo.org/)  

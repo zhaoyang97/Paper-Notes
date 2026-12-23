@@ -13,8 +13,12 @@ tags:
   - "有界覆盖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/the_missing_primitive_diagnosing_and_repairing_mathematical_reasoning_in_large_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Missing Primitive: Diagnosing and Repairing Mathematical Reasoning in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/the_missing_primitive_diagnosing_and_repairing_mathematical_reasoning_in_large_l/](https://papernotes.org/ICLR2027/llm_reasoning/the_missing_primitive_diagnosing_and_repairing_mathematical_reasoning_in_large_l/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02191](https://arxiv.org/abs/2610.02191)  
 **OpenReview**: [https://openreview.net/forum?id=PFjdmSCPA4](https://openreview.net/forum?id=PFjdmSCPA4)  

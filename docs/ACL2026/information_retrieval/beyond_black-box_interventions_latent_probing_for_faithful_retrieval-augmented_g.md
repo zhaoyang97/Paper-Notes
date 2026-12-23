@@ -13,8 +13,12 @@ tags:
   - "上下文剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/beyond_black-box_interventions_latent_probing_for_faithful_retrieval-augmented_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Black-Box Interventions: Latent Probing for Faithful Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/beyond_black-box_interventions_latent_probing_for_faithful_retrieval-augmented_g/](https://papernotes.org/ACL2026/information_retrieval/beyond_black-box_interventions_latent_probing_for_faithful_retrieval-augmented_g/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.12460](https://arxiv.org/abs/2510.12460)  
 **代码**: [GitHub](https://github.com/XMUDeepLIT/ProbeRAG)  

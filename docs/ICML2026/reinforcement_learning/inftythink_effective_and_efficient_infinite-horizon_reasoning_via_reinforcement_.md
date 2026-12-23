@@ -13,8 +13,12 @@ tags:
   - "效率奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/inftythink_effective_and_efficient_infinite-horizon_reasoning_via_reinforcement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InftyThink+: Effective and Efficient Infinite-Horizon Reasoning via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/inftythink_effective_and_efficient_infinite-horizon_reasoning_via_reinforcement_/](https://papernotes.org/ICML2026/reinforcement_learning/inftythink_effective_and_efficient_infinite-horizon_reasoning_via_reinforcement_/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.06960](https://arxiv.org/abs/2602.06960)  
 **代码**: https://zju-real.github.io/InftyThink-Plus  

@@ -13,8 +13,12 @@ tags:
   - "遥感场景分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/qucnet_quantum_deep_learning_driven_multi-circuit_network_for_remote_sensing_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuCNet: Quantum Deep Learning Driven Multi-Circuit Network for Remote Sensing Image Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/qucnet_quantum_deep_learning_driven_multi-circuit_network_for_remote_sensing_ima/](https://papernotes.org/CVPR2026/remote_sensing/qucnet_quantum_deep_learning_driven_multi-circuit_network_for_remote_sensing_ima/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Komal_QuCNet_Quantum_Deep_Learning_Driven_Multi-Circuit_Network_for_Remote_Sensing_CVPR_2026_paper.html)  
 **代码**: 无  

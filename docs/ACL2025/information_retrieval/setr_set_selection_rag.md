@@ -14,8 +14,12 @@ tags:
   - "信息需求识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/setr_set_selection_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SetR: Shifting from Ranking to Set Selection for Retrieval Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/setr_set_selection_rag/](https://papernotes.org/ACL2025/information_retrieval/setr_set_selection_rag/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.06838](https://arxiv.org/abs/2507.06838)  
 **代码**: [LGAI-Research/SetR](https://github.com/LGAI-Research/SetR)  

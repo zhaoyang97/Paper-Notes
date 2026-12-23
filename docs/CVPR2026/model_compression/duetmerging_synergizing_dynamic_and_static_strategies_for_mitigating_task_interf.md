@@ -13,8 +13,12 @@ tags:
   - "MoE 路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/duetmerging_synergizing_dynamic_and_static_strategies_for_mitigating_task_interf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuetMerging: Synergizing Dynamic and Static Strategies for Mitigating Task Interference in Model Merging
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/duetmerging_synergizing_dynamic_and_static_strategies_for_mitigating_task_interf/](https://papernotes.org/CVPR2026/model_compression/duetmerging_synergizing_dynamic_and_static_strategies_for_mitigating_task_interf/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DuetMerging_Synergizing_Dynamic_and_Static_Strategies_for_Mitigating_Task_Interference_CVPR_2026_paper.html)  
 **代码**: 无  

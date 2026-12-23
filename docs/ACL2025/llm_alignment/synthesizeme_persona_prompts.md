@@ -7,7 +7,12 @@ tags:
   - "LLM对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/synthesizeme_persona_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynthesizeMe! Inducing Persona-Guided Prompts for Personalized Reward Models in LLMs
+
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/synthesizeme_persona_prompts/](https://papernotes.org/ACL2025/llm_alignment/synthesizeme_persona_prompts/)  
 
 | 信息 | 内容 |
 |------|------|

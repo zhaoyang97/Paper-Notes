@@ -14,8 +14,12 @@ tags:
   - "Mean Teacher"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/rewis3d_reconstruction_improves_weakly-supervised_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rewis3d: Reconstruction Improves Weakly-Supervised Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/rewis3d_reconstruction_improves_weakly-supervised_semantic_segmentation/](https://papernotes.org/CVPR2025/segmentation/rewis3d_reconstruction_improves_weakly-supervised_semantic_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.06374](https://arxiv.org/abs/2603.06374)  
 **代码**: 待公开  

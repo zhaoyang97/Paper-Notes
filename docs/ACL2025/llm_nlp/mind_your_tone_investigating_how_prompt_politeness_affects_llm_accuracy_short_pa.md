@@ -13,8 +13,12 @@ tags:
   - "提示工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mind_your_tone_investigating_how_prompt_politeness_affects_llm_accuracy_short_pa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind Your Tone: Investigating How Prompt Politeness Affects LLM Accuracy
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mind_your_tone_investigating_how_prompt_politeness_affects_llm_accuracy_short_pa/](https://papernotes.org/ACL2025/llm_nlp/mind_your_tone_investigating_how_prompt_politeness_affects_llm_accuracy_short_pa/)  
 **会议**: ACL 2025 (Findings, Short Paper)  
 **arXiv**: [2510.04950](https://arxiv.org/abs/2510.04950)  
 **代码**: 无  

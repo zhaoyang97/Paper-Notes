@@ -13,8 +13,12 @@ tags:
   - "时空显著性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/tp-spikformer_token_pruned_spiking_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TP-Spikformer: Token Pruned Spiking Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/tp-spikformer_token_pruned_spiking_transformer/](https://papernotes.org/ICLR2026/model_compression/tp-spikformer_token_pruned_spiking_transformer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L5llQD0nMf](https://openreview.net/forum?id=L5llQD0nMf)  
 **代码**: 无  

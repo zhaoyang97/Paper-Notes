@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TOSC: Task-Oriented Shape Completion for Open-World Dexterous Grasp Generation from Partial Point Clouds
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/](https://papernotes.org/AAAI2026/robotics/tosc_task-oriented_shape_completion_for_open-world_dexterous_grasp_generation_fr/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.05499](https://arxiv.org/abs/2601.05499)  
 **代码**: [github.com/SyKszzzzz/TOSC](https://github.com/SyKszzzzz/TOSC)  

@@ -13,8 +13,12 @@ tags:
   - "无穷维 Grassmann 流形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/exemplar-free_continual_learning_for_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exemplar-Free Continual Learning for State Space Models
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/exemplar-free_continual_learning_for_state_space_models/](https://papernotes.org/CVPR2026/self_supervised/exemplar-free_continual_learning_for_state_space_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2505.18604](https://arxiv.org/abs/2505.18604)  
 **代码**: 待确认  

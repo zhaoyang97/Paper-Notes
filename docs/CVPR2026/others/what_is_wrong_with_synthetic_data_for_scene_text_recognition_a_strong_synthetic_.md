@@ -12,8 +12,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/what_is_wrong_with_synthetic_data_for_scene_text_recognition_a_strong_synthetic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Is Wrong with Synthetic Data for Scene Text Recognition? A Strong Synthetic Engine with Diverse Simulations and Self-Evolution
 
+**网页版**: [https://papernotes.org/CVPR2026/others/what_is_wrong_with_synthetic_data_for_scene_text_recognition_a_strong_synthetic_/](https://papernotes.org/CVPR2026/others/what_is_wrong_with_synthetic_data_for_scene_text_recognition_a_strong_synthetic_/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.06450](https://arxiv.org/abs/2602.06450)  
 **代码**: [YesianRohn/UnionST](https://github.com/YesianRohn/UnionST)  

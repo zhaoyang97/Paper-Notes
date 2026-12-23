@@ -13,8 +13,12 @@ tags:
   - "OOD检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/whitened_clip_as_a_likelihood_surrogate_of_images_and_captions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Whitened CLIP as a Likelihood Surrogate of Images and Captions
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/whitened_clip_as_a_likelihood_surrogate_of_images_and_captions/](https://papernotes.org/ICML2025/llm_pretraining/whitened_clip_as_a_likelihood_surrogate_of_images_and_captions/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.06934](https://arxiv.org/abs/2505.06934)  
 **代码**: 有（论文中提供链接）  

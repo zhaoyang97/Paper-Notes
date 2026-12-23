@@ -13,8 +13,12 @@ tags:
   - "决策捷径"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/caro_chain-of-analogy_reasoning_optimization_for_robust_content_moderation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CarO: Chain-of-Analogy Reasoning Optimization for Robust Content Moderation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/caro_chain-of-analogy_reasoning_optimization_for_robust_content_moderation/](https://papernotes.org/ACL2026/llm_safety/caro_chain-of-analogy_reasoning_optimization_for_robust_content_moderation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.10504](https://arxiv.org/abs/2604.10504)  
 **代码**: 无  

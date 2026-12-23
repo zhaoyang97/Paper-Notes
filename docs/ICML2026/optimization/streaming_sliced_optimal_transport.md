@@ -13,8 +13,12 @@ tags:
   - "低内存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streaming Sliced Optimal Transport
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/](https://papernotes.org/ICML2026/optimization/streaming_sliced_optimal_transport/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.06835](https://arxiv.org/abs/2505.06835)  
 **代码**: https://github.com/khainb/StreamSW  

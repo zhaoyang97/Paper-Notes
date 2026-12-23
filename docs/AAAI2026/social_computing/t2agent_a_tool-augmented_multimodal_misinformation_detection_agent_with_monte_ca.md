@@ -13,8 +13,12 @@ tags:
   - "训练无关检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/social_computing/t2agent_a_tool-augmented_multimodal_misinformation_detection_agent_with_monte_ca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T2Agent: A Tool-augmented Multimodal Misinformation Detection Agent with Monte Carlo Tree Search
 
+**网页版**: [https://papernotes.org/AAAI2026/social_computing/t2agent_a_tool-augmented_multimodal_misinformation_detection_agent_with_monte_ca/](https://papernotes.org/AAAI2026/social_computing/t2agent_a_tool-augmented_multimodal_misinformation_detection_agent_with_monte_ca/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2505.19768](https://arxiv.org/abs/2505.19768)  
 **代码**: [github.com/cuixing100876/T2Agent](https://github.com/cuixing100876/T2Agent)  

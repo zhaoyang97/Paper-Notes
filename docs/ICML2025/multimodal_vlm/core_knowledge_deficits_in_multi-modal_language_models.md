@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/core_knowledge_deficits_in_multi-modal_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Core Knowledge Deficits in Multi-Modal Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/core_knowledge_deficits_in_multi-modal_language_models/](https://papernotes.org/ICML2025/multimodal_vlm/core_knowledge_deficits_in_multi-modal_language_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.10855](https://arxiv.org/abs/2410.10855)  
 **代码**: 无  

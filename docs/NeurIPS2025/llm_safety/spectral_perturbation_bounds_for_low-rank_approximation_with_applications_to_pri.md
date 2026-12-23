@@ -13,8 +13,12 @@ tags:
   - "矩阵扰动理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/spectral_perturbation_bounds_for_low-rank_approximation_with_applications_to_pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Perturbation Bounds for Low-Rank Approximation with Applications to Privacy
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/spectral_perturbation_bounds_for_low-rank_approximation_with_applications_to_pri/](https://papernotes.org/NeurIPS2025/llm_safety/spectral_perturbation_bounds_for_low-rank_approximation_with_applications_to_pri/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25670](https://arxiv.org/abs/2510.25670)  
 **代码**: 无  

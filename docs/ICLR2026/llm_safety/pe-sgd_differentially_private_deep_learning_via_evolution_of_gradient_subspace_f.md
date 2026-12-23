@@ -13,8 +13,12 @@ tags:
   - "长尾样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PE-SGD: Differentially Private Deep Learning via Evolution of Gradient Subspace for Text
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/](https://papernotes.org/ICLR2026/llm_safety/pe-sgd_differentially_private_deep_learning_via_evolution_of_gradient_subspace_f/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=713ywmTZHv](https://openreview.net/forum?id=713ywmTZHv)  
 **代码**: https://github.com/LindaLydia/PE-SGD  

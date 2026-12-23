@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/a_multitask_benchmark_for_abusive_language_detection_in_lowr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Multi-Task Benchmark for Abusive Language Detection in Low-Resource Settings
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/a_multitask_benchmark_for_abusive_language_detection_in_lowr/](https://papernotes.org/NeurIPS2025/audio_speech/a_multitask_benchmark_for_abusive_language_detection_in_lowr/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12116](https://arxiv.org/abs/2505.12116)  
 **代码**: [https://github.com/fgaim/TiALD](https://github.com/fgaim/TiALD)  

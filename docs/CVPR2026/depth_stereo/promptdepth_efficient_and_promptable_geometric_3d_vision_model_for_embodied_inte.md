@@ -13,8 +13,12 @@ tags:
   - "实例感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/promptdepth_efficient_and_promptable_geometric_3d_vision_model_for_embodied_inte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptDepth: Efficient and Promptable Geometric 3D Vision Model for Embodied Intelligence
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/promptdepth_efficient_and_promptable_geometric_3d_vision_model_for_embodied_inte/](https://papernotes.org/CVPR2026/depth_stereo/promptdepth_efficient_and_promptable_geometric_3d_vision_model_for_embodied_inte/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PromptDepth_Efficient_and_Promptable_Geometric_3D_Vision_Model_for_Embodied_CVPR_2026_paper.html)  
 **代码**: https://promptdepth.github.io （项目页，承诺开源）  

@@ -8,8 +8,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/enabling_chatbots_with_eyes_and_ears_an_immersive_multimodal_conversation_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enabling Chatbots with Eyes and Ears: An Immersive Multimodal Conversation System
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/enabling_chatbots_with_eyes_and_ears_an_immersive_multimodal_conversation_system/](https://papernotes.org/ACL2025/llm_nlp/enabling_chatbots_with_eyes_and_ears_an_immersive_multimodal_conversation_system/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00421](https://arxiv.org/abs/2506.00421)  
 **代码**: 无  

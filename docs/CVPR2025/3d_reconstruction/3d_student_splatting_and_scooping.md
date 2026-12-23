@@ -13,8 +13,12 @@ tags:
   - "Parameter Efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/3d_student_splatting_and_scooping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Student Splatting and Scooping (SSS)
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/3d_student_splatting_and_scooping/](https://papernotes.org/CVPR2025/3d_reconstruction/3d_student_splatting_and_scooping/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.10148](https://arxiv.org/abs/2503.10148)  
 **代码**: [https://github.com/realcrane/3D-student-splating-and-scooping](https://github.com/realcrane/3D-student-splating-and-scooping)  

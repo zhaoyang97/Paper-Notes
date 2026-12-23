@@ -12,8 +12,12 @@ tags:
   - "子群发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/explainable_mixture_models_through_differentiable_rule_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explainable Mixture Models through Differentiable Rule Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/explainable_mixture_models_through_differentiable_rule_learning/](https://papernotes.org/ICLR2026/interpretability/explainable_mixture_models_through_differentiable_rule_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vBEbUTS81u](https://openreview.net/forum?id=vBEbUTS81u)  
 **代码**: <https://eda.group/prj/xmm/>  

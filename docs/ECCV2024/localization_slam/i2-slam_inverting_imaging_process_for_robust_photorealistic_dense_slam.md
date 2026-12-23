@@ -13,8 +13,12 @@ tags:
   - "神经辐射场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I²-SLAM: Inverting Imaging Process for Robust Photorealistic Dense SLAM
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/](https://papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.11347](https://arxiv.org/abs/2407.11347)  
 **代码**: [https://3d.snu.ac.kr/publications/I2SLAM](https://3d.snu.ac.kr/publications/I2SLAM) (项目页)  

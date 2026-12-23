@@ -13,8 +13,12 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/rethinking_evaluation_for_llm_hallucination_detection_a_desiderata_a_new_rag-bas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Evaluation for LLM Hallucination Detection: A Desiderata, A New RAG-based Benchmark, New Insights
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/rethinking_evaluation_for_llm_hallucination_detection_a_desiderata_a_new_rag-bas/](https://papernotes.org/ACL2026/hallucination/rethinking_evaluation_for_llm_hallucination_detection_a_desiderata_a_new_rag-bas/)  
 **会议**: ACL2026  
 **arXiv**: [2605.11330](https://arxiv.org/abs/2605.11330)  
 **代码**: https://github.com/amazon-science/hallucination-benchmark-trivialplus  

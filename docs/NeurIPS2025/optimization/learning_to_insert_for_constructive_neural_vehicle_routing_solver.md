@@ -13,8 +13,12 @@ tags:
   - "CVRP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/learning_to_insert_for_constructive_neural_vehicle_routing_solver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Insert for Constructive Neural Vehicle Routing Solver
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/learning_to_insert_for_constructive_neural_vehicle_routing_solver/](https://papernotes.org/NeurIPS2025/optimization/learning_to_insert_for_constructive_neural_vehicle_routing_solver/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13904](https://arxiv.org/abs/2505.13904)  
 **代码**: [GitHub](https://github.com/CIAM-Group/L2C_Insert)  

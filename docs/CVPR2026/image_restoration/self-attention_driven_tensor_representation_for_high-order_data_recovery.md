@@ -13,8 +13,12 @@ tags:
   - "高阶数据恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/self-attention_driven_tensor_representation_for_high-order_data_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Attention Driven Tensor Representation for High-Order Data Recovery
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/self-attention_driven_tensor_representation_for_high-order_data_recovery/](https://papernotes.org/CVPR2026/image_restoration/self-attention_driven_tensor_representation_for_high-order_data_recovery/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Self-Attention_Driven_Tensor_Representation_for_High-Order_Data_Recovery_CVPR_2026_paper.html)  
 **代码**: 无  

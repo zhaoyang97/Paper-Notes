@@ -13,8 +13,12 @@ tags:
   - "无标签迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/anomaly-related_residual_fields_for_cross-domain_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anomaly-Related Residual Fields for Cross-domain Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/anomaly-related_residual_fields_for_cross-domain_anomaly_detection/](https://papernotes.org/CVPR2026/object_detection/anomaly-related_residual_fields_for_cross-domain_anomaly_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Anomaly-Related_Residual_Fields_for_Cross-domain_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: 未公开  

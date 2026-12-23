@@ -14,8 +14,12 @@ tags:
   - "Hallucination"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/cofact_conformal_factuality_guarantees_for_language_models_under_covariate_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoFact: Conformal Factuality Guarantees for Language Models under Covariate Shift
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/cofact_conformal_factuality_guarantees_for_language_models_under_covariate_shift/](https://papernotes.org/ICLR2026/hallucination/cofact_conformal_factuality_guarantees_for_language_models_under_covariate_shift/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eiBp7rsc3K](https://openreview.net/forum?id=eiBp7rsc3K)  
 **代码**: [https://github.com/huzr1999/CoFact](https://github.com/huzr1999/CoFact)  

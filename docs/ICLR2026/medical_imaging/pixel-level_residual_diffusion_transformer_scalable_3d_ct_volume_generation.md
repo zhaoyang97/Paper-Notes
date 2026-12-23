@@ -13,8 +13,12 @@ tags:
   - "高分辨率扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/pixel-level_residual_diffusion_transformer_scalable_3d_ct_volume_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel-Level Residual Diffusion Transformer: Scalable 3D CT Volume Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/pixel-level_residual_diffusion_transformer_scalable_3d_ct_volume_generation/](https://papernotes.org/ICLR2026/medical_imaging/pixel-level_residual_diffusion_transformer_scalable_3d_ct_volume_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bWtRZQ1rm2](https://openreview.net/forum?id=bWtRZQ1rm2)  
 **代码**: https://github.com/Fredy-Zhang/PRDiT  

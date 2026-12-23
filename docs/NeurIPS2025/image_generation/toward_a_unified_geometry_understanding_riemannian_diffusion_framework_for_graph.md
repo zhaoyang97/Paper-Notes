@@ -13,8 +13,12 @@ tags:
   - "几何自编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/toward_a_unified_geometry_understanding_riemannian_diffusion_framework_for_graph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward a Unified Geometry Understanding: Riemannian Diffusion Framework for Graph Generation and Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/toward_a_unified_geometry_understanding_riemannian_diffusion_framework_for_graph/](https://papernotes.org/NeurIPS2025/image_generation/toward_a_unified_geometry_understanding_riemannian_diffusion_framework_for_graph/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04522](https://arxiv.org/abs/2510.04522)  
 **代码**: [GitHub](https://github.com/RingBDStack/GeoMancer)  

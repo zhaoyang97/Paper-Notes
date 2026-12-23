@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenVO: Open-World Visual Odometry with Temporal Dynamics Awareness
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/](https://papernotes.org/CVPR2026/localization_slam/openvo_open-world_visual_odometry_with_temporal_dynamics_awareness/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.19035](https://arxiv.org/abs/2602.19035)  
 **代码**: [openvo.github.io](https://openvo.github.io/)  

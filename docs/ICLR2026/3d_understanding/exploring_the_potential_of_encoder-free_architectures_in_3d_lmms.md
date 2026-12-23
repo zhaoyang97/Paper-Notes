@@ -13,8 +13,12 @@ tags:
   - "几何聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring the Potential of Encoder-free Architectures in 3D LMMs
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/](https://papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=22Hh0Vj5Dd](https://openreview.net/forum?id=22Hh0Vj5Dd)  
 **代码**: [Ivan-Tang-3D/ENEL](https://github.com/Ivan-Tang-3D/ENEL)  

@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/enabling_agents_to_communicate_entirely_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enabling Agents to Communicate Entirely in Latent Space
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/enabling_agents_to_communicate_entirely_in_latent_space/](https://papernotes.org/ACL2026/model_compression/enabling_agents_to_communicate_entirely_in_latent_space/)  
 **会议**: ACL 2026  
 **arXiv**: [2511.09149](https://arxiv.org/abs/2511.09149)  
 **代码**: [GitHub](https://github.com/XiaoDu-flying/Interlat)  

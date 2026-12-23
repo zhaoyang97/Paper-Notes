@@ -13,8 +13,12 @@ tags:
   - "RLAIF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/social_computing/mascot_multi_agent_socio_collaborative_companion_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASCOT: Multi-Agent Socio-Collaborative Companion Systems
 
+**网页版**: [https://papernotes.org/EMNLP2026/social_computing/mascot_multi_agent_socio_collaborative_companion_systems/](https://papernotes.org/EMNLP2026/social_computing/mascot_multi_agent_socio_collaborative_companion_systems/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.878/)  
 **代码**: [https://github.com/hello-diana/MASCOT](https://github.com/hello-diana/MASCOT)  

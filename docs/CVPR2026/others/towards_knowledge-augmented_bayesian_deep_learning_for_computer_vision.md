@@ -12,8 +12,12 @@ tags:
   - "约束优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/towards_knowledge-augmented_bayesian_deep_learning_for_computer_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Knowledge-augmented Bayesian Deep Learning For Computer Vision
 
+**网页版**: [https://papernotes.org/CVPR2026/others/towards_knowledge-augmented_bayesian_deep_learning_for_computer_vision/](https://papernotes.org/CVPR2026/others/towards_knowledge-augmented_bayesian_deep_learning_for_computer_vision/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Towards_Knowledge-augmented_Bayesian_Deep_Learning_For_Computer_Vision_CVPR_2026_paper.html)  
 **代码**: 待确认  

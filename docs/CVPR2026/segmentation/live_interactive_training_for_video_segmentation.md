@@ -13,8 +13,12 @@ tags:
   - "用户反馈驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/live_interactive_training_for_video_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Live Interactive Training for Video Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/live_interactive_training_for_video_segmentation/](https://papernotes.org/CVPR2026/segmentation/live_interactive_training_for_video_segmentation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26929](https://arxiv.org/abs/2603.26929)  
 **代码**: [项目页面](https://youngxinyu1802.github.io/projects/LIT/)  

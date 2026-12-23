@@ -15,8 +15,12 @@ tags:
   - "Explainable Retrieval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/where_am_i_cross-view_geo-localization_with_natural_language_descriptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where am I? Cross-View Geo-localization with Natural Language Descriptions
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/where_am_i_cross-view_geo-localization_with_natural_language_descriptions/](https://papernotes.org/ICCV2025/autonomous_driving/where_am_i_cross-view_geo-localization_with_natural_language_descriptions/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.17007](https://arxiv.org/abs/2412.17007)  
 **代码**: [yejy53.github.io/CVG-Text](https://yejy53.github.io/CVG-Text/)  

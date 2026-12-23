@@ -13,8 +13,12 @@ tags:
   - "KNN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/oodd_test-time_out-of-distribution_detection_with_dynamic_dictionary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OODD: Test-time Out-of-Distribution Detection with Dynamic Dictionary
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/oodd_test-time_out-of-distribution_detection_with_dynamic_dictionary/](https://papernotes.org/CVPR2025/llm_safety/oodd_test-time_out-of-distribution_detection_with_dynamic_dictionary/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.10468](https://arxiv.org/abs/2503.10468)  
 **代码**: [GitHub](https://github.com/zxk1212/OODD)  

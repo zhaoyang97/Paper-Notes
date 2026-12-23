@@ -13,8 +13,12 @@ tags:
   - "物理感知学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wave-Former: Through-Occlusion 3D Reconstruction via Wireless Shape Completion
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/](https://papernotes.org/CVPR2026/3d_reconstruction/wave-former_through-occlusion_3d_reconstruction_via_wireless_shape_completion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dodds_Wave-Former_Through-Occlusion_3D_Reconstruction_via_Wireless_Shape_Completion_CVPR_2026_paper.html)  
 **代码**: 无  

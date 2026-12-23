@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/patchscaler_an_efficient_patch-independent_diffusion_model_for_image_super-resol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PatchScaler: An Efficient Patch-Independent Diffusion Model for Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/patchscaler_an_efficient_patch-independent_diffusion_model_for_image_super-resol/](https://papernotes.org/ICCV2025/image_generation/patchscaler_an_efficient_patch-independent_diffusion_model_for_image_super-resol/)  
 **会议**: ICCV 2025  
 **arXiv**: [2405.17158](https://arxiv.org/abs/2405.17158)  
 **代码**: [https://github.com/yongliuy/PatchScaler](https://github.com/yongliuy/PatchScaler)  

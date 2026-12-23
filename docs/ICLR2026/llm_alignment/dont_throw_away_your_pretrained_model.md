@@ -13,8 +13,12 @@ tags:
   - "推理时路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/dont_throw_away_your_pretrained_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Throw Away Your Pretrained Model
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/dont_throw_away_your_pretrained_model/](https://papernotes.org/ICLR2026/llm_alignment/dont_throw_away_your_pretrained_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1TTeOEufHz](https://openreview.net/forum?id=1TTeOEufHz)  
 **代码**: https://github.com/BunsenFeng/model_collaboration  

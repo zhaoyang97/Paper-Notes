@@ -13,8 +13,12 @@ tags:
   - "具身对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/end-to-end_listen_look_speak_and_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-end Listen, Look, Speak and Act
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/end-to-end_listen_look_speak_and_act/](https://papernotes.org/ICLR2026/robotics/end-to-end_listen_look_speak_and_act/)  
 **会议**: ICLR 2026  
 **代码**: [bytedance/SALMONN](https://github.com/bytedance/SALMONN)  
 **领域**: 机器人 / 具身智能 · 多模态生成  

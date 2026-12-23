@@ -8,8 +8,12 @@ tags:
   - "图学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/toping_topologically_interpretable_graph_learning_via_persistent_rationale_filtr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopInG: Topologically Interpretable Graph Learning via Persistent Rationale Filtration
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/toping_topologically_interpretable_graph_learning_via_persistent_rationale_filtr/](https://papernotes.org/ICML2025/graph_learning/toping_topologically_interpretable_graph_learning_via_persistent_rationale_filtr/)  
 **会议**: ICML 2025  
 **arXiv**: [2510.05102](https://arxiv.org/abs/2510.05102)  
 **领域**: 图学习  

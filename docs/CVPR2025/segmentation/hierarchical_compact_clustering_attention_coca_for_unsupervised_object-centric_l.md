@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/hierarchical_compact_clustering_attention_coca_for_unsupervised_object-centric_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Compact Clustering Attention (COCA) for Unsupervised Object-Centric Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/hierarchical_compact_clustering_attention_coca_for_unsupervised_object-centric_l/](https://papernotes.org/CVPR2025/segmentation/hierarchical_compact_clustering_attention_coca_for_unsupervised_object-centric_l/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.02071](https://arxiv.org/abs/2505.02071)  
 **代码**: 无  

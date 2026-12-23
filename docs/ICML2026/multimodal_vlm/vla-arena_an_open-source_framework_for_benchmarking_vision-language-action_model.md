@@ -13,8 +13,12 @@ tags:
   - "安全性约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/vla-arena_an_open-source_framework_for_benchmarking_vision-language-action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLA-Arena：评估视觉语言动作模型的开源框架
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/vla-arena_an_open-source_framework_for_benchmarking_vision-language-action_model/](https://papernotes.org/ICML2026/multimodal_vlm/vla-arena_an_open-source_framework_for_benchmarking_vision-language-action_model/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.22539](https://arxiv.org/abs/2512.22539)  
 **代码**: https://github.com/VLA-Arena/VLA-Arena  

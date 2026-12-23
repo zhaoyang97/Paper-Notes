@@ -14,8 +14,12 @@ tags:
   - "Patchscope"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/narrow_finetuning_leaves_clearly_readable_traces_in_activation_differences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Narrow Finetuning Leaves Clearly Readable Traces in Activation Differences
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/narrow_finetuning_leaves_clearly_readable_traces_in_activation_differences/](https://papernotes.org/ICLR2026/interpretability/narrow_finetuning_leaves_clearly_readable_traces_in_activation_differences/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.13900](https://arxiv.org/abs/2510.13900)  
 **代码**: [science-of-finetuning/diffing-toolkit](https://github.com/science-of-finetuning/diffing-toolkit)  

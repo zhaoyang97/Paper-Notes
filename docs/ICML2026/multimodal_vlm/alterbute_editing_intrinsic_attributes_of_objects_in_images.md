@@ -13,8 +13,12 @@ tags:
   - "身份保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/alterbute_editing_intrinsic_attributes_of_objects_in_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alterbute: Editing Intrinsic Attributes of Objects in Images
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/alterbute_editing_intrinsic_attributes_of_objects_in_images/](https://papernotes.org/ICML2026/multimodal_vlm/alterbute_editing_intrinsic_attributes_of_objects_in_images/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.10714](https://arxiv.org/abs/2601.10714)  
 **代码**: 无公开代码（项目页: https://talreiss.github.io/alterbute/）  

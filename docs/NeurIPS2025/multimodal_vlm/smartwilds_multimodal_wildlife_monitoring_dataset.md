@@ -14,8 +14,12 @@ tags:
   - "野生动物监测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/smartwilds_multimodal_wildlife_monitoring_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SmartWilds: Multimodal Wildlife Monitoring Dataset
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/smartwilds_multimodal_wildlife_monitoring_dataset/](https://papernotes.org/NeurIPS2025/multimodal_vlm/smartwilds_multimodal_wildlife_monitoring_dataset/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18894](https://arxiv.org/abs/2509.18894)  
 **代码**: 无 (数据集在HuggingFace开放，CC0-1.0许可)  

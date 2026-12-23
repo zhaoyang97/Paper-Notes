@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/interact-rag_reason_and_interact_with_the_corpus_beyond_black-box_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interact-RAG: Reason and Interact with the Corpus, Beyond Black-Box Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/interact-rag_reason_and_interact_with_the_corpus_beyond_black-box_retrieval/](https://papernotes.org/ICLR2026/information_retrieval/interact-rag_reason_and_interact_with_the_corpus_beyond_black-box_retrieval/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yHUjWb6eMe](https://openreview.net/forum?id=yHUjWb6eMe)  
 **领域**: Agent / 检索增强生成（RAG）  

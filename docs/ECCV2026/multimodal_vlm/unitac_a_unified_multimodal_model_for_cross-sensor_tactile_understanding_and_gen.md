@@ -13,8 +13,12 @@ tags:
   - "整流流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/unitac_a_unified_multimodal_model_for_cross-sensor_tactile_understanding_and_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniTac: A Unified Multimodal Model for Cross-Sensor Tactile Understanding and Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/unitac_a_unified_multimodal_model_for_cross-sensor_tactile_understanding_and_gen/](https://papernotes.org/ECCV2026/multimodal_vlm/unitac_a_unified_multimodal_model_for_cross-sensor_tactile_understanding_and_gen/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31451](https://arxiv.org/abs/2606.31451)  
 **代码**: 待确认  

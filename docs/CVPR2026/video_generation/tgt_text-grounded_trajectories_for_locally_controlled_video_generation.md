@@ -13,8 +13,12 @@ tags:
   - "文生视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/tgt_text-grounded_trajectories_for_locally_controlled_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGT: Text-Grounded Trajectories for Locally Controlled Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/tgt_text-grounded_trajectories_for_locally_controlled_video_generation/](https://papernotes.org/CVPR2026/video_generation/tgt_text-grounded_trajectories_for_locally_controlled_video_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_TGT_Text-Grounded_Trajectories_for_Locally_Controlled_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 无  

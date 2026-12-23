@@ -12,8 +12,12 @@ tags:
   - "隐藏契约评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/worldcoder-bench_benchmarking_physically_grounded_3d_world_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldCoder-Bench: Benchmarking Physically Grounded 3D World Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/worldcoder-bench_benchmarking_physically_grounded_3d_world_synthesis/](https://papernotes.org/NeurIPS2026/code_intelligence/worldcoder-bench_benchmarking_physically_grounded_3d_world_synthesis/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.01869](https://arxiv.org/abs/2606.01869)  
 **代码**: [https://anonymous.4open.science/r/WorldCoder-Bench/](https://anonymous.4open.science/r/WorldCoder-Bench/)  

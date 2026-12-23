@@ -13,8 +13,12 @@ tags:
   - "红队"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/jailbreaking_vision-language_models_through_the_visual_modality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreaking Vision-Language Models Through the Visual Modality
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/jailbreaking_vision-language_models_through_the_visual_modality/](https://papernotes.org/ICML2026/multimodal_vlm/jailbreaking_vision-language_models_through_the_visual_modality/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00583](https://arxiv.org/abs/2605.00583)  
 **代码**: 未公开  

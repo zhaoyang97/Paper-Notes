@@ -14,8 +14,12 @@ tags:
   - "uninformative prior"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/active_target_discovery_under_uninformative_prior_the_power_of_permanent_and_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Target Discovery under Uninformative Prior: The Power of Permanent and Transient Memory
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/active_target_discovery_under_uninformative_prior_the_power_of_permanent_and_tra/](https://papernotes.org/NeurIPS2025/medical_imaging/active_target_discovery_under_uninformative_prior_the_power_of_permanent_and_tra/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2510.16676](https://arxiv.org/abs/2510.16676)  
 **代码**: 待确认  

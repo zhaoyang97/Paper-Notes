@@ -14,8 +14,12 @@ tags:
   - "spatial perception"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sope_spherical_coordinate-based_positional_embedding_for_enhancing_spatial_perce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoPE: Spherical Coordinate-Based Positional Embedding for Enhancing Spatial Perception of 3D LVLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sope_spherical_coordinate-based_positional_embedding_for_enhancing_spatial_perce/](https://papernotes.org/CVPR2026/multimodal_vlm/sope_spherical_coordinate-based_positional_embedding_for_enhancing_spatial_perce/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.22716](https://arxiv.org/abs/2602.22716)  
 **代码**: 无  

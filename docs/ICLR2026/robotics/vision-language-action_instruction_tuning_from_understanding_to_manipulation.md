@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vision-language-action_instruction_tuning_from_understanding_to_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language-Action Instruction Tuning: From Understanding to Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vision-language-action_instruction_tuning_from_understanding_to_manipulation/](https://papernotes.org/ICLR2026/robotics/vision-language-action_instruction_tuning_from_understanding_to_manipulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tsxwloasw5](https://openreview.net/forum?id=tsxwloasw5)  
 **代码**: 有（见项目主页）  

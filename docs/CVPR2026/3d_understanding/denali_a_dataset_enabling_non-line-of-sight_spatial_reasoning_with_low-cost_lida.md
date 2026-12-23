@@ -13,8 +13,12 @@ tags:
   - "数字孪生"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/denali_a_dataset_enabling_non-line-of-sight_spatial_reasoning_with_low-cost_lida/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DENALI: A Dataset Enabling Non-Line-of-Sight Spatial Reasoning with Low-Cost LiDARs
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/denali_a_dataset_enabling_non-line-of-sight_spatial_reasoning_with_low-cost_lida/](https://papernotes.org/CVPR2026/3d_understanding/denali_a_dataset_enabling_non-line-of-sight_spatial_reasoning_with_low-cost_lida/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Behari_DENALI_A_Dataset_Enabling_Non-Line-of-Sight_Spatial_Reasoning_with_Low-Cost_LiDARs_CVPR_2026_paper.html)  
 **代码**: 暂未明确开源（项目页 https://nikhilbehari.github.io/denali ）  

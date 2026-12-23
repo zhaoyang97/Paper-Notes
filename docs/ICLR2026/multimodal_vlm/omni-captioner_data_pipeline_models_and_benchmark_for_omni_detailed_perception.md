@@ -13,8 +13,12 @@ tags:
   - "cloze 评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/omni-captioner_data_pipeline_models_and_benchmark_for_omni_detailed_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Captioner: Data Pipeline, Models, and Benchmark for Omni Detailed Perception
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/omni-captioner_data_pipeline_models_and_benchmark_for_omni_detailed_perception/](https://papernotes.org/ICLR2026/multimodal_vlm/omni-captioner_data_pipeline_models_and_benchmark_for_omni_detailed_perception/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z091XLyVkJ](https://openreview.net/forum?id=Z091XLyVkJ)  
 **代码**: https://github.com/ddlBoJack/Omni-Captioner  

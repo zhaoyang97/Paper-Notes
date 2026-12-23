@@ -12,8 +12,12 @@ tags:
   - "交互式模拟器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/simuhome_a_temporal-_and_environment-aware_benchmark_for_smart_home_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimuHome: A Temporal- and Environment-Aware Benchmark for Smart Home LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/simuhome_a_temporal-_and_environment-aware_benchmark_for_smart_home_llm_agents/](https://papernotes.org/ICLR2026/llm_agent/simuhome_a_temporal-_and_environment-aware_benchmark_for_smart_home_llm_agents/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.24282](https://arxiv.org/abs/2509.24282)  
 **代码**: [https://github.com/holi-lab/SimuHome/](https://github.com/holi-lab/SimuHome/)  

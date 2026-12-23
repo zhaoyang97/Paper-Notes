@@ -12,8 +12,12 @@ tags:
   - "视觉编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/unimernet_a_universal_network_for_real-world_mathematical_expression_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniMERNet: A Universal Network for Real-World Mathematical Expression Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/others/unimernet_a_universal_network_for_real-world_mathematical_expression_recognition/](https://papernotes.org/CVPR2026/others/unimernet_a_universal_network_for_real-world_mathematical_expression_recognition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_UniMERNet_A_Universal_Network_for_Real-World_Mathematical_Expression_Recognition_CVPR_2026_paper.html)  
 **领域**: 数学表达式识别 / 文档 OCR  

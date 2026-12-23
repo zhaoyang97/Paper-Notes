@@ -14,8 +14,12 @@ tags:
   - "BEDLAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/bedlam20_synthetic_humans_and_cameras_in_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEDLAM2.0: Synthetic Humans and Cameras in Motion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/bedlam20_synthetic_humans_and_cameras_in_motion/](https://papernotes.org/NeurIPS2025/human_understanding/bedlam20_synthetic_humans_and_cameras_in_motion/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2511.14394](https://arxiv.org/abs/2511.14394)  
 **代码/数据**: [bedlam2.is.tuebingen.mpg.de](https://bedlam2.is.tuebingen.mpg.de/)  

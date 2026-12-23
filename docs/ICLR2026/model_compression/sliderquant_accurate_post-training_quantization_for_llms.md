@@ -13,8 +13,12 @@ tags:
   - "低比特量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sliderquant_accurate_post-training_quantization_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SliderQuant: Accurate Post-Training Quantization for LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/sliderquant_accurate_post-training_quantization_for_llms/](https://papernotes.org/ICLR2026/model_compression/sliderquant_accurate_post-training_quantization_for_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YNqZqw4fLT](https://openreview.net/forum?id=YNqZqw4fLT)  
 **代码**: https://github.com/deep-optimization/SliderQuant  

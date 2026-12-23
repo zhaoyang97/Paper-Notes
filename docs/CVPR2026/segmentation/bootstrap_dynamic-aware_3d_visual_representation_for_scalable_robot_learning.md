@@ -14,8 +14,12 @@ tags:
   - "机器人操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/bootstrap_dynamic-aware_3d_visual_representation_for_scalable_robot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AFRO: Bootstrap Dynamic-Aware 3D Visual Representation for Scalable Robot Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/bootstrap_dynamic-aware_3d_visual_representation_for_scalable_robot_learning/](https://papernotes.org/CVPR2026/segmentation/bootstrap_dynamic-aware_3d_visual_representation_for_scalable_robot_learning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.00074](https://arxiv.org/abs/2512.00074)  
 **代码**: [项目主页](https://kolakivy.github.io/AFRO/)  

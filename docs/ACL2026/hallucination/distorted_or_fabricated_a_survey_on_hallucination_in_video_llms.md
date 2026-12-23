@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/distorted_or_fabricated_a_survey_on_hallucination_in_video_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distorted or Fabricated? A Survey on Hallucination in Video LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/distorted_or_fabricated_a_survey_on_hallucination_in_video_llms/](https://papernotes.org/ACL2026/hallucination/distorted_or_fabricated_a_survey_on_hallucination_in_video_llms/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12944](https://arxiv.org/abs/2604.12944)  
 **代码**: [GitHub](https://github.com/hukcc/Awesome-Video-Hallucination)  

@@ -13,8 +13,12 @@ tags:
   - "black-first coding sequence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/coded-e2lf_coded_aperture_light_field_imaging_from_events/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coded-E2LF: Coded Aperture Light Field Imaging from Events
 
+**网页版**: [https://papernotes.org/CVPR2026/others/coded-e2lf_coded_aperture_light_field_imaging_from_events/](https://papernotes.org/CVPR2026/others/coded-e2lf_coded_aperture_light_field_imaging_from_events/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.22620](https://arxiv.org/abs/2602.22620)  
 **代码**: 待确认  

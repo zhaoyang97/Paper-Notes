@@ -13,8 +13,12 @@ tags:
   - "联合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/reconstructing_people_places_and_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstructing People, Places, and Cameras
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/reconstructing_people_places_and_cameras/](https://papernotes.org/CVPR2025/localization_slam/reconstructing_people_places_and_cameras/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.17806](https://arxiv.org/abs/2412.17806)  
 **代码**: [https://muelea.github.io/hsfm](https://muelea.github.io/hsfm)  

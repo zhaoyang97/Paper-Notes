@@ -14,8 +14,12 @@ tags:
   - "multi-stage RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/beyond_accuracy_dissecting_mathematical_reasoning_for_llms_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Accuracy: Dissecting Mathematical Reasoning for LLMs Under Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/beyond_accuracy_dissecting_mathematical_reasoning_for_llms_u/](https://papernotes.org/NeurIPS2025/llm_reasoning/beyond_accuracy_dissecting_mathematical_reasoning_for_llms_u/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04723](https://arxiv.org/abs/2506.04723)  
 **代码**: [https://sparkle-reasoning.github.io/](https://sparkle-reasoning.github.io/)  

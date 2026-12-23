@@ -13,8 +13,12 @@ tags:
   - "后训练对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/learning_what_to_trust_bayesian_prior-guided_optimization_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What to Trust: Bayesian Prior-Guided Optimization for Visual Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/learning_what_to_trust_bayesian_prior-guided_optimization_for_visual_generation/](https://papernotes.org/CVPR2026/image_generation/learning_what_to_trust_bayesian_prior-guided_optimization_for_visual_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Learning_What_to_Trust_Bayesian_Prior-Guided_Optimization_for_Visual_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  

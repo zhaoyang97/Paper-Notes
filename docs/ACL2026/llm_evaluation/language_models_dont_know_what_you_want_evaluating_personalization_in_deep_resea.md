@@ -13,8 +13,12 @@ tags:
   - "user-centered eval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/language_models_dont_know_what_you_want_evaluating_personalization_in_deep_resea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models Don't Know What You Want: Evaluating Personalization in Deep Research Needs Real Users
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/language_models_dont_know_what_you_want_evaluating_personalization_in_deep_resea/](https://papernotes.org/ACL2026/llm_evaluation/language_models_dont_know_what_you_want_evaluating_personalization_in_deep_resea/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.16120](https://arxiv.org/abs/2603.16120)  
 **代码**: https://github.com/allenai/personalized-scholarqa-eval  

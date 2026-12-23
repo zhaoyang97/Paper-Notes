@@ -13,8 +13,12 @@ tags:
   - "mixture of experts"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/astra_general_interactive_world_model_with_autoregressive_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Astra: General Interactive World Model with Autoregressive Denoising
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/astra_general_interactive_world_model_with_autoregressive_denoising/](https://papernotes.org/ICLR2026/autonomous_driving/astra_general_interactive_world_model_with_autoregressive_denoising/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.08931](https://arxiv.org/abs/2512.08931)  
 **代码**: [https://github.com/EternalEvan/Astra](https://github.com/EternalEvan/Astra)  

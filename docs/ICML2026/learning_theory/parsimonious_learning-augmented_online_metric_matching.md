@@ -13,8 +13,12 @@ tags:
   - "竞争比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/parsimonious_learning-augmented_online_metric_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parsimonious Learning-Augmented Online Metric Matching
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/parsimonious_learning-augmented_online_metric_matching/](https://papernotes.org/ICML2026/learning_theory/parsimonious_learning-augmented_online_metric_matching/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26886](https://arxiv.org/abs/2605.26886)  
 **代码**: 无（论文为理论 + 数值实验）  

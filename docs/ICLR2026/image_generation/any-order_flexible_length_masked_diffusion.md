@@ -13,8 +13,12 @@ tags:
   - "连续时间马尔可夫链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/any-order_flexible_length_masked_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any-Order Flexible Length Masked Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/any-order_flexible_length_masked_diffusion/](https://papernotes.org/ICLR2026/image_generation/any-order_flexible_length_masked_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ttuNnMRI6H](https://openreview.net/forum?id=ttuNnMRI6H)  
 **代码**: https://github.com/brianlck/FlexMDM  

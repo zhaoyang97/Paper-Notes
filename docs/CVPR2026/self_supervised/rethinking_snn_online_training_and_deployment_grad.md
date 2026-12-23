@@ -13,8 +13,12 @@ tags:
   - "low-power inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/rethinking_snn_online_training_and_deployment_grad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking SNN Online Training and Deployment: Gradient-Coherent Learning via Hybrid-Driven LIF Model
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/rethinking_snn_online_training_and_deployment_grad/](https://papernotes.org/CVPR2026/self_supervised/rethinking_snn_online_training_and_deployment_grad/)  
 **会议**: CVPR 2026  
 **arXiv**: [2410.07547](https://arxiv.org/abs/2410.07547)  
 **代码**: [GitHub](https://github.com/hzc1208/HD_LIF)  

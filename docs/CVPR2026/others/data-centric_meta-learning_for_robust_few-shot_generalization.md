@@ -12,8 +12,12 @@ tags:
   - "双层优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/data-centric_meta-learning_for_robust_few-shot_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-Centric Meta-Learning for Robust Few-Shot Generalization
 
+**网页版**: [https://papernotes.org/CVPR2026/others/data-centric_meta-learning_for_robust_few-shot_generalization/](https://papernotes.org/CVPR2026/others/data-centric_meta-learning_for_robust_few-shot_generalization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lim_Data-Centric_Meta-Learning_for_Robust_Few-Shot_Generalization_CVPR_2026_paper.html)  
 **代码**: 无  

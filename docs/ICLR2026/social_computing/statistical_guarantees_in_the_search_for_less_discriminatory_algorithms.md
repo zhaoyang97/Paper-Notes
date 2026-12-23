@@ -13,8 +13,12 @@ tags:
   - "差别影响"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/statistical_guarantees_in_the_search_for_less_discriminatory_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical Guarantees in the Search for Less Discriminatory Algorithms
 
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/statistical_guarantees_in_the_search_for_less_discriminatory_algorithms/](https://papernotes.org/ICLR2026/social_computing/statistical_guarantees_in_the_search_for_less_discriminatory_algorithms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n8FKO0DIl8](https://openreview.net/forum?id=n8FKO0DIl8)  
 **代码**: https://github.com/johnchrishays/lda  

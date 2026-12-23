@@ -12,8 +12,12 @@ tags:
   - "命名实体识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/reranking_misses_the_bridge_diagnosing_multi-hop_rag_failures_with_grounded-brid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking
 
+**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/reranking_misses_the_bridge_diagnosing_multi-hop_rag_failures_with_grounded-brid/](https://papernotes.org/AAAI2027/information_retrieval/reranking_misses_the_bridge_diagnosing_multi-hop_rag_failures_with_grounded-brid/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.06892](https://arxiv.org/abs/2612.06892)  
 **代码**: [https://github.com/jeewooyoon-raondata/GBR-AAAI27](https://github.com/jeewooyoon-raondata/GBR-AAAI27)  

@@ -12,8 +12,12 @@ tags:
   - "DINOv2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/mutualvpr_a_mutual_learning_framework_for_resolving_supervision_inconsistencies_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MutualVPR: A Mutual Learning Framework for Resolving Supervision Inconsistencies via Adaptive Clustering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/mutualvpr_a_mutual_learning_framework_for_resolving_supervision_inconsistencies_/](https://papernotes.org/NeurIPS2025/others/mutualvpr_a_mutual_learning_framework_for_resolving_supervision_inconsistencies_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.09199](https://arxiv.org/abs/2412.09199)  
 **代码**: [有](https://github.com/Gucci233/MutualVPR)  

@@ -14,8 +14,12 @@ tags:
   - "动态分辨率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/learnir_learnable_posterior_sampling_for_real-world_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LearnIR: Learnable Posterior Sampling for Real-World Image Restoration
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/learnir_learnable_posterior_sampling_for_real-world_image_restoration/](https://papernotes.org/ICLR2026/image_restoration/learnir_learnable_posterior_sampling_for_real-world_image_restoration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aAb26aqU1E](https://openreview.net/forum?id=aAb26aqU1E)  
 **代码**: [github.com/gityihang/LearnIR](https://github.com/gityihang/LearnIR)  

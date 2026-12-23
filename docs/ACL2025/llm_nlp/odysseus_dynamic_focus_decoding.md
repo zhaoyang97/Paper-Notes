@@ -13,8 +13,12 @@ tags:
   - "知识感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Odysseus Navigates the Sirens' Song: Dynamic Focus Decoding for Factual and Diverse Open-Ended Text Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/](https://papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.08057](https://arxiv.org/abs/2503.08057)  
 **代码**: [https://github.com/lllllw-222/Siren-DFD](https://github.com/lllllw-222/Siren-DFD)  

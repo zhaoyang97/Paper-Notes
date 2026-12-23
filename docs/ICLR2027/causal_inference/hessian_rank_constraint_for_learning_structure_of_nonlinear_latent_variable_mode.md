@@ -13,8 +13,12 @@ tags:
   - "FOFC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hessian Rank Constraint for Learning Structure of Nonlinear Latent Variable Models
 
+**网页版**: [https://papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/](https://papernotes.org/ICLR2027/causal_inference/hessian_rank_constraint_for_learning_structure_of_nonlinear_latent_variable_mode/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.24241](https://arxiv.org/abs/2609.24241)  
 **OpenReview**: [https://openreview.net/forum?id=CRO4nTqblR](https://openreview.net/forum?id=CRO4nTqblR)  

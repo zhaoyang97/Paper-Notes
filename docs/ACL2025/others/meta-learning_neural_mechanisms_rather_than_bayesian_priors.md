@@ -12,8 +12,12 @@ tags:
   - "Chomsky 层级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/meta-learning_neural_mechanisms_rather_than_bayesian_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Learning Neural Mechanisms rather than Bayesian Priors
 
+**网页版**: [https://papernotes.org/ACL2025/others/meta-learning_neural_mechanisms_rather_than_bayesian_priors/](https://papernotes.org/ACL2025/others/meta-learning_neural_mechanisms_rather_than_bayesian_priors/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.16048](https://arxiv.org/abs/2503.16048)  
 **代码**: 无  

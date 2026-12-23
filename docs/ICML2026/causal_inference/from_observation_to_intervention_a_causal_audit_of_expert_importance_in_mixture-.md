@@ -13,8 +13,12 @@ tags:
   - "路由统计量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Observation to Intervention: A Causal Audit of Expert Importance in Mixture-of-Experts Models
 
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-/](https://papernotes.org/ICML2026/causal_inference/from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-/)  
 **会议**: ICML2026  
 **arXiv**: [2606.10703](https://arxiv.org/abs/2606.10703)  
 **代码**: https://github.com/callmeloui/observational_metrics  

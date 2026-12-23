@@ -14,8 +14,12 @@ tags:
   - "功能预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/greater_than_the_sum_of_its_parts_building_substructure_into_protein_encoding_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Greater than the Sum of Its Parts: Building Substructure into Protein Encoding Models
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/greater_than_the_sum_of_its_parts_building_substructure_into_protein_encoding_mo/](https://papernotes.org/ICLR2026/computational_biology/greater_than_the_sum_of_its_parts_building_substructure_into_protein_encoding_mo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7LoFonLZqs](https://openreview.net/forum?id=7LoFonLZqs)  
 **代码**: [https://github.com/rcalef/magneton](https://github.com/rcalef/magneton)  

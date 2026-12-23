@@ -13,8 +13,12 @@ tags:
   - "可解释AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/towards_attributions_of_input_variables_in_a_coalition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Attributions of Input Variables in a Coalition
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/towards_attributions_of_input_variables_in_a_coalition/](https://papernotes.org/ICML2025/interpretability/towards_attributions_of_input_variables_in_a_coalition/)  
 **会议**: ICML 2025  
 **arXiv**: [2309.13411](https://arxiv.org/abs/2309.13411)  
 **代码**: 无  

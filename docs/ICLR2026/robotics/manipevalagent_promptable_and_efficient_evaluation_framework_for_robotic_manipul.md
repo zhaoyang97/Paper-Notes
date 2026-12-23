@@ -13,8 +13,12 @@ tags:
   - "仿真评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/manipevalagent_promptable_and_efficient_evaluation_framework_for_robotic_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManipEvalAgent: Promptable and Efficient Evaluation Framework for Robotic Manipulation Policies
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/manipevalagent_promptable_and_efficient_evaluation_framework_for_robotic_manipul/](https://papernotes.org/ICLR2026/robotics/manipevalagent_promptable_and_efficient_evaluation_framework_for_robotic_manipul/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3u6AkbWEls](https://openreview.net/forum?id=3u6AkbWEls)  
 **代码**: 待确认  

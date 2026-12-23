@@ -13,8 +13,12 @@ tags:
   - "contextual bandit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/f-divergence_regularized_rlhf_two_tales_of_sampling_and_unified_analyses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $f$-Divergence Regularized RLHF: Two Tales of Sampling and Unified Analyses
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/f-divergence_regularized_rlhf_two_tales_of_sampling_and_unified_analyses/](https://papernotes.org/ICML2026/llm_alignment/f-divergence_regularized_rlhf_two_tales_of_sampling_and_unified_analyses/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.06977](https://arxiv.org/abs/2605.06977)  
 **代码**: 无（理论论文）  

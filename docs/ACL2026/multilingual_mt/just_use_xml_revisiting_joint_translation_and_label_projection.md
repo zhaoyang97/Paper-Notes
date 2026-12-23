@@ -13,8 +13,12 @@ tags:
   - "NER"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/just_use_xml_revisiting_joint_translation_and_label_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Just Use XML: Revisiting Joint Translation and Label Projection
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/just_use_xml_revisiting_joint_translation_and_label_projection/](https://papernotes.org/ACL2026/multilingual_mt/just_use_xml_revisiting_joint_translation_and_label_projection/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.12021](https://arxiv.org/abs/2603.12021)  
 **代码**: [https://github.com/thennal10/LabelPigeon](https://github.com/thennal10/LabelPigeon)  

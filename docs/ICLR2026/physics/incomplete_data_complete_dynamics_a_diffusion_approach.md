@@ -14,8 +14,12 @@ tags:
   - "收敛性保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/incomplete_data_complete_dynamics_a_diffusion_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incomplete Data, Complete Dynamics: A Diffusion Approach
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/incomplete_data_complete_dynamics_a_diffusion_approach/](https://papernotes.org/ICLR2026/physics/incomplete_data_complete_dynamics_a_diffusion_approach/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NYvvkBlSX2](https://openreview.net/forum?id=NYvvkBlSX2)  
 **代码**: 待确认  

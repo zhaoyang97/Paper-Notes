@@ -13,8 +13,12 @@ tags:
   - "极小极大最优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/non-stationary_bandit_convex_optimization_a_comprehensive_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Stationary Bandit Convex Optimization: A Comprehensive Study
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/non-stationary_bandit_convex_optimization_a_comprehensive_study/](https://papernotes.org/NeurIPS2025/optimization/non-stationary_bandit_convex_optimization_a_comprehensive_study/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.02980](https://arxiv.org/abs/2506.02980)  
 **代码**: 无  

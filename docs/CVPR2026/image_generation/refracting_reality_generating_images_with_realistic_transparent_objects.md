@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/refracting_reality_generating_images_with_realistic_transparent_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refracting Reality: Generating Images with Realistic Transparent Objects
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/refracting_reality_generating_images_with_realistic_transparent_objects/](https://papernotes.org/CVPR2026/image_generation/refracting_reality_generating_images_with_realistic_transparent_objects/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.17340](https://arxiv.org/abs/2511.17340)  
 **代码**: 无  

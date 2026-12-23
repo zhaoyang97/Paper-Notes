@@ -13,8 +13,12 @@ tags:
   - "序列预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODE-GS: Latent ODEs for Dynamic Scene Extrapolation with 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/ode-gs_latent_odes_for_dynamic_scene_extrapolation_with_3d_gaussian_splatting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XlRbpFj3lJ](https://openreview.net/forum?id=XlRbpFj3lJ)  
 **代码**: https://github.com/preacherwhite/ODE-GS (有)  

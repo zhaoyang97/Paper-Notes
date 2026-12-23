@@ -13,8 +13,12 @@ tags:
   - "架构综述"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_survey_of_llm-based_agents_in_medicine_how_far_are_we_from_baymax/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey of LLM-based Agents in Medicine: How Far Are We from Baymax?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_survey_of_llm-based_agents_in_medicine_how_far_are_we_from_baymax/](https://papernotes.org/ACL2025/llm_nlp/a_survey_of_llm-based_agents_in_medicine_how_far_are_we_from_baymax/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11211](https://arxiv.org/abs/2502.11211)  
 **代码**: 无  

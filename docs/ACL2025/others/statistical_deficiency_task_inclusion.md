@@ -13,8 +13,12 @@ tags:
   - "Mutual Information"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/statistical_deficiency_task_inclusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical Deficiency for Task Inclusion Estimation
 
+**网页版**: [https://papernotes.org/ACL2025/others/statistical_deficiency_task_inclusion/](https://papernotes.org/ACL2025/others/statistical_deficiency_task_inclusion/)  
 **会议**: ACL 2025 (Long Paper, acl-long.18)  
 **arXiv**: [2503.05491](https://arxiv.org/abs/2503.05491)  
 **代码**: 无  

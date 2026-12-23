@@ -13,8 +13,12 @@ tags:
   - "置信度门控 MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/cocovideo_the_high-quality_commercial-model-based_contrastive_benchmark_for_ai-g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCoVideo: The High-Quality Commercial-Model-Based Contrastive Benchmark for AI-Generated Video Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/cocovideo_the_high-quality_commercial-model-based_contrastive_benchmark_for_ai-g/](https://papernotes.org/CVPR2026/video_understanding/cocovideo_the_high-quality_commercial-model-based_contrastive_benchmark_for_ai-g/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.00101](https://arxiv.org/abs/2606.00101)  
 **代码**: https://github.com/DonoToT/CoCoVideo (有)  

@@ -13,8 +13,12 @@ tags:
   - "自动秩选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Tensor Decomposition with Diffusion Model Prior
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/](https://papernotes.org/ICML2026/image_generation/bayesian_tensor_decomposition_with_diffusion_model_prior/)  
 **会议**: ICML2026  
 **arXiv**: [2606.03212](https://arxiv.org/abs/2606.03212)  
 **代码**: [GitHub](https://github.com/taozerui/DiffBCP)  

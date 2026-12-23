@@ -13,8 +13,12 @@ tags:
   - "XAI 评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/explaining_is_harder_than_predicting_alone_evaluating_concept-based_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining Is Harder than Predicting Alone: Evaluating Concept-Based Explanations of MLLMs as ICL Visual Classifiers
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/explaining_is_harder_than_predicting_alone_evaluating_concept-based_explanations/](https://papernotes.org/ICML2026/multimodal_vlm/explaining_is_harder_than_predicting_alone_evaluating_concept-based_explanations/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28215](https://arxiv.org/abs/2605.28215)  
 **代码**: 待确认  

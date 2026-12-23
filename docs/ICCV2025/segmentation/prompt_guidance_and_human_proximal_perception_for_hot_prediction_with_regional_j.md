@@ -12,8 +12,12 @@ tags:
   - "区域联合损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/prompt_guidance_and_human_proximal_perception_for_hot_prediction_with_regional_j/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt Guidance and Human Proximal Perception for HOT Prediction with Regional Joint Loss
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/prompt_guidance_and_human_proximal_perception_for_hot_prediction_with_regional_j/](https://papernotes.org/ICCV2025/segmentation/prompt_guidance_and_human_proximal_perception_for_hot_prediction_with_regional_j/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.01630](https://arxiv.org/abs/2507.01630)  
 **代码**: [github.com/YuxiaoWang-AI/P3HOT](https://github.com/YuxiaoWang-AI/P3HOT)  

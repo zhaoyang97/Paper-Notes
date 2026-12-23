@@ -13,8 +13,12 @@ tags:
   - "边缘 ML"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/constraint-guided_hardware-aware_nas_through_gradient_modification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constraint-guided Hardware-aware NAS through Gradient Modification
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/constraint-guided_hardware-aware_nas_through_gradient_modification/](https://papernotes.org/ICLR2026/model_compression/constraint-guided_hardware-aware_nas_through_gradient_modification/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fcKMFIiNFQ](https://openreview.net/forum?id=fcKMFIiNFQ)  
 **代码**: https://gitlab.kuleuven.be/m-group-campus-brugge/distrinet_public/connas  

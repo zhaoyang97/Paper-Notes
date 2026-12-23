@@ -15,8 +15,12 @@ tags:
   - "水文预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/m2fmoe_multi-resolution_multi-view_frequency_mixture-of-experts_for_extreme-adap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M2FMoE: Multi-Resolution Multi-View Frequency Mixture-of-Experts for Extreme-Adaptive Time Series Forecasting
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/m2fmoe_multi-resolution_multi-view_frequency_mixture-of-experts_for_extreme-adap/](https://papernotes.org/AAAI2026/time_series/m2fmoe_multi-resolution_multi-view_frequency_mixture-of-experts_for_extreme-adap/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.08631](https://arxiv.org/abs/2601.08631)  
 **代码**: [https://github.com/Yaohui-Huang/M2FMoE](https://github.com/Yaohui-Huang/M2FMoE)  

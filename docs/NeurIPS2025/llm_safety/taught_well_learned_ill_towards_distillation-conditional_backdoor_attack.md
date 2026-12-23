@@ -13,8 +13,12 @@ tags:
   - "模型安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/taught_well_learned_ill_towards_distillation-conditional_backdoor_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taught Well, Learned Ill: Towards Distillation-Conditional Backdoor Attack
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/taught_well_learned_ill_towards_distillation-conditional_backdoor_attack/](https://papernotes.org/NeurIPS2025/llm_safety/taught_well_learned_ill_towards_distillation-conditional_backdoor_attack/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23871](https://arxiv.org/abs/2509.23871)  
 **代码**: [GitHub](https://github.com/WhitolfChen/SCAR)  

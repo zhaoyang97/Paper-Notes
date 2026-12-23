@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/envgs_modeling_view-dependent_appearance_with_environment_gaussian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EnvGS: Modeling View-Dependent Appearance with Environment Gaussian
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/envgs_modeling_view-dependent_appearance_with_environment_gaussian/](https://papernotes.org/CVPR2025/3d_reconstruction/envgs_modeling_view-dependent_appearance_with_environment_gaussian/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.15215](https://arxiv.org/abs/2412.15215)  
 **代码**: [https://zju3dv.github.io/envgs](https://zju3dv.github.io/envgs)  

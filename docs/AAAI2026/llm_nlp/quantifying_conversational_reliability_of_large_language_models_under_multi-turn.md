@@ -13,8 +13,12 @@ tags:
   - "工具选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/quantifying_conversational_reliability_of_large_language_models_under_multi-turn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying Conversational Reliability of Large Language Models under Multi-Turn Interaction
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/quantifying_conversational_reliability_of_large_language_models_under_multi-turn/](https://papernotes.org/AAAI2026/llm_nlp/quantifying_conversational_reliability_of_large_language_models_under_multi-turn/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.01423](https://arxiv.org/abs/2603.01423)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "文化遗产保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/epiagent_agent_centric_system_for_ancient_inscription_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EpiAgent: An Agent-Centric System for Ancient Inscription Restoration
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/epiagent_agent_centric_system_for_ancient_inscription_restoration/](https://papernotes.org/CVPR2026/llm_agent/epiagent_agent_centric_system_for_ancient_inscription_restoration/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.09367](https://arxiv.org/abs/2604.09367)  
 **代码**: [https://github.com/blackprotoss/EpiAgent](https://github.com/blackprotoss/EpiAgent)  

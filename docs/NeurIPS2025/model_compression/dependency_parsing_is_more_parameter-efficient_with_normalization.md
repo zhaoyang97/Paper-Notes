@@ -13,8 +13,12 @@ tags:
   - "overparameterization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/dependency_parsing_is_more_parameter-efficient_with_normalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dependency Parsing is More Parameter-Efficient with Normalization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/dependency_parsing_is_more_parameter-efficient_with_normalization/](https://papernotes.org/NeurIPS2025/model_compression/dependency_parsing_is_more_parameter-efficient_with_normalization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20215](https://arxiv.org/abs/2505.20215)  
 **代码**: [https://github.com/paolo-gajo/EfficientSDP](https://github.com/paolo-gajo/EfficientSDP)  

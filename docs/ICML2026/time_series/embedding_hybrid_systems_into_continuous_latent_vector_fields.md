@@ -13,8 +13,12 @@ tags:
   - "横截性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/embedding_hybrid_systems_into_continuous_latent_vector_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embedding Hybrid Systems into Continuous Latent Vector Fields
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/embedding_hybrid_systems_into_continuous_latent_vector_fields/](https://papernotes.org/ICML2026/time_series/embedding_hybrid_systems_into_continuous_latent_vector_fields/)  
 **会议**: ICML2026  
 **arXiv**: [2606.10596](https://arxiv.org/abs/2606.10596)  
 **代码**: https://github.com/SangliTeng/Continuous-Hybrid-System-Learning  

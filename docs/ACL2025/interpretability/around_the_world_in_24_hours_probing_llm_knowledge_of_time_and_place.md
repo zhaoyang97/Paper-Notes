@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/around_the_world_in_24_hours_probing_llm_knowledge_of_time_and_place/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Around the World in 24 Hours: Probing LLM Knowledge of Time and Place
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/around_the_world_in_24_hours_probing_llm_knowledge_of_time_and_place/](https://papernotes.org/ACL2025/interpretability/around_the_world_in_24_hours_probing_llm_knowledge_of_time_and_place/)  
 **会议**: ACL2025  
 **arXiv**: [2506.03984](https://arxiv.org/abs/2506.03984)  
 **代码**: [UhhDS/GeoTemp](https://github.com/UhhDS/GeoTemp)  

@@ -13,8 +13,12 @@ tags:
   - "符号推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/tablemaster_a_recipe_to_advance_table_understanding_with_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TableMaster: A Recipe to Advance Table Understanding with Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/tablemaster_a_recipe_to_advance_table_understanding_with_language_models/](https://papernotes.org/ICLR2026/llm_nlp/tablemaster_a_recipe_to_advance_table_understanding_with_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YyPZPrPjQD](https://openreview.net/forum?id=YyPZPrPjQD)  
 **领域**: NLP理解 / 表格推理  

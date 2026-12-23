@@ -13,8 +13,12 @@ tags:
   - "LLM 评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/codesense_a_real-world_benchmark_and_dataset_for_code_semantic_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeSense: a Real-World Benchmark and Dataset for Code Semantic Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/codesense_a_real-world_benchmark_and_dataset_for_code_semantic_reasoning/](https://papernotes.org/ICLR2026/code_intelligence/codesense_a_real-world_benchmark_and_dataset_for_code_semantic_reasoning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ehXVDJm0PS](https://openreview.net/forum?id=ehXVDJm0PS)  
 **代码**: https://codesense-bench.github.io/  

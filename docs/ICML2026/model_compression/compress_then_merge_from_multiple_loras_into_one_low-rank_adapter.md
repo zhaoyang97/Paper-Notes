@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/compress_then_merge_from_multiple_loras_into_one_low-rank_adapter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compress then Merge: From Multiple LoRAs into One Low-Rank Adapter
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/compress_then_merge_from_multiple_loras_into_one_low-rank_adapter/](https://papernotes.org/ICML2026/model_compression/compress_then_merge_from_multiple_loras_into_one_low-rank_adapter/)  
 **会议**: ICML2026  
 **arXiv**: [2606.03723](https://arxiv.org/abs/2606.03723)  
 **代码**: https://github.com/ZhengbaoHe/compress-then-merge  

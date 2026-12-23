@@ -13,8 +13,12 @@ tags:
   - "跨具身泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/villa-x_enhancing_latent_action_modeling_in_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # villa-X: Enhancing Latent Action Modeling in Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/villa-x_enhancing_latent_action_modeling_in_vision-language-action_models/](https://papernotes.org/ICLR2026/robotics/villa-x_enhancing_latent_action_modeling_in_vision-language-action_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y5CaJb17Fn](https://openreview.net/forum?id=y5CaJb17Fn)  
 **代码**: 无（补充材料含源码）  

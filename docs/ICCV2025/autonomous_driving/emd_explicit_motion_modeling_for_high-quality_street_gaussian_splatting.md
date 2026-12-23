@@ -13,8 +13,12 @@ tags:
   - "街景仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/emd_explicit_motion_modeling_for_high-quality_street_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMD: Explicit Motion Modeling for High-Quality Street Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/emd_explicit_motion_modeling_for_high-quality_street_gaussian_splatting/](https://papernotes.org/ICCV2025/autonomous_driving/emd_explicit_motion_modeling_for_high-quality_street_gaussian_splatting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.15582](https://arxiv.org/abs/2411.15582)  
 **代码**: [qingpowuwu.github.io/emd](https://qingpowuwu.github.io/emd)  

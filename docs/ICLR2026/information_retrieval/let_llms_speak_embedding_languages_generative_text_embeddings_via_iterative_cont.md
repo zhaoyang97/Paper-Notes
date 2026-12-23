@@ -14,8 +14,12 @@ tags:
   - "MTEB"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/let_llms_speak_embedding_languages_generative_text_embeddings_via_iterative_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let LLMs Speak Embedding Languages: Generative Text Embeddings via Iterative Contrastive Refinement
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/let_llms_speak_embedding_languages_generative_text_embeddings_via_iterative_cont/](https://papernotes.org/ICLR2026/information_retrieval/let_llms_speak_embedding_languages_generative_text_embeddings_via_iterative_cont/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=okjogxO1Fu](https://openreview.net/forum?id=okjogxO1Fu)  
 **代码**: [https://github.com/Roytsai27/GIRCSE](https://github.com/Roytsai27/GIRCSE)  

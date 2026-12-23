@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/earthdial_turning_multi-sensory_earth_observations_to_interactive_dialogues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EarthDial: Turning Multi-sensory Earth Observations to Interactive Dialogues
 
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/earthdial_turning_multi-sensory_earth_observations_to_interactive_dialogues/](https://papernotes.org/CVPR2025/remote_sensing/earthdial_turning_multi-sensory_earth_observations_to_interactive_dialogues/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.15190](https://arxiv.org/abs/2412.15190)  
 **代码**: [https://github.com/hiyamdebary/EarthDial](https://github.com/hiyamdebary/EarthDial)  

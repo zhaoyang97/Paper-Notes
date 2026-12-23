@@ -13,8 +13,12 @@ tags:
   - "黑盒优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/picaco_pluralistic_in-context_value_alignment_of_llms_via_total_correlation_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PICACO: Pluralistic In-Context Value Alignment of LLMs via Total Correlation Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/picaco_pluralistic_in-context_value_alignment_of_llms_via_total_correlation_opti/](https://papernotes.org/ICML2026/llm_alignment/picaco_pluralistic_in-context_value_alignment_of_llms_via_total_correlation_opti/)  
 **会议**: ICML 2026  
 **arXiv**: [2507.16679](https://arxiv.org/abs/2507.16679)  
 **代码**: https://github.com/Salomeeeee/PICACO  

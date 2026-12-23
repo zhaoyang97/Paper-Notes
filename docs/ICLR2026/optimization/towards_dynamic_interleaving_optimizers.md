@@ -13,8 +13,12 @@ tags:
   - "可迁移性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/towards_dynamic_interleaving_optimizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Dynamic Interleaving Optimizers
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/towards_dynamic_interleaving_optimizers/](https://papernotes.org/ICLR2026/optimization/towards_dynamic_interleaving_optimizers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AII8ADdDHt](https://openreview.net/forum?id=AII8ADdDHt)  
 **代码**: 待确认（作者承诺开源）  

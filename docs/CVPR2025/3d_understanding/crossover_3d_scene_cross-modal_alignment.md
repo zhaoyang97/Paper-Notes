@@ -13,8 +13,12 @@ tags:
   - "缺失模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/crossover_3d_scene_cross-modal_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossOver: 3D Scene Cross-Modal Alignment
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/crossover_3d_scene_cross-modal_alignment/](https://papernotes.org/CVPR2025/3d_understanding/crossover_3d_scene_cross-modal_alignment/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.15011](https://arxiv.org/abs/2502.15011)  
 **代码**: [sayands.github.io/crossover](https://sayands.github.io/crossover)  

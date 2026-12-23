@@ -13,8 +13,12 @@ tags:
   - "稠密预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/sapiens2/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sapiens2：面向人体视觉的高分辨率基础模型
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/sapiens2/](https://papernotes.org/ICLR2026/human_understanding/sapiens2/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IVAlYCqdvW](https://openreview.net/forum?id=IVAlYCqdvW)  
 **代码**: https://github.com/facebookresearch/sapiens2 (有)  

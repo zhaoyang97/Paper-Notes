@@ -13,8 +13,12 @@ tags:
   - "政策优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Tokens to Policy: Causal and Interpretable Heterogeneous Treatment Effects Identification
 
+**网页版**: [https://papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/](https://papernotes.org/ICLR2027/causal_inference/from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.17010](https://arxiv.org/abs/2606.17010)  
 **OpenReview**: [https://openreview.net/forum?id=rO8xykiPQP](https://openreview.net/forum?id=rO8xykiPQP)  

@@ -13,8 +13,12 @@ tags:
   - "路径空间重要性采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectra: Exact Component Transport for Test-Time Prior Adaptation in Simulation-Based Inference
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/](https://papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.08021](https://arxiv.org/abs/2610.08021)  
 **OpenReview**: [https://openreview.net/forum?id=H6BXp56mQj](https://openreview.net/forum?id=H6BXp56mQj)  

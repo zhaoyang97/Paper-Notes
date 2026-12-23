@@ -13,8 +13,12 @@ tags:
   - "duration modeling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/image_generation/rvc_rhythm_voice_conversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R-VC: Rhythm Controllable and Efficient Zero-Shot Voice Conversion via Shortcut Flow Matching
 
+**网页版**: [https://papernotes.org/ACL2025/image_generation/rvc_rhythm_voice_conversion/](https://papernotes.org/ACL2025/image_generation/rvc_rhythm_voice_conversion/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01014](https://arxiv.org/abs/2506.01014)  
 **代码**: [https://r-vc929.github.io/r-vc/](https://r-vc929.github.io/r-vc/)  

@@ -13,8 +13,12 @@ tags:
   - "architectural safety"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/aside_architectural_separation_of_instructions_and_data_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASIDE: Architectural Separation of Instructions and Data in Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/aside_architectural_separation_of_instructions_and_data_in_language_models/](https://papernotes.org/ICLR2026/llm_evaluation/aside_architectural_separation_of_instructions_and_data_in_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.10566](https://arxiv.org/abs/2503.10566)  
 **代码**: 无  

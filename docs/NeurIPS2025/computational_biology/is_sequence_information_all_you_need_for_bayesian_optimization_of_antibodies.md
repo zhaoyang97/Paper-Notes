@@ -13,8 +13,12 @@ tags:
   - "高斯过程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/is_sequence_information_all_you_need_for_bayesian_optimization_of_antibodies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Sequence Information All You Need for Bayesian Optimization of Antibodies?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/is_sequence_information_all_you_need_for_bayesian_optimization_of_antibodies/](https://papernotes.org/NeurIPS2025/computational_biology/is_sequence_information_all_you_need_for_bayesian_optimization_of_antibodies/)  
 **会议**: NeurIPS 2025 (AI for Science Workshop)  
 **arXiv**: [2509.24933](https://arxiv.org/abs/2509.24933)  
 **代码**: 无  

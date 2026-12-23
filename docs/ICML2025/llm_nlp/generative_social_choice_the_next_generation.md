@@ -13,8 +13,12 @@ tags:
   - "近似保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/generative_social_choice_the_next_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Social Choice: The Next Generation
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/generative_social_choice_the_next_generation/](https://papernotes.org/ICML2025/llm_nlp/generative_social_choice_the_next_generation/)  
 **会议**: ICML2025  
 **arXiv**: [2505.22939](https://arxiv.org/abs/2505.22939)  
 **代码**: [github.com/sara-fish/gen-soc-choice-next-gen](https://github.com/sara-fish/gen-soc-choice-next-gen)  

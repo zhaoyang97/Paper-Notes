@@ -7,8 +7,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StepFun-Formalizer: Unlocking the Autoformalization Potential of LLMs Through Knowledge-Reasoning Fusion
 
+- **网页版**: [https://papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/](https://papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/)
 - **会议**: AAAI 2026
 - **arXiv**: [2508.04440](https://arxiv.org/abs/2508.04440)
 - **代码**: [stepfun-ai/StepFun-Formalizer](https://github.com/stepfun-ai/StepFun-Formalizer)

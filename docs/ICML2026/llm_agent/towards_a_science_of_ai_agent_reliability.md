@@ -14,8 +14,12 @@ tags:
   - "安全可靠工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/towards_a_science_of_ai_agent_reliability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Science of AI Agent Reliability
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/towards_a_science_of_ai_agent_reliability/](https://papernotes.org/ICML2026/llm_agent/towards_a_science_of_ai_agent_reliability/)  
 **会议**: ICML2026  
 **arXiv**: [2602.16666](https://arxiv.org/abs/2602.16666)  
 **代码**: https://hal.cs.princeton.edu/reliability/ (交互式 dashboard)  

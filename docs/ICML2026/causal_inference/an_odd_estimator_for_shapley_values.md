@@ -13,8 +13,12 @@ tags:
   - "Fourier回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/an_odd_estimator_for_shapley_values/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Odd Estimator for Shapley Values
 
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/an_odd_estimator_for_shapley_values/](https://papernotes.org/ICML2026/causal_inference/an_odd_estimator_for_shapley_values/)  
 **会议**: ICML2026  
 **arXiv**: [2602.01399](https://arxiv.org/abs/2602.01399)  
 **代码**: https://github.com/FFmgll/oddshap  

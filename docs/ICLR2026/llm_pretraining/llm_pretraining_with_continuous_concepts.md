@@ -13,8 +13,12 @@ tags:
   - "可解释预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/llm_pretraining_with_continuous_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Pretraining with Continuous Concepts
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/llm_pretraining_with_continuous_concepts/](https://papernotes.org/ICLR2026/llm_pretraining/llm_pretraining_with_continuous_concepts/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wTGcb3DxOn](https://openreview.net/forum?id=wTGcb3DxOn)  
 **代码**: 无公开代码  

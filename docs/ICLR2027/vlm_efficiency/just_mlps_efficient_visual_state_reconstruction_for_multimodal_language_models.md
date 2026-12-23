@@ -13,8 +13,12 @@ tags:
   - "视觉记忆预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Just MLPs: Efficient Visual State Reconstruction for Multimodal Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/](https://papernotes.org/ICLR2027/vlm_efficiency/just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34972](https://arxiv.org/abs/2609.34972)  
 **OpenReview**: [https://openreview.net/forum?id=WctDNkSMuc](https://openreview.net/forum?id=WctDNkSMuc)  

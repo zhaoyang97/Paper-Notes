@@ -13,8 +13,12 @@ tags:
   - "rhyme generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/whats_the_plan_metrics_for_implicit_planning_in_llms_and_their_application_to_rh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What's the Plan? Metrics for Implicit Planning in LLMs and Their Application to Rhyme Generation and Question Answering
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/whats_the_plan_metrics_for_implicit_planning_in_llms_and_their_application_to_rh/](https://papernotes.org/ICLR2026/llm_nlp/whats_the_plan_metrics_for_implicit_planning_in_llms_and_their_application_to_rh/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.20164](https://arxiv.org/abs/2601.20164)  
 **代码**: 有（附supplementary material）  

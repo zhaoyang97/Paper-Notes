@@ -14,8 +14,12 @@ tags:
   - "风格迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/video_color_grading_via_look-up_table_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Color Grading via Look-Up Table Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/video_color_grading_via_look-up_table_generation/](https://papernotes.org/ICCV2025/image_generation/video_color_grading_via_look-up_table_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00548](https://arxiv.org/abs/2508.00548)  
 **代码**: [GitHub](https://github.com/seunghyuns98/VideoColorGrading)  

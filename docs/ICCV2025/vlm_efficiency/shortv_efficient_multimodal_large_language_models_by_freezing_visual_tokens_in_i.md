@@ -14,8 +14,12 @@ tags:
   - "MLLM加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_efficiency/shortv_efficient_multimodal_large_language_models_by_freezing_visual_tokens_in_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShortV: Efficient Multimodal Large Language Models by Freezing Visual Tokens in Ineffective Layers
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_efficiency/shortv_efficient_multimodal_large_language_models_by_freezing_visual_tokens_in_i/](https://papernotes.org/ICCV2025/vlm_efficiency/shortv_efficient_multimodal_large_language_models_by_freezing_visual_tokens_in_i/)  
 **会议**: ICCV 2025  
 **代码**: [https://github.com/icip-cas/ShortV](https://github.com/icip-cas/ShortV)  
 **领域**: 多模态VLM  

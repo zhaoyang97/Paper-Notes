@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/tm-bsn_triangular-masked_blind-spot_network_for_real-world_self-supervised_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TM-BSN: Triangular-Masked Blind-Spot Network for Real-World Self-Supervised Image Denoising
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/tm-bsn_triangular-masked_blind-spot_network_for_real-world_self-supervised_image/](https://papernotes.org/CVPR2026/image_restoration/tm-bsn_triangular-masked_blind-spot_network_for_real-world_self-supervised_image/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04484](https://arxiv.org/abs/2604.04484)  
 **代码**: [https://github.com/parkjun210/TM-BSN](https://github.com/parkjun210/TM-BSN)  

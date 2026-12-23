@@ -7,7 +7,12 @@ tags:
   - "目标检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/towards_anomaly-aware_pre-training_and_fine-tuning_for_graph_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Anomaly-Aware Pre-Training and Fine-Tuning for Graph Anomaly Detection
+
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/towards_anomaly-aware_pre-training_and_fine-tuning_for_graph_anomaly_detection/](https://papernotes.org/ICLR2026/object_detection/towards_anomaly-aware_pre-training_and_fine-tuning_for_graph_anomaly_detection/)  
 
 ## 论文信息
 - **会议**: ICLR 2026

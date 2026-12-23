@@ -13,8 +13,12 @@ tags:
   - "SMPL-X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/expportrait_expressive_portrait_generation_via_personalized_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpPortrait: Expressive Portrait Generation via Personalized Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/expportrait_expressive_portrait_generation_via_personalized_representation/](https://papernotes.org/CVPR2026/image_generation/expportrait_expressive_portrait_generation_via_personalized_representation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19900](https://arxiv.org/abs/2602.19900)  
 **代码**: 无  

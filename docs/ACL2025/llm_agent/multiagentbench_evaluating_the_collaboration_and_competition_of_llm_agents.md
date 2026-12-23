@@ -14,7 +14,12 @@ tags:
   - "emergent behavior"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/multiagentbench_evaluating_the_collaboration_and_competition_of_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiAgentBench: Evaluating the Collaboration and Competition of LLM Agents
+
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/multiagentbench_evaluating_the_collaboration_and_competition_of_llm_agents/](https://papernotes.org/ACL2025/llm_agent/multiagentbench_evaluating_the_collaboration_and_competition_of_llm_agents/)  
 
 ## 基本信息
 

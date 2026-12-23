@@ -13,8 +13,12 @@ tags:
   - "VLM benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/spatial_reasoning_with_vision-language_models_in_ego-centric_multi-view_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Reasoning with Vision-Language Models in Ego-Centric Multi-View Scenes
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/spatial_reasoning_with_vision-language_models_in_ego-centric_multi-view_scenes/](https://papernotes.org/ICLR2026/vlm_reasoning/spatial_reasoning_with_vision-language_models_in_ego-centric_multi-view_scenes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fqehqG4WvL](https://openreview.net/forum?id=fqehqG4WvL)  
 **代码**: 有（论文项目页 / 补充材料）  

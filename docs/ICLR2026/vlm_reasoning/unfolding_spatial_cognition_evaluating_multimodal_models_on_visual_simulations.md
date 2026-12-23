@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/unfolding_spatial_cognition_evaluating_multimodal_models_on_visual_simulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unfolding Spatial Cognition: Evaluating Multimodal Models on Visual Simulations
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/unfolding_spatial_cognition_evaluating_multimodal_models_on_visual_simulations/](https://papernotes.org/ICLR2026/vlm_reasoning/unfolding_spatial_cognition_evaluating_multimodal_models_on_visual_simulations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fbGmSV6tUw](https://openreview.net/forum?id=fbGmSV6tUw)  
 **领域**: 多模态VLM / 空间推理评测  

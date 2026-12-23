@@ -13,8 +13,12 @@ tags:
   - "基准缺陷纠偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/sft_then_rl_outperforms_mixed_policy_methods_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SFT-then-RL Outperforms Mixed-Policy Methods for LLM Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/sft_then_rl_outperforms_mixed_policy_methods_for_llm_reasoning/](https://papernotes.org/NeurIPS2026/llm_reasoning/sft_then_rl_outperforms_mixed_policy_methods_for_llm_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.23747](https://arxiv.org/abs/2604.23747)  
 **OpenReview**: [https://openreview.net/forum?id=pWkCETOQnA](https://openreview.net/forum?id=pWkCETOQnA)  

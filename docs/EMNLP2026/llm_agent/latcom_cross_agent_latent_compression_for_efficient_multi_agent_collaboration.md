@@ -13,8 +13,12 @@ tags:
   - "证据结构化训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LatCom: Cross-Agent Latent Compression for Efficient Multi-Agent Collaboration
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/](https://papernotes.org/EMNLP2026/llm_agent/latcom_cross_agent_latent_compression_for_efficient_multi_agent_collaboration/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1068/)  
 **领域**: LLM Agent  

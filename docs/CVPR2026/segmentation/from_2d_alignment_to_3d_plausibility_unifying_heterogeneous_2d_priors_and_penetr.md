@@ -13,8 +13,12 @@ tags:
   - "遮挡鲁棒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/from_2d_alignment_to_3d_plausibility_unifying_heterogeneous_2d_priors_and_penetr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From 2D Alignment to 3D Plausibility: Unifying Heterogeneous 2D Priors and Penetration-Free Diffusion for Occlusion-Robust Two-Hand Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/from_2d_alignment_to_3d_plausibility_unifying_heterogeneous_2d_priors_and_penetr/](https://papernotes.org/CVPR2026/segmentation/from_2d_alignment_to_3d_plausibility_unifying_heterogeneous_2d_priors_and_penetr/)  
 **会议**: CVPR 2026  
 **arXiv**: [2503.17788](https://arxiv.org/abs/2503.17788)  
 **代码**: [项目页](https://gaogehan.github.io/A2P/)  

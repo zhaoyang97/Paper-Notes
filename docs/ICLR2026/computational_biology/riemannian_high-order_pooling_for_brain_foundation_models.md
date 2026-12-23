@@ -13,8 +13,12 @@ tags:
   - "全局协方差池化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/riemannian_high-order_pooling_for_brain_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian High-Order Pooling for Brain Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/riemannian_high-order_pooling_for_brain_foundation_models/](https://papernotes.org/ICLR2026/computational_biology/riemannian_high-order_pooling_for_brain_foundation_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=66h1sCMm7F](https://openreview.net/forum?id=66h1sCMm7F)  
 **代码**: https://github.com/ChenHu-ML/RHOP  

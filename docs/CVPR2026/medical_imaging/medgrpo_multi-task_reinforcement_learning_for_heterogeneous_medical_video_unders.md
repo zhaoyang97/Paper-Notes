@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/medgrpo_multi-task_reinforcement_learning_for_heterogeneous_medical_video_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedGRPO: Multi-Task Reinforcement Learning for Heterogeneous Medical Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/medgrpo_multi-task_reinforcement_learning_for_heterogeneous_medical_video_unders/](https://papernotes.org/CVPR2026/medical_imaging/medgrpo_multi-task_reinforcement_learning_for_heterogeneous_medical_video_unders/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.06581](https://arxiv.org/abs/2512.06581)  
 **代码**: [https://uii-america.github.io/MedGRPO/](https://uii-america.github.io/MedGRPO/)  

@@ -13,8 +13,12 @@ tags:
   - "诊断性指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/robospa_can_vla_models_go_beyond_simple_scenes_and_handle_spatial_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboSPA: Can VLA Models Go Beyond Simple Scenes and Handle Spatial Reasoning Complexities?
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/robospa_can_vla_models_go_beyond_simple_scenes_and_handle_spatial_reason/](https://papernotes.org/EMNLP2026/llm_agent/robospa_can_vla_models_go_beyond_simple_scenes_and_handle_spatial_reason/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1021/)  
 **代码**: [https://github.com/fanzhenxuan/RoboSPA](https://github.com/fanzhenxuan/RoboSPA)  

@@ -13,8 +13,12 @@ tags:
   - "置信度校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/on_the_limits_of_llm_adaptability_impact_of_model-internalized_priors_on_annotat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Limits of LLM Adaptability: Impact of Model-Internalized Priors on Annotation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/on_the_limits_of_llm_adaptability_impact_of_model-internalized_priors_on_annotat/](https://papernotes.org/ICML2026/llm_nlp/on_the_limits_of_llm_adaptability_impact_of_model-internalized_priors_on_annotat/)  
 **会议**: ICML 2026 Oral Spotlight  
 **arXiv**: [2606.00467](https://arxiv.org/abs/2606.00467)  
 **代码**: 待确认  

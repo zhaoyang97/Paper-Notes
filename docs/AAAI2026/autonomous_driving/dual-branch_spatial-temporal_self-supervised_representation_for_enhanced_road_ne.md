@@ -13,8 +13,12 @@ tags:
   - "时空建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/dual-branch_spatial-temporal_self-supervised_representation_for_enhanced_road_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-branch Spatial-Temporal Self-supervised Representation for Enhanced Road Network Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/dual-branch_spatial-temporal_self-supervised_representation_for_enhanced_road_ne/](https://papernotes.org/AAAI2026/autonomous_driving/dual-branch_spatial-temporal_self-supervised_representation_for_enhanced_road_ne/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06633](https://arxiv.org/abs/2511.06633)  
 **代码**: [有](https://github.com/chaser-gua/DST)  

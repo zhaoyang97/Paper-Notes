@@ -13,8 +13,12 @@ tags:
   - "test-time scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/cadmorph_geometry-driven_parametric_cad_editing_via_a_plan-generate-verify_loop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CADMorph: Geometry-Driven Parametric CAD Editing via a Plan-Generate-Verify Loop
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/cadmorph_geometry-driven_parametric_cad_editing_via_a_plan-generate-verify_loop/](https://papernotes.org/NeurIPS2025/image_generation/cadmorph_geometry-driven_parametric_cad_editing_via_a_plan-generate-verify_loop/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2512.11480](https://arxiv.org/abs/2512.11480)  
 **代码**: 待确认  

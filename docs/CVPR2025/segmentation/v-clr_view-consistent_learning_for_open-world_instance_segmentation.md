@@ -13,8 +13,12 @@ tags:
   - "跨类别泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/v-clr_view-consistent_learning_for_open-world_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V-CLR: View-Consistent Learning for Open-World Instance Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/v-clr_view-consistent_learning_for_open-world_instance_segmentation/](https://papernotes.org/CVPR2025/segmentation/v-clr_view-consistent_learning_for_open-world_instance_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.01383](https://arxiv.org/abs/2504.01383)  
 **代码**: [https://visual-ai.github.io/vclr](https://visual-ai.github.io/vclr)  

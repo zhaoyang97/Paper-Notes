@@ -13,8 +13,12 @@ tags:
   - "数据混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/velocitune_a_velocity-based_dynamic_domain_reweighting_method_for_continual_pre-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Velocitune: A Velocity-based Dynamic Domain Reweighting Method for Continual Pre-training
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/velocitune_a_velocity-based_dynamic_domain_reweighting_method_for_continual_pre-/](https://papernotes.org/ACL2025/llm_pretraining/velocitune_a_velocity-based_dynamic_domain_reweighting_method_for_continual_pre-/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.14318](https://arxiv.org/abs/2411.14318)  
 **代码**: 无  

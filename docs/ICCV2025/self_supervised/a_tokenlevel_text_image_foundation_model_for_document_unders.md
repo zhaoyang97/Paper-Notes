@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/a_tokenlevel_text_image_foundation_model_for_document_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Token-level Text Image Foundation Model for Document Understanding (TokenFD/TokenVL)
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/a_tokenlevel_text_image_foundation_model_for_document_unders/](https://papernotes.org/ICCV2025/self_supervised/a_tokenlevel_text_image_foundation_model_for_document_unders/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.02304](https://arxiv.org/abs/2503.02304)  
 **代码**: [Token-family/TokenFD](https://github.com/Token-family/TokenFD)  

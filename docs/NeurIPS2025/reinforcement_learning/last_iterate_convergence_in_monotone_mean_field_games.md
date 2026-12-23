@@ -13,8 +13,12 @@ tags:
   - "monotone games"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/last_iterate_convergence_in_monotone_mean_field_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Last Iterate Convergence in Monotone Mean Field Games
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/last_iterate_convergence_in_monotone_mean_field_games/](https://papernotes.org/NeurIPS2025/reinforcement_learning/last_iterate_convergence_in_monotone_mean_field_games/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.05127](https://arxiv.org/abs/2410.05127)  
 **代码**: 无  

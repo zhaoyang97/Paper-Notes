@@ -13,8 +13,12 @@ tags:
   - "score Jacobian"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/contractive_diffusion_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contractive Diffusion Policies
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/contractive_diffusion_policies/](https://papernotes.org/ICLR2026/robotics/contractive_diffusion_policies/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iKJbmx1iuQ](https://openreview.net/forum?id=iKJbmx1iuQ)  
 **代码**: contractive-diffusion.github.io（项目页）  

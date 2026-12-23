@@ -14,8 +14,12 @@ tags:
   - "反向掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/the_design_space_of_tri-modal_masked_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Design Space of Tri-Modal Masked Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/the_design_space_of_tri-modal_masked_diffusion_models/](https://papernotes.org/NeurIPS2026/multimodal_vlm/the_design_space_of_tri-modal_masked_diffusion_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.21472](https://arxiv.org/abs/2602.21472)  
 **OpenReview**: [https://openreview.net/forum?id=NBUCuy2uaq](https://openreview.net/forum?id=NBUCuy2uaq)  

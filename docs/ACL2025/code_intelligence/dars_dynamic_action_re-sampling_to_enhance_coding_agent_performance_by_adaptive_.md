@@ -13,8 +13,12 @@ tags:
   - "SWE-Bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/dars_dynamic_action_re-sampling_to_enhance_coding_agent_performance_by_adaptive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DARS: Dynamic Action Re-Sampling to Enhance Coding Agent Performance by Adaptive Tree Traversal
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/dars_dynamic_action_re-sampling_to_enhance_coding_agent_performance_by_adaptive_/](https://papernotes.org/ACL2025/code_intelligence/dars_dynamic_action_re-sampling_to_enhance_coding_agent_performance_by_adaptive_/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.14269](https://arxiv.org/abs/2503.14269)  
 **代码**: 无  

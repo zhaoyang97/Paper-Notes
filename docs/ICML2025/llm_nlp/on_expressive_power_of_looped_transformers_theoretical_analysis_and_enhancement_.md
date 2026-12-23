@@ -15,8 +15,12 @@ tags:
   - "连续性模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/on_expressive_power_of_looped_transformers_theoretical_analysis_and_enhancement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Expressive Power of Looped Transformers: Theoretical Analysis and Enhancement via Timestep Encoding
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/on_expressive_power_of_looped_transformers_theoretical_analysis_and_enhancement_/](https://papernotes.org/ICML2025/llm_nlp/on_expressive_power_of_looped_transformers_theoretical_analysis_and_enhancement_/)  
 **会议**: ICML2025  
 **arXiv**: [2410.01405](https://arxiv.org/abs/2410.01405)  
 **代码**: [kevin671/tmlt](https://github.com/kevin671/tmlt)  

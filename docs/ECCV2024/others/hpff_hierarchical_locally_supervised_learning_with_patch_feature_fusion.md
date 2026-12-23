@@ -12,8 +12,12 @@ tags:
   - "生物可信性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/hpff_hierarchical_locally_supervised_learning_with_patch_feature_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HPFF: Hierarchical Locally Supervised Learning with Patch Feature Fusion
 
+**网页版**: [https://papernotes.org/ECCV2024/others/hpff_hierarchical_locally_supervised_learning_with_patch_feature_fusion/](https://papernotes.org/ECCV2024/others/hpff_hierarchical_locally_supervised_learning_with_patch_feature_fusion/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.05638](https://arxiv.org/abs/2407.05638)  
 **代码**: [https://github.com/Zeudfish/HPFF](https://github.com/Zeudfish/HPFF)  

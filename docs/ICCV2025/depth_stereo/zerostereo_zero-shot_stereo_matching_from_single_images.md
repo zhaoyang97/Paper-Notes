@@ -13,8 +13,12 @@ tags:
   - "view synthesis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/zerostereo_zero-shot_stereo_matching_from_single_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZeroStereo: Zero-shot Stereo Matching from Single Images
 
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/zerostereo_zero-shot_stereo_matching_from_single_images/](https://papernotes.org/ICCV2025/depth_stereo/zerostereo_zero-shot_stereo_matching_from_single_images/)  
 **会议**: ICCV2025  
 **arXiv**: [2501.08654](https://arxiv.org/abs/2501.08654)  
 **代码**: [GitHub](https://github.com/Windsrain/ZeroStereo)  

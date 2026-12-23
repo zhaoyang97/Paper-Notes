@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/hicache_a_plug-in_scaled-hermite_upgrade_for_taylor-style_cache-then-forecast_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiCache: A Plug-in Scaled-Hermite Upgrade for Taylor-Style Cache-then-Forecast Diffusion Acceleration
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/hicache_a_plug-in_scaled-hermite_upgrade_for_taylor-style_cache-then-forecast_di/](https://papernotes.org/ICLR2026/image_generation/hicache_a_plug-in_scaled-hermite_upgrade_for_taylor-style_cache-then-forecast_di/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=faYbbo1KsQ](https://openreview.net/forum?id=faYbbo1KsQ)  
 **代码**: [https://github.com/fenglang918/HiCache](https://github.com/fenglang918/HiCache)  

@@ -13,8 +13,12 @@ tags:
   - "低秩近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/comptrack_information_bottleneckguided_lowrank_dynamic_token_compres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompTrack: Information Bottleneck-Guided Low-Rank Dynamic Token Compression for Point Cloud Tracking
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/comptrack_information_bottleneckguided_lowrank_dynamic_token_compres/](https://papernotes.org/AAAI2026/autonomous_driving/comptrack_information_bottleneckguided_lowrank_dynamic_token_compres/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2511.15580](https://arxiv.org/abs/2511.15580)  
 **代码**: 无  

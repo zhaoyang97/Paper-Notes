@@ -13,8 +13,12 @@ tags:
   - "移动端交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/m2-miner_multi-agent_enhanced_mcts_for_mobile_gui_agent_data_mining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M²-Miner: Multi-Agent Enhanced MCTS for Mobile GUI Agent Data Mining
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/m2-miner_multi-agent_enhanced_mcts_for_mobile_gui_agent_data_mining/](https://papernotes.org/ICLR2026/llm_agent/m2-miner_multi-agent_enhanced_mcts_for_mobile_gui_agent_data_mining/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.05429](https://arxiv.org/abs/2602.05429)  
 **代码**: 即将开源  

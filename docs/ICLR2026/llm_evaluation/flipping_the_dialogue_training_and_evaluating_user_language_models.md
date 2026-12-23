@@ -13,8 +13,12 @@ tags:
   - "WildChat"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/flipping_the_dialogue_training_and_evaluating_user_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flipping the Dialogue: Training and Evaluating User Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/flipping_the_dialogue_training_and_evaluating_user_language_models/](https://papernotes.org/ICLR2026/llm_evaluation/flipping_the_dialogue_training_and_evaluating_user_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ykSmkVqzn4](https://openreview.net/forum?id=ykSmkVqzn4)  
 **代码/模型**: [microsoft/UserLM-8b](https://huggingface.co/microsoft/UserLM-8b)  

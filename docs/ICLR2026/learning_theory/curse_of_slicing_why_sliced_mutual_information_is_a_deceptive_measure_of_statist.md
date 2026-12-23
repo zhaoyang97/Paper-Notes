@@ -15,8 +15,12 @@ tags:
   - "维度诅咒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/curse_of_slicing_why_sliced_mutual_information_is_a_deceptive_measure_of_statist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curse of Slicing: Why Sliced Mutual Information is a Deceptive Measure of Statistical Dependence
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/curse_of_slicing_why_sliced_mutual_information_is_a_deceptive_measure_of_statist/](https://papernotes.org/ICLR2026/learning_theory/curse_of_slicing_why_sliced_mutual_information_is_a_deceptive_measure_of_statist/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KxeBgh1zWr](https://openreview.net/forum?id=KxeBgh1zWr)  
 **代码**: 待确认  

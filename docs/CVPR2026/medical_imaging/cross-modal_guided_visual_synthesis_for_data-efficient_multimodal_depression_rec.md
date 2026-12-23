@@ -13,8 +13,12 @@ tags:
   - "任务引导优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/cross-modal_guided_visual_synthesis_for_data-efficient_multimodal_depression_rec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Guided Visual Synthesis for Data-Efficient Multimodal Depression Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/cross-modal_guided_visual_synthesis_for_data-efficient_multimodal_depression_rec/](https://papernotes.org/CVPR2026/medical_imaging/cross-modal_guided_visual_synthesis_for_data-efficient_multimodal_depression_rec/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Cross-Modal_Guided_Visual_Synthesis_for_Data-Efficient_Multimodal_Depression_Recognition_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "多模态Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/model_context_protocol_for_vision_systems_audit_security_and_protocol_extensions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Context Protocol for Vision Systems: Audit, Security, and Protocol Extensions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/model_context_protocol_for_vision_systems_audit_security_and_protocol_extensions/](https://papernotes.org/NeurIPS2025/others/model_context_protocol_for_vision_systems_audit_security_and_protocol_extensions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.22814](https://arxiv.org/abs/2509.22814)  
 **代码**: 即将开源（benchmark and validator suite）  

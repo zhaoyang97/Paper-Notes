@@ -13,8 +13,12 @@ tags:
   - "SFT+RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/scaling_generalist_data-analytic_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Generalist Data-Analytic Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/scaling_generalist_data-analytic_agents/](https://papernotes.org/ICLR2026/llm_reasoning/scaling_generalist_data-analytic_agents/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25084](https://arxiv.org/abs/2509.25084)  
 **代码**: [GitHub](https://github.com/zjunlp/DataMind)  

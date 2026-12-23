@@ -14,8 +14,12 @@ tags:
   - "LIF神经元"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/time_is_all_it_takes_spike-retiming_attacks_on_event-driven_spiking_neural_netwo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time Is All It Takes: Spike-Retiming Attacks on Event-Driven Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/time_is_all_it_takes_spike-retiming_attacks_on_event-driven_spiking_neural_netwo/](https://papernotes.org/ICLR2026/llm_safety/time_is_all_it_takes_spike-retiming_attacks_on_event-driven_spiking_neural_netwo/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.03284](https://arxiv.org/abs/2602.03284)  
 **代码**: [github.com/yuyi-sd/Spike-Retiming-Attacks](https://github.com/yuyi-sd/Spike-Retiming-Attacks)  

@@ -13,8 +13,12 @@ tags:
   - "脚本安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoMalDesc: Large-Scale Script Analysis for Cyber Threat Research
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/](https://papernotes.org/AAAI2026/llm_nlp/automaldesc_large-scale_script_analysis_for_cyber_threat_research/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13333](https://arxiv.org/abs/2511.13333)  
 **代码**: [https://github.com/CrowdStrike/automaldesc](https://github.com/CrowdStrike/automaldesc)  

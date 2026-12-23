@@ -13,8 +13,12 @@ tags:
   - "无监督预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/multi-view_encoders_for_performance_prediction_in_llm-based_agentic_workflows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-View Encoders for Performance Prediction in LLM-Based Agentic Workflows
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/multi-view_encoders_for_performance_prediction_in_llm-based_agentic_workflows/](https://papernotes.org/ICLR2026/model_compression/multi-view_encoders_for_performance_prediction_in_llm-based_agentic_workflows/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.19764](https://arxiv.org/abs/2505.19764)  
 **代码**: [GitHub](https://github.com/deepauto-ai/agentic-predictor)  

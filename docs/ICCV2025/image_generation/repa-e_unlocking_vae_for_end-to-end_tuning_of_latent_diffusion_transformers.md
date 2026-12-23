@@ -13,8 +13,12 @@ tags:
   - "训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/repa-e_unlocking_vae_for_end-to-end_tuning_of_latent_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REPA-E: Unlocking VAE for End-to-End Tuning with Latent Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/repa-e_unlocking_vae_for_end-to-end_tuning_of_latent_diffusion_transformers/](https://papernotes.org/ICCV2025/image_generation/repa-e_unlocking_vae_for_end-to-end_tuning_of_latent_diffusion_transformers/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.10483](https://arxiv.org/abs/2504.10483)  
 **代码**: [https://end2end-diffusion.github.io](https://end2end-diffusion.github.io)  

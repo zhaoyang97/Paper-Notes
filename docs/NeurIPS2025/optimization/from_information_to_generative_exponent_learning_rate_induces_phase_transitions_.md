@@ -13,8 +13,12 @@ tags:
   - "SGD 样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/from_information_to_generative_exponent_learning_rate_induces_phase_transitions_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Information to Generative Exponent: Learning Rate Induces Phase Transitions in SGD
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/from_information_to_generative_exponent_learning_rate_induces_phase_transitions_/](https://papernotes.org/NeurIPS2025/optimization/from_information_to_generative_exponent_learning_rate_induces_phase_transitions_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21020](https://arxiv.org/abs/2510.21020)  
 **代码**: 无  

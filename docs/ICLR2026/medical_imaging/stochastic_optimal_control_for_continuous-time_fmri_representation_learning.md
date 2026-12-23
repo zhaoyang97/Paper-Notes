@@ -13,8 +13,12 @@ tags:
   - "脑动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/stochastic_optimal_control_for_continuous-time_fmri_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Optimal Control for Continuous-Time fMRI Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/stochastic_optimal_control_for_continuous-time_fmri_representation_learning/](https://papernotes.org/ICLR2026/medical_imaging/stochastic_optimal_control_for_continuous-time_fmri_representation_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=N51nP3TBwR](https://openreview.net/forum?id=N51nP3TBwR)  
 **代码**: 补充材料提供，公开仓库待确认  

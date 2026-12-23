@@ -13,8 +13,12 @@ tags:
   - "元评审"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/innoeval_on_research_idea_evaluation_as_a_knowledge-grounded_multi-perspective_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InnoEval: On Research Idea Evaluation as a Knowledge-Grounded, Multi-Perspective Reasoning Problem
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/innoeval_on_research_idea_evaluation_as_a_knowledge-grounded_multi-perspective_r/](https://papernotes.org/ICML2026/llm_evaluation/innoeval_on_research_idea_evaluation_as_a_knowledge-grounded_multi-perspective_r/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.14367](https://arxiv.org/abs/2602.14367)  
 **代码**: https://github.com/zjunlp/InnoEval （项目页 innoeval.zjukg.cn）  

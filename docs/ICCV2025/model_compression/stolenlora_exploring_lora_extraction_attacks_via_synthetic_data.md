@@ -15,8 +15,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/stolenlora_exploring_lora_extraction_attacks_via_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StolenLoRA: Exploring LoRA Extraction Attacks via Synthetic Data
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/stolenlora_exploring_lora_extraction_attacks_via_synthetic_data/](https://papernotes.org/ICCV2025/model_compression/stolenlora_exploring_lora_extraction_attacks_via_synthetic_data/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.23594](https://arxiv.org/abs/2509.23594)  
 **代码**: 待确认  

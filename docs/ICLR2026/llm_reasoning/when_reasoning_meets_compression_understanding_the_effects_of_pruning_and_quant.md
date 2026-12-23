@@ -15,8 +15,12 @@ tags:
   - "DeepSeek-R1"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/when_reasoning_meets_compression_understanding_the_effects_of_pruning_and_quant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Reasoning Meets Compression: Understanding the Effects of LLMs Compression on Large Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/when_reasoning_meets_compression_understanding_the_effects_of_pruning_and_quant/](https://papernotes.org/ICLR2026/llm_reasoning/when_reasoning_meets_compression_understanding_the_effects_of_pruning_and_quant/)  
 **会议**: ICLR2026  
 **arXiv**: [2504.02010](https://arxiv.org/abs/2504.02010)  
 **代码**: [github.com/psunlpgroup/Compression-Effects](https://github.com/psunlpgroup/Compression-Effects)  

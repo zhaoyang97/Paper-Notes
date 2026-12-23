@@ -13,8 +13,12 @@ tags:
   - "MLLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/mv-math_evaluating_multimodal_math_reasoning_in_multi-visual_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MV-MATH: Evaluating Multimodal Math Reasoning in Multi-Visual Contexts
 
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/mv-math_evaluating_multimodal_math_reasoning_in_multi-visual_contexts/](https://papernotes.org/CVPR2025/vlm_reasoning/mv-math_evaluating_multimodal_math_reasoning_in_multi-visual_contexts/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.20808](https://arxiv.org/abs/2502.20808)  
 **代码**: [https://eternal8080.github.io/MV-MATH.github.io/](https://eternal8080.github.io/MV-MATH.github.io/)  

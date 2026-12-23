@@ -13,8 +13,12 @@ tags:
   - "KL 散度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/demystifying_when_pruning_works_via_representation_hierarchies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying When Pruning Works via Representation Hierarchies
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/demystifying_when_pruning_works_via_representation_hierarchies/](https://papernotes.org/ICML2026/model_compression/demystifying_when_pruning_works_via_representation_hierarchies/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.24652](https://arxiv.org/abs/2603.24652)  
 **代码**: 论文中提及"available in the project repository"但未给出公开链接  

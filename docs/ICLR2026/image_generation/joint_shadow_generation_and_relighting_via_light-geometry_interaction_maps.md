@@ -13,8 +13,12 @@ tags:
   - "monocular depth"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Shadow Generation and Relighting via Light-Geometry Interaction Maps
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/](https://papernotes.org/ICLR2026/image_generation/joint_shadow_generation_and_relighting_via_light-geometry_interaction_maps/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.21820](https://arxiv.org/abs/2602.21820)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "视觉推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/think_or_not_think_a_study_of_explicit_thinking_in_rule-based_visual_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Think or Not To Think: A Study of Explicit Thinking in Rule-Based Visual Reinforcement Fine-Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/think_or_not_think_a_study_of_explicit_thinking_in_rule-based_visual_reinforceme/](https://papernotes.org/NeurIPS2025/vlm_reasoning/think_or_not_think_a_study_of_explicit_thinking_in_rule-based_visual_reinforceme/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.16188](https://arxiv.org/abs/2503.16188)  
 **代码**: [https://github.com/minglllli/CLS-RL](https://github.com/minglllli/CLS-RL)  

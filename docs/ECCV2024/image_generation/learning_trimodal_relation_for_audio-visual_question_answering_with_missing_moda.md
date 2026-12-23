@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/learning_trimodal_relation_for_audio-visual_question_answering_with_missing_moda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Trimodal Relation for Audio-Visual Question Answering with Missing Modality
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/learning_trimodal_relation_for_audio-visual_question_answering_with_missing_moda/](https://papernotes.org/ECCV2024/image_generation/learning_trimodal_relation_for_audio-visual_question_answering_with_missing_moda/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.16171](https://arxiv.org/abs/2407.16171)  
 **领域**: 图像生成

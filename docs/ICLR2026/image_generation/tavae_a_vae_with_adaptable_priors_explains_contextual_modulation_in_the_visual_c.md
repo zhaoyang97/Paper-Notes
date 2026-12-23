@@ -13,8 +13,12 @@ tags:
   - "概率推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/tavae_a_vae_with_adaptable_priors_explains_contextual_modulation_in_the_visual_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAVAE: A VAE with Adaptable Priors Explains Contextual Modulation in the Visual Cortex
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/tavae_a_vae_with_adaptable_priors_explains_contextual_modulation_in_the_visual_c/](https://papernotes.org/ICLR2026/image_generation/tavae_a_vae_with_adaptable_priors_explains_contextual_modulation_in_the_visual_c/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.11956](https://arxiv.org/abs/2602.11956)  
 **代码**: [https://github.com/CSNLWigner/mouse-V1-task-priors](https://github.com/CSNLWigner/mouse-V1-task-priors)  

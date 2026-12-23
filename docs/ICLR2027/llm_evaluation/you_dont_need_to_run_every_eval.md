@@ -13,8 +13,12 @@ tags:
   - "预测可靠性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Don't Need to Run Every Eval
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/](https://papernotes.org/ICLR2027/llm_evaluation/you_dont_need_to_run_every_eval/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.24020](https://arxiv.org/abs/2606.24020)  
 **代码**: [https://github.com/microsoft/benchpress](https://github.com/microsoft/benchpress)  

@@ -13,8 +13,12 @@ tags:
   - "模仿学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/elmur_external_layer_memory_with_updaterewrite_for_long-horizon_rl_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELMUR: External Layer Memory with Update/Rewrite for Long-Horizon RL Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/elmur_external_layer_memory_with_updaterewrite_for_long-horizon_rl_problems/](https://papernotes.org/ICLR2026/reinforcement_learning/elmur_external_layer_memory_with_updaterewrite_for_long-horizon_rl_problems/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bm3rbtEMFj](https://openreview.net/forum?id=bm3rbtEMFj)  
 **代码**: https://elmur-paper.github.io/  

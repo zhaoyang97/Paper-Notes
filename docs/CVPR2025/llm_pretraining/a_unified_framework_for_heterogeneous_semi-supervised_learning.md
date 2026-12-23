@@ -13,8 +13,12 @@ tags:
   - "2C类分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/a_unified_framework_for_heterogeneous_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Framework for Heterogeneous Semi-supervised Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/a_unified_framework_for_heterogeneous_semi-supervised_learning/](https://papernotes.org/CVPR2025/llm_pretraining/a_unified_framework_for_heterogeneous_semi-supervised_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00286](https://arxiv.org/abs/2503.00286)  
 **代码**: 无  

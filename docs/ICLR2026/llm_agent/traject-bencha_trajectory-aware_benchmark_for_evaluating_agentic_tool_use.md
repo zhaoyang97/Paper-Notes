@@ -13,8 +13,12 @@ tags:
   - "工具检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/traject-bencha_trajectory-aware_benchmark_for_evaluating_agentic_tool_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRAJECT-Bench：一个轨迹感知的智能体工具调用评测基准
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/traject-bencha_trajectory-aware_benchmark_for_evaluating_agentic_tool_use/](https://papernotes.org/ICLR2026/llm_agent/traject-bencha_trajectory-aware_benchmark_for_evaluating_agentic_tool_use/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TZWnWvsQ0X](https://openreview.net/forum?id=TZWnWvsQ0X)  
 **代码**: https://github.com/PengfeiHePower/TRAJECT-Bench  

@@ -12,8 +12,12 @@ tags:
   - "仿真到现实"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/i2e_real-time_image-to-event_conversion_for_high-performance_spiking_neural_netw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I2E: Real-Time Image-to-Event Conversion for High-Performance Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/others/i2e_real-time_image-to-event_conversion_for_high-performance_spiking_neural_netw/](https://papernotes.org/AAAI2026/others/i2e_real-time_image-to-event_conversion_for_high-performance_spiking_neural_netw/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08065](https://arxiv.org/abs/2511.08065)  
 **代码**: [GitHub](https://github.com/Ruichen0424/I2E)  

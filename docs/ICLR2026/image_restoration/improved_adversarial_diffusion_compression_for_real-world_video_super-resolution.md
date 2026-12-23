@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/improved_adversarial_diffusion_compression_for_real-world_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Adversarial Diffusion Compression for Real-World Video Super-Resolution
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/improved_adversarial_diffusion_compression_for_real-world_video_super-resolution/](https://papernotes.org/ICLR2026/image_restoration/improved_adversarial_diffusion_compression_for_real-world_video_super-resolution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U2SJE6W3wT](https://openreview.net/forum?id=U2SJE6W3wT)  
 **代码**: 待确认  

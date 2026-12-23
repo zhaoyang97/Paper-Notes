@@ -13,8 +13,12 @@ tags:
   - "可操作反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_skill-attributes_for_transferable_assessment_in_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Skill-Attributes for Transferable Assessment in Video
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_skill-attributes_for_transferable_assessment_in_video/](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_skill-attributes_for_transferable_assessment_in_video/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.13993](https://arxiv.org/abs/2511.13993)  
 **代码**: [https://vision.cs.utexas.edu/projects/CrossTrainer/](https://vision.cs.utexas.edu/projects/CrossTrainer/)  

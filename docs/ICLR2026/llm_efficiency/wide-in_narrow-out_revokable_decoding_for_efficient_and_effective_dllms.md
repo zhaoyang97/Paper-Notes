@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wide-In, Narrow-Out: Revokable Decoding for Efficient and Effective DLLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms/](https://papernotes.org/ICLR2026/llm_efficiency/wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview / ICLR 2026 会议版](https://github.com/Feng-Hong/WINO-DLLM)  
 **代码**: https://github.com/Feng-Hong/WINO-DLLM (有)  

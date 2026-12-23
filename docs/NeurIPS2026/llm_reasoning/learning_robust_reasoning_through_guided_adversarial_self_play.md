@@ -13,8 +13,12 @@ tags:
   - "错误诊断与恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/learning_robust_reasoning_through_guided_adversarial_self_play/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Robust Reasoning through Guided Adversarial Self-Play
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/learning_robust_reasoning_through_guided_adversarial_self_play/](https://papernotes.org/NeurIPS2026/llm_reasoning/learning_robust_reasoning_through_guided_adversarial_self_play/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00173](https://arxiv.org/abs/2602.00173)  
 **OpenReview**: [https://openreview.net/forum?id=BiyhNYlJ62](https://openreview.net/forum?id=BiyhNYlJ62)  

@@ -13,8 +13,12 @@ tags:
   - "块内优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/fedharmony_harmonizing_heterogeneous_label_correlations_in_federated_multi-label/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedHarmony: Harmonizing Heterogeneous Label Correlations in Federated Multi-Label Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/fedharmony_harmonizing_heterogeneous_label_correlations_in_federated_multi-label/](https://papernotes.org/CVPR2026/optimization/fedharmony_harmonizing_heterogeneous_label_correlations_in_federated_multi-label/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.28024](https://arxiv.org/abs/2604.28024)  
 **代码**: 无  

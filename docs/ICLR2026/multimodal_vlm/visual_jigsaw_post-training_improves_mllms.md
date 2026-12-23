@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/visual_jigsaw_post-training_improves_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Jigsaw Post-Training Improves MLLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/visual_jigsaw_post-training_improves_mllms/](https://papernotes.org/ICLR2026/multimodal_vlm/visual_jigsaw_post-training_improves_mllms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tBf2SUzfZw](https://openreview.net/forum?id=tBf2SUzfZw)  
 **论文**: [Project Page](https://penghao-wu.github.io/visual_jigsaw/)  

@@ -13,8 +13,12 @@ tags:
   - "natural language interaction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/decomate_leveraging_generative_models_for_co-creative_svg_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomate: Leveraging Generative Models for Co-Creative SVG Animation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/decomate_leveraging_generative_models_for_co-creative_svg_animation/](https://papernotes.org/NeurIPS2025/image_generation/decomate_leveraging_generative_models_for_co-creative_svg_animation/)  
 **会议**: NeurIPS 2025 (GenProAI Workshop)  
 **arXiv**: [2511.06297](https://arxiv.org/abs/2511.06297)  
 **代码**: [HuggingFace Demo](https://huggingface.co/spaces/PrompTartLAB/Decomate)  

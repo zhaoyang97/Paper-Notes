@@ -13,8 +13,12 @@ tags:
   - "无损压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/efficient_learned_data_compression_via_dual-stream_feature_decoupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Learned Data Compression via Dual-Stream Feature Decoupling
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/efficient_learned_data_compression_via_dual-stream_feature_decoupling/](https://papernotes.org/ACL2026/model_compression/efficient_learned_data_compression_via_dual-stream_feature_decoupling/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.07239](https://arxiv.org/abs/2604.07239)  
 **代码**: [https://github.com/huidong-ma/FADE](https://github.com/huidong-ma/FADE)  

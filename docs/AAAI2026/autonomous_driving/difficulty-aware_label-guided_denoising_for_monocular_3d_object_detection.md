@@ -12,8 +12,12 @@ tags:
   - "DETR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/difficulty-aware_label-guided_denoising_for_monocular_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Difficulty-Aware Label-Guided Denoising for Monocular 3D Object Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/difficulty-aware_label-guided_denoising_for_monocular_3d_object_detection/](https://papernotes.org/AAAI2026/autonomous_driving/difficulty-aware_label-guided_denoising_for_monocular_3d_object_detection/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.13195](https://arxiv.org/abs/2511.13195)  
 **代码**: [lsy010857/MonoDLGD](https://github.com/lsy010857/MonoDLGD)  

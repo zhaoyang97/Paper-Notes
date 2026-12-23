@@ -13,8 +13,12 @@ tags:
   - "画外音"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/vintage_joint_video_and_text_conditioning_for_holistic_audio_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VinTAGe: Joint Video and Text Conditioning for Holistic Audio Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/vintage_joint_video_and_text_conditioning_for_holistic_audio_generation/](https://papernotes.org/CVPR2025/audio_speech/vintage_joint_video_and_text_conditioning_for_holistic_audio_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.10768](https://arxiv.org/abs/2412.10768)  
 **代码**: 待公开  

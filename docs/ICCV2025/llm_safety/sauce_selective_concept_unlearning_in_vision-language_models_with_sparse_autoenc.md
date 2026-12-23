@@ -13,8 +13,12 @@ tags:
   - "细粒度控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/sauce_selective_concept_unlearning_in_vision-language_models_with_sparse_autoenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAUCE: Selective Concept Unlearning in Vision-Language Models with Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/sauce_selective_concept_unlearning_in_vision-language_models_with_sparse_autoenc/](https://papernotes.org/ICCV2025/llm_safety/sauce_selective_concept_unlearning_in_vision-language_models_with_sparse_autoenc/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14530](https://arxiv.org/abs/2503.14530)  
 **代码**: 无  

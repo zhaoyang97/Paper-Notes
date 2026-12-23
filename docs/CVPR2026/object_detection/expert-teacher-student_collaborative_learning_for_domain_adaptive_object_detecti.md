@@ -13,8 +13,12 @@ tags:
   - "原型对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/expert-teacher-student_collaborative_learning_for_domain_adaptive_object_detecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expert-Teacher-Student Collaborative Learning for Domain Adaptive Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/expert-teacher-student_collaborative_learning_for_domain_adaptive_object_detecti/](https://papernotes.org/CVPR2026/object_detection/expert-teacher-student_collaborative_learning_for_domain_adaptive_object_detecti/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_Expert-Teacher-Student_Collaborative_Learning_for_Domain_Adaptive_Object_Detection_CVPR_2026_paper.html)  
 **代码**: 待确认  

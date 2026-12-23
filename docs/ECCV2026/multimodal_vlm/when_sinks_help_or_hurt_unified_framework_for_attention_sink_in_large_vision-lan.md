@@ -13,8 +13,12 @@ tags:
   - "LVLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/when_sinks_help_or_hurt_unified_framework_for_attention_sink_in_large_vision-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Sinks Help or Hurt: Unified Framework for Attention Sink in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/when_sinks_help_or_hurt_unified_framework_for_attention_sink_in_large_vision-lan/](https://papernotes.org/ECCV2026/multimodal_vlm/when_sinks_help_or_hurt_unified_framework_for_attention_sink_in_large_vision-lan/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.03316](https://arxiv.org/abs/2604.03316)  
 **代码**: [https://github.com/JH-GEECS/lsg_public](https://github.com/JH-GEECS/lsg_public) (待发布)  

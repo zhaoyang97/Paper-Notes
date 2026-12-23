@@ -13,8 +13,12 @@ tags:
   - "ICU决策支持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/advancing_safe_mechanical_ventilation_using_offline_rl_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Safe Mechanical Ventilation Using Offline RL With Hybrid Actions and Clinically Aligned Rewards
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/advancing_safe_mechanical_ventilation_using_offline_rl_with_/](https://papernotes.org/AAAI2026/medical_imaging/advancing_safe_mechanical_ventilation_using_offline_rl_with_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.14375v2](https://arxiv.org/abs/2506.14375v2)  
 **代码**: [有](https://github.com/NIMI-research/intellilung-advancing-mechanical-ventilation)  

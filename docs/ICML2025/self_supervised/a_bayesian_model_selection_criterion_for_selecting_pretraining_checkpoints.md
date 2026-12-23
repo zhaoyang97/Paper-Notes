@@ -14,8 +14,12 @@ tags:
   - "隐式正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/a_bayesian_model_selection_criterion_for_selecting_pretraining_checkpoints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Bayesian Model Selection Criterion for Selecting Pretraining Checkpoints
 
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/a_bayesian_model_selection_criterion_for_selecting_pretraining_checkpoints/](https://papernotes.org/ICML2025/self_supervised/a_bayesian_model_selection_criterion_for_selecting_pretraining_checkpoints/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.05612](https://arxiv.org/abs/2410.05612)  
 **代码**: 无  

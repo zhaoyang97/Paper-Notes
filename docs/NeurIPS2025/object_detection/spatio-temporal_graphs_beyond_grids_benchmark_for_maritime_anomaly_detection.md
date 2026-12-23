@@ -13,8 +13,12 @@ tags:
   - "AIS数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/spatio-temporal_graphs_beyond_grids_benchmark_for_maritime_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatio-Temporal Graphs Beyond Grids: Benchmark for Maritime Anomaly Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/spatio-temporal_graphs_beyond_grids_benchmark_for_maritime_anomaly_detection/](https://papernotes.org/NeurIPS2025/object_detection/spatio-temporal_graphs_beyond_grids_benchmark_for_maritime_anomaly_detection/)  
 **会议**: NeurIPS 2025 (Workshop: AI for Science)  
 **arXiv**: [2512.20086](https://arxiv.org/abs/2512.20086)  
 **代码**: 无  

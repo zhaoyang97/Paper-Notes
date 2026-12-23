@@ -13,8 +13,12 @@ tags:
   - "Mask2Former"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/cavis_context-aware_video_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAVIS: Context-Aware Video Instance Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/cavis_context-aware_video_instance_segmentation/](https://papernotes.org/ICCV2025/segmentation/cavis_context-aware_video_instance_segmentation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2407.03010](https://arxiv.org/abs/2407.03010)  
 **代码**: [https://github.com/seunghunlee918/cavis](https://github.com/seunghunlee918/cavis)  

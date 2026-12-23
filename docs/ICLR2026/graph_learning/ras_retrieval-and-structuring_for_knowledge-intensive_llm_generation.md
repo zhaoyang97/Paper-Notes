@@ -13,8 +13,12 @@ tags:
   - "LLM 生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/ras_retrieval-and-structuring_for_knowledge-intensive_llm_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAS: Retrieval-And-Structuring for Knowledge-Intensive LLM Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/ras_retrieval-and-structuring_for_knowledge-intensive_llm_generation/](https://papernotes.org/ICLR2026/graph_learning/ras_retrieval-and-structuring_for_knowledge-intensive_llm_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.10996](https://arxiv.org/abs/2502.10996)  
 **代码**: 有  

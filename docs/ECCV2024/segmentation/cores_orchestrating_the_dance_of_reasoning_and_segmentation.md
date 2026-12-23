@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoReS: Orchestrating the Dance of Reasoning and Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/](https://papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.05673](https://arxiv.org/abs/2404.05673)  
 **代码**: [https://chain-of-reasoning-and-segmentation.github.io](https://chain-of-reasoning-and-segmentation.github.io)  

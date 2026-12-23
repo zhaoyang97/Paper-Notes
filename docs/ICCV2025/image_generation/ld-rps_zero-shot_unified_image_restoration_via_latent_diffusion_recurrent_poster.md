@@ -13,8 +13,12 @@ tags:
   - "多模态先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/ld-rps_zero-shot_unified_image_restoration_via_latent_diffusion_recurrent_poster/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LD-RPS: Zero-Shot Unified Image Restoration via Latent Diffusion Recurrent Posterior Sampling
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/ld-rps_zero-shot_unified_image_restoration_via_latent_diffusion_recurrent_poster/](https://papernotes.org/ICCV2025/image_generation/ld-rps_zero-shot_unified_image_restoration_via_latent_diffusion_recurrent_poster/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.00790](https://arxiv.org/abs/2507.00790)  
 **代码**: [https://github.com/AMAP-ML/LD-RPS](https://github.com/AMAP-ML/LD-RPS)  

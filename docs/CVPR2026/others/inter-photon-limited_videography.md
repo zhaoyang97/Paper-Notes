@@ -12,8 +12,12 @@ tags:
   - "计算频闪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/inter-photon-limited_videography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inter-Photon-Limited Videography
 
+**网页版**: [https://papernotes.org/CVPR2026/others/inter-photon-limited_videography/](https://papernotes.org/CVPR2026/others/inter-photon-limited_videography/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Inter-Photon-Limited_Videography_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://www.dgp.toronto.edu/inter-photon)（未明确开源代码仓库）  

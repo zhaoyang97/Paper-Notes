@@ -13,8 +13,12 @@ tags:
   - "跨平台泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/a0_an_affordance-aware_hierarchical_model_for_general_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A0: An Affordance-Aware Hierarchical Model for General Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/a0_an_affordance-aware_hierarchical_model_for_general_robotic_manipulation/](https://papernotes.org/ICCV2025/image_generation/a0_an_affordance-aware_hierarchical_model_for_general_robotic_manipulation/)  
 **会议**: ICCV 2025  
 **代码**: [https://a-embodied.github.io/A0/](https://a-embodied.github.io/A0/)  
 **领域**: 图像生成  

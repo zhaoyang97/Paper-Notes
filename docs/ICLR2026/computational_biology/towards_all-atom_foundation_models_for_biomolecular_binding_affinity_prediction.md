@@ -13,8 +13,12 @@ tags:
   - "去噪预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/towards_all-atom_foundation_models_for_biomolecular_binding_affinity_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards All-atom Foundation Models for Biomolecular Binding Affinity Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/towards_all-atom_foundation_models_for_biomolecular_binding_affinity_prediction/](https://papernotes.org/ICLR2026/computational_biology/towards_all-atom_foundation_models_for_biomolecular_binding_affinity_prediction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=o0Qfsq1fK8](https://openreview.net/forum?id=o0Qfsq1fK8)  
 **代码**: https://github.com/VectorShi/ADiT  

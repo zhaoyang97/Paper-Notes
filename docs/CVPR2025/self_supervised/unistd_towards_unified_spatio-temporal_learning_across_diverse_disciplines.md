@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/unistd_towards_unified_spatio-temporal_learning_across_diverse_disciplines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSTD: Towards Unified Spatio-Temporal Learning Across Diverse Disciplines
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/unistd_towards_unified_spatio-temporal_learning_across_diverse_disciplines/](https://papernotes.org/CVPR2025/self_supervised/unistd_towards_unified_spatio-temporal_learning_across_diverse_disciplines/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20748](https://arxiv.org/abs/2503.20748)  
 **代码**: [https://github.com/1hunters/UniSTD](https://github.com/1hunters/UniSTD)  

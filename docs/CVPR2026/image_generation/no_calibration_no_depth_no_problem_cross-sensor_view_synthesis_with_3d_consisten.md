@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Calibration, No Depth, No Problem: Cross-Sensor View Synthesis with 3D Consistency
+
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/](https://papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/)  
 
 ## 基本信息
 

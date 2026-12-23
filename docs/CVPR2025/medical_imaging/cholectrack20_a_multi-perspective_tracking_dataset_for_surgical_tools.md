@@ -13,8 +13,12 @@ tags:
   - "多类多目标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/cholectrack20_a_multi-perspective_tracking_dataset_for_surgical_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CholecTrack20: A Multi-Perspective Tracking Dataset for Surgical Tools
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/cholectrack20_a_multi-perspective_tracking_dataset_for_surgical_tools/](https://papernotes.org/CVPR2025/medical_imaging/cholectrack20_a_multi-perspective_tracking_dataset_for_surgical_tools/)  
 **会议**: CVPR 2025  
 **arXiv**: [2312.07352](https://arxiv.org/abs/2312.07352)  
 **代码**: [GitHub](https://github.com/camma-public/cholectrack20)  

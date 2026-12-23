@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/explore_how_to_inject_beneficial_noise_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explore How to Inject Beneficial Noise in MLLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/explore_how_to_inject_beneficial_noise_in_mllms/](https://papernotes.org/AAAI2026/multimodal_vlm/explore_how_to_inject_beneficial_noise_in_mllms/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12917](https://arxiv.org/abs/2511.12917)  
 **代码**: [https://github.com/zhuruishu0848/MuNG](https://github.com/zhuruishu0848/MuNG)  

@@ -13,8 +13,12 @@ tags:
   - "高频保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/self-supervised_multiplex_consensus_mamba_for_general_image_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-supervised Multiplex Consensus Mamba for General Image Fusion
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/self-supervised_multiplex_consensus_mamba_for_general_image_fusion/](https://papernotes.org/AAAI2026/medical_imaging/self-supervised_multiplex_consensus_mamba_for_general_image_fusion/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.20921](https://arxiv.org/abs/2512.20921)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/thera_thermal-aware_visual-language_prompting_for_controllable_rgb-to-thermal_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TherA: Thermal-Aware Visual-Language Prompting for Controllable RGB-to-Thermal Infrared Translation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/thera_thermal-aware_visual-language_prompting_for_controllable_rgb-to-thermal_in/](https://papernotes.org/CVPR2026/image_generation/thera_thermal-aware_visual-language_prompting_for_controllable_rgb-to-thermal_in/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_TherA_Thermal-Aware_Visual-Language_Prompting_for_Controllable_RGB-to-Thermal_Infrared_Translation_CVPR_2026_paper.html)  
 **代码**: https://github.com/donkeymouse/TherA  

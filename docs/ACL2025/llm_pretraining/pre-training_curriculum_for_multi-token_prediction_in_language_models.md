@@ -13,8 +13,12 @@ tags:
   - "小语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/pre-training_curriculum_for_multi-token_prediction_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pre-Training Curriculum for Multi-Token Prediction in Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/pre-training_curriculum_for_multi-token_prediction_in_language_models/](https://papernotes.org/ACL2025/llm_pretraining/pre-training_curriculum_for_multi-token_prediction_in_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.22757](https://arxiv.org/abs/2505.22757)  
 **代码**: [https://github.com/aynetdia/mtp_curriculum](https://github.com/aynetdia/mtp_curriculum)  

@@ -13,8 +13,12 @@ tags:
   - "modality gap"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/synthetic_perception_can_generated_images_unlock_latent_visual_prior_for_text-ce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Perception: Can Generated Images Unlock Latent Visual Prior for Text-Centric Reasoning?
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/synthetic_perception_can_generated_images_unlock_latent_visual_prior_for_text-ce/](https://papernotes.org/ICML2025/image_generation/synthetic_perception_can_generated_images_unlock_latent_visual_prior_for_text-ce/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.17623](https://arxiv.org/abs/2506.17623)  
 **代码**: 待发布  

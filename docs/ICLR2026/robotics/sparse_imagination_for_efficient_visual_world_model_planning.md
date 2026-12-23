@@ -15,8 +15,12 @@ tags:
   - "planning efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/sparse_imagination_for_efficient_visual_world_model_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Imagination for Efficient Visual World Model Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/sparse_imagination_for_efficient_visual_world_model_planning/](https://papernotes.org/ICLR2026/robotics/sparse_imagination_for_efficient_visual_world_model_planning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.01392](https://arxiv.org/abs/2506.01392)  
 **代码**: 无（基于 DINO-WM 框架）  

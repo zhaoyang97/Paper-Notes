@@ -13,8 +13,12 @@ tags:
   - "迭代复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/the_potential_of_second-order_optimization_for_llms_a_study_with_full_gauss-newt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Potential of Second-Order Optimization for LLMs: A Study with Full Gauss-Newton
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/the_potential_of_second-order_optimization_for_llms_a_study_with_full_gauss-newt/](https://papernotes.org/ICLR2026/optimization/the_potential_of_second-order_optimization_for_llms_a_study_with_full_gauss-newt/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yxEop1S5le](https://openreview.net/forum?id=yxEop1S5le)  
 **代码**: https://github.com/natalieabreu/full-gauss-newton  

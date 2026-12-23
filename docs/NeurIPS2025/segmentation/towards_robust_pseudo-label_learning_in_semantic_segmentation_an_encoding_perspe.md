@@ -12,8 +12,12 @@ tags:
   - "半监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/towards_robust_pseudo-label_learning_in_semantic_segmentation_an_encoding_perspe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Pseudo-Label Learning in Semantic Segmentation: An Encoding Perspective
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/towards_robust_pseudo-label_learning_in_semantic_segmentation_an_encoding_perspe/](https://papernotes.org/NeurIPS2025/segmentation/towards_robust_pseudo-label_learning_in_semantic_segmentation_an_encoding_perspe/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.06870](https://arxiv.org/abs/2512.06870)  
 **代码**: [https://github.com/Woof6/ECOCSeg](https://github.com/Woof6/ECOCSeg)  

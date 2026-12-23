@@ -13,8 +13,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_to_focus_prioritizing_informative_histories_with_structured_attention_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Focus: Prioritizing Informative Histories with Structured Attention Mechanisms in Partially Observable Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_to_focus_prioritizing_informative_histories_with_structured_attention_m/](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_to_focus_prioritizing_informative_histories_with_structured_attention_m/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.06946](https://arxiv.org/abs/2511.06946)  
 **代码**: [GitHub](https://github.com/daniallegue/learning-to-focus)  

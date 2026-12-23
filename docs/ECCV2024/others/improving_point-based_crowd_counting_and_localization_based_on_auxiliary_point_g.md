@@ -12,8 +12,12 @@ tags:
   - "隐式特征插值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/improving_point-based_crowd_counting_and_localization_based_on_auxiliary_point_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Point-based Crowd Counting and Localization Based on Auxiliary Point Guidance
 
+**网页版**: [https://papernotes.org/ECCV2024/others/improving_point-based_crowd_counting_and_localization_based_on_auxiliary_point_g/](https://papernotes.org/ECCV2024/others/improving_point-based_crowd_counting_and_localization_based_on_auxiliary_point_g/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.10589](https://arxiv.org/abs/2405.10589)  
 **代码**: 论文中提及将公开  

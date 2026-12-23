@@ -13,8 +13,12 @@ tags:
   - "Edge Deployment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/fastdraft_how_to_train_your_draft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastDraft: How to Train Your Draft
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/fastdraft_how_to_train_your_draft/](https://papernotes.org/ACL2025/llm_efficiency/fastdraft_how_to_train_your_draft/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.11055](https://arxiv.org/abs/2411.11055)  
 **代码**: 无（Intel Labs 内部实现）  

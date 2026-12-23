@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/erecu_pseudolabel_evolution_unsupervised_camouflage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EReCu: Pseudo-label Evolution Fusion and Refinement with Multi-Cue Learning for Unsupervised Camouflage Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/erecu_pseudolabel_evolution_unsupervised_camouflage/](https://papernotes.org/CVPR2026/segmentation/erecu_pseudolabel_evolution_unsupervised_camouflage/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.11521](https://arxiv.org/abs/2603.11521)  
 **代码**: [GitHub](https://github.com/JSLiam94/EReCu)  

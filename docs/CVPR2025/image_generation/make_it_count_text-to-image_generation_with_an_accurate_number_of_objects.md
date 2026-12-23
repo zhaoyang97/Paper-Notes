@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/make_it_count_text-to-image_generation_with_an_accurate_number_of_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Make It Count: Text-to-Image Generation with an Accurate Number of Objects
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/make_it_count_text-to-image_generation_with_an_accurate_number_of_objects/](https://papernotes.org/CVPR2025/image_generation/make_it_count_text-to-image_generation_with_an_accurate_number_of_objects/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.10210](https://arxiv.org/abs/2406.10210)  
 **代码**: 有 (项目主页)  

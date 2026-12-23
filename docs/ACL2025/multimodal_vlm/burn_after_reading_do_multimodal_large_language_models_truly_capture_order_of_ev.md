@@ -13,8 +13,12 @@ tags:
   - "多模态大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/burn_after_reading_do_multimodal_large_language_models_truly_capture_order_of_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Burn After Reading: Do Multimodal Large Language Models Truly Capture Order of Events in Image Sequences?
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/burn_after_reading_do_multimodal_large_language_models_truly_capture_order_of_ev/](https://papernotes.org/ACL2025/multimodal_vlm/burn_after_reading_do_multimodal_large_language_models_truly_capture_order_of_ev/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.10415](https://arxiv.org/abs/2506.10415)  
 **代码**: [GitHub](https://github.com/yjsong22/TempVS)  

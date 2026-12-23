@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/where_does_vision_meet_language_understanding_and_refining_visual_fusion_in_mllm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Does Vision Meet Language? Understanding and Refining Visual Fusion in MLLMs via Contrastive Attention
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/where_does_vision_meet_language_understanding_and_refining_visual_fusion_in_mllm/](https://papernotes.org/CVPR2026/multimodal_vlm/where_does_vision_meet_language_understanding_and_refining_visual_fusion_in_mllm/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_Where_Does_Vision_Meet_Language_Understanding_and_Refining_Visual_Fusion_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "认知脚手架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/what_really_improves_mathematical_reasoning_structured_reasoning_signals_beyond_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Really Improves Mathematical Reasoning: Structured Reasoning Signals Beyond Pure Code
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/what_really_improves_mathematical_reasoning_structured_reasoning_signals_beyond_/](https://papernotes.org/ICML2026/llm_reasoning/what_really_improves_mathematical_reasoning_structured_reasoning_signals_beyond_/)  
 **会议**: ICML2026  
 **arXiv**: [2605.19762](https://arxiv.org/abs/2605.19762)  
 **代码**: 匿名仓库，缓存未提供公开 URL  

@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/training-free_bayesianization_for_low-rank_adapters_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Bayesianization for Low-Rank Adapters of Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/training-free_bayesianization_for_low-rank_adapters_of_large_language_models/](https://papernotes.org/NeurIPS2025/optimization/training-free_bayesianization_for_low-rank_adapters_of_large_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.05723](https://arxiv.org/abs/2412.05723)  
 **代码**: [https://github.com/Wang-ML-Lab/bayesian-peft](https://github.com/Wang-ML-Lab/bayesian-peft)  

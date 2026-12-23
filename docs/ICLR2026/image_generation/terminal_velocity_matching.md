@@ -13,8 +13,12 @@ tags:
   - "JVP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/terminal_velocity_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Terminal Velocity Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/terminal_velocity_matching/](https://papernotes.org/ICLR2026/image_generation/terminal_velocity_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=plISxvVf6j](https://openreview.net/forum?id=plISxvVf6j)  
 **代码**: 无（文本到图像大规模结果见 lumalabs.ai/blog/engineering/tvm）  

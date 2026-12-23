@@ -13,8 +13,12 @@ tags:
   - "proper learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/computable_universal_online_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computable Universal Online Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/computable_universal_online_learning/](https://papernotes.org/NeurIPS2025/learning_theory/computable_universal_online_learning/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2510.18352](https://arxiv.org/abs/2510.18352)  
 **代码**: 无（纯理论工作）  

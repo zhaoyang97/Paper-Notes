@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/ktae_a_model-free_algorithm_to_key-tokens_advantage_estimation_in_mathematical_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KTAE: A Model-Free Algorithm to Key-Tokens Advantage Estimation in Mathematical Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/ktae_a_model-free_algorithm_to_key-tokens_advantage_estimation_in_mathematical_r/](https://papernotes.org/NeurIPS2025/llm_reasoning/ktae_a_model-free_algorithm_to_key-tokens_advantage_estimation_in_mathematical_r/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16826](https://arxiv.org/abs/2505.16826)  
 **代码**: [GitHub](https://github.com/ZNLP/KTAE)  

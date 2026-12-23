@@ -13,8 +13,12 @@ tags:
   - "抓取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/any3d-vla_enhancing_vla_robustness_via_diverse_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any3D-VLA: Enhancing VLA Robustness via Diverse Point Clouds
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/any3d-vla_enhancing_vla_robustness_via_diverse_point_clouds/](https://papernotes.org/ICML2026/multimodal_vlm/any3d-vla_enhancing_vla_robustness_via_diverse_point_clouds/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.00807](https://arxiv.org/abs/2602.00807)  
 **代码**: https://xianzhefan.github.io/Any3D-VLA.github.io  

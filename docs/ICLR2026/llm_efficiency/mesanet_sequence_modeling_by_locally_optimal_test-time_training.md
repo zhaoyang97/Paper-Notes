@@ -14,8 +14,12 @@ tags:
   - "动态测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/mesanet_sequence_modeling_by_locally_optimal_test-time_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MesaNet: Sequence Modeling by Locally Optimal Test-Time Training
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/mesanet_sequence_modeling_by_locally_optimal_test-time_training/](https://papernotes.org/ICLR2026/llm_efficiency/mesanet_sequence_modeling_by_locally_optimal_test-time_training/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xa3OnTb6c3](https://openreview.net/forum?id=xa3OnTb6c3)  
 **代码**: 待确认  

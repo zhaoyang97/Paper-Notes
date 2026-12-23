@@ -13,8 +13,12 @@ tags:
   - "逆事实效用奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/auto_dreamer_learning_offline_memory_consolidation_for_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-Dreamer: Learning Offline Memory Consolidation for Language Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/auto_dreamer_learning_offline_memory_consolidation_for_language_agents/](https://papernotes.org/NeurIPS2026/llm_agent/auto_dreamer_learning_offline_memory_consolidation_for_language_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20616](https://arxiv.org/abs/2605.20616)  
 **OpenReview**: [https://openreview.net/forum?id=SR1n2zkaBO](https://openreview.net/forum?id=SR1n2zkaBO)  

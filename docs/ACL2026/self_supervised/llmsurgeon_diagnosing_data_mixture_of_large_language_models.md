@@ -13,8 +13,12 @@ tags:
   - "黑盒审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/self_supervised/llmsurgeon_diagnosing_data_mixture_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMSurgeon: Diagnosing Data Mixture of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/self_supervised/llmsurgeon_diagnosing_data_mixture_of_large_language_models/](https://papernotes.org/ACL2026/self_supervised/llmsurgeon_diagnosing_data_mixture_of_large_language_models/)  
 **会议**: ACL2026  
 **arXiv**: [2605.30348](https://arxiv.org/abs/2605.30348)  
 **代码**: 论文标注 Code & Data: LLMSurgeon，缓存未给出具体 URL  

@@ -14,8 +14,12 @@ tags:
   - "多轮对话推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/in-place_feedback_reliable_refinement_for_multi-turn_expert-llm_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Place Feedback: Reliable Refinement for Multi-Turn Expert-LLM Collaboration
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/in-place_feedback_reliable_refinement_for_multi-turn_expert-llm_collaboration/](https://papernotes.org/EMNLP2026/llm_reasoning/in-place_feedback_reliable_refinement_for_multi-turn_expert-llm_collaboration/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1338/)  
 **领域**: LLM 推理  

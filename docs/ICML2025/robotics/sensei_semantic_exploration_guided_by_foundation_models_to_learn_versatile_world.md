@@ -14,8 +14,12 @@ tags:
   - "DreamerV3"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/sensei_semantic_exploration_guided_by_foundation_models_to_learn_versatile_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SENSEI: Semantic Exploration Guided by Foundation Models to Learn Versatile World Models
 
+**网页版**: [https://papernotes.org/ICML2025/robotics/sensei_semantic_exploration_guided_by_foundation_models_to_learn_versatile_world/](https://papernotes.org/ICML2025/robotics/sensei_semantic_exploration_guided_by_foundation_models_to_learn_versatile_world/)  
 **会议**: ICML2025  
 **arXiv**: [2503.01584](https://arxiv.org/abs/2503.01584)  
 **代码**: [项目主页](https://sites.google.com/view/sensei-paper)  

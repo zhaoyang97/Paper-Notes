@@ -13,8 +13,12 @@ tags:
   - "SVD杠杆度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PACE: A Proxy for Agentic Capability Evaluation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/](https://papernotes.org/NeurIPS2026/llm_agent/pace_a_proxy_for_agentic_capability_evaluation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.02032](https://arxiv.org/abs/2607.02032)  
 **OpenReview**: [https://openreview.net/forum?id=tkOFdQaXLa](https://openreview.net/forum?id=tkOFdQaXLa)  

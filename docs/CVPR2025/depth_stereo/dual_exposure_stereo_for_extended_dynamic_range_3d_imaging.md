@@ -7,7 +7,12 @@ tags:
   - "深度、法线与立体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_for_extended_dynamic_range_3d_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Exposure Stereo for Extended Dynamic Range 3D Imaging
+
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_for_extended_dynamic_range_3d_imaging/](https://papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_for_extended_dynamic_range_3d_imaging/)  
 
 ## 一句话总结
 

@@ -13,8 +13,12 @@ tags:
   - "可复现性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/appl_a_prompt_programming_language_for_harmonious_integration_of_programs_and_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APPL: A Prompt Programming Language for Harmonious Integration of Programs and Large Language Model Prompts
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/appl_a_prompt_programming_language_for_harmonious_integration_of_programs_and_la/](https://papernotes.org/ACL2025/llm_nlp/appl_a_prompt_programming_language_for_harmonious_integration_of_programs_and_la/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.13161](https://arxiv.org/abs/2406.13161)  
 **代码**: [https://github.com/appl-team/appl](https://github.com/appl-team/appl)  

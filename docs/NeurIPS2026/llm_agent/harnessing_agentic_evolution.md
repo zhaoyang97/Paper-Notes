@@ -13,8 +13,12 @@ tags:
   - "开放式优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/harnessing_agentic_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Agentic Evolution
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/harnessing_agentic_evolution/](https://papernotes.org/NeurIPS2026/llm_agent/harnessing_agentic_evolution/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13821](https://arxiv.org/abs/2605.13821)  
 **领域**: LLM Agent  

@@ -14,8 +14,12 @@ tags:
   - "对齐损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/alignment-enhanced_integration_of_connectivity_and_spectral_sparsity_in_dynamic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment-Enhanced Integration of Connectivity and Spectral Sparsity in Dynamic Sparse Training of LLM
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/alignment-enhanced_integration_of_connectivity_and_spectral_sparsity_in_dynamic_/](https://papernotes.org/ICLR2026/model_compression/alignment-enhanced_integration_of_connectivity_and_spectral_sparsity_in_dynamic_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jZplmg7Ad9](https://openreview.net/forum?id=jZplmg7Ad9)  
 **代码**: 补充材料中提供（未公开仓库链接）  

@@ -13,8 +13,12 @@ tags:
   - "Hilbert 空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/functional_mean_flow_in_hilbert_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functional Mean Flow in Hilbert Space
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/functional_mean_flow_in_hilbert_space/](https://papernotes.org/CVPR2026/image_generation/functional_mean_flow_in_hilbert_space/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Functional_Mean_Flow_in_Hilbert_Space_CVPR_2026_paper.html)  
 **代码**: 未公开  

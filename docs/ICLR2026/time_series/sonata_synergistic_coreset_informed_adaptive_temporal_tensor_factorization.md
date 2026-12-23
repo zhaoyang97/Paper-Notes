@@ -13,8 +13,12 @@ tags:
   - "贝叶斯流式推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/sonata_synergistic_coreset_informed_adaptive_temporal_tensor_factorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SONATA: Synergistic Coreset Informed Adaptive Temporal Tensor Factorization
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/sonata_synergistic_coreset_informed_adaptive_temporal_tensor_factorization/](https://papernotes.org/ICLR2026/time_series/sonata_synergistic_coreset_informed_adaptive_temporal_tensor_factorization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P1PZBR6a4S](https://openreview.net/forum?id=P1PZBR6a4S)  
 **代码**: https://github.com/Applied-Machine-Learning-Lab/ICLR2026_SONATA  

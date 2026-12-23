@@ -13,8 +13,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/adversarial_déjà_vu_jailbreak_dictionary_learning_for_stronger_generalization_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Déjà Vu: Jailbreak Dictionary Learning for Stronger Generalization to Unseen Attacks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/adversarial_déjà_vu_jailbreak_dictionary_learning_for_stronger_generalization_to/](https://papernotes.org/ICLR2026/llm_safety/adversarial_déjà_vu_jailbreak_dictionary_learning_for_stronger_generalization_to/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WFo8P1gQBh](https://openreview.net/forum?id=WFo8P1gQBh)  
 **代码**: [项目主页](https://mahavirdabas18.github.io/adversarial_deja_vu/)  

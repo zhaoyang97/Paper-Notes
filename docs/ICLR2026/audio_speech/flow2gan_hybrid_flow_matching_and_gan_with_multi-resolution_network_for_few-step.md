@@ -13,8 +13,12 @@ tags:
   - "少步推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/flow2gan_hybrid_flow_matching_and_gan_with_multi-resolution_network_for_few-step/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow2GAN: Hybrid Flow Matching and GAN with Multi-Resolution Network for Few-step High-Fidelity Audio Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/flow2gan_hybrid_flow_matching_and_gan_with_multi-resolution_network_for_few-step/](https://papernotes.org/ICLR2026/audio_speech/flow2gan_hybrid_flow_matching_and_gan_with_multi-resolution_network_for_few-step/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.23278](https://arxiv.org/abs/2512.23278)  
 **代码**: [GitHub](https://github.com/k2-fsa/Flow2GAN)  

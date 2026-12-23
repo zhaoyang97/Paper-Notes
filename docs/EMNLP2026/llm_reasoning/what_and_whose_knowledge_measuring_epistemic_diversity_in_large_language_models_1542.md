@@ -14,8 +14,12 @@ tags:
   - "跨文化知识表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/what_and_whose_knowledge_measuring_epistemic_diversity_in_large_language_models_1542/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What and Whose Knowledge? Measuring Epistemic Diversity in Large Language Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/what_and_whose_knowledge_measuring_epistemic_diversity_in_large_language_models_1542/](https://papernotes.org/EMNLP2026/llm_reasoning/what_and_whose_knowledge_measuring_epistemic_diversity_in_large_language_models_1542/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1542/)  
 **代码**: [https://github.com/dwright37/llm-knowledge](https://github.com/dwright37/llm-knowledge)  

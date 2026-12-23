@@ -12,8 +12,12 @@ tags:
   - "Integrated Gradients"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delta-XAI: A Unified Framework for Explaining Prediction Changes in Online Time Series Monitoring
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s/](https://papernotes.org/ICLR2026/time_series/delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.23036](https://arxiv.org/abs/2511.23036)  
 **代码**: [Anonymous GitHub](https://anonymous.4open.science/r/Delta-XAI)  

@@ -14,8 +14,12 @@ tags:
   - "sim-to-real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/reasoning_in_visual_navigation_of_end-to-end_trained_agents_a_dynamical_systems_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning in Visual Navigation of End-to-end Trained Agents: A Dynamical Systems Approach
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/reasoning_in_visual_navigation_of_end-to-end_trained_agents_a_dynamical_systems_/](https://papernotes.org/CVPR2025/robotics/reasoning_in_visual_navigation_of_end-to-end_trained_agents_a_dynamical_systems_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08306](https://arxiv.org/abs/2503.08306)  
 **代码**: [项目主页](https://visual-navigation-reasoning.github.io)  

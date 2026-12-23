@@ -14,8 +14,12 @@ tags:
   - "欠参数化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/specialization_after_generalization_towards_understanding_test-time_training_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Specialization after Generalization: Towards Understanding Test-Time Training in Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/specialization_after_generalization_towards_understanding_test-time_training_in_/](https://papernotes.org/NeurIPS2025/interpretability/specialization_after_generalization_towards_understanding_test-time_training_in_/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2509.24510](https://arxiv.org/abs/2509.24510)  
 **作者**: Jonas Hübotter, Patrik Wolf, Alexander Shevchenko, Dennis Jüni, Andreas Krause, Gil Kur (ETH Zürich, MPI)  

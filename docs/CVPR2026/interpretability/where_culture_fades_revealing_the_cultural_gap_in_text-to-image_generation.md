@@ -13,8 +13,12 @@ tags:
   - "CultureBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/where_culture_fades_revealing_the_cultural_gap_in_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Culture Fades: Revealing the Cultural Gap in Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/where_culture_fades_revealing_the_cultural_gap_in_text-to-image_generation/](https://papernotes.org/CVPR2026/interpretability/where_culture_fades_revealing_the_cultural_gap_in_text-to-image_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Where_Culture_Fades_Revealing_the_Cultural_Gap_in_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **代码**: 无  

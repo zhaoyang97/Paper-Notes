@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/code_aesthetics_with_agentic_reward_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Code Aesthetics with Agentic Reward Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/code_aesthetics_with_agentic_reward_feedback/](https://papernotes.org/ICLR2026/code_intelligence/code_aesthetics_with_agentic_reward_feedback/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q87kwGI6bx](https://openreview.net/forum?id=Q87kwGI6bx)  
 **论文**: [Project Page](https://bangx7.github.io/code-aesthetics)  

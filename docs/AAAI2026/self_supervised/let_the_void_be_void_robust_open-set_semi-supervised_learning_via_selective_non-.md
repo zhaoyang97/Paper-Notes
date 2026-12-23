@@ -13,8 +13,12 @@ tags:
   - "原型学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/let_the_void_be_void_robust_open-set_semi-supervised_learning_via_selective_non-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let the Void Be Void: Robust Open-Set Semi-Supervised Learning via Selective Non-Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/let_the_void_be_void_robust_open-set_semi-supervised_learning_via_selective_non-/](https://papernotes.org/AAAI2026/self_supervised/let_the_void_be_void_robust_open-set_semi-supervised_learning_via_selective_non-/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.12569](https://arxiv.org/abs/2504.12569)  
 **代码**: 无  

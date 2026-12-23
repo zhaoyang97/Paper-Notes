@@ -13,8 +13,12 @@ tags:
   - "Quantisation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/hierarchicalprune_position-aware_compression_for_large-scale_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HierarchicalPrune: Position-Aware Compression for Large-Scale Diffusion Models
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/hierarchicalprune_position-aware_compression_for_large-scale_diffusion_models/](https://papernotes.org/AAAI2026/image_generation/hierarchicalprune_position-aware_compression_for_large-scale_diffusion_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.04663](https://arxiv.org/abs/2508.04663)  
 **代码**: 无  

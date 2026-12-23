@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/a_layer-wise_analysis_of_supervised_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Layer-wise Analysis of Supervised Fine-Tuning
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/a_layer-wise_analysis_of_supervised_fine-tuning/](https://papernotes.org/ACL2026/model_compression/a_layer-wise_analysis_of_supervised_fine-tuning/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.11838](https://arxiv.org/abs/2604.11838)  
 **代码**: [GitHub](https://github.com/lshowway/base)  

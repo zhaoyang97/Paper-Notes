@@ -13,8 +13,12 @@ tags:
   - "dataset"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/omni-ieeg_a_large-scale_comprehensive_ieeg_dataset_and_benchmark_for_epilepsy_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-iEEG: A Large-Scale, Comprehensive iEEG Dataset and Benchmark for Epilepsy Research
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/omni-ieeg_a_large-scale_comprehensive_ieeg_dataset_and_benchmark_for_epilepsy_re/](https://papernotes.org/ICLR2026/time_series/omni-ieeg_a_large-scale_comprehensive_ieeg_dataset_and_benchmark_for_epilepsy_re/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.16072](https://arxiv.org/abs/2602.16072)  
 **代码**: [omni-ieeg.github.io/omni-ieeg](https://omni-ieeg.github.io/omni-ieeg/)  

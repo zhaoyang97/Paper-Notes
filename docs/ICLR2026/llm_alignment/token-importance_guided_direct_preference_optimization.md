@@ -13,8 +13,12 @@ tags:
   - "细粒度对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/token-importance_guided_direct_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token-Importance Guided Direct Preference Optimization (TI-DPO)
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/token-importance_guided_direct_preference_optimization/](https://papernotes.org/ICLR2026/llm_alignment/token-importance_guided_direct_preference_optimization/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2505.19653](https://arxiv.org/abs/2505.19653)  
 **代码**: [https://github.com/gracefulning/TIDPO](https://github.com/gracefulning/TIDPO)  

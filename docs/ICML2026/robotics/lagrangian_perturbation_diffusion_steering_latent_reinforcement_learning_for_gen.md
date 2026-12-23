@@ -13,8 +13,12 @@ tags:
   - "模式坍缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/lagrangian_perturbation_diffusion_steering_latent_reinforcement_learning_for_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lagrangian Perturbation Diffusion Steering: Latent Reinforcement Learning for Generative Policies
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/lagrangian_perturbation_diffusion_steering_latent_reinforcement_learning_for_gen/](https://papernotes.org/ICML2026/robotics/lagrangian_perturbation_diffusion_steering_latent_reinforcement_learning_for_gen/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01151](https://arxiv.org/abs/2606.01151)  
 **代码**: https://sites.google.com/view/lp-ds/home (project page)  

@@ -13,8 +13,12 @@ tags:
   - "向量场插值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mass Conservation on Rails – Rethinking Physics-Informed Learning of Ice Flow Vector Fields
 
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v/](https://papernotes.org/NeurIPS2025/remote_sensing/mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.06286](https://arxiv.org/abs/2510.06286)  
 **代码**: [GitHub](https://github.com/kimbente/mass_conservation_on_rails)  

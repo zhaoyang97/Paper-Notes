@@ -13,8 +13,12 @@ tags:
   - "数据特性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/what_makes_a_good_dataset_for_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes a Good Dataset for Knowledge Distillation?
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/what_makes_a_good_dataset_for_knowledge_distillation/](https://papernotes.org/CVPR2025/model_compression/what_makes_a_good_dataset_for_knowledge_distillation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.12817](https://arxiv.org/abs/2411.12817)  
 **代码**: [https://github.com/osu-cvl/good-kd-dataset](https://github.com/osu-cvl/good-kd-dataset)  

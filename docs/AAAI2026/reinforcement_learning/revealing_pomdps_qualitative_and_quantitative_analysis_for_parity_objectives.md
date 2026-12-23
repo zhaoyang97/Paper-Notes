@@ -13,8 +13,12 @@ tags:
   - "定量分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/revealing_pomdps_qualitative_and_quantitative_analysis_for_parity_objectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revealing POMDPs: Qualitative and Quantitative Analysis for Parity Objectives
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/revealing_pomdps_qualitative_and_quantitative_analysis_for_parity_objectives/](https://papernotes.org/AAAI2026/reinforcement_learning/revealing_pomdps_qualitative_and_quantitative_analysis_for_parity_objectives/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13134](https://arxiv.org/abs/2511.13134)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeSieve: From Heuristics to Experience in Progressive Pruning for LLM-based Multi-Agent Communication
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/](https://papernotes.org/AAAI2026/llm_agent/safesieve_from_heuristics_to_experience_in_progressive_pruning_for_llm-based_mul/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.11733](https://arxiv.org/abs/2508.11733)  
 **代码**: [https://github.com/csgen/SafeSieve](https://github.com/csgen/SafeSieve)  

@@ -13,8 +13,12 @@ tags:
   - "基准作弊"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/hidden_measurement_error_in_llm_pipelines_distorts_annotation_evaluation_and_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hidden Measurement Error in LLM Pipelines Distorts Annotation, Evaluation, and Benchmarking
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/hidden_measurement_error_in_llm_pipelines_distorts_annotation_evaluation_and_ben/](https://papernotes.org/NeurIPS2026/llm_evaluation/hidden_measurement_error_in_llm_pipelines_distorts_annotation_evaluation_and_ben/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.11581](https://arxiv.org/abs/2604.11581)  
 **代码**: [https://github.com/SolomonMg/totalevalerror](https://github.com/SolomonMg/totalevalerror)  

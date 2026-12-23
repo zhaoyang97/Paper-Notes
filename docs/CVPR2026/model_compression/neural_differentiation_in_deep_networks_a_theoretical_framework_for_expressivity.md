@@ -13,8 +13,12 @@ tags:
   - "可证明误差界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/neural_differentiation_in_deep_networks_a_theoretical_framework_for_expressivity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Differentiation in Deep Networks: A Theoretical Framework for Expressivity and Representational Diversity
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/neural_differentiation_in_deep_networks_a_theoretical_framework_for_expressivity/](https://papernotes.org/CVPR2026/model_compression/neural_differentiation_in_deep_networks_a_theoretical_framework_for_expressivity/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Neural_Differentiation_in_Deep_Networks_A_Theoretical_Framework_for_Expressivity_CVPR_2026_paper.html)  
 **领域**: 模型压缩 / 网络剪枝 / 表达力理论  

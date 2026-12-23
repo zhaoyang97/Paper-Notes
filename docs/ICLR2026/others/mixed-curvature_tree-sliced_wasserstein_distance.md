@@ -12,8 +12,12 @@ tags:
   - "测地线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/mixed-curvature_tree-sliced_wasserstein_distance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixed-Curvature Tree-Sliced Wasserstein Distance
 
+**网页版**: [https://papernotes.org/ICLR2026/others/mixed-curvature_tree-sliced_wasserstein_distance/](https://papernotes.org/ICLR2026/others/mixed-curvature_tree-sliced_wasserstein_distance/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e439wJl5sT](https://openreview.net/forum?id=e439wJl5sT)  
 **代码**: 随附补充材料  

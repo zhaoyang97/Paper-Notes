@@ -14,8 +14,12 @@ tags:
   - "约束推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/generative_models_enhanced_by_sequence_labelling_and_aspect_code_switching_improve_cross_lingual_aspect_based_sentiment_analysis_1531/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Models Enhanced by Sequence Labelling and Aspect-Code Switching Improve Cross-lingual Aspect-Based Sentiment Analysis
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/generative_models_enhanced_by_sequence_labelling_and_aspect_code_switching_improve_cross_lingual_aspect_based_sentiment_analysis_1531/](https://papernotes.org/EMNLP2026/llm_reasoning/generative_models_enhanced_by_sequence_labelling_and_aspect_code_switching_improve_cross_lingual_aspect_based_sentiment_analysis_1531/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1531/)  
 **领域**: LLM 推理  

@@ -13,8 +13,12 @@ tags:
   - "LLM对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/counterfactual_reasoning_for_steerable_pluralistic_value_alignment_of_large_lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Reasoning for Steerable Pluralistic Value Alignment of Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/counterfactual_reasoning_for_steerable_pluralistic_value_alignment_of_large_lang/](https://papernotes.org/NeurIPS2025/causal_inference/counterfactual_reasoning_for_steerable_pluralistic_value_alignment_of_large_lang/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2510.18526](https://arxiv.org/abs/2510.18526)  
 **代码**: 待确认  

@@ -12,8 +12,12 @@ tags:
   - "EDA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/deeprwcap_neural-guided_random-walk_capacitance_solver_for_ic_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepRWCap: Neural-Guided Random-Walk Capacitance Solver for IC Design
 
+**网页版**: [https://papernotes.org/AAAI2026/others/deeprwcap_neural-guided_random-walk_capacitance_solver_for_ic_design/](https://papernotes.org/AAAI2026/others/deeprwcap_neural-guided_random-walk_capacitance_solver_for_ic_design/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06831](https://arxiv.org/abs/2511.06831)  
 **代码**: [github.com/THU-numbda/deepRWCap](https://github.com/THU-numbda/deepRWCap)  

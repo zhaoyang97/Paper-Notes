@@ -13,8 +13,12 @@ tags:
   - "类别数估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/bures-isotropy_alignment_manifold_learning_of_generalized_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bures-Isotropy Alignment: Manifold Learning of Generalized Category Discovery
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/bures-isotropy_alignment_manifold_learning_of_generalized_category_discovery/](https://papernotes.org/ICLR2026/self_supervised/bures-isotropy_alignment_manifold_learning_of_generalized_category_discovery/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nfVKTJ1MJ3](https://openreview.net/forum?id=nfVKTJ1MJ3)  
 **代码**: https://github.com/lytang63/BIA  

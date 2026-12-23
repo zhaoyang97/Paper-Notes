@@ -13,8 +13,12 @@ tags:
   - "可控攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/v-attack_targeting_disentangled_value_features_for_controllable_adversarial_atta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V-Attack: Targeting Disentangled Value Features for Controllable Adversarial Attacks on LVLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/v-attack_targeting_disentangled_value_features_for_controllable_adversarial_atta/](https://papernotes.org/CVPR2026/llm_safety/v-attack_targeting_disentangled_value_features_for_controllable_adversarial_atta/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.20223](https://arxiv.org/abs/2511.20223)  
 **代码**: [GitHub](https://github.com/Summu77/V-Attack)  

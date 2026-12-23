@@ -13,8 +13,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/bespoke_benchmark_for_search-augmented_large_language_model_personalization_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BESPOKE: Benchmark for Search-Augmented Large Language Model Personalization via Diagnostic Feedback
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/bespoke_benchmark_for_search-augmented_large_language_model_personalization_via_/](https://papernotes.org/ICML2026/llm_evaluation/bespoke_benchmark_for_search-augmented_large_language_model_personalization_via_/)  
 **会议**: ICML2026  
 **arXiv**: [2509.21106](https://arxiv.org/abs/2509.21106)  
 **代码**: https://github.com/augustinLib/BESPOKE  

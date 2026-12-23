@@ -13,8 +13,12 @@ tags:
   - "最优性割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/recovering_predictions_without_regretting_decisions_a_cone-constrained_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recovering Predictions without Regretting Decisions: A Cone-constrained Prediction Recovery for Decision-Focused Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/recovering_predictions_without_regretting_decisions_a_cone-constrained_predictio/](https://papernotes.org/AAAI2027/optimization/recovering_predictions_without_regretting_decisions_a_cone-constrained_predictio/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.10859](https://arxiv.org/abs/2612.10859)  
 **领域**: 优化/理论  

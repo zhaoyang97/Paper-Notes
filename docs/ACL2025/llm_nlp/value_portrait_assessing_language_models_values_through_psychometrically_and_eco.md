@@ -13,8 +13,12 @@ tags:
   - "人口统计偏见"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/value_portrait_assessing_language_models_values_through_psychometrically_and_eco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Value Portrait: Assessing Language Models' Values through Psychometrically and Ecologically Valid Items
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/value_portrait_assessing_language_models_values_through_psychometrically_and_eco/](https://papernotes.org/ACL2025/llm_nlp/value_portrait_assessing_language_models_values_through_psychometrically_and_eco/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.01015](https://arxiv.org/abs/2505.01015)  
 **代码**: 无  

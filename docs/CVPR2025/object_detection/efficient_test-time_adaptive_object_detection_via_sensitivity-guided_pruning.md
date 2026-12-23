@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/efficient_test-time_adaptive_object_detection_via_sensitivity-guided_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Test-Time Adaptive Object Detection via Sensitivity-Guided Pruning
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/efficient_test-time_adaptive_object_detection_via_sensitivity-guided_pruning/](https://papernotes.org/CVPR2025/object_detection/efficient_test-time_adaptive_object_detection_via_sensitivity-guided_pruning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.02462](https://arxiv.org/abs/2506.02462)  
 **代码**: 无  

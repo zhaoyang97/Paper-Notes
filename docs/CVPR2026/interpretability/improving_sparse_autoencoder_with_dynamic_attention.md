@@ -13,8 +13,12 @@ tags:
   - "概念解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/improving_sparse_autoencoder_with_dynamic_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Sparse Autoencoder with Dynamic Attention
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/improving_sparse_autoencoder_with_dynamic_attention/](https://papernotes.org/CVPR2026/interpretability/improving_sparse_autoencoder_with_dynamic_attention/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Improving_Sparse_Autoencoder_with_Dynamic_Attention_CVPR_2026_paper.html)  
 **代码**: https://github.com/qyj-bkjx/Sparsemax-SAE  

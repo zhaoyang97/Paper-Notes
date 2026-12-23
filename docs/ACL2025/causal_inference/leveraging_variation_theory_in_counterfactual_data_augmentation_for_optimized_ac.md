@@ -13,8 +13,12 @@ tags:
   - "LLM-based Generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/leveraging_variation_theory_in_counterfactual_data_augmentation_for_optimized_ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Variation Theory in Counterfactual Data Augmentation for Optimized Active Learning
 
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/leveraging_variation_theory_in_counterfactual_data_augmentation_for_optimized_ac/](https://papernotes.org/ACL2025/causal_inference/leveraging_variation_theory_in_counterfactual_data_augmentation_for_optimized_ac/)  
 **会议**: ACL 2025 Findings  
 **arXiv**: [2408.03819](https://arxiv.org/abs/2408.03819)  
 **代码**: 待确认  

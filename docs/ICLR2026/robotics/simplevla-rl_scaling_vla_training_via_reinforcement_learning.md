@@ -13,8 +13,12 @@ tags:
   - "稀疏奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/simplevla-rl_scaling_vla_training_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/simplevla-rl_scaling_vla_training_via_reinforcement_learning/](https://papernotes.org/ICLR2026/robotics/simplevla-rl_scaling_vla_training_via_reinforcement_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TQhSodCM4r](https://openreview.net/forum?id=TQhSodCM4r)  
 **代码**: [https://github.com/PRIME-RL/SimpleVLA-RL](https://github.com/PRIME-RL/SimpleVLA-RL)  

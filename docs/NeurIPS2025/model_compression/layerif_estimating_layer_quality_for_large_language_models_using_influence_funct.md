@@ -13,8 +13,12 @@ tags:
   - "层稀疏分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/layerif_estimating_layer_quality_for_large_language_models_using_influence_funct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayerIF: Estimating Layer Quality for Large Language Models using Influence Functions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/layerif_estimating_layer_quality_for_large_language_models_using_influence_funct/](https://papernotes.org/NeurIPS2025/model_compression/layerif_estimating_layer_quality_for_large_language_models_using_influence_funct/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23811](https://arxiv.org/abs/2505.23811)  
 **代码**: 无  

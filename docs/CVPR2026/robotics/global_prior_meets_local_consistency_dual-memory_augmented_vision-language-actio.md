@@ -13,8 +13,12 @@ tags:
   - "记忆机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/global_prior_meets_local_consistency_dual-memory_augmented_vision-language-actio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Prior Meets Local Consistency: Dual-Memory Augmented Vision-Language-Action Model for Efficient Robotic Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/global_prior_meets_local_consistency_dual-memory_augmented_vision-language-actio/](https://papernotes.org/CVPR2026/robotics/global_prior_meets_local_consistency_dual-memory_augmented_vision-language-actio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20200](https://arxiv.org/abs/2602.20200)  
 **代码**: https://cybertronagent.github.io/OptimusVLA.github.io/ (项目主页)  

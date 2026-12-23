@@ -13,8 +13,12 @@ tags:
   - "数据复用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/scaling_behaviors_of_llm_reinforcement_learning_post-training_an_empirical_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Behaviors of LLM Reinforcement Learning Post-Training: An Empirical Study
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/scaling_behaviors_of_llm_reinforcement_learning_post-training_an_empirical_study/](https://papernotes.org/ACL2026/reinforcement_learning/scaling_behaviors_of_llm_reinforcement_learning_post-training_an_empirical_study/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.25300](https://arxiv.org/abs/2509.25300)  
 **代码**: [GitHub](https://github.com/reasoning360/rl-scaling)  

@@ -13,8 +13,12 @@ tags:
   - "自监督聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/semantic_and_visual_crop-guided_diffusion_models_for_heterogeneous_tissue_synthe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic and Visual Crop-Guided Diffusion Models for Heterogeneous Tissue Synthesis in Histopathology
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/semantic_and_visual_crop-guided_diffusion_models_for_heterogeneous_tissue_synthe/](https://papernotes.org/NeurIPS2025/medical_imaging/semantic_and_visual_crop-guided_diffusion_models_for_heterogeneous_tissue_synthe/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17847](https://arxiv.org/abs/2509.17847)  
 **代码**: [项目页](https://kimialabmayo.github.io/hetero_tissue_diffuse_page/)  

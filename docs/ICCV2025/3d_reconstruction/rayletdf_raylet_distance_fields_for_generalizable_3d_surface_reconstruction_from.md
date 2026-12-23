@@ -13,8 +13,12 @@ tags:
   - "Generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RayletDF: Raylet Distance Fields for Generalizable 3D Surface Reconstruction from Point Clouds or Gaussians
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/](https://papernotes.org/ICCV2025/3d_reconstruction/rayletdf_raylet_distance_fields_for_generalizable_3d_surface_reconstruction_from/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.09830](https://arxiv.org/abs/2508.09830)  
 **代码**: [https://github.com/vLAR-group/RayletDF](https://github.com/vLAR-group/RayletDF)  

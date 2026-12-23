@@ -13,8 +13,12 @@ tags:
   - "修订采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/from_failure_to_feedback_group_revision_unlocks_hard_cases_in_object-level_groun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Failure to Feedback: Group Revision Unlocks Hard Cases in Object-Level Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/from_failure_to_feedback_group_revision_unlocks_hard_cases_in_object-level_groun/](https://papernotes.org/CVPR2026/multimodal_vlm/from_failure_to_feedback_group_revision_unlocks_hard_cases_in_object-level_groun/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_From_Failure_to_Feedback_Group_Revision_Unlocks_Hard_Cases_in_CVPR_2026_paper.html)  
 **代码**: https://github.com/yyliu01/GroupRevision  

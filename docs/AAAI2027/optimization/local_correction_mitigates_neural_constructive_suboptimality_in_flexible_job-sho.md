@@ -13,8 +13,12 @@ tags:
   - "势函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/local_correction_mitigates_neural_constructive_suboptimality_in_flexible_job-sho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Correction Mitigates Neural Constructive Suboptimality in Flexible Job-Shop Scheduling
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/local_correction_mitigates_neural_constructive_suboptimality_in_flexible_job-sho/](https://papernotes.org/AAAI2027/optimization/local_correction_mitigates_neural_constructive_suboptimality_in_flexible_job-sho/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.11039](https://arxiv.org/abs/2612.11039)  
 **领域**: 优化/理论  

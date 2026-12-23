@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mfen_multi-frequency_expert_network_for_visible-infrared_person_re-id/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MFEN: Multi-Frequency Expert Network for Visible-Infrared Person Re-ID
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mfen_multi-frequency_expert_network_for_visible-infrared_person_re-id/](https://papernotes.org/CVPR2026/human_understanding/mfen_multi-frequency_expert_network_for_visible-infrared_person_re-id/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MFEN_Multi-Frequency_Expert_Network_for_Visible-Infrared_Person_Re-ID_CVPR_2026_paper.html)  
 **代码**: 未公开  

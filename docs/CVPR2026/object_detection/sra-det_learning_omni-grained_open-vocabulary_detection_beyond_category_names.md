@@ -13,8 +13,12 @@ tags:
   - "属性增强数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/sra-det_learning_omni-grained_open-vocabulary_detection_beyond_category_names/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRA-Det: Learning Omni-Grained Open-Vocabulary Detection Beyond Category Names
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/sra-det_learning_omni-grained_open-vocabulary_detection_beyond_category_names/](https://papernotes.org/CVPR2026/object_detection/sra-det_learning_omni-grained_open-vocabulary_detection_beyond_category_names/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SRA-Det_Learning_Omni-Grained_Open-Vocabulary_Detection_Beyond_Category_Names_CVPR_2026_paper.html)  
 **代码**: 无  

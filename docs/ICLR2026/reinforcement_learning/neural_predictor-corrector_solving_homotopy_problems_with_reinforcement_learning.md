@@ -14,8 +14,12 @@ tags:
   - "采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/neural_predictor-corrector_solving_homotopy_problems_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Predictor-Corrector: Solving Homotopy Problems with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/neural_predictor-corrector_solving_homotopy_problems_with_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/neural_predictor-corrector_solving_homotopy_problems_with_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x6iodYWNty](https://openreview.net/forum?id=x6iodYWNty)  
 **代码**: 待确认  

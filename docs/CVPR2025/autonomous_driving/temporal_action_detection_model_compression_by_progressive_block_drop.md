@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/temporal_action_detection_model_compression_by_progressive_block_drop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Action Detection Model Compression by Progressive Block Drop
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/temporal_action_detection_model_compression_by_progressive_block_drop/](https://papernotes.org/CVPR2025/autonomous_driving/temporal_action_detection_model_compression_by_progressive_block_drop/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16916](https://arxiv.org/abs/2503.16916)  
 **代码**: 无  

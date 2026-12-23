@@ -13,8 +13,12 @@ tags:
   - "长距离依赖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/shiftwiseconv_small_convolutional_kernel_with_large_kernel_effect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShiftwiseConv: Small Convolutional Kernel with Large Kernel Effect
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/shiftwiseconv_small_convolutional_kernel_with_large_kernel_effect/](https://papernotes.org/CVPR2025/segmentation/shiftwiseconv_small_convolutional_kernel_with_large_kernel_effect/)  
 **会议**: CVPR 2025  
 **arXiv**: [2401.12736](https://arxiv.org/abs/2401.12736)  
 **代码**: [https://github.com/lidc54/shift-wiseConv](https://github.com/lidc54/shift-wiseConv)  

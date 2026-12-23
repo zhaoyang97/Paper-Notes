@@ -13,8 +13,12 @@ tags:
   - "简单性偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/in_defense_of_information_leakage_in_concept-based_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In Defense of Information Leakage in Concept-based Models
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/in_defense_of_information_leakage_in_concept-based_models/](https://papernotes.org/ICML2026/interpretability/in_defense_of_information_leakage_in_concept-based_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.10669](https://arxiv.org/abs/2606.10669)  
 **代码**: 待确认  

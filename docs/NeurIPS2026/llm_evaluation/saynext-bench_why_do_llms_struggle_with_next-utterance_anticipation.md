@@ -13,8 +13,12 @@ tags:
   - "认知启发架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SayNext-Bench: Why Do LLMs Struggle with Next-Utterance Anticipation?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/](https://papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00327](https://arxiv.org/abs/2602.00327)  
 **OpenReview**: [https://openreview.net/forum?id=OOXhN5Y5Xz](https://openreview.net/forum?id=OOXhN5Y5Xz)  

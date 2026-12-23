@@ -14,8 +14,12 @@ tags:
   - "脑网络分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/functional_mri_time_series_generation_via_wavelet-based_image_transform_and_spec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functional MRI Time Series Generation via Wavelet-Based Image Transform and Spectral Flow Matching for Brain Disorder Identification
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/functional_mri_time_series_generation_via_wavelet-based_image_transform_and_spec/](https://papernotes.org/ICLR2026/medical_imaging/functional_mri_time_series_generation_via_wavelet-based_image_transform_and_spec/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dgphd9qizu](https://openreview.net/forum?id=Dgphd9qizu)  
 **代码**: [https://github.com/htew0001/DSFM](https://github.com/htew0001/DSFM)  

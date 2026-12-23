@@ -13,8 +13,12 @@ tags:
   - "物理合理性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/graft_geometric_refinement_and_fitting_transformer_for_human_scene_reconstructio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRAFT: Geometric Refinement and Fitting Transformer for Human Scene Reconstruction
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/graft_geometric_refinement_and_fitting_transformer_for_human_scene_reconstructio/](https://papernotes.org/ECCV2026/human_understanding/graft_geometric_refinement_and_fitting_transformer_for_human_scene_reconstructio/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.19624](https://arxiv.org/abs/2604.19624)  
 **项目页**: https://pradyumnaym.github.io/graft (有代码/视频)    

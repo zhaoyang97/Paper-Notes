@@ -13,8 +13,12 @@ tags:
   - "开放语义场景合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/layoutvlm_differentiable_optimization_of_3d_layout_via_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayoutVLM: Differentiable Optimization of 3D Layout via Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/layoutvlm_differentiable_optimization_of_3d_layout_via_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/layoutvlm_differentiable_optimization_of_3d_layout_via_vision-language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.02193](https://arxiv.org/abs/2412.02193)  
 **代码**: [Project Page](https://ai.stanford.edu/~sunfanyun/layoutvlm/)  

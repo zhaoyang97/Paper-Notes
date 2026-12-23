@@ -13,8 +13,12 @@ tags:
   - "plug-in 干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multilingual_mt/language_confusion_gate_language-aware_decoding_through_model_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Confusion Gate: Language-Aware Decoding Through Model Self-Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/multilingual_mt/language_confusion_gate_language-aware_decoding_through_model_self-distillation/](https://papernotes.org/ICLR2026/multilingual_mt/language_confusion_gate_language-aware_decoding_through_model_self-distillation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JjJzbMDGsx](https://openreview.net/forum?id=JjJzbMDGsx)  
 **代码**: 待确认  

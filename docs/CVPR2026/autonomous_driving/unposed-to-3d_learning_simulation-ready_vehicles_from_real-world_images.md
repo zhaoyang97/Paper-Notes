@@ -13,8 +13,12 @@ tags:
   - "相机位姿预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/unposed-to-3d_learning_simulation-ready_vehicles_from_real-world_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unposed-to-3D: Learning Simulation-Ready Vehicles from Real-World Images
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/unposed-to-3d_learning_simulation-ready_vehicles_from_real-world_images/](https://papernotes.org/CVPR2026/autonomous_driving/unposed-to-3d_learning_simulation-ready_vehicles_from_real-world_images/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.19257](https://arxiv.org/abs/2604.19257)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "表示可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Latent Embeddings with Sparse Linear Concept Cones (SLiCC)
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc/](https://papernotes.org/ICLR2027/interpretability/disentangling_latent_embeddings_with_sparse_linear_concept_cones_slicc/)  
 **会议**: ICLR 2027  
 **arXiv**: [2508.20322](https://arxiv.org/abs/2508.20322)  
 **OpenReview**: [https://openreview.net/forum?id=EmKx9dIbAs](https://openreview.net/forum?id=EmKx9dIbAs)  

@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/towards_streaming_synchronized_spatial_audio_generation_via_autoregressive_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Streaming Synchronized Spatial Audio Generation via Autoregressive Diffusion Transformer
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/towards_streaming_synchronized_spatial_audio_generation_via_autoregressive_diffu/](https://papernotes.org/ICML2026/audio_speech/towards_streaming_synchronized_spatial_audio_generation_via_autoregressive_diffu/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30940](https://arxiv.org/abs/2605.30940)  
 **代码**: 无（仅 demo 页：https://swanaigc.github.io/#swansphere）  

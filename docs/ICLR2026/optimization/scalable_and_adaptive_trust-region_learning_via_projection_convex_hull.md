@@ -13,8 +13,12 @@ tags:
   - "约束学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/scalable_and_adaptive_trust-region_learning_via_projection_convex_hull/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable and Adaptive Trust-Region Learning via Projection Convex Hull
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/scalable_and_adaptive_trust-region_learning_via_projection_convex_hull/](https://papernotes.org/ICLR2026/optimization/scalable_and_adaptive_trust-region_learning_via_projection_convex_hull/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Kjcs0xJxdg](https://openreview.net/forum?id=Kjcs0xJxdg)  
 **代码**: 有（论文称已开源）  

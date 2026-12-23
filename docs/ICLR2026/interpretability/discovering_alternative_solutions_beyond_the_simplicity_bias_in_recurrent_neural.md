@@ -14,8 +14,12 @@ tags:
   - "神经计算假设"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/discovering_alternative_solutions_beyond_the_simplicity_bias_in_recurrent_neural/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Alternative Solutions Beyond the Simplicity Bias in Recurrent Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/discovering_alternative_solutions_beyond_the_simplicity_bias_in_recurrent_neural/](https://papernotes.org/ICLR2026/interpretability/discovering_alternative_solutions_beyond_the_simplicity_bias_in_recurrent_neural/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8fViWZ0yZJ](https://openreview.net/forum?id=8fViWZ0yZJ)  
 **代码**: 待确认  

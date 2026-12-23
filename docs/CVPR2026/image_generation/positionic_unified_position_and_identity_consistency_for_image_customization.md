@@ -13,8 +13,12 @@ tags:
   - "体渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/positionic_unified_position_and_identity_consistency_for_image_customization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PositionIC: Unified Position and Identity Consistency for Image Customization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/positionic_unified_position_and_identity_consistency_for_image_customization/](https://papernotes.org/CVPR2026/image_generation/positionic_unified_position_and_identity_consistency_for_image_customization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_PositionIC_Unified_Position_and_Identity_Consistency_for_Image_Customization_CVPR_2026_paper.html)  
 **代码**: https://github.com/MeiGenAI/PositionIC  

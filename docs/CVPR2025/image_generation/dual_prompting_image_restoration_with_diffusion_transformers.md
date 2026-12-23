@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dual_prompting_image_restoration_with_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Prompting Image Restoration with Diffusion Transformers (DPIR)
+
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dual_prompting_image_restoration_with_diffusion_transformers/](https://papernotes.org/CVPR2025/image_generation/dual_prompting_image_restoration_with_diffusion_transformers/)  
 
 ## 一句话总结
 

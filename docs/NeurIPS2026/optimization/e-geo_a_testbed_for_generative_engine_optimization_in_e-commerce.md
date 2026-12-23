@@ -13,8 +13,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/e-geo_a_testbed_for_generative_engine_optimization_in_e-commerce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-GEO: A Testbed for Generative Engine Optimization in E-Commerce
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/e-geo_a_testbed_for_generative_engine_optimization_in_e-commerce/](https://papernotes.org/NeurIPS2026/optimization/e-geo_a_testbed_for_generative_engine_optimization_in_e-commerce/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.20867](https://arxiv.org/abs/2511.20867)  
 **领域**: 最优化  

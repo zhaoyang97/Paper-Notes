@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/a_semantically_disentangled_unified_model_for_multi-category_3d_anomaly_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Semantically Disentangled Unified Model for Multi-category 3D Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/a_semantically_disentangled_unified_model_for_multi-category_3d_anomaly_detectio/](https://papernotes.org/CVPR2026/object_detection/a_semantically_disentangled_unified_model_for_multi-category_3d_anomaly_detectio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25159](https://arxiv.org/abs/2603.25159)  
 **代码**: [项目页](https://spoiuy3.github.io/SeDiR/)  

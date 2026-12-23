@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/towards_fairness_assessment_of_dutch_hate_speech_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Fairness Assessment of Dutch Hate Speech Detection
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/towards_fairness_assessment_of_dutch_hate_speech_detection/](https://papernotes.org/ACL2025/llm_safety/towards_fairness_assessment_of_dutch_hate_speech_detection/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.12502](https://arxiv.org/abs/2506.12502)  
 **代码**: [https://github.com/Juulba/Dutch-counterfactual-fairness](https://github.com/Juulba/Dutch-counterfactual-fairness)  

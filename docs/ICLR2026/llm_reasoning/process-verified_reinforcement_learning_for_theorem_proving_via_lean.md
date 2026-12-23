@@ -13,8 +13,12 @@ tags:
   - "信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/process-verified_reinforcement_learning_for_theorem_proving_via_lean/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Process-Verified Reinforcement Learning for Theorem Proving via Lean
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/process-verified_reinforcement_learning_for_theorem_proving_via_lean/](https://papernotes.org/ICLR2026/llm_reasoning/process-verified_reinforcement_learning_for_theorem_proving_via_lean/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P00k4DFaXF](https://openreview.net/forum?id=P00k4DFaXF)  
 **领域**: LLM推理  

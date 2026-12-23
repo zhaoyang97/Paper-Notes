@@ -13,8 +13,12 @@ tags:
   - "量子机器学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/atp_adaptive_threshold_pruning_for_efficient_data_encoding_in_quantum_neural_net/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATP: Adaptive Threshold Pruning for Efficient Data Encoding in Quantum Neural Networks
 
+**网页版**: [https://papernotes.org/CVPR2025/physics/atp_adaptive_threshold_pruning_for_efficient_data_encoding_in_quantum_neural_net/](https://papernotes.org/CVPR2025/physics/atp_adaptive_threshold_pruning_for_efficient_data_encoding_in_quantum_neural_net/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21815](https://arxiv.org/abs/2503.21815)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "推理能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/is_chain-of-thought_reasoning_of_llms_a_mirage_a_data_distribution_lens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Chain-of-Thought Reasoning of LLMs a Mirage? A Data Distribution Lens
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/is_chain-of-thought_reasoning_of_llms_a_mirage_a_data_distribution_lens/](https://papernotes.org/NeurIPS2025/llm_reasoning/is_chain-of-thought_reasoning_of_llms_a_mirage_a_data_distribution_lens/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.01191](https://arxiv.org/abs/2508.01191)  
 **代码**: [GitHub](https://github.com/ChengshuaiZhao0/DataAlchemy)  

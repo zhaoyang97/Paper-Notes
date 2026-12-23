@@ -14,8 +14,12 @@ tags:
   - "模型扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/manzano_a_simple_and_scalable_unified_multimodal_model_with_a_hybrid_vision_toke/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manzano: A Simple and Scalable Unified Multimodal Model with a Hybrid Vision Tokenizer
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/manzano_a_simple_and_scalable_unified_multimodal_model_with_a_hybrid_vision_toke/](https://papernotes.org/ICLR2026/multimodal_vlm/manzano_a_simple_and_scalable_unified_multimodal_model_with_a_hybrid_vision_toke/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FIXPFUeO9Z](https://openreview.net/forum?id=FIXPFUeO9Z)  
 **代码**: 待确认  

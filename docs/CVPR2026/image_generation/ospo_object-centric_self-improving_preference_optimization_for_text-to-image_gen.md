@@ -13,8 +13,12 @@ tags:
   - "物体幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ospo_object-centric_self-improving_preference_optimization_for_text-to-image_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSPO: Object-Centric Self-Improving Preference Optimization for Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ospo_object-centric_self-improving_preference_optimization_for_text-to-image_gen/](https://papernotes.org/CVPR2026/image_generation/ospo_object-centric_self-improving_preference_optimization_for_text-to-image_gen/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Oh_OSPO_Object-Centric_Self-Improving_Preference_Optimization_for_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **代码**: https://ku-agi.github.io/OSPO/ （项目页）  

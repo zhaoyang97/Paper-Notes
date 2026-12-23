@@ -13,8 +13,12 @@ tags:
   - "分级控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Embodied AI Requires a Privacy-Utility Trade-off
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/](https://papernotes.org/ICML2026/llm_safety/position_embodied_ai_requires_a_privacy-utility_trade-off/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05017](https://arxiv.org/abs/2605.05017)  
 **代码**: https://github.com/rminshen03/EAI_Privacy_Position  

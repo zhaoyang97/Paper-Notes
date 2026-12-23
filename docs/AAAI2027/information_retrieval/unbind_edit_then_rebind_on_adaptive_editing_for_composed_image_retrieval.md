@@ -12,8 +12,12 @@ tags:
   - "自适应编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/unbind_edit_then_rebind_on_adaptive_editing_for_composed_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/unbind_edit_then_rebind_on_adaptive_editing_for_composed_image_retrieval/](https://papernotes.org/AAAI2027/information_retrieval/unbind_edit_then_rebind_on_adaptive_editing_for_composed_image_retrieval/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.08640](https://arxiv.org/abs/2612.08640)  
 **代码**: [https://github.com/9rz9rz/AAAI27-REBIND](https://github.com/9rz9rz/AAAI27-REBIND)  

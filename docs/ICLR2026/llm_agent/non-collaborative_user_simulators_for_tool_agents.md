@@ -13,8 +13,12 @@ tags:
   - "多轮对话评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/non-collaborative_user_simulators_for_tool_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Collaborative User Simulators for Tool Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/non-collaborative_user_simulators_for_tool_agents/](https://papernotes.org/ICLR2026/llm_agent/non-collaborative_user_simulators_for_tool_agents/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23124](https://arxiv.org/abs/2509.23124)  
 **代码**: [https://github.com/holi-lab/NCUser](https://github.com/holi-lab/NCUser)  

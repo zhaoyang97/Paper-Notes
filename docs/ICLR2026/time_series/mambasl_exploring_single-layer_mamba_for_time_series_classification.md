@@ -13,8 +13,12 @@ tags:
   - "单层架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/mambasl_exploring_single-layer_mamba_for_time_series_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaSL: Exploring Single-Layer Mamba for Time Series Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/mambasl_exploring_single-layer_mamba_for_time_series_classification/](https://papernotes.org/ICLR2026/time_series/mambasl_exploring_single-layer_mamba_for_time_series_classification/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YDl4vqQqGP](https://openreview.net/forum?id=YDl4vqQqGP)  
 **代码**: 待确认（论文承诺公开全部 checkpoint）  

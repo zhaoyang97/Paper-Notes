@@ -13,8 +13,12 @@ tags:
   - "neural combinatorial optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/chain-of-context_learning_dynamic_constraint_understanding_for_multi-task_vrps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Context Learning: Dynamic Constraint Understanding for Multi-Task VRPs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/chain-of-context_learning_dynamic_constraint_understanding_for_multi-task_vrps/](https://papernotes.org/ICLR2026/reinforcement_learning/chain-of-context_learning_dynamic_constraint_understanding_for_multi-task_vrps/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.01667](https://arxiv.org/abs/2603.01667)  
 **代码**: 待确认  

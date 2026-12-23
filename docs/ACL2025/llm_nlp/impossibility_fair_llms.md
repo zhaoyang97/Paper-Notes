@@ -13,8 +13,12 @@ tags:
   - "Algorithmic Bias"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/impossibility_fair_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Impossibility of Fair LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/impossibility_fair_llms/](https://papernotes.org/ACL2025/llm_nlp/impossibility_fair_llms/)  
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2406.03198](https://arxiv.org/abs/2406.03198)  
 **代码**: 无  

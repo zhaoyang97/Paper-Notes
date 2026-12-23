@@ -13,8 +13,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BIRD-INTERACT: Re-imagining Text-to-SQL Evaluation via Lens of Dynamic Interactions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio/](https://papernotes.org/ICLR2026/llm_evaluation/bird-interact_re-imagining_text-to-sql_evaluation_via_lens_of_dynamic_interactio/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nHrYBGujps](https://openreview.net/forum?id=nHrYBGujps)  
 **论文**: [项目页](https://bird-interact.github.io)（BIRD Team）  

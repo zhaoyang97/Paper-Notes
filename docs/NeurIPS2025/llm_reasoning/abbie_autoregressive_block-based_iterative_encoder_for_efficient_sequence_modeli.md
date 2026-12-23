@@ -13,8 +13,12 @@ tags:
   - "upward generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/abbie_autoregressive_block-based_iterative_encoder_for_efficient_sequence_modeli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AbbIE: Autoregressive Block-Based Iterative Encoder for Efficient Sequence Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/abbie_autoregressive_block-based_iterative_encoder_for_efficient_sequence_modeli/](https://papernotes.org/NeurIPS2025/llm_reasoning/abbie_autoregressive_block-based_iterative_encoder_for_efficient_sequence_modeli/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.08567](https://arxiv.org/abs/2507.08567)  
 **代码**: 无  

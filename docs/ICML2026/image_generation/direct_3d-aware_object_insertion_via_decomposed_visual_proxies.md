@@ -14,8 +14,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/direct_3d-aware_object_insertion_via_decomposed_visual_proxies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direct 3D-Aware Object Insertion via Decomposed Visual Proxies
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/direct_3d-aware_object_insertion_via_decomposed_visual_proxies/](https://papernotes.org/ICML2026/image_generation/direct_3d-aware_object_insertion_via_decomposed_visual_proxies/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.06601](https://arxiv.org/abs/2606.06601)  
 **代码**: https://gong1130.github.io/DIRECT （项目页）  

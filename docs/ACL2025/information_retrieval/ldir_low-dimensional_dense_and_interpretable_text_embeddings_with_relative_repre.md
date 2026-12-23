@@ -13,8 +13,12 @@ tags:
   - "low-dimensional"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/ldir_low-dimensional_dense_and_interpretable_text_embeddings_with_relative_repre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LDIR: Low-Dimensional Dense and Interpretable Text Embeddings with Relative Representations
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/ldir_low-dimensional_dense_and_interpretable_text_embeddings_with_relative_repre/](https://papernotes.org/ACL2025/information_retrieval/ldir_low-dimensional_dense_and_interpretable_text_embeddings_with_relative_repre/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10354](https://arxiv.org/abs/2505.10354)  
 **代码**: [szu-tera/LDIR](https://github.com/szu-tera/LDIR)  

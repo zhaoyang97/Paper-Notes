@@ -13,8 +13,12 @@ tags:
   - "隐状态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/semantic_context_matters_improving_conditioning_for_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Context Matters: Improving Conditioning for Autoregressive Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/semantic_context_matters_improving_conditioning_for_autoregressive_models/](https://papernotes.org/CVPR2026/image_generation/semantic_context_matters_improving_conditioning_for_autoregressive_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_Semantic_Context_Matters_Improving_Conditioning_for_Autoregressive_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/AMAP-ML/SCAR （论文称将开源）  

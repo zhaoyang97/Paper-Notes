@@ -13,8 +13,12 @@ tags:
   - "散射介质"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/oceansplat_object-aware_gaussian_splatting_with_trinocular_view_consistency_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OceanSplat: Object-aware Gaussian Splatting with Trinocular View Consistency for Underwater Scene Reconstruction
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/oceansplat_object-aware_gaussian_splatting_with_trinocular_view_consistency_for_/](https://papernotes.org/AAAI2026/3d_reconstruction/oceansplat_object-aware_gaussian_splatting_with_trinocular_view_consistency_for_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.04984](https://arxiv.org/abs/2601.04984)  
 **代码**: [oceansplat.github.io](https://oceansplat.github.io)  

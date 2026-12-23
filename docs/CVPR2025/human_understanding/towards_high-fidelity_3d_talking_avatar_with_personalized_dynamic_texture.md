@@ -13,8 +13,12 @@ tags:
   - "风格解耦控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/towards_high-fidelity_3d_talking_avatar_with_personalized_dynamic_texture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards High-fidelity 3D Talking Avatar with Personalized Dynamic Texture
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/towards_high-fidelity_3d_talking_avatar_with_personalized_dynamic_texture/](https://papernotes.org/CVPR2025/human_understanding/towards_high-fidelity_3d_talking_avatar_with_personalized_dynamic_texture/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00495](https://arxiv.org/abs/2503.00495)  
 **代码**: [项目主页](https://xuanchenli.github.io/TexTalk/)  

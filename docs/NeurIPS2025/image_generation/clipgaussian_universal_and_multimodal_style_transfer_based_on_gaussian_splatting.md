@@ -13,8 +13,12 @@ tags:
   - "3D/4D"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/clipgaussian_universal_and_multimodal_style_transfer_based_on_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIPGaussian: Universal and Multimodal Style Transfer Based on Gaussian Splatting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/clipgaussian_universal_and_multimodal_style_transfer_based_on_gaussian_splatting/](https://papernotes.org/NeurIPS2025/image_generation/clipgaussian_universal_and_multimodal_style_transfer_based_on_gaussian_splatting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22854](https://arxiv.org/abs/2505.22854)  
 **代码**: 即将开源（论文承诺）  

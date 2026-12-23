@@ -12,8 +12,12 @@ tags:
   - "点云重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/rauf_learning_the_spatial_uncertainty_field_of_radar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RaUF: Learning the Spatial Uncertainty Field of Radar
 
+**网页版**: [https://papernotes.org/CVPR2026/others/rauf_learning_the_spatial_uncertainty_field_of_radar/](https://papernotes.org/CVPR2026/others/rauf_learning_the_spatial_uncertainty_field_of_radar/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RaUF_Learning_the_Spatial_Uncertainty_Field_of_Radar_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://shengpeng.wang/rauf ）  

@@ -15,8 +15,12 @@ tags:
   - "AVIRIS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/spectral_super-resolution_via_adversarial_unfolding_and_data-driven_spectrum_reg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Super-Resolution via Adversarial Unfolding and Data-Driven Spectrum Regularization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/spectral_super-resolution_via_adversarial_unfolding_and_data-driven_spectrum_reg/](https://papernotes.org/CVPR2026/image_restoration/spectral_super-resolution_via_adversarial_unfolding_and_data-driven_spectrum_reg/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00920](https://arxiv.org/abs/2603.00920)  
 **代码**: [IHCLab/UALNet](https://github.com/IHCLab/UALNet)  

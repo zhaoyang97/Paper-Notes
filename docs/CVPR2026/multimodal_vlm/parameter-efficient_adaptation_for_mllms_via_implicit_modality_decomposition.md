@@ -13,8 +13,12 @@ tags:
   - "梯度级约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/parameter-efficient_adaptation_for_mllms_via_implicit_modality_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-Efficient Adaptation for MLLMs via Implicit Modality Decomposition
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/parameter-efficient_adaptation_for_mllms_via_implicit_modality_decomposition/](https://papernotes.org/CVPR2026/multimodal_vlm/parameter-efficient_adaptation_for_mllms_via_implicit_modality_decomposition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Parameter-Efficient_Adaptation_for_MLLMs_via_Implicit_Modality_Decomposition_CVPR_2026_paper.html)  
 **代码**: https://github.com/mmffzzz/IMoD.git  

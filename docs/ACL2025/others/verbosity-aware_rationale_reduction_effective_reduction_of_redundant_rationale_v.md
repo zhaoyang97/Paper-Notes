@@ -12,8 +12,12 @@ tags:
   - "token节省"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/verbosity-aware_rationale_reduction_effective_reduction_of_redundant_rationale_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verbosity-Aware Rationale Reduction: Effective Reduction of Redundant Rationale
 
+**网页版**: [https://papernotes.org/ACL2025/others/verbosity-aware_rationale_reduction_effective_reduction_of_redundant_rationale_v/](https://papernotes.org/ACL2025/others/verbosity-aware_rationale_reduction_effective_reduction_of_redundant_rationale_v/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.21006](https://arxiv.org/abs/2412.21006)  
 **代码**: 无  

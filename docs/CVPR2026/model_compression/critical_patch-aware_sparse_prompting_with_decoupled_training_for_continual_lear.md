@@ -13,8 +13,12 @@ tags:
   - "训练效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/critical_patch-aware_sparse_prompting_with_decoupled_training_for_continual_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critical Patch-Aware Sparse Prompting with Decoupled Training for Continual Learning on the Edge
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/critical_patch-aware_sparse_prompting_with_decoupled_training_for_continual_lear/](https://papernotes.org/CVPR2026/model_compression/critical_patch-aware_sparse_prompting_with_decoupled_training_for_continual_lear/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.07399](https://arxiv.org/abs/2604.07399)  
 **代码**: [https://github.com/laymond1/cps-prompt](https://github.com/laymond1/cps-prompt)  

@@ -13,8 +13,12 @@ tags:
   - "语速预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/mms-llama_efficient_llm-based_audio-visual_speech_recognition_with_minimal_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMS-LLaMA: Efficient LLM-based Audio-Visual Speech Recognition with Minimal Multimodal Speech Tokens
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/mms-llama_efficient_llm-based_audio-visual_speech_recognition_with_minimal_multi/](https://papernotes.org/ACL2025/audio_speech/mms-llama_efficient_llm-based_audio-visual_speech_recognition_with_minimal_multi/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.11315](https://arxiv.org/abs/2503.11315)  
 **代码**: [https://github.com/JeongHun0716/MMS-LLaMA](https://github.com/JeongHun0716/MMS-LLaMA)  

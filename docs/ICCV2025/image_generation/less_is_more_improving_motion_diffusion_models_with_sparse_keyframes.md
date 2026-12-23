@@ -7,8 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/less_is_more_improving_motion_diffusion_models_with_sparse_keyframes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less is More: Improving Motion Diffusion Models with Sparse Keyframes
 
+> **网页版**: [https://papernotes.org/ICCV2025/image_generation/less_is_more_improving_motion_diffusion_models_with_sparse_keyframes/](https://papernotes.org/ICCV2025/image_generation/less_is_more_improving_motion_diffusion_models_with_sparse_keyframes/)  
 > **会议**: ICCV 2025
 > **arXiv**: [2503.13859](https://arxiv.org/abs/2503.13859)
 > **领域**: 动作生成·扩散模型·关键帧

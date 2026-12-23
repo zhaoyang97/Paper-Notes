@@ -13,8 +13,12 @@ tags:
   - "Chow-Liu 树"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/pine_pruning_boosted_tree_ensembles_with_conformal_in-distribution_prediction_eq/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PINE: Pruning Boosted Tree Ensembles with Conformal In-Distribution Prediction Equivalence
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/pine_pruning_boosted_tree_ensembles_with_conformal_in-distribution_prediction_eq/](https://papernotes.org/ICML2026/interpretability/pine_pruning_boosted_tree_ensembles_with_conformal_in-distribution_prediction_eq/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28068](https://arxiv.org/abs/2605.28068)  
 **代码**: 待确认  

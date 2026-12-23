@@ -13,8 +13,12 @@ tags:
   - "轨迹收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/elucidating_flow_matching_ode_dynamics_with_respect_to_data_geometries_and_denoi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elucidating Flow Matching ODE Dynamics via Data Geometry and Denoisers
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/elucidating_flow_matching_ode_dynamics_with_respect_to_data_geometries_and_denoi/](https://papernotes.org/ICML2025/image_generation/elucidating_flow_matching_ode_dynamics_with_respect_to_data_geometries_and_denoi/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.18730](https://arxiv.org/abs/2412.18730)  
 **代码**: 无  

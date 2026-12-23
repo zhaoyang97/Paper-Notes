@@ -13,8 +13,12 @@ tags:
   - "数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/figma_towards_fine-grained_music_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FIGMA: Towards Fine-Grained Music Retrieval
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/figma_towards_fine-grained_music_retrieval/](https://papernotes.org/ACL2026/audio_speech/figma_towards_fine-grained_music_retrieval/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.06615](https://arxiv.org/abs/2606.06615)  
 **代码**: 项目页 https://nishitanand.github.io/figma-website  

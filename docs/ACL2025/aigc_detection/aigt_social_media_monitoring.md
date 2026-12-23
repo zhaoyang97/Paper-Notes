@@ -13,8 +13,12 @@ tags:
   - "平台差异"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/aigt_social_media_monitoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are We in the AI-Generated Text World Already? Quantifying and Monitoring AIGT on Social Media
 
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/aigt_social_media_monitoring/](https://papernotes.org/ACL2025/aigc_detection/aigt_social_media_monitoring/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.18148](https://arxiv.org/abs/2412.18148)  
 **代码**: [https://github.com/TrustAIRLab/AIGT_on_Social_Media](https://github.com/TrustAIRLab/AIGT_on_Social_Media)  

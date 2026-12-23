@@ -13,8 +13,12 @@ tags:
   - "跨模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/bindweave_subject-consistent_video_generation_via_cross-modal_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BindWeave: Subject-Consistent Video Generation via Cross-Modal Integration
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/bindweave_subject-consistent_video_generation_via_cross-modal_integration/](https://papernotes.org/ICLR2026/video_generation/bindweave_subject-consistent_video_generation_via_cross-modal_integration/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00438](https://arxiv.org/abs/2510.00438)  
 **代码**: [https://lzy-dot.github.io/BindWeave/](https://lzy-dot.github.io/BindWeave/) (项目页)  

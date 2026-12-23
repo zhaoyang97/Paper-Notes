@@ -13,8 +13,12 @@ tags:
   - "最优停止"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/a_risk_decomposition_framework_for_pre-hoc_fine-tuning_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Risk Decomposition Framework for Pre-Hoc Fine-Tuning Prediction
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/a_risk_decomposition_framework_for_pre-hoc_fine-tuning_prediction/](https://papernotes.org/ICML2026/llm_efficiency/a_risk_decomposition_framework_for_pre-hoc_fine-tuning_prediction/)  
 **会议**: ICML2026  
 **arXiv**: [2606.17649](https://arxiv.org/abs/2606.17649)  
 **代码**: 未公开  

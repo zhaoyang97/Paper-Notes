@@ -13,8 +13,12 @@ tags:
   - "采样效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/reasoning_compiler_llm-guided_optimizations_for_efficient_model_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Compiler: LLM-Guided Optimizations for Efficient Model Serving
 
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/reasoning_compiler_llm-guided_optimizations_for_efficient_model_serving/](https://papernotes.org/NeurIPS2025/aigc_detection/reasoning_compiler_llm-guided_optimizations_for_efficient_model_serving/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01374](https://arxiv.org/abs/2506.01374)  
 **代码**: [https://github.com/he-actlab/REASONING_COMPILER](https://github.com/he-actlab/REASONING_COMPILER)  

@@ -13,8 +13,12 @@ tags:
   - "多模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/echoes_over_time_unlocking_length_generalization_in_video-to-audio_generation_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Echoes Over Time: Unlocking Length Generalization in Video-to-Audio Generation Models
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/echoes_over_time_unlocking_length_generalization_in_video-to-audio_generation_mo/](https://papernotes.org/CVPR2026/audio_speech/echoes_over_time_unlocking_length_generalization_in_video-to-audio_generation_mo/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20981](https://arxiv.org/abs/2602.20981)  
 **代码**: 无（项目页面：[https://echoesovertime.github.io](https://echoesovertime.github.io)）  

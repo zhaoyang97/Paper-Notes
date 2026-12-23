@@ -13,8 +13,12 @@ tags:
   - "critical reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llm_robustness_incorrect_mcq/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wait, that's not an option: LLMs Robustness with Incorrect Multiple-Choice Options
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llm_robustness_incorrect_mcq/](https://papernotes.org/ACL2025/llm_nlp/llm_robustness_incorrect_mcq/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.00113](https://arxiv.org/abs/2409.00113)  
 **代码**: [GitHub](https://github.com/GracjanGoral/When-All-Options-Are-Wrong)  

@@ -13,8 +13,12 @@ tags:
   - "学习率缩放律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phases of Muon: When Muon Eclipses SignSGD
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/](https://papernotes.org/NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09552](https://arxiv.org/abs/2605.09552)  
 **OpenReview**: [https://openreview.net/forum?id=iXZjCLrCHW](https://openreview.net/forum?id=iXZjCLrCHW)  

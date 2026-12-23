@@ -13,8 +13,12 @@ tags:
   - "条件复用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Backtracking Search for Test-time Generative Video Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/temporal_backtracking_search_for_test-time_generative_video_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.13861](https://arxiv.org/abs/2606.13861)  
 **代码**: [https://sejoonjun.github.io/TBS/](https://sejoonjun.github.io/TBS/)  

@@ -13,8 +13,12 @@ tags:
   - "联合VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/unihand_a_unified_model_for_diverse_controlled_4d_hand_motion_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniHand: A Unified Model for Diverse Controlled 4D Hand Motion Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/unihand_a_unified_model_for_diverse_controlled_4d_hand_motion_modeling/](https://papernotes.org/ICLR2026/human_understanding/unihand_a_unified_model_for_diverse_controlled_4d_hand_motion_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=upUl6hMYwy](https://openreview.net/forum?id=upUl6hMYwy)  
 **代码**: 待确认  

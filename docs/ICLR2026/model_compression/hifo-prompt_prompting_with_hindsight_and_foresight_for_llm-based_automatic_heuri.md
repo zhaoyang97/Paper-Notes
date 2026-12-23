@@ -13,8 +13,12 @@ tags:
   - "组合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/hifo-prompt_prompting_with_hindsight_and_foresight_for_llm-based_automatic_heuri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiFo-Prompt: Prompting with Hindsight and Foresight for LLM-based Automatic Heuristic Design
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/hifo-prompt_prompting_with_hindsight_and_foresight_for_llm-based_automatic_heuri/](https://papernotes.org/ICLR2026/model_compression/hifo-prompt_prompting_with_hindsight_and_foresight_for_llm-based_automatic_heuri/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.13333](https://arxiv.org/abs/2508.13333)  
 **代码**: [GitHub](https://github.com/Challenger-XJTU/HiFo-Prompt)  

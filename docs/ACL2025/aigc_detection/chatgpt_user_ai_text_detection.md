@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/chatgpt_user_ai_text_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # People who frequently use ChatGPT for writing tasks are accurate and robust detectors of AI-generated text
 
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/chatgpt_user_ai_text_detection/](https://papernotes.org/ACL2025/aigc_detection/chatgpt_user_ai_text_detection/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.15654](https://arxiv.org/abs/2501.15654)  
 **代码**: [https://github.com/jenna-russell/human_detectors](https://github.com/jenna-russell/human_detectors)  

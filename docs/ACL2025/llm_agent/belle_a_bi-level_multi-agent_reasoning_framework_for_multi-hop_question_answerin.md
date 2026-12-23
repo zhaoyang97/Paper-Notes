@@ -13,8 +13,12 @@ tags:
   - "retrieval-augmented reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/belle_a_bi-level_multi-agent_reasoning_framework_for_multi-hop_question_answerin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BELLE: A Bi-Level Multi-Agent Reasoning Framework for Multi-Hop Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/belle_a_bi-level_multi-agent_reasoning_framework_for_multi-hop_question_answerin/](https://papernotes.org/ACL2025/llm_agent/belle_a_bi-level_multi-agent_reasoning_framework_for_multi-hop_question_answerin/)  
 **会议**: ACL2025  
 **arXiv**: [2505.11811](https://arxiv.org/abs/2505.11811)  
 **代码**: 未公开  

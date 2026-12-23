@@ -13,8 +13,12 @@ tags:
   - "单图驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/geodiff4d_geometry-aware_diffusion_for_4d_head_avatar_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoDiff4D: Geometry-Aware Diffusion for 4D Head Avatar Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/geodiff4d_geometry-aware_diffusion_for_4d_head_avatar_reconstruction/](https://papernotes.org/CVPR2026/human_understanding/geodiff4d_geometry-aware_diffusion_for_4d_head_avatar_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_GeoDiff4D_Geometry-Aware_Diffusion_for_4D_Head_Avatar_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 项目页 https://lyxcc127.github.io/geodiff4d/ （未见正式代码仓库）  

@@ -13,8 +13,12 @@ tags:
   - "记忆驱动对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/an_llm-based_simulation_framework_for_embodied_conversationa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An LLM-Based Simulation Framework for Embodied Conversational Agents in Psychological Counseling
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/an_llm-based_simulation_framework_for_embodied_conversationa/](https://papernotes.org/AAAI2026/llm_safety/an_llm-based_simulation_framework_for_embodied_conversationa/)  
 **会议**: AAAI 2026  
 **arXiv**: [2410.22041v3](https://arxiv.org/abs/2410.22041v3)  
 **代码**: [https://github.com/AIR-DISCOVER/ECAs-Dataset](https://github.com/AIR-DISCOVER/ECAs-Dataset)  

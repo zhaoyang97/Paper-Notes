@@ -13,8 +13,12 @@ tags:
   - "多任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/split-layer_enhancing_implicit_neural_representation_by_maximizing_the_dimension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Split-Layer: Enhancing Implicit Neural Representation by Maximizing the Dimensionality of Feature Space
 
+**网页版**: [https://papernotes.org/AAAI2026/others/split-layer_enhancing_implicit_neural_representation_by_maximizing_the_dimension/](https://papernotes.org/AAAI2026/others/split-layer_enhancing_implicit_neural_representation_by_maximizing_the_dimension/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10142](https://arxiv.org/abs/2511.10142)  
 **代码**: 无  

@@ -15,8 +15,12 @@ tags:
   - "单调改进保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/heterogeneous_agent_q-weighted_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Agent Q-weighted Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/heterogeneous_agent_q-weighted_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/heterogeneous_agent_q-weighted_policy_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kPrvXjUZPG](https://openreview.net/forum?id=kPrvXjUZPG)  
 **代码**: 待确认  

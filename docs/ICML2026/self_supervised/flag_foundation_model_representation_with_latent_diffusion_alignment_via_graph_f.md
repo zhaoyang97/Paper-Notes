@@ -13,8 +13,12 @@ tags:
   - "基因基础模型对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/flag_foundation_model_representation_with_latent_diffusion_alignment_via_graph_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLAG: Foundation Model Representation with Latent Diffusion Alignment via Graph for Spatial Gene Expression Prediction
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/flag_foundation_model_representation_with_latent_diffusion_alignment_via_graph_f/](https://papernotes.org/ICML2026/self_supervised/flag_foundation_model_representation_with_latent_diffusion_alignment_via_graph_f/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.18055](https://arxiv.org/abs/2605.18055)  
 **代码**: https://github.com/darkflash03/FLAG  

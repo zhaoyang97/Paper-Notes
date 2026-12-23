@@ -13,8 +13,12 @@ tags:
   - "状态特征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regularized Latent Dynamics Prediction is a Strong Baseline for Behavioral Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found/](https://papernotes.org/ICLR2026/self_supervised/regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.15857](https://arxiv.org/abs/2603.15857)  
 **代码**: 无  

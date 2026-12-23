@@ -10,8 +10,12 @@ tags:
   - Efficient Inference
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/flare_diffusion_for_hybrid_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLARE: Diffusion for Hybrid Language Model
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/flare_diffusion_for_hybrid_language_model/](https://papernotes.org/NeurIPS2026/llm_efficiency/flare_diffusion_for_hybrid_language_model/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.01774](https://arxiv.org/abs/2606.01774)  
 **代码**: [https://github.com/yuchen-zhu-zyc/FLARE](https://github.com/yuchen-zhu-zyc/FLARE)  

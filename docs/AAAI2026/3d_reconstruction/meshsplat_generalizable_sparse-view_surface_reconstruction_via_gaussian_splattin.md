@@ -13,8 +13,12 @@ tags:
   - "跨场景泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshSplat: Generalizable Sparse-View Surface Reconstruction via Gaussian Splatting
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/](https://papernotes.org/AAAI2026/3d_reconstruction/meshsplat_generalizable_sparse-view_surface_reconstruction_via_gaussian_splattin/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.17811](https://arxiv.org/abs/2508.17811)  
 **代码**: [https://hanzhichang.github.io/meshsplat_web/](https://hanzhichang.github.io/meshsplat_web/)  

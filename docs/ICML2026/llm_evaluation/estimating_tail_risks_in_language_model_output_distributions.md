@@ -13,8 +13,12 @@ tags:
   - "极值理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/estimating_tail_risks_in_language_model_output_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Tail Risks in Language Model Output Distributions
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/estimating_tail_risks_in_language_model_output_distributions/](https://papernotes.org/ICML2026/llm_evaluation/estimating_tail_risks_in_language_model_output_distributions/)  
 **会议**: ICML2026  
 **arXiv**: [2604.22167](https://arxiv.org/abs/2604.22167)  
 **代码**: 已开源（论文标注 "Code available here"）  

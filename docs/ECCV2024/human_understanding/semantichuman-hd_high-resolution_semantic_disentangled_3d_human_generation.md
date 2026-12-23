@@ -13,8 +13,12 @@ tags:
   - "GAN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/semantichuman-hd_high-resolution_semantic_disentangled_3d_human_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemanticHuman-HD: High-Resolution Semantic Disentangled 3D Human Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/semantichuman-hd_high-resolution_semantic_disentangled_3d_human_generation/](https://papernotes.org/ECCV2024/human_understanding/semantichuman-hd_high-resolution_semantic_disentangled_3d_human_generation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.10166](https://arxiv.org/abs/2403.10166)  
 **代码**: 无  

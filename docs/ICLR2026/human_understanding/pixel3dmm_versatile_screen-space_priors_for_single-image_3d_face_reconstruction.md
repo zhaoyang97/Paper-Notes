@@ -13,8 +13,12 @@ tags:
   - "UV坐标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/pixel3dmm_versatile_screen-space_priors_for_single-image_3d_face_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel3DMM: Versatile Screen-Space Priors for Single-Image 3D Face Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/pixel3dmm_versatile_screen-space_priors_for_single-image_3d_face_reconstruction/](https://papernotes.org/ICLR2026/human_understanding/pixel3dmm_versatile_screen-space_priors_for_single-image_3d_face_reconstruction/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UmOdd5KQ8K](https://openreview.net/forum?id=UmOdd5KQ8K)  
 **代码**: 待公开  

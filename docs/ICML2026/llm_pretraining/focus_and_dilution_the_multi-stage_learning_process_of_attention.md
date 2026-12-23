@@ -13,8 +13,12 @@ tags:
   - "鞍点线性化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/focus_and_dilution_the_multi-stage_learning_process_of_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focus and Dilution: The Multi-stage Learning Process of Attention
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/focus_and_dilution_the_multi-stage_learning_process_of_attention/](https://papernotes.org/ICML2026/llm_pretraining/focus_and_dilution_the_multi-stage_learning_process_of_attention/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.01199](https://arxiv.org/abs/2605.01199)  
 **代码**: 无  

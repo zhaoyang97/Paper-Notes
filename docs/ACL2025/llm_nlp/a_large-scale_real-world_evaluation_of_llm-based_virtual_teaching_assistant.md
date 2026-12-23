@@ -13,8 +13,12 @@ tags:
   - "LLM部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_large-scale_real-world_evaluation_of_llm-based_virtual_teaching_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Large-Scale Real-World Evaluation of an LLM-Based Virtual Teaching Assistant
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_large-scale_real-world_evaluation_of_llm-based_virtual_teaching_assistant/](https://papernotes.org/ACL2025/llm_nlp/a_large-scale_real-world_evaluation_of_llm-based_virtual_teaching_assistant/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.17363](https://arxiv.org/abs/2506.17363)  
 **代码**: [GitHub](https://github.com/sean0042/VTA)  

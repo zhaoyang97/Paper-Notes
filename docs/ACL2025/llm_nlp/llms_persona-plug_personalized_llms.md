@@ -13,8 +13,12 @@ tags:
   - "语言模型个性化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llms_persona-plug_personalized_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs + Persona-Plug = Personalized LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llms_persona-plug_personalized_llms/](https://papernotes.org/ACL2025/llm_nlp/llms_persona-plug_personalized_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.11901](https://arxiv.org/abs/2409.11901)  
 **代码**: 无  

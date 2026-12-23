@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/bid_farewell_to_seesaw_towards_accurate_long-tail_session-based_recommendation_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bid Farewell to Seesaw: Towards Accurate Long-tail Session-based Recommendation via Dual Constraints of Hybrid Intents
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/bid_farewell_to_seesaw_towards_accurate_long-tail_session-based_recommendation_v/](https://papernotes.org/AAAI2026/recommender/bid_farewell_to_seesaw_towards_accurate_long-tail_session-based_recommendation_v/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.08378](https://arxiv.org/abs/2511.08378)  
 **作者**: Xiao Wang, Ke Qin, Dongyang Zhang, Xiurui Xie, Shuang Liang  

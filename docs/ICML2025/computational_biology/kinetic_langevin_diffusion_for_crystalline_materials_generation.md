@@ -13,8 +13,12 @@ tags:
   - "结构预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/kinetic_langevin_diffusion_for_crystalline_materials_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kinetic Langevin Diffusion for Crystalline Materials Generation
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/kinetic_langevin_diffusion_for_crystalline_materials_generation/](https://papernotes.org/ICML2025/computational_biology/kinetic_langevin_diffusion_for_crystalline_materials_generation/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.03602](https://arxiv.org/abs/2507.03602)  
 **代码**: 无  

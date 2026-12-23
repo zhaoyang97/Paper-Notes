@@ -13,8 +13,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/do_llms_give_psychometrically_plausible_responses_in_educational_assessments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLMs Give Psychometrically Plausible Responses in Educational Assessments?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/do_llms_give_psychometrically_plausible_responses_in_educational_assessments/](https://papernotes.org/ACL2025/llm_nlp/do_llms_give_psychometrically_plausible_responses_in_educational_assessments/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.09796](https://arxiv.org/abs/2506.09796)  
 **代码**: [https://github.com/mainlp/llm-psychometrics](https://github.com/mainlp/llm-psychometrics)  

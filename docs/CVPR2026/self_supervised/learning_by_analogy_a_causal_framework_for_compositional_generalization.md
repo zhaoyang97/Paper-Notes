@@ -13,8 +13,12 @@ tags:
   - "文生图扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/learning_by_analogy_a_causal_framework_for_compositional_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning by Analogy: A Causal Framework for Compositional Generalization
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/learning_by_analogy_a_causal_framework_for_compositional_generalization/](https://papernotes.org/CVPR2026/self_supervised/learning_by_analogy_a_causal_framework_for_compositional_generalization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kong_Learning_by_Analogy_A_Causal_Framework_for_Compositional_Generalization_CVPR_2026_paper.html)  
 **代码**: 无  

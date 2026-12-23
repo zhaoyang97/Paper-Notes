@@ -13,8 +13,12 @@ tags:
   - "3D 目标框预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/monovlm_monocular_3d_visual_grounding_with_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MonoVLM: Monocular 3D Visual Grounding with Vision Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/monovlm_monocular_3d_visual_grounding_with_vision_language_models/](https://papernotes.org/CVPR2026/3d_understanding/monovlm_monocular_3d_visual_grounding_with_vision_language_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_MonoVLM_Monocular_3D_Visual_Grounding_with_Vision_Language_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  

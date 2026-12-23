@@ -13,8 +13,12 @@ tags:
   - "数据去偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/causal_inference/social_debiasing_for_fair_multi-modal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Social Debiasing for Fair Multi-modal LLMs
 
+**网页版**: [https://papernotes.org/ICCV2025/causal_inference/social_debiasing_for_fair_multi-modal_llms/](https://papernotes.org/ICCV2025/causal_inference/social_debiasing_for_fair_multi-modal_llms/)  
 **会议**: ICCV 2025  
 **arXiv**: [2408.06569](https://arxiv.org/abs/2408.06569)  
 **代码**: 有（项目页面）  

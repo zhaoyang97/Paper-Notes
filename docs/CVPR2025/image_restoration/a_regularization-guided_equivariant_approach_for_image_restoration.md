@@ -8,8 +8,12 @@ arxiv: "2505.19799"
 code: "https://github.com/yulu919/EQ-REG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/a_regularization-guided_equivariant_approach_for_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EQ-Reg: A Regularization-Guided Equivariant Approach for Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/a_regularization-guided_equivariant_approach_for_image_restoration/](https://papernotes.org/CVPR2025/image_restoration/a_regularization-guided_equivariant_approach_for_image_restoration/)  
 **作者**: Lu Yu, Jiahao Li, Yutong Zhang 等  
 **机构**: Xi'an Jiaotong University / Macau UST / Pengcheng Lab  
 **会议**: CVPR 2025  

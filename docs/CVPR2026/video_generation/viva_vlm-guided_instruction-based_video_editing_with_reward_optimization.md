@@ -13,8 +13,12 @@ tags:
   - "数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/viva_vlm-guided_instruction-based_video_editing_with_reward_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIVA: VLM-Guided Instruction-Based Video Editing with Reward Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/viva_vlm-guided_instruction-based_video_editing_with_reward_optimization/](https://papernotes.org/CVPR2026/video_generation/viva_vlm-guided_instruction-based_video_editing_with_reward_optimization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cong_VIVA_VLM-Guided_Instruction-Based_Video_Editing_with_Reward_Optimization_CVPR_2026_paper.html)  
 **代码**: 项目页 https://vivapaper.github.io/ （代码待确认）  

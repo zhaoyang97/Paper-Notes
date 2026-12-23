@@ -13,8 +13,12 @@ tags:
   - "补丁量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/post_training_quantization_for_efficient_dataset_condensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post Training Quantization for Efficient Dataset Condensation
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/post_training_quantization_for_efficient_dataset_condensation/](https://papernotes.org/AAAI2026/model_compression/post_training_quantization_for_efficient_dataset_condensation/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2603.13346](https://arxiv.org/abs/2603.13346)  
 **代码**: 无  

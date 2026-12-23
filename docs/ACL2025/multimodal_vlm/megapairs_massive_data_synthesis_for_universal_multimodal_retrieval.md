@@ -14,8 +14,12 @@ tags:
   - "Hard Negatives"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/megapairs_massive_data_synthesis_for_universal_multimodal_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MegaPairs: Massive Data Synthesis For Universal Multimodal Retrieval
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/megapairs_massive_data_synthesis_for_universal_multimodal_retrieval/](https://papernotes.org/ACL2025/multimodal_vlm/megapairs_massive_data_synthesis_for_universal_multimodal_retrieval/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.14475](https://arxiv.org/abs/2412.14475)  
 **代码**: 将公开（数据集、模型、pipeline 全套公开）  

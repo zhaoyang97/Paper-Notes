@@ -13,8 +13,12 @@ tags:
   - "推理路径检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/rpm_reasoning-level_personalization_for_black-box_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RPM: Reasoning-Level Personalization for Black-Box Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/rpm_reasoning-level_personalization_for_black-box_large_language_models/](https://papernotes.org/ICLR2026/recommender/rpm_reasoning-level_personalization_for_black-box_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oKKVLHFzZ8](https://openreview.net/forum?id=oKKVLHFzZ8)  
 **代码**: https://github.com/jieyong99/RPM  

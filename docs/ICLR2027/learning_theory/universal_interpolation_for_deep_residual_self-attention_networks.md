@@ -13,8 +13,12 @@ tags:
   - "几何控制论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal interpolation for deep residual self-attention networks
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/](https://papernotes.org/ICLR2027/learning_theory/universal_interpolation_for_deep_residual_self-attention_networks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01981](https://arxiv.org/abs/2610.01981)  
 **OpenReview**: [https://openreview.net/forum?id=u02SERBXpM](https://openreview.net/forum?id=u02SERBXpM)  

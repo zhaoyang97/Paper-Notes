@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/alloc-moe_budget-aware_expert_activation_allocation_for_efficient_mixture-of-exp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alloc-MoE: Budget-Aware Expert Activation Allocation for Efficient Mixture-of-Experts Inference
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/alloc-moe_budget-aware_expert_activation_allocation_for_efficient_mixture-of-exp/](https://papernotes.org/ACL2026/llm_efficiency/alloc-moe_budget-aware_expert_activation_allocation_for_efficient_mixture-of-exp/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.08133](https://arxiv.org/abs/2604.08133)  
 **代码**: 无  

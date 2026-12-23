@@ -13,8 +13,12 @@ tags:
   - "幻觉抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/rethinking_radiology_report_generation_from_narrative_flow_to_topic-guided_findi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Radiology Report Generation: From Narrative Flow to Topic-Guided Findings
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/rethinking_radiology_report_generation_from_narrative_flow_to_topic-guided_findi/](https://papernotes.org/ICLR2026/medical_imaging/rethinking_radiology_report_generation_from_narrative_flow_to_topic-guided_findi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nV3SAjFlyv](https://openreview.net/forum?id=nV3SAjFlyv)  
 **代码**: 待确认  

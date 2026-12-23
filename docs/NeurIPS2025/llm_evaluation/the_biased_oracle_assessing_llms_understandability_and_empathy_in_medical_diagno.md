@@ -13,8 +13,12 @@ tags:
   - "LLM-as-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/the_biased_oracle_assessing_llms_understandability_and_empathy_in_medical_diagno/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Biased Oracle: Assessing LLMs' Understandability and Empathy in Medical Diagnoses
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/the_biased_oracle_assessing_llms_understandability_and_empathy_in_medical_diagno/](https://papernotes.org/NeurIPS2025/llm_evaluation/the_biased_oracle_assessing_llms_understandability_and_empathy_in_medical_diagno/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00924](https://arxiv.org/abs/2511.00924)  
 **代码**: [https://github.com/Jeffateth/Biased_Oracle](https://github.com/Jeffateth/Biased_Oracle)  

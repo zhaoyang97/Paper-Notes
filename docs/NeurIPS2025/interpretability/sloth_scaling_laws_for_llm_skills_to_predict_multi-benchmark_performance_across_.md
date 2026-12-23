@@ -13,8 +13,12 @@ tags:
   - "performance prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/sloth_scaling_laws_for_llm_skills_to_predict_multi-benchmark_performance_across_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sloth: Scaling Laws for LLM Skills to Predict Multi-Benchmark Performance Across Families
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/sloth_scaling_laws_for_llm_skills_to_predict_multi-benchmark_performance_across_/](https://papernotes.org/NeurIPS2025/interpretability/sloth_scaling_laws_for_llm_skills_to_predict_multi-benchmark_performance_across_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.06540](https://arxiv.org/abs/2412.06540)  
 **代码**: [https://github.com/felipemaiapolo/sloth](https://github.com/felipemaiapolo/sloth)  

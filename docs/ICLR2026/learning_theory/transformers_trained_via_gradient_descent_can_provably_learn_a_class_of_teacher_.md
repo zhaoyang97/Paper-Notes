@@ -15,8 +15,12 @@ tags:
   - "OOD泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/transformers_trained_via_gradient_descent_can_provably_learn_a_class_of_teacher_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers Trained via Gradient Descent Can Provably Learn a Class of Teacher Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/transformers_trained_via_gradient_descent_can_provably_learn_a_class_of_teacher_/](https://papernotes.org/ICLR2026/learning_theory/transformers_trained_via_gradient_descent_can_provably_learn_a_class_of_teacher_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ukiRIdgoIF](https://openreview.net/forum?id=ukiRIdgoIF)  
 **代码**: 无  

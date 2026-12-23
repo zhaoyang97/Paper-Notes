@@ -13,8 +13,12 @@ tags:
   - "Isabelle"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/efficient_prm_training_data_synthesis_via_formal_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient PRM Training Data Synthesis via Formal Verification
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/efficient_prm_training_data_synthesis_via_formal_verification/](https://papernotes.org/ACL2026/llm_reasoning/efficient_prm_training_data_synthesis_via_formal_verification/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2505.15960](https://arxiv.org/abs/2505.15960)  
 **代码**: [GitHub](https://github.com/psunlpgroup/FoVer)  

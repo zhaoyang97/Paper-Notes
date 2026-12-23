@@ -13,8 +13,12 @@ tags:
   - "MAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/context_driving_in-context_learning_for_text_removal_and_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConText: Driving In-context Learning for Text Removal and Segmentation
 
+**网页版**: [https://papernotes.org/ICML2025/segmentation/context_driving_in-context_learning_for_text_removal_and_segmentation/](https://papernotes.org/ICML2025/segmentation/context_driving_in-context_learning_for_text_removal_and_segmentation/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.03799](https://arxiv.org/abs/2506.03799)  
 **代码**: [https://github.com/Ferenas/ConText](https://github.com/Ferenas/ConText)  

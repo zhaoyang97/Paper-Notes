@@ -13,8 +13,12 @@ tags:
   - "Symbolic Music"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/itdpdm_information-theoretic_discrete_poisson_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ItDPDM: Information-Theoretic Discrete Poisson Diffusion Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/itdpdm_information-theoretic_discrete_poisson_diffusion_model/](https://papernotes.org/NeurIPS2025/image_generation/itdpdm_information-theoretic_discrete_poisson_diffusion_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.05082](https://arxiv.org/abs/2505.05082)  
 **代码**: 有（论文中提供链接）  

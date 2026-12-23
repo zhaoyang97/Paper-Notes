@@ -12,8 +12,12 @@ tags:
   - "DL4ND"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/noise-aware_generalization_robustness_to_in-domain_noise_and_out-of-domain_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noise-Aware Generalization: Robustness to In-Domain Noise and Out-of-Domain Generalization
 
+**网页版**: [https://papernotes.org/ICLR2026/others/noise-aware_generalization_robustness_to_in-domain_noise_and_out-of-domain_gener/](https://papernotes.org/ICLR2026/others/noise-aware_generalization_robustness_to_in-domain_noise_and_out-of-domain_gener/)  
 **会议**: ICLR 2026  
 **arXiv**: [2504.02996](https://arxiv.org/abs/2504.02996)  
 **代码**: [GitHub](https://github.com/SunnySiqi/Noise-Aware-Generalization)  

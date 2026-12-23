@@ -13,8 +13,12 @@ tags:
   - "时空交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/mambaseg_harnessing_mamba_for_accurate_and_efficient_image-e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaSeg: Harnessing Mamba for Accurate and Efficient Image-Event Semantic Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/mambaseg_harnessing_mamba_for_accurate_and_efficient_image-e/](https://papernotes.org/AAAI2026/autonomous_driving/mambaseg_harnessing_mamba_for_accurate_and_efficient_image-e/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.24243](https://arxiv.org/abs/2512.24243)  
 **代码**: [https://github.com/CQU-UISC/MambaSeg](https://github.com/CQU-UISC/MambaSeg)  

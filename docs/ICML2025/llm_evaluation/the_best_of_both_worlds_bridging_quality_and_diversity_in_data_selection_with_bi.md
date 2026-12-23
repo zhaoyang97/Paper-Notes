@@ -7,8 +7,12 @@ tags:
   - "LLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/the_best_of_both_worlds_bridging_quality_and_diversity_in_data_selection_with_bi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Best of Both Worlds: Bridging Quality and Diversity in Data Selection with Bipartite Graph
 
+> **网页版**: [https://papernotes.org/ICML2025/llm_evaluation/the_best_of_both_worlds_bridging_quality_and_diversity_in_data_selection_with_bi/](https://papernotes.org/ICML2025/llm_evaluation/the_best_of_both_worlds_bridging_quality_and_diversity_in_data_selection_with_bi/)  
 > **arXiv**: [2410.12458](https://arxiv.org/abs/2410.12458)
 > **会议**: ICML 2025
 > **领域**: LLM评测

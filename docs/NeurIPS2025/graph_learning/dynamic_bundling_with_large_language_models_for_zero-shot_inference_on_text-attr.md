@@ -13,8 +13,12 @@ tags:
   - "Bundle监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/dynamic_bundling_with_large_language_models_for_zero-shot_inference_on_text-attr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Bundling with Large Language Models for Zero-Shot Inference on Text-Attributed Graphs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/dynamic_bundling_with_large_language_models_for_zero-shot_inference_on_text-attr/](https://papernotes.org/NeurIPS2025/graph_learning/dynamic_bundling_with_large_language_models_for_zero-shot_inference_on_text-attr/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17599](https://arxiv.org/abs/2505.17599)  
 **代码**: 无  

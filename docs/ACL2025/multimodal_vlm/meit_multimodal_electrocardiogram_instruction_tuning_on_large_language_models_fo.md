@@ -13,8 +13,12 @@ tags:
   - "medical AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/meit_multimodal_electrocardiogram_instruction_tuning_on_large_language_models_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEIT: Multimodal Electrocardiogram Instruction Tuning on Large Language Models for Report Generation
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/meit_multimodal_electrocardiogram_instruction_tuning_on_large_language_models_fo/](https://papernotes.org/ACL2025/multimodal_vlm/meit_multimodal_electrocardiogram_instruction_tuning_on_large_language_models_fo/)  
 **会议**: ACL2025  
 **arXiv**: [2403.04945](https://arxiv.org/abs/2403.04945)  
 **代码**: [AIoT-MLSys-Lab/MEIT](https://github.com/AIoT-MLSys-Lab/MEIT)  

@@ -13,8 +13,12 @@ tags:
   - "形式化分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/position_the_complexity_of_perfect_ai_alignment_--_formalizing_the_rlhf_trilemma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: The Complexity of Perfect AI Alignment -- Formalizing the RLHF Trilemma
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/position_the_complexity_of_perfect_ai_alignment_--_formalizing_the_rlhf_trilemma/](https://papernotes.org/NeurIPS2025/llm_safety/position_the_complexity_of_perfect_ai_alignment_--_formalizing_the_rlhf_trilemma/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.19504](https://arxiv.org/abs/2511.19504)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/tigaussian_disentangle_gaussians_for_spatial-awared_text-image-3d_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIGaussian: Disentangle Gaussians for Spatial-Aware Text-Image-3D Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/tigaussian_disentangle_gaussians_for_spatial-awared_text-image-3d_alignment/](https://papernotes.org/ICLR2026/3d_understanding/tigaussian_disentangle_gaussians_for_spatial-awared_text-image-3d_alignment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CbzCID5lkD](https://openreview.net/forum?id=CbzCID5lkD)  
 **代码**: https://github.com/RUiN-jiarun/TIGaussian  

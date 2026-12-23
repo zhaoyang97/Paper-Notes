@@ -13,8 +13,12 @@ tags:
   - "query-focused captioning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measure Twice, Cut Once: A Semantic-Oriented Approach to Video Temporal Localization with Video LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati/](https://papernotes.org/ICLR2026/video_understanding/measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d6vMek58Zv](https://openreview.net/forum?id=d6vMek58Zv)  
 **代码**: [https://github.com/pangzss/MeCo](https://github.com/pangzss/MeCo)  

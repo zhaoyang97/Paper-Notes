@@ -13,8 +13,12 @@ tags:
   - "证据标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/sciver_evaluating_foundation_models_for_multimodal_scientific_claim_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciVer: Evaluating Foundation Models for Multimodal Scientific Claim Verification
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/sciver_evaluating_foundation_models_for_multimodal_scientific_claim_verification/](https://papernotes.org/ACL2025/multimodal_vlm/sciver_evaluating_foundation_models_for_multimodal_scientific_claim_verification/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.15569](https://arxiv.org/abs/2506.15569)  
 **代码**: [QDRhhhh/SciVer](https://github.com/QDRhhhh/SciVer)  

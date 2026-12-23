@@ -13,8 +13,12 @@ tags:
   - "超分辨率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/high-resolution_and_few-shot_view_synthesis_from_asymmetric_dual-lens_inputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-Resolution and Few-shot View Synthesis from Asymmetric Dual-Lens Inputs
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/high-resolution_and_few-shot_view_synthesis_from_asymmetric_dual-lens_inputs/](https://papernotes.org/ECCV2024/3d_reconstruction/high-resolution_and_few-shot_view_synthesis_from_asymmetric_dual-lens_inputs/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/XrKang/DL-GS](https://github.com/XrKang/DL-GS)  
 **领域**: 重建与渲染  

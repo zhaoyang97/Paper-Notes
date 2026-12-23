@@ -13,8 +13,12 @@ tags:
   - "商品图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/placid_identity-preserving_multi-object_compositing_via_video_diffusion_with_syn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLACID: Identity-Preserving Multi-Object Compositing via Video Diffusion with Synthetic Trajectories
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/placid_identity-preserving_multi-object_compositing_via_video_diffusion_with_syn/](https://papernotes.org/CVPR2026/video_generation/placid_identity-preserving_multi-object_compositing_via_video_diffusion_with_syn/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tarres_PLACID_Identity-Preserving_Multi-Object_Compositing_via_Video_Diffusion_with_Synthetic_Trajectories_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://gemmact.github.io/placid/ ）  

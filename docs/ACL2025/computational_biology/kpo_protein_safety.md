@@ -13,8 +13,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/computational_biology/kpo_protein_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Safe and Controllable Protein Generation via Knowledge Preference Optimization
 
+**网页版**: [https://papernotes.org/ACL2025/computational_biology/kpo_protein_safety/](https://papernotes.org/ACL2025/computational_biology/kpo_protein_safety/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.10923](https://arxiv.org/abs/2507.10923)  
 **代码**: [GitHub](https://github.com/HICAI-ZJU/KPO)  

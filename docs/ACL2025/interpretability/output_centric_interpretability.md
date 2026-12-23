@@ -7,7 +7,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/output_centric_interpretability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Automated Interpretability with Output-Centric Feature Descriptions
+
+**网页版**: [https://papernotes.org/ACL2025/interpretability/output_centric_interpretability/](https://papernotes.org/ACL2025/interpretability/output_centric_interpretability/)  
 
 ## 论文信息
 

@@ -13,8 +13,12 @@ tags:
   - "可信代码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/an_agentic_framework_with_llms_for_solving_complex_vehicle_routing_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Agentic Framework with LLMs for Solving Complex Vehicle Routing Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/an_agentic_framework_with_llms_for_solving_complex_vehicle_routing_problems/](https://papernotes.org/ICLR2026/code_intelligence/an_agentic_framework_with_llms_for_solving_complex_vehicle_routing_problems/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BMOgYw4EhQ](https://openreview.net/forum?id=BMOgYw4EhQ)  
 **代码**: https://github.com/ZHANG-NI/AFL （有）  

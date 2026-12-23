@@ -13,8 +13,12 @@ tags:
   - "单目视觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/deep_patch_visual_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Patch Visual SLAM
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/deep_patch_visual_slam/](https://papernotes.org/ECCV2024/localization_slam/deep_patch_visual_slam/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.01654](https://arxiv.org/abs/2408.01654)  
 **代码**: [https://github.com/princeton-vl/DPVO](https://github.com/princeton-vl/DPVO)  

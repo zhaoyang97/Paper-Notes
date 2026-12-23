@@ -13,8 +13,12 @@ tags:
   - "分布外检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/learning_theory/likelihood_is_not_sample_quality_correcting_generative_model_scores_for_local_en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins
 
+**网页版**: [https://papernotes.org/AAAI2027/learning_theory/likelihood_is_not_sample_quality_correcting_generative_model_scores_for_local_en/](https://papernotes.org/AAAI2027/learning_theory/likelihood_is_not_sample_quality_correcting_generative_model_scores_for_local_en/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.07252](https://arxiv.org/abs/2612.07252)  
 **领域**: 学习理论  

@@ -13,8 +13,12 @@ tags:
   - "基尼系数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/aligned_agents_biased_swarm_measuring_bias_amplification_in_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligned Agents, Biased Swarm: Measuring Bias Amplification in Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/aligned_agents_biased_swarm_measuring_bias_amplification_in_multi-agent_systems/](https://papernotes.org/ICLR2026/llm_agent/aligned_agents_biased_swarm_measuring_bias_amplification_in_multi-agent_systems/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mo7u21GoQv](https://openreview.net/forum?id=mo7u21GoQv)  
 **代码**: https://github.com/weizhihao1/MAS-Bias  

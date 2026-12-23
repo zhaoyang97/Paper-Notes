@@ -13,8 +13,12 @@ tags:
   - "reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/lift_the_veil_for_the_truth_principal_weights_emerge_after_rank_reduction_for_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIFT the Veil for the Truth: Principal Weights Emerge after Rank Reduction for Reliable Model Merging
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/lift_the_veil_for_the_truth_principal_weights_emerge_after_rank_reduction_for_re/](https://papernotes.org/ICML2025/model_compression/lift_the_veil_for_the_truth_principal_weights_emerge_after_rank_reduction_for_re/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.00772](https://arxiv.org/abs/2506.00772)  
 **代码**: [github.com/zihanghliu/LIFT](https://github.com/zihanghliu/LIFT)  

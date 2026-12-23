@@ -13,8 +13,12 @@ tags:
   - "视觉鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/p2-dpo_grounding_hallucination_in_perceptual_processing_via_calibration_direct_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P2-DPO: Grounding Hallucination in Perceptual Processing via Calibration Direct Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/p2-dpo_grounding_hallucination_in_perceptual_processing_via_calibration_direct_p/](https://papernotes.org/ICLR2026/hallucination/p2-dpo_grounding_hallucination_in_perceptual_processing_via_calibration_direct_p/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ekOwxTn65Y](https://openreview.net/forum?id=ekOwxTn65Y)  
 **代码**: https://github.com/ZrpChuang/P2-DPO  

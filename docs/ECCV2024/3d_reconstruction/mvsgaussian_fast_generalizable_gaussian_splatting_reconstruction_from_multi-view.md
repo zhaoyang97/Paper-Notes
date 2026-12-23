@@ -13,8 +13,12 @@ tags:
   - "per-scene优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVSGaussian: Fast Generalizable Gaussian Splatting Reconstruction from Multi-View Stereo
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/](https://papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.12218](https://arxiv.org/abs/2405.12218)  
 **代码**: [https://github.com/TQTQliu/MVSGaussian](https://github.com/TQTQliu/MVSGaussian)  

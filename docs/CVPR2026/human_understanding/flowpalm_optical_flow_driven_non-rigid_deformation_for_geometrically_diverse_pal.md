@@ -13,8 +13,12 @@ tags:
   - "身份一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/flowpalm_optical_flow_driven_non-rigid_deformation_for_geometrically_diverse_pal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowPalm: Optical Flow Driven Non-Rigid Deformation for Geometrically Diverse Palmprint Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/flowpalm_optical_flow_driven_non-rigid_deformation_for_geometrically_diverse_pal/](https://papernotes.org/CVPR2026/human_understanding/flowpalm_optical_flow_driven_non-rigid_deformation_for_geometrically_diverse_pal/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zou_FlowPalm_Optical_Flow_Driven_Non-Rigid_Deformation_for_Geometrically_Diverse_Palmprint_CVPR_2026_paper.html)  
 **代码**: https://yuchenzou.github.io/FlowPalm/ (项目主页)  

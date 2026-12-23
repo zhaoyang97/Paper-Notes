@@ -13,8 +13,12 @@ tags:
   - "跨embodiment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/dita_scaling_diffusion_transformer_for_generalist_visionlang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dita: Scaling Diffusion Transformer for Generalist Vision-Language-Action Policy
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/dita_scaling_diffusion_transformer_for_generalist_visionlang/](https://papernotes.org/ICCV2025/multimodal_vlm/dita_scaling_diffusion_transformer_for_generalist_visionlang/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.19757](https://arxiv.org/abs/2503.19757)  
 **代码**: [Project](https://robodita.github.io)  

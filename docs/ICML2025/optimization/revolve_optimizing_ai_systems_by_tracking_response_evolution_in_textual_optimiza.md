@@ -13,8 +13,12 @@ tags:
   - "提示工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/revolve_optimizing_ai_systems_by_tracking_response_evolution_in_textual_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REVOLVE: Optimizing AI Systems by Tracking Response Evolution in Textual Optimization
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/revolve_optimizing_ai_systems_by_tracking_response_evolution_in_textual_optimiza/](https://papernotes.org/ICML2025/optimization/revolve_optimizing_ai_systems_by_tracking_response_evolution_in_textual_optimiza/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.03092](https://arxiv.org/abs/2412.03092)  
 **代码**: 无  

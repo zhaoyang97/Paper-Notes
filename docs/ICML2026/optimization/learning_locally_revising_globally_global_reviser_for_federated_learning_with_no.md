@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/learning_locally_revising_globally_global_reviser_for_federated_learning_with_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Locally, Revising Globally: Global Reviser for Federated Learning with Noisy Labels
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/learning_locally_revising_globally_global_reviser_for_federated_learning_with_no/](https://papernotes.org/ICML2026/optimization/learning_locally_revising_globally_global_reviser_for_federated_learning_with_no/)  
 **会议**: ICML 2026  
 **arXiv**: [2412.00452](https://arxiv.org/abs/2412.00452)  
 **代码**: https://github.com/cs-yuxintian/FedGR-ICML26 (有)  

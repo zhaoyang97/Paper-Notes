@@ -13,8 +13,12 @@ tags:
   - "黎曼ODE求解器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/learning_hierarchical_hyperbolic_mixture_model_for_part-aware_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Hierarchical Hyperbolic Mixture Model for Part-aware 3D Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/learning_hierarchical_hyperbolic_mixture_model_for_part-aware_3d_generation/](https://papernotes.org/CVPR2026/3d_generation/learning_hierarchical_hyperbolic_mixture_model_for_part-aware_3d_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Learning_Hierarchical_Hyperbolic_Mixture_Model_for_Part-aware_3D_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  

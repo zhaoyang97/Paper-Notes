@@ -13,8 +13,12 @@ tags:
   - "Spider 2.0"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/pexa_parallel_exploration_agent_for_complex_text-to-sql/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PExA: Parallel Exploration Agent for Complex Text-to-SQL
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/pexa_parallel_exploration_agent_for_complex_text-to-sql/](https://papernotes.org/ACL2026/code_intelligence/pexa_parallel_exploration_agent_for_complex_text-to-sql/)  
 **会议**: ACL2026  
 **arXiv**: [2604.22934](https://arxiv.org/abs/2604.22934)  
 **代码**: 未公开  

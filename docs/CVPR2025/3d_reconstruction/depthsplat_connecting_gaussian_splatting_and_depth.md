@@ -13,8 +13,12 @@ tags:
   - "单目深度先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DepthSplat: Connecting Gaussian Splatting and Depth
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/](https://papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.13862](https://arxiv.org/abs/2410.13862)  
 **代码**: [https://github.com/cvg/depthsplat](https://github.com/cvg/depthsplat)  

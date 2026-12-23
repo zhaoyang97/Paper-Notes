@@ -17,8 +17,12 @@ tags:
   - "扩散估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Optimal Diffusion Approach to Quadratic Rate-Distortion Problems: New Solution and Approximation Methods
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution/](https://papernotes.org/ICLR2026/learning_theory/an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=upReXsENIl](https://openreview.net/forum?id=upReXsENIl)  
 **代码**: https://github.com/ML-group-il/r2d2  

@@ -13,8 +13,12 @@ tags:
   - "Classification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/attention_to_trajectory_trajectory-aware_open-vocabulary_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention to Trajectory: Trajectory-Aware Open-Vocabulary Tracking
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/attention_to_trajectory_trajectory-aware_open-vocabulary_tracking/](https://papernotes.org/ICCV2025/video_understanding/attention_to_trajectory_trajectory-aware_open-vocabulary_tracking/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.08145](https://arxiv.org/abs/2503.08145)  
 **代码**: 无（论文中提到code will be released）  

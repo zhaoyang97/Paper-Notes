@@ -13,8 +13,12 @@ tags:
   - "分布偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/the_impact_of_off-policy_training_data_on_probe_generalisation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Impact of Off-Policy Training Data on Probe Generalisation
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/the_impact_of_off-policy_training_data_on_probe_generalisation/](https://papernotes.org/ACL2026/interpretability/the_impact_of_off-policy_training_data_on_probe_generalisation/)  
 **会议**: ACL2026  
 **arXiv**: [2511.17408](https://arxiv.org/abs/2511.17408)  
 **代码**: https://github.com/SamDower/LASR-probe-gen  

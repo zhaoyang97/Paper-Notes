@@ -13,8 +13,12 @@ tags:
   - "图卷积网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/adaptive_hyper_graph_convolution_network_skeleton_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Hyper-Graph Convolution Network for Skeleton-based Human Action Recognition with Virtual Connections
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/adaptive_hyper_graph_convolution_network_skeleton_action_recognition/](https://papernotes.org/ICCV2025/video_understanding/adaptive_hyper_graph_convolution_network_skeleton_action_recognition/)  
 **会议**: ICCV 2025  
 **代码**: [https://github.com/6UOOON9/Hyper-GCN](https://github.com/6UOOON9/Hyper-GCN)  
 **领域**: 视频理解  

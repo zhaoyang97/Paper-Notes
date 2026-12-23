@@ -13,8 +13,12 @@ tags:
   - "置信感知早停"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/thinking_in_scales_accelerating_gigapixel_pathology_image_analysis_via_adaptive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PathCTM: Thinking in Scales — Accelerating Gigapixel Pathology Image Analysis via Adaptive Continuous Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/thinking_in_scales_accelerating_gigapixel_pathology_image_analysis_via_adaptive_/](https://papernotes.org/ICML2026/medical_imaging/thinking_in_scales_accelerating_gigapixel_pathology_image_analysis_via_adaptive_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.19491](https://arxiv.org/abs/2605.19491)  
 **代码**: https://github.com/JSGe-AI/PathCTM  

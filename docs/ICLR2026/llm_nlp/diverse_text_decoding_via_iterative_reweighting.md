@@ -13,8 +13,12 @@ tags:
   - "并行解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/diverse_text_decoding_via_iterative_reweighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverse Text Decoding via Iterative Reweighting
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/diverse_text_decoding_via_iterative_reweighting/](https://papernotes.org/ICLR2026/llm_nlp/diverse_text_decoding_via_iterative_reweighting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2Xd5RlypLx](https://openreview.net/forum?id=2Xd5RlypLx)  
 **代码**: https://github.com/shi-rq/OverRIDE  

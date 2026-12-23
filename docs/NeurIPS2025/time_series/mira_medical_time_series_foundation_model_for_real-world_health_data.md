@@ -13,8 +13,12 @@ tags:
   - "Mixture-of-Experts"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/mira_medical_time_series_foundation_model_for_real-world_health_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRA: Medical Time Series Foundation Model for Real-World Health Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/mira_medical_time_series_foundation_model_for_real-world_health_data/](https://papernotes.org/NeurIPS2025/time_series/mira_medical_time_series_foundation_model_for_real-world_health_data/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07584](https://arxiv.org/abs/2506.07584)  
 **代码**: [GitHub](https://github.com/Microsoft/MIRA)  

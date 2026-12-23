@@ -13,8 +13,12 @@ tags:
   - "难度证明"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/simple_algorithms_for_bad_triangle_transversals_with_applications_to_correlation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simple Algorithms for Bad Triangle Transversals with Applications to Correlation Clustering
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/simple_algorithms_for_bad_triangle_transversals_with_applications_to_correlation/](https://papernotes.org/ICML2026/learning_theory/simple_algorithms_for_bad_triangle_transversals_with_applications_to_correlation/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.04463](https://arxiv.org/abs/2602.04463)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/aerialmind_towards_referring_multi-object_tracking_in_uav_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AerialMind: Towards Referring Multi-Object Tracking in UAV Scenarios
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/aerialmind_towards_referring_multi-object_tracking_in_uav_sc/](https://papernotes.org/AAAI2026/object_detection/aerialmind_towards_referring_multi-object_tracking_in_uav_sc/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.21053v2](https://arxiv.org/abs/2511.21053v2)  
 **代码**: [有 (数据集)](https://github.com/shawnliang420/AerialMind)  

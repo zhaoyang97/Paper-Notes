@@ -13,8 +13,12 @@ tags:
   - "注意力头分工"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/multi-head_transformers_provably_learn_symbolic_multi-step_reasoning_via_gradien/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-head Transformers Provably Learn Symbolic Multi-step Reasoning via Gradient Descent
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/multi-head_transformers_provably_learn_symbolic_multi-step_reasoning_via_gradien/](https://papernotes.org/NeurIPS2025/optimization/multi-head_transformers_provably_learn_symbolic_multi-step_reasoning_via_gradien/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.08222](https://arxiv.org/abs/2508.08222)  
 **代码**: 无  

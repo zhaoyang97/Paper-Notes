@@ -13,8 +13,12 @@ tags:
   - "Dirichlet 能量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/are_common_substructures_transferable_riemannian_graph_foundation_model_with_neu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Common Substructures Transferable? Riemannian Graph Foundation Model with Neural Vector Bundles
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/are_common_substructures_transferable_riemannian_graph_foundation_model_with_neu/](https://papernotes.org/ICML2026/graph_learning/are_common_substructures_transferable_riemannian_graph_foundation_model_with_neu/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.03270](https://arxiv.org/abs/2606.03270)  
 **代码**: https://github.com/RiemannGraph/GAUGE  

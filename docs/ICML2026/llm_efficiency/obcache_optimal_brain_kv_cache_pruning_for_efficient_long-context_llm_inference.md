@@ -13,8 +13,12 @@ tags:
   - "output-aware saliency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/obcache_optimal_brain_kv_cache_pruning_for_efficient_long-context_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OBCache: Optimal Brain KV Cache Pruning for Efficient Long-Context LLM Inference
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/obcache_optimal_brain_kv_cache_pruning_for_efficient_long-context_llm_inference/](https://papernotes.org/ICML2026/llm_efficiency/obcache_optimal_brain_kv_cache_pruning_for_efficient_long-context_llm_inference/)  
 **会议**: ICML2026  
 **arXiv**: [2510.07651](https://arxiv.org/abs/2510.07651)  
 **代码**: https://github.com/DreamSoul-AI/OBCache  

@@ -13,8 +13,12 @@ tags:
   - "密集视觉问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/diffusion_drf_free_rich_and_differentiable_reward_for_video_diffusion_fine_tunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-DRF: Free, Rich, and Differentiable Reward for Video Diffusion Fine-Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/diffusion_drf_free_rich_and_differentiable_reward_for_video_diffusion_fine_tunin/](https://papernotes.org/NeurIPS2026/video_generation/diffusion_drf_free_rich_and_differentiable_reward_for_video_diffusion_fine_tunin/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.04153](https://arxiv.org/abs/2601.04153)  
 **论文**: [https://snap-research.github.io/diffusion-drf/](https://snap-research.github.io/diffusion-drf/)  

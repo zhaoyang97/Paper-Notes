@@ -14,8 +14,12 @@ tags:
   - "层融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/developmental_federated_tuning_a_cognitive-inspired_paradigm_for_efficient_llm_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Developmental Federated Tuning: A Cognitive-Inspired Paradigm for Efficient LLM Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/developmental_federated_tuning_a_cognitive-inspired_paradigm_for_efficient_llm_a/](https://papernotes.org/ICLR2026/llm_efficiency/developmental_federated_tuning_a_cognitive-inspired_paradigm_for_efficient_llm_a/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=htbzmulSaG](https://openreview.net/forum?id=htbzmulSaG)  
 **代码**: 待确认  

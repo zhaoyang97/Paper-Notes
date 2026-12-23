@@ -13,8 +13,12 @@ tags:
   - "重定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_template-free_tracking_via_vision-language_margin_confidence_and_memory-gat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVLM: Template-Free Tracking via Vision-Language Margin Confidence and Memory-Gated Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_template-free_tracking_via_vision-language_margin_confidence_and_memory-gat/](https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_template-free_tracking_via_vision-language_margin_confidence_and_memory-gat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_MVLM_Template-Free_Tracking_via_Vision-Language_Margin_Confidence_and_Memory-Gated_Tracking_CVPR_2026_paper.html)  
 **代码**: [项目页](https://mvlm-tft.github.io)  

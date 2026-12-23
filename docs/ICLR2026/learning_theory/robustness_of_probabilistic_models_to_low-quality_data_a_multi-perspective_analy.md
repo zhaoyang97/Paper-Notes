@@ -14,8 +14,12 @@ tags:
   - "梯度动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/robustness_of_probabilistic_models_to_low-quality_data_a_multi-perspective_analy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustness of Probabilistic Models to Low-Quality Data: A Multi-Perspective Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/robustness_of_probabilistic_models_to_low-quality_data_a_multi-perspective_analy/](https://papernotes.org/ICLR2026/learning_theory/robustness_of_probabilistic_models_to_low-quality_data_a_multi-perspective_analy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZFZhV7Snf4](https://openreview.net/forum?id=ZFZhV7Snf4)  
 **领域**: 学习理论 / 噪声鲁棒性分析  

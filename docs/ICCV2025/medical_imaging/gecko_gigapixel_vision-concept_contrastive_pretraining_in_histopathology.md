@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/gecko_gigapixel_vision-concept_contrastive_pretraining_in_histopathology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GECKO: Gigapixel Vision-Concept Contrastive Pretraining in Histopathology
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/gecko_gigapixel_vision-concept_contrastive_pretraining_in_histopathology/](https://papernotes.org/ICCV2025/medical_imaging/gecko_gigapixel_vision-concept_contrastive_pretraining_in_histopathology/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.01009](https://arxiv.org/abs/2504.01009)  
 **代码**: [github.com/bmi-imaginelab/GECKO](https://github.com/bmi-imaginelab/GECKO)  

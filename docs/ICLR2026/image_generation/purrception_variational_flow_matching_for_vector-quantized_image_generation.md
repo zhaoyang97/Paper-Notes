@@ -12,8 +12,12 @@ tags:
   - "分类后验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/purrception_variational_flow_matching_for_vector-quantized_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Purrception: Variational Flow Matching for Vector-Quantized Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/purrception_variational_flow_matching_for_vector-quantized_image_generation/](https://papernotes.org/ICLR2026/image_generation/purrception_variational_flow_matching_for_vector-quantized_image_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.01478](https://arxiv.org/abs/2510.01478)  
 **代码**: 无  

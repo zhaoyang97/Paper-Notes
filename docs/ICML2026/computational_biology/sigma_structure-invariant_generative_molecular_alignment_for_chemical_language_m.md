@@ -13,8 +13,12 @@ tags:
   - "分子生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/sigma_structure-invariant_generative_molecular_alignment_for_chemical_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGMA: Structure-Invariant Generative Molecular Alignment for Chemical Language Models via Autoregressive Contrastive Learning
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/sigma_structure-invariant_generative_molecular_alignment_for_chemical_language_m/](https://papernotes.org/ICML2026/computational_biology/sigma_structure-invariant_generative_molecular_alignment_for_chemical_language_m/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.25062](https://arxiv.org/abs/2603.25062)  
 **代码**: 无  

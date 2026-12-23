@@ -13,8 +13,12 @@ tags:
   - "资源分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_efficiency/elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ElasticMM: Efficient MLLM Serving with Elastic Multimodal Parallelism
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_efficiency/elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism/](https://papernotes.org/NeurIPS2025/vlm_efficiency/elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2507.10069](https://arxiv.org/abs/2507.10069)  
 **代码**: 无（即将开源）  

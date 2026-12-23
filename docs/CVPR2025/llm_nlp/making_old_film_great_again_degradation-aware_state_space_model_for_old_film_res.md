@@ -13,8 +13,12 @@ tags:
   - "状态空间模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/making_old_film_great_again_degradation-aware_state_space_model_for_old_film_res/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making Old Film Great Again: Degradation-aware State Space Model for Old Film Restoration
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/making_old_film_great_again_degradation-aware_state_space_model_for_old_film_res/](https://papernotes.org/CVPR2025/llm_nlp/making_old_film_great_again_degradation-aware_state_space_model_for_old_film_res/)  
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: 视频修复 / 老电影修复  

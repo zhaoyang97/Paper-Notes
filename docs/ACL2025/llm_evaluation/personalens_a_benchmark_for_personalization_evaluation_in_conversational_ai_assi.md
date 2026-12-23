@@ -13,8 +13,12 @@ tags:
   - "基准评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/personalens_a_benchmark_for_personalization_evaluation_in_conversational_ai_assi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PersonaLens: A Benchmark for Personalization Evaluation in Conversational AI Assistants
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/personalens_a_benchmark_for_personalization_evaluation_in_conversational_ai_assi/](https://papernotes.org/ACL2025/llm_evaluation/personalens_a_benchmark_for_personalization_evaluation_in_conversational_ai_assi/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.09902](https://arxiv.org/abs/2506.09902)  
 **代码**: [有](https://github.com/amazon-science/PersonaLens)  

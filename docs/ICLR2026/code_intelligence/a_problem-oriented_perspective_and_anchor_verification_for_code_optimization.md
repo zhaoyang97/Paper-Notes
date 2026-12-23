@@ -13,8 +13,12 @@ tags:
   - "程序性能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Problem-Oriented Perspective and Anchor Verification for Code Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization/](https://papernotes.org/ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2406.11935](https://arxiv.org/abs/2406.11935)  
 **代码**: 无  

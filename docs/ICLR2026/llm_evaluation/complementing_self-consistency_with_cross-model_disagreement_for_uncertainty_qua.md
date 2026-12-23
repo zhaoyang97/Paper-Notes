@@ -13,8 +13,12 @@ tags:
   - "选择性预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/complementing_self-consistency_with_cross-model_disagreement_for_uncertainty_qua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complementing Self-Consistency with Cross-Model Disagreement for Uncertainty Quantification
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/complementing_self-consistency_with_cross-model_disagreement_for_uncertainty_qua/](https://papernotes.org/ICLR2026/llm_evaluation/complementing_self-consistency_with_cross-model_disagreement_for_uncertainty_qua/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lOoRJo8xWy](https://openreview.net/forum?id=lOoRJo8xWy)  
 **代码**: 待确认  

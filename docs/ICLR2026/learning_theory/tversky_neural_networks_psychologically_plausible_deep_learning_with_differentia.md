@@ -13,8 +13,12 @@ tags:
   - "语言建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/tversky_neural_networks_psychologically_plausible_deep_learning_with_differentia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tversky Neural Networks: Psychologically Plausible Deep Learning with Differentiable Tversky Similarity
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/tversky_neural_networks_psychologically_plausible_deep_learning_with_differentia/](https://papernotes.org/ICLR2026/learning_theory/tversky_neural_networks_psychologically_plausible_deep_learning_with_differentia/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=koKWoKaMrE](https://openreview.net/forum?id=koKWoKaMrE)  
 **代码**: https://github.com/mdoumbouya/tversky-networks-iclr2026  

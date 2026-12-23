@@ -13,8 +13,12 @@ tags:
   - "IP求解器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/efficient_and_reliable_hitting-set_computations_for_the_implicit_hitting_set_app/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient and Reliable Hitting-Set Computations for the Implicit Hitting Set Approach
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/efficient_and_reliable_hitting-set_computations_for_the_implicit_hitting_set_app/](https://papernotes.org/AAAI2026/optimization/efficient_and_reliable_hitting-set_computations_for_the_implicit_hitting_set_app/)  
 **会议**: AAAI2026  
 **arXiv**: [2508.07015](https://arxiv.org/abs/2508.07015)  
 **代码**: [https://bitbucket.org/coreo-group/pbhs](https://bitbucket.org/coreo-group/pbhs)  

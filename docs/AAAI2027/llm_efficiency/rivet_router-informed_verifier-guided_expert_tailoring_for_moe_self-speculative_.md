@@ -12,8 +12,12 @@ tags:
   - "生成加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_efficiency/rivet_router-informed_verifier-guided_expert_tailoring_for_moe_self-speculative_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_efficiency/rivet_router-informed_verifier-guided_expert_tailoring_for_moe_self-speculative_/](https://papernotes.org/AAAI2027/llm_efficiency/rivet_router-informed_verifier-guided_expert_tailoring_for_moe_self-speculative_/)  
 **会议**: AAAI 2027（作者自报录用，未经独立核实）  
 **arXiv**: [2612.01990](https://arxiv.org/abs/2612.01990)  
 **领域**: LLM效率  

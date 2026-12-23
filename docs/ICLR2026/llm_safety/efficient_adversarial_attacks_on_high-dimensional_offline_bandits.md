@@ -13,8 +13,12 @@ tags:
   - "生成模型评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/efficient_adversarial_attacks_on_high-dimensional_offline_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Adversarial Attacks on High-dimensional Offline Bandits
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/efficient_adversarial_attacks_on_high-dimensional_offline_bandits/](https://papernotes.org/ICLR2026/llm_safety/efficient_adversarial_attacks_on_high-dimensional_offline_bandits/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01658](https://arxiv.org/abs/2602.01658)  
 **代码**: [GitHub](https://github.com/hadi-hosseini/adversarial-attacks-offline-bandits)  

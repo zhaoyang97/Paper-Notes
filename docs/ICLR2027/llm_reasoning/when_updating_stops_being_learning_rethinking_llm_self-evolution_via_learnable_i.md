@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Updating Stops Being Learning: Rethinking LLM Self-Evolution via learnable information gain
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/](https://papernotes.org/ICLR2027/llm_reasoning/when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36535](https://arxiv.org/abs/2609.36535)  
 **OpenReview**: [https://openreview.net/forum?id=evM0uA9W71](https://openreview.net/forum?id=evM0uA9W71)  

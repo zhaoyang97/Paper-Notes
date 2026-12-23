@@ -13,8 +13,12 @@ tags:
   - "ReLU 样条逼近"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/transformers_can_implement_preconditioned_richardson_iteration_for_in-context_ga/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers Can Implement Preconditioned Richardson Iteration for In-Context Gaussian Kernel Regression
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/transformers_can_implement_preconditioned_richardson_iteration_for_in-context_ga/](https://papernotes.org/ICLR2027/optimization/transformers_can_implement_preconditioned_richardson_iteration_for_in-context_ga/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.08475](https://arxiv.org/abs/2605.08475)  
 **OpenReview**: [https://openreview.net/forum?id=q8pW2J584L](https://openreview.net/forum?id=q8pW2J584L)  

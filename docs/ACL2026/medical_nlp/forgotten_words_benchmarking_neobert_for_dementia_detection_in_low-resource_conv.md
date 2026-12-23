@@ -13,8 +13,12 @@ tags:
   - "双语微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/forgotten_words_benchmarking_neobert_for_dementia_detection_in_low-resource_conv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forgotten Words: Benchmarking NeoBERT for Dementia Detection in Low-Resource Conversational Filipino and English Speech
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/forgotten_words_benchmarking_neobert_for_dementia_detection_in_low-resource_conv/](https://papernotes.org/ACL2026/medical_nlp/forgotten_words_benchmarking_neobert_for_dementia_detection_in_low-resource_conv/)  
 **会议**: ACL2026  
 **arXiv**: [2605.26007](https://arxiv.org/abs/2605.26007)  
 **代码**: https://github.com/rezsam09/Filipino-English-Dementia-Classification  

@@ -13,8 +13,12 @@ tags:
   - "手机交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/gui-ceval_a_hierarchical_and_comprehensive_chinese_benchmark_for_mobile_gui_agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUI-CEval: A Hierarchical and Comprehensive Chinese Benchmark for Mobile GUI Agents
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/gui-ceval_a_hierarchical_and_comprehensive_chinese_benchmark_for_mobile_gui_agen/](https://papernotes.org/CVPR2026/llm_agent/gui-ceval_a_hierarchical_and_comprehensive_chinese_benchmark_for_mobile_gui_agen/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.15039](https://arxiv.org/abs/2603.15039)  
 **代码**: 待公开  

@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/vtimecot_thinking_by_drawing_for_video_temporal_grounding_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VTimeCoT: Thinking by Drawing for Video Temporal Grounding and Reasoning
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/vtimecot_thinking_by_drawing_for_video_temporal_grounding_and_reasoning/](https://papernotes.org/ICCV2025/video_understanding/vtimecot_thinking_by_drawing_for_video_temporal_grounding_and_reasoning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.14672](https://arxiv.org/abs/2510.14672)  
 **代码**: [项目页面](https://vtimecot.github.io)  

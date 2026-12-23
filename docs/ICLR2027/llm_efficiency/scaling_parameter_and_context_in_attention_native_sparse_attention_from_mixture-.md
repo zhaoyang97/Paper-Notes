@@ -13,8 +13,12 @@ tags:
   - "旋转位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Parameter and Context in Attention: Native Sparse Attention from Mixture-of-Head
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/](https://papernotes.org/ICLR2027/llm_efficiency/scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38832](https://arxiv.org/abs/2609.38832)  
 **OpenReview**: [https://openreview.net/forum?id=w3eqY0WKjo](https://openreview.net/forum?id=w3eqY0WKjo)  

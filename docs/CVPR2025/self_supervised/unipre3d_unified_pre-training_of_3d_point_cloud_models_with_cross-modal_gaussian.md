@@ -13,8 +13,12 @@ tags:
   - "统一学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/unipre3d_unified_pre-training_of_3d_point_cloud_models_with_cross-modal_gaussian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPre3D: Unified Pre-training of 3D Point Cloud Models with Cross-Modal Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/unipre3d_unified_pre-training_of_3d_point_cloud_models_with_cross-modal_gaussian/](https://papernotes.org/CVPR2025/self_supervised/unipre3d_unified_pre-training_of_3d_point_cloud_models_with_cross-modal_gaussian/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.09952](https://arxiv.org/abs/2506.09952)  
 **代码**: [https://github.com/wangzy22/UniPre3D](https://github.com/wangzy22/UniPre3D)  

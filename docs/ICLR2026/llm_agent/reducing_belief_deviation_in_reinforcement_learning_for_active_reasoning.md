@@ -13,8 +13,12 @@ tags:
   - "credit assignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/reducing_belief_deviation_in_reinforcement_learning_for_active_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reducing Belief Deviation in Reinforcement Learning for Active Reasoning of LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/reducing_belief_deviation_in_reinforcement_learning_for_active_reasoning/](https://papernotes.org/ICLR2026/llm_agent/reducing_belief_deviation_in_reinforcement_learning_for_active_reasoning/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.12264](https://arxiv.org/abs/2510.12264)  
 **代码**: [https://github.com/unimpor/T3](https://github.com/unimpor/T3)  

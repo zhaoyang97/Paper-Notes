@@ -13,8 +13,12 @@ tags:
   - "渐近 Scaling Law"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_under_infinite_compute/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pre-training under Infinite Compute
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/pre-training_under_infinite_compute/](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_under_infinite_compute/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ck0aZTAnwK](https://openreview.net/forum?id=ck0aZTAnwK)  
 **代码**: 开源在 GitHub + WandB（论文未在正文给出确切链接，⚠️ 以原文为准）  

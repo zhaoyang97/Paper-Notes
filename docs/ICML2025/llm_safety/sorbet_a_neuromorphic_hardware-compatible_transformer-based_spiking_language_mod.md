@@ -13,8 +13,12 @@ tags:
   - "binary weight"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/sorbet_a_neuromorphic_hardware-compatible_transformer-based_spiking_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sorbet: A Neuromorphic Hardware-Compatible Transformer-Based Spiking Language Model
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/sorbet_a_neuromorphic_hardware-compatible_transformer-based_spiking_language_mod/](https://papernotes.org/ICML2025/llm_safety/sorbet_a_neuromorphic_hardware-compatible_transformer-based_spiking_language_mod/)  
 **会议**: ICML 2025  
 **arXiv**: [2409.15298](https://arxiv.org/abs/2409.15298)  
 **代码**: [github.com/Kaiwen-Tang/Sorbet](https://github.com/Kaiwen-Tang/Sorbet)  

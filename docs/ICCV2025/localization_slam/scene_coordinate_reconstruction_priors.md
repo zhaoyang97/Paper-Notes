@@ -13,8 +13,12 @@ tags:
   - "运动恢复结构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/scene_coordinate_reconstruction_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scene Coordinate Reconstruction Priors
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/scene_coordinate_reconstruction_priors/](https://papernotes.org/ICCV2025/localization_slam/scene_coordinate_reconstruction_priors/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.12387](https://arxiv.org/abs/2510.12387)  
 **代码**: [nianticspatial.github.io/scr-priors](https://nianticspatial.github.io/scr-priors/)  

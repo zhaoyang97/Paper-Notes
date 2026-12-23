@@ -15,8 +15,12 @@ tags:
   - "目标轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/trajtok_learning_trajectory_tokens_enables_better_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrajTok: Learning Trajectory Tokens Enhances Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/trajtok_learning_trajectory_tokens_enables_better_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/trajtok_learning_trajectory_tokens_enables_better_video_understanding/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.22779](https://arxiv.org/abs/2602.22779)  
 **代码**: 待确认  

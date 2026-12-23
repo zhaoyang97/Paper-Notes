@@ -13,8 +13,12 @@ tags:
   - "深度隐写网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/on_the_possible_detectability_of_image-in-image_steganography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Possible Detectability of Image-in-Image Steganography
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/on_the_possible_detectability_of_image-in-image_steganography/](https://papernotes.org/CVPR2025/interpretability/on_the_possible_detectability_of_image-in-image_steganography/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.11876](https://arxiv.org/abs/2603.11876)  
 **代码**: 无  

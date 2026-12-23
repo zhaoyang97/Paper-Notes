@@ -13,8 +13,12 @@ tags:
   - "feature effects"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/nimo_a_nonlinear_interpretable_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NIMO: a Nonlinear Interpretable MOdel
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/nimo_a_nonlinear_interpretable_model/](https://papernotes.org/ICLR2026/interpretability/nimo_a_nonlinear_interpretable_model/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.05059](https://arxiv.org/abs/2506.05059)  
 **代码**: 无  

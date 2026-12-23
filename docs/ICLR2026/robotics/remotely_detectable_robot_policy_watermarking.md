@@ -13,8 +13,12 @@ tags:
   - "知识产权保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/remotely_detectable_robot_policy_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Remotely Detectable Robot Policy Watermarking
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/remotely_detectable_robot_policy_watermarking/](https://papernotes.org/ICLR2026/robotics/remotely_detectable_robot_policy_watermarking/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8s5jBVybhQ](https://openreview.net/forum?id=8s5jBVybhQ)  
 **代码**: [https://github.com/proroklab/RobotPolicyWatermarking](https://github.com/proroklab/RobotPolicyWatermarking)  

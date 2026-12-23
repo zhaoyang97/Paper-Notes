@@ -13,8 +13,12 @@ tags:
   - "拒绝采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/riemannian_zeroth-order_gradient_estimation_with_structure-preserving_metrics_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Zeroth-Order Gradient Estimation with Structure-Preserving Metrics for Geodesically Incomplete Manifolds
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/riemannian_zeroth-order_gradient_estimation_with_structure-preserving_metrics_fo/](https://papernotes.org/ICLR2026/optimization/riemannian_zeroth-order_gradient_estimation_with_structure-preserving_metrics_fo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yEfKDCbtv1](https://openreview.net/forum?id=yEfKDCbtv1)  
 **领域**: 优化理论 / 黎曼优化 / 零阶优化  

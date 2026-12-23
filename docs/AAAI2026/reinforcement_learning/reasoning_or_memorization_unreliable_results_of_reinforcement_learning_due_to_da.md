@@ -13,8 +13,12 @@ tags:
   - "数学推理评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/reasoning_or_memorization_unreliable_results_of_reinforcement_learning_due_to_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning or Memorization? Unreliable Results of Reinforcement Learning Due to Data Contamination
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/reasoning_or_memorization_unreliable_results_of_reinforcement_learning_due_to_da/](https://papernotes.org/AAAI2026/reinforcement_learning/reasoning_or_memorization_unreliable_results_of_reinforcement_learning_due_to_da/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.10532](https://arxiv.org/abs/2507.10532)  
 **代码**: [github](https://github.com/wumingqi/LLM-Math-Evaluation)  

@@ -13,8 +13,12 @@ tags:
   - "物理约束奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/autodrive-r²_incentivizing_reasoning_and_self-reflection_capacity_for_vla_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoDrive-R²: Incentivizing Reasoning and Self-Reflection Capacity for VLA Model in Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/autodrive-r²_incentivizing_reasoning_and_self-reflection_capacity_for_vla_model_/](https://papernotes.org/ICLR2026/autonomous_driving/autodrive-r²_incentivizing_reasoning_and_self-reflection_capacity_for_vla_model_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KVWaCzJrrq](https://openreview.net/forum?id=KVWaCzJrrq)  
 **代码**: 待确认  

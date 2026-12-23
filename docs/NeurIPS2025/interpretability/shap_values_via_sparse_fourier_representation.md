@@ -13,8 +13,12 @@ tags:
   - "加速计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/shap_values_via_sparse_fourier_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHAP Values via Sparse Fourier Representation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/shap_values_via_sparse_fourier_representation/](https://papernotes.org/NeurIPS2025/interpretability/shap_values_via_sparse_fourier_representation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.06300](https://arxiv.org/abs/2410.06300)  
 **代码**: 暂无  

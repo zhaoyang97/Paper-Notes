@@ -13,8 +13,12 @@ tags:
   - "深度信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/levitor_3d_trajectory_oriented_image-to-video_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeviTor: 3D Trajectory Oriented Image-to-Video Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/levitor_3d_trajectory_oriented_image-to-video_synthesis/](https://papernotes.org/CVPR2025/video_generation/levitor_3d_trajectory_oriented_image-to-video_synthesis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.15214](https://arxiv.org/abs/2412.15214)  
 **代码**: [https://github.com/ant-research/LeviTor](https://github.com/ant-research/LeviTor)  

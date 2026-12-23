@@ -12,8 +12,12 @@ tags:
   - "位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/enhancing_fol_entailment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Transformers for Generalizable First-Order Logical Entailment
 
+**网页版**: [https://papernotes.org/ACL2025/others/enhancing_fol_entailment/](https://papernotes.org/ACL2025/others/enhancing_fol_entailment/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.00759](https://arxiv.org/abs/2501.00759)  
 **代码**: [https://github.com/HKUST-KnowComp/TEGA](https://github.com/HKUST-KnowComp/TEGA)  

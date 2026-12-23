@@ -13,8 +13,12 @@ tags:
   - "值函数分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dual-objective_reinforcement_learning_with_novel_hamilton-jacobi-bellman_formula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Objective Reinforcement Learning with Novel Hamilton-Jacobi-Bellman Formulations
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dual-objective_reinforcement_learning_with_novel_hamilton-jacobi-bellman_formula/](https://papernotes.org/ICLR2026/reinforcement_learning/dual-objective_reinforcement_learning_with_novel_hamilton-jacobi-bellman_formula/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1SdPgRQrr5](https://openreview.net/forum?id=1SdPgRQrr5)  
 **代码**: 待确认  

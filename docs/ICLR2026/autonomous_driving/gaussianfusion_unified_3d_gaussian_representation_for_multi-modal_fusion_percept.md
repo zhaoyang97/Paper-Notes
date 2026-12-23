@@ -14,8 +14,12 @@ tags:
   - "nuScenes"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/gaussianfusion_unified_3d_gaussian_representation_for_multi-modal_fusion_percept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianFusion: Unified 3D Gaussian Representation for Multi-Modal Fusion Perception
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/gaussianfusion_unified_3d_gaussian_representation_for_multi-modal_fusion_percept/](https://papernotes.org/ICLR2026/autonomous_driving/gaussianfusion_unified_3d_gaussian_representation_for_multi-modal_fusion_percept/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7jXxQ9bGoU](https://openreview.net/forum?id=7jXxQ9bGoU)  
 **代码**: 待确认  

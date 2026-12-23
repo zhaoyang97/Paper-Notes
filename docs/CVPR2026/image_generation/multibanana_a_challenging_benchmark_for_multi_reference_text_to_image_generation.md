@@ -13,8 +13,12 @@ tags:
   - "多语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/multibanana_a_challenging_benchmark_for_multi_reference_text_to_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiBanana: A Challenging Benchmark for Multi-Reference Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/multibanana_a_challenging_benchmark_for_multi_reference_text_to_image_generation/](https://papernotes.org/CVPR2026/image_generation/multibanana_a_challenging_benchmark_for_multi_reference_text_to_image_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.22989](https://arxiv.org/abs/2511.22989)  
 **代码**: [GitHub](https://github.com/matsuolab/multibanana)  

@@ -13,8 +13,12 @@ tags:
   - "模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/retrieve_and_segment_are_a_few_examples_enough_to_bridge_the_supervision_gap_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieve and Segment: Are a Few Examples Enough to Bridge the Supervision Gap in Open-Vocabulary Segmentation?
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/retrieve_and_segment_are_a_few_examples_enough_to_bridge_the_supervision_gap_in_/](https://papernotes.org/CVPR2026/segmentation/retrieve_and_segment_are_a_few_examples_enough_to_bridge_the_supervision_gap_in_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Aravanis_Retrieve_and_Segment_Are_a_Few_Examples_Enough_to_Bridge_CVPR_2026_paper.html)  
 **代码**: 无  

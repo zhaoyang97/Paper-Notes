@@ -14,8 +14,12 @@ tags:
   - "推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/behavior_injection_preparing_language_models_for_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Behavior Injection: Preparing Language Models for Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/behavior_injection_preparing_language_models_for_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/behavior_injection_preparing_language_models_for_reinforcement_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18917](https://arxiv.org/abs/2505.18917)  
 **代码**: [Project](https://bridge-llm-reasoning.github.io/)  

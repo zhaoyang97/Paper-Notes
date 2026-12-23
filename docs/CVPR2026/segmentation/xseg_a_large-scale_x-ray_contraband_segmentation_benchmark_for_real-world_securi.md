@@ -13,8 +13,12 @@ tags:
   - "自适应点提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/xseg_a_large-scale_x-ray_contraband_segmentation_benchmark_for_real-world_securi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XSeg: A Large-scale X-ray Contraband Segmentation Benchmark for Real-World Security Screening
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/xseg_a_large-scale_x-ray_contraband_segmentation_benchmark_for_real-world_securi/](https://papernotes.org/CVPR2026/segmentation/xseg_a_large-scale_x-ray_contraband_segmentation_benchmark_for_real-world_securi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03706](https://arxiv.org/abs/2604.03706)  
 **代码**: 无  

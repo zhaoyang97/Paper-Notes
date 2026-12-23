@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/prism_festina_lente_proactivityrisk-sensitive_uncertainty-aware_deliberation_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Festina Lente Proactivity—Risk-Sensitive, Uncertainty-Aware Deliberation for Proactive Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/prism_festina_lente_proactivityrisk-sensitive_uncertainty-aware_deliberation_for/](https://papernotes.org/ICLR2026/llm_agent/prism_festina_lente_proactivityrisk-sensitive_uncertainty-aware_deliberation_for/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rH6IsmeJrv](https://openreview.net/forum?id=rH6IsmeJrv)  
 **代码**: https://prism-festinalente.github.io/  

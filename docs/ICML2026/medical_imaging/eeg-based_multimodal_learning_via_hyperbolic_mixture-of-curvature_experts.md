@@ -13,8 +13,12 @@ tags:
   - "δ-hyperbolicity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/eeg-based_multimodal_learning_via_hyperbolic_mixture-of-curvature_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EEG-Based Multimodal Learning via Hyperbolic Mixture-of-Curvature Experts
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/eeg-based_multimodal_learning_via_hyperbolic_mixture-of-curvature_experts/](https://papernotes.org/ICML2026/medical_imaging/eeg-based_multimodal_learning_via_hyperbolic_mixture-of-curvature_experts/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.12579](https://arxiv.org/abs/2604.12579)  
 **代码**: 论文中提到 "Code will be released"，暂未公开  

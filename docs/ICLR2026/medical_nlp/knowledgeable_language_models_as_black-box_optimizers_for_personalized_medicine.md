@@ -13,8 +13,12 @@ tags:
   - "先验知识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/knowledgeable_language_models_as_black-box_optimizers_for_personalized_medicine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledgeable Language Models as Black-Box Optimizers for Personalized Medicine
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/knowledgeable_language_models_as_black-box_optimizers_for_personalized_medicine/](https://papernotes.org/ICLR2026/medical_nlp/knowledgeable_language_models_as_black-box_optimizers_for_personalized_medicine/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.20975](https://arxiv.org/abs/2509.20975)  
 **代码**: [代码](https://code.roche.com/braid/projects/leon)  

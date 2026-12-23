@@ -13,8 +13,12 @@ tags:
   - "置信度加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/tackling_alignment_ambiguity_in_person_retrieval_through_conversational_attribut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tackling Alignment Ambiguity in Person Retrieval through Conversational Attribute Mining
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/tackling_alignment_ambiguity_in_person_retrieval_through_conversational_attribut/](https://papernotes.org/CVPR2026/multimodal_vlm/tackling_alignment_ambiguity_in_person_retrieval_through_conversational_attribut/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zou_Tackling_Alignment_Ambiguity_in_Person_Retrieval_through_Conversational_Attribute_Mining_CVPR_2026_paper.html)  
 **代码**: https://github.com/sugelamyd123/CECA  

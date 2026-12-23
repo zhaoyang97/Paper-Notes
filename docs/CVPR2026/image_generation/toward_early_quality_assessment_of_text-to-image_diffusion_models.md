@@ -13,8 +13,12 @@ tags:
   - "采样加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/toward_early_quality_assessment_of_text-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Early Quality Assessment of Text-to-Image Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/toward_early_quality_assessment_of_text-to-image_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/toward_early_quality_assessment_of_text-to-image_diffusion_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Toward_Early_Quality_Assessment_of_Text-to-Image_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/Guhuary/ProbeSelect （有）  

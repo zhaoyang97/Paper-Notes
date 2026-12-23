@@ -14,8 +14,12 @@ tags:
   - "物理合理性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/moalign_motion-centric_representation_alignment_for_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoAlign: Motion-Centric Representation Alignment for Video Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/moalign_motion-centric_representation_alignment_for_video_diffusion_models/](https://papernotes.org/ICLR2026/video_generation/moalign_motion-centric_representation_alignment_for_video_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OR0ySm4l9h](https://openreview.net/forum?id=OR0ySm4l9h)  
 **代码**: 待确认  

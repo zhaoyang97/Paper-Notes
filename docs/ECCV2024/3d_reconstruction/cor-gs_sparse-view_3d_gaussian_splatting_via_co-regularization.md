@@ -13,8 +13,12 @@ tags:
   - "点云剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/cor-gs_sparse-view_3d_gaussian_splatting_via_co-regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoR-GS: Sparse-View 3D Gaussian Splatting via Co-Regularization
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/cor-gs_sparse-view_3d_gaussian_splatting_via_co-regularization/](https://papernotes.org/ECCV2024/3d_reconstruction/cor-gs_sparse-view_3d_gaussian_splatting_via_co-regularization/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.12110](https://arxiv.org/abs/2405.12110)  
 **代码**: 有 ([https://jiaw-z.github.io/CoR-GS](https://jiaw-z.github.io/CoR-GS))  

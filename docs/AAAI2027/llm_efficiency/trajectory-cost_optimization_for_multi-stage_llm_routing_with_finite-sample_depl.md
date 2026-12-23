@@ -13,8 +13,12 @@ tags:
   - "自动化覆盖率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_efficiency/trajectory-cost_optimization_for_multi-stage_llm_routing_with_finite-sample_depl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trajectory-Cost Optimization for Multi-Stage LLM Routing with Finite-Sample Deployment Guarantees
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_efficiency/trajectory-cost_optimization_for_multi-stage_llm_routing_with_finite-sample_depl/](https://papernotes.org/AAAI2027/llm_efficiency/trajectory-cost_optimization_for_multi-stage_llm_routing_with_finite-sample_depl/)  
 **会议**: AAAI 2027（作者自报，未独立核实）  
 **arXiv**: [2612.02027](https://arxiv.org/abs/2612.02027)  
 **代码**: [https://github.com/XLIAaron/BABR](https://github.com/XLIAaron/BABR)  

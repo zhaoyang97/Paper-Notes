@@ -13,8 +13,12 @@ tags:
   - "human-in-the-loop"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/edu-circuit-hw_evaluating_multimodal_large_language_models_on_real-world_univers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDU-CIRCUIT-HW: Evaluating Multimodal Large Language Models on Real-World University-Level STEM Student Handwritten Solutions
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/edu-circuit-hw_evaluating_multimodal_large_language_models_on_real-world_univers/](https://papernotes.org/ACL2026/multimodal_vlm/edu-circuit-hw_evaluating_multimodal_large_language_models_on_real-world_univers/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2602.00095](https://arxiv.org/abs/2602.00095)  
 **代码**: 项目站点 + GitHub（论文给出 Project Website / GitHub Repository 链接）  

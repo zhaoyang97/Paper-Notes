@@ -13,8 +13,12 @@ tags:
   - "单阶段检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/apl_anchor-based_prompt_learning_for_one-stage_weakly_supervised_referring_expre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APL: Anchor-based Prompt Learning for One-stage Weakly Supervised Referring Expression Comprehension
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/apl_anchor-based_prompt_learning_for_one-stage_weakly_supervised_referring_expre/](https://papernotes.org/ECCV2024/llm_nlp/apl_anchor-based_prompt_learning_for_one-stage_weakly_supervised_referring_expre/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/Yaxin9Luo/APL](https://github.com/Yaxin9Luo/APL)  
 **领域**: LLM/NLP  

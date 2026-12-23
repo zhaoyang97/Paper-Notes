@@ -13,8 +13,12 @@ tags:
   - "LLM可靠性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/models_that_prove_their_own_correctness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Models That Prove Their Own Correctness
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/models_that_prove_their_own_correctness/](https://papernotes.org/NeurIPS2025/reinforcement_learning/models_that_prove_their_own_correctness/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2405.15722](https://arxiv.org/abs/2405.15722)  
 **代码**: [https://github.com/orrp/self-proving-models](https://github.com/orrp/self-proving-models)  

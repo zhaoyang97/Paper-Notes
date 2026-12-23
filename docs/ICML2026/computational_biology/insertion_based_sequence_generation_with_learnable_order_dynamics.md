@@ -13,8 +13,12 @@ tags:
   - "分子生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/insertion_based_sequence_generation_with_learnable_order_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Insertion Based Sequence Generation with Learnable Order Dynamics
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/insertion_based_sequence_generation_with_learnable_order_dynamics/](https://papernotes.org/ICML2026/computational_biology/insertion_based_sequence_generation_with_learnable_order_dynamics/)  
 **会议**: ICML2026  
 **arXiv**: [2602.18695](https://arxiv.org/abs/2602.18695)  
 **代码**: https://github.com/dhruvdcoder/LoFlexMDM  

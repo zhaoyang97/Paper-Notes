@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/tofa_training-free_one-shot_federated_adaptation_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TOFA: Training-Free One-Shot Federated Adaptation for Vision-Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/tofa_training-free_one-shot_federated_adaptation_for_vision-language_models/](https://papernotes.org/AAAI2026/llm_safety/tofa_training-free_one-shot_federated_adaptation_for_vision-language_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16423](https://arxiv.org/abs/2511.16423)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/improving_sparse_imu-based_motion_capture_with_motion_label_smoothing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Sparse IMU-based Motion Capture with Motion Label Smoothing
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/improving_sparse_imu-based_motion_capture_with_motion_label_smoothing/](https://papernotes.org/AAAI2026/human_understanding/improving_sparse_imu-based_motion_capture_with_motion_label_smoothing/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.22288](https://arxiv.org/abs/2511.22288)  
 **作者**: Zhaorui Meng, Lu Yin, Yangqing Hou, Anjun Chen, Shihui Guo, Yipeng Qin (厦门大学, 卡迪夫大学)  

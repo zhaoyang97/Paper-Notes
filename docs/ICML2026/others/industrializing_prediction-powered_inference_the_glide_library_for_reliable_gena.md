@@ -12,8 +12,12 @@ tags:
   - "有效样本量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Industrializing Prediction-Powered Inference: The GLIDE Library for Reliable GenAI and Agentic Systems Evaluation
 
+**网页版**: [https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/](https://papernotes.org/ICML2026/others/industrializing_prediction-powered_inference_the_glide_library_for_reliable_gena/)  
 **会议**: ICML2026  
 **arXiv**: [2605.31278](https://arxiv.org/abs/2605.31278)  
 **代码**: https://github.com/EmertonData/glide  

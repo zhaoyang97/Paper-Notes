@@ -13,8 +13,12 @@ tags:
   - "模块化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/genknowsub_improving_modularity_and_reusability_of_llms_through_general_knowledg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenKnowSub: Improving Modularity and Reusability of LLMs through General Knowledge Subtraction
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/genknowsub_improving_modularity_and_reusability_of_llms_through_general_knowledg/](https://papernotes.org/ACL2025/llm_nlp/genknowsub_improving_modularity_and_reusability_of_llms_through_general_knowledg/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10939](https://arxiv.org/abs/2505.10939)  
 **代码**: [https://github.com/saharsamr/Modular-LLM](https://github.com/saharsamr/Modular-LLM)  

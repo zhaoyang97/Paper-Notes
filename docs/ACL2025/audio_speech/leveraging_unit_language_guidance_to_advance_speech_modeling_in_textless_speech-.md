@@ -13,8 +13,12 @@ tags:
   - "跨模态建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/leveraging_unit_language_guidance_to_advance_speech_modeling_in_textless_speech-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Unit Language Guidance to Advance Speech Modeling in Textless Speech-to-Speech Translation
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/leveraging_unit_language_guidance_to_advance_speech_modeling_in_textless_speech-/](https://papernotes.org/ACL2025/audio_speech/leveraging_unit_language_guidance_to_advance_speech_modeling_in_textless_speech-/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2505.15333](https://arxiv.org/abs/2505.15333)  
 **代码**: 无  

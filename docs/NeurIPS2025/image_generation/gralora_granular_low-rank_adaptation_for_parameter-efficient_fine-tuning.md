@@ -14,8 +14,12 @@ tags:
   - "高秩表达"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/gralora_granular_low-rank_adaptation_for_parameter-efficient_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraLoRA: Granular Low-Rank Adaptation for Parameter-Efficient Fine-Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/gralora_granular_low-rank_adaptation_for_parameter-efficient_fine-tuning/](https://papernotes.org/NeurIPS2025/image_generation/gralora_granular_low-rank_adaptation_for_parameter-efficient_fine-tuning/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2505.20355](https://arxiv.org/abs/2505.20355)  
 **作者**: Yeonjoon Jung, Daehyun Ahn, Hyungjun Kim, Taesu Kim, Eunhyeok Park (SqueezeBits, POSTECH)

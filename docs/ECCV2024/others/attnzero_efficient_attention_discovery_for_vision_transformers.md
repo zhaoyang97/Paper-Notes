@@ -12,8 +12,12 @@ tags:
   - "注意力基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/attnzero_efficient_attention_discovery_for_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AttnZero: Efficient Attention Discovery for Vision Transformers
 
+**网页版**: [https://papernotes.org/ECCV2024/others/attnzero_efficient_attention_discovery_for_vision_transformers/](https://papernotes.org/ECCV2024/others/attnzero_efficient_attention_discovery_for_vision_transformers/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/lliai/AttnZero](https://github.com/lliai/AttnZero)  
 **领域**: 模型效率 / 神经架构搜索  

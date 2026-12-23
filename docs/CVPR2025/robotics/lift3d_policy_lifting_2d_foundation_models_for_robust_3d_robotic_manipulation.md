@@ -13,8 +13,12 @@ tags:
   - "隐式3D表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/lift3d_policy_lifting_2d_foundation_models_for_robust_3d_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lift3D Foundation Policy: Lifting 2D Large-Scale Pretrained Models for Robust 3D Robotic Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/lift3d_policy_lifting_2d_foundation_models_for_robust_3d_robotic_manipulation/](https://papernotes.org/CVPR2025/robotics/lift3d_policy_lifting_2d_foundation_models_for_robust_3d_robotic_manipulation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18623](https://arxiv.org/abs/2411.18623)  
 **代码**: [https://lift3d-web.github.io](https://lift3d-web.github.io)  

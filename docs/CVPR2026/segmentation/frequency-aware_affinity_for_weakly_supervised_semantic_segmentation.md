@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/frequency-aware_affinity_for_weakly_supervised_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency-Aware Affinity for Weakly Supervised Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/frequency-aware_affinity_for_weakly_supervised_semantic_segmentation/](https://papernotes.org/CVPR2026/segmentation/frequency-aware_affinity_for_weakly_supervised_semantic_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Frequency-Aware_Affinity_for_Weakly_Supervised_Semantic_Segmentation_CVPR_2026_paper.html)  
 **代码**: 有（原文标注 "Code is available here"，未给明确仓库链接）  

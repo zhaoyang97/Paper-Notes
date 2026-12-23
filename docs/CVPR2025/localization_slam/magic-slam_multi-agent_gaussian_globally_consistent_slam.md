@@ -14,8 +14,12 @@ tags:
   - "DinoV2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/magic-slam_multi-agent_gaussian_globally_consistent_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAGiC-SLAM: Multi-Agent Gaussian Globally Consistent SLAM
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/magic-slam_multi-agent_gaussian_globally_consistent_slam/](https://papernotes.org/CVPR2025/localization_slam/magic-slam_multi-agent_gaussian_globally_consistent_slam/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16785](https://arxiv.org/abs/2411.16785)  
 **代码**: 无  

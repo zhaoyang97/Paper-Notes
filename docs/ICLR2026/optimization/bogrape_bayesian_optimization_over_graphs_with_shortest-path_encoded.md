@@ -13,8 +13,12 @@ tags:
   - "分子设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/bogrape_bayesian_optimization_over_graphs_with_shortest-path_encoded/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoGrape: Bayesian optimization over graphs with shortest-path encoded
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/bogrape_bayesian_optimization_over_graphs_with_shortest-path_encoded/](https://papernotes.org/ICLR2026/optimization/bogrape_bayesian_optimization_over_graphs_with_shortest-path_encoded/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=g0EbJrKFQJ](https://openreview.net/forum?id=g0EbJrKFQJ)  
 **代码**: 待确认  

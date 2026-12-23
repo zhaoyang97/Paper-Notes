@@ -13,8 +13,12 @@ tags:
   - "隐式神经表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/unveiling_the_mechanism_of_continuous_representation_full-waveform_inversion_a_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 揭示连续表示全波形反演的机制：一个基于波的神经正切核框架
 
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/unveiling_the_mechanism_of_continuous_representation_full-waveform_inversion_a_w/](https://papernotes.org/ICLR2026/remote_sensing/unveiling_the_mechanism_of_continuous_representation_full-waveform_inversion_a_w/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=blqYa21WOv](https://openreview.net/forum?id=blqYa21WOv)  
 **领域**: 遥感  

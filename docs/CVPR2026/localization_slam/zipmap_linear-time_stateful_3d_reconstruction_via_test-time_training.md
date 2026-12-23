@@ -13,8 +13,12 @@ tags:
   - "隐式场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/zipmap_linear-time_stateful_3d_reconstruction_via_test-time_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZipMap: Linear-Time Stateful 3D Reconstruction via Test-Time Training
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/zipmap_linear-time_stateful_3d_reconstruction_via_test-time_training/](https://papernotes.org/CVPR2026/localization_slam/zipmap_linear-time_stateful_3d_reconstruction_via_test-time_training/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_ZipMap_Linear-Time_Stateful_3D_Reconstruction_via_Test-Time_Training_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://haian-jin.github.io/ZipMap)  

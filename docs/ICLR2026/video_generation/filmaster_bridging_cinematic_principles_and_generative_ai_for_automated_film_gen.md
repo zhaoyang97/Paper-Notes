@@ -12,8 +12,12 @@ tags:
   - "视听节奏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/filmaster_bridging_cinematic_principles_and_generative_ai_for_automated_film_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FilMaster: Bridging Cinematic Principles and Generative AI for Automated Film Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/filmaster_bridging_cinematic_principles_and_generative_ai_for_automated_film_gen/](https://papernotes.org/ICLR2026/video_generation/filmaster_bridging_cinematic_principles_and_generative_ai_for_automated_film_gen/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ovSDneawKY](https://openreview.net/forum?id=ovSDneawKY)  
 **代码**: 无  

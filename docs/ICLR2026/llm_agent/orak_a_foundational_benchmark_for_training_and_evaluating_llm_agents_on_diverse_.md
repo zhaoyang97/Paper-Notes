@@ -12,8 +12,12 @@ tags:
   - "微调数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/orak_a_foundational_benchmark_for_training_and_evaluating_llm_agents_on_diverse_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Orak: A Foundational Benchmark for Training and Evaluating LLM Agents on Diverse Video Games
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/orak_a_foundational_benchmark_for_training_and_evaluating_llm_agents_on_diverse_/](https://papernotes.org/ICLR2026/llm_agent/orak_a_foundational_benchmark_for_training_and_evaluating_llm_agents_on_diverse_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H1ncX6O6Yh](https://openreview.net/forum?id=H1ncX6O6Yh)  
 **代码**: https://github.com/krafton-ai/Orak （含 HuggingFace 数据集 KRAFTON/Orak）  

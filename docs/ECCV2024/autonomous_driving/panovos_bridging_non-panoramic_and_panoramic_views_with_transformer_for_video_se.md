@@ -13,8 +13,12 @@ tags:
   - "空间一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanoVOS: Bridging Non-panoramic and Panoramic Views with Transformer for Video Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/](https://papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/)  
 **会议**: ECCV 2024  
 **arXiv**: [2309.12303](https://arxiv.org/abs/2309.12303)  
 **代码**: [https://github.com/shilinyan99/PanoVOS](https://github.com/shilinyan99/PanoVOS)  

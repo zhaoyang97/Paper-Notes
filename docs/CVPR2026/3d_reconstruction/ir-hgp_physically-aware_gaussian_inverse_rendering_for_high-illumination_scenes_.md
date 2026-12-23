@@ -14,8 +14,12 @@ tags:
   - "HDR色调映射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IR-HGP: Physically-Aware Gaussian Inverse Rendering for High-Illumination Scenes via Generative Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/](https://papernotes.org/CVPR2026/3d_reconstruction/ir-hgp_physically-aware_gaussian_inverse_rendering_for_high-illumination_scenes_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_IR-HGP_Physically-Aware_Gaussian_Inverse_Rendering_for_High-Illumination_Scenes_via_Generative_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "建构主义"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/cam_a_constructivist_view_of_agentic_memory_for_llm-based_reading_comprehension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAM: A Constructivist View of Agentic Memory for LLM-Based Reading Comprehension
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/cam_a_constructivist_view_of_agentic_memory_for_llm-based_reading_comprehension/](https://papernotes.org/NeurIPS2025/llm_agent/cam_a_constructivist_view_of_agentic_memory_for_llm-based_reading_comprehension/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.05520](https://arxiv.org/abs/2510.05520)  
 **代码**: [https://github.com/rui9812/CAM](https://github.com/rui9812/CAM)  

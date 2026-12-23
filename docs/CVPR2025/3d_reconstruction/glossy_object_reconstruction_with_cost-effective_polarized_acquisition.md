@@ -13,8 +13,12 @@ tags:
   - "反射分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/glossy_object_reconstruction_with_cost-effective_polarized_acquisition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Glossy Object Reconstruction with Cost-effective Polarized Acquisition
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/glossy_object_reconstruction_with_cost-effective_polarized_acquisition/](https://papernotes.org/CVPR2025/3d_reconstruction/glossy_object_reconstruction_with_cost-effective_polarized_acquisition/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.07025](https://arxiv.org/abs/2504.07025)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "体素特征网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/volsplat_rethinking_feed-forward_3d_gaussian_splatting_with_voxel-aligned_predic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VolSplat: Rethinking Feed-Forward 3D Gaussian Splatting with Voxel-Aligned Prediction
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/volsplat_rethinking_feed-forward_3d_gaussian_splatting_with_voxel-aligned_predic/](https://papernotes.org/ECCV2026/3d_reconstruction/volsplat_rethinking_feed-forward_3d_gaussian_splatting_with_voxel-aligned_predic/)  
 **会议**: ECCV 2026  
 **arXiv**: [2509.19297](https://arxiv.org/abs/2509.19297)  
 **代码**: 将开源  

@@ -13,8 +13,12 @@ tags:
   - "本地化基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_cu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XL-SafetyBench: A Country-Grounded Cross-Cultural Benchmark for LLM Safety and Cultural Sensitivity
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_cu/](https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_cu/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05662](https://arxiv.org/abs/2605.05662)  
 **OpenReview**: [https://openreview.net/forum?id=5Q6CzgDnkF](https://openreview.net/forum?id=5Q6CzgDnkF)  

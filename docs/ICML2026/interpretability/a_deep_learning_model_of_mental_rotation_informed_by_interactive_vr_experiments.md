@@ -13,8 +13,12 @@ tags:
   - "空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/a_deep_learning_model_of_mental_rotation_informed_by_interactive_vr_experiments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Deep Learning Model of Mental Rotation Informed by Interactive VR Experiments
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/a_deep_learning_model_of_mental_rotation_informed_by_interactive_vr_experiments/](https://papernotes.org/ICML2026/interpretability/a_deep_learning_model_of_mental_rotation_informed_by_interactive_vr_experiments/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.13517](https://arxiv.org/abs/2512.13517)  
 **代码**: https://github.com/rkhz/menrot  

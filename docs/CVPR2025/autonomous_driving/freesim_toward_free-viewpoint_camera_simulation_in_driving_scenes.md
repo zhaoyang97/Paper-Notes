@@ -14,8 +14,12 @@ tags:
   - "驾驶仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/freesim_toward_free-viewpoint_camera_simulation_in_driving_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeSim: Toward Free-Viewpoint Camera Simulation in Driving Scenes
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/freesim_toward_free-viewpoint_camera_simulation_in_driving_scenes/](https://papernotes.org/CVPR2025/autonomous_driving/freesim_toward_free-viewpoint_camera_simulation_in_driving_scenes/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.03566](https://arxiv.org/abs/2412.03566)  
 **代码**: [drive-sim.github.io/freesim](https://drive-sim.github.io/freesim)  

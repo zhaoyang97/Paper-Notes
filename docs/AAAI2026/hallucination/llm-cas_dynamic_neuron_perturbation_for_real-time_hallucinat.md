@@ -13,8 +13,12 @@ tags:
   - "自适应掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/llm-cas_dynamic_neuron_perturbation_for_real-time_hallucinat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-CAS: Dynamic Neuron Perturbation for Real-Time Hallucination Correction
 
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/llm-cas_dynamic_neuron_perturbation_for_real-time_hallucinat/](https://papernotes.org/AAAI2026/hallucination/llm-cas_dynamic_neuron_perturbation_for_real-time_hallucinat/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.18623](https://arxiv.org/abs/2512.18623)  
 **代码**: 即将开源  

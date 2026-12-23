@@ -13,8 +13,12 @@ tags:
   - "拓扑数据分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/predict_training_data_quality_via_its_geometry_in_metric_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predict Training Data Quality via Its Geometry in Metric Space
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/predict_training_data_quality_via_its_geometry_in_metric_space/](https://papernotes.org/NeurIPS2025/llm_pretraining/predict_training_data_quality_via_its_geometry_in_metric_space/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.15970](https://arxiv.org/abs/2510.15970)  
 **代码**: 无  

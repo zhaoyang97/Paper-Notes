@@ -13,8 +13,12 @@ tags:
   - "dense captioning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/dynrefer_delving_into_region-level_multimodal_tasks_via_dynamic_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynRefer: Delving into Region-level Multimodal Tasks via Dynamic Resolution
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/dynrefer_delving_into_region-level_multimodal_tasks_via_dynamic_resolution/](https://papernotes.org/CVPR2025/multimodal_vlm/dynrefer_delving_into_region-level_multimodal_tasks_via_dynamic_resolution/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.16071](https://arxiv.org/abs/2405.16071)  
 **代码**: [https://github.com/callsys/DynRefer](https://github.com/callsys/DynRefer)  

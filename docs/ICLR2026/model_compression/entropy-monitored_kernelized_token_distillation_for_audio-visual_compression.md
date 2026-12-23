@@ -13,8 +13,12 @@ tags:
   - "熵自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/entropy-monitored_kernelized_token_distillation_for_audio-visual_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy-Monitored Kernelized Token Distillation for Audio-Visual Compression
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/entropy-monitored_kernelized_token_distillation_for_audio-visual_compression/](https://papernotes.org/ICLR2026/model_compression/entropy-monitored_kernelized_token_distillation_for_audio-visual_compression/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nspzrcvzcB](https://openreview.net/forum?id=nspzrcvzcB)  
 **代码**: 待确认  

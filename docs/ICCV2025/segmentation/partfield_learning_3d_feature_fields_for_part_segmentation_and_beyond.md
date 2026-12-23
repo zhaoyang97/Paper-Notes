@@ -13,8 +13,12 @@ tags:
   - "层级分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/partfield_learning_3d_feature_fields_for_part_segmentation_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PartField: Learning 3D Feature Fields for Part Segmentation and Beyond
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/partfield_learning_3d_feature_fields_for_part_segmentation_and_beyond/](https://papernotes.org/ICCV2025/segmentation/partfield_learning_3d_feature_fields_for_part_segmentation_and_beyond/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.11451](https://arxiv.org/abs/2504.11451)  
 **代码**: [https://research.nvidia.com/labs/toronto-ai/partfield-release/](https://research.nvidia.com/labs/toronto-ai/partfield-release/) (项目页)  

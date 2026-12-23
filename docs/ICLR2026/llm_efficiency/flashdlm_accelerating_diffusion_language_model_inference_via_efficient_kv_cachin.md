@@ -12,8 +12,12 @@ tags:
   - "Training-free Acceleration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/flashdlm_accelerating_diffusion_language_model_inference_via_efficient_kv_cachin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashDLM: Accelerating Diffusion Language Model Inference via Efficient KV Caching and Guided Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/flashdlm_accelerating_diffusion_language_model_inference_via_efficient_kv_cachin/](https://papernotes.org/ICLR2026/llm_efficiency/flashdlm_accelerating_diffusion_language_model_inference_via_efficient_kv_cachin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KUfKvlX3VY](https://openreview.net/forum?id=KUfKvlX3VY)  
 **代码**: [https://github.com/ZhanqiuHu/flash-dlm-experimental](https://github.com/ZhanqiuHu/flash-dlm-experimental)  

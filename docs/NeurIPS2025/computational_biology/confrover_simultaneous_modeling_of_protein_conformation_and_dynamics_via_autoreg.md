@@ -13,8 +13,12 @@ tags:
   - "molecular dynamics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/confrover_simultaneous_modeling_of_protein_conformation_and_dynamics_via_autoreg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConfRover: Simultaneous Modeling of Protein Conformation and Dynamics via Autoregression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/confrover_simultaneous_modeling_of_protein_conformation_and_dynamics_via_autoreg/](https://papernotes.org/NeurIPS2025/computational_biology/confrover_simultaneous_modeling_of_protein_conformation_and_dynamics_via_autoreg/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17478](https://arxiv.org/abs/2505.17478)  
 **项目**: https://bytedance-seed.github.io/ConfRover  

@@ -13,8 +13,12 @@ tags:
   - "Lewis信号博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/translating_signals_to_languages_for_semg-based_activity_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Translating Signals to Languages for sEMG-Based Activity Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/translating_signals_to_languages_for_semg-based_activity_recognition/](https://papernotes.org/CVPR2026/human_understanding/translating_signals_to_languages_for_semg-based_activity_recognition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Translating_Signals_to_Languages_for_sEMG-Based_Activity_Recognition_CVPR_2026_paper.html)  
 **领域**: 人体理解 / 时序信号 / LLM应用  

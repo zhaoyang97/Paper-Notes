@@ -13,8 +13,12 @@ tags:
   - "多任务统一模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/veggie_instructional_editing_and_reasoning_video_concepts_with_grounded_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VEGGIE: Instructional Editing and Reasoning Video Concepts with Grounded Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/veggie_instructional_editing_and_reasoning_video_concepts_with_grounded_generati/](https://papernotes.org/ICCV2025/segmentation/veggie_instructional_editing_and_reasoning_video_concepts_with_grounded_generati/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14350](https://arxiv.org/abs/2503.14350)  
 **代码**: [https://veggie-gen.github.io/](https://veggie-gen.github.io/) (项目页)  

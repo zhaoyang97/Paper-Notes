@@ -13,8 +13,12 @@ tags:
   - "提示变异"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/parc_a_quantitative_framework_uncovering_the_symmetries_within_vision_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARC: A Quantitative Framework Uncovering the Symmetries within Vision Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/parc_a_quantitative_framework_uncovering_the_symmetries_within_vision_language_m/](https://papernotes.org/CVPR2025/multimodal_vlm/parc_a_quantitative_framework_uncovering_the_symmetries_within_vision_language_m/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.14808](https://arxiv.org/abs/2506.14808)  
 **代码**: [https://github.com/NVlabs/PARC](https://github.com/NVlabs/PARC)  

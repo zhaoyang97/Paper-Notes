@@ -13,8 +13,12 @@ tags:
   - "CoT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/tablevista_benchmarking_multimodal_table_reasoning_under_visual_and_structural_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TableVista: Benchmarking Multimodal Table Reasoning under Visual and Structural Complexity
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/tablevista_benchmarking_multimodal_table_reasoning_under_visual_and_structural_c/](https://papernotes.org/ACL2026/vlm_reasoning/tablevista_benchmarking_multimodal_table_reasoning_under_visual_and_structural_c/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.05955](https://arxiv.org/abs/2605.05955)  
 **代码**: https://github.com/FlowRays/TableVista  

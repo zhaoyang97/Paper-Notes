@@ -13,8 +13,12 @@ tags:
   - "视觉定地"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/sting-bee_towards_vision-language_model_for_real-world_x-ray_baggage_security_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STING-BEE: Towards Vision-Language Model for Real-World X-ray Baggage Security Inspection
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/sting-bee_towards_vision-language_model_for_real-world_x-ray_baggage_security_in/](https://papernotes.org/CVPR2025/multimodal_vlm/sting-bee_towards_vision-language_model_for_real-world_x-ray_baggage_security_in/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.02823](https://arxiv.org/abs/2504.02823)  
 **代码**: [https://divs1159.github.io/STING-BEE/](https://divs1159.github.io/STING-BEE/)  

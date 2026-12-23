@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/saemnesia_erasing_concepts_in_diffusion_models_with_supervised_sparse_autoencode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAEmnesia: Erasing Concepts in Diffusion Models with Supervised Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/saemnesia_erasing_concepts_in_diffusion_models_with_supervised_sparse_autoencode/](https://papernotes.org/ICML2026/image_generation/saemnesia_erasing_concepts_in_diffusion_models_with_supervised_sparse_autoencode/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.21379](https://arxiv.org/abs/2509.21379)  
 **代码**: https://github.com/EIDOSLAB/SAEmnesia  

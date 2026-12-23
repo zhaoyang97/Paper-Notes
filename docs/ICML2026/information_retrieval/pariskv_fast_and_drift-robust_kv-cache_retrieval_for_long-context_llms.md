@@ -13,8 +13,12 @@ tags:
   - "UVA 卸载"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/pariskv_fast_and_drift-robust_kv-cache_retrieval_for_long-context_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParisKV: Fast and Drift-Robust KV-Cache Retrieval for Long-Context LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/pariskv_fast_and_drift-robust_kv-cache_retrieval_for_long-context_llms/](https://papernotes.org/ICML2026/information_retrieval/pariskv_fast_and_drift-robust_kv-cache_retrieval_for_long-context_llms/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.07721](https://arxiv.org/abs/2602.07721)  
 **代码**: https://github.com/amy-77/ParisKV/tree/main  

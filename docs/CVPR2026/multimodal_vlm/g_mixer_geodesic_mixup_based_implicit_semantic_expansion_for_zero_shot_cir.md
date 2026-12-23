@@ -13,8 +13,12 @@ tags:
   - "re-ranking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/g_mixer_geodesic_mixup_based_implicit_semantic_expansion_for_zero_shot_cir/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G-MIXER: Geodesic Mixup-based Implicit Semantic Expansion and Explicit Semantic Re-ranking for Zero-Shot Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/g_mixer_geodesic_mixup_based_implicit_semantic_expansion_for_zero_shot_cir/](https://papernotes.org/CVPR2026/multimodal_vlm/g_mixer_geodesic_mixup_based_implicit_semantic_expansion_for_zero_shot_cir/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.14710](https://arxiv.org/abs/2604.14710)  
 **代码**: [github.com/maya0395/gmixer](https://github.com/maya0395/gmixer)  

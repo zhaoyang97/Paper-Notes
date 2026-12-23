@@ -13,8 +13,12 @@ tags:
   - "语义引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/learning_visual_composition_through_improved_semantic_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Visual Composition through Improved Semantic Guidance
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/learning_visual_composition_through_improved_semantic_guidance/](https://papernotes.org/CVPR2025/interpretability/learning_visual_composition_through_improved_semantic_guidance/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.15396](https://arxiv.org/abs/2412.15396)  
 **代码**: 无  

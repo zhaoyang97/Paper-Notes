@@ -13,8 +13,12 @@ tags:
   - "视频目标 grounding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/stvg-r1_incentivizing_instance-level_reasoning_and_grounding_in_videos_via_reinf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STVG-R1: Incentivizing Instance-Level Reasoning and Grounding in Videos via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/stvg-r1_incentivizing_instance-level_reasoning_and_grounding_in_videos_via_reinf/](https://papernotes.org/ICLR2026/vlm_reasoning/stvg-r1_incentivizing_instance-level_reasoning_and_grounding_in_videos_via_reinf/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zuPxAZgT9F](https://openreview.net/forum?id=zuPxAZgT9F)  
 **论文**: [Project Page](https://stvg-r1.github.io/)  

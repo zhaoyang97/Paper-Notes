@@ -14,8 +14,12 @@ tags:
   - "Information Bottleneck"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/gaprune_gradient-alignment_pruning_for_domain-aware_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAPrune: Gradient-Alignment Pruning for Domain-Aware Embeddings
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/gaprune_gradient-alignment_pruning_for_domain-aware_embeddings/](https://papernotes.org/ICLR2026/model_compression/gaprune_gradient-alignment_pruning_for_domain-aware_embeddings/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GLELajHnCo](https://openreview.net/forum?id=GLELajHnCo)  
 **代码**: [https://github.com/yixuantt/GAPrune](https://github.com/yixuantt/GAPrune)  

@@ -13,8 +13,12 @@ tags:
   - "推理时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/multimodal_llms_as_customized_reward_models_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal LLMs as Customized Reward Models for Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/multimodal_llms_as_customized_reward_models_for_text-to-image_generation/](https://papernotes.org/ICCV2025/multimodal_vlm/multimodal_llms_as_customized_reward_models_for_text-to-image_generation/)  
 **会议**: ICCV2025  
 **arXiv**: [2507.21391](https://arxiv.org/abs/2507.21391)  
 **代码**: [GitHub](https://github.com/sjz5202/LLaVAReward)  

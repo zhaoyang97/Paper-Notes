@@ -13,8 +13,12 @@ tags:
   - "位置细胞"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/emergence_of_spatial_representation_in_an_actor-critic_agent_with_hippocampus-in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergence of Spatial Representation in an Actor-Critic Agent with Hippocampus-Inspired Sequence Generator
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/emergence_of_spatial_representation_in_an_actor-critic_agent_with_hippocampus-in/](https://papernotes.org/ICLR2026/robotics/emergence_of_spatial_representation_in_an_actor-critic_agent_with_hippocampus-in/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.09951](https://arxiv.org/abs/2510.09951)  
 **代码**: [有](https://github.com/xiaoxionglin/SF_hipposlam)  

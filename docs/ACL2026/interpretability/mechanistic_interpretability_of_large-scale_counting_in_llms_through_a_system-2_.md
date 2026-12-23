@@ -13,8 +13,12 @@ tags:
   - "注意力 knockout"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/mechanistic_interpretability_of_large-scale_counting_in_llms_through_a_system-2_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanistic Interpretability of Large-Scale Counting in LLMs through a System-2 Strategy
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/mechanistic_interpretability_of_large-scale_counting_in_llms_through_a_system-2_/](https://papernotes.org/ACL2026/interpretability/mechanistic_interpretability_of_large-scale_counting_in_llms_through_a_system-2_/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.02989](https://arxiv.org/abs/2601.02989)  
 **代码**: 待确认  

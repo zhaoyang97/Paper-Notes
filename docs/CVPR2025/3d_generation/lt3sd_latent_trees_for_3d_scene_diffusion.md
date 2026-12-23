@@ -15,8 +15,12 @@ tags:
   - "unconditional generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LT3SD: Latent Trees for 3D Scene Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/](https://papernotes.org/CVPR2025/3d_generation/lt3sd_latent_trees_for_3d_scene_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.08215](https://arxiv.org/abs/2409.08215)  
 **代码**: [https://quan-meng.github.io/projects/lt3sd](https://quan-meng.github.io/projects/lt3sd)  

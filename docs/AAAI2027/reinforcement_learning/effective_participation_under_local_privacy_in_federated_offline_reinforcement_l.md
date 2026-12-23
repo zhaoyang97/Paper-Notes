@@ -12,8 +12,12 @@ tags:
   - "悲观价值迭代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/effective_participation_under_local_privacy_in_federated_offline_reinforcement_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Effective Participation under Local Privacy in Federated Offline Reinforcement Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/effective_participation_under_local_privacy_in_federated_offline_reinforcement_l/](https://papernotes.org/AAAI2027/reinforcement_learning/effective_participation_under_local_privacy_in_federated_offline_reinforcement_l/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.08804](https://arxiv.org/abs/2612.08804)  
 **领域**: 强化学习  

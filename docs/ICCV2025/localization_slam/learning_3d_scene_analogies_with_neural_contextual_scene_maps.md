@@ -13,8 +13,12 @@ tags:
   - "粗到细"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/learning_3d_scene_analogies_with_neural_contextual_scene_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning 3D Scene Analogies with Neural Contextual Scene Maps
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/learning_3d_scene_analogies_with_neural_contextual_scene_maps/](https://papernotes.org/ICCV2025/localization_slam/learning_3d_scene_analogies_with_neural_contextual_scene_maps/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.15897](https://arxiv.org/abs/2503.15897)  
 **代码**: [https://82magnolia.github.io/3d_scene_analogies/](https://82magnolia.github.io/3d_scene_analogies/)  

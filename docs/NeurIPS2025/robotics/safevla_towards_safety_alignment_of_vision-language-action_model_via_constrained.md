@@ -13,8 +13,12 @@ tags:
   - "robot safety"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/safevla_towards_safety_alignment_of_vision-language-action_model_via_constrained/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/safevla_towards_safety_alignment_of_vision-language-action_model_via_constrained/](https://papernotes.org/NeurIPS2025/robotics/safevla_towards_safety_alignment_of_vision-language-action_model_via_constrained/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.03480](https://arxiv.org/abs/2503.03480)  
 **代码**: [项目主页](https://pku-safevla.github.io)  

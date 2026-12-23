@@ -13,8 +13,12 @@ tags:
   - "维度依赖下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/optimal_convergence_analysis_of_ddpm_for_general_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Convergence Analysis of DDPM for General Distributions
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/optimal_convergence_analysis_of_ddpm_for_general_distributions/](https://papernotes.org/NeurIPS2026/image_generation/optimal_convergence_analysis_of_ddpm_for_general_distributions/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.27562](https://arxiv.org/abs/2510.27562)  
 **领域**: 图像生成  

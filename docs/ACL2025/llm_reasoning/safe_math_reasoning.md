@@ -13,8 +13,12 @@ tags:
   - "自动定理证明"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/safe_math_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe: Enhancing Mathematical Reasoning in Large Language Models via Retrospective Step-aware Formal Verification
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/safe_math_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/safe_math_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04592](https://arxiv.org/abs/2506.04592)  
 **代码**: [https://github.com/liuchengwucn/Safe](https://github.com/liuchengwucn/Safe)  

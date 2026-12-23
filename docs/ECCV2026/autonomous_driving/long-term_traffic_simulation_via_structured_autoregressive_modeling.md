@@ -13,8 +13,12 @@ tags:
   - "检索式评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/long-term_traffic_simulation_via_structured_autoregressive_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-term Traffic Simulation via Structured Autoregressive Modeling
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/long-term_traffic_simulation_via_structured_autoregressive_modeling/](https://papernotes.org/ECCV2026/autonomous_driving/long-term_traffic_simulation_via_structured_autoregressive_modeling/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31209](https://arxiv.org/abs/2606.31209)  
 **代码**: [https://sephirex-x.github.io/rosettasim/](https://sephirex-x.github.io/rosettasim/) (有)  

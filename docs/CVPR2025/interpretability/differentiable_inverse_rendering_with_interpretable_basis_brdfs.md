@@ -13,8 +13,12 @@ tags:
   - "physically-based"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/differentiable_inverse_rendering_with_interpretable_basis_brdfs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Inverse Rendering with Interpretable Basis BRDFs
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/differentiable_inverse_rendering_with_interpretable_basis_brdfs/](https://papernotes.org/CVPR2025/interpretability/differentiable_inverse_rendering_with_interpretable_basis_brdfs/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17994](https://arxiv.org/abs/2411.17994)  
 **代码**: 无  

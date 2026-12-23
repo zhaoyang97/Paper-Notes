@@ -14,8 +14,12 @@ tags:
   - "专家并行"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/smoes_soft_modality-guided_expert_specialization_in_moe-vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMoES: Soft Modality-Guided Expert Specialization in MoE-VLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/smoes_soft_modality-guided_expert_specialization_in_moe-vlms/](https://papernotes.org/CVPR2026/multimodal_vlm/smoes_soft_modality-guided_expert_specialization_in_moe-vlms/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.23996](https://arxiv.org/abs/2604.23996)  
 **代码**: 无  

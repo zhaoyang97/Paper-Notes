@@ -13,8 +13,12 @@ tags:
   - "动态偏好"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/llm_data_selection_and_utilization_via_dynamic_bi-level_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Data Selection and Utilization via Dynamic Bi-level Optimization
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/llm_data_selection_and_utilization_via_dynamic_bi-level_optimization/](https://papernotes.org/ICML2025/llm_pretraining/llm_data_selection_and_utilization_via_dynamic_bi-level_optimization/)  
 **会议**: ICML2025  
 **arXiv**: [2507.16178](https://arxiv.org/abs/2507.16178)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Grounded CoT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning_in_space_via_grounding_in_the_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning in Space via Grounding in the World
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/reasoning_in_space_via_grounding_in_the_world/](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning_in_space_via_grounding_in_the_world/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CfKi92bgnq](https://openreview.net/forum?id=CfKi92bgnq)  
 **代码**: 有（Project Page / GitHub / HuggingFace）  

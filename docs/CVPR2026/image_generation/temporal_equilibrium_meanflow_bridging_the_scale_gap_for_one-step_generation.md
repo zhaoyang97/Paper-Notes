@@ -13,8 +13,12 @@ tags:
   - "边界调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/temporal_equilibrium_meanflow_bridging_the_scale_gap_for_one-step_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Equilibrium MeanFlow: Bridging the Scale Gap for One-Step Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/temporal_equilibrium_meanflow_bridging_the_scale_gap_for_one-step_generation/](https://papernotes.org/CVPR2026/image_generation/temporal_equilibrium_meanflow_bridging_the_scale_gap_for_one-step_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_Temporal_Equilibrium_MeanFlow_Bridging_the_Scale_Gap_for_One-Step_Generation_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://temf.github.io）  

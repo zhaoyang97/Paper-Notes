@@ -14,8 +14,12 @@ tags:
   - "有害知识移除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRAGON: Guard LLM Unlearning in Context via Negative Detection and Reasoning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/](https://papernotes.org/ICML2025/llm_safety/dragon_guard_llm_unlearning_in_context_via_negative_detection_and_reasoning/)  
 **会议**: ICML2025  
 **arXiv**: [2511.05784](https://arxiv.org/abs/2511.05784)  
 **代码**: 待确认  

@@ -12,8 +12,12 @@ tags:
   - "Smoothness-Generalization Dilemma"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/making_classic_gnns_strong_baselines_across_varying_homophily_a_smoothness-gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making Classic GNNs Strong Baselines Across Varying Homophily: A Smoothness-Generalization Perspective
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/making_classic_gnns_strong_baselines_across_varying_homophily_a_smoothness-gener/](https://papernotes.org/NeurIPS2025/graph_learning/making_classic_gnns_strong_baselines_across_varying_homophily_a_smoothness-gener/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.09805](https://arxiv.org/abs/2412.09805)  
 **代码**: [https://github.com/galogm/IGNN](https://github.com/galogm/IGNN)  

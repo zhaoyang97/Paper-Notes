@@ -13,8 +13,12 @@ tags:
   - "多视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AR-1-to-3: Single Image to Consistent 3D Object Generation via Next-View Prediction
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/](https://papernotes.org/ICCV2025/3d_generation/ar1to3_single_image_to_consistent_3d_object_via_nextview_pre/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.12929](https://arxiv.org/abs/2503.12929)  
 **代码**: 有 (项目页面见arXiv)  

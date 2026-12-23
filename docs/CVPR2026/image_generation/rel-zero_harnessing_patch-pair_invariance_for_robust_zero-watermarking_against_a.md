@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/rel-zero_harnessing_patch-pair_invariance_for_robust_zero-watermarking_against_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rel-Zero: Harnessing Patch-Pair Invariance for Robust Zero-Watermarking Against AI Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/rel-zero_harnessing_patch-pair_invariance_for_robust_zero-watermarking_against_a/](https://papernotes.org/CVPR2026/image_generation/rel-zero_harnessing_patch-pair_invariance_for_robust_zero-watermarking_against_a/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.17531](https://arxiv.org/abs/2603.17531)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "高斯过程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/slicing_wasserstein_over_wasserstein_via_functional_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Slicing Wasserstein over Wasserstein via Functional Optimal Transport
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/slicing_wasserstein_over_wasserstein_via_functional_optimal_transport/](https://papernotes.org/ICLR2026/learning_theory/slicing_wasserstein_over_wasserstein_via_functional_optimal_transport/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l3KtyVZde3](https://openreview.net/forum?id=l3KtyVZde3)  
 **代码**: https://github.com/MoePien/slicing_wasserstein_over_wasserstein  

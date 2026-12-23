@@ -13,8 +13,12 @@ tags:
   - "阶段归因分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/why_do_multilingual_reasoning_gaps_emerge_in_reasoning_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Do Multilingual Reasoning Gaps Emerge in Reasoning Language Models?
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/why_do_multilingual_reasoning_gaps_emerge_in_reasoning_language_models/](https://papernotes.org/ACL2026/multilingual_mt/why_do_multilingual_reasoning_gaps_emerge_in_reasoning_language_models/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.27269](https://arxiv.org/abs/2510.27269)  
 **代码**: [GitHub](https://github.com/deokhk/multilingual-reasoning-gap)  

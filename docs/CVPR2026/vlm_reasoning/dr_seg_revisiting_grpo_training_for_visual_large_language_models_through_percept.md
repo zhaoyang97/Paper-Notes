@@ -13,8 +13,12 @@ tags:
   - "奖励设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/dr_seg_revisiting_grpo_training_for_visual_large_language_models_through_percept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dr. Seg: Revisiting GRPO Training for Visual Large Language Models through Perception-Oriented Design
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/dr_seg_revisiting_grpo_training_for_visual_large_language_models_through_percept/](https://papernotes.org/CVPR2026/vlm_reasoning/dr_seg_revisiting_grpo_training_for_visual_large_language_models_through_percept/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Dr._Seg_Revisiting_GRPO_Training_for_Visual_Large_Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/eVI-groupSCU/Dr-Seg  

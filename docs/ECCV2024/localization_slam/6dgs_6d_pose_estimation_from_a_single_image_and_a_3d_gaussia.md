@@ -13,8 +13,12 @@ tags:
   - "无需初始化位姿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 6DGS: 6D Pose Estimation from a Single Image and a 3D Gaussian Splatting Model
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/](https://papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.15484](https://arxiv.org/abs/2407.15484)  
 **代码**: [https://github.com/mbortolon97/6dgs](https://github.com/mbortolon97/6dgs)  

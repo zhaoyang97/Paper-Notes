@@ -13,7 +13,12 @@ tags:
   - "spatial imputation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/suica_learning_super-high_dimensional_sparse_implicit_neural_representations_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SUICA: Learning Super-high Dimensional Sparse Implicit Neural Representations for Spatial Transcriptomics
+
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/suica_learning_super-high_dimensional_sparse_implicit_neural_representations_for/](https://papernotes.org/ICML2025/computational_biology/suica_learning_super-high_dimensional_sparse_implicit_neural_representations_for/)  
 
 ---
 

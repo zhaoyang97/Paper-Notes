@@ -13,8 +13,12 @@ tags:
   - "编码器攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_efficiency/on_the_adversarial_robustness_of_large_vision-language_models_under_visual_token/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Adversarial Robustness of Large Vision-Language Models under Visual Token Compression
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_efficiency/on_the_adversarial_robustness_of_large_vision-language_models_under_visual_token/](https://papernotes.org/ICML2026/vlm_efficiency/on_the_adversarial_robustness_of_large_vision-language_models_under_visual_token/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21531](https://arxiv.org/abs/2601.21531)  
 **代码**: https://github.com/XinweiZhang1998/CAGE (有)  

@@ -13,8 +13,12 @@ tags:
   - "RedirectQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/revisiting_non-verbatim_memorization_in_large_language_models_the_role_of_entity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Non-Verbatim Memorization in Large Language Models: The Role of Entity Surface Forms
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/revisiting_non-verbatim_memorization_in_large_language_models_the_role_of_entity/](https://papernotes.org/ACL2026/llm_safety/revisiting_non-verbatim_memorization_in_large_language_models_the_role_of_entity/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.21882](https://arxiv.org/abs/2604.21882)  
 **代码**: [https://huggingface.co/datasets/naist-nlp/RedirectQA](https://huggingface.co/datasets/naist-nlp/RedirectQA) (数据集)  

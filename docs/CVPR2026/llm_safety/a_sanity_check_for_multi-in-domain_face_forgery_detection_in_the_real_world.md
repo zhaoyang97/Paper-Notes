@@ -13,8 +13,12 @@ tags:
   - "模型无关后处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/a_sanity_check_for_multi-in-domain_face_forgery_detection_in_the_real_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Sanity Check for Multi-In-Domain Face Forgery Detection in the Real World
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/a_sanity_check_for_multi-in-domain_face_forgery_detection_in_the_real_world/](https://papernotes.org/CVPR2026/llm_safety/a_sanity_check_for_multi-in-domain_face_forgery_detection_in_the_real_world/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_A_Sanity_Check_for_Multi-In-Domain_Face_Forgery_Detection_in_the_CVPR_2026_paper.html)  
 **代码**: 待确认  

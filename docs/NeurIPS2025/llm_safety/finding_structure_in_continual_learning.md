@@ -14,8 +14,12 @@ tags:
   - "近端算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/finding_structure_in_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding Structure in Continual Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/finding_structure_in_continual_learning/](https://papernotes.org/NeurIPS2025/llm_safety/finding_structure_in_continual_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.04555](https://arxiv.org/abs/2602.04555)  
 **代码**: 待确认  

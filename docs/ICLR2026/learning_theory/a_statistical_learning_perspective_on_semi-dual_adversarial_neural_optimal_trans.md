@@ -14,8 +14,12 @@ tags:
   - "半对偶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Statistical Learning Perspective on Semi-dual Adversarial Neural Optimal Transport Solvers
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans/](https://papernotes.org/ICLR2026/learning_theory/a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FJTdyG8jeJ](https://openreview.net/forum?id=FJTdyG8jeJ)  
 **代码**: https://github.com/milenagazdieva/StatOT (有)  

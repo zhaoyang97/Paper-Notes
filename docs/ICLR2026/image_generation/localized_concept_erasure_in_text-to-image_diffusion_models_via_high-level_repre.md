@@ -13,8 +13,12 @@ tags:
   - "模块化安全补丁"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/localized_concept_erasure_in_text-to-image_diffusion_models_via_high-level_repre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Localized Concept Erasure in Text-to-Image Diffusion Models via High-Level Representation Misdirection
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/localized_concept_erasure_in_text-to-image_diffusion_models_via_high-level_repre/](https://papernotes.org/ICLR2026/image_generation/localized_concept_erasure_in_text-to-image_diffusion_models_via_high-level_repre/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.19631](https://arxiv.org/abs/2602.19631)  
 **代码**: [GitHub](https://github.com/Coffeeloveman/HiRM)  

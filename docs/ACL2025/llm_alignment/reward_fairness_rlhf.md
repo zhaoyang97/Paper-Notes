@@ -13,8 +13,12 @@ tags:
   - "偏好学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/reward_fairness_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reward Fairness in RLHF: From a Resource Allocation Perspective
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/reward_fairness_rlhf/](https://papernotes.org/ACL2025/llm_alignment/reward_fairness_rlhf/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23349](https://arxiv.org/abs/2505.23349)  
 **代码**: [https://github.com/shoyua/Towards-Reward-Fairness](https://github.com/shoyua/Towards-Reward-Fairness)  

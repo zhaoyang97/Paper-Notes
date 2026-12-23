@@ -13,8 +13,12 @@ tags:
   - "单调性正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/radar-guided_polynomial_fitting_for_metric_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radar-Guided Polynomial Fitting for Metric Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/radar-guided_polynomial_fitting_for_metric_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/radar-guided_polynomial_fitting_for_metric_depth_estimation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2503.17182](https://arxiv.org/abs/2503.17182)  
 **代码**: 无  

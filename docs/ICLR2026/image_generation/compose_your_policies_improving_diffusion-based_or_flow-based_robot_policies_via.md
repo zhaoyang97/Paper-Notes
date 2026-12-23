@@ -13,8 +13,12 @@ tags:
   - "机器人操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/compose_your_policies_improving_diffusion-based_or_flow-based_robot_policies_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compose Your Policies! Improving Diffusion-based or Flow-based Robot Policies via Test-time Distribution-level Composition
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/compose_your_policies_improving_diffusion-based_or_flow-based_robot_policies_via/](https://papernotes.org/ICLR2026/image_generation/compose_your_policies_improving_diffusion-based_or_flow-based_robot_policies_via/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.01068](https://arxiv.org/abs/2510.01068)  
 **代码**: [https://sagecao1125.github.io/GPC-Site/](https://sagecao1125.github.io/GPC-Site/)  

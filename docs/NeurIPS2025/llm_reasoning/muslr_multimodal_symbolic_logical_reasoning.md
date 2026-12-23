@@ -13,8 +13,12 @@ tags:
   - "模块化推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/muslr_multimodal_symbolic_logical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuSLR: Multimodal Symbolic Logical Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/muslr_multimodal_symbolic_logical_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/muslr_multimodal_symbolic_logical_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25851](https://arxiv.org/abs/2509.25851)  
 **代码**: [项目主页](https://llm-symbol.github.io/MuSLR)  

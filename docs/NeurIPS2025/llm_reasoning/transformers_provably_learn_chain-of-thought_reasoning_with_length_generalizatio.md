@@ -13,8 +13,12 @@ tags:
   - "复杂度类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/transformers_provably_learn_chain-of-thought_reasoning_with_length_generalizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers Provably Learn Chain-of-Thought Reasoning with Length Generalization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/transformers_provably_learn_chain-of-thought_reasoning_with_length_generalizatio/](https://papernotes.org/NeurIPS2025/llm_reasoning/transformers_provably_learn_chain-of-thought_reasoning_with_length_generalizatio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.07378](https://arxiv.org/abs/2511.07378)  
 **代码**: 无  

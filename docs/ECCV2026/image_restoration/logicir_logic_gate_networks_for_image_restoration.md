@@ -12,8 +12,12 @@ tags:
   - "比特解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/logicir_logic_gate_networks_for_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogicIR: Logic Gate Networks for Image Restoration
 
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/logicir_logic_gate_networks_for_image_restoration/](https://papernotes.org/ECCV2026/image_restoration/logicir_logic_gate_networks_for_image_restoration/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.26609](https://arxiv.org/abs/2606.26609)  
 **代码**: [https://github.com/jimmy9704/LogicIR](https://github.com/jimmy9704/LogicIR)  

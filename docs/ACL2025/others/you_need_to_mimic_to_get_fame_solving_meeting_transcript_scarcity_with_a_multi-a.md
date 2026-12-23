@@ -12,8 +12,12 @@ tags:
   - "心理学行为建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/you_need_to_mimic_to_get_fame_solving_meeting_transcript_scarcity_with_a_multi-a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You need to MIMIC to get FAME: Solving Meeting Transcript Scarcity with Multi-Agent Conversations
 
+**网页版**: [https://papernotes.org/ACL2025/others/you_need_to_mimic_to_get_fame_solving_meeting_transcript_scarcity_with_a_multi-a/](https://papernotes.org/ACL2025/others/you_need_to_mimic_to_get_fame_solving_meeting_transcript_scarcity_with_a_multi-a/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13001](https://arxiv.org/abs/2502.13001)  
 **代码**: 有（GitHub）  

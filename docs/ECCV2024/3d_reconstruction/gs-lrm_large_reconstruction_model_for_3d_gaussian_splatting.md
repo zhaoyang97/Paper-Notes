@@ -13,8 +13,12 @@ tags:
   - "前馈3D重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GS-LRM: Large Reconstruction Model for 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/](https://papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.19702](https://arxiv.org/abs/2404.19702)  
 **代码**: [https://sai-bi.github.io/project/gs-lrm/](https://sai-bi.github.io/project/gs-lrm/)  

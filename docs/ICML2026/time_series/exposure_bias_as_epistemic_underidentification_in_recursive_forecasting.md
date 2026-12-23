@@ -13,8 +13,12 @@ tags:
   - "来源信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/exposure_bias_as_epistemic_underidentification_in_recursive_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposure Bias as Epistemic Underidentification in Recursive Forecasting
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/exposure_bias_as_epistemic_underidentification_in_recursive_forecasting/](https://papernotes.org/ICML2026/time_series/exposure_bias_as_epistemic_underidentification_in_recursive_forecasting/)  
 **会议**: ICML2026 (EIML@ICML 2026 Workshop)  
 **arXiv**: [2606.12990](https://arxiv.org/abs/2606.12990)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "隐状态探针"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/prosafeprune_projected_safety_pruning_for_mitigating_over-refusal_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProSafePrune: Projected Safety Pruning for Mitigating Over-Refusal in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/prosafeprune_projected_safety_pruning_for_mitigating_over-refusal_in_llms/](https://papernotes.org/ICLR2026/llm_safety/prosafeprune_projected_safety_pruning_for_mitigating_over-refusal_in_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QkHKaPfRAB](https://openreview.net/forum?id=QkHKaPfRAB)  
 **代码**: https://github.com/hfutml/PROSAFEPRUNE  

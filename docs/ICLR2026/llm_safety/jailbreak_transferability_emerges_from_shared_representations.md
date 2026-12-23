@@ -7,7 +7,12 @@ tags:
   - "LLM安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/jailbreak_transferability_emerges_from_shared_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreak Transferability Emerges from Shared Representations
+
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/jailbreak_transferability_emerges_from_shared_representations/](https://papernotes.org/ICLR2026/llm_safety/jailbreak_transferability_emerges_from_shared_representations/)  
 
 会议：ICLR 2026  
 arXiv：暂无  

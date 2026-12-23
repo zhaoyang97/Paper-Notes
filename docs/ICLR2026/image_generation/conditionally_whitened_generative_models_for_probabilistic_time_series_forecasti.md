@@ -13,8 +13,12 @@ tags:
   - "covariance estimation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/conditionally_whitened_generative_models_for_probabilistic_time_series_forecasti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditionally Whitened Generative Models for Probabilistic Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/conditionally_whitened_generative_models_for_probabilistic_time_series_forecasti/](https://papernotes.org/ICLR2026/image_generation/conditionally_whitened_generative_models_for_probabilistic_time_series_forecasti/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.20928](https://arxiv.org/abs/2509.20928)  
 **代码**: 待确认  

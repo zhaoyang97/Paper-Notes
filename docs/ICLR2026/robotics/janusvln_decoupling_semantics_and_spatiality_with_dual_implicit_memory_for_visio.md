@@ -13,8 +13,12 @@ tags:
   - "Embodied AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/janusvln_decoupling_semantics_and_spatiality_with_dual_implicit_memory_for_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JanusVLN: Decoupling Semantics and Spatiality with Dual Implicit Memory for Vision-Language Navigation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/janusvln_decoupling_semantics_and_spatiality_with_dual_implicit_memory_for_visio/](https://papernotes.org/ICLR2026/robotics/janusvln_decoupling_semantics_and_spatiality_with_dual_implicit_memory_for_visio/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.22548](https://arxiv.org/abs/2509.22548)  
 **代码**: [项目主页](https://miv-xjtu.github.io/JanusVLN.github.io/)  

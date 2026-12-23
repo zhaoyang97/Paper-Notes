@@ -13,8 +13,12 @@ tags:
   - "可解释对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/p-check_advancing_personalized_reward_model_via_learning_to_generate_dynamic_che/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P-Check: Advancing Personalized Reward Model via Learning to Generate Dynamic Checklist
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/p-check_advancing_personalized_reward_model_via_learning_to_generate_dynamic_che/](https://papernotes.org/ACL2026/llm_alignment/p-check_advancing_personalized_reward_model_via_learning_to_generate_dynamic_che/)  
 **会议**: ACL2026  
 **arXiv**: [2601.02986](https://arxiv.org/abs/2601.02986)  
 **代码**: 论文页标注 CODE，缓存中未解析到具体 URL  

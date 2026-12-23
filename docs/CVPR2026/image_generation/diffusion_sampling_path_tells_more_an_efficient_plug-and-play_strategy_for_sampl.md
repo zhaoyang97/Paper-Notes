@@ -13,8 +13,12 @@ tags:
   - "无奖励评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diffusion_sampling_path_tells_more_an_efficient_plug-and-play_strategy_for_sampl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Sampling Path Tells More: An Efficient Plug-and-Play Strategy for Sample Filtering
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diffusion_sampling_path_tells_more_an_efficient_plug-and-play_strategy_for_sampl/](https://papernotes.org/CVPR2026/image_generation/diffusion_sampling_path_tells_more_an_efficient_plug-and-play_strategy_for_sampl/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Diffusion_Sampling_Path_Tells_More_An_Efficient_Plug-and-Play_Strategy_for_CVPR_2026_paper.html)  
 **代码**: 无  

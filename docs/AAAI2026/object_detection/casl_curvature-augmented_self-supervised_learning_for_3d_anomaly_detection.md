@@ -13,8 +13,12 @@ tags:
   - "U-Net"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/casl_curvature-augmented_self-supervised_learning_for_3d_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CASL: Curvature-Augmented Self-supervised Learning for 3D Anomaly Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/casl_curvature-augmented_self-supervised_learning_for_3d_anomaly_detection/](https://papernotes.org/AAAI2026/object_detection/casl_curvature-augmented_self-supervised_learning_for_3d_anomaly_detection/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.12909](https://arxiv.org/abs/2511.12909)  
 **代码**: [GitHub](https://github.com/zyh16143998882/CASL)  

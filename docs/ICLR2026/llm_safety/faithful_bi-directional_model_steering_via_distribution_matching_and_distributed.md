@@ -13,8 +13,12 @@ tags:
   - "LLM 安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/faithful_bi-directional_model_steering_via_distribution_matching_and_distributed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faithful Bi-Directional Model Steering via Distribution Matching and Distributed Interchange Interventions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/faithful_bi-directional_model_steering_via_distribution_matching_and_distributed/](https://papernotes.org/ICLR2026/llm_safety/faithful_bi-directional_model_steering_via_distribution_matching_and_distributed/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.05234](https://arxiv.org/abs/2602.05234)  
 **代码**: [colored-dye/concept_das](https://github.com/colored-dye/concept_das)  

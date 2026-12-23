@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/video_understanding/generative_frame_sampler_for_long_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Frame Sampler for Long Video Understanding
 
+**网页版**: [https://papernotes.org/ACL2025/video_understanding/generative_frame_sampler_for_long_video_understanding/](https://papernotes.org/ACL2025/video_understanding/generative_frame_sampler_for_long_video_understanding/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.09146](https://arxiv.org/abs/2503.09146)  
 **代码**: [https://generative-sampler.github.io](https://generative-sampler.github.io)  

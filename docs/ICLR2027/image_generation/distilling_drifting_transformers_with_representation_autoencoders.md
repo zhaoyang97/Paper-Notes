@@ -13,8 +13,12 @@ tags:
   - "内部漂移引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Drifting Transformers with Representation Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/](https://papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.15553](https://arxiv.org/abs/2606.15553)  
 **OpenReview**: [https://openreview.net/forum?id=OVMrRLGiPf](https://openreview.net/forum?id=OVMrRLGiPf)  

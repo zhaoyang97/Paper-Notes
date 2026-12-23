@@ -13,8 +13,12 @@ tags:
   - "小模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/self-correction_distillation_for_structured_data_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Correction Distillation for Structured Data Question Answering
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/self-correction_distillation_for_structured_data_question_answering/](https://papernotes.org/AAAI2026/graph_learning/self-correction_distillation_for_structured_data_question_answering/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07998](https://arxiv.org/abs/2511.07998)  
 **代码**: 无  

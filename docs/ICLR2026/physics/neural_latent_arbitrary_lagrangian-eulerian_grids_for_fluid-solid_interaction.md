@@ -13,8 +13,12 @@ tags:
   - "多尺度潜空间网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/neural_latent_arbitrary_lagrangian-eulerian_grids_for_fluid-solid_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Latent Arbitrary Lagrangian-Eulerian Grids for Fluid-Solid Interaction
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/neural_latent_arbitrary_lagrangian-eulerian_grids_for_fluid-solid_interaction/](https://papernotes.org/ICLR2026/physics/neural_latent_arbitrary_lagrangian-eulerian_grids_for_fluid-solid_interaction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jKeOsMdMe5](https://openreview.net/forum?id=jKeOsMdMe5)  
 **代码**: [https://github.com/therontau0054/Fisale](https://github.com/therontau0054/Fisale)  

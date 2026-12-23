@@ -12,8 +12,12 @@ tags:
   - "选择性拒答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/vista_auditing_semantic_divergence_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VISTA: Auditing Semantic Divergence in Vision-Language Models
 
+**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/vista_auditing_semantic_divergence_in_vision-language_models/](https://papernotes.org/AAAI2027/multimodal_vlm/vista_auditing_semantic_divergence_in_vision-language_models/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2607.02995](https://arxiv.org/abs/2607.02995)  
 **领域**: 多模态VLM  

@@ -13,8 +13,12 @@ tags:
   - "退化自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/pairwise_distance_distillation_for_unsupervised_real-world_image_super-resolutio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pairwise Distance Distillation for Unsupervised Real-World Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/pairwise_distance_distillation_for_unsupervised_real-world_image_super-resolutio/](https://papernotes.org/ECCV2024/image_restoration/pairwise_distance_distillation_for_unsupervised_real-world_image_super-resolutio/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.07302](https://arxiv.org/abs/2407.07302)  
 **代码**: 有  

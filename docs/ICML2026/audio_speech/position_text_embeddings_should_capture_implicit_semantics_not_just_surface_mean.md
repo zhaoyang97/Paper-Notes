@@ -13,8 +13,12 @@ tags:
   - "MTEB"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/position_text_embeddings_should_capture_implicit_semantics_not_just_surface_mean/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Text Embeddings Should Capture Implicit Semantics, Not Just Surface Meaning
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/position_text_embeddings_should_capture_implicit_semantics_not_just_surface_mean/](https://papernotes.org/ICML2026/audio_speech/position_text_embeddings_should_capture_implicit_semantics_not_just_surface_mean/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.08354](https://arxiv.org/abs/2506.08354)  
 **代码**: https://github.com/dukesun99/Implicit-Embeddings  

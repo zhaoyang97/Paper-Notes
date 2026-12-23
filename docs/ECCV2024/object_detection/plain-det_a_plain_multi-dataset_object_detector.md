@@ -12,8 +12,12 @@ tags:
   - "动态采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/plain-det_a_plain_multi-dataset_object_detector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plain-Det: A Plain Multi-Dataset Object Detector
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/plain-det_a_plain_multi-dataset_object_detector/](https://papernotes.org/ECCV2024/object_detection/plain-det_a_plain_multi-dataset_object_detector/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10083](https://arxiv.org/abs/2407.10083)  
 **代码**: [https://github.com/ChengShiest/Plain-Det](https://github.com/ChengShiest/Plain-Det)  

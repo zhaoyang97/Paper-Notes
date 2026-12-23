@@ -13,8 +13,12 @@ tags:
   - "Prediction Bias"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/adaptation_of_weakly_supervised_localization_in_histopathology_by_debiasing_pred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptation of Weakly Supervised Localization in Histopathology by Debiasing Predictions
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/adaptation_of_weakly_supervised_localization_in_histopathology_by_debiasing_pred/](https://papernotes.org/CVPR2025/medical_imaging/adaptation_of_weakly_supervised_localization_in_histopathology_by_debiasing_pred/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12468](https://arxiv.org/abs/2603.12468)  
 **代码**: [anonymous.4open.science/r/SFDA-DeP-1797](https://anonymous.4open.science/r/SFDA-DeP-1797/)  

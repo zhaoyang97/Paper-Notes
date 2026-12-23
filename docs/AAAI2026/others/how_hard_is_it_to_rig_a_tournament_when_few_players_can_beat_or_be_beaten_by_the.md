@@ -12,8 +12,12 @@ tags:
   - "color coding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/how_hard_is_it_to_rig_a_tournament_when_few_players_can_beat_or_be_beaten_by_the/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Hard Is It to Rig a Tournament When Few Players Can Beat or Be Beaten by the Favorite?
 
+**网页版**: [https://papernotes.org/AAAI2026/others/how_hard_is_it_to_rig_a_tournament_when_few_players_can_beat_or_be_beaten_by_the/](https://papernotes.org/AAAI2026/others/how_hard_is_it_to_rig_a_tournament_when_few_players_can_beat_or_be_beaten_by_the/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.08530](https://arxiv.org/abs/2601.08530)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "GPT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/tar3d_creating_high-quality_3d_assets_via_next-part_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAR3D: Creating High-Quality 3D Assets via Next-Part Prediction
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/tar3d_creating_high-quality_3d_assets_via_next-part_prediction/](https://papernotes.org/ICCV2025/3d_generation/tar3d_creating_high-quality_3d_assets_via_next-part_prediction/)  
 **会议**: ICCV2025  
 **arXiv**: [2412.16919](https://arxiv.org/abs/2412.16919)  
 **代码**: [GitHub](https://github.com/HVision-NKU/TAR3D)  

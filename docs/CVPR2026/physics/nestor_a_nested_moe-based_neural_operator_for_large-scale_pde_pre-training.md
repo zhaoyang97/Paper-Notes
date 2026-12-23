@@ -13,8 +13,12 @@ tags:
   - "傅里叶注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/nestor_a_nested_moe-based_neural_operator_for_large-scale_pde_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NESTOR: A Nested MOE-based Neural Operator for Large-Scale PDE Pre-Training
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/nestor_a_nested_moe-based_neural_operator_for_large-scale_pde_pre-training/](https://papernotes.org/CVPR2026/physics/nestor_a_nested_moe-based_neural_operator_for_large-scale_pde_pre-training/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22059](https://arxiv.org/abs/2602.22059)  
 **代码**: [有](https://github.com/Event-AHU/OpenFusion)  

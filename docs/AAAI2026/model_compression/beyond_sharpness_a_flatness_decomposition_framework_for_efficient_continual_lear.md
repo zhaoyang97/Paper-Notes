@@ -13,8 +13,12 @@ tags:
   - "Loss Landscape"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/beyond_sharpness_a_flatness_decomposition_framework_for_efficient_continual_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Sharpness: A Flatness Decomposition Framework for Efficient Continual Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/beyond_sharpness_a_flatness_decomposition_framework_for_efficient_continual_lear/](https://papernotes.org/AAAI2026/model_compression/beyond_sharpness_a_flatness_decomposition_framework_for_efficient_continual_lear/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.07636](https://arxiv.org/abs/2601.07636)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/envisioning_the_future_one_step_at_a_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Envisioning the Future, One Step at a Time
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/envisioning_the_future_one_step_at_a_time/](https://papernotes.org/CVPR2026/video_understanding/envisioning_the_future_one_step_at_a_time/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.09527](https://arxiv.org/abs/2604.09527)  
 **代码**: [http://compvis.github.io/myriad](http://compvis.github.io/myriad)  

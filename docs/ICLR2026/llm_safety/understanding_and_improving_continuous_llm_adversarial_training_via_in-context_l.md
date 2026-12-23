@@ -13,8 +13,12 @@ tags:
   - "嵌入矩阵奇异值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/understanding_and_improving_continuous_llm_adversarial_training_via_in-context_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Improving Continuous Adversarial Training for LLMs via In-Context Learning Theory
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/understanding_and_improving_continuous_llm_adversarial_training_via_in-context_l/](https://papernotes.org/ICLR2026/llm_safety/understanding_and_improving_continuous_llm_adversarial_training_via_in-context_l/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7zztxcmlyZ](https://openreview.net/forum?id=7zztxcmlyZ)  
 **代码**: https://github.com/fshp971/continuous-adv-icl  

@@ -13,8 +13,12 @@ tags:
   - "AI智能体安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/lisa_lifelong_safety_adaptation_via_conservative_policy_induction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiSA: Lifelong Safety Adaptation via Conservative Policy Induction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/lisa_lifelong_safety_adaptation_via_conservative_policy_induction/](https://papernotes.org/NeurIPS2026/reinforcement_learning/lisa_lifelong_safety_adaptation_via_conservative_policy_induction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14454](https://arxiv.org/abs/2605.14454)  
 **OpenReview**: [https://openreview.net/forum?id=UJDUd0ySXi](https://openreview.net/forum?id=UJDUd0ySXi)  

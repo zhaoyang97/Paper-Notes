@@ -13,8 +13,12 @@ tags:
   - "VLN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/lasar_towards_spatio-temporal_reasoning_with_latent_cognitive_map/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LASAR: Towards Spatio-temporal Reasoning with Latent Cognitive Map
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/lasar_towards_spatio-temporal_reasoning_with_latent_cognitive_map/](https://papernotes.org/CVPR2026/multimodal_vlm/lasar_towards_spatio-temporal_reasoning_with_latent_cognitive_map/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_LASAR_Towards_Spatio-temporal_Reasoning_with_Latent_Cognitive_Map_CVPR_2026_paper.html)  
 **代码**: 无  

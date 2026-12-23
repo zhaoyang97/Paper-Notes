@@ -13,8 +13,12 @@ tags:
   - "DQN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/attack_for_defense_adversarial_agents_for_point_prompt_optimization_empowering_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attack for Defense: Adversarial Agents for Point Prompt Optimization Empowering Segment Anything Model
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/attack_for_defense_adversarial_agents_for_point_prompt_optimization_empowering_s/](https://papernotes.org/CVPR2026/segmentation/attack_for_defense_adversarial_agents_for_point_prompt_optimization_empowering_s/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Attack_for_Defense_Adversarial_Agents_for_Point_Prompt_Optimization_Empowering_CVPR_2026_paper.html)  
 **代码**: https://github.com/L-AILab/PPD  

@@ -13,8 +13,12 @@ tags:
   - "GPT-4o"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/visual_agentic_ai_for_spatial_reasoning_with_a_dynamic_api/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Agentic AI for Spatial Reasoning with a Dynamic API
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/visual_agentic_ai_for_spatial_reasoning_with_a_dynamic_api/](https://papernotes.org/CVPR2025/llm_agent/visual_agentic_ai_for_spatial_reasoning_with_a_dynamic_api/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.06787](https://arxiv.org/abs/2502.06787)  
 **代码**: [https://github.com/damianomarsili/VADAR](https://github.com/damianomarsili/VADAR)  

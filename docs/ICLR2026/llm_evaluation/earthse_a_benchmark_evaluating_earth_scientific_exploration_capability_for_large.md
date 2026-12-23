@@ -13,8 +13,12 @@ tags:
   - "开放式对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/earthse_a_benchmark_evaluating_earth_scientific_exploration_capability_for_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EARTHSE：地球科学知识探索基准
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/earthse_a_benchmark_evaluating_earth_scientific_exploration_capability_for_large/](https://papernotes.org/ICLR2026/llm_evaluation/earthse_a_benchmark_evaluating_earth_scientific_exploration_capability_for_large/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=jyYE06FL8G)  
 **代码**: https://huggingface.co/ai-earth  

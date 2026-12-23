@@ -13,8 +13,12 @@ tags:
   - "偏差检验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/bridging_human_and_llm_judgments_understanding_and_narrowing_the_gap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Human and LLM Judgments: Understanding and Narrowing the Gap
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/bridging_human_and_llm_judgments_understanding_and_narrowing_the_gap/](https://papernotes.org/NeurIPS2025/llm_nlp/bridging_human_and_llm_judgments_understanding_and_narrowing_the_gap/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2508.12792](https://arxiv.org/abs/2508.12792)  
 **代码**: [https://github.com/felipemaiapolo/bridge](https://github.com/felipemaiapolo/bridge)  

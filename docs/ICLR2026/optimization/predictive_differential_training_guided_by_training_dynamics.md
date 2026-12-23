@@ -13,8 +13,12 @@ tags:
   - "训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/predictive_differential_training_guided_by_training_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive Differential Training Guided by Training Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/predictive_differential_training_guided_by_training_dynamics/](https://papernotes.org/ICLR2026/optimization/predictive_differential_training_guided_by_training_dynamics/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zSTgrLkpRi](https://openreview.net/forum?id=zSTgrLkpRi)  
 **代码**: https://github.com/aicip/PDT  

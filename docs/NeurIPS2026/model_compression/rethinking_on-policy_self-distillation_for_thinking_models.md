@@ -13,8 +13,12 @@ tags:
   - "测试期搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking On-Policy Self-Distillation for Thinking Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/](https://papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.05184](https://arxiv.org/abs/2607.05184)  
 **OpenReview**: [https://openreview.net/forum?id=TQYJEnjfUC](https://openreview.net/forum?id=TQYJEnjfUC)  

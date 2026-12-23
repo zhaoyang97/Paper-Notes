@@ -13,8 +13,12 @@ tags:
   - "人机协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/idea_an_interpretable_and_editable_decision-making_framework_for_llms_via_verbal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDEA: An Interpretable and Editable Decision-Making Framework for LLMs via Verbal-to-Numeric Calibration
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/idea_an_interpretable_and_editable_decision-making_framework_for_llms_via_verbal/](https://papernotes.org/ACL2026/interpretability/idea_an_interpretable_and_editable_decision-making_framework_for_llms_via_verbal/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.12573](https://arxiv.org/abs/2604.12573)  
 **代码**: [https://github.com/leonbig/IDEA](https://github.com/leonbig/IDEA)  

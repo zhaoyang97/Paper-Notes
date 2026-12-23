@@ -13,8 +13,12 @@ tags:
   - "软硬连续谱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPixie: Unified and Probabilistic 3D Physics Learning via Flow Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/](https://papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.05399](https://arxiv.org/abs/2606.05399)  
 **代码**: https://unipixie.github.io/ (项目主页)  

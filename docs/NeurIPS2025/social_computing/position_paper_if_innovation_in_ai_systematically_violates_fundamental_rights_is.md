@@ -13,8 +13,12 @@ tags:
   - "Collingridge困境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/position_paper_if_innovation_in_ai_systematically_violates_fundamental_rights_is/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position Paper: If Innovation in AI Systematically Violates Fundamental Rights, Is It Innovation at All?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/position_paper_if_innovation_in_ai_systematically_violates_fundamental_rights_is/](https://papernotes.org/NeurIPS2025/social_computing/position_paper_if_innovation_in_ai_systematically_violates_fundamental_rights_is/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2511.00027](https://arxiv.org/abs/2511.00027)  
 **代码**: 无  

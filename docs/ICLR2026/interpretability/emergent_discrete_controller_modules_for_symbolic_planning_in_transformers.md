@@ -14,8 +14,12 @@ tags:
   - "程序状态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/emergent_discrete_controller_modules_for_symbolic_planning_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent Discrete Controller Modules for Symbolic Planning in Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/emergent_discrete_controller_modules_for_symbolic_planning_in_transformers/](https://papernotes.org/ICLR2026/interpretability/emergent_discrete_controller_modules_for_symbolic_planning_in_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=14dlTHVxDX](https://openreview.net/forum?id=14dlTHVxDX)  
 **代码**: 待确认  

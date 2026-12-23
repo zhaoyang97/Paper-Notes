@@ -13,8 +13,12 @@ tags:
   - "等角紧框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Out-of-Distribution through the Lens of Neural Collapse
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/](https://papernotes.org/CVPR2025/llm_safety/detecting_out-of-distribution_through_the_lens_of_neural_collapse/)  
 **会议**: CVPR 2025  
 **arXiv**: [2311.01479](https://arxiv.org/abs/2311.01479)  
 **代码**: [https://github.com/litianliu/NCI-OOD](https://github.com/litianliu/NCI-OOD)  

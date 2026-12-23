@@ -14,8 +14,12 @@ tags:
   - "变分信息瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALERT: Zero-shot LLM Jailbreak Detection via Internal Discrepancy Amplification
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/](https://papernotes.org/EMNLP2026/llm_safety/alert_zero_shot_llm_jailbreak_detection_via_internal_discrepancy_amplification/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology (2026.emnlp-main.799)](https://aclanthology.org/2026.emnlp-main.799/)  
 **领域**: 安全  

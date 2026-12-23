@@ -13,8 +13,12 @@ tags:
   - "Forward-mode Autodiff"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/advancing_text-to-3d_generation_with_linearized_lookahead_variational_score_dist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Text-to-3D Generation with Linearized Lookahead Variational Score Distillation
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/advancing_text-to-3d_generation_with_linearized_lookahead_variational_score_dist/](https://papernotes.org/ICCV2025/3d_generation/advancing_text-to-3d_generation_with_linearized_lookahead_variational_score_dist/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.09748](https://arxiv.org/abs/2507.09748)  
 **代码**: 基于 [threestudio](https://github.com/threestudio-project/threestudio) 框架实现  

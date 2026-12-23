@@ -12,8 +12,12 @@ tags:
   - "跨模态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/automated_explanation_generation_and_hallucination_detection_for_heritage_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Explanation Generation and Hallucination Detection for Heritage Image Retrieval
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/automated_explanation_generation_and_hallucination_detection_for_heritage_image_/](https://papernotes.org/ACL2025/hallucination/automated_explanation_generation_and_hallucination_detection_for_heritage_image_/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 幻觉检测  

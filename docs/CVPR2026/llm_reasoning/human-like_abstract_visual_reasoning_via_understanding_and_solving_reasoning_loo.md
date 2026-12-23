@@ -13,8 +13,12 @@ tags:
   - "小模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human-like Abstract Visual Reasoning via Understanding and Solving Reasoning Loop
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo/](https://papernotes.org/CVPR2026/llm_reasoning/human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Human-like_Abstract_Visual_Reasoning_via_Understanding_and_Solving_Reasoning_Loop_CVPR_2026_paper.html)  
 **代码**: 无  

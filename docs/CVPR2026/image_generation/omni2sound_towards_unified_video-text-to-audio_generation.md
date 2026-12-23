@@ -13,8 +13,12 @@ tags:
   - "多任务训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/omni2sound_towards_unified_video-text-to-audio_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni2Sound: Towards Unified Video-Text-to-Audio Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/omni2sound_towards_unified_video-text-to-audio_generation/](https://papernotes.org/CVPR2026/image_generation/omni2sound_towards_unified_video-text-to-audio_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Omni2Sound_Towards_Unified_Video-Text-to-Audio_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://omni2sound.github.io  

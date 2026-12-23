@@ -13,8 +13,12 @@ tags:
   - "variance reduction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/maskpro_linear-space_probabilistic_learning_for_strict_nm-sparsity_on_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskPro: Linear-Space Probabilistic Learning for Strict (N:M)-Sparsity on LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/maskpro_linear-space_probabilistic_learning_for_strict_nm-sparsity_on_llms/](https://papernotes.org/ICLR2026/model_compression/maskpro_linear-space_probabilistic_learning_for_strict_nm-sparsity_on_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0R06BghLJX](https://openreview.net/forum?id=0R06BghLJX)  
 **代码**: [https://github.com/woodenchild95/Maskpro.git](https://github.com/woodenchild95/Maskpro.git)  

@@ -13,8 +13,12 @@ tags:
   - "渐进式训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/safer-clip_mitigating_nsfw_content_in_vision-language_models_while_preserving_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeR-CLIP: Mitigating NSFW Content in Vision-Language Models While Preserving Pre-Trained Knowledge
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/safer-clip_mitigating_nsfw_content_in_vision-language_models_while_preserving_pr/](https://papernotes.org/AAAI2026/multimodal_vlm/safer-clip_mitigating_nsfw_content_in_vision-language_models_while_preserving_pr/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16743](https://arxiv.org/abs/2511.16743)  
 **代码**: [项目页面](https://adeelyousaf.github.io/SC-Project-Page/)  

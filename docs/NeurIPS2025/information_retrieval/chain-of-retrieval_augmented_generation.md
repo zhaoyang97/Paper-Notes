@@ -14,8 +14,12 @@ tags:
   - "测试时计算扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/chain-of-retrieval_augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Retrieval Augmented Generation (CoRAG)
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/chain-of-retrieval_augmented_generation/](https://papernotes.org/NeurIPS2025/information_retrieval/chain-of-retrieval_augmented_generation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.14342](https://arxiv.org/abs/2501.14342)  
 **代码**: [microsoft/LMOps/corag](https://github.com/microsoft/LMOps/tree/main/corag)  

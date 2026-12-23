@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/detecting_rag_extraction_attack_via_dual-path_runtime_integrity_game/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting RAG Extraction Attack via Dual-Path Runtime Integrity Game
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/detecting_rag_extraction_attack_via_dual-path_runtime_integrity_game/](https://papernotes.org/ACL2026/llm_safety/detecting_rag_extraction_attack_via_dual-path_runtime_integrity_game/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10717](https://arxiv.org/abs/2604.10717)  
 **代码**: 无  

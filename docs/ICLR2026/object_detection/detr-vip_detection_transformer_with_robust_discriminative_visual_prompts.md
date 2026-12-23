@@ -13,8 +13,12 @@ tags:
   - "关系蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/detr-vip_detection_transformer_with_robust_discriminative_visual_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DETR-ViP: Detection Transformer with Robust Discriminative Visual Prompts
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/detr-vip_detection_transformer_with_robust_discriminative_visual_prompts/](https://papernotes.org/ICLR2026/object_detection/detr-vip_detection_transformer_with_robust_discriminative_visual_prompts/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2KKDWERRm3](https://openreview.net/forum?id=2KKDWERRm3)  
 **代码**: https://github.com/MIV-XJTU/DETR-ViP  

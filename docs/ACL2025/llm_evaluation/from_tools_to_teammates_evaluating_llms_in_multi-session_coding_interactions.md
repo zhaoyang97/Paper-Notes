@@ -13,8 +13,12 @@ tags:
   - "LLM evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/from_tools_to_teammates_evaluating_llms_in_multi-session_coding_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Tools to Teammates: Evaluating LLMs in Multi-Session Coding Interactions
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/from_tools_to_teammates_evaluating_llms_in_multi-session_coding_interactions/](https://papernotes.org/ACL2025/llm_evaluation/from_tools_to_teammates_evaluating_llms_in_multi-session_coding_interactions/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13791](https://arxiv.org/abs/2502.13791)  
 **代码**: [https://github.com/Cohere-Labs-Community/MemoryCode](https://github.com/Cohere-Labs-Community/MemoryCode)  

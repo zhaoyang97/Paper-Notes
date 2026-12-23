@@ -13,8 +13,12 @@ tags:
   - "偏微分方程仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPLICE: Sparse Physics Library Identification and Compositional Expansion
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/](https://papernotes.org/ICLR2027/physics/splice_sparse_physics_library_identification_and_compositional_expansion/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17029](https://arxiv.org/abs/2610.17029)  
 **OpenReview**: [https://openreview.net/forum?id=5T8G04HDYa](https://openreview.net/forum?id=5T8G04HDYa)  

@@ -14,8 +14,12 @@ tags:
   - "Wan2.1"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/lumosx_relate_any_identities_with_their_attributes_for_personalized_video_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LumosX: Relate Any Identities with Their Attributes for Personalized Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/lumosx_relate_any_identities_with_their_attributes_for_personalized_video_genera/](https://papernotes.org/ICLR2026/video_generation/lumosx_relate_any_identities_with_their_attributes_for_personalized_video_genera/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r5o6PWgzav](https://openreview.net/forum?id=r5o6PWgzav)  
 **代码**: [项目主页](https://jiazheng-xing.github.io/lumosx-home/)  

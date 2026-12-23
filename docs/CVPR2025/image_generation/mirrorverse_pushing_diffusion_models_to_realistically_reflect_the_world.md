@@ -13,8 +13,12 @@ tags:
   - "物理感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mirrorverse_pushing_diffusion_models_to_realistically_reflect_the_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MirrorVerse: Pushing Diffusion Models to Realistically Reflect the World
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mirrorverse_pushing_diffusion_models_to_realistically_reflect_the_world/](https://papernotes.org/CVPR2025/image_generation/mirrorverse_pushing_diffusion_models_to_realistically_reflect_the_world/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.15397](https://arxiv.org/abs/2504.15397)  
 **代码**: [https://mirror-verse.github.io/](https://mirror-verse.github.io/)  

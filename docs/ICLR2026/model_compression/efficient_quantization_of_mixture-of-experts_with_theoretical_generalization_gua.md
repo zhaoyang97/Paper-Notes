@@ -13,8 +13,12 @@ tags:
   - "训练后量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/efficient_quantization_of_mixture-of-experts_with_theoretical_generalization_gua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Quantization of Mixture-of-Experts with Theoretical Generalization Guarantees
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/efficient_quantization_of_mixture-of-experts_with_theoretical_generalization_gua/](https://papernotes.org/ICLR2026/model_compression/efficient_quantization_of_mixture-of-experts_with_theoretical_generalization_gua/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yiMlVBAoQi](https://openreview.net/forum?id=yiMlVBAoQi)  
 **代码**: https://github.com/nowazrabbani/moe_quantization  

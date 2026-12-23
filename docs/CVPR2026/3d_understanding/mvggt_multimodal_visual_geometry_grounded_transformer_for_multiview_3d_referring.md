@@ -13,8 +13,12 @@ tags:
   - "语言引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/mvggt_multimodal_visual_geometry_grounded_transformer_for_multiview_3d_referring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVGGT: Multimodal Visual Geometry Grounded Transformer for Multiview 3D Referring Expression Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/mvggt_multimodal_visual_geometry_grounded_transformer_for_multiview_3d_referring/](https://papernotes.org/CVPR2026/3d_understanding/mvggt_multimodal_visual_geometry_grounded_transformer_for_multiview_3d_referring/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.06874](https://arxiv.org/abs/2601.06874)  
 **代码**: [https://mvggt.github.io/](https://mvggt.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "负锚点"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/conesep_cone-based_robust_noise-unlearning_compositional_network_for_composed_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConeSep: Cone-based Robust Noise-Unlearning Compositional Network for Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/conesep_cone-based_robust_noise-unlearning_compositional_network_for_composed_im/](https://papernotes.org/CVPR2026/multimodal_vlm/conesep_cone-based_robust_noise-unlearning_compositional_network_for_composed_im/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.20358](https://arxiv.org/abs/2604.20358)  
 **代码**: https://github.com/Lee-zixu/ConeSep/ (有)  

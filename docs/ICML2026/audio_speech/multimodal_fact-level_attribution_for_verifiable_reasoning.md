@@ -13,8 +13,12 @@ tags:
   - "推理-引用解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/multimodal_fact-level_attribution_for_verifiable_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Fact-Level Attribution for Verifiable Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/multimodal_fact-level_attribution_for_verifiable_reasoning/](https://papernotes.org/ICML2026/audio_speech/multimodal_fact-level_attribution_for_verifiable_reasoning/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.11509](https://arxiv.org/abs/2602.11509)  
 **代码**: [github.com/meetdavidwan/murgat](https://github.com/meetdavidwan/murgat)  

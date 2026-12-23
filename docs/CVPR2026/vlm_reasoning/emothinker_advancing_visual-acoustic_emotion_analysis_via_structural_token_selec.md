@@ -13,8 +13,12 @@ tags:
   - "跨模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/emothinker_advancing_visual-acoustic_emotion_analysis_via_structural_token_selec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmoThinker: Advancing Visual-Acoustic Emotion Analysis via Structural Token Selection and Chain-of-Thought Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/emothinker_advancing_visual-acoustic_emotion_analysis_via_structural_token_selec/](https://papernotes.org/CVPR2026/vlm_reasoning/emothinker_advancing_visual-acoustic_emotion_analysis_via_structural_token_selec/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_EmoThinker_Advancing_Visual-Acoustic_Emotion_Analysis_via_Structural_Token_Selection_and_CVPR_2026_paper.html)  
 **代码**: 有（论文称代码与数据集开源，正文未给明确链接 ⚠️ 以原文为准）  

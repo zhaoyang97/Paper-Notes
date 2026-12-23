@@ -14,8 +14,12 @@ tags:
   - "data curation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/goku_flow_based_video_generative_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Goku: Flow Based Video Generative Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/goku_flow_based_video_generative_foundation_models/](https://papernotes.org/CVPR2025/image_generation/goku_flow_based_video_generative_foundation_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.04896](https://arxiv.org/abs/2502.04896)  
 **代码**: [项目页面](https://saiyan-world.github.io/goku/)  

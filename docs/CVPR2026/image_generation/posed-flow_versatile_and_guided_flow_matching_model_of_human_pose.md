@@ -13,8 +13,12 @@ tags:
   - "SO(3)流形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/posed-flow_versatile_and_guided_flow_matching_model_of_human_pose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseD-Flow: Versatile and Guided Flow Matching Model of Human Pose
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/posed-flow_versatile_and_guided_flow_matching_model_of_human_pose/](https://papernotes.org/CVPR2026/image_generation/posed-flow_versatile_and_guided_flow_matching_model_of_human_pose/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nadar_PoseD-Flow_Versatile_and_Guided_Flow_Matching_Model_of_Human_Pose_CVPR_2026_paper.html)  
 **代码**: https://github.com/circle-group/PoseDFlow  

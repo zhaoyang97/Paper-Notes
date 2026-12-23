@@ -13,8 +13,12 @@ tags:
   - "probabilistic scoring"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/dice_discrete_interpretable_comparative_evaluation_with_probabilistic_scoring_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DICE: Discrete Interpretable Comparative Evaluation with Probabilistic Scoring for RAG
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/dice_discrete_interpretable_comparative_evaluation_with_probabilistic_scoring_fo/](https://papernotes.org/NeurIPS2025/information_retrieval/dice_discrete_interpretable_comparative_evaluation_with_probabilistic_scoring_fo/)  
 **会议**: NeurIPS 2025 (ResponsibleFM Workshop)  
 **arXiv**: [2512.22629](https://arxiv.org/abs/2512.22629)  
 **代码**: [GitHub](https://github.com/shiyan-liu/DICE)  

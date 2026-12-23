@@ -13,8 +13,12 @@ tags:
   - "图像损坏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RobustSpring: Benchmarking Robustness to Image Corruptions for Optical Flow, Scene Flow and Stereo
 
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/](https://papernotes.org/ICLR2026/localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RebPBMrMmk](https://openreview.net/forum?id=RebPBMrMmk)  
 **代码**: 集成于 [https://spring-benchmark.org/](https://spring-benchmark.org/)  

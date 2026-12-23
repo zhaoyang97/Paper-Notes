@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_nlp/fw-merging_scaling_model_merging_with_frank-wolfe_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FW-Merging: Scaling Model Merging with Frank-Wolfe Optimization
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_nlp/fw-merging_scaling_model_merging_with_frank-wolfe_optimization/](https://papernotes.org/ICCV2025/llm_nlp/fw-merging_scaling_model_merging_with_frank-wolfe_optimization/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.12649](https://arxiv.org/abs/2503.12649)  
 **代码**: 有（论文中提到open-sourced）  

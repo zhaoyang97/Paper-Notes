@@ -13,8 +13,12 @@ tags:
   - "前馈推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/avat3r_large_animatable_gaussian_reconstruction_model_for_hi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Avat3r: Large Animatable Gaussian Reconstruction Model for High-fidelity 3D Head Avatars
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/avat3r_large_animatable_gaussian_reconstruction_model_for_hi/](https://papernotes.org/ICCV2025/human_understanding/avat3r_large_animatable_gaussian_reconstruction_model_for_hi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.20220](https://arxiv.org/abs/2502.20220)  
 **代码**: 无公开代码  

@@ -13,8 +13,12 @@ tags:
   - "具身与3D/4D感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/spatialclaw_rethinking_action_interface_for_agentic_spatial_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.13673](https://arxiv.org/abs/2606.13673)  
 **OpenReview**: [https://openreview.net/forum?id=tHCYfFr3sR](https://openreview.net/forum?id=tHCYfFr3sR)  

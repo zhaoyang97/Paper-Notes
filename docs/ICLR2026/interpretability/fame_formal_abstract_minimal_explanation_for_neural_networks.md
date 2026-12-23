@@ -14,8 +14,12 @@ tags:
   - "神经网络验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/fame_formal_abstract_minimal_explanation_for_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAME: Formal Abstract Minimal Explanation for Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/fame_formal_abstract_minimal_explanation_for_neural_networks/](https://papernotes.org/ICLR2026/interpretability/fame_formal_abstract_minimal_explanation_for_neural_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VJkNqJJAhV](https://openreview.net/forum?id=VJkNqJJAhV)  
 **代码**: DECOMON (https://github.com/airbus/decomon)，论文未单独放出 FAME 仓库  

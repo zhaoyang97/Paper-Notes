@@ -13,8 +13,12 @@ tags:
   - "LLM压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/reinforcement_learning/bypass_back-propagation_optimization-based_structural_pruning_for_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bypass Back-propagation: Optimization-based Structural Pruning for Large Language Models via Policy Gradient
 
+**网页版**: [https://papernotes.org/ACL2025/reinforcement_learning/bypass_back-propagation_optimization-based_structural_pruning_for_large_language/](https://papernotes.org/ACL2025/reinforcement_learning/bypass_back-propagation_optimization-based_structural_pruning_for_large_language/)  
 **会议**: ACL 2025  
 **链接**: [ACL Anthology](https://aclanthology.org/2025.acl-long.1421/)
 **代码**: 无  

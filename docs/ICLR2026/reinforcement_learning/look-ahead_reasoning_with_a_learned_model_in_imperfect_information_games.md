@@ -16,8 +16,12 @@ tags:
   - "Nash 均衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/look-ahead_reasoning_with_a_learned_model_in_imperfect_information_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Look-ahead Reasoning with a Learned Model in Imperfect Information Games
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/look-ahead_reasoning_with_a_learned_model_in_imperfect_information_games/](https://papernotes.org/ICLR2026/reinforcement_learning/look-ahead_reasoning_with_a_learned_model_in_imperfect_information_games/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NnBbr4hI8a](https://openreview.net/forum?id=NnBbr4hI8a)  
 **代码**: 待确认  

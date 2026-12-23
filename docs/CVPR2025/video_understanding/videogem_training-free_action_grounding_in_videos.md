@@ -13,8 +13,12 @@ tags:
   - "提示分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/videogem_training-free_action_grounding_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoGEM: Training-Free Action Grounding in Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/videogem_training-free_action_grounding_in_videos/](https://papernotes.org/CVPR2025/video_understanding/videogem_training-free_action_grounding_in_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20348](https://arxiv.org/abs/2503.20348)  
 **代码**: [https://github.com/felixVogel02/VideoGEM](https://github.com/felixVogel02/VideoGEM)  

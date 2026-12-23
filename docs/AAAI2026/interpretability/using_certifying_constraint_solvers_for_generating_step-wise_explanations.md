@@ -13,8 +13,12 @@ tags:
   - "不可满足性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/using_certifying_constraint_solvers_for_generating_step-wise_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Using Certifying Constraint Solvers for Generating Step-wise Explanations
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/using_certifying_constraint_solvers_for_generating_step-wise_explanations/](https://papernotes.org/AAAI2026/interpretability/using_certifying_constraint_solvers_for_generating_step-wise_explanations/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10428](https://arxiv.org/abs/2511.10428)  
 **代码**: 无  

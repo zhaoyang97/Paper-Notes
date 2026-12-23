@@ -14,8 +14,12 @@ tags:
   - "task-aware"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/x2edit_revisiting_arbitrary-instruction_image_editing_through_self-constructed_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X2Edit: Revisiting Arbitrary-Instruction Image Editing through Self-Constructed Data and Task-Aware Representation Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/x2edit_revisiting_arbitrary-instruction_image_editing_through_self-constructed_d/](https://papernotes.org/AAAI2026/image_generation/x2edit_revisiting_arbitrary-instruction_image_editing_through_self-constructed_d/)  
 **会议**: AAAI2026  
 **arXiv**: [2508.07607](https://arxiv.org/abs/2508.07607)  
 **代码**: [GitHub](https://github.com/OPPO-Mente-Lab/X2Edit)  

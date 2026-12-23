@@ -14,8 +14,12 @@ tags:
   - "9DoF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GSOT3D: Towards Generic 3D Single Object Tracking in the Wild
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/](https://papernotes.org/ICCV2025/video_understanding/gsot3d_towards_generic_3d_single_object_tracking_in_the_wild/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.02129](https://arxiv.org/abs/2412.02129)  
 **代码**: [ailovejinx/GSOT3D](https://github.com/ailovejinx/GSOT3D)  

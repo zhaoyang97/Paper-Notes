@@ -13,8 +13,12 @@ tags:
   - "机器人基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/rethinking_progression_of_memory_state_in_robotic_manipulation_an_object-centric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/rethinking_progression_of_memory_state_in_robotic_manipulation_an_object-centric/](https://papernotes.org/AAAI2026/video_understanding/rethinking_progression_of_memory_state_in_robotic_manipulation_an_object-centric/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11478](https://arxiv.org/abs/2511.11478)  
 **代码**: [libero-mem.github.io](https://libero-mem.github.io)  

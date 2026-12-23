@@ -14,8 +14,12 @@ tags:
   - "早停"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/cats_calibrated_test-time_scaling_for_efficient_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaTS: Calibrated Test-Time Scaling for Efficient LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/cats_calibrated_test-time_scaling_for_efficient_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/cats_calibrated_test-time_scaling_for_efficient_llm_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jrSc4RJXy1](https://openreview.net/forum?id=jrSc4RJXy1)  
 **代码**: [https://github.com/Chengsong-Huang/Self-Calibration](https://github.com/Chengsong-Huang/Self-Calibration)  

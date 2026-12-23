@@ -13,8 +13,12 @@ tags:
   - "视觉语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/rscc_a_large-scale_remote_sensing_change_caption_dataset_for_disaster_events/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events
 
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/rscc_a_large-scale_remote_sensing_change_caption_dataset_for_disaster_events/](https://papernotes.org/NeurIPS2025/remote_sensing/rscc_a_large-scale_remote_sensing_change_caption_dataset_for_disaster_events/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.01907](https://arxiv.org/abs/2509.01907)  
 **代码**: [https://github.com/Bili-Sakura/RSCC](https://github.com/Bili-Sakura/RSCC)  

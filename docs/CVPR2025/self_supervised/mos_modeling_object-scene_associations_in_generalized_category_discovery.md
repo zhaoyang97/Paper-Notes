@@ -13,8 +13,12 @@ tags:
   - "细粒度分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/mos_modeling_object-scene_associations_in_generalized_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOS: Modeling Object-Scene Associations in Generalized Category Discovery
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/mos_modeling_object-scene_associations_in_generalized_category_discovery/](https://papernotes.org/CVPR2025/self_supervised/mos_modeling_object-scene_associations_in_generalized_category_discovery/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12035](https://arxiv.org/abs/2503.12035)  
 **代码**: [GitHub](https://github.com/JethroPeng/MOS)  

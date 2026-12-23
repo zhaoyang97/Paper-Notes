@@ -14,8 +14,12 @@ tags:
   - "linear bandits"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/optimistic_task_inference_behavior_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimistic Task Inference for Behavior Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/optimistic_task_inference_behavior_models/](https://papernotes.org/ICLR2026/reinforcement_learning/optimistic_task_inference_behavior_models/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.20264](https://arxiv.org/abs/2510.20264)  
 **代码**: [GitHub](https://github.com/ThomasRupf/opti-bfm)  

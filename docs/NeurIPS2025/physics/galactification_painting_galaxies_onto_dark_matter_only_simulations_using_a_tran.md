@@ -13,8 +13,12 @@ tags:
   - "条件生成模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Galactification: Painting Galaxies onto Dark Matter Only Simulations Using a Transformer-Based Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/](https://papernotes.org/NeurIPS2025/physics/galactification_painting_galaxies_onto_dark_matter_only_simulations_using_a_tran/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08438](https://arxiv.org/abs/2511.08438)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/ensemble_foreground_management_for_unsupervised_object_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ensemble Foreground Management for Unsupervised Object Discovery
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/ensemble_foreground_management_for_unsupervised_object_discovery/](https://papernotes.org/ICCV2025/segmentation/ensemble_foreground_management_for_unsupervised_object_discovery/)  
 **会议**: ICCV 2025 (Highlight)  
 **arXiv**: [2507.20860](https://arxiv.org/abs/2507.20860)  
 **代码**: [UnionCut](https://github.com/YFaris/UnionCut)  

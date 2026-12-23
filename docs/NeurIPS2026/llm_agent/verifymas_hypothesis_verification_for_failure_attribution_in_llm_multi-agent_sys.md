@@ -13,8 +13,12 @@ tags:
   - "错误优先范式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VerifyMAS: Hypothesis Verification for Failure Attribution in LLM Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/](https://papernotes.org/NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17467](https://arxiv.org/abs/2605.17467)  
 **代码**: [https://github.com/](https://github.com/)  

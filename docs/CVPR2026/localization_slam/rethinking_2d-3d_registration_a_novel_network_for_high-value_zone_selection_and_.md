@@ -13,8 +13,12 @@ tags:
   - "簇对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/rethinking_2d-3d_registration_a_novel_network_for_high-value_zone_selection_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking 2D-3D Registration: A Novel Network for High-Value Zone Selection and Representation Consistency Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/rethinking_2d-3d_registration_a_novel_network_for_high-value_zone_selection_and_/](https://papernotes.org/CVPR2026/localization_slam/rethinking_2d-3d_registration_a_novel_network_for_high-value_zone_selection_and_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Rethinking_2D-3D_Registration_A_Novel_Network_for_High-Value_Zone_Selection_CVPR_2026_paper.html)  
 **代码**: 待确认  

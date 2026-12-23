@@ -13,8 +13,12 @@ tags:
   - "predictive perplexity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/distilling_long-cot_reasoning_through_collaborative_step-wise_multi-teacher_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Long-CoT Reasoning through Collaborative Step-wise Multi-Teacher Decoding (CoRD)
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/distilling_long-cot_reasoning_through_collaborative_step-wise_multi-teacher_deco/](https://papernotes.org/ACL2026/llm_reasoning/distilling_long-cot_reasoning_through_collaborative_step-wise_multi-teacher_deco/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.02290](https://arxiv.org/abs/2605.02290)  
 **代码**: 待确认 (论文未直接给出)  

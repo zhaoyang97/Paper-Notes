@@ -15,8 +15,12 @@ tags:
   - "mechanistic interpretability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/hedonic_neurons_a_mechanistic_mapping_of_latent_coalitions_in_transformer_mlps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hedonic Neurons: A Mechanistic Mapping of Latent Coalitions in Transformer MLPs
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/hedonic_neurons_a_mechanistic_mapping_of_latent_coalitions_in_transformer_mlps/](https://papernotes.org/ICLR2026/interpretability/hedonic_neurons_a_mechanistic_mapping_of_latent_coalitions_in_transformer_mlps/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v6HPsCu2R8](https://openreview.net/forum?id=v6HPsCu2R8)  
 **代码**: [https://github.com/TaKneeAa/hedonicNeurons](https://github.com/TaKneeAa/hedonicNeurons)  

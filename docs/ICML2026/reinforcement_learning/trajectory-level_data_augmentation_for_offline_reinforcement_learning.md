@@ -13,8 +13,12 @@ tags:
   - "主动定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/trajectory-level_data_augmentation_for_offline_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trajectory-Level Data Augmentation for Offline Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/trajectory-level_data_augmentation_for_offline_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/trajectory-level_data_augmentation_for_offline_reinforcement_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.13401](https://arxiv.org/abs/2605.13401)  
 **代码**: https://github.com/HS-Kempten/lift  

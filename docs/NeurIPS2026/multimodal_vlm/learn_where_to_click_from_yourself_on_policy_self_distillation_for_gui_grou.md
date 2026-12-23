@@ -13,8 +13,12 @@ tags:
   - "熵引导优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/learn_where_to_click_from_yourself_on_policy_self_distillation_for_gui_grou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn where to Click from Yourself: On-Policy Self-Distillation for GUI Grounding
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/learn_where_to_click_from_yourself_on_policy_self_distillation_for_gui_grou/](https://papernotes.org/NeurIPS2026/multimodal_vlm/learn_where_to_click_from_yourself_on_policy_self_distillation_for_gui_grou/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.00642](https://arxiv.org/abs/2605.00642)  
 **代码**: [https://zhangyan-ucas.github.io/GUI-SD/](https://zhangyan-ucas.github.io/GUI-SD/)  

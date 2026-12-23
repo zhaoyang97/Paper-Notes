@@ -13,8 +13,12 @@ tags:
   - "体素特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/towards_temporal_fusion_beyond_the_field_of_view_for_camera-based_semantic_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Temporal Fusion Beyond the Field of View for Camera-based Semantic Scene Completion
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/towards_temporal_fusion_beyond_the_field_of_view_for_camera-based_semantic_scene/](https://papernotes.org/AAAI2026/autonomous_driving/towards_temporal_fusion_beyond_the_field_of_view_for_camera-based_semantic_scene/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12498](https://arxiv.org/abs/2511.12498)  
 **代码**: 无（有 Project Page）  

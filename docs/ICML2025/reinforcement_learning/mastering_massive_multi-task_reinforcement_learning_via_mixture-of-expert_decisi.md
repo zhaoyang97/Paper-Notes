@@ -13,8 +13,12 @@ tags:
   - "参数可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/mastering_massive_multi-task_reinforcement_learning_via_mixture-of-expert_decisi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mastering Massive Multi-Task Reinforcement Learning via Mixture-of-Expert Decision Transformer
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/mastering_massive_multi-task_reinforcement_learning_via_mixture-of-expert_decisi/](https://papernotes.org/ICML2025/reinforcement_learning/mastering_massive_multi-task_reinforcement_learning_via_mixture-of-expert_decisi/)  
 **会议**: ICML2025  
 **arXiv**: [2505.24378](https://arxiv.org/abs/2505.24378)  
 **代码**: 待确认  

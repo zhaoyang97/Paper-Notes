@@ -13,8 +13,12 @@ tags:
   - "近端微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/profit_a_specialized_optimizer_for_deep_fine_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PROFIT: A Specialized Optimizer for Deep Fine Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/profit_a_specialized_optimizer_for_deep_fine_tuning/](https://papernotes.org/NeurIPS2025/robotics/profit_a_specialized_optimizer_for_deep_fine_tuning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.01930](https://arxiv.org/abs/2412.01930)  
 **代码**: 暂无  

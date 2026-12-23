@@ -13,8 +13,12 @@ tags:
   - "轨迹稳定调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/meancache_from_instantaneous_to_average_velocity_for_accelerating_flow_matching_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeanCache: From Instantaneous to Average Velocity for Accelerating Flow Matching Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/meancache_from_instantaneous_to_average_velocity_for_accelerating_flow_matching_/](https://papernotes.org/ICLR2026/image_generation/meancache_from_instantaneous_to_average_velocity_for_accelerating_flow_matching_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GMCyL7Xs9R](https://openreview.net/forum?id=GMCyL7Xs9R)  
 **代码**: [UnicomAI/MeanCache](https://github.com/UnicomAI/MeanCache)  

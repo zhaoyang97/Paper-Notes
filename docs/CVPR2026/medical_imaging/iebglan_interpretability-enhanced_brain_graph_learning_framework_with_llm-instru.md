@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/iebglan_interpretability-enhanced_brain_graph_learning_framework_with_llm-instru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IEBGL:An Interpretability-Enhanced Brain Graph Learning Framework with LLM-Instructed Topology and Literature-Augmented Semantics
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/iebglan_interpretability-enhanced_brain_graph_learning_framework_with_llm-instru/](https://papernotes.org/CVPR2026/medical_imaging/iebglan_interpretability-enhanced_brain_graph_learning_framework_with_llm-instru/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duan_IEBGLAn_Interpretability-Enhanced_Brain_Graph_Learning_Framework_with_LLM-Instructed_Topology_and_CVPR_2026_paper.html)  
 **代码**: https://github.com/CxImgLab/IEBGL  

@@ -13,8 +13,12 @@ tags:
   - "协方差重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/geometric_knowledge-guided_localized_global_distribution_alignment_for_federated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Knowledge-Guided Localized Global Distribution Alignment for Federated Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/geometric_knowledge-guided_localized_global_distribution_alignment_for_federated/](https://papernotes.org/CVPR2025/llm_safety/geometric_knowledge-guided_localized_global_distribution_alignment_for_federated/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.06457](https://arxiv.org/abs/2503.06457)  
 **代码**: [https://github.com/WeiDai-David/2025CVPR_GGEUR](https://github.com/WeiDai-David/2025CVPR_GGEUR)  

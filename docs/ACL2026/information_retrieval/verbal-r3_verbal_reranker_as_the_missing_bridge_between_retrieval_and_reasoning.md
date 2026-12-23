@@ -13,8 +13,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/verbal-r3_verbal_reranker_as_the_missing_bridge_between_retrieval_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verbal-R3: Verbal Reranker as the Missing Bridge between Retrieval and Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/verbal-r3_verbal_reranker_as_the_missing_bridge_between_retrieval_and_reasoning/](https://papernotes.org/ACL2026/information_retrieval/verbal-r3_verbal_reranker_as_the_missing_bridge_between_retrieval_and_reasoning/)  
 **会议**: ACL2026  
 **arXiv**: [2605.01399](https://arxiv.org/abs/2605.01399)  
 **代码**: https://github.com/0k9d0h1/VerbalR3  

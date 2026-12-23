@@ -12,8 +12,12 @@ tags:
   - "文本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/what_is_stigma_attributed_to_a_theory-grounded_expert-annotated_interview_corpus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What is Stigma Attributed to? A Theory-Grounded, Expert-Annotated Interview Corpus for Demystifying Mental-Health Stigma
 
+**网页版**: [https://papernotes.org/ACL2025/others/what_is_stigma_attributed_to_a_theory-grounded_expert-annotated_interview_corpus/](https://papernotes.org/ACL2025/others/what_is_stigma_attributed_to_a_theory-grounded_expert-annotated_interview_corpus/)  
 **会议**: ACL 2025 (Oral, SAC Highlight)  
 **arXiv**: [2505.12727](https://arxiv.org/abs/2505.12727)  
 **代码**: [https://github.com/HanMeng2004/Mental-Health-Stigma-Interview-Corpus](https://github.com/HanMeng2004/Mental-Health-Stigma-Interview-Corpus)  

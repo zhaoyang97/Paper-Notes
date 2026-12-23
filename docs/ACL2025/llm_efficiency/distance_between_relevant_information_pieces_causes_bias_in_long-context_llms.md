@@ -13,8 +13,12 @@ tags:
   - "信息间距"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/distance_between_relevant_information_pieces_causes_bias_in_long-context_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distance between Relevant Information Pieces Causes Bias in Long-Context LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/distance_between_relevant_information_pieces_causes_bias_in_long-context_llms/](https://papernotes.org/ACL2025/llm_efficiency/distance_between_relevant_information_pieces_causes_bias_in_long-context_llms/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2410.14641](https://arxiv.org/abs/2410.14641)  
 **代码**: 无  

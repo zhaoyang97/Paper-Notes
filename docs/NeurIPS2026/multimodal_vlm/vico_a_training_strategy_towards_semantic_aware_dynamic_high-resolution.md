@@ -13,8 +13,12 @@ tags:
   - "多模态大模型推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/vico_a_training_strategy_towards_semantic_aware_dynamic_high-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViCO: A Training Strategy towards Semantic Aware Dynamic High-Resolution
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/vico_a_training_strategy_towards_semantic_aware_dynamic_high-resolution/](https://papernotes.org/NeurIPS2026/multimodal_vlm/vico_a_training_strategy_towards_semantic_aware_dynamic_high-resolution/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.12793](https://arxiv.org/abs/2510.12793)  
 **领域**: 多模态大模型  

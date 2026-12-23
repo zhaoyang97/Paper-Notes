@@ -13,8 +13,12 @@ tags:
   - "数据选择 (SELF)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/the_reasoning_boundary_paradox_how_reinforcement_learning_constrains_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Reasoning Boundary Paradox: How Reinforcement Learning Constrains Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/the_reasoning_boundary_paradox_how_reinforcement_learning_constrains_language_mo/](https://papernotes.org/NeurIPS2026/reinforcement_learning/the_reasoning_boundary_paradox_how_reinforcement_learning_constrains_language_mo/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.02230](https://arxiv.org/abs/2510.02230)  
 **代码**: [https://github.com/mail-research/SELF-llm-interference](https://github.com/mail-research/SELF-llm-interference)  

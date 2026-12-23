@@ -13,8 +13,12 @@ tags:
   - "存储高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/towards_stable_and_storage-efficient_dataset_distillation_matching_convexified_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Stable and Storage-efficient Dataset Distillation: Matching Convexified Trajectory
 
+**网页版**: [https://papernotes.org/CVPR2025/optimization/towards_stable_and_storage-efficient_dataset_distillation_matching_convexified_t/](https://papernotes.org/CVPR2025/optimization/towards_stable_and_storage-efficient_dataset_distillation_matching_convexified_t/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.19827](https://arxiv.org/abs/2406.19827)  
 **代码**: 无  

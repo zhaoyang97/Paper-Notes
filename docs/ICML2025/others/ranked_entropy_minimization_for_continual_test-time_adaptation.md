@@ -12,8 +12,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/ranked_entropy_minimization_for_continual_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ranked Entropy Minimization for Continual Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/ICML2025/others/ranked_entropy_minimization_for_continual_test-time_adaptation/](https://papernotes.org/ICML2025/others/ranked_entropy_minimization_for_continual_test-time_adaptation/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.16441](https://arxiv.org/abs/2505.16441)  
 **代码**: [https://github.com/pilsHan/rem](https://github.com/pilsHan/rem)  

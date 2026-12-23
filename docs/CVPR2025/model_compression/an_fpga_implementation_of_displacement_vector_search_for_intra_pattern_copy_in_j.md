@@ -13,8 +13,12 @@ tags:
   - "硬件加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/an_fpga_implementation_of_displacement_vector_search_for_intra_pattern_copy_in_j/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An FPGA Implementation of Displacement Vector Search for Intra Pattern Copy in JPEG XS
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/an_fpga_implementation_of_displacement_vector_search_for_intra_pattern_copy_in_j/](https://papernotes.org/CVPR2025/model_compression/an_fpga_implementation_of_displacement_vector_search_for_intra_pattern_copy_in_j/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.10671](https://arxiv.org/abs/2603.10671)  
 **代码**: 待确认  

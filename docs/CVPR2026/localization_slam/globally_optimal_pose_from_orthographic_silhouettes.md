@@ -13,8 +13,12 @@ tags:
   - "形状签名"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Globally Optimal Pose from Orthographic Silhouettes
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/](https://papernotes.org/CVPR2026/localization_slam/globally_optimal_pose_from_orthographic_silhouettes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sengupta_Globally_Optimal_Pose_from_Orthographic_Silhouettes_CVPR_2026_paper.html)  
 **代码**: https://agnivsen.github.io/pose-from-silhouette/  

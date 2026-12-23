@@ -13,8 +13,12 @@ tags:
   - "成本压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/veccisc_improving_confidence-informed_self-consistency_with_reasoning_trace_clus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VecCISC: Improving Confidence-Informed Self-Consistency with Reasoning Trace Clustering and Candidate Answer Selection
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/veccisc_improving_confidence-informed_self-consistency_with_reasoning_trace_clus/](https://papernotes.org/ACL2026/model_compression/veccisc_improving_confidence-informed_self-consistency_with_reasoning_trace_clus/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.08070](https://arxiv.org/abs/2605.08070)  
 **代码**: 无  

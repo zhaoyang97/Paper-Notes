@@ -13,8 +13,12 @@ tags:
   - "线性注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/physics_of_language_models_part_41_architecture_design_and_the_magic_of_canon_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics of Language Models: Part 4.1, Architecture Design and the Magic of Canon Layers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/physics_of_language_models_part_41_architecture_design_and_the_magic_of_canon_la/](https://papernotes.org/NeurIPS2025/audio_speech/physics_of_language_models_part_41_architecture_design_and_the_magic_of_canon_la/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.17351](https://arxiv.org/abs/2512.17351)  
 **代码**: 有 (github.com/facebookresearch/PhysicsLM4)  

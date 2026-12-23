@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/adapt_to_thrive_adaptive_power-mean_policy_optimization_for_improved_llm_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapt to Thrive! Adaptive Power-Mean Policy Optimization for Improved LLM Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/adapt_to_thrive_adaptive_power-mean_policy_optimization_for_improved_llm_reasoni/](https://papernotes.org/ACL2026/llm_reasoning/adapt_to_thrive_adaptive_power-mean_policy_optimization_for_improved_llm_reasoni/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.04066](https://arxiv.org/abs/2605.04066)  
 **代码**: 暂无公开  

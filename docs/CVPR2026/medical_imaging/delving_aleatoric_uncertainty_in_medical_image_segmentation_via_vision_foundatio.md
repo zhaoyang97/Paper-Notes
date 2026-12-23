@@ -13,8 +13,12 @@ tags:
   - "自适应损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/delving_aleatoric_uncertainty_in_medical_image_segmentation_via_vision_foundatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delving Aleatoric Uncertainty in Medical Image Segmentation via Vision Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/delving_aleatoric_uncertainty_in_medical_image_segmentation_via_vision_foundatio/](https://papernotes.org/CVPR2026/medical_imaging/delving_aleatoric_uncertainty_in_medical_image_segmentation_via_vision_foundatio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Delving_Aleatoric_Uncertainty_in_Medical_Image_Segmentation_via_Vision_Foundation_CVPR_2026_paper.html)  
 **代码**: 论文称已开源，正文未给出链接 ⚠️  

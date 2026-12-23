@@ -14,8 +14,12 @@ tags:
   - "theoretical analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/retraining_with_predicted_hard_labels_provably_increases_model_accurac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retraining with Predicted Hard Labels Provably Increases Model Accuracy
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/retraining_with_predicted_hard_labels_provably_increases_model_accurac/](https://papernotes.org/ICML2025/llm_safety/retraining_with_predicted_hard_labels_provably_increases_model_accurac/)  
 **会议**: ICML 2025  
 **arXiv**: [2406.11206](https://arxiv.org/abs/2406.11206)  
 **代码**: 无  

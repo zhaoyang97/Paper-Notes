@@ -14,8 +14,12 @@ tags:
   - "推理分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/virst_video-instructed_reasoning_assistant_for_spatiotemporal_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIRST: Video-Instructed Reasoning Assistant for SpatioTemporal Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/virst_video-instructed_reasoning_assistant_for_spatiotemporal_segmentation/](https://papernotes.org/CVPR2026/segmentation/virst_video-instructed_reasoning_assistant_for_spatiotemporal_segmentation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27060](https://arxiv.org/abs/2603.27060)  
 **代码**: [https://github.com/AIDASLab/VIRST](https://github.com/AIDASLab/VIRST)  

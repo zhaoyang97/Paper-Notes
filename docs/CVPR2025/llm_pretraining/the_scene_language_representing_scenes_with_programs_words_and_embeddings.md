@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/the_scene_language_representing_scenes_with_programs_words_and_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Scene Language: Representing Scenes with Programs, Words, and Embeddings
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/the_scene_language_representing_scenes_with_programs_words_and_embeddings/](https://papernotes.org/CVPR2025/llm_pretraining/the_scene_language_representing_scenes_with_programs_words_and_embeddings/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.16770](https://arxiv.org/abs/2410.16770)  
 **代码**: 待确认  

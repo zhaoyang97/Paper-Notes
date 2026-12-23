@@ -13,8 +13,12 @@ tags:
   - "高效存储"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/less_is_more_efficient_model_merging_with_binary_task_switch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less is More: Efficient Model Merging with Binary Task Switch
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/less_is_more_efficient_model_merging_with_binary_task_switch/](https://papernotes.org/CVPR2025/model_compression/less_is_more_efficient_model_merging_with_binary_task_switch/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00054](https://arxiv.org/abs/2412.00054)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "模型审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_in_llms_via_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Data Contamination in LLMs via In-Context Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_in_llms_via_in-context_learning/](https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_in_llms_via_in-context_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YlpaaYxx4t](https://openreview.net/forum?id=YlpaaYxx4t)  
 **代码**: https://github.com/NVIDIA-NeMo/Evaluator （CoDeC demo notebook）  

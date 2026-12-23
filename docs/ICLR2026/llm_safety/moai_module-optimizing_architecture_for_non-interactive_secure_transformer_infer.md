@@ -14,8 +14,12 @@ tags:
   - "BERT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/moai_module-optimizing_architecture_for_non-interactive_secure_transformer_infer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOAI: Module-Optimizing Architecture for Non-Interactive Secure Transformer Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/moai_module-optimizing_architecture_for_non-interactive_secure_transformer_infer/](https://papernotes.org/ICLR2026/llm_safety/moai_module-optimizing_architecture_for_non-interactive_secure_transformer_infer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qJn4HtTzhH](https://openreview.net/forum?id=qJn4HtTzhH)  
 **代码**: [https://github.com/dtc2025ag/MOAI](https://github.com/dtc2025ag/MOAI)（CPU）/ [https://github.com/dtc2025ag/MOAI_GPU](https://github.com/dtc2025ag/MOAI_GPU)（GPU）  

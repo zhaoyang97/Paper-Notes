@@ -13,8 +13,12 @@ tags:
   - "专家路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/cryptomoe_privacy-preserving_and_scalable_mixture_of_experts_inference_via_balan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CryptoMoE: Privacy-Preserving and Scalable Mixture of Experts Inference via Balanced Expert Routing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/cryptomoe_privacy-preserving_and_scalable_mixture_of_experts_inference_via_balan/](https://papernotes.org/NeurIPS2025/llm_safety/cryptomoe_privacy-preserving_and_scalable_mixture_of_experts_inference_via_balan/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01197](https://arxiv.org/abs/2511.01197)  
 **代码**: [https://github.com/PKU-SEC-Lab/CryptoMoE](https://github.com/PKU-SEC-Lab/CryptoMoE)  

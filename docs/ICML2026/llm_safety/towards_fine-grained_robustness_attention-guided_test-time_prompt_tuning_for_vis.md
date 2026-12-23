@@ -13,8 +13,12 @@ tags:
   - "细粒度分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/towards_fine-grained_robustness_attention-guided_test-time_prompt_tuning_for_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Fine-Grained Robustness: Attention-Guided Test-Time Prompt Tuning for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/towards_fine-grained_robustness_attention-guided_test-time_prompt_tuning_for_vis/](https://papernotes.org/ICML2026/llm_safety/towards_fine-grained_robustness_attention-guided_test-time_prompt_tuning_for_vis/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.19956](https://arxiv.org/abs/2605.19956)  
 **代码**: https://github.com/SEU-VIPGroup/A-TPT (有)  

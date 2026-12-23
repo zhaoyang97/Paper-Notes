@@ -13,8 +13,12 @@ tags:
   - "少数类过采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/smote_and_mirrors_exposing_privacy_leakage_from_synthetic_minority_oversampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMOTE and Mirrors: Exposing Privacy Leakage from Synthetic Minority Oversampling
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/smote_and_mirrors_exposing_privacy_leakage_from_synthetic_minority_oversampling/](https://papernotes.org/ICLR2026/image_generation/smote_and_mirrors_exposing_privacy_leakage_from_synthetic_minority_oversampling/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.15083](https://arxiv.org/abs/2510.15083)  
 **代码**: 未提供  

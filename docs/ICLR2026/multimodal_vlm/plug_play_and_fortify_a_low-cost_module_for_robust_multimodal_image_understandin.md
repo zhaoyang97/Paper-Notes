@@ -13,8 +13,12 @@ tags:
   - "鲁棒多模态理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/plug_play_and_fortify_a_low-cost_module_for_robust_multimodal_image_understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug, Play, and Fortify: A Low-Cost Module for Robust Multimodal Image Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/plug_play_and_fortify_a_low-cost_module_for_robust_multimodal_image_understandin/](https://papernotes.org/ICLR2026/multimodal_vlm/plug_play_and_fortify_a_low-cost_module_for_robust_multimodal_image_understandin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7KluEfmiXG](https://openreview.net/forum?id=7KluEfmiXG)  
 **代码**: https://github.com/a6103121/MWAM  

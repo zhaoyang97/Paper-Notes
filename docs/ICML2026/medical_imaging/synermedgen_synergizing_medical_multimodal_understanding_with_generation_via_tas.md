@@ -13,8 +13,12 @@ tags:
   - "SynerMed数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/synermedgen_synergizing_medical_multimodal_understanding_with_generation_via_tas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynerMedGen: Synergizing Medical Multimodal Understanding with Generation via Task Alignment
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/synermedgen_synergizing_medical_multimodal_understanding_with_generation_via_tas/](https://papernotes.org/ICML2026/medical_imaging/synermedgen_synergizing_medical_multimodal_understanding_with_generation_via_tas/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.08724](https://arxiv.org/abs/2605.08724)  
 **代码**: https://github.com/Mhilab/SynerMedGen (有)  

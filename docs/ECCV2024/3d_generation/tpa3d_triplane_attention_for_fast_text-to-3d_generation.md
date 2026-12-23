@@ -8,8 +8,12 @@ tags:
   - "3D生成与编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/tpa3d_triplane_attention_for_fast_text-to-3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TPA3D: Triplane Attention for Fast Text-to-3D Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/tpa3d_triplane_attention_for_fast_text-to-3d_generation/](https://papernotes.org/ECCV2024/3d_generation/tpa3d_triplane_attention_for_fast_text-to-3d_generation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.02647](https://arxiv.org/abs/2312.02647)  
 **代码**: 无  

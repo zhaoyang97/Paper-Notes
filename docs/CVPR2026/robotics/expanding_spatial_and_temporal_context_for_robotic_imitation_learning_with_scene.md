@@ -13,8 +13,12 @@ tags:
   - "扩散策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/expanding_spatial_and_temporal_context_for_robotic_imitation_learning_with_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expanding Spatial and Temporal Context for Robotic Imitation Learning With Scene Graphs
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/expanding_spatial_and_temporal_context_for_robotic_imitation_learning_with_scene/](https://papernotes.org/CVPR2026/robotics/expanding_spatial_and_temporal_context_for_robotic_imitation_learning_with_scene/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Expanding_Spatial_and_Temporal_Context_for_Robotic_Imitation_Learning_With_CVPR_2026_paper.html)  
 **代码**: https://sites.google.com/view/objgraph （项目页，含代码与视频）  

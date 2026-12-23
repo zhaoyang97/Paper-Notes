@@ -13,8 +13,12 @@ tags:
   - "扩散模型概念擦除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/invisible_watermarks_visible_gains_steering_machine_unlearning_with_bi-level_wat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Invisible Watermarks, Visible Gains: Steering Machine Unlearning with Bi-Level Watermarking Design
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/invisible_watermarks_visible_gains_steering_machine_unlearning_with_bi-level_wat/](https://papernotes.org/ICCV2025/image_generation/invisible_watermarks_visible_gains_steering_machine_unlearning_with_bi-level_wat/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.10065](https://arxiv.org/abs/2508.10065)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "化学 LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/moleculariq_characterizing_chemical_reasoning_capabilities_through_symbolic_veri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MolecularIQ: Characterizing Chemical Reasoning Capabilities Through Symbolic Verification on Molecular Graphs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/moleculariq_characterizing_chemical_reasoning_capabilities_through_symbolic_veri/](https://papernotes.org/ICLR2026/llm_reasoning/moleculariq_characterizing_chemical_reasoning_capabilities_through_symbolic_veri/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RqwEzZqMFv](https://openreview.net/forum?id=RqwEzZqMFv)  
 **代码**: [https://github.com/ml-jku/moleculariq](https://github.com/ml-jku/moleculariq)（含 leaderboard、symbolic solver、数据集）  

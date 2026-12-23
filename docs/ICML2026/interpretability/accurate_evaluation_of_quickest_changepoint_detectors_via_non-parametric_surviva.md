@@ -13,8 +13,12 @@ tags:
   - "ADD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/accurate_evaluation_of_quickest_changepoint_detectors_via_non-parametric_surviva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accurate Evaluation of Quickest Changepoint Detectors via Non-parametric Survival Analysis
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/accurate_evaluation_of_quickest_changepoint_detectors_via_non-parametric_surviva/](https://papernotes.org/ICML2026/interpretability/accurate_evaluation_of_quickest_changepoint_detectors_via_non-parametric_surviva/)  
 **会议**: ICML2026  
 **arXiv**: [2605.18798](https://arxiv.org/abs/2605.18798)  
 **代码**: https://github.com/TaikiMiyagawa/Kaplan-Meier-Average-Run-Length  

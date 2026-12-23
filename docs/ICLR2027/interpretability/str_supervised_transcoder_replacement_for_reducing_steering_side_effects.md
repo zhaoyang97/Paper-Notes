@@ -13,8 +13,12 @@ tags:
   - "表征解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STR: Supervised Transcoder Replacement for Reducing Steering Side Effects
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/](https://papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32519](https://arxiv.org/abs/2609.32519)  
 **OpenReview**: [https://openreview.net/forum?id=HNZY0zgzZX](https://openreview.net/forum?id=HNZY0zgzZX)  

@@ -12,8 +12,12 @@ tags:
   - "Dueling-DQN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/morphflow_dynamic_test-time_topology_optimization_for_agentic_workflow_orchestra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_agent/morphflow_dynamic_test-time_topology_optimization_for_agentic_workflow_orchestra/](https://papernotes.org/AAAI2027/llm_agent/morphflow_dynamic_test-time_topology_optimization_for_agentic_workflow_orchestra/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.09006](https://arxiv.org/abs/2612.09006)  
 **领域**: LLM Agent  

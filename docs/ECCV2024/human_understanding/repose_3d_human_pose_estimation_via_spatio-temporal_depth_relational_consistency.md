@@ -13,8 +13,12 @@ tags:
   - "视频姿态估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/repose_3d_human_pose_estimation_via_spatio-temporal_depth_relational_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RePOSE: 3D Human Pose Estimation via Spatio-Temporal Depth Relational Consistency
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/repose_3d_human_pose_estimation_via_spatio-temporal_depth_relational_consistency/](https://papernotes.org/ECCV2024/human_understanding/repose_3d_human_pose_estimation_via_spatio-temporal_depth_relational_consistency/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 人体理解 / 3D视觉  

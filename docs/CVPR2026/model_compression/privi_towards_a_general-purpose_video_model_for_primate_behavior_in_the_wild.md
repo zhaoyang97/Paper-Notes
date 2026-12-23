@@ -13,8 +13,12 @@ tags:
   - "数据策划管线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/privi_towards_a_general-purpose_video_model_for_primate_behavior_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PriVi: Towards a General-Purpose Video Model for Primate Behavior in the Wild
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/privi_towards_a_general-purpose_video_model_for_primate_behavior_in_the_wild/](https://papernotes.org/CVPR2026/model_compression/privi_towards_a_general-purpose_video_model_for_primate_behavior_in_the_wild/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.09675](https://arxiv.org/abs/2511.09675)  
 **代码**: [https://privi.eckerlab.org](https://privi.eckerlab.org) (数据+模型+代码)  

@@ -13,8 +13,12 @@ tags:
   - "输入混淆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llms_can_be_easily_confused_by_instructional_distractions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Can Be Easily Confused by Instructional Distractions
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llms_can_be_easily_confused_by_instructional_distractions/](https://papernotes.org/ACL2025/llm_nlp/llms_can_be_easily_confused_by_instructional_distractions/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.04362](https://arxiv.org/abs/2502.04362)  
 **代码**: 无  

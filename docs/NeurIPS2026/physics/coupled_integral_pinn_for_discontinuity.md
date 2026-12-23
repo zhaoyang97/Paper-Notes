@@ -13,8 +13,12 @@ tags:
   - "积分形式松弛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/coupled_integral_pinn_for_discontinuity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coupled Integral PINN for Discontinuity
 
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/coupled_integral_pinn_for_discontinuity/](https://papernotes.org/NeurIPS2026/physics/coupled_integral_pinn_for_discontinuity/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2411.11276](https://arxiv.org/abs/2411.11276)  
 **领域**: 物理与科学计算  

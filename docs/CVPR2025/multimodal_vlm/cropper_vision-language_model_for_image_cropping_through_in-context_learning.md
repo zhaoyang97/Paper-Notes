@@ -13,8 +13,12 @@ tags:
   - "迭代优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/cropper_vision-language_model_for_image_cropping_through_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cropper: Vision-Language Model for Image Cropping through In-Context Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/cropper_vision-language_model_for_image_cropping_through_in-context_learning/](https://papernotes.org/CVPR2025/multimodal_vlm/cropper_vision-language_model_for_image_cropping_through_in-context_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.07790](https://arxiv.org/abs/2408.07790)  
 **代码**: 无  

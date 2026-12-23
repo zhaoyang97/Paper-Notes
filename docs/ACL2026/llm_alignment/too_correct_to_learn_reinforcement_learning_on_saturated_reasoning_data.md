@@ -13,8 +13,12 @@ tags:
   - "模式坍缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/too_correct_to_learn_reinforcement_learning_on_saturated_reasoning_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Too Correct to Learn: Reinforcement Learning on Saturated Reasoning Data
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/too_correct_to_learn_reinforcement_learning_on_saturated_reasoning_data/](https://papernotes.org/ACL2026/llm_alignment/too_correct_to_learn_reinforcement_learning_on_saturated_reasoning_data/)  
 **会议**: ACL2026  
 **arXiv**: [2604.18493](https://arxiv.org/abs/2604.18493)  
 **代码**: 待确认  

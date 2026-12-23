@@ -13,8 +13,12 @@ tags:
   - "策略知识库"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/ma2p_a_meta-cognitive_autonomous_intelligent_agents_framework_for_complex_persua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MA$^2$P: A Meta-Cognitive Autonomous Intelligent Agents Framework for Complex Persuasion
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/ma2p_a_meta-cognitive_autonomous_intelligent_agents_framework_for_complex_persua/](https://papernotes.org/ACL2026/llm_nlp/ma2p_a_meta-cognitive_autonomous_intelligent_agents_framework_for_complex_persua/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.18572](https://arxiv.org/abs/2605.18572)  
 **代码**: 论文称将释放 prompt、代码与知识库，但缓存中未给出公开仓库链接  

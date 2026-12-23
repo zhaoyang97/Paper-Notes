@@ -13,8 +13,12 @@ tags:
   - "跨文化本地化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/narrativeworldbench_a_frontier-saturated_benchmark_and_a_latent_world_model_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NarrativeWorldBench: A Frontier-Saturated Benchmark and a Latent World Model for Long-Horizon Co-Creative Audio Drama
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/narrativeworldbench_a_frontier-saturated_benchmark_and_a_latent_world_model_for_/](https://papernotes.org/ICML2026/llm_evaluation/narrativeworldbench_a_frontier-saturated_benchmark_and_a_latent_world_model_for_/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.17391](https://arxiv.org/abs/2606.17391)  
 **代码**: 待确认（作者称将发布 benchmark / 模型权重 / harness / Cultural Transfer Function）  

@@ -13,8 +13,12 @@ tags:
   - "可查询解释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/training-free_counterfactual_explanation_for_temporal_graph_model_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Counterfactual Explanation for Temporal Graph Model Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/training-free_counterfactual_explanation_for_temporal_graph_model_inference/](https://papernotes.org/ICLR2026/graph_learning/training-free_counterfactual_explanation_for_temporal_graph_model_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NqtYz3A8tQ](https://openreview.net/forum?id=NqtYz3A8tQ)  
 **代码**: https://github.com/nicej1899/TemGX/  

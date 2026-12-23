@@ -12,8 +12,12 @@ tags:
   - "全开源"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/franca_nested_matryoshka_clustering_for_scalable_visual_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Franca: Nested Matryoshka Clustering for Scalable Visual Representation Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/franca_nested_matryoshka_clustering_for_scalable_visual_representation_learning/](https://papernotes.org/CVPR2026/self_supervised/franca_nested_matryoshka_clustering_for_scalable_visual_representation_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Venkataramanan_Franca_Nested_Matryoshka_Clustering_for_Scalable_Visual_Representation_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/valeoai/Franca （有，⚠️ 仓库地址以论文/官方发布为准）  

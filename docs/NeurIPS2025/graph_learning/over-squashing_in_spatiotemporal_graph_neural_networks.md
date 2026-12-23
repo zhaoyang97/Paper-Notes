@@ -13,8 +13,12 @@ tags:
   - "图重布线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/over-squashing_in_spatiotemporal_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Over-squashing in Spatiotemporal Graph Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/over-squashing_in_spatiotemporal_graph_neural_networks/](https://papernotes.org/NeurIPS2025/graph_learning/over-squashing_in_spatiotemporal_graph_neural_networks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.15507](https://arxiv.org/abs/2506.15507)  
 **代码**: 待确认  

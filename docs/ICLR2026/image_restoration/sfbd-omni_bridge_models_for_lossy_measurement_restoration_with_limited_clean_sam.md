@@ -13,8 +13,12 @@ tags:
   - "弱监督生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/sfbd-omni_bridge_models_for_lossy_measurement_restoration_with_limited_clean_sam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SFBD-OMNI: Bridge Models for Lossy Measurement Restoration with Limited Clean Samples
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/sfbd-omni_bridge_models_for_lossy_measurement_restoration_with_limited_clean_sam/](https://papernotes.org/ICLR2026/image_restoration/sfbd-omni_bridge_models_for_lossy_measurement_restoration_with_limited_clean_sam/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=28IuGdneJQ](https://openreview.net/forum?id=28IuGdneJQ)  
 **代码**: https://github.com/watml/SFBD-omni.git  

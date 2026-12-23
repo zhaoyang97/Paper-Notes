@@ -13,8 +13,12 @@ tags:
   - "Welsch 损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/l3dr_3d-aware_lidar_diffusion_and_rectification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L3DR: 3D-aware LiDAR Diffusion and Rectification
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/l3dr_3d-aware_lidar_diffusion_and_rectification/](https://papernotes.org/CVPR2026/autonomous_driving/l3dr_3d-aware_lidar_diffusion_and_rectification/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_L3DR_3D-aware_LiDAR_Diffusion_and_Rectification_CVPR_2026_paper.html)  
 **代码**: https://github.com/liuQuan98/L3DR  

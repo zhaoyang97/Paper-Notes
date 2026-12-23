@@ -13,8 +13,12 @@ tags:
   - "纠错编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/stead_robust_provably_secure_linguistic_steganography_with_diffusion_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STEAD: Robust Provably Secure Linguistic Steganography with Diffusion Language Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/stead_robust_provably_secure_linguistic_steganography_with_diffusion_language_mo/](https://papernotes.org/NeurIPS2025/segmentation/stead_robust_provably_secure_linguistic_steganography_with_diffusion_language_mo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.14778](https://arxiv.org/abs/2601.14778)  
 **代码**: [GitHub](https://github.com/7-yaya/STEAD)  

@@ -13,8 +13,12 @@ tags:
   - "Sinkhorn散度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/towards_multiple_missing_values-resistant_unsupervised_graph_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Multiple Missing Values-Resistant Unsupervised Graph Anomaly Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/towards_multiple_missing_values-resistant_unsupervised_graph_anomaly_detection/](https://papernotes.org/AAAI2026/object_detection/towards_multiple_missing_values-resistant_unsupervised_graph_anomaly_detection/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09917](https://arxiv.org/abs/2511.09917)  
 **代码**: 无  

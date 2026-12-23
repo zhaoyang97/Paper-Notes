@@ -13,8 +13,12 @@ tags:
   - "开放式问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/safer_risk-constrained_sample-then-filter_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAFER: Risk-Constrained Sample-then-Filter in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/safer_risk-constrained_sample-then-filter_in_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/safer_risk-constrained_sample-then-filter_in_large_language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kJmLmOvwLC](https://openreview.net/forum?id=kJmLmOvwLC)  
 **代码**: 待公开  

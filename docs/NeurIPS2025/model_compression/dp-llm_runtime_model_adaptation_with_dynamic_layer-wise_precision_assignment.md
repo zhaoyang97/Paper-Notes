@@ -13,8 +13,12 @@ tags:
   - "相对误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/dp-llm_runtime_model_adaptation_with_dynamic_layer-wise_precision_assignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DP-LLM: Runtime Model Adaptation with Dynamic Layer-wise Precision Assignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/dp-llm_runtime_model_adaptation_with_dynamic_layer-wise_precision_assignment/](https://papernotes.org/NeurIPS2025/model_compression/dp-llm_runtime_model_adaptation_with_dynamic_layer-wise_precision_assignment/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.06041](https://arxiv.org/abs/2508.06041)  
 **代码**: [github.com/SNU-ARC/DP-LLM](https://github.com/SNU-ARC/DP-LLM)  

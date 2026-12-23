@@ -12,8 +12,12 @@ tags:
   - "交叉拟合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_restoration/phost-field_self-supervised_continuous_4d_fluorescence_denoising_under_nonstatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhoST-Field: Self-Supervised Continuous 4D Fluorescence Denoising under Nonstationary Photon Statistics
 
+**网页版**: [https://papernotes.org/AAAI2027/image_restoration/phost-field_self-supervised_continuous_4d_fluorescence_denoising_under_nonstatio/](https://papernotes.org/AAAI2027/image_restoration/phost-field_self-supervised_continuous_4d_fluorescence_denoising_under_nonstatio/)  
 **会议**: AAAI 2027（作者自报录用，未经官方核实）  
 **arXiv**: [2612.10805](https://arxiv.org/abs/2612.10805)  
 **领域**: 图像恢复  

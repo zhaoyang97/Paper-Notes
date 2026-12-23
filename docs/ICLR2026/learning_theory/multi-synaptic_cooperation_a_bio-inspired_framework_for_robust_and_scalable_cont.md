@@ -15,8 +15,12 @@ tags:
   - "任务顺序鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/multi-synaptic_cooperation_a_bio-inspired_framework_for_robust_and_scalable_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Synaptic Cooperation: A Bio-Inspired Framework for Robust and Scalable Continual Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/multi-synaptic_cooperation_a_bio-inspired_framework_for_robust_and_scalable_cont/](https://papernotes.org/ICLR2026/learning_theory/multi-synaptic_cooperation_a_bio-inspired_framework_for_robust_and_scalable_cont/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KjxS4AgFol](https://openreview.net/forum?id=KjxS4AgFol)  
 **代码**: 待确认  

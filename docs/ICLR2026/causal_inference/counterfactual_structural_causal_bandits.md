@@ -13,8 +13,12 @@ tags:
   - "动作空间剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/counterfactual_structural_causal_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Structural Causal Bandits
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/counterfactual_structural_causal_bandits/](https://papernotes.org/ICLR2026/causal_inference/counterfactual_structural_causal_bandits/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gjvTNxVd2f](https://openreview.net/forum?id=gjvTNxVd2f)  
 **代码**: 待确认  

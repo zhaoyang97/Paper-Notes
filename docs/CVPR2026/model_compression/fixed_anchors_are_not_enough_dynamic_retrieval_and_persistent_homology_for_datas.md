@@ -13,8 +13,12 @@ tags:
   - "dynamic retrieval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/fixed_anchors_are_not_enough_dynamic_retrieval_and_persistent_homology_for_datas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fixed Anchors Are Not Enough: Dynamic Retrieval and Persistent Homology for Dataset Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/fixed_anchors_are_not_enough_dynamic_retrieval_and_persistent_homology_for_datas/](https://papernotes.org/CVPR2026/model_compression/fixed_anchors_are_not_enough_dynamic_retrieval_and_persistent_homology_for_datas/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.24144](https://arxiv.org/abs/2602.24144)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "indoor scene"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/embodiedocc_embodied_3d_occupancy_prediction_for_vision-based_online_scene_under/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmbodiedOcc: Embodied 3D Occupancy Prediction for Vision-based Online Scene Understanding
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/embodiedocc_embodied_3d_occupancy_prediction_for_vision-based_online_scene_under/](https://papernotes.org/ICCV2025/autonomous_driving/embodiedocc_embodied_3d_occupancy_prediction_for_vision-based_online_scene_under/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.04380](https://arxiv.org/abs/2412.04380)  
 **代码**: [https://github.com/YkiWu/EmbodiedOcc](https://github.com/YkiWu/EmbodiedOcc)  

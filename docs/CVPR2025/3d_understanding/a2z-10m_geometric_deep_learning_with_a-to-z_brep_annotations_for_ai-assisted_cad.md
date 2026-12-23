@@ -14,8 +14,12 @@ tags:
   - "大规模数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/a2z-10m_geometric_deep_learning_with_a-to-z_brep_annotations_for_ai-assisted_cad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A2Z-10M+: Geometric Deep Learning with A-to-Z BRep Annotations for AI-Assisted CAD Modeling and Reverse Engineering
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/a2z-10m_geometric_deep_learning_with_a-to-z_brep_annotations_for_ai-assisted_cad/](https://papernotes.org/CVPR2025/3d_understanding/a2z-10m_geometric_deep_learning_with_a-to-z_brep_annotations_for_ai-assisted_cad/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12605](https://arxiv.org/abs/2603.12605)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/locality-aware_parallel_decoding_for_efficient_autoregressive_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locality-aware Parallel Decoding for Efficient Autoregressive Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/locality-aware_parallel_decoding_for_efficient_autoregressive_image_generation/](https://papernotes.org/ICLR2026/image_generation/locality-aware_parallel_decoding_for_efficient_autoregressive_image_generation/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2507.01957](https://arxiv.org/abs/2507.01957)  
 **代码**: [GitHub](https://github.com/mit-han-lab/lpd)  

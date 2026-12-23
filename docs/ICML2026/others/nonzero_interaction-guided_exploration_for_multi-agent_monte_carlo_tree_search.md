@@ -12,8 +12,12 @@ tags:
   - "asinh-GLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/nonzero_interaction-guided_exploration_for_multi-agent_monte_carlo_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NonZero: Interaction-Guided Exploration for Multi-Agent Monte Carlo Tree Search
 
+**网页版**: [https://papernotes.org/ICML2026/others/nonzero_interaction-guided_exploration_for_multi-agent_monte_carlo_tree_search/](https://papernotes.org/ICML2026/others/nonzero_interaction-guided_exploration_for_multi-agent_monte_carlo_tree_search/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.00751](https://arxiv.org/abs/2605.00751)  
 **代码**: 无  

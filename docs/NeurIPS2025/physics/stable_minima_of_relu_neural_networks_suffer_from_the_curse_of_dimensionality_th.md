@@ -13,8 +13,12 @@ tags:
   - "非参数估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/stable_minima_of_relu_neural_networks_suffer_from_the_curse_of_dimensionality_th/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Minima of ReLU Neural Networks Suffer from the Curse of Dimensionality: The Neural Shattering Phenomenon
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/stable_minima_of_relu_neural_networks_suffer_from_the_curse_of_dimensionality_th/](https://papernotes.org/NeurIPS2025/physics/stable_minima_of_relu_neural_networks_suffer_from_the_curse_of_dimensionality_th/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.20779](https://arxiv.org/abs/2506.20779)  
 **代码**: 无  

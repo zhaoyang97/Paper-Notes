@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/exposure-slot_exposure-centric_representations_learning_with_slot-in-slot_attent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposure-slot: Exposure-centric Representations Learning with Slot-in-Slot Attention
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/exposure-slot_exposure-centric_representations_learning_with_slot-in-slot_attent/](https://papernotes.org/CVPR2025/llm_nlp/exposure-slot_exposure-centric_representations_learning_with_slot-in-slot_attent/)  
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: LLM/NLP  

@@ -13,8 +13,12 @@ tags:
   - "ReLU"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/dense_associative_memory_with_epanechnikov_energy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Associative Memory with Epanechnikov Energy
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/dense_associative_memory_with_epanechnikov_energy/](https://papernotes.org/NeurIPS2025/others/dense_associative_memory_with_epanechnikov_energy/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.10801](https://arxiv.org/abs/2506.10801)  
 **代码**: 无  

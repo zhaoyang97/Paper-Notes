@@ -14,8 +14,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/neural_theorem_proving_for_verification_conditions_a_real-world_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Theorem Proving for Verification Conditions: A Real-World Benchmark
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/neural_theorem_proving_for_verification_conditions_a_real-world_benchmark/](https://papernotes.org/ICLR2026/llm_reasoning/neural_theorem_proving_for_verification_conditions_a_real-world_benchmark/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MfDyickxQA](https://openreview.net/forum?id=MfDyickxQA)  
 **代码**: 已开源（论文声明 open-sourced，链接待确认）  

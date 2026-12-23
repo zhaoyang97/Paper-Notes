@@ -14,8 +14,12 @@ tags:
   - "Node Pair Encoding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/graph_diffusion_transformers_are_in-context_molecular_designers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Diffusion Transformers are In-Context Molecular Designers
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/graph_diffusion_transformers_are_in-context_molecular_designers/](https://papernotes.org/ICLR2026/computational_biology/graph_diffusion_transformers_are_in-context_molecular_designers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lJ87GN5zJc](https://openreview.net/forum?id=lJ87GN5zJc)  
 **代码**: 待确认  

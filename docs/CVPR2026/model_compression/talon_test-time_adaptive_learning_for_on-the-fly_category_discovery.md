@@ -13,8 +13,12 @@ tags:
   - "语义偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/talon_test-time_adaptive_learning_for_on-the-fly_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TALON: Test-time Adaptive Learning for On-the-Fly Category Discovery
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/talon_test-time_adaptive_learning_for_on-the-fly_category_discovery/](https://papernotes.org/CVPR2026/model_compression/talon_test-time_adaptive_learning_for_on-the-fly_category_discovery/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.08075](https://arxiv.org/abs/2603.08075)  
 **代码**: [ynanwu/TALON](https://github.com/ynanwu/TALON)  

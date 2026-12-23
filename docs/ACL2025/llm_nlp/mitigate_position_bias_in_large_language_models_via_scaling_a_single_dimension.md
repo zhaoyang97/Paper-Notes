@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mitigate_position_bias_in_large_language_models_via_scaling_a_single_dimension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigate Position Bias in LLMs via Scaling a Single Hidden States Channel
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mitigate_position_bias_in_large_language_models_via_scaling_a_single_dimension/](https://papernotes.org/ACL2025/llm_nlp/mitigate_position_bias_in_large_language_models_via_scaling_a_single_dimension/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.02536](https://arxiv.org/abs/2406.02536)  
 **代码**: [https://aka.ms/PositionalHidden](https://aka.ms/PositionalHidden)  

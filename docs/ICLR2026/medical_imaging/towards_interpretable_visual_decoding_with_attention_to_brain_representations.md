@@ -13,8 +13,12 @@ tags:
   - "脑区 token"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/towards_interpretable_visual_decoding_with_attention_to_brain_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Interpretable Visual Decoding with Attention to Brain Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/towards_interpretable_visual_decoding_with_attention_to_brain_representations/](https://papernotes.org/ICLR2026/medical_imaging/towards_interpretable_visual_decoding_with_attention_to_brain_representations/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23566](https://arxiv.org/abs/2509.23566)  
 **代码**: [GitHub](https://github.com/kriegeskorte-lab/NeuroAdapter)  

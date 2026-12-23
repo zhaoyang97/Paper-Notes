@@ -13,8 +13,12 @@ tags:
   - "注意力控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/editable_noise_map_inversion_encoding_target-image_into_noise_for_high-fidelity_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Editable Noise Map Inversion: Encoding Target-image into Noise For High-Fidelity Image Manipulation
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/editable_noise_map_inversion_encoding_target-image_into_noise_for_high-fidelity_/](https://papernotes.org/ICML2025/image_generation/editable_noise_map_inversion_encoding_target-image_into_noise_for_high-fidelity_/)  
 **会议**: ICML 2025  
 **arXiv**: [2509.25776](https://arxiv.org/abs/2509.25776)  
 **代码**: 无  

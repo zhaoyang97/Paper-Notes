@@ -13,8 +13,12 @@ tags:
   - "跨域迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RegGraft: Region-Aware Block Reuse in Diffusion Transformers
 
+**网页版**: [https://papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/](https://papernotes.org/AAAI2027/image_generation/reggraft_region-aware_block_reuse_in_diffusion_transformers/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.10774](https://arxiv.org/abs/2612.10774)  
 **领域**: 图像生成  

@@ -13,8 +13,12 @@ tags:
   - "残差量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/dualtoken_towards_unifying_visual_understanding_and_generation_with_dual_visual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualToken: Towards Unifying Visual Understanding and Generation with Dual Visual Vocabularies
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/dualtoken_towards_unifying_visual_understanding_and_generation_with_dual_visual_/](https://papernotes.org/ICLR2026/multimodal_vlm/dualtoken_towards_unifying_visual_understanding_and_generation_with_dual_visual_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BpgCOFefcE](https://openreview.net/forum?id=BpgCOFefcE)  
 **代码**: 项目页见论文（Project page available）  

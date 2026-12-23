@@ -14,8 +14,12 @@ tags:
   - "key content extraction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/flow4agent_long-form_video_understanding_via_motion_prior_from_optical_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow4Agent: Long-form Video Understanding via Motion Prior from Optical Flow
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/flow4agent_long-form_video_understanding_via_motion_prior_from_optical_flow/](https://papernotes.org/ICCV2025/video_understanding/flow4agent_long-form_video_understanding_via_motion_prior_from_optical_flow/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.05836](https://arxiv.org/abs/2510.05836)  
 **代码**: 待确认  

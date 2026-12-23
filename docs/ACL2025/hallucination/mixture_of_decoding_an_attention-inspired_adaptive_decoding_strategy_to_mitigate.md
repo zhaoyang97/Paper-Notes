@@ -7,8 +7,12 @@ tags:
   - "幻觉检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/mixture_of_decoding_an_attention-inspired_adaptive_decoding_strategy_to_mitigate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Decoding: An Attention-Inspired Adaptive Decoding Strategy to Mitigate Hallucination in Multimodal LLMs
 
+- **网页版**: [https://papernotes.org/ACL2025/hallucination/mixture_of_decoding_an_attention-inspired_adaptive_decoding_strategy_to_mitigate/](https://papernotes.org/ACL2025/hallucination/mixture_of_decoding_an_attention-inspired_adaptive_decoding_strategy_to_mitigate/)
 - **会议**: ACL 2025
 - **arXiv**: [2505.17061](https://arxiv.org/abs/2505.17061)
 - **代码**: [xlchen0205/MoD](https://github.com/xlchen0205/MoD)

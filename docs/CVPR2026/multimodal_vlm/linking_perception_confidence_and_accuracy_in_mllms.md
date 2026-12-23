@@ -13,8 +13,12 @@ tags:
   - "视觉感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/linking_perception_confidence_and_accuracy_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linking Perception, Confidence and Accuracy in MLLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/linking_perception_confidence_and_accuracy_in_mllms/](https://papernotes.org/CVPR2026/multimodal_vlm/linking_perception_confidence_and_accuracy_in_mllms/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12149](https://arxiv.org/abs/2603.12149)  
 **代码**: [https://github.com/anotherbricki/CA-TTS](https://github.com/anotherbricki/CA-TTS)  

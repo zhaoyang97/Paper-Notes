@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/two_causally_related_needles_in_a_video_haystack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two Causally Related Needles in a Video Haystack
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/two_causally_related_needles_in_a_video_haystack/](https://papernotes.org/NeurIPS2025/video_understanding/two_causally_related_needles_in_a_video_haystack/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19853](https://arxiv.org/abs/2505.19853)  
 **代码**: [项目页面](https://limiaoyu.github.io/Causal2Needles)  

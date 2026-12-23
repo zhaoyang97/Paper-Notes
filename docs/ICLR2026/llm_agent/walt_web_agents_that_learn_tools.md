@@ -13,8 +13,12 @@ tags:
   - "URL 提升"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/walt_web_agents_that_learn_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WALT: Web Agents that Learn Tools
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/walt_web_agents_that_learn_tools/](https://papernotes.org/ICLR2026/llm_agent/walt_web_agents_that_learn_tools/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cgIDqcJcoI](https://openreview.net/forum?id=cgIDqcJcoI)  
 **代码**: https://github.com/SalesforceAIResearch/WALT  

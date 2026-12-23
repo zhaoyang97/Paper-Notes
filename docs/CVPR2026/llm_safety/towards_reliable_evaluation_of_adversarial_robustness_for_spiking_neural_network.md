@@ -13,8 +13,12 @@ tags:
   - "PGD 攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/towards_reliable_evaluation_of_adversarial_robustness_for_spiking_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reliable Evaluation of Adversarial Robustness for Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/towards_reliable_evaluation_of_adversarial_robustness_for_spiking_neural_network/](https://papernotes.org/CVPR2026/llm_safety/towards_reliable_evaluation_of_adversarial_robustness_for_spiking_neural_network/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Towards_Reliable_Evaluation_of_Adversarial_Robustness_for_Spiking_Neural_Networks_CVPR_2026_paper.html)  
 **代码**: https://github.com/craree/ASSG-SNNsRobustness-Evaluation  

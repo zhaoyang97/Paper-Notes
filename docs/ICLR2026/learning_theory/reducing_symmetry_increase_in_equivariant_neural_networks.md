@@ -15,8 +15,12 @@ tags:
   - "等变映射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/reducing_symmetry_increase_in_equivariant_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reducing Symmetry Increase in Equivariant Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/reducing_symmetry_increase_in_equivariant_neural_networks/](https://papernotes.org/ICLR2026/learning_theory/reducing_symmetry_increase_in_equivariant_neural_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dUgq4bLY4X](https://openreview.net/forum?id=dUgq4bLY4X)  
 **代码**: 待确认  

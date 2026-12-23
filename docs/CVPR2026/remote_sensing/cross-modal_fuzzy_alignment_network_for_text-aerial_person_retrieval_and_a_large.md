@@ -13,8 +13,12 @@ tags:
   - "Chain-of-Thought 标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/cross-modal_fuzzy_alignment_network_for_text-aerial_person_retrieval_and_a_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-modal Fuzzy Alignment Network for Text-Aerial Person Retrieval and A Large-scale Benchmark
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/cross-modal_fuzzy_alignment_network_for_text-aerial_person_retrieval_and_a_large/](https://papernotes.org/CVPR2026/remote_sensing/cross-modal_fuzzy_alignment_network_for_text-aerial_person_retrieval_and_a_large/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.20721](https://arxiv.org/abs/2603.20721)  
 **代码**: [https://github.com/Yifei-AHU/AERI-PEDES](https://github.com/Yifei-AHU/AERI-PEDES)  

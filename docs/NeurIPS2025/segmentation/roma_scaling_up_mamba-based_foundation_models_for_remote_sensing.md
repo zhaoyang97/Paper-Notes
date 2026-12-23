@@ -13,8 +13,12 @@ tags:
   - "多尺度预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/roma_scaling_up_mamba-based_foundation_models_for_remote_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoMA: Scaling up Mamba-based Foundation Models for Remote Sensing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/roma_scaling_up_mamba-based_foundation_models_for_remote_sensing/](https://papernotes.org/NeurIPS2025/segmentation/roma_scaling_up_mamba-based_foundation_models_for_remote_sensing/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.10392](https://arxiv.org/abs/2503.10392)  
 **代码**: [GitHub](https://github.com/VisionXLab/RoMA)  

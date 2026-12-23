@@ -13,8 +13,12 @@ tags:
   - "3D游戏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond The Rainbow: High Performance Deep Reinforcement Learning on a Desktop PC
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc/](https://papernotes.org/ICML2025/reinforcement_learning/beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc/)  
 **会议**: ICML 2025  
 **arXiv**: [2411.03820](https://arxiv.org/abs/2411.03820)  
 **代码**: [https://github.com/VIPTankz/BTR](https://github.com/VIPTankz/BTR)  

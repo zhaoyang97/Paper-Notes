@@ -13,8 +13,12 @@ tags:
   - "CT 重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/medgmae_gaussian_masked_autoencoders_for_medical_volumetric_representation_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedGMAE: Gaussian Masked Autoencoders for Medical Volumetric Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/medgmae_gaussian_masked_autoencoders_for_medical_volumetric_representation_learn/](https://papernotes.org/ICLR2026/medical_imaging/medgmae_gaussian_masked_autoencoders_for_medical_volumetric_representation_learn/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z2XIRLv535](https://openreview.net/forum?id=Z2XIRLv535)  
 **代码**: [https://github.com/windrise/MedGMAE](https://github.com/windrise/MedGMAE)  

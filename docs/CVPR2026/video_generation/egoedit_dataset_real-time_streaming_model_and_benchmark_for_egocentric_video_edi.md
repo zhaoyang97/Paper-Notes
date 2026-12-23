@@ -13,8 +13,12 @@ tags:
   - "AR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/egoedit_dataset_real-time_streaming_model_and_benchmark_for_egocentric_video_edi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoEdit: Dataset, Real-Time Streaming Model, and Benchmark for Egocentric Video Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/egoedit_dataset_real-time_streaming_model_and_benchmark_for_egocentric_video_edi/](https://papernotes.org/CVPR2026/video_generation/egoedit_dataset_real-time_streaming_model_and_benchmark_for_egocentric_video_edi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_EgoEdit_Dataset_Real-Time_Streaming_Model_and_Benchmark_for_Egocentric_Video_CVPR_2026_paper.html)  
 **代码**: [项目页](https://snap-research.github.io/EgoEdit)（数据集与 benchmark 承诺公开，暂未见开源模型代码）  

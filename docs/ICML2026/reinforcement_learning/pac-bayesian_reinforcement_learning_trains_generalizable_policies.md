@@ -13,8 +13,12 @@ tags:
   - "后验引导探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/pac-bayesian_reinforcement_learning_trains_generalizable_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAC-Bayesian Reinforcement Learning Trains Generalizable Policies
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/pac-bayesian_reinforcement_learning_trains_generalizable_policies/](https://papernotes.org/ICML2026/reinforcement_learning/pac-bayesian_reinforcement_learning_trains_generalizable_policies/)  
 **会议**: ICML2026  
 **arXiv**: [2510.10544](https://arxiv.org/abs/2510.10544)  
 **代码**: 无  

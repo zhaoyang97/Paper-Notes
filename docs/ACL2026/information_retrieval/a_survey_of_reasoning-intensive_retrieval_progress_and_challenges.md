@@ -13,8 +13,12 @@ tags:
   - "LLM 嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/a_survey_of_reasoning-intensive_retrieval_progress_and_challenges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey of Reasoning-Intensive Retrieval: Progress and Challenges
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/a_survey_of_reasoning-intensive_retrieval_progress_and_challenges/](https://papernotes.org/ACL2026/information_retrieval/a_survey_of_reasoning-intensive_retrieval_progress_and_challenges/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.00063](https://arxiv.org/abs/2605.00063)  
 **代码**: 无  

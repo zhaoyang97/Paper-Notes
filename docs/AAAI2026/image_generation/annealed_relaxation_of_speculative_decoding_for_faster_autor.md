@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/annealed_relaxation_of_speculative_decoding_for_faster_autor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Annealed Relaxation of Speculative Decoding for Faster Autoregressive Image Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/annealed_relaxation_of_speculative_decoding_for_faster_autor/](https://papernotes.org/AAAI2026/image_generation/annealed_relaxation_of_speculative_decoding_for_faster_autor/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.09212v1](https://arxiv.org/abs/2601.09212v1)  
 **代码**: [https://github.com/xingyaoL/COOL-SD](https://github.com/xingyaoL/COOL-SD)  

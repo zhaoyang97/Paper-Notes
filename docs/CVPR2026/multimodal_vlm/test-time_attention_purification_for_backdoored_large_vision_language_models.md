@@ -13,8 +13,12 @@ tags:
   - "视觉token剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/test-time_attention_purification_for_backdoored_large_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Attention Purification for Backdoored Large Vision Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/test-time_attention_purification_for_backdoored_large_vision_language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/test-time_attention_purification_for_backdoored_large_vision_language_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12989](https://arxiv.org/abs/2603.12989)  
 **代码**: 待确认  

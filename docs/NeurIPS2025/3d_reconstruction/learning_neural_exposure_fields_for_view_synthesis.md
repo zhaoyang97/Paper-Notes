@@ -13,8 +13,12 @@ tags:
   - "高动态范围"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/learning_neural_exposure_fields_for_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Neural Exposure Fields for View Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/learning_neural_exposure_fields_for_view_synthesis/](https://papernotes.org/NeurIPS2025/3d_reconstruction/learning_neural_exposure_fields_for_view_synthesis/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08279](https://arxiv.org/abs/2510.08279)  
 **代码**: [https://m-niemeyer.github.io/nexf](https://m-niemeyer.github.io/nexf)  

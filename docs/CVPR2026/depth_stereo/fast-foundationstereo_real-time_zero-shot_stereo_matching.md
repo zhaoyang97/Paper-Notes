@@ -13,8 +13,12 @@ tags:
   - "结构化剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/fast-foundationstereo_real-time_zero-shot_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/fast-foundationstereo_real-time_zero-shot_stereo_matching/](https://papernotes.org/CVPR2026/depth_stereo/fast-foundationstereo_real-time_zero-shot_stereo_matching/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_Fast-FoundationStereo_Real-Time_Zero-Shot_Stereo_Matching_CVPR_2026_paper.html)  
 **代码**: https://nvlabs.github.io/Fast-FoundationStereo/ （项目页）  

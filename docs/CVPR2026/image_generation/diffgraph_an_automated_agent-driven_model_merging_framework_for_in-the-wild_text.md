@@ -13,8 +13,12 @@ tags:
   - "in-the-wild T2I"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffGraph: An Automated Agent-driven Model Merging Framework for In-the-Wild Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/](https://papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DiffGraph_An_Automated_Agent-driven_Model_Merging_Framework_for_In-the-Wild_Text-to-Image_CVPR_2026_paper.html)  
 **代码**: [项目页](https://zhuoling.site/DiffGraph)  

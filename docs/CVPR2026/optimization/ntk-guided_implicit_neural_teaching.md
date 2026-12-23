@@ -13,8 +13,12 @@ tags:
   - "INR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NTK-Guided Implicit Neural Teaching
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/](https://papernotes.org/CVPR2026/optimization/ntk-guided_implicit_neural_teaching/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.15487](https://arxiv.org/abs/2511.15487)  
 **代码**: 有 (Project page)  

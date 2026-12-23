@@ -13,8 +13,12 @@ tags:
   - "自回归形变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMAGA: Secondary Motion-Aware 3D Clothed Gaussian Avatars from Monocular Videos
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/](https://papernotes.org/ICLR2026/human_understanding/smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2A3Q2EtGTF](https://openreview.net/forum?id=2A3Q2EtGTF)  
 **代码**: 无  

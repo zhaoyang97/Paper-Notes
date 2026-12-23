@@ -13,8 +13,12 @@ tags:
   - "早停弃权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nice Fold or Hero Call: Learning Budget-Efficient Thinking under Policy-Dependent Solvability
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent/](https://papernotes.org/ICLR2027/llm_reasoning/nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.11625](https://arxiv.org/abs/2605.11625)  
 **代码**: [https://github.com/houqiii/BET](https://github.com/houqiii/BET)  

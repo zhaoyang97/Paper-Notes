@@ -12,8 +12,12 @@ tags:
   - "LLM输入表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/cramming_tokens_embedding_capacity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cramming 1568 Tokens into a Single Vector and Back Again: Exploring the Limits of Embedding Space Capacity
 
+**网页版**: [https://papernotes.org/ACL2025/others/cramming_tokens_embedding_capacity/](https://papernotes.org/ACL2025/others/cramming_tokens_embedding_capacity/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13063](https://arxiv.org/abs/2502.13063)  
 **代码**: GitHub（有，论文中提及）  

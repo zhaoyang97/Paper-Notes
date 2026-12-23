@@ -13,8 +13,12 @@ tags:
   - "representation ratio"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/matchings_under_biased_and_correlated_evaluations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matchings Under Biased and Correlated Evaluations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/matchings_under_biased_and_correlated_evaluations/](https://papernotes.org/NeurIPS2025/llm_safety/matchings_under_biased_and_correlated_evaluations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23628](https://arxiv.org/abs/2510.23628)  
 **代码**: 无  

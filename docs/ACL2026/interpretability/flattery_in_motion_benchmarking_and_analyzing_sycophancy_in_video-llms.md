@@ -13,8 +13,12 @@ tags:
   - "注意力分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/flattery_in_motion_benchmarking_and_analyzing_sycophancy_in_video-llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flattery in Motion: Benchmarking and Analyzing Sycophancy in Video-LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/flattery_in_motion_benchmarking_and_analyzing_sycophancy_in_video-llms/](https://papernotes.org/ACL2026/interpretability/flattery_in_motion_benchmarking_and_analyzing_sycophancy_in_video-llms/)  
 **会议**: ACL 2026  
 **arXiv**: [2506.07180](https://arxiv.org/abs/2506.07180)  
 **代码**: https://anonymous.4open.science/r/Video-Sycophancy-567F  

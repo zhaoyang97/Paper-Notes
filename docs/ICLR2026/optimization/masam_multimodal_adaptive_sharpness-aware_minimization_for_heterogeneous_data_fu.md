@@ -13,8 +13,12 @@ tags:
   - "自适应扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/masam_multimodal_adaptive_sharpness-aware_minimization_for_heterogeneous_data_fu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASAM: Multimodal Adaptive Sharpness-Aware Minimization for Heterogeneous Data Fusion
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/masam_multimodal_adaptive_sharpness-aware_minimization_for_heterogeneous_data_fu/](https://papernotes.org/ICLR2026/optimization/masam_multimodal_adaptive_sharpness-aware_minimization_for_heterogeneous_data_fu/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AUKeDukcUi](https://openreview.net/forum?id=AUKeDukcUi)  
 **代码**: [https://github.com/Orange2107/MASAM-Multimodal-Adaptive-SAM](https://github.com/Orange2107/MASAM-Multimodal-Adaptive-SAM)  

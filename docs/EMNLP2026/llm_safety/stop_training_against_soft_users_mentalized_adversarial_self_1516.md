@@ -13,8 +13,12 @@ tags:
   - "理性约束成功率 (RCSR)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Training Against Soft Users: Mentalized Adversarial Self-Play for Proactive Dialogue
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/](https://papernotes.org/EMNLP2026/llm_safety/stop_training_against_soft_users_mentalized_adversarial_self_1516/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1516/)  
 **代码**: [https://github.com/Tecitomous/MASP-Proactive-Dialogue](https://github.com/Tecitomous/MASP-Proactive-Dialogue)  

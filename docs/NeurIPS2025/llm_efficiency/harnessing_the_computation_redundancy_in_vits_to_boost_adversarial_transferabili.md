@@ -13,8 +13,12 @@ tags:
   - "鲁棒化 token"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/harnessing_the_computation_redundancy_in_vits_to_boost_adversarial_transferabili/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing the Computation Redundancy in ViTs to Boost Adversarial Transferability
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/harnessing_the_computation_redundancy_in_vits_to_boost_adversarial_transferabili/](https://papernotes.org/NeurIPS2025/llm_efficiency/harnessing_the_computation_redundancy_in_vits_to_boost_adversarial_transferabili/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.10804](https://arxiv.org/abs/2504.10804)  
 **代码**: 无  

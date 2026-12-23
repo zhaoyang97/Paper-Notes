@@ -13,8 +13,12 @@ tags:
   - "语言学驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/lqm_linguistically_motivated_multidimensional_quality_metrics_for_machine_transl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LQM: Linguistically Motivated Multidimensional Quality Metrics for Machine Translation
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/lqm_linguistically_motivated_multidimensional_quality_metrics_for_machine_transl/](https://papernotes.org/ACL2026/multilingual_mt/lqm_linguistically_motivated_multidimensional_quality_metrics_for_machine_transl/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18490](https://arxiv.org/abs/2604.18490)  
 **代码**: [GitHub](https://github.com/UBC-NLP/LQM_MT)  

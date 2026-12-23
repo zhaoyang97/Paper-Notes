@@ -13,8 +13,12 @@ tags:
 - 运动解耦分解
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Pose, No Problem in 4D: Feed-Forward Dynamic Gaussians from Unposed Multi-View Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/](https://papernotes.org/NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22190](https://arxiv.org/abs/2605.22190)  
 **代码**: [https://github.com/bralani/nopo4d_html](https://bralani.github.io/nopo4d_html/)  

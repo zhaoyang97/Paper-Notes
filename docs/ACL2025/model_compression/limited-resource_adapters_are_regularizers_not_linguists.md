@@ -12,7 +12,12 @@ tags:
   - "克里奥尔语"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/limited-resource_adapters_are_regularizers_not_linguists/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Limited-Resource Adapters Are Regularizers, Not Linguists
+
+**网页版**: [https://papernotes.org/ACL2025/model_compression/limited-resource_adapters_are_regularizers_not_linguists/](https://papernotes.org/ACL2025/model_compression/limited-resource_adapters_are_regularizers_not_linguists/)  
 
 | 会议 | 领域 | arXiv | 代码 |
 |------|------|-------|------|

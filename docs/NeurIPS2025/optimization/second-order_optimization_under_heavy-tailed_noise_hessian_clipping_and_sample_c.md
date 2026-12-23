@@ -13,8 +13,12 @@ tags:
   - "高概率收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/second-order_optimization_under_heavy-tailed_noise_hessian_clipping_and_sample_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Second-Order Optimization Under Heavy-Tailed Noise: Hessian Clipping and Sample Complexity
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/second-order_optimization_under_heavy-tailed_noise_hessian_clipping_and_sample_c/](https://papernotes.org/NeurIPS2025/optimization/second-order_optimization_under_heavy-tailed_noise_hessian_clipping_and_sample_c/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10690](https://arxiv.org/abs/2510.10690)  
 **代码**: 无  

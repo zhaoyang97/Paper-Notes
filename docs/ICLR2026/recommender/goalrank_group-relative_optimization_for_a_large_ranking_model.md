@@ -13,8 +13,12 @@ tags:
   - "recommendation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoalRank: Group-Relative Optimization for a Large Ranking Model
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/](https://papernotes.org/ICLR2026/recommender/goalrank_group-relative_optimization_for_a_large_ranking_model/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.22046](https://arxiv.org/abs/2509.22046)  
 **代码**: 无  

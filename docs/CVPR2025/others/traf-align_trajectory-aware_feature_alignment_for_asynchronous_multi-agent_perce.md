@@ -12,8 +12,12 @@ tags:
   - "V2V通信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/traf-align_trajectory-aware_feature_alignment_for_asynchronous_multi-agent_perce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TraF-Align: Trajectory-aware Feature Alignment for Asynchronous Multi-agent Perception
 
+**网页版**: [https://papernotes.org/CVPR2025/others/traf-align_trajectory-aware_feature_alignment_for_asynchronous_multi-agent_perce/](https://papernotes.org/CVPR2025/others/traf-align_trajectory-aware_feature_alignment_for_asynchronous_multi-agent_perce/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19391](https://arxiv.org/abs/2503.19391)  
 **代码**: 无  

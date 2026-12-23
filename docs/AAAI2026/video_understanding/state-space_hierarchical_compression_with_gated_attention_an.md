@@ -13,8 +13,12 @@ tags:
   - "自适应帧采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/state-space_hierarchical_compression_with_gated_attention_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaMia: State-Space Hierarchical Compression for Hour-Long Video Understanding in Large Multimodal Models
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/state-space_hierarchical_compression_with_gated_attention_an/](https://papernotes.org/AAAI2026/video_understanding/state-space_hierarchical_compression_with_gated_attention_an/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2506.13564](https://arxiv.org/abs/2506.13564)  
 **代码**: [https://github.com/naver-ai/mambamia](https://github.com/naver-ai/mambamia)  

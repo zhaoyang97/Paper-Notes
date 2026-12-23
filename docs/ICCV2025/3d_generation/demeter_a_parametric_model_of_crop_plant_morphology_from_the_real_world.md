@@ -7,7 +7,12 @@ tags:
   - "3D生成与编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demeter: A Parametric Model of Crop Plant Morphology from the Real World
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/](https://papernotes.org/ICCV2025/3d_generation/demeter_a_parametric_model_of_crop_plant_morphology_from_the_real_world/)  
 
 ## 基本信息
 

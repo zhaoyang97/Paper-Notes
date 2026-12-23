@@ -14,8 +14,12 @@ tags:
   - "零样本诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/a_brain_graph_foundation_model_pre-training_and_prompt-tuning_across_broad_atlas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Brain Graph Foundation Model: Pre-Training and Prompt-Tuning across Broad Atlases and Disorders
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/a_brain_graph_foundation_model_pre-training_and_prompt-tuning_across_broad_atlas/](https://papernotes.org/ICLR2026/medical_imaging/a_brain_graph_foundation_model_pre-training_and_prompt-tuning_across_broad_atlas/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PeGHkAaRxs](https://openreview.net/forum?id=PeGHkAaRxs)  
 **代码**: https://github.com/weixinxu666/BrainGFM  

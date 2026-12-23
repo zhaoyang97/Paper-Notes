@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/sync_measuring_and_advancing_synthesizability_in_structure-based_drug_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SYNC: Measuring and Advancing Synthesizability in Structure-Based Drug Design
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/sync_measuring_and_advancing_synthesizability_in_structure-based_drug_design/](https://papernotes.org/ICLR2026/computational_biology/sync_measuring_and_advancing_synthesizability_in_structure-based_drug_design/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y1tPw4Uuzg](https://openreview.net/forum?id=y1tPw4Uuzg)  
 **代码**: https://github.com/XYxiyang/SYNC  

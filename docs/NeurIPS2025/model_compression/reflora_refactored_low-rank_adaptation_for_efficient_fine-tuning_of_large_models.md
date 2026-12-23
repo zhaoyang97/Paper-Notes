@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/reflora_refactored_low-rank_adaptation_for_efficient_fine-tuning_of_large_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefLoRA: Refactored Low-Rank Adaptation for Efficient Fine-Tuning of Large Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/reflora_refactored_low-rank_adaptation_for_efficient_fine-tuning_of_large_models/](https://papernotes.org/NeurIPS2025/model_compression/reflora_refactored_low-rank_adaptation_for_efficient_fine-tuning_of_large_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18877](https://arxiv.org/abs/2505.18877)  
 **代码**: [zhangyilang/RefLoRA](https://github.com/zhangyilang/RefLoRA)  

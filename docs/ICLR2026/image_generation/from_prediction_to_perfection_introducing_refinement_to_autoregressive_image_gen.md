@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/from_prediction_to_perfection_introducing_refinement_to_autoregressive_image_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Prediction to Perfection: Introducing Refinement to Autoregressive Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/from_prediction_to_perfection_introducing_refinement_to_autoregressive_image_gen/](https://papernotes.org/ICLR2026/image_generation/from_prediction_to_perfection_introducing_refinement_to_autoregressive_image_gen/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.16324](https://arxiv.org/abs/2505.16324)  
 **代码**: 无  

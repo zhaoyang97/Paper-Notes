@@ -13,8 +13,12 @@ tags:
   - "梯度下降"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/optimal_rates_for_generalization_of_gradient_descent_for_deep_relu_classificatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Rates for Generalization of Gradient Descent for Deep ReLU Classification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/optimal_rates_for_generalization_of_gradient_descent_for_deep_relu_classificatio/](https://papernotes.org/NeurIPS2025/optimization/optimal_rates_for_generalization_of_gradient_descent_for_deep_relu_classificatio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.02779](https://arxiv.org/abs/2510.02779)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "多教师蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do We Really Need KL Divergence for On-Policy Distillation of Large Language Models?
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod/](https://papernotes.org/ICLR2027/model_compression/do_we_really_need_kl_divergence_for_on-policy_distillation_of_large_language_mod/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33791](https://arxiv.org/abs/2609.33791)  
 **OpenReview**: [https://openreview.net/forum?id=kK5dgC2n6K](https://openreview.net/forum?id=kK5dgC2n6K)  

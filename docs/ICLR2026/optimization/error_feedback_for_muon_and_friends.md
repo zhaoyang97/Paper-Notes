@@ -13,8 +13,12 @@ tags:
   - "非欧几里得 LMO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/error_feedback_for_muon_and_friends/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Error Feedback for Muon and Friends
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/error_feedback_for_muon_and_friends/](https://papernotes.org/ICLR2026/optimization/error_feedback_for_muon_and_friends/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rex7s82Iav](https://openreview.net/forum?id=rex7s82Iav)  
 **代码**: 待确认  

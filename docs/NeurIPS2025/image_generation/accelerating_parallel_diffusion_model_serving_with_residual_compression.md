@@ -13,8 +13,12 @@ tags:
   - "sequence parallelism"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/accelerating_parallel_diffusion_model_serving_with_residual_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Parallel Diffusion Model Serving with Residual Compression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/accelerating_parallel_diffusion_model_serving_with_residual_compression/](https://papernotes.org/NeurIPS2025/image_generation/accelerating_parallel_diffusion_model_serving_with_residual_compression/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.17511](https://arxiv.org/abs/2507.17511)  
 **代码**: [GitHub](https://github.com/Cobalt-27/CompactFusion)  

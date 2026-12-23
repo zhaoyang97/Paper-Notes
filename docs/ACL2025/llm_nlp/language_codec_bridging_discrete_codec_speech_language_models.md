@@ -13,8 +13,12 @@ tags:
   - "傅里叶变换解码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/language_codec_bridging_discrete_codec_speech_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-Codec: Bridging Discrete Codec Representations and Speech Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/language_codec_bridging_discrete_codec_speech_language_models/](https://papernotes.org/ACL2025/llm_nlp/language_codec_bridging_discrete_codec_speech_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2402.12208](https://arxiv.org/abs/2402.12208)  
 **领域**: LLM/NLP  

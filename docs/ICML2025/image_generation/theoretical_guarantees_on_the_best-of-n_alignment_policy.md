@@ -14,8 +14,12 @@ tags:
   - "理论保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/theoretical_guarantees_on_the_best-of-n_alignment_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretical Guarantees on the Best-of-n Alignment Policy
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/theoretical_guarantees_on_the_best-of-n_alignment_policy/](https://papernotes.org/ICML2025/image_generation/theoretical_guarantees_on_the_best-of-n_alignment_policy/)  
 **会议**: ICML2025  
 **arXiv**: [2401.01879](https://arxiv.org/abs/2401.01879)  
 **代码**: 无（纯理论工作）  

@@ -13,8 +13,12 @@ tags:
   - "注意力增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/pa-attack_guiding_gray-box_attacks_on_lvlm_vision_encoders_with_prototypes_and_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PA-Attack: Guiding Gray-Box Attacks on LVLM Vision Encoders with Prototypes and Attention
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/pa-attack_guiding_gray-box_attacks_on_lvlm_vision_encoders_with_prototypes_and_a/](https://papernotes.org/CVPR2026/llm_safety/pa-attack_guiding_gray-box_attacks_on_lvlm_vision_encoders_with_prototypes_and_a/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mei_PA-Attack_Guiding_Gray-Box_Attacks_on_LVLM_Vision_Encoders_with_Prototypes_CVPR_2026_paper.html)  
 **代码**: https://github.com/hefeimei06/PA-Attack  

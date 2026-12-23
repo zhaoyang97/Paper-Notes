@@ -15,8 +15,12 @@ tags:
   - "后训练优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/spend_wisely_maximizing_post-training_gains_in_iterative_synthetic_data_bootstra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spend Wisely: Maximizing Post-Training Gains in Iterative Synthetic Data Bootstrapping
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/spend_wisely_maximizing_post-training_gains_in_iterative_synthetic_data_bootstra/](https://papernotes.org/NeurIPS2025/self_supervised/spend_wisely_maximizing_post-training_gains_in_iterative_synthetic_data_bootstra/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2501.18962](https://arxiv.org/abs/2501.18962)  
 **作者**: Pu Yang (Peking University), Yunzhen Feng (NYU), Ziyuan Chen (Peking University), Yuhang Wu (UC Berkeley), Zhuoyuan Li (NUS)  

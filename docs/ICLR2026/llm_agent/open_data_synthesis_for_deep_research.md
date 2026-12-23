@@ -13,8 +13,12 @@ tags:
   - "可验证 QA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/open_data_synthesis_for_deep_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open Data Synthesis for Deep Research
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/open_data_synthesis_for_deep_research/](https://papernotes.org/ICLR2026/llm_agent/open_data_synthesis_for_deep_research/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2c9TjRbAib](https://openreview.net/forum?id=2c9TjRbAib)  
 **代码**: 开源（论文称配套发布代码与数据集）  

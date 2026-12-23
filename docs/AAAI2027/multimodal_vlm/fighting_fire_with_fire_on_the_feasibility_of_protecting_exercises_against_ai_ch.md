@@ -12,8 +12,12 @@ tags:
   - "学术诚信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/fighting_fire_with_fire_on_the_feasibility_of_protecting_exercises_against_ai_ch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fighting Fire with Fire: On the Feasibility of Protecting Exercises Against AI Cheating
 
+**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/fighting_fire_with_fire_on_the_feasibility_of_protecting_exercises_against_ai_ch/](https://papernotes.org/AAAI2027/multimodal_vlm/fighting_fire_with_fire_on_the_feasibility_of_protecting_exercises_against_ai_ch/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2608.01112](https://arxiv.org/abs/2608.01112)  
 **领域**: 多模态VLM  

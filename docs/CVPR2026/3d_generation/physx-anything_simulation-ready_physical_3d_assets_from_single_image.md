@@ -13,8 +13,12 @@ tags:
   - "URDF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/physx-anything_simulation-ready_physical_3d_assets_from_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/physx-anything_simulation-ready_physical_3d_assets_from_single_image/](https://papernotes.org/CVPR2026/3d_generation/physx-anything_simulation-ready_physical_3d_assets_from_single_image/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_PhysX-Anything_Simulation-Ready_Physical_3D_Assets_from_Single_Image_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://physx-anything.github.io/）  

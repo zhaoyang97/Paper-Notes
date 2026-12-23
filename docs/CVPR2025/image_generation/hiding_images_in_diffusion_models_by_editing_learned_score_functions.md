@@ -13,8 +13,12 @@ tags:
   - "Score Function编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/hiding_images_in_diffusion_models_by_editing_learned_score_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hiding Images in Diffusion Models by Editing Learned Score Functions
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/hiding_images_in_diffusion_models_by_editing_learned_score_functions/](https://papernotes.org/CVPR2025/image_generation/hiding_images_in_diffusion_models_by_editing_learned_score_functions/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18459](https://arxiv.org/abs/2503.18459)  
 **代码**: [https://github.com/haoychen3/DMIH/](https://github.com/haoychen3/DMIH/)  

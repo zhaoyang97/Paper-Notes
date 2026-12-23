@@ -13,8 +13,12 @@ tags:
   - "软提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/understanding_prompt_tuning_and_in-context_learning_via_meta-learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Prompt Tuning and In-Context Learning via Meta-Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/understanding_prompt_tuning_and_in-context_learning_via_meta-learning/](https://papernotes.org/NeurIPS2025/interpretability/understanding_prompt_tuning_and_in-context_learning_via_meta-learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17010](https://arxiv.org/abs/2505.17010)  
 **代码**: [GitHub](https://github.com/google-deepmind/thunnini)  

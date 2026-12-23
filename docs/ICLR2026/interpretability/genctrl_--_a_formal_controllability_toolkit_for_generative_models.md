@@ -13,8 +13,12 @@ tags:
   - "黑盒生成模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/genctrl_--_a_formal_controllability_toolkit_for_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenCtrl — A Formal Controllability Toolkit for Generative Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/genctrl_--_a_formal_controllability_toolkit_for_generative_models/](https://papernotes.org/ICLR2026/interpretability/genctrl_--_a_formal_controllability_toolkit_for_generative_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HJTFgDYoLO](https://openreview.net/forum?id=HJTFgDYoLO)  
 **代码**: https://github.com/apple/ml-genctrl  

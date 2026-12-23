@@ -13,8 +13,12 @@ tags:
   - "自动驾驶安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/perception_characteristics_distance_measuring_stability_and_robustness_of_percep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perception Characteristics Distance: Measuring Stability and Robustness of Perception System in Dynamic Conditions under a Certain Decision Rule
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/perception_characteristics_distance_measuring_stability_and_robustness_of_percep/](https://papernotes.org/CVPR2026/autonomous_driving/perception_characteristics_distance_measuring_stability_and_robustness_of_percep/)  
 **会议**: CVPR2026  
 **arXiv**: [2506.09217](https://arxiv.org/abs/2506.09217)  
 **代码**: [datadrivenwheels/PCD_Python](https://github.com/datadrivenwheels/PCD_Python)  

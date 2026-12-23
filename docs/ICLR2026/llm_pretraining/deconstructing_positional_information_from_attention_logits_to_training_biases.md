@@ -13,8 +13,12 @@ tags:
   - "单头沉积模式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/deconstructing_positional_information_from_attention_logits_to_training_biases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deconstructing Positional Information: From Attention Logits to Training Biases
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/deconstructing_positional_information_from_attention_logits_to_training_biases/](https://papernotes.org/ICLR2026/llm_pretraining/deconstructing_positional_information_from_attention_logits_to_training_biases/)  
 **会议**: ICLR2026  
 **arXiv**: [2505.13027](https://arxiv.org/abs/2505.13027)  
 **代码**: 待确认  

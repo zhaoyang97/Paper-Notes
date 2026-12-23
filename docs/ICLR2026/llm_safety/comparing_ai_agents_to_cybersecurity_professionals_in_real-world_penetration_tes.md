@@ -13,8 +13,12 @@ tags:
   - "危险能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/comparing_ai_agents_to_cybersecurity_professionals_in_real-world_penetration_tes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparing AI Agents to Cybersecurity Professionals in Real-World Penetration Testing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/comparing_ai_agents_to_cybersecurity_professionals_in_real-world_penetration_tes/](https://papernotes.org/ICLR2026/llm_safety/comparing_ai_agents_to_cybersecurity_professionals_in_real-world_penetration_tes/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Us00XndbVi](https://openreview.net/forum?id=Us00XndbVi)  
 **代码**: https://github.com/Stanford-Trinity/ARTEMIS  

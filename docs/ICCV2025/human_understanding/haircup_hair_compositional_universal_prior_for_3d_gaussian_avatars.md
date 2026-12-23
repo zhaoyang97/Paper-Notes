@@ -13,8 +13,12 @@ tags:
   - "虚拟人头"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/haircup_hair_compositional_universal_prior_for_3d_gaussian_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HairCUP: Hair Compositional Universal Prior for 3D Gaussian Avatars
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/haircup_hair_compositional_universal_prior_for_3d_gaussian_avatars/](https://papernotes.org/ICCV2025/human_understanding/haircup_hair_compositional_universal_prior_for_3d_gaussian_avatars/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.19481](https://arxiv.org/abs/2507.19481)  
 **代码**: 无（有项目主页）  

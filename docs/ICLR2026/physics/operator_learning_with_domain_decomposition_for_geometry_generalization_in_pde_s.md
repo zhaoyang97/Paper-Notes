@@ -13,8 +13,12 @@ tags:
   - "数据效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/operator_learning_with_domain_decomposition_for_geometry_generalization_in_pde_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Operator Learning with Domain Decomposition for Geometry Generalization in PDE Solving
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/operator_learning_with_domain_decomposition_for_geometry_generalization_in_pde_s/](https://papernotes.org/ICLR2026/physics/operator_learning_with_domain_decomposition_for_geometry_generalization_in_pde_s/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IxAnL4PRsg](https://openreview.net/forum?id=IxAnL4PRsg)  
 **代码**: https://github.com/questionstorer/sni  

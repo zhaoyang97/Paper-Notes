@@ -13,8 +13,12 @@ tags:
   - "TreeThinker"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/realhitbench_a_comprehensive_realistic_hierarchical_table_benchmark_for_evaluati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealHiTBench: A Comprehensive Realistic Hierarchical Table Benchmark for Evaluating LLM-Based Table Analysis
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/realhitbench_a_comprehensive_realistic_hierarchical_table_benchmark_for_evaluati/](https://papernotes.org/ACL2025/llm_evaluation/realhitbench_a_comprehensive_realistic_hierarchical_table_benchmark_for_evaluati/)  
 **会议**: ACL2025  
 **arXiv**: [2506.13405](https://arxiv.org/abs/2506.13405)  
 **代码**: [cspzyy/RealHiTBench](https://github.com/cspzyy/RealHiTBench)  

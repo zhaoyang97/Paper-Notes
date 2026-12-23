@@ -9,8 +9,12 @@ tags:
   - 表征学习
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAIL: Assessing and Learning Alignment of Unimodal Vision and Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_models/](https://papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_models/)  
 **会议**: CVPR 2025  
 **机构**: Mila / Université de Montréal  
 **关键词**: 视觉语言对齐、对比学习、DINOv2、NV-Embed  

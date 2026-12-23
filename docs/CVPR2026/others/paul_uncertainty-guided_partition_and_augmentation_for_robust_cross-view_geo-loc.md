@@ -12,8 +12,12 @@ tags:
   - "协同训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/paul_uncertainty-guided_partition_and_augmentation_for_robust_cross-view_geo-loc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAUL: Uncertainty-Guided Partition and Augmentation for Robust Cross-View Geo-Localization under Noisy Correspondence
 
+**网页版**: [https://papernotes.org/CVPR2026/others/paul_uncertainty-guided_partition_and_augmentation_for_robust_cross-view_geo-loc/](https://papernotes.org/CVPR2026/others/paul_uncertainty-guided_partition_and_augmentation_for_robust_cross-view_geo-loc/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PAUL_Uncertainty-Guided_Partition_and_Augmentation_for_Robust_Cross-View_Geo-Localization_under_CVPR_2026_paper.html)  
 **代码**: 无  

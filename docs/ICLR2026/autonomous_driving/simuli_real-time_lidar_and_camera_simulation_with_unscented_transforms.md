@@ -13,8 +13,12 @@ tags:
   - "多传感器重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/simuli_real-time_lidar_and_camera_simulation_with_unscented_transforms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimULi: Real-Time LiDAR and Camera Simulation with Unscented Transforms
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/simuli_real-time_lidar_and_camera_simulation_with_unscented_transforms/](https://papernotes.org/ICLR2026/autonomous_driving/simuli_real-time_lidar_and_camera_simulation_with_unscented_transforms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=osxP6FafPZ](https://openreview.net/forum?id=osxP6FafPZ)  
 **代码**: 无  

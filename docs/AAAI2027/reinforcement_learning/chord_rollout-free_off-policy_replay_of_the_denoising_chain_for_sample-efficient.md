@@ -12,8 +12,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/chord_rollout-free_off-policy_replay_of_the_denoising_chain_for_sample-efficient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/chord_rollout-free_off-policy_replay_of_the_denoising_chain_for_sample-efficient/](https://papernotes.org/AAAI2027/reinforcement_learning/chord_rollout-free_off-policy_replay_of_the_denoising_chain_for_sample-efficient/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.02746](https://arxiv.org/abs/2612.02746)  
 **领域**: 强化学习  

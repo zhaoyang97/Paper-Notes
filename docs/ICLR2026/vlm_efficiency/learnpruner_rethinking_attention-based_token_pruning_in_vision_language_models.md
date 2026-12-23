@@ -12,8 +12,12 @@ tags:
   - "Inference Acceleration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/learnpruner_rethinking_attention-based_token_pruning_in_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LearnPruner: Rethinking Attention-based Token Pruning in Vision Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/learnpruner_rethinking_attention-based_token_pruning_in_vision_language_models/](https://papernotes.org/ICLR2026/vlm_efficiency/learnpruner_rethinking_attention-based_token_pruning_in_vision_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dxb6gBJHby](https://openreview.net/forum?id=Dxb6gBJHby)  
 **代码**: 作者承诺开源（截至笔记暂未放出）  

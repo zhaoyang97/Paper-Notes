@@ -7,7 +7,12 @@ tags:
   - "多语言/翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multilingual_mt/sasft_sparse_autoencoder-guided_supervised_finetuning_to_mitigate_unexpected_cod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SASFT: Sparse Autoencoder-guided Supervised Finetuning to Mitigate Unexpected Code-Switching in LLMs
+
+**网页版**: [https://papernotes.org/ICLR2026/multilingual_mt/sasft_sparse_autoencoder-guided_supervised_finetuning_to_mitigate_unexpected_cod/](https://papernotes.org/ICLR2026/multilingual_mt/sasft_sparse_autoencoder-guided_supervised_finetuning_to_mitigate_unexpected_cod/)  
 
 ## 基本信息
 

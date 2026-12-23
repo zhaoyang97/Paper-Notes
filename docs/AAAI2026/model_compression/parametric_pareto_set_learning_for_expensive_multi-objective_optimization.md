@@ -13,8 +13,12 @@ tags:
   - "参数化多目标优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/parametric_pareto_set_learning_for_expensive_multi-objective_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parametric Pareto Set Learning for Expensive Multi-Objective Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/parametric_pareto_set_learning_for_expensive_multi-objective_optimization/](https://papernotes.org/AAAI2026/model_compression/parametric_pareto_set_learning_for_expensive_multi-objective_optimization/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.05815](https://arxiv.org/abs/2511.05815)  
 **代码**: 无  

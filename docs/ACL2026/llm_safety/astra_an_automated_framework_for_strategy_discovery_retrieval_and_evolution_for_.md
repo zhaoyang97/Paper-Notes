@@ -13,8 +13,12 @@ tags:
   - "黑盒红队"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/astra_an_automated_framework_for_strategy_discovery_retrieval_and_evolution_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASTRA: An Automated Framework for Strategy Discovery, Retrieval, and Evolution for Jailbreaking LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/astra_an_automated_framework_for_strategy_discovery_retrieval_and_evolution_for_/](https://papernotes.org/ACL2026/llm_safety/astra_an_automated_framework_for_strategy_discovery_retrieval_and_evolution_for_/)  
 **会议**: ACL 2026  
 **arXiv**: [2511.02356](https://arxiv.org/abs/2511.02356)  
 **代码**: 无  

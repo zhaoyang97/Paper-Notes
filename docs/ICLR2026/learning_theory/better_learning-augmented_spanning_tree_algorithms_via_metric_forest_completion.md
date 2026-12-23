@@ -13,8 +13,12 @@ tags:
   - "近似算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/better_learning-augmented_spanning_tree_algorithms_via_metric_forest_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better Learning-Augmented Spanning Tree Algorithms via Metric Forest Completion
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/better_learning-augmented_spanning_tree_algorithms_via_metric_forest_completion/](https://papernotes.org/ICLR2026/learning_theory/better_learning-augmented_spanning_tree_algorithms_via_metric_forest_completion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TWmS4o41oA](https://openreview.net/forum?id=TWmS4o41oA)  
 **代码**: 待确认（基于前作 MFC-Approx 的开源 C++ 实现扩展）  

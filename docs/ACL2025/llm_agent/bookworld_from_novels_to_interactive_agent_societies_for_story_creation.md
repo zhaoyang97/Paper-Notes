@@ -13,8 +13,12 @@ tags:
   - "虚拟世界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/bookworld_from_novels_to_interactive_agent_societies_for_story_creation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BookWorld: From Novels to Interactive Agent Societies for Story Creation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/bookworld_from_novels_to_interactive_agent_societies_for_story_creation/](https://papernotes.org/ACL2025/llm_agent/bookworld_from_novels_to_interactive_agent_societies_for_story_creation/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.14538](https://arxiv.org/abs/2504.14538)  
 **代码**: [https://bookworld2025.github.io/](https://bookworld2025.github.io/)  

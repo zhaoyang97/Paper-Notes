@@ -13,8 +13,12 @@ tags:
   - "无训练VLM推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/error_notebook-guided_training-free_part_retrieval_in_3d_cad_assemblies_via_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Error Notebook-Guided, Training-Free Part Retrieval in 3D CAD Assemblies via Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/error_notebook-guided_training-free_part_retrieval_in_3d_cad_assemblies_via_visi/](https://papernotes.org/ICLR2026/multimodal_vlm/error_notebook-guided_training-free_part_retrieval_in_3d_cad_assemblies_via_visi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.01350](https://arxiv.org/abs/2509.01350)  
 **代码**: 无  

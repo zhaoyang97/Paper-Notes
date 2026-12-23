@@ -13,8 +13,12 @@ tags:
   - "training acceleration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/fastdinov2_frequency_based_curriculum_learning_improves_robustness_and_training_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastDINOv2: Frequency Based Curriculum Learning Improves Robustness and Training Speed
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/fastdinov2_frequency_based_curriculum_learning_improves_robustness_and_training_/](https://papernotes.org/NeurIPS2025/interpretability/fastdinov2_frequency_based_curriculum_learning_improves_robustness_and_training_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.03779](https://arxiv.org/abs/2507.03779)  
 **代码**: 有 (github.com/KevinZ0217/fast_dinov2)  

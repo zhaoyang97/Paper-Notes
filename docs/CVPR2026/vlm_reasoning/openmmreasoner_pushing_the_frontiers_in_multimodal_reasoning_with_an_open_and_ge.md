@@ -13,8 +13,12 @@ tags:
   - "GSPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/openmmreasoner_pushing_the_frontiers_in_multimodal_reasoning_with_an_open_and_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenMMReasoner: Pushing the Frontiers in Multimodal Reasoning with an Open and General Recipe
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/openmmreasoner_pushing_the_frontiers_in_multimodal_reasoning_with_an_open_and_ge/](https://papernotes.org/CVPR2026/vlm_reasoning/openmmreasoner_pushing_the_frontiers_in_multimodal_reasoning_with_an_open_and_ge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_OpenMMReasoner_Pushing_the_Frontiers_in_Multimodal_Reasoning_with_an_Open_CVPR_2026_paper.html)  
 **代码**: https://github.com/EvolvingLMMsLab/OpenMMReasoner  

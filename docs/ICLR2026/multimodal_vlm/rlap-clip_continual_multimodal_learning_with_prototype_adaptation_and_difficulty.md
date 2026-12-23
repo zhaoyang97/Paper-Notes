@@ -13,8 +13,12 @@ tags:
   - "混合专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/rlap-clip_continual_multimodal_learning_with_prototype_adaptation_and_difficulty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLAP-CLIP: Continual Multimodal Learning with Prototype Adaptation and Difficulty-Aware Routing
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/rlap-clip_continual_multimodal_learning_with_prototype_adaptation_and_difficulty/](https://papernotes.org/ICLR2026/multimodal_vlm/rlap-clip_continual_multimodal_learning_with_prototype_adaptation_and_difficulty/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rMHZfCznhZ](https://openreview.net/forum?id=rMHZfCznhZ)  
 **代码**: 待确认  

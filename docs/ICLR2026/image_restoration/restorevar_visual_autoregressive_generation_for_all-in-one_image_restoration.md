@@ -13,8 +13,12 @@ tags:
   - "生成式恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/restorevar_visual_autoregressive_generation_for_all-in-one_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RestoreVAR: Visual Autoregressive Generation for All-in-One Image Restoration
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/restorevar_visual_autoregressive_generation_for_all-in-one_image_restoration/](https://papernotes.org/ICLR2026/image_restoration/restorevar_visual_autoregressive_generation_for_all-in-one_image_restoration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yvXtCn2zfz](https://openreview.net/forum?id=yvXtCn2zfz)  
 **代码**: 暂未公开  

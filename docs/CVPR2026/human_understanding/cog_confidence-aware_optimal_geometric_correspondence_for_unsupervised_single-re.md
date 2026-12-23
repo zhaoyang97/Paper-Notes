@@ -14,8 +14,12 @@ tags:
   - "视觉基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/cog_confidence-aware_optimal_geometric_correspondence_for_unsupervised_single-re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COG: Confidence-aware Optimal Geometric Correspondence for Unsupervised Single-reference Novel Object Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/cog_confidence-aware_optimal_geometric_correspondence_for_unsupervised_single-re/](https://papernotes.org/CVPR2026/human_understanding/cog_confidence-aware_optimal_geometric_correspondence_for_unsupervised_single-re/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.00493](https://arxiv.org/abs/2603.00493)  
 **代码**: [YC-Che/COG](https://github.com/YC-Che/COG)  

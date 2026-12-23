@@ -13,8 +13,12 @@ tags:
   - "CroCo"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/mum_multi-view_masked_image_modeling_for_3d_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuM: Multi-View Masked Image Modeling for 3D Vision
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/mum_multi-view_masked_image_modeling_for_3d_vision/](https://papernotes.org/CVPR2026/self_supervised/mum_multi-view_masked_image_modeling_for_3d_vision/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nordstrom_MuM_Multi-View_Masked_Image_Modeling_for_3D_Vision_CVPR_2026_paper.html)  
 **代码**: https://github.com/davnords/mum  

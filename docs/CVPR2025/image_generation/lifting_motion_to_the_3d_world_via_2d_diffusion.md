@@ -13,8 +13,12 @@ tags:
   - "无3D监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/lifting_motion_to_the_3d_world_via_2d_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lifting Motion to the 3D World via 2D Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/lifting_motion_to_the_3d_world_via_2d_diffusion/](https://papernotes.org/CVPR2025/image_generation/lifting_motion_to_the_3d_world_via_2d_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18808](https://arxiv.org/abs/2411.18808)  
 **代码**: 无  

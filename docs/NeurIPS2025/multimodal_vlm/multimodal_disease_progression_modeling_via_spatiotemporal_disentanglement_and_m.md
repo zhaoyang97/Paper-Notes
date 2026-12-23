@@ -13,8 +13,12 @@ tags:
   - "电子健康记录"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_disease_progression_modeling_via_spatiotemporal_disentanglement_and_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Disease Progression Modeling via Spatiotemporal Disentanglement and Multiscale Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_disease_progression_modeling_via_spatiotemporal_disentanglement_and_m/](https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_disease_progression_modeling_via_spatiotemporal_disentanglement_and_m/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.11112](https://arxiv.org/abs/2510.11112)  
 **代码**: [GitHub](https://github.com/Chenliu-svg/DiPro)  

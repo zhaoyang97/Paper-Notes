@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/social_computing/classifier-guided_clip_distillation_for_unsupervised_multi-label_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classifier-guided CLIP Distillation for Unsupervised Multi-label Classification
 
+**网页版**: [https://papernotes.org/CVPR2025/social_computing/classifier-guided_clip_distillation_for_unsupervised_multi-label_classification/](https://papernotes.org/CVPR2025/social_computing/classifier-guided_clip_distillation_for_unsupervised_multi-label_classification/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16873](https://arxiv.org/abs/2503.16873)  
 **代码**: [https://github.com/k0u-id/CCD](https://github.com/k0u-id/CCD)  

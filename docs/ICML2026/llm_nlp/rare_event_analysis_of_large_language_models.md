@@ -13,8 +13,12 @@ tags:
   - "LLM 安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/rare_event_analysis_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rare Event Analysis of Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/rare_event_analysis_of_large_language_models/](https://papernotes.org/ICML2026/llm_nlp/rare_event_analysis_of_large_language_models/)  
 **会议**: ICML2026 Oral Spotlight  
 **arXiv**: [2602.06791](https://arxiv.org/abs/2602.06791)  
 **代码**: 有（论文附录给出最小实现）  

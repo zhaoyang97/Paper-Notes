@@ -13,8 +13,12 @@ tags:
   - "查询-键对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_querykey_alignment_unlocks_latent_correct_answers_in_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Listening to the Wise Few: Query–Key Alignment Unlocks Latent Correct Answers in Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_querykey_alignment_unlocks_latent_correct_answers_in_l/](https://papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_querykey_alignment_unlocks_latent_correct_answers_in_l/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2410.02343](https://arxiv.org/abs/2410.02343)  
 **代码**: [https://github.com/applied-ai-institute/wise-few](https://github.com/applied-ai-institute/wise-few)  

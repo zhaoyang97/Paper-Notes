@@ -12,8 +12,12 @@ tags:
   - "字符级序列到序列"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/self_supervised/improving_low-resource_morphological_inflection_via_self-supervised_objectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Low-Resource Morphological Inflection via Self-Supervised Objectives
 
+**网页版**: [https://papernotes.org/ACL2025/self_supervised/improving_low-resource_morphological_inflection_via_self-supervised_objectives/](https://papernotes.org/ACL2025/self_supervised/improving_low-resource_morphological_inflection_via_self-supervised_objectives/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.05227](https://arxiv.org/abs/2506.05227)  
 **代码**: 无  

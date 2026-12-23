@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/helvipad_a_real-world_dataset_for_omnidirectional_stereo_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Helvipad: A Real-World Dataset for Omnidirectional Stereo Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/helvipad_a_real-world_dataset_for_omnidirectional_stereo_depth_estimation/](https://papernotes.org/CVPR2025/depth_stereo/helvipad_a_real-world_dataset_for_omnidirectional_stereo_depth_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18335](https://arxiv.org/abs/2411.18335)  
 **代码**: [https://vita-epfl.github.io/Helvipad/](https://vita-epfl.github.io/Helvipad/) (项目页面)  

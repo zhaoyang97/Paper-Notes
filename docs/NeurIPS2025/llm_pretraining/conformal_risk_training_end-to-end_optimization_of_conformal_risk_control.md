@@ -13,8 +13,12 @@ tags:
   - "端到端训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/conformal_risk_training_end-to-end_optimization_of_conformal_risk_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Risk Training: End-to-End Optimization of Conformal Risk Control
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/conformal_risk_training_end-to-end_optimization_of_conformal_risk_control/](https://papernotes.org/NeurIPS2025/llm_pretraining/conformal_risk_training_end-to-end_optimization_of_conformal_risk_control/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08748](https://arxiv.org/abs/2510.08748)  
 **代码**: 无（论文未提及）  

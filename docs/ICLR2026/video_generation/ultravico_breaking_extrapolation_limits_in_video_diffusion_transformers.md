@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/ultravico_breaking_extrapolation_limits_in_video_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UltraViCo: Breaking Extrapolation Limits in Video Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/ultravico_breaking_extrapolation_limits_in_video_diffusion_transformers/](https://papernotes.org/ICLR2026/video_generation/ultravico_breaking_extrapolation_limits_in_video_diffusion_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fLLCmC53u9](https://openreview.net/forum?id=fLLCmC53u9)  
 **项目页**: [https://thu-ml.github.io/UltraViCo.github.io/](https://thu-ml.github.io/UltraViCo.github.io/)  

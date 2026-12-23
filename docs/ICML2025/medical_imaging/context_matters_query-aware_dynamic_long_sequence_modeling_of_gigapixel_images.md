@@ -13,8 +13,12 @@ tags:
   - "长序列建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/context_matters_query-aware_dynamic_long_sequence_modeling_of_gigapixel_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context Matters: Query-aware Dynamic Long Sequence Modeling of Gigapixel Images
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/context_matters_query-aware_dynamic_long_sequence_modeling_of_gigapixel_images/](https://papernotes.org/ICML2025/medical_imaging/context_matters_query-aware_dynamic_long_sequence_modeling_of_gigapixel_images/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.18984](https://arxiv.org/abs/2501.18984)  
 **代码**: 有（GitHub）  

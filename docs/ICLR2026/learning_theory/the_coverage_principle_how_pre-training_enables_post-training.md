@@ -15,8 +15,12 @@ tags:
   - "泛化分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_coverage_principle_how_pre-training_enables_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Coverage Principle: How Pre-Training Enables Post-Training
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_coverage_principle_how_pre-training_enables_post-training/](https://papernotes.org/ICLR2026/learning_theory/the_coverage_principle_how_pre-training_enables_post-training/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AUXvYQlQLZ](https://openreview.net/forum?id=AUXvYQlQLZ)  
 **代码**: 随论文 supplementary material 提供（含 Figure 1/2 复现脚本）  

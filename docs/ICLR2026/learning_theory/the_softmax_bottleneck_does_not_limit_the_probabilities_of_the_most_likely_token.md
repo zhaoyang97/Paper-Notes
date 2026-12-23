@@ -14,8 +14,12 @@ tags:
   - "嵌入维度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_softmax_bottleneck_does_not_limit_the_probabilities_of_the_most_likely_token/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Softmax Bottleneck Does Not Limit the Probabilities of the Most Likely Tokens
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_softmax_bottleneck_does_not_limit_the_probabilities_of_the_most_likely_token/](https://papernotes.org/ICLR2026/learning_theory/the_softmax_bottleneck_does_not_limit_the_probabilities_of_the_most_likely_token/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DgJqQk6y19](https://openreview.net/forum?id=DgJqQk6y19)  
 **代码**: https://github.com/ronenbasri/The-Softmax-Bottleneck-Does-Not-Limit-the-Probabilities-of-the-Most-Likely-Tokens  

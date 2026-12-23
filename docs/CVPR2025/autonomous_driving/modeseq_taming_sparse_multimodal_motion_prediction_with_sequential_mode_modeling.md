@@ -13,8 +13,12 @@ tags:
   - "轨迹多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/modeseq_taming_sparse_multimodal_motion_prediction_with_sequential_mode_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ModeSeq: Taming Sparse Multimodal Motion Prediction with Sequential Mode Modeling
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/modeseq_taming_sparse_multimodal_motion_prediction_with_sequential_mode_modeling/](https://papernotes.org/CVPR2025/autonomous_driving/modeseq_taming_sparse_multimodal_motion_prediction_with_sequential_mode_modeling/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.11911](https://arxiv.org/abs/2411.11911)  
 **代码**: 无  

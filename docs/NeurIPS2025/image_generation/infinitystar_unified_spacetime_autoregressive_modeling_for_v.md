@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/infinitystar_unified_spacetime_autoregressive_modeling_for_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfinityStar: Unified Spacetime AutoRegressive Modeling for Visual Generation
+
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/infinitystar_unified_spacetime_autoregressive_modeling_for_v/](https://papernotes.org/NeurIPS2025/image_generation/infinitystar_unified_spacetime_autoregressive_modeling_for_v/)  
 
 ## 基本信息
 - **arXiv**: 2511.04675

@@ -13,8 +13,12 @@ tags:
   - "LLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/toolhop_multi_hop_tool_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolHop: A Query-Driven Benchmark for Evaluating Large Language Models in Multi-Hop Tool Use
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/toolhop_multi_hop_tool_use/](https://papernotes.org/ACL2025/llm_agent/toolhop_multi_hop_tool_use/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.02506](https://arxiv.org/abs/2501.02506)  
 **代码**: [https://huggingface.co/datasets/bytedance-research/ToolHop](https://huggingface.co/datasets/bytedance-research/ToolHop)  

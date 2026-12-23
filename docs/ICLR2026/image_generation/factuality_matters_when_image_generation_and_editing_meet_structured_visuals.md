@@ -12,8 +12,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/factuality_matters_when_image_generation_and_editing_meet_structured_visuals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factuality Matters: When Image Generation and Editing Meet Structured Visuals
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/factuality_matters_when_image_generation_and_editing_meet_structured_visuals/](https://papernotes.org/ICLR2026/image_generation/factuality_matters_when_image_generation_and_editing_meet_structured_visuals/)  
 **会议**: ICLR2026  
 **arXiv**: [2510.05091](https://arxiv.org/abs/2510.05091)  
 **代码**: [structvisuals.github.io](https://structvisuals.github.io)  

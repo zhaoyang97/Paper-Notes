@@ -7,7 +7,12 @@ tags:
   - "医学图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/small_but_mighty_dynamic_wavelet_expert-guided_fine-tuning_of_large-scale_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small but Mighty: Dynamic Wavelet Expert-Guided Fine-Tuning of Large-Scale Models for Optical Remote Sensing Object Segmentation
+
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/small_but_mighty_dynamic_wavelet_expert-guided_fine-tuning_of_large-scale_models/](https://papernotes.org/AAAI2026/medical_imaging/small_but_mighty_dynamic_wavelet_expert-guided_fine-tuning_of_large-scale_models/)  
 
 ## 论文信息
 

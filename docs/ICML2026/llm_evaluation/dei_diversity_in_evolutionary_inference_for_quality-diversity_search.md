@@ -13,8 +13,12 @@ tags:
   - "程序合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/dei_diversity_in_evolutionary_inference_for_quality-diversity_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEI: Diversity in Evolutionary Inference for Quality-Diversity Search
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/dei_diversity_in_evolutionary_inference_for_quality-diversity_search/](https://papernotes.org/ICML2026/llm_evaluation/dei_diversity_in_evolutionary_inference_for_quality-diversity_search/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.27130](https://arxiv.org/abs/2605.27130)  
 **代码**: 基于 SakanaAI/drq 开源实现扩展，论文承诺随论文发布  

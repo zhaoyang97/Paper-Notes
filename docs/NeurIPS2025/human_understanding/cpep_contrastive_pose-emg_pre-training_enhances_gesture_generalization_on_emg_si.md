@@ -14,8 +14,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/cpep_contrastive_pose-emg_pre-training_enhances_gesture_generalization_on_emg_si/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CPEP: Contrastive Pose-EMG Pre-training Enhances Gesture Generalization on EMG Signals
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/cpep_contrastive_pose-emg_pre-training_enhances_gesture_generalization_on_emg_si/](https://papernotes.org/NeurIPS2025/human_understanding/cpep_contrastive_pose-emg_pre-training_enhances_gesture_generalization_on_emg_si/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.04699](https://arxiv.org/abs/2509.04699)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/2ndmatch_finetuning_pruned_diffusion_models_via_second-order_jacobian_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 2ndMatch: Finetuning Pruned Diffusion Models via Second-Order Jacobian Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/2ndmatch_finetuning_pruned_diffusion_models_via_second-order_jacobian_matching/](https://papernotes.org/CVPR2026/image_generation/2ndmatch_finetuning_pruned_diffusion_models_via_second-order_jacobian_matching/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.05398](https://arxiv.org/abs/2506.05398)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "证据链推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/medtvt-r1_a_multimodal_llm_empowering_medical_reasoning_and_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedTVT-R1: A Multimodal LLM Empowering Medical Reasoning and Diagnosis
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/medtvt-r1_a_multimodal_llm_empowering_medical_reasoning_and_diagnosis/](https://papernotes.org/CVPR2026/medical_imaging/medtvt-r1_a_multimodal_llm_empowering_medical_reasoning_and_diagnosis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MedTVT-R1_A_Multimodal_LLM_Empowering_Medical_Reasoning_and_Diagnosis_CVPR_2026_paper.html)  
 **代码**: https://github.com/keke-nice/MedTVT-R1 （有）  

@@ -13,8 +13,12 @@ tags:
   - "用户嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/drive_my_way_preference_alignment_of_vision-language-action_model_for_personaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Drive My Way: Preference Alignment of Vision-Language-Action Model for Personalized Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/drive_my_way_preference_alignment_of_vision-language-action_model_for_personaliz/](https://papernotes.org/CVPR2026/autonomous_driving/drive_my_way_preference_alignment_of_vision-language-action_model_for_personaliz/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25740](https://arxiv.org/abs/2603.25740)  
 **代码**: [https://dmw-cvpr.github.io/](https://dmw-cvpr.github.io/)  

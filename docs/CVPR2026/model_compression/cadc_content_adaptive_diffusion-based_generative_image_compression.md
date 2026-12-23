@@ -13,8 +13,12 @@ tags:
   - "文本条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/cadc_content_adaptive_diffusion-based_generative_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CADC: Content Adaptive Diffusion-Based Generative Image Compression
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/cadc_content_adaptive_diffusion-based_generative_image_compression/](https://papernotes.org/CVPR2026/model_compression/cadc_content_adaptive_diffusion-based_generative_image_compression/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sheng_CADC_Content_Adaptive_Diffusion-Based_Generative_Image_Compression_CVPR_2026_paper.html)  
 **代码**: 未公开（论文未提供）  

@@ -13,8 +13,12 @@ tags:
   - "临床教育"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PatientSim: A Persona-Driven Simulator for Realistic Doctor-Patient Interactions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions/](https://papernotes.org/NeurIPS2025/medical_nlp/patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.17818](https://arxiv.org/abs/2505.17818)  
 **作者**: Daeun Kyung, Hyunseung Chung, Seongsu Bae, Jiho Kim (KAIST), Jae Ho Sohn (UCSF), Taerim Kim (Samsung Medical Center), Soo Kyung Kim (Ewha Womans University), Edward Choi (KAIST)  

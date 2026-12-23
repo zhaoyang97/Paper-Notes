@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/towards_effective_federated_graph_foundation_model_via_mitigating_knowledge_enta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Effective Federated Graph Foundation Model via Mitigating Knowledge Entanglement
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/towards_effective_federated_graph_foundation_model_via_mitigating_knowledge_enta/](https://papernotes.org/NeurIPS2025/model_compression/towards_effective_federated_graph_foundation_model_via_mitigating_knowledge_enta/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12684](https://arxiv.org/abs/2505.12684)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "最小二乘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/ssr-merge_subspace_signal_routing_for_training-free_lora_merging_in_diffusion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSR-Merge: Subspace Signal Routing for Training-Free LoRA Merging in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/ssr-merge_subspace_signal_routing_for_training-free_lora_merging_in_diffusion_mo/](https://papernotes.org/ICML2026/model_compression/ssr-merge_subspace_signal_routing_for_training-free_lora_merging_in_diffusion_mo/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.10617](https://arxiv.org/abs/2606.10617)  
 **代码**: https://github.com/nagara214/SSR-Merge  

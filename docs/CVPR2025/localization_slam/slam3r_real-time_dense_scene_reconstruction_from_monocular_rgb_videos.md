@@ -13,8 +13,12 @@ tags:
   - "视频重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLAM3R: Real-Time Dense Scene Reconstruction from Monocular RGB Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/](https://papernotes.org/CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09401](https://arxiv.org/abs/2412.09401)  
 **代码**: [GitHub](https://github.com/PKU-VCL-3DV/SLAM3R)  

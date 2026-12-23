@@ -13,8 +13,12 @@ tags:
   - "W4A16 量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/finrag-12b_a_production-validated_recipe_for_grounded_question_answering_in_bank/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinRAG-12B: A Production-Validated Recipe for Grounded Question Answering in Banking
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/finrag-12b_a_production-validated_recipe_for_grounded_question_answering_in_bank/](https://papernotes.org/ACL2026/information_retrieval/finrag-12b_a_production-validated_recipe_for_grounded_question_answering_in_bank/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.05482](https://arxiv.org/abs/2605.05482)  
 **代码**: 未开源 (Stage 1 可基于 RAG-v1 复现)  

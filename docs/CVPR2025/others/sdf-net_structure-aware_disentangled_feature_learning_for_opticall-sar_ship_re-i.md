@@ -12,8 +12,12 @@ tags:
   - "梯度能量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/sdf-net_structure-aware_disentangled_feature_learning_for_opticall-sar_ship_re-i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDF-Net: Structure-Aware Disentangled Feature Learning for Optical–SAR Ship Re-Identification
 
+**网页版**: [https://papernotes.org/CVPR2025/others/sdf-net_structure-aware_disentangled_feature_learning_for_opticall-sar_ship_re-i/](https://papernotes.org/CVPR2025/others/sdf-net_structure-aware_disentangled_feature_learning_for_opticall-sar_ship_re-i/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12588](https://arxiv.org/abs/2603.12588)  
 **代码**: [GitHub](https://github.com/cfrfree/SDF-Net)  

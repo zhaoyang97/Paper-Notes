@@ -14,8 +14,12 @@ tags:
   - "策略博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/marshal_incentivizing_multi-agent_reasoning_via_self-play_with_strategic_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARSHAL: Incentivizing Multi-Agent Reasoning via Self-Play with Strategic LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/marshal_incentivizing_multi-agent_reasoning_via_self-play_with_strategic_llms/](https://papernotes.org/ICLR2026/llm_agent/marshal_incentivizing_multi-agent_reasoning_via_self-play_with_strategic_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GCd5v3ehmr](https://openreview.net/forum?id=GCd5v3ehmr)  
 **代码**: 已开源（Project Page + Code，见 OpenReview）  

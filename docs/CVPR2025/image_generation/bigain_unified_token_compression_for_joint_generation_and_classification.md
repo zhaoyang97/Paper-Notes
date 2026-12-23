@@ -13,8 +13,12 @@ tags:
   - "KV下采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/bigain_unified_token_compression_for_joint_generation_and_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiGain: Unified Token Compression for Joint Generation and Classification
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/bigain_unified_token_compression_for_joint_generation_and_classification/](https://papernotes.org/CVPR2025/image_generation/bigain_unified_token_compression_for_joint_generation_and_classification/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12240](https://arxiv.org/abs/2603.12240)  
 **代码**: [https://github.com/Greenoso/BiGain](https://github.com/Greenoso/BiGain)  

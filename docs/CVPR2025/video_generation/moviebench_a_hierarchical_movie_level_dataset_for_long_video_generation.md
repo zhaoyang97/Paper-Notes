@@ -13,8 +13,12 @@ tags:
   - "多场景叙事"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/moviebench_a_hierarchical_movie_level_dataset_for_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MovieBench: A Hierarchical Movie Level Dataset for Long Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/moviebench_a_hierarchical_movie_level_dataset_for_long_video_generation/](https://papernotes.org/CVPR2025/video_generation/moviebench_a_hierarchical_movie_level_dataset_for_long_video_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15262](https://arxiv.org/abs/2411.15262)  
 **代码**: [https://github.com/showlab/MovieBench](https://github.com/showlab/MovieBench)  

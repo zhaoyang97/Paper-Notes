@@ -14,8 +14,12 @@ tags:
   - "subtle errors"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/rise_error_inject_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RISE: Subtle Errors in Reasoning: Preference Learning via Error-injected Self-editing
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/rise_error_inject_preference/](https://papernotes.org/ACL2025/llm_alignment/rise_error_inject_preference/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.06638](https://arxiv.org/abs/2410.06638)  
 **代码**: [available](https://github.com)  

@@ -13,8 +13,12 @@ tags:
   - "闭式权重更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/llm-va_resolving_the_jailbreak-overrefusal_trade-off_via_vector_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-VA: Resolving the Jailbreak-Overrefusal Trade-off via Vector Alignment
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/llm-va_resolving_the_jailbreak-overrefusal_trade-off_via_vector_alignment/](https://papernotes.org/ACL2026/llm_safety/llm-va_resolving_the_jailbreak-overrefusal_trade-off_via_vector_alignment/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.19487](https://arxiv.org/abs/2601.19487)  
 **代码**: https://hotbento.github.io/LLM-VA-Web/  

@@ -13,8 +13,12 @@ tags:
   - "跨模态迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/better_together_leveraging_unpaired_multimodal_data_for_stronger_unimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better Together: Leveraging Unpaired Multimodal Data for Stronger Unimodal Models
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/better_together_leveraging_unpaired_multimodal_data_for_stronger_unimodal_models/](https://papernotes.org/ICLR2026/self_supervised/better_together_leveraging_unpaired_multimodal_data_for_stronger_unimodal_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5OIgg5YkC3](https://openreview.net/forum?id=5OIgg5YkC3)  
 **论文**: [Project Page](https://unpaired-multimodal.github.io/)  

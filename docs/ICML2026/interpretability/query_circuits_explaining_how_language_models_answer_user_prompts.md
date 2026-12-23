@@ -13,8 +13,12 @@ tags:
   - "归一化偏差忠实度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/query_circuits_explaining_how_language_models_answer_user_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query Circuits: Explaining How Language Models Answer User Prompts
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/query_circuits_explaining_how_language_models_answer_user_prompts/](https://papernotes.org/ICML2026/interpretability/query_circuits_explaining_how_language_models_answer_user_prompts/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.24808](https://arxiv.org/abs/2509.24808)  
 **代码**: https://tony10101105.github.io/query-circuit/ (项目页)  

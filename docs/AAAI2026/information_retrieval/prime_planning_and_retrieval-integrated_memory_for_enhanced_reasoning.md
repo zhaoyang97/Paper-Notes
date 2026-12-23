@@ -13,8 +13,12 @@ tags:
   - "规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/prime_planning_and_retrieval-integrated_memory_for_enhanced_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRIME: Planning and Retrieval-Integrated Memory for Enhanced Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/prime_planning_and_retrieval-integrated_memory_for_enhanced_reasoning/](https://papernotes.org/AAAI2026/information_retrieval/prime_planning_and_retrieval-integrated_memory_for_enhanced_reasoning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.22315](https://arxiv.org/abs/2509.22315)  
 **代码**: 有  

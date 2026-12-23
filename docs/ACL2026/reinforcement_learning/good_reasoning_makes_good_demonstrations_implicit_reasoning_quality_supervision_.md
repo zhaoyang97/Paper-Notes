@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/good_reasoning_makes_good_demonstrations_implicit_reasoning_quality_supervision_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Good Reasoning Makes Good Demonstrations: Implicit Reasoning Quality Supervision via In-Context Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/good_reasoning_makes_good_demonstrations_implicit_reasoning_quality_supervision_/](https://papernotes.org/ACL2026/reinforcement_learning/good_reasoning_makes_good_demonstrations_implicit_reasoning_quality_supervision_/)  
 **会议**: ACL2026  
 **arXiv**: [2603.09803](https://arxiv.org/abs/2603.09803)  
 **代码**: https://github.com/Mithas-114/IC-DAPO  

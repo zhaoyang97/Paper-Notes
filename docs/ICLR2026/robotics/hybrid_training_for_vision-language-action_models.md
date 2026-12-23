@@ -13,8 +13,12 @@ tags:
   - "模态变量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/hybrid_training_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Training for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/hybrid_training_for_vision-language-action_models/](https://papernotes.org/ICLR2026/robotics/hybrid_training_for_vision-language-action_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IBJtOltTbx](https://openreview.net/forum?id=IBJtOltTbx)  
 **代码**: 待确认  

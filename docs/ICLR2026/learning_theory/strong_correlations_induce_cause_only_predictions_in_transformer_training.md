@@ -14,8 +14,12 @@ tags:
   - "训练动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/strong_correlations_induce_cause_only_predictions_in_transformer_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strong Correlations Induce Cause Only Predictions in Transformer Training
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/strong_correlations_induce_cause_only_predictions_in_transformer_training/](https://papernotes.org/ICLR2026/learning_theory/strong_correlations_induce_cause_only_predictions_in_transformer_training/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z8xjWmyQSZ](https://openreview.net/forum?id=z8xjWmyQSZ)  
 **领域**: 学习理论 / 训练动力学分析  

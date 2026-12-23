@@ -13,8 +13,12 @@ tags:
   - "单语LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/large_vocabulary_size_improves_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Vocabulary Size Improves Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/large_vocabulary_size_improves_large_language_models/](https://papernotes.org/ACL2025/llm_pretraining/large_vocabulary_size_improves_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.16508](https://arxiv.org/abs/2406.16508)  
 **代码**: 基于 Megatron-LM / SentencePiece  

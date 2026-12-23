@@ -13,8 +13,12 @@ tags:
   - "训练效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/weasel_out-of-domain_generalization_for_web_agents_via_importance-diversity_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weasel: 通过重要性-多样性数据选择实现 Web Agent 的域外泛化
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/weasel_out-of-domain_generalization_for_web_agents_via_importance-diversity_data/](https://papernotes.org/ICML2026/llm_agent/weasel_out-of-domain_generalization_for_web_agents_via_importance-diversity_data/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.20291](https://arxiv.org/abs/2605.20291)  
 **代码**: https://github.com/fatemehpesaran310/weasel  

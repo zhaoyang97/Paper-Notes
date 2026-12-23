@@ -13,8 +13,12 @@ tags:
   - "video representation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/bootstrap_your_own_views_masked_ego-exo_modeling_for_fine-grained_view-invariant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrap Your Own Views: Masked Ego-Exo Modeling for Fine-Grained View-Invariant Video Representations
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/bootstrap_your_own_views_masked_ego-exo_modeling_for_fine-grained_view-invariant/](https://papernotes.org/CVPR2025/video_understanding/bootstrap_your_own_views_masked_ego-exo_modeling_for_fine-grained_view-invariant/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19706](https://arxiv.org/abs/2503.19706)  
 **代码**: 无  

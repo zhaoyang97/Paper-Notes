@@ -13,8 +13,12 @@ tags:
   - "parameter-efficient fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/sage_spatial-visual_adaptive_graph_exploration_for_efficient_visual_place_recogn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGE: Spatial-visual Adaptive Graph Exploration for Efficient Visual Place Recognition
 
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/sage_spatial-visual_adaptive_graph_exploration_for_efficient_visual_place_recogn/](https://papernotes.org/ICLR2026/social_computing/sage_spatial-visual_adaptive_graph_exploration_for_efficient_visual_place_recogn/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25723](https://arxiv.org/abs/2509.25723)  
 **代码**: [https://github.com/chenshunpeng/SAGE](https://github.com/chenshunpeng/SAGE)  

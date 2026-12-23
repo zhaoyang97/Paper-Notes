@@ -13,8 +13,12 @@ tags:
   - "多模态条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/genmo_a_generalist_model_for_human_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GENMO: A GENeralist Model for Human MOtion
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/genmo_a_generalist_model_for_human_motion/](https://papernotes.org/ICCV2025/human_understanding/genmo_a_generalist_model_for_human_motion/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.01425](https://arxiv.org/abs/2505.01425)  
 **代码**: [项目页面](https://research.nvidia.com/labs/dair/genmo)  

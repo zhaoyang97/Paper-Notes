@@ -13,8 +13,12 @@ tags:
   - "视觉刺激设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/mindpilot_closed-loop_visual_stimulation_optimization_for_brain_modulation_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindPilot: Closed-loop Visual Stimulation Optimization for Brain Modulation with EEG-guided Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/mindpilot_closed-loop_visual_stimulation_optimization_for_brain_modulation_with_/](https://papernotes.org/ICLR2026/computational_biology/mindpilot_closed-loop_visual_stimulation_optimization_for_brain_modulation_with_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7jdmXx869Q](https://openreview.net/forum?id=7jdmXx869Q)  
 **代码**: [https://github.com/ncclab-sustech/MindPilot](https://github.com/ncclab-sustech/MindPilot)  

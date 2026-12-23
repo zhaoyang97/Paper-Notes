@@ -13,8 +13,12 @@ tags:
   - "推理时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/in-context_edit_enabling_instructional_image_editing_with_in-context_generation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ICEdit: Enabling Instructional Image Editing with In-Context Generation in Large Scale Diffusion Transformer
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/in-context_edit_enabling_instructional_image_editing_with_in-context_generation_/](https://papernotes.org/NeurIPS2025/image_generation/in-context_edit_enabling_instructional_image_editing_with_in-context_generation_/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2504.20690](https://arxiv.org/abs/2504.20690)  
 **代码**: [项目主页](https://river-zhang.github.io/ICEdit-gh-pages)  

@@ -13,8 +13,12 @@ tags:
   - "视觉RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/docseeker_long_document_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DocSeeker: Structured Visual Reasoning with Evidence Grounding for Long Document Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/docseeker_long_document_understanding/](https://papernotes.org/CVPR2026/vlm_reasoning/docseeker_long_document_understanding/)  
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2604.12812](https://arxiv.org/abs/2604.12812)  
 **代码**: [https://github.com/yh-hust/DocSeeker](https://github.com/yh-hust/DocSeeker)  

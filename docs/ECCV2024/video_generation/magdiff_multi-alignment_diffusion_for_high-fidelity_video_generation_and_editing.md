@@ -8,8 +8,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/magdiff_multi-alignment_diffusion_for_high-fidelity_video_generation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagDiff: Multi-Alignment Diffusion for High-Fidelity Video Generation and Editing
 
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/magdiff_multi-alignment_diffusion_for_high-fidelity_video_generation_and_editing/](https://papernotes.org/ECCV2024/video_generation/magdiff_multi-alignment_diffusion_for_high-fidelity_video_generation_and_editing/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.17338](https://arxiv.org/abs/2311.17338)  
 **领域**: 视频生成

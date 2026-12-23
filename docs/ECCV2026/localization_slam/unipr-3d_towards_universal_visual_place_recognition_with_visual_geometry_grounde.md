@@ -13,8 +13,12 @@ tags:
   - "序列匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/unipr-3d_towards_universal_visual_place_recognition_with_visual_geometry_grounde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPR-3D: Towards Universal Visual Place Recognition with Visual Geometry Grounded Transformer
 
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/unipr-3d_towards_universal_visual_place_recognition_with_visual_geometry_grounde/](https://papernotes.org/ECCV2026/localization_slam/unipr-3d_towards_universal_visual_place_recognition_with_visual_geometry_grounde/)  
 **会议**: ECCV2026  
 **arXiv**: [2512.21078](https://arxiv.org/abs/2512.21078)  
 **代码**: [https://github.com/dtc111111/UniPR-3D](https://github.com/dtc111111/UniPR-3D) (将开源)  

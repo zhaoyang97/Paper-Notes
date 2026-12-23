@@ -13,8 +13,12 @@ tags:
   - "几何编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vlm-3r_vision-language_models_augmented_with_instruction-aligned_3d_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM-3R: Vision-Language Models Augmented with Instruction-Aligned 3D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vlm-3r_vision-language_models_augmented_with_instruction-aligned_3d_reconstructi/](https://papernotes.org/CVPR2026/multimodal_vlm/vlm-3r_vision-language_models_augmented_with_instruction-aligned_3d_reconstructi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_VLM-3R_Vision-Language_Models_Augmented_with_Instruction-Aligned_3D_Reconstruction_CVPR_2026_paper.html)  
 **领域**: 多模态VLM  

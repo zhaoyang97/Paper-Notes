@@ -14,8 +14,12 @@ tags:
   - "代理校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/stepping_out_of_similar_semantic_space_for_open-vocabulary_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stepping Out of Similar Semantic Space for Open-Vocabulary Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/stepping_out_of_similar_semantic_space_for_open-vocabulary_segmentation/](https://papernotes.org/ICCV2025/segmentation/stepping_out_of_similar_semantic_space_for_open-vocabulary_segmentation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.16058](https://arxiv.org/abs/2506.16058)  
 **代码**: 未公开  

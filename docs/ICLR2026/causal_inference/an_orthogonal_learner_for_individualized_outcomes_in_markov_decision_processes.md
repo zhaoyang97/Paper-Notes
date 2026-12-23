@@ -13,8 +13,12 @@ tags:
   - "离线策略评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Orthogonal Learner for Individualized Outcomes in Markov Decision Processes
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/](https://papernotes.org/ICLR2026/causal_inference/an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.26429](https://arxiv.org/abs/2509.26429)  
 **代码**: [EmilJavurek/Orthogonal-Q-in-MDPs](https://github.com/EmilJavurek/Orthogonal-Q-in-MDPs)  

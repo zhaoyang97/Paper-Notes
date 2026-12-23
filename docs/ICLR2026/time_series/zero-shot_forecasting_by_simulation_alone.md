@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/zero-shot_forecasting_by_simulation_alone/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-shot Forecasting by Simulation Alone
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/zero-shot_forecasting_by_simulation_alone/](https://papernotes.org/ICLR2026/time_series/zero-shot_forecasting_by_simulation_alone/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZOLUTSU5gk](https://openreview.net/forum?id=ZOLUTSU5gk)  
 **代码**: 待确认  

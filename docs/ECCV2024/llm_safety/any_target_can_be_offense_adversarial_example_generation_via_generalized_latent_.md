@@ -13,8 +13,12 @@ tags:
   - "Feature Infection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any Target Can Be Offense: Adversarial Example Generation via Generalized Latent Infection
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/](https://papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12292](https://arxiv.org/abs/2407.12292)  
 **代码**: [https://github.com/VL-Group/GAKer](https://github.com/VL-Group/GAKer)  

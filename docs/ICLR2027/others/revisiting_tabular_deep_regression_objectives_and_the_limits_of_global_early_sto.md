@@ -12,8 +12,12 @@ tags:
   - "自适应平滑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Tabular Deep Regression: Objectives and the Limits of Global Early Stopping
 
+**网页版**: [https://papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/](https://papernotes.org/ICLR2027/others/revisiting_tabular_deep_regression_objectives_and_the_limits_of_global_early_sto/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.13909](https://arxiv.org/abs/2610.13909)  
 **OpenReview**: [https://openreview.net/forum?id=wfkAb1ORCz](https://openreview.net/forum?id=wfkAb1ORCz)  

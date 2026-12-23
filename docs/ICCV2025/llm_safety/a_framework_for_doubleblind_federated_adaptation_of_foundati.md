@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Framework for Double-Blind Federated Adaptation of Foundation Models
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/](https://papernotes.org/ICCV2025/llm_safety/a_framework_for_doubleblind_federated_adaptation_of_foundati/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.01289](https://arxiv.org/abs/2502.01289)  
 **代码**: [https://github.com/tnurbek/blindfed](https://github.com/tnurbek/blindfed)  

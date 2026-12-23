@@ -13,8 +13,12 @@ tags:
   - "高斯贝叶斯分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/two-way_is_better_than_one_bidirectional_alignment_with_cycle_consistency_for_ex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Way is Better Than One: Bidirectional Alignment with Cycle Consistency for Exemplar-Free Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/two-way_is_better_than_one_bidirectional_alignment_with_cycle_consistency_for_ex/](https://papernotes.org/ICLR2026/self_supervised/two-way_is_better_than_one_bidirectional_alignment_with_cycle_consistency_for_ex/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7UfZAxKo5K](https://openreview.net/forum?id=7UfZAxKo5K)  
 **代码**: https://github.com/HXuSz11/BiCyc_ICLR2026  

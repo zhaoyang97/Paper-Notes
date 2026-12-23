@@ -13,8 +13,12 @@ tags:
   - "场景级编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/can_ood_object_detectors_learn_from_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can OOD Object Detectors Learn from Foundation Models?
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/can_ood_object_detectors_learn_from_foundation_models/](https://papernotes.org/ECCV2024/object_detection/can_ood_object_detectors_learn_from_foundation_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.05162](https://arxiv.org/abs/2409.05162)  
 **代码**: [GitHub](https://github.com/CVMI-Lab/SyncOOD)  

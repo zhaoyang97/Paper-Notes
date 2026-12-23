@@ -14,8 +14,12 @@ tags:
   - "高层行为规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/driveagent-r1_advancing_vlm-based_autonomous_driving_with_active_perception_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveAgent-R1: Advancing VLM-based Autonomous Driving with Active Perception and Hybrid Thinking
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/driveagent-r1_advancing_vlm-based_autonomous_driving_with_active_perception_and_/](https://papernotes.org/ICLR2026/autonomous_driving/driveagent-r1_advancing_vlm-based_autonomous_driving_with_active_perception_and_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r2g8TV4nJy](https://openreview.net/forum?id=r2g8TV4nJy)  
 **项目主页**: [https://tsinghua-mars-lab.github.io/DriveAgent-R1/](https://tsinghua-mars-lab.github.io/DriveAgent-R1/)  

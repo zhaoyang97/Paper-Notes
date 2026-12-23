@@ -13,8 +13,12 @@ tags:
   - "程序修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/matchfixagent_language-agnostic_autonomous_repository-level_code_translation_val/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatchFixAgent: Language-Agnostic Autonomous Repository-Level Code Translation Validation and Repair
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/matchfixagent_language-agnostic_autonomous_repository-level_code_translation_val/](https://papernotes.org/ICML2026/code_intelligence/matchfixagent_language-agnostic_autonomous_repository-level_code_translation_val/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.16187](https://arxiv.org/abs/2509.16187)  
 **代码**: https://github.com/Intelligent-CAT-Lab (artifacts repository)  

@@ -13,8 +13,12 @@ tags:
   - "轨迹一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/ireasoner_trajectory-aware_intrinsic_reasoning_supervision_for_self-evolving_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iReasoner: Trajectory-Aware Intrinsic Reasoning Supervision for Self-Evolving Large Multimodal Models
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/ireasoner_trajectory-aware_intrinsic_reasoning_supervision_for_self-evolving_lar/](https://papernotes.org/ACL2026/vlm_reasoning/ireasoner_trajectory-aware_intrinsic_reasoning_supervision_for_self-evolving_lar/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2601.05877](https://arxiv.org/abs/2601.05877)  
 **代码**: 缓存文本仅写“Our code is available here”，未给出明确URL  

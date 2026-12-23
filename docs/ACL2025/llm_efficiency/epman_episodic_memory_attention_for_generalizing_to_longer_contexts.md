@@ -13,8 +13,12 @@ tags:
   - "retrieval-augmented generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/epman_episodic_memory_attention_for_generalizing_to_longer_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EpMAN: Episodic Memory AttentioN for Generalizing to Longer Contexts
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/epman_episodic_memory_attention_for_generalizing_to_longer_contexts/](https://papernotes.org/ACL2025/llm_efficiency/epman_episodic_memory_attention_for_generalizing_to_longer_contexts/)  
 **会议**: ACL 2025  
 **代码**: -  
 **领域**: 其他  

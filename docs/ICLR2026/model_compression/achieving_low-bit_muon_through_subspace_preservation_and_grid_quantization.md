@@ -13,8 +13,12 @@ tags:
   - "显存高效训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/achieving_low-bit_muon_through_subspace_preservation_and_grid_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Achieving low-bit Muon through subspace preservation and grid quantization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/achieving_low-bit_muon_through_subspace_preservation_and_grid_quantization/](https://papernotes.org/ICLR2026/model_compression/achieving_low-bit_muon_through_subspace_preservation_and_grid_quantization/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=g2l9bg9DWx](https://openreview.net/forum?id=g2l9bg9DWx)  
 **代码**: https://github.com/wuhuaijin/lowbit-Muon  

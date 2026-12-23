@@ -13,8 +13,12 @@ tags:
   - "大规模语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/score2instruct_scaling_up_video_quality-centric_instructions_via_automated_dimen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score2Instruct: Scaling Up Video Quality-Centric Instructions via Automated Dimension Scoring
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/score2instruct_scaling_up_video_quality-centric_instructions_via_automated_dimen/](https://papernotes.org/CVPR2026/image_generation/score2instruct_scaling_up_video_quality-centric_instructions_via_automated_dimen/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.21011](https://arxiv.org/abs/2506.21011)  
 **代码**: [https://github.com/KeiChiTse/S2I](https://github.com/KeiChiTse/S2I)  

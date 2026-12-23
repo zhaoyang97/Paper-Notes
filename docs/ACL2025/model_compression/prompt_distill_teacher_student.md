@@ -13,8 +13,12 @@ tags:
   - "文本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/prompt_distill_teacher_student/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt Candidates, then Distill: A Teacher-Student Framework for LLM-driven Data Annotation
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/prompt_distill_teacher_student/](https://papernotes.org/ACL2025/model_compression/prompt_distill_teacher_student/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03857](https://arxiv.org/abs/2506.03857)  
 **代码**: [有](https://github.com/MingxuanXia/CanDist)  

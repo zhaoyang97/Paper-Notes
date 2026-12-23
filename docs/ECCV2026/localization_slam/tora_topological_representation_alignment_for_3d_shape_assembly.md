@@ -13,8 +13,12 @@ tags:
   - "关系拓扑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/tora_topological_representation_alignment_for_3d_shape_assembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TORA: Topological Representation Alignment for 3D Shape Assembly
 
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/tora_topological_representation_alignment_for_3d_shape_assembly/](https://papernotes.org/ECCV2026/localization_slam/tora_topological_representation_alignment_for_3d_shape_assembly/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.04050](https://arxiv.org/abs/2604.04050)  
 **代码**: [https://nahyuklee.github.io/tora](https://nahyuklee.github.io/tora) （项目页）  

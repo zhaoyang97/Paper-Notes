@@ -13,8 +13,12 @@ tags:
   - "社会行为建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/resonance_learning_to_predict_social-aware_pedestrian_trajectories_as_co-vibrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resonance: Learning to Predict Social-Aware Pedestrian Trajectories as Co-Vibrations
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/resonance_learning_to_predict_social-aware_pedestrian_trajectories_as_co-vibrati/](https://papernotes.org/ICCV2025/autonomous_driving/resonance_learning_to_predict_social-aware_pedestrian_trajectories_as_co-vibrati/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.02447](https://arxiv.org/abs/2412.02447)  
 **代码**: [https://github.com/cocoon2wong/Re](https://github.com/cocoon2wong/Re)  

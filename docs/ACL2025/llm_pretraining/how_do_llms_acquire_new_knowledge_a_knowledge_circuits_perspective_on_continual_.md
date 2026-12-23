@@ -13,8 +13,12 @@ tags:
   - "相变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/how_do_llms_acquire_new_knowledge_a_knowledge_circuits_perspective_on_continual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Do LLMs Acquire New Knowledge? A Knowledge Circuits Perspective on Continual Pre-Training
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/how_do_llms_acquire_new_knowledge_a_knowledge_circuits_perspective_on_continual_/](https://papernotes.org/ACL2025/llm_pretraining/how_do_llms_acquire_new_knowledge_a_knowledge_circuits_perspective_on_continual_/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11196](https://arxiv.org/abs/2502.11196)  
 **代码**: [GitHub](https://github.com/zjunlp/DynamicKnowledgeCircuits)  

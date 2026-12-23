@@ -13,8 +13,12 @@ tags:
   - "子结构分组"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/isomorphic_pruning_for_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Isomorphic Pruning for Vision Models
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/isomorphic_pruning_for_vision_models/](https://papernotes.org/ECCV2024/model_compression/isomorphic_pruning_for_vision_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.04616](https://arxiv.org/abs/2407.04616)  
 **代码**: 有 ([https://github.com/VainF/Isomorphic-Pruning](https://github.com/VainF/Isomorphic-Pruning))  

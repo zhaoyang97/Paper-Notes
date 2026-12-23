@@ -13,8 +13,12 @@ tags:
   - "任务分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/interactive_and_expressive_code-augmented_planning_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive and Expressive Code-Augmented Planning with Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/interactive_and_expressive_code-augmented_planning_with_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/interactive_and_expressive_code-augmented_planning_with_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.13826](https://arxiv.org/abs/2411.13826)  
 **领域**: LLM/NLP  

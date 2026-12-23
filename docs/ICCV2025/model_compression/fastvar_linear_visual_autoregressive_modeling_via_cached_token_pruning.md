@@ -14,8 +14,12 @@ tags:
   - "cached token restoration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/fastvar_linear_visual_autoregressive_modeling_via_cached_token_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastVAR: Linear Visual Autoregressive Modeling via Cached Token Pruning
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/fastvar_linear_visual_autoregressive_modeling_via_cached_token_pruning/](https://papernotes.org/ICCV2025/model_compression/fastvar_linear_visual_autoregressive_modeling_via_cached_token_pruning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.23367](https://arxiv.org/abs/2503.23367)  
 **代码**: [https://github.com/csguoh/FastVAR](https://github.com/csguoh/FastVAR)  

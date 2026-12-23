@@ -15,8 +15,12 @@ tags:
   - "熵引导探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/medvr_annotation-free_medical_visual_reasoning_via_agentic_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedVR: Annotation-Free Medical Visual Reasoning via Agentic Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/medvr_annotation-free_medical_visual_reasoning_via_agentic_reinforcement_learnin/](https://papernotes.org/ICLR2026/vlm_reasoning/medvr_annotation-free_medical_visual_reasoning_via_agentic_reinforcement_learnin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cK35kNVm5r](https://openreview.net/forum?id=cK35kNVm5r)  
 **代码**: 待确认  

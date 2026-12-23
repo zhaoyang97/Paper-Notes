@@ -13,8 +13,12 @@ tags:
   - "行为正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/towards_efficient_and_expressive_offline_rl_via_flow-anchored_noise-conditioned_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Efficient and Expressive Offline RL via Flow-Anchored Noise-conditioned Q-Learning
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/towards_efficient_and_expressive_offline_rl_via_flow-anchored_noise-conditioned_/](https://papernotes.org/ICML2026/robotics/towards_efficient_and_expressive_offline_rl_via_flow-anchored_noise-conditioned_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01663](https://arxiv.org/abs/2605.01663)  
 **代码**: https://github.com/brianlsy98/FAN (有)  

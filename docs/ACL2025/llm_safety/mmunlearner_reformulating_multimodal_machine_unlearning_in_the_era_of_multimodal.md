@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/mmunlearner_reformulating_multimodal_machine_unlearning_in_the_era_of_multimodal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMUnlearner: Reformulating Multimodal Machine Unlearning in the Era of Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/mmunlearner_reformulating_multimodal_machine_unlearning_in_the_era_of_multimodal/](https://papernotes.org/ACL2025/llm_safety/mmunlearner_reformulating_multimodal_machine_unlearning_in_the_era_of_multimodal/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2502.11051](https://arxiv.org/abs/2502.11051)  
 **代码**: [https://github.com/Z1zs/MMUnlearner](https://github.com/Z1zs/MMUnlearner)  

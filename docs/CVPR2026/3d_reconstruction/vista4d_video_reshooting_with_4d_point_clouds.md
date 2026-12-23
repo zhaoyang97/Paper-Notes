@@ -13,8 +13,12 @@ tags:
   - "视频扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/vista4d_video_reshooting_with_4d_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vista4D: Video Reshooting with 4D Point Clouds
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/vista4d_video_reshooting_with_4d_point_clouds/](https://papernotes.org/CVPR2026/3d_reconstruction/vista4d_video_reshooting_with_4d_point_clouds/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.21915](https://arxiv.org/abs/2604.21915)  
 **代码**: https://eyeline-labs.github.io/Vista4D (项目主页)  

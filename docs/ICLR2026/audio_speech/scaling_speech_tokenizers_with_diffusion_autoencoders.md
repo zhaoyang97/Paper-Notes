@@ -13,8 +13,12 @@ tags:
   - "CTC Loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/scaling_speech_tokenizers_with_diffusion_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Speech Tokenizers with Diffusion Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/scaling_speech_tokenizers_with_diffusion_autoencoders/](https://papernotes.org/ICLR2026/audio_speech/scaling_speech_tokenizers_with_diffusion_autoencoders/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.06602](https://arxiv.org/abs/2602.06602)  
 **代码**: 无（Demo: [https://sitok-demo.github.io/](https://sitok-demo.github.io/)）  

@@ -13,8 +13,12 @@ tags:
   - "对话生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/controlling_politeness_in_multi-turn_dialogues_through_pre-phrase_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controlling Politeness in Multi-Turn Dialogues Through Pre-Phrase Augmentation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/controlling_politeness_in_multi-turn_dialogues_through_pre-phrase_augmentation/](https://papernotes.org/ACL2025/llm_nlp/controlling_politeness_in_multi-turn_dialogues_through_pre-phrase_augmentation/)  
 **会议**: ACL 2025  
 **领域**: 文本生成  
 **关键词**: 礼貌控制、多轮对话、前缀短语增强、风格控制、对话生成

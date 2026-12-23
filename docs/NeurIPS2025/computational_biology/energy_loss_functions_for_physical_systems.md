@@ -13,8 +13,12 @@ tags:
   - "分子生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/energy_loss_functions_for_physical_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy Loss Functions for Physical Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/energy_loss_functions_for_physical_systems/](https://papernotes.org/NeurIPS2025/computational_biology/energy_loss_functions_for_physical_systems/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02087](https://arxiv.org/abs/2511.02087)  
 **代码**: [有](https://github.com/kushasareen/energy_loss)  

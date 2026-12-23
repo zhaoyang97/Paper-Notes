@@ -13,8 +13,12 @@ tags:
   - "模型编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closing the Safety Gap: Surgical Concept Erasure in Visual Autoregressive Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/](https://papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tlYSbw5GXY](https://openreview.net/forum?id=tlYSbw5GXY)  
 **代码**: https://github.com/ndhg1213/S-VARE  

@@ -13,8 +13,12 @@ tags:
   - "跨域攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/equacode_a_multi-strategy_jailbreak_approach_for_large_language_models_via_equat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EquaCode: A Multi-Strategy Jailbreak Approach for Large Language Models via Equation Solving and Code Completion
 
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/equacode_a_multi-strategy_jailbreak_approach_for_large_language_models_via_equat/](https://papernotes.org/AAAI2026/code_intelligence/equacode_a_multi-strategy_jailbreak_approach_for_large_language_models_via_equat/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.23173](https://arxiv.org/abs/2512.23173)  
 **代码**: [GitHub](https://github.com/lzzzr123/Equacode)  

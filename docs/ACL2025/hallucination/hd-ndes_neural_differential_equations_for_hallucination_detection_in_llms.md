@@ -13,8 +13,12 @@ tags:
   - "分类器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/hd-ndes_neural_differential_equations_for_hallucination_detection_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HD-NDEs: Neural Differential Equations for Hallucination Detection in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/hd-ndes_neural_differential_equations_for_hallucination_detection_in_llms/](https://papernotes.org/ACL2025/hallucination/hd-ndes_neural_differential_equations_for_hallucination_detection_in_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00088](https://arxiv.org/abs/2506.00088)  
 **领域**: 幻觉检测  

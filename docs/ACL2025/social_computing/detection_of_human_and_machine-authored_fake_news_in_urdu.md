@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/detection_of_human_and_machine-authored_fake_news_in_urdu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detection of Human and Machine-Authored Fake News in Urdu
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/detection_of_human_and_machine-authored_fake_news_in_urdu/](https://papernotes.org/ACL2025/social_computing/detection_of_human_and_machine-authored_fake_news_in_urdu/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.19517](https://arxiv.org/abs/2410.19517)  
 **代码**: [GitHub](https://github.com/zainali93/UrduHMFND2024)  

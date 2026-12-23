@@ -14,8 +14,12 @@ tags:
   - "LLM-as-a-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/drbench_a_realistic_benchmark_for_enterprise_deep_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRBench: A Realistic Benchmark for Enterprise Deep Research
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/drbench_a_realistic_benchmark_for_enterprise_deep_research/](https://papernotes.org/ICLR2026/llm_evaluation/drbench_a_realistic_benchmark_for_enterprise_deep_research/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IGYQ4c92e2](https://openreview.net/forum?id=IGYQ4c92e2)  
 **代码**: [https://github.com/ServiceNow/drbench](https://github.com/ServiceNow/drbench)  

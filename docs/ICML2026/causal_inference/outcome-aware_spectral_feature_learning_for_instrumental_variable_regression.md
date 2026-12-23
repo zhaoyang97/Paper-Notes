@@ -13,8 +13,12 @@ tags:
   - "因果效应估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/outcome-aware_spectral_feature_learning_for_instrumental_variable_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Outcome-Aware Spectral Feature Learning for Instrumental Variable Regression
 
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/outcome-aware_spectral_feature_learning_for_instrumental_variable_regression/](https://papernotes.org/ICML2026/causal_inference/outcome-aware_spectral_feature_learning_for_instrumental_variable_regression/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.00919](https://arxiv.org/abs/2512.00919)  
 **代码**: 无  

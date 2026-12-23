@@ -13,8 +13,12 @@ tags:
   - "边界细化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/flowseg_dynamic_semantic_guidance_for_llm-conditioned_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowSeg: Dynamic Semantic Guidance for LLM-Conditioned Segmentation
 
+**网页版**: [https://papernotes.org/ICML2026/segmentation/flowseg_dynamic_semantic_guidance_for_llm-conditioned_segmentation/](https://papernotes.org/ICML2026/segmentation/flowseg_dynamic_semantic_guidance_for_llm-conditioned_segmentation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29461](https://arxiv.org/abs/2605.29461)  
 **代码**: https://zkzhang98.github.io/FlowSeg_page  

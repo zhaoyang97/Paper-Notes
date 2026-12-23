@@ -15,8 +15,12 @@ tags:
   - "掩码自编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/mug_meta-path-aware_universal_heterogeneous_graph_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUG: Meta-path-aware Universal Heterogeneous Graph Pre-Training
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/mug_meta-path-aware_universal_heterogeneous_graph_pre-training/](https://papernotes.org/AAAI2026/graph_learning/mug_meta-path-aware_universal_heterogeneous_graph_pre-training/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.22645](https://arxiv.org/abs/2602.22645)  
 **代码**: [github.com/slz1024/MUG](https://github.com/slz1024/MUG)  

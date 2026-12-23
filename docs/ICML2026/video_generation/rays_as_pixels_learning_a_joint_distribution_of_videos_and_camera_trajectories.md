@@ -13,8 +13,12 @@ tags:
   - "解耦自-交叉注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/rays_as_pixels_learning_a_joint_distribution_of_videos_and_camera_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rays as Pixels: Learning A Joint Distribution of Videos and Camera Trajectories
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/rays_as_pixels_learning_a_joint_distribution_of_videos_and_camera_trajectories/](https://papernotes.org/ICML2026/video_generation/rays_as_pixels_learning_a_joint_distribution_of_videos_and_camera_trajectories/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.09429](https://arxiv.org/abs/2604.09429)  
 **代码**: https://wbjang.github.io/raysaspixels/ (项目主页)  

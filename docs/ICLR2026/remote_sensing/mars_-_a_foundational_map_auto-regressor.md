@@ -15,8 +15,12 @@ tags:
   - "人在回路"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/mars_-_a_foundational_map_auto-regressor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARS - A Foundational Map Auto-Regressor
 
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/mars_-_a_foundational_map_auto-regressor/](https://papernotes.org/ICLR2026/remote_sensing/mars_-_a_foundational_map_auto-regressor/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QV4sV5cbLl](https://openreview.net/forum?id=QV4sV5cbLl)  
 **代码/数据**: [MAP-3M 数据集](https://huggingface.co/datasets/bag-lab/MAP-3M) ／ [在线 Demo](https://huggingface.co/spaces/bag-lab/MARS)  

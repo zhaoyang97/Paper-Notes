@@ -13,8 +13,12 @@ tags:
   - "SWE-bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/pull_requests_as_a_training_signal_for_repo-level_code_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pull Requests as a Training Signal for Repo-Level Code Editing
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/pull_requests_as_a_training_signal_for_repo-level_code_editing/](https://papernotes.org/ICML2026/code_intelligence/pull_requests_as_a_training_signal_for_repo-level_code_editing/)  
 **会议**: ICML2026  
 **arXiv**: [2602.07457](https://arxiv.org/abs/2602.07457)  
 **代码**: 待确认  

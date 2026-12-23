@@ -12,8 +12,12 @@ tags:
 - 参数稳定性
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Avoiding Obfuscation with Prover-Estimator Debate
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/](https://papernotes.org/NeurIPS2026/llm_alignment/avoiding_obfuscation_with_prover-estimator_debate/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2506.13609](https://arxiv.org/abs/2506.13609)  
 **领域**: LLM对齐  

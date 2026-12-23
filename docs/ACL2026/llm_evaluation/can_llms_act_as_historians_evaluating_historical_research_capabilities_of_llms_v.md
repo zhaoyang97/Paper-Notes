@@ -13,8 +13,12 @@ tags:
   - "历史推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/can_llms_act_as_historians_evaluating_historical_research_capabilities_of_llms_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Act as Historians? Evaluating Historical Research Capabilities of LLMs via the Chinese Imperial Examination
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/can_llms_act_as_historians_evaluating_historical_research_capabilities_of_llms_v/](https://papernotes.org/ACL2026/llm_evaluation/can_llms_act_as_historians_evaluating_historical_research_capabilities_of_llms_v/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.24690](https://arxiv.org/abs/2604.24690)  
 **代码**: https://github.com/inclusionAI/ABench/tree/main/ProHist-Bench  

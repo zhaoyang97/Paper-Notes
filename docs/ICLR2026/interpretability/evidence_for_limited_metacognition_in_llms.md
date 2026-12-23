@@ -14,8 +14,12 @@ tags:
   - "AI 安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/evidence_for_limited_metacognition_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evidence for Limited Metacognition in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/evidence_for_limited_metacognition_in_llms/](https://papernotes.org/ICLR2026/interpretability/evidence_for_limited_metacognition_in_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gb9HR8hxtU](https://openreview.net/forum?id=gb9HR8hxtU)  
 **代码**: 公开（论文称 source code publicly available on GitHub）  

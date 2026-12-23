@@ -13,8 +13,12 @@ tags:
   - "激活空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/beyond_linear_probes_dynamic_safety_monitoring_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Linear Probes: Dynamic Safety Monitoring for Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/beyond_linear_probes_dynamic_safety_monitoring_for_language_models/](https://papernotes.org/ICLR2026/interpretability/beyond_linear_probes_dynamic_safety_monitoring_for_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.26238](https://arxiv.org/abs/2509.26238)  
 **代码**: [https://github.com/james-oldfield/tpc](https://github.com/james-oldfield/tpc)  

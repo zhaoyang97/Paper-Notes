@@ -13,8 +13,12 @@ tags:
   - "密集预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/declip_decoupled_learning_for_open-vocabulary_dense_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeCLIP: Decoupled Learning for Open-Vocabulary Dense Perception
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/declip_decoupled_learning_for_open-vocabulary_dense_perception/](https://papernotes.org/CVPR2025/segmentation/declip_decoupled_learning_for_open-vocabulary_dense_perception/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.04410](https://arxiv.org/abs/2505.04410)  
 **代码**: [https://github.com/xiaomoguhz/DeCLIP](https://github.com/xiaomoguhz/DeCLIP)  

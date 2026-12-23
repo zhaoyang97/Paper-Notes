@@ -14,8 +14,12 @@ tags:
   - "表达力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/poly-attention_a_general_scheme_for_higher-order_self-attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Poly-attention: a general scheme for higher-order self-attention
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/poly-attention_a_general_scheme_for_higher-order_self-attention/](https://papernotes.org/ICLR2026/learning_theory/poly-attention_a_general_scheme_for_higher-order_self-attention/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=amivrmQyvQ](https://openreview.net/forum?id=amivrmQyvQ)  
 **代码**: 待确认  

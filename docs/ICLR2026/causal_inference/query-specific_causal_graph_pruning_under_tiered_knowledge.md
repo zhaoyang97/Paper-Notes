@@ -13,8 +13,12 @@ tags:
   - "可识别性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/query-specific_causal_graph_pruning_under_tiered_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query-Specific Causal Graph Pruning under Tiered Knowledge
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/query-specific_causal_graph_pruning_under_tiered_knowledge/](https://papernotes.org/ICLR2026/causal_inference/query-specific_causal_graph_pruning_under_tiered_knowledge/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bOfiLeoUJf](https://openreview.net/forum?id=bOfiLeoUJf)  
 **代码**: 无  

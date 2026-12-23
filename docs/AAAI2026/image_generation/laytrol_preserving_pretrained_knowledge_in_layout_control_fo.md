@@ -13,8 +13,12 @@ tags:
   - "FLUX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/laytrol_preserving_pretrained_knowledge_in_layout_control_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Laytrol: Preserving Pretrained Knowledge in Layout Control for Multimodal Diffusion Transformers
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/laytrol_preserving_pretrained_knowledge_in_layout_control_fo/](https://papernotes.org/AAAI2026/image_generation/laytrol_preserving_pretrained_knowledge_in_layout_control_fo/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07934](https://arxiv.org/abs/2511.07934)  
 **代码**: [https://github.com/HHHHStar/Laytrol](https://github.com/HHHHStar/Laytrol)  

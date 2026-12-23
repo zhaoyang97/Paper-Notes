@@ -13,8 +13,12 @@ tags:
   - "自监督预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/remote_sensing/explora_parameter-efficient_extended_pre-training_to_adapt_vision_transformers_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExPLoRA: Parameter-Efficient Extended Pre-Training to Adapt Vision Transformers under Domain Shifts
 
+**网页版**: [https://papernotes.org/ICML2025/remote_sensing/explora_parameter-efficient_extended_pre-training_to_adapt_vision_transformers_u/](https://papernotes.org/ICML2025/remote_sensing/explora_parameter-efficient_extended_pre-training_to_adapt_vision_transformers_u/)  
 **会议**: ICML2025  
 **arXiv**: [2406.10973](https://arxiv.org/abs/2406.10973)  
 **代码**: [https://samar-khanna.github.io/ExPLoRA/](https://samar-khanna.github.io/ExPLoRA/)  

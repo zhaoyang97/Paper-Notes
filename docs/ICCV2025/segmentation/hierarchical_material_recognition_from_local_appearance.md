@@ -15,8 +15,12 @@ tags:
   - "小样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Material Recognition from Local Appearance
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/](https://papernotes.org/ICCV2025/segmentation/hierarchical_material_recognition_from_local_appearance/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.22911](https://arxiv.org/abs/2505.22911)  
 **代码**: [Matador 项目页](https://cave.cs.columbia.edu/repository/Matador)  

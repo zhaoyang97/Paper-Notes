@@ -13,8 +13,12 @@ tags:
   - "信息丰富度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/scurank_ranking_multiple_candidate_summaries_with_summary_content_units_for_enha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCURank: Ranking Multiple Candidate Summaries with Summary Content Units for Enhanced Summarization
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/scurank_ranking_multiple_candidate_summaries_with_summary_content_units_for_enha/](https://papernotes.org/ACL2026/llm_nlp/scurank_ranking_multiple_candidate_summaries_with_summary_content_units_for_enha/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19185](https://arxiv.org/abs/2604.19185)  
 **代码**: [https://github.com/IKMLab/SCURank](https://github.com/IKMLab/SCURank)  

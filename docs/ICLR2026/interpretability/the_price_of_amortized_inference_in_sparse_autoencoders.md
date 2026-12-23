@@ -13,8 +13,12 @@ tags:
   - "LocA-SAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/the_price_of_amortized_inference_in_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Price of Amortized inference in Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/the_price_of_amortized_inference_in_sparse_autoencoders/](https://papernotes.org/ICLR2026/interpretability/the_price_of_amortized_inference_in_sparse_autoencoders/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=33wY6AI13k](https://openreview.net/forum?id=33wY6AI13k)  
 **代码**: https://github.com/wenjie1835/Local_Amotized_SAEs  

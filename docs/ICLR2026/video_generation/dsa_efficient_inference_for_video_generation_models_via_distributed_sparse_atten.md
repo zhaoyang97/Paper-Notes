@@ -13,8 +13,12 @@ tags:
   - "超线性扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/dsa_efficient_inference_for_video_generation_models_via_distributed_sparse_atten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSA: Efficient Inference For Video Generation Models via Distributed Sparse Attention
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/dsa_efficient_inference_for_video_generation_models_via_distributed_sparse_atten/](https://papernotes.org/ICLR2026/video_generation/dsa_efficient_inference_for_video_generation_models_via_distributed_sparse_atten/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1ZmdfDzGE1](https://openreview.net/forum?id=1ZmdfDzGE1)  
 **代码**: 待确认  

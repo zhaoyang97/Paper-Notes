@@ -14,8 +14,12 @@ tags:
   - "标签独裁"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/bipartite_ranking_from_multiple_labels_on_loss_versus_label_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bipartite Ranking From Multiple Labels: On Loss Versus Label Aggregation
 
+**网页版**: [https://papernotes.org/ICML2025/others/bipartite_ranking_from_multiple_labels_on_loss_versus_label_aggregation/](https://papernotes.org/ICML2025/others/bipartite_ranking_from_multiple_labels_on_loss_versus_label_aggregation/)  
 **会议**: ICML2025  
 **arXiv**: [2504.11284](https://arxiv.org/abs/2504.11284)  
 **代码**: 无  

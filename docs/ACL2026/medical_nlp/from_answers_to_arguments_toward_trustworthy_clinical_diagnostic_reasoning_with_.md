@@ -13,8 +13,12 @@ tags:
   - "可信诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/from_answers_to_arguments_toward_trustworthy_clinical_diagnostic_reasoning_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Answers to Arguments: Toward Trustworthy Clinical Diagnostic Reasoning with Toulmin-Guided Curriculum Goal-Conditioned Learning
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/from_answers_to_arguments_toward_trustworthy_clinical_diagnostic_reasoning_with_/](https://papernotes.org/ACL2026/medical_nlp/from_answers_to_arguments_toward_trustworthy_clinical_diagnostic_reasoning_with_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.11137](https://arxiv.org/abs/2604.11137)  
 **代码**: [https://github.com/Leonard-zc/CGCL](https://github.com/Leonard-zc/CGCL)  

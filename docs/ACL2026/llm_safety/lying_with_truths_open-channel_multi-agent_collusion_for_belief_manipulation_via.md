@@ -13,8 +13,12 @@ tags:
   - "错误信念传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/lying_with_truths_open-channel_multi-agent_collusion_for_belief_manipulation_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/lying_with_truths_open-channel_multi-agent_collusion_for_belief_manipulation_via/](https://papernotes.org/ACL2026/llm_safety/lying_with_truths_open-channel_multi-agent_collusion_for_belief_manipulation_via/)  
 **会议**: ACL2026 Oral  
 **arXiv**: [2601.01685](https://arxiv.org/abs/2601.01685)  
 **代码**: https://github.com/CharlesJW222/Lying_with_Truth/tree/main  

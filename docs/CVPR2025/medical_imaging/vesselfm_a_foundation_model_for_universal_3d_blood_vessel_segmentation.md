@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/vesselfm_a_foundation_model_for_universal_3d_blood_vessel_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # vesselFM: A Foundation Model for Universal 3D Blood Vessel Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/vesselfm_a_foundation_model_for_universal_3d_blood_vessel_segmentation/](https://papernotes.org/CVPR2025/medical_imaging/vesselfm_a_foundation_model_for_universal_3d_blood_vessel_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17386](https://arxiv.org/abs/2411.17386)  
 **代码**: [https://github.com/bwittmann/vesselFM](https://github.com/bwittmann/vesselFM)  

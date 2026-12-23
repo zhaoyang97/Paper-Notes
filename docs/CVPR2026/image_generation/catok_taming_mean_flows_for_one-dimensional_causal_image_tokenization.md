@@ -13,8 +13,12 @@ tags:
   - "自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/catok_taming_mean_flows_for_one-dimensional_causal_image_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaTok: Taming Mean Flows for One-Dimensional Causal Image Tokenization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/catok_taming_mean_flows_for_one-dimensional_causal_image_tokenization/](https://papernotes.org/CVPR2026/image_generation/catok_taming_mean_flows_for_one-dimensional_causal_image_tokenization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_CaTok_Taming_Mean_Flows_for_One-Dimensional_Causal_Image_Tokenization_CVPR_2026_paper.html)  
 **代码**: https://sharelab-sii.github.io/catok-web (项目主页)  

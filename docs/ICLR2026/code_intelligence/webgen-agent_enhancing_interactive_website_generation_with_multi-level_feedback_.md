@@ -13,8 +13,12 @@ tags:
   - "过程监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/webgen-agent_enhancing_interactive_website_generation_with_multi-level_feedback_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebGen-Agent: Enhancing Interactive Website Generation with Multi-Level Feedback and Step-Level Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/webgen-agent_enhancing_interactive_website_generation_with_multi-level_feedback_/](https://papernotes.org/ICLR2026/code_intelligence/webgen-agent_enhancing_interactive_website_generation_with_multi-level_feedback_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fE14yWa68Z](https://openreview.net/forum?id=fE14yWa68Z)  
 **代码**: 论文未在正文给出公开仓库链接（以 OpenReview 页面为准）  

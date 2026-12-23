@@ -13,8 +13,12 @@ tags:
   - "超大曝光差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/ultrafusion_ultra_high_dynamic_imaging_using_exposure_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UltraFusion: Ultra High Dynamic Imaging using Exposure Fusion
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/ultrafusion_ultra_high_dynamic_imaging_using_exposure_fusion/](https://papernotes.org/CVPR2025/image_generation/ultrafusion_ultra_high_dynamic_imaging_using_exposure_fusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.11515](https://arxiv.org/abs/2501.11515)  
 **代码**: [项目页面](https://openimaginglab.github.io/UltraFusion)  

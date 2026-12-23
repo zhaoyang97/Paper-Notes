@@ -14,8 +14,12 @@ tags:
   - "DDS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/identity-preserving_distillation_sampling_by_fixed-point_iterator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identity-preserving Distillation Sampling by Fixed-Point Iterator
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/identity-preserving_distillation_sampling_by_fixed-point_iterator/](https://papernotes.org/CVPR2025/image_generation/identity-preserving_distillation_sampling_by_fixed-point_iterator/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.19930](https://arxiv.org/abs/2502.19930)  
 **代码**: [https://github.com/shhh0620/IDS](https://github.com/shhh0620/IDS)  

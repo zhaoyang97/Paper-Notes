@@ -13,8 +13,12 @@ tags:
   - "AI 伦理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/incentives_of_edtech_a_systematic_review_of_edunlp_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentives Of EdTech: A Systematic Review Of EduNLP Research
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/incentives_of_edtech_a_systematic_review_of_edunlp_research/](https://papernotes.org/ACL2026/llm_nlp/incentives_of_edtech_a_systematic_review_of_edunlp_research/)  
 **会议**: ACL2026  
 **arXiv**: [2606.13691](https://arxiv.org/abs/2606.13691)  
 **代码**: 预注册于 OSF（无代码仓库）  

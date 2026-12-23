@@ -12,8 +12,12 @@ tags:
   - "隐私攻击防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/personalized_federated_training_of_diffusion_models_with_privacy_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Federated Training of Diffusion Models with Privacy Guarantees
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/personalized_federated_training_of_diffusion_models_with_privacy_guarantees/](https://papernotes.org/CVPR2026/llm_safety/personalized_federated_training_of_diffusion_models_with_privacy_guarantees/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Patel_Personalized_Federated_Training_of_Diffusion_Models_with_Privacy_Guarantees_CVPR_2026_paper.html)  
 **代码**: 待确认  

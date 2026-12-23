@@ -13,8 +13,12 @@ tags:
   - "组合泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/what_makes_a_representation_good_for_single-cell_perturbation_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes a Representation Good for Single-Cell Perturbation Prediction?
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/what_makes_a_representation_good_for_single-cell_perturbation_prediction/](https://papernotes.org/ICML2026/computational_biology/what_makes_a_representation_good_for_single-cell_perturbation_prediction/)  
 **会议**: ICML2026  
 **arXiv**: [2605.19343](https://arxiv.org/abs/2605.19343)  
 **代码**: 无公开代码  

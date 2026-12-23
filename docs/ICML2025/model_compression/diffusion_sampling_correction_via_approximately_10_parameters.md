@@ -13,8 +13,12 @@ tags:
   - "截断误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/diffusion_sampling_correction_via_approximately_10_parameters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Sampling Correction via Approximately 10 Parameters
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/diffusion_sampling_correction_via_approximately_10_parameters/](https://papernotes.org/ICML2025/model_compression/diffusion_sampling_correction_via_approximately_10_parameters/)  
 **会议**: ICML 2025  
 **arXiv**: [2411.06503](https://arxiv.org/abs/2411.06503)  
 **代码**: [https://github.com/onefly123/PAS](https://github.com/onefly123/PAS)  

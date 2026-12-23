@@ -13,8 +13,12 @@ tags:
   - "优化稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/enhancing_transformers_through_conditioned_embedded_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Transformers Through Conditioned Embedded Tokens
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/enhancing_transformers_through_conditioned_embedded_tokens/](https://papernotes.org/ICCV2025/segmentation/enhancing_transformers_through_conditioned_embedded_tokens/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.12789](https://arxiv.org/abs/2505.12789)  
 **代码**: 无  

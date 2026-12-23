@@ -13,8 +13,12 @@ tags:
   - "3-DoF位姿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/holo_homography-guided_pose_estimator_network_for_fine-grained_visual_localizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOLO: Homography-Guided Pose Estimator Network for Fine-Grained Visual Localization on SD Maps
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/holo_homography-guided_pose_estimator_network_for_fine-grained_visual_localizati/](https://papernotes.org/CVPR2026/autonomous_driving/holo_homography-guided_pose_estimator_network_for_fine-grained_visual_localizati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_HOLO_Homography-Guided_Pose_Estimator_Network_for_Fine-Grained_Visual_Localization_on_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称将公开）  

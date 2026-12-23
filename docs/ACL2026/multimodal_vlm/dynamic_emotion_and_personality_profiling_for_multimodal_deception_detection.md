@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/dynamic_emotion_and_personality_profiling_for_multimodal_deception_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Emotion and Personality Profiling for Multimodal Deception Detection
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/dynamic_emotion_and_personality_profiling_for_multimodal_deception_detection/](https://papernotes.org/ACL2026/multimodal_vlm/dynamic_emotion_and_personality_profiling_for_multimodal_deception_detection/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17037](https://arxiv.org/abs/2604.17037)  
 **代码**: 无  

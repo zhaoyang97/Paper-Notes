@@ -13,8 +13,12 @@ tags:
   - "临床推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/sema-rag_a_self-evolving_multi-agent_retrieval-augmented_generation_framework_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEMA-RAG: A Self-Evolving Multi-Agent Retrieval-Augmented Generation Framework for Medical Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/sema-rag_a_self-evolving_multi-agent_retrieval-augmented_generation_framework_fo/](https://papernotes.org/ACL2026/medical_nlp/sema-rag_a_self-evolving_multi-agent_retrieval-augmented_generation_framework_fo/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.17101](https://arxiv.org/abs/2605.17101)  
 **代码**: 无  

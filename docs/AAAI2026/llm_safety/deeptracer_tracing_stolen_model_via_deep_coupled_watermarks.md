@@ -13,8 +13,12 @@ tags:
   - "知识产权保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepTracer: Tracing Stolen Model via Deep Coupled Watermarks
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/](https://papernotes.org/AAAI2026/llm_safety/deeptracer_tracing_stolen_model_via_deep_coupled_watermarks/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08985](https://arxiv.org/abs/2511.08985)  
 **代码**: [GitHub](https://github.com/yangyunfei16/DeepTracer)  

@@ -13,8 +13,12 @@ tags:
   - "残差拟合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/residual_primitive_fitting_of_3d_shapes_with_superfrusta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Primitive Fitting of 3D Shapes with SuperFrusta
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/residual_primitive_fitting_of_3d_shapes_with_superfrusta/](https://papernotes.org/CVPR2026/3d_understanding/residual_primitive_fitting_of_3d_shapes_with_superfrusta/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ganeshan_Residual_Primitive_Fitting_of_3D_Shapes_with_SuperFrusta_CVPR_2026_paper.html)  
 **代码**: 待开源（论文称 "Code will be open-sourced upon acceptance"）  

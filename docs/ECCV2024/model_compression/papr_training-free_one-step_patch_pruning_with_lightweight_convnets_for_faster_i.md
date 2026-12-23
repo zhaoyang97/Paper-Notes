@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/papr_training-free_one-step_patch_pruning_with_lightweight_convnets_for_faster_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PaPr: Training-Free One-Step Patch Pruning with Lightweight ConvNets for Faster Inference
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/papr_training-free_one-step_patch_pruning_with_lightweight_convnets_for_faster_i/](https://papernotes.org/ECCV2024/model_compression/papr_training-free_one-step_patch_pruning_with_lightweight_convnets_for_faster_i/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.16020](https://arxiv.org/abs/2403.16020)  
 **代码**: [GitHub](https://github.com/tanvir-utexas/PaPr)  

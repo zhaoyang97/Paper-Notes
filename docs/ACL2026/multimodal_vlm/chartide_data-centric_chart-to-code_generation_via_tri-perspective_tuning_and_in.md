@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/chartide_data-centric_chart-to-code_generation_via_tri-perspective_tuning_and_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CharTide: Data-Centric Chart-to-Code Generation via Tri-Perspective Tuning and Inquiry-Driven Evolution
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/chartide_data-centric_chart-to-code_generation_via_tri-perspective_tuning_and_in/](https://papernotes.org/ACL2026/multimodal_vlm/chartide_data-centric_chart-to-code_generation_via_tri-perspective_tuning_and_in/)  
 **会议**: ACL2026  
 **arXiv**: [2604.22192](https://arxiv.org/abs/2604.22192) ⚠️ 以原文为准  
 **代码**: 待确认  

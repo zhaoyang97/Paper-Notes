@@ -14,8 +14,12 @@ tags:
   - "实时交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/longlive_real-time_interactive_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongLive: Real-time Interactive Long Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/longlive_real-time_interactive_long_video_generation/](https://papernotes.org/ICLR2026/video_generation/longlive_real-time_interactive_long_video_generation/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/NVlabs/LongLive](https://github.com/NVlabs/LongLive)  
 **领域**: 视频生成 / 自回归长视频 / 实时交互生成  

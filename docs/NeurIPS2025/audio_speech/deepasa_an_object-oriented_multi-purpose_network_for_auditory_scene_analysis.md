@@ -13,8 +13,12 @@ tags:
   - "multi-task learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/deepasa_an_object-oriented_multi-purpose_network_for_auditory_scene_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepASA: An Object-Oriented Multi-Purpose Network for Auditory Scene Analysis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/deepasa_an_object-oriented_multi-purpose_network_for_auditory_scene_analysis/](https://papernotes.org/NeurIPS2025/audio_speech/deepasa_an_object-oriented_multi-purpose_network_for_auditory_scene_analysis/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17247](https://arxiv.org/abs/2509.17247)  
 **代码**: [HuggingFace Demo](https://huggingface.co/spaces/donghoney22/DeepASA)  

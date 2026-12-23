@@ -13,8 +13,12 @@ tags:
   - "人脸识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/synthetic_face_datasets_generation_via_latent_space_exploration_from_brownian_id/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Face Datasets Generation via Latent Space Exploration from Brownian Identity Diffusion
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/synthetic_face_datasets_generation_via_latent_space_exploration_from_brownian_id/](https://papernotes.org/ICML2025/image_generation/synthetic_face_datasets_generation_via_latent_space_exploration_from_brownian_id/)  
 **会议**: ICML 2025  
 **arXiv**: [2405.00228](https://arxiv.org/abs/2405.00228)  
 **代码**: 无  

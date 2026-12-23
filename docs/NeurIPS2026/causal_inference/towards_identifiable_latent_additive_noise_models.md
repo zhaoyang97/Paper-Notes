@@ -13,8 +13,12 @@ tags:
   - "后非线性模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/causal_inference/towards_identifiable_latent_additive_noise_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Identifiable Latent Additive Noise Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/causal_inference/towards_identifiable_latent_additive_noise_models/](https://papernotes.org/NeurIPS2026/causal_inference/towards_identifiable_latent_additive_noise_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2403.15711](https://arxiv.org/abs/2403.15711)  
 **论文**: [arXiv PDF](https://arxiv.org/pdf/2403.15711)  

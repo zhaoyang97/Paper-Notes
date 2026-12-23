@@ -13,8 +13,12 @@ tags:
   - "预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/barista_brain_scale_informed_spatiotemporal_representation_of_human_intracranial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BaRISTA: Brain-Scale Informed Spatiotemporal Representation of Human Intracranial EEG
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/barista_brain_scale_informed_spatiotemporal_representation_of_human_intracranial/](https://papernotes.org/NeurIPS2025/model_compression/barista_brain_scale_informed_spatiotemporal_representation_of_human_intracranial/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.12135](https://arxiv.org/abs/2512.12135)  
 **代码**: [https://github.com/ShanechiLab/BaRISTA](https://github.com/ShanechiLab/BaRISTA)  

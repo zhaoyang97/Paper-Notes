@@ -13,8 +13,12 @@ tags:
   - "逻辑编程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/remote_sensing/consistency-based_abductive_reasoning_over_perceptual_errors_of_multiple_pre-tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistency-based Abductive Reasoning over Perceptual Errors of Multiple Pre-trained Models in Novel Environments
 
+**网页版**: [https://papernotes.org/AAAI2026/remote_sensing/consistency-based_abductive_reasoning_over_perceptual_errors_of_multiple_pre-tra/](https://papernotes.org/AAAI2026/remote_sensing/consistency-based_abductive_reasoning_over_perceptual_errors_of_multiple_pre-tra/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.19361](https://arxiv.org/abs/2505.19361)  
 **代码**: [GitHub](https://github.com/lab-v2/EDCR_PyReason_AirSim)  

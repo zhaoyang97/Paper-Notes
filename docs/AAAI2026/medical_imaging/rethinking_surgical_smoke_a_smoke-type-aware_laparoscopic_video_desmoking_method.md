@@ -13,8 +13,12 @@ tags:
   - "手术视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/rethinking_surgical_smoke_a_smoke-type-aware_laparoscopic_video_desmoking_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Surgical Smoke: A Smoke-Type-Aware Laparoscopic Video Desmoking Method and Dataset
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/rethinking_surgical_smoke_a_smoke-type-aware_laparoscopic_video_desmoking_method/](https://papernotes.org/AAAI2026/medical_imaging/rethinking_surgical_smoke_a_smoke-type-aware_laparoscopic_video_desmoking_method/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.02780](https://arxiv.org/abs/2512.02780)  
 **代码**: [GitHub (数据集)](https://simon-leong.github.io/STSVD/)  

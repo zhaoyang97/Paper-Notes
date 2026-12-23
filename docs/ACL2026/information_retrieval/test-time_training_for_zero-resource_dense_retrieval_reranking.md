@@ -12,8 +12,12 @@ tags:
   - "双线性评分矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/test-time_training_for_zero-resource_dense_retrieval_reranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Training for Zero-Resource Dense Retrieval Reranking
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/test-time_training_for_zero-resource_dense_retrieval_reranking/](https://papernotes.org/ACL2026/information_retrieval/test-time_training_for_zero-resource_dense_retrieval_reranking/)  
 **会议**: ACL2026  
 **arXiv**: [2606.01070](https://arxiv.org/abs/2606.01070)  
 **代码**: 无  

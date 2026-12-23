@@ -13,8 +13,12 @@ tags:
   - "CLIP微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/panorama_generation_from_nfov_image_done_right/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Panorama Generation From NFoV Image Done Right
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/panorama_generation_from_nfov_image_done_right/](https://papernotes.org/CVPR2025/image_generation/panorama_generation_from_nfov_image_done_right/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18420](https://arxiv.org/abs/2503.18420)  
 **代码**: [https://isee-laboratory.github.io/PanoDecouple/](https://isee-laboratory.github.io/PanoDecouple/)  

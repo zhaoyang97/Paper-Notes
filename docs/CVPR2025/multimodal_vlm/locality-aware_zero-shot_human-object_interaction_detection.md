@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/locality-aware_zero-shot_human-object_interaction_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locality-Aware Zero-Shot Human-Object Interaction Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/locality-aware_zero-shot_human-object_interaction_detection/](https://papernotes.org/CVPR2025/multimodal_vlm/locality-aware_zero-shot_human-object_interaction_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.19503](https://arxiv.org/abs/2505.19503)  
 **代码**: [http://cvlab.postech.ac.kr/research/LAIN](http://cvlab.postech.ac.kr/research/LAIN)  

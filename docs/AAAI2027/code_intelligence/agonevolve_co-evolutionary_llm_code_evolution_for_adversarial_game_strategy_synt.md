@@ -12,8 +12,12 @@ tags:
   - "博弈策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/code_intelligence/agonevolve_co-evolutionary_llm_code_evolution_for_adversarial_game_strategy_synt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgonEvolve: Co-Evolutionary LLM Code Evolution for Adversarial Game Strategy Synthesis
 
+**网页版**: [https://papernotes.org/AAAI2027/code_intelligence/agonevolve_co-evolutionary_llm_code_evolution_for_adversarial_game_strategy_synt/](https://papernotes.org/AAAI2027/code_intelligence/agonevolve_co-evolutionary_llm_code_evolution_for_adversarial_game_strategy_synt/)  
 **会议**: AAAI 2027（作者在预印本中自报录用，未独立核实）  
 **arXiv**: [2606.10389](https://arxiv.org/abs/2606.10389)  
 **领域**: 代码智能  

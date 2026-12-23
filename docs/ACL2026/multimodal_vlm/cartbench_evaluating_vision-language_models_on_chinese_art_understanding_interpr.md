@@ -13,8 +13,12 @@ tags:
   - "真伪辨别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/cartbench_evaluating_vision-language_models_on_chinese_art_understanding_interpr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CArtBench: Evaluating Vision-Language Models on Chinese Art Understanding, Interpretation, and Authenticity
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/cartbench_evaluating_vision-language_models_on_chinese_art_understanding_interpr/](https://papernotes.org/ACL2026/multimodal_vlm/cartbench_evaluating_vision-language_models_on_chinese_art_understanding_interpr/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.11632](https://arxiv.org/abs/2604.11632)  
 **代码**: [https://github.com/Big-Sid/CARTBENCH-Chinese-Artwork-Benchmark](https://github.com/Big-Sid/CARTBENCH-Chinese-Artwork-Benchmark)  

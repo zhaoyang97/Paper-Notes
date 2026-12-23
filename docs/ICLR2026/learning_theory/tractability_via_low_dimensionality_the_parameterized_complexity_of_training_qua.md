@@ -13,8 +13,12 @@ tags:
   - "treewidth"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/tractability_via_low_dimensionality_the_parameterized_complexity_of_training_qua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tractability via Low Dimensionality: The Parameterized Complexity of Training Quantized Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/tractability_via_low_dimensionality_the_parameterized_complexity_of_training_qua/](https://papernotes.org/ICLR2026/learning_theory/tractability_via_low_dimensionality_the_parameterized_complexity_of_training_qua/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BAQNrsr987](https://openreview.net/forum?id=BAQNrsr987)  
 **代码**: 无（纯理论论文）  

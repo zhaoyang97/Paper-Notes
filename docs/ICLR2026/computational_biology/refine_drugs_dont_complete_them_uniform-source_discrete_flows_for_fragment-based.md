@@ -13,8 +13,12 @@ tags:
   - "PPO+遗传算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/refine_drugs_dont_complete_them_uniform-source_discrete_flows_for_fragment-based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refine Drugs, Don't Complete Them: Uniform-Source Discrete Flows for Fragment-Based Drug Discovery
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/refine_drugs_dont_complete_them_uniform-source_discrete_flows_for_fragment-based/](https://papernotes.org/ICLR2026/computational_biology/refine_drugs_dont_complete_them_uniform-source_discrete_flows_for_fragment-based/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Qdu92a5DiM](https://openreview.net/forum?id=Qdu92a5DiM)  
 **代码**: https://github.com/invirtuolabs/InVirtuoGen_results  

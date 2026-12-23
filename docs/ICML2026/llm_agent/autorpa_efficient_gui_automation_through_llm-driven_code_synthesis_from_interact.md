@@ -12,8 +12,12 @@ tags:
   - "轨迹蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/autorpa_efficient_gui_automation_through_llm-driven_code_synthesis_from_interact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoRPA: Efficient GUI Automation through LLM-Driven Code Synthesis from Interactions
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/autorpa_efficient_gui_automation_through_llm-driven_code_synthesis_from_interact/](https://papernotes.org/ICML2026/llm_agent/autorpa_efficient_gui_automation_through_llm-driven_code_synthesis_from_interact/)  
 **会议**: ICML2026  
 **arXiv**: [2605.21082](https://arxiv.org/abs/2605.21082)  
 **代码**: 无  

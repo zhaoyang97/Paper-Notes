@@ -13,8 +13,12 @@ tags:
   - "开集识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/increfa_breaking_the_static_wall_of_generative_model_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IncreFA: Breaking the Static Wall of Generative Model Attribution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/increfa_breaking_the_static_wall_of_generative_model_attribution/](https://papernotes.org/CVPR2026/image_generation/increfa_breaking_the_static_wall_of_generative_model_attribution/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.17736](https://arxiv.org/abs/2604.17736)  
 **代码**: https://github.com/Ant0ny44/IncreFA (有)  

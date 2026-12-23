@@ -13,8 +13,12 @@ tags:
   - "协作与竞争"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/mata_a_trainable_hierarchical_automaton_system_for_multi-agent_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MATA: A Trainable Hierarchical Automaton System for Multi-Agent Visual Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/mata_a_trainable_hierarchical_automaton_system_for_multi-agent_visual_reasoning/](https://papernotes.org/ICLR2026/interpretability/mata_a_trainable_hierarchical_automaton_system_for_multi-agent_visual_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19204](https://arxiv.org/abs/2601.19204)  
 **代码**: [GitHub](https://github.com/ControlNet/MATA)  

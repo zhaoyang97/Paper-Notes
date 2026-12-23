@@ -13,8 +13,12 @@ tags:
   - "场景分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/semantic_foam_unifying_spatial_and_semantic_scene_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Foam: Unifying Spatial and Semantic Scene Decomposition
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/semantic_foam_unifying_spatial_and_semantic_scene_decomposition/](https://papernotes.org/CVPR2026/3d_understanding/semantic_foam_unifying_spatial_and_semantic_scene_decomposition/)  
 **会议**: CVPR 2026 (Highlight)  
 **arXiv**: [2604.26262](https://arxiv.org/abs/2604.26262)  
 **代码**: 无（仅有 Project page）  

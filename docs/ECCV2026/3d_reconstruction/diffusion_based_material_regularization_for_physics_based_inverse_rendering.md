@@ -13,8 +13,12 @@ tags:
   - "物理渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Based Material Regularization for Physics-Based Inverse Rendering
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31065](https://arxiv.org/abs/2606.31065)  
 **代码**: [https://github.com/gerwang/diffusion-regularized-inverse-rendering](https://github.com/gerwang/diffusion-regularized-inverse-rendering) (有)  

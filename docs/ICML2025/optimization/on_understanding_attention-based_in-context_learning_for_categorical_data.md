@@ -14,8 +14,12 @@ tags:
   - "reproducing kernel Hilbert space"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/on_understanding_attention-based_in-context_learning_for_categorical_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Understanding Attention-Based In-Context Learning for Categorical Data
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/on_understanding_attention-based_in-context_learning_for_categorical_data/](https://papernotes.org/ICML2025/optimization/on_understanding_attention-based_in-context_learning_for_categorical_data/)  
 **会议**: ICML2025  
 **arXiv**: [2405.17248](https://arxiv.org/abs/2405.17248)  
 **代码**: 未开源  

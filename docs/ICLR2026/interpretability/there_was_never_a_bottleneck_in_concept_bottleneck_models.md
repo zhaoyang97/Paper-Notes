@@ -13,8 +13,12 @@ tags:
   - "表征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/there_was_never_a_bottleneck_in_concept_bottleneck_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # There Was Never a Bottleneck in Concept Bottleneck Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/there_was_never_a_bottleneck_in_concept_bottleneck_models/](https://papernotes.org/ICLR2026/interpretability/there_was_never_a_bottleneck_in_concept_bottleneck_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.04877](https://arxiv.org/abs/2506.04877)  
 **代码**: 无（根据论文描述）  

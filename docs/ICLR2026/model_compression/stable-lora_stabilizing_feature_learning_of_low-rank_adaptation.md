@@ -13,8 +13,12 @@ tags:
   - "训练动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/stable-lora_stabilizing_feature_learning_of_low-rank_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable-LoRA: Stabilizing Feature Learning of Low-Rank Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/stable-lora_stabilizing_feature_learning_of_low-rank_adaptation/](https://papernotes.org/ICLR2026/model_compression/stable-lora_stabilizing_feature_learning_of_low-rank_adaptation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xSa19DAieH](https://openreview.net/forum?id=xSa19DAieH)  
 **代码**: https://github.com/Yize-Wu/Stable-LoRA  

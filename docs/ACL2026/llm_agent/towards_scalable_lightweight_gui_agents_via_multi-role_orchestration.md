@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/towards_scalable_lightweight_gui_agents_via_multi-role_orchestration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Scalable Lightweight GUI Agents via Multi-role Orchestration
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/towards_scalable_lightweight_gui_agents_via_multi-role_orchestration/](https://papernotes.org/ACL2026/llm_agent/towards_scalable_lightweight_gui_agents_via_multi-role_orchestration/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.13488](https://arxiv.org/abs/2604.13488)  
 **代码**: [GitHub](https://github.com/BigTaige/LAMO)  

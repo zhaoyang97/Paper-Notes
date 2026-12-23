@@ -13,8 +13,12 @@ tags:
   - "distribution shift"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/imse_intrinsic_mixture_of_spectral_experts_fine-tuning_for_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMSE: Intrinsic Mixture of Spectral Experts Fine-tuning for Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/imse_intrinsic_mixture_of_spectral_experts_fine-tuning_for_test-time_adaptation/](https://papernotes.org/ICLR2026/code_intelligence/imse_intrinsic_mixture_of_spectral_experts_fine-tuning_for_test-time_adaptation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.07926](https://arxiv.org/abs/2603.07926)  
 **代码**: [github](https://github.com/baek85/IMSE)  

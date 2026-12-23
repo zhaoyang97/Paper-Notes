@@ -12,8 +12,12 @@ tags:
   - "KV caching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/encoder-decoder_diffusion_language_models_for_efficient_training_and_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Encoder-Decoder Diffusion Language Models for Efficient Training and Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/encoder-decoder_diffusion_language_models_for_efficient_training_and_inference/](https://papernotes.org/NeurIPS2025/image_restoration/encoder-decoder_diffusion_language_models_for_efficient_training_and_inference/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22852](https://arxiv.org/abs/2510.22852)  
 **代码**: [kuleshov-group/e2d2](https://github.com/kuleshov-group/e2d2)  

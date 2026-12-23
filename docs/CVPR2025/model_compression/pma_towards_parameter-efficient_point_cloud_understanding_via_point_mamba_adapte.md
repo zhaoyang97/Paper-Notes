@@ -13,8 +13,12 @@ tags:
   - "状态空间模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PMA: Towards Parameter-Efficient Point Cloud Understanding via Point Mamba Adapter
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/](https://papernotes.org/CVPR2025/model_compression/pma_towards_parameter-efficient_point_cloud_understanding_via_point_mamba_adapte/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.20941](https://arxiv.org/abs/2505.20941)  
 **代码**: [https://github.com/zyh16143998882/PMA](https://github.com/zyh16143998882/PMA)  

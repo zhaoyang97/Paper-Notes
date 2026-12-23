@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/semantic_library_adaptation_lora_retrieval_and_fusion_for_open-vocabulary_semant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Library Adaptation: LoRA Retrieval and Fusion for Open-Vocabulary Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/semantic_library_adaptation_lora_retrieval_and_fusion_for_open-vocabulary_semant/](https://papernotes.org/CVPR2025/segmentation/semantic_library_adaptation_lora_retrieval_and_fusion_for_open-vocabulary_semant/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21780](https://arxiv.org/abs/2503.21780)  
 **代码**: [https://thegoodailab.org/semla](https://thegoodailab.org/semla)  

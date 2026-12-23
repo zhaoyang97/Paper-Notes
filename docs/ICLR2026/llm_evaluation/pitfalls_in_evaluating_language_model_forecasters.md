@@ -13,8 +13,12 @@ tags:
   - "评测可信度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/pitfalls_in_evaluating_language_model_forecasters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pitfalls in Evaluating Language Model Forecasters
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/pitfalls_in_evaluating_language_model_forecasters/](https://papernotes.org/ICLR2026/llm_evaluation/pitfalls_in_evaluating_language_model_forecasters/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z85kARAoyD](https://openreview.net/forum?id=z85kARAoyD)  
 **代码**: 待确认  

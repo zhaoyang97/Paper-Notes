@@ -13,8 +13,12 @@ tags:
   - "隐私风险"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/cia_inferring_the_communication_topology_from_llm-based_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CIA: Inferring the Communication Topology from LLM-based Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/cia_inferring_the_communication_topology_from_llm-based_multi-agent_systems/](https://papernotes.org/ACL2026/llm_agent/cia_inferring_the_communication_topology_from_llm-based_multi-agent_systems/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.12461](https://arxiv.org/abs/2604.12461)  
 **代码**: https://github.com/aabbbcd/CIA  

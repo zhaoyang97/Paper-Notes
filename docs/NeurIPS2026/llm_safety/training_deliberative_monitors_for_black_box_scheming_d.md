@@ -12,8 +12,12 @@ tags:
   - "Deliberative Alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/training_deliberative_monitors_for_black_box_scheming_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Deliberative Monitors for Black-Box Scheming Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/training_deliberative_monitors_for_black_box_scheming_d/](https://papernotes.org/NeurIPS2026/llm_safety/training_deliberative_monitors_for_black_box_scheming_d/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.29601](https://arxiv.org/abs/2605.29601)  
 **领域**: 安全  

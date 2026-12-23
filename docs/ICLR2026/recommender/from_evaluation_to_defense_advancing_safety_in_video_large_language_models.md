@@ -13,8 +13,12 @@ tags:
   - "safety alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/from_evaluation_to_defense_advancing_safety_in_video_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Evaluation to Defense: Advancing Safety in Video Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/from_evaluation_to_defense_advancing_safety_in_video_large_language_models/](https://papernotes.org/ICLR2026/recommender/from_evaluation_to_defense_advancing_safety_in_video_large_language_models/)  
 **会议**: ICLR2026  
 **arXiv**: [2505.16643](https://arxiv.org/abs/2505.16643)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "自生成推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/post-training_llms_as_better_decision-making_agents_a_regret-minimization_approa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-Training LLMs as Better Decision-Making Agents: A Regret-Minimization Approach
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/post-training_llms_as_better_decision-making_agents_a_regret-minimization_approa/](https://papernotes.org/ICML2026/llm_agent/post-training_llms_as_better_decision-making_agents_a_regret-minimization_approa/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.04393](https://arxiv.org/abs/2511.04393)  
 **代码**: 暂未公开  

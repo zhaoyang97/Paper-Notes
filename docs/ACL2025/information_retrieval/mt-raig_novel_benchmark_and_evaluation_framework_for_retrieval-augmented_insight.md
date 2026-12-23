@@ -13,8 +13,12 @@ tags:
   - "自动评估框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/mt-raig_novel_benchmark_and_evaluation_framework_for_retrieval-augmented_insight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MT-RAIG: Novel Benchmark and Evaluation Framework for Retrieval-Augmented Insight Generation over Multiple Tables
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/mt-raig_novel_benchmark_and_evaluation_framework_for_retrieval-augmented_insight/](https://papernotes.org/ACL2025/information_retrieval/mt-raig_novel_benchmark_and_evaluation_framework_for_retrieval-augmented_insight/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11735](https://arxiv.org/abs/2502.11735)  
 **作者**: Kwangwook Seo, Donguk Kwon, Dongha Lee (Yonsei University)  

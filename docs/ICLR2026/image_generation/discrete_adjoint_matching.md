@@ -13,8 +13,12 @@ tags:
   - "熵正则化奖励优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/discrete_adjoint_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Adjoint Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/discrete_adjoint_matching/](https://papernotes.org/ICLR2026/image_generation/discrete_adjoint_matching/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.07132](https://arxiv.org/abs/2602.07132)  
 **代码**: 无  

@@ -15,8 +15,12 @@ tags:
   - "Prune-and-Expand"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-SLNR: A Super Lightweight Neural Representation for Large-scale 3D Mapping
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/](https://papernotes.org/CVPR2025/3d_reconstruction/3d-slnr_a_super_lightweight_neural_representation_for_large-scale_3d_mapping/)  
 **会议**: CVPR 2025  
 **代码**: 未公开  
 **领域**: 重建与渲染  

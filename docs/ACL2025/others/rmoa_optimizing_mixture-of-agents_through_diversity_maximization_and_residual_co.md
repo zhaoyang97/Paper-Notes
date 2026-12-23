@@ -12,8 +12,12 @@ tags:
   - "多智能体协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/rmoa_optimizing_mixture-of-agents_through_diversity_maximization_and_residual_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RMoA: Optimizing Mixture-of-Agents through Diversity Maximization and Residual Compensation
 
+**网页版**: [https://papernotes.org/ACL2025/others/rmoa_optimizing_mixture-of-agents_through_diversity_maximization_and_residual_co/](https://papernotes.org/ACL2025/others/rmoa_optimizing_mixture-of-agents_through_diversity_maximization_and_residual_co/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24442](https://arxiv.org/abs/2505.24442)  
 **代码**: 有 ([https://github.com/mindhunter01/RMoA](https://github.com/mindhunter01/RMoA))  

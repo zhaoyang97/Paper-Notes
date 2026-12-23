@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/quantifying_and_alleviating_co-adaptation_in_sparse-view_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying and Alleviating Co-Adaptation in Sparse-View 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/quantifying_and_alleviating_co-adaptation_in_sparse-view_3d_gaussian_splatting/](https://papernotes.org/NeurIPS2025/3d_reconstruction/quantifying_and_alleviating_co-adaptation_in_sparse-view_3d_gaussian_splatting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.12720](https://arxiv.org/abs/2508.12720)  
 **代码**: 无  

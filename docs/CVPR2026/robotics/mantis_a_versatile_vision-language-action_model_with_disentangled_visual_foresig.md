@@ -13,8 +13,12 @@ tags:
   - "渐进式训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/mantis_a_versatile_vision-language-action_model_with_disentangled_visual_foresig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mantis: A Versatile Vision-Language-Action Model with Disentangled Visual Foresight
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/mantis_a_versatile_vision-language-action_model_with_disentangled_visual_foresig/](https://papernotes.org/CVPR2026/robotics/mantis_a_versatile_vision-language-action_model_with_disentangled_visual_foresig/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Mantis_A_Versatile_Vision-Language-Action_Model_with_Disentangled_Visual_Foresight_CVPR_2026_paper.html)  
 **代码**: https://github.com/SJTU-DENG-Lab/Mantis  

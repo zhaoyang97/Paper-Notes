@@ -13,8 +13,12 @@ tags:
   - "超分辨率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/cycleulm_a_unified_label-free_deep_learning_framework_for_ultrasound_localisatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CycleULM: A Unified Label-Free Deep Learning Framework for Ultrasound Localisation Microscopy
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/cycleulm_a_unified_label-free_deep_learning_framework_for_ultrasound_localisatio/](https://papernotes.org/CVPR2025/medical_imaging/cycleulm_a_unified_label-free_deep_learning_framework_for_ultrasound_localisatio/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.09840](https://arxiv.org/abs/2603.09840)  
 **代码**: 无  

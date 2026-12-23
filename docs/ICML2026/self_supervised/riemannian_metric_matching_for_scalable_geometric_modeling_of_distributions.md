@@ -13,8 +13,12 @@ tags:
   - "摊销推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/riemannian_metric_matching_for_scalable_geometric_modeling_of_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Metric Matching for Scalable Geometric Modeling of Distributions
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/riemannian_metric_matching_for_scalable_geometric_modeling_of_distributions/](https://papernotes.org/ICML2026/self_supervised/riemannian_metric_matching_for_scalable_geometric_modeling_of_distributions/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.14334](https://arxiv.org/abs/2606.14334)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/transferring_textual_preferences_to_vision-language_understanding_through_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transferring Textual Preferences to Vision-Language Understanding through Model Merging
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/transferring_textual_preferences_to_vision-language_understanding_through_model_/](https://papernotes.org/ACL2025/multimodal_vlm/transferring_textual_preferences_to_vision-language_understanding_through_model_/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13487](https://arxiv.org/abs/2502.13487)  
 **作者**: Chen-An Li, Tzu-Han Lin, Yun-Nung Chen, Hung-yi Lee (National Taiwan University)

@@ -13,8 +13,12 @@ tags:
   - "空间一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/online_segment_any_3d_thing_as_instance_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Segment Any 3D Thing as Instance Tracking
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/online_segment_any_3d_thing_as_instance_tracking/](https://papernotes.org/NeurIPS2025/3d_understanding/online_segment_any_3d_thing_as_instance_tracking/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.07599](https://arxiv.org/abs/2512.07599)  
 **代码**: [https://github.com/AutoLab-SAI-SJTU/AutoSeg3D](https://github.com/AutoLab-SAI-SJTU/AutoSeg3D)  

@@ -12,8 +12,12 @@ tags:
   - "跨视角对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/video_understanding/alignment-gated_cross-view_learning_for_reference-guided_skill_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment
 
+**网页版**: [https://papernotes.org/AAAI2027/video_understanding/alignment-gated_cross-view_learning_for_reference-guided_skill_assessment/](https://papernotes.org/AAAI2027/video_understanding/alignment-gated_cross-view_learning_for_reference-guided_skill_assessment/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.03213](https://arxiv.org/abs/2612.03213)  
 **代码**: [https://github.com/wd113846-ship-it/FollowThePro](https://github.com/wd113846-ship-it/FollowThePro)  

@@ -13,8 +13,12 @@ tags:
   - "Gram 矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/from_gradient_volume_to_shapley_fairness_towards_fair_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Gradient Volume to Shapley Fairness: Towards Fair Multi-Task Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/from_gradient_volume_to_shapley_fairness_towards_fair_multi-task_learning/](https://papernotes.org/ICLR2026/optimization/from_gradient_volume_to_shapley_fairness_towards_fair_multi-task_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2PdLKGdtqW](https://openreview.net/forum?id=2PdLKGdtqW)  
 **代码**: 见论文补充材料（supplementary material）  

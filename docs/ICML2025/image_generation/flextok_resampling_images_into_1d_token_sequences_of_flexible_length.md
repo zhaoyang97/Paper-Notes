@@ -13,8 +13,12 @@ tags:
   - "粗到细生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/flextok_resampling_images_into_1d_token_sequences_of_flexible_length/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexTok: Resampling Images into 1D Token Sequences of Flexible Length
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/flextok_resampling_images_into_1d_token_sequences_of_flexible_length/](https://papernotes.org/ICML2025/image_generation/flextok_resampling_images_into_1d_token_sequences_of_flexible_length/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.13967](https://arxiv.org/abs/2502.13967)  
 **代码**: [https://flextok.epfl.ch/](https://flextok.epfl.ch/) (项目页面)  

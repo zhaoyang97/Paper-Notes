@@ -13,8 +13,12 @@ tags:
   - "噪声梯度剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/stable-gflownet_toward_diverse_and_robust_llm_red-teaming_via_contrastive_trajec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable-GFlowNet: Toward Diverse and Robust LLM Red-Teaming via Contrastive Trajectory Balance
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/stable-gflownet_toward_diverse_and_robust_llm_red-teaming_via_contrastive_trajec/](https://papernotes.org/ICML2026/llm_safety/stable-gflownet_toward_diverse_and_robust_llm_red-teaming_via_contrastive_trajec/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.00553](https://arxiv.org/abs/2605.00553)  
 **代码**: 论文未公开链接  

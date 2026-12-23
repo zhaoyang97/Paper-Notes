@@ -13,8 +13,12 @@ tags:
   - "大语言模型后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/weak-to-strong_on-policy_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weak-to-Strong On-Policy Distillation
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/weak-to-strong_on-policy_distillation/](https://papernotes.org/ICLR2027/llm_alignment/weak-to-strong_on-policy_distillation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.26246](https://arxiv.org/abs/2607.26246)  
 **代码**: [https://github.com/Yu-Fangxu/W2S-OPD](https://github.com/Yu-Fangxu/W2S-OPD)  

@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/videoauto-r1_video_auto_reasoning_via_thinking_once_answering_twice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoAuto-R1: Video Auto Reasoning via Thinking Once, Answering Twice
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/videoauto-r1_video_auto_reasoning_via_thinking_once_answering_twice/](https://papernotes.org/CVPR2026/vlm_reasoning/videoauto-r1_video_auto_reasoning_via_thinking_once_answering_twice/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.05175](https://arxiv.org/abs/2601.05175)  
 **代码**: [https://ivul-kaust.github.io/projects/videoauto-r1](https://ivul-kaust.github.io/projects/videoauto-r1)  

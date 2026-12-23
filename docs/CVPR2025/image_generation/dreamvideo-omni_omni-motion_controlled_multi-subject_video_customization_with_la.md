@@ -13,8 +13,12 @@ tags:
   - "Video DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dreamvideo-omni_omni-motion_controlled_multi-subject_video_customization_with_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamVideo-Omni: Omni-Motion Controlled Multi-Subject Video Customization with Latent Identity Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dreamvideo-omni_omni-motion_controlled_multi-subject_video_customization_with_la/](https://papernotes.org/CVPR2025/image_generation/dreamvideo-omni_omni-motion_controlled_multi-subject_video_customization_with_la/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12257](https://arxiv.org/abs/2603.12257)  
 **代码**: [项目主页](https://dreamvideo-omni.github.io)  

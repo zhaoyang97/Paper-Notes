@@ -13,8 +13,12 @@ tags:
   - "Scaffold-GS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/write_where_it_matters_policy-guided_watermarks_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Write Where It Matters: Policy-Guided Watermarks for 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/write_where_it_matters_policy-guided_watermarks_for_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/llm_safety/write_where_it_matters_policy-guided_watermarks_for_3d_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Write_Where_It_Matters_Policy-Guided_Watermarks_for_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: 待确认  

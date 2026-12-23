@@ -13,8 +13,12 @@ tags:
   - "importance sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/amortized_sampling_with_transferable_normalizing_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Amortized Sampling with Transferable Normalizing Flows
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/amortized_sampling_with_transferable_normalizing_flows/](https://papernotes.org/NeurIPS2025/computational_biology/amortized_sampling_with_transferable_normalizing_flows/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.18175](https://arxiv.org/abs/2508.18175)  
 **代码**: [GitHub](https://github.com/transferable-samplers/transferable-samplers) | [模型权重](https://huggingface.co/transferable-samplers/model-weights) | [数据集](https://huggingface.co/datasets/transferable-samplers/many-peptides-md)  

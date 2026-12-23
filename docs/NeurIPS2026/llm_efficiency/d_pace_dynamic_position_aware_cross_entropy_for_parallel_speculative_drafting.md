@@ -14,8 +14,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-PACE: Dynamic Position-Aware Cross-Entropy for Parallel Speculative Drafting
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/](https://papernotes.org/NeurIPS2026/llm_efficiency/d_pace_dynamic_position_aware_cross_entropy_for_parallel_speculative_drafting/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18810](https://arxiv.org/abs/2605.18810)  
 **代码**: [https://github.com/Lucas-TY/D-PACE](https://github.com/Lucas-TY/D-PACE)  

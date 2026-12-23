@@ -13,8 +13,12 @@ tags:
   - "推理与微调基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-PowerTrace: A Dataset of Time-Resolved GPU Power Traces for AI Compute
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/](https://papernotes.org/ICLR2027/llm_efficiency/llm-powertrace_a_dataset_of_time-resolved_gpu_power_traces_for_ai_compute/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.38315](https://arxiv.org/abs/2610.38315)  
 **OpenReview**: [https://openreview.net/forum?id=kEzHZvnAee](https://openreview.net/forum?id=kEzHZvnAee)  

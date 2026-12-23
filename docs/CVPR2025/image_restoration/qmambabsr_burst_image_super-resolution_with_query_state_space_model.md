@@ -13,8 +13,12 @@ tags:
   - "多帧去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/qmambabsr_burst_image_super-resolution_with_query_state_space_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QMambaBSR: Burst Image Super-Resolution with Query State Space Model
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/qmambabsr_burst_image_super-resolution_with_query_state_space_model/](https://papernotes.org/CVPR2025/image_restoration/qmambabsr_burst_image_super-resolution_with_query_state_space_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.08665](https://arxiv.org/abs/2408.08665)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "方差最小化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/stackelberg_coupling_of_online_representation_learning_and_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stackelberg Coupling of Online Representation Learning and Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/stackelberg_coupling_of_online_representation_learning_and_reinforcement_learnin/](https://papernotes.org/ICLR2026/reinforcement_learning/stackelberg_coupling_of_online_representation_learning_and_reinforcement_learnin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.07452](https://arxiv.org/abs/2508.07452)  
 **代码**: [https://github.com/fernando-ml/SCORER](https://github.com/fernando-ml/SCORER)  

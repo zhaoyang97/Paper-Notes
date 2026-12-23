@@ -13,8 +13,12 @@ tags:
   - "SVG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/gvis_generative_vector_image_steganography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GVIS: Generative Vector Image Steganography
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/gvis_generative_vector_image_steganography/](https://papernotes.org/CVPR2026/llm_safety/gvis_generative_vector_image_steganography/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_GVIS_Generative_Vector_Image_Steganography_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "开放词汇分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/vision_transformers_with_self-distilled_registers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision Transformers with Self-Distilled Registers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/vision_transformers_with_self-distilled_registers/](https://papernotes.org/NeurIPS2025/segmentation/vision_transformers_with_self-distilled_registers/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.21501](https://arxiv.org/abs/2505.21501)  
 **代码**: [GitHub](https://github.com/yinjiechen/PH-Reg)  

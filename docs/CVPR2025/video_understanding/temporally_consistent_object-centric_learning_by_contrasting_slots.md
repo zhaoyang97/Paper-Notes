@@ -13,8 +13,12 @@ tags:
   - "无监督物体发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/temporally_consistent_object-centric_learning_by_contrasting_slots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporally Consistent Object-Centric Learning by Contrasting Slots
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/temporally_consistent_object-centric_learning_by_contrasting_slots/](https://papernotes.org/CVPR2025/video_understanding/temporally_consistent_object-centric_learning_by_contrasting_slots/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.14295](https://arxiv.org/abs/2412.14295)  
 **代码**: [https://slotcontrast.github.io/](https://slotcontrast.github.io/)  

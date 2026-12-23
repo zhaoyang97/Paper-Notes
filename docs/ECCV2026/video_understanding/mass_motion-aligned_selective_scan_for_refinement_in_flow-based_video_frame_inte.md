@@ -13,8 +13,12 @@ tags:
   - "Mamba"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/mass_motion-aligned_selective_scan_for_refinement_in_flow-based_video_frame_inte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASS: Motion-Aligned Selective Scan for Refinement in Flow-Based Video Frame Interpolation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/mass_motion-aligned_selective_scan_for_refinement_in_flow-based_video_frame_inte/](https://papernotes.org/ECCV2026/video_understanding/mass_motion-aligned_selective_scan_for_refinement_in_flow-based_video_frame_inte/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.27718](https://arxiv.org/abs/2606.27718)  
 **代码**: 无  

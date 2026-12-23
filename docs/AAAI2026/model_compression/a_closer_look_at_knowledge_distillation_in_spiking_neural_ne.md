@@ -13,8 +13,12 @@ tags:
   - "能效训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/a_closer_look_at_knowledge_distillation_in_spiking_neural_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Closer Look at Knowledge Distillation in Spiking Neural Network Training
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/a_closer_look_at_knowledge_distillation_in_spiking_neural_ne/](https://papernotes.org/AAAI2026/model_compression/a_closer_look_at_knowledge_distillation_in_spiking_neural_ne/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06902](https://arxiv.org/abs/2511.06902)  
 **代码**: [https://github.com/SinoLeu/CKDSNN](https://github.com/SinoLeu/CKDSNN)  

@@ -13,8 +13,12 @@ tags:
   - "MLLM 推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/spectral_evolution-guided_token_pruning_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Evolution-Guided Token Pruning in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/spectral_evolution-guided_token_pruning_in_multimodal_large_language_models/](https://papernotes.org/ECCV2026/vlm_efficiency/spectral_evolution-guided_token_pruning_in_multimodal_large_language_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.24165](https://arxiv.org/abs/2606.24165)  
 **代码**: <[https://github.com/zjubinchen/CLSE>](https://github.com/zjubinchen/CLSE>)  

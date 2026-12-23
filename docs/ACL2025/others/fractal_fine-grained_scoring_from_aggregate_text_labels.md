@@ -12,8 +12,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/fractal_fine-grained_scoring_from_aggregate_text_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FRACTAL: Fine-Grained Scoring from Aggregate Text Labels
 
+**网页版**: [https://papernotes.org/ACL2025/others/fractal_fine-grained_scoring_from_aggregate_text_labels/](https://papernotes.org/ACL2025/others/fractal_fine-grained_scoring_from_aggregate_text_labels/)  
 **会议**: ACL 2025  
 **arXiv**: [2404.04817](https://arxiv.org/abs/2404.04817)  
 **代码**: 无  

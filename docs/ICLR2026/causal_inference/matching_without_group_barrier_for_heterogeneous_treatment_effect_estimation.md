@@ -13,8 +13,12 @@ tags:
   - "distance learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/matching_without_group_barrier_for_heterogeneous_treatment_effect_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matching without Group Barrier for Heterogeneous Treatment Effect Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/matching_without_group_barrier_for_heterogeneous_treatment_effect_estimation/](https://papernotes.org/ICLR2026/causal_inference/matching_without_group_barrier_for_heterogeneous_treatment_effect_estimation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lGaZimFbss](https://openreview.net/forum?id=lGaZimFbss)  
 **代码**: 未公开  

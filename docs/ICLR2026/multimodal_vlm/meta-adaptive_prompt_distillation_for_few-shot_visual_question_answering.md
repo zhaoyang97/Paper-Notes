@@ -13,8 +13,12 @@ tags:
   - "MAML"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/meta-adaptive_prompt_distillation_for_few-shot_visual_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Adaptive Prompt Distillation for Few-Shot Visual Question Answering
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/meta-adaptive_prompt_distillation_for_few-shot_visual_question_answering/](https://papernotes.org/ICLR2026/multimodal_vlm/meta-adaptive_prompt_distillation_for_few-shot_visual_question_answering/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.06905](https://arxiv.org/abs/2506.06905)  
 **代码**: 无  

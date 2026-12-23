@@ -13,8 +13,12 @@ tags:
   - "实例级场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/iggt_instance-grounded_geometry_transformer_for_semantic_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IGGT: Instance-Grounded Geometry Transformer for Semantic 3D Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/iggt_instance-grounded_geometry_transformer_for_semantic_3d_reconstruction/](https://papernotes.org/ICLR2026/3d_understanding/iggt_instance-grounded_geometry_transformer_for_semantic_3d_reconstruction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=swiL18PmUV](https://openreview.net/forum?id=swiL18PmUV)  
 **代码**: https://github.com/lifuguan/IGGT_official  

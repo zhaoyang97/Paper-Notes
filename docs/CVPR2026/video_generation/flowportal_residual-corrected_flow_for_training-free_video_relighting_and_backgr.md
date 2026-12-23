@@ -13,8 +13,12 @@ tags:
   - "残差校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/flowportal_residual-corrected_flow_for_training-free_video_relighting_and_backgr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowPortal: Residual-Corrected Flow for Training-Free Video Relighting and Background Replacement
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/flowportal_residual-corrected_flow_for_training-free_video_relighting_and_backgr/](https://papernotes.org/CVPR2026/video_generation/flowportal_residual-corrected_flow_for_training-free_video_relighting_and_backgr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_FlowPortal_Residual-Corrected_Flow_for_Training-Free_Video_Relighting_and_Background_Replacement_CVPR_2026_paper.html)  
 **代码**: [项目页](https://gaowenshuo.github.io/FlowPortalProject/)（仅 project page，未见开源仓库）  

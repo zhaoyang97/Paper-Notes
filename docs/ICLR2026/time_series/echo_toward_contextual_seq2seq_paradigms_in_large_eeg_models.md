@@ -13,8 +13,12 @@ tags:
   - "多任务泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/echo_toward_contextual_seq2seq_paradigms_in_large_eeg_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECHO: Toward Contextual Seq2Seq Paradigms in Large EEG Models
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/echo_toward_contextual_seq2seq_paradigms_in_large_eeg_models/](https://papernotes.org/ICLR2026/time_series/echo_toward_contextual_seq2seq_paradigms_in_large_eeg_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ClLQ6cLkoR](https://openreview.net/forum?id=ClLQ6cLkoR)  
 **代码**: 待确认  

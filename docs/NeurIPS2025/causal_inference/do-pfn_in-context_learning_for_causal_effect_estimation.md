@@ -14,8 +14,12 @@ tags:
   - "Amortized Inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/do-pfn_in-context_learning_for_causal_effect_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do-PFN: In-Context Learning for Causal Effect Estimation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/do-pfn_in-context_learning_for_causal_effect_estimation/](https://papernotes.org/NeurIPS2025/causal_inference/do-pfn_in-context_learning_for_causal_effect_estimation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06039](https://arxiv.org/abs/2506.06039)  
 **代码**: [https://github.com/jr2021/Do-PFN](https://github.com/jr2021/Do-PFN)  

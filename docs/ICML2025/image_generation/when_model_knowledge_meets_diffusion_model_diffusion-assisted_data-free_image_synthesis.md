@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/when_model_knowledge_meets_diffusion_model_diffusion-assisted_data-free_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DDIS: When Model Knowledge Meets Diffusion Model
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/when_model_knowledge_meets_diffusion_model_diffusion-assisted_data-free_image_synthesis/](https://papernotes.org/ICML2025/image_generation/when_model_knowledge_meets_diffusion_model_diffusion-assisted_data-free_image_synthesis/)  
 **会议**: ICML2025  
 **arXiv**: [2506.15381](https://arxiv.org/abs/2506.15381)  
 **代码**: 无  

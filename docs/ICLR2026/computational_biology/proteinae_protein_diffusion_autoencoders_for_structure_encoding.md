@@ -13,8 +13,12 @@ tags:
   - "隐空间扩散生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/proteinae_protein_diffusion_autoencoders_for_structure_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProteinAE: Protein Diffusion Autoencoders for Structure Encoding
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/proteinae_protein_diffusion_autoencoders_for_structure_encoding/](https://papernotes.org/ICLR2026/computational_biology/proteinae_protein_diffusion_autoencoders_for_structure_encoding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tYLCkzHAM2](https://openreview.net/forum?id=tYLCkzHAM2)  
 **代码**: [https://github.com/OnlyLoveKFC/ProteinAE_v1](https://github.com/OnlyLoveKFC/ProteinAE_v1)  

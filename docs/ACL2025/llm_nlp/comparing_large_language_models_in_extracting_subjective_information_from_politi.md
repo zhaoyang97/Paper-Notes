@@ -13,8 +13,12 @@ tags:
   - "立场检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/comparing_large_language_models_in_extracting_subjective_information_from_politi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparing Large Language Models in Extracting Subjective Information from Political News
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/comparing_large_language_models_in_extracting_subjective_information_from_politi/](https://papernotes.org/ACL2025/llm_nlp/comparing_large_language_models_in_extracting_subjective_information_from_politi/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM/NLP  

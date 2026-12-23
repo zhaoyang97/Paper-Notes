@@ -13,8 +13,12 @@ tags:
   - "安全评论家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/mars_a_meta-adaptive_reinforcement_learning_framework_for_risk-aware_multi-agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARS: A Meta-Adaptive Reinforcement Learning Framework for Risk-Aware Multi-Agent Portfolio Management
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/mars_a_meta-adaptive_reinforcement_learning_framework_for_risk-aware_multi-agent/](https://papernotes.org/AAAI2026/reinforcement_learning/mars_a_meta-adaptive_reinforcement_learning_framework_for_risk-aware_multi-agent/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.01173](https://arxiv.org/abs/2508.01173)  
 **代码**: 无  

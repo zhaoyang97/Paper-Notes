@@ -13,8 +13,12 @@ tags:
   - "标签空间轻量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/heavy_labels_out_dataset_distillation_with_label_space_lightening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heavy Labels Out! Dataset Distillation with Label Space Lightening
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/heavy_labels_out_dataset_distillation_with_label_space_lightening/](https://papernotes.org/ICCV2025/model_compression/heavy_labels_out_dataset_distillation_with_label_space_lightening/)  
 **会议**: ICCV 2025  
 **arXiv**: [2408.08201](https://arxiv.org/abs/2408.08201)  
 **代码**: 即将公开  

@@ -13,8 +13,12 @@ tags:
   - "群不变性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/recon_robust_symmetry_discovery_via_explicit_canonical_orientation_normalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RECON: Robust symmetry discovery via Explicit Canonical Orientation Normalization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/recon_robust_symmetry_discovery_via_explicit_canonical_orientation_normalization/](https://papernotes.org/ICLR2026/llm_pretraining/recon_robust_symmetry_discovery_via_explicit_canonical_orientation_normalization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.13289](https://arxiv.org/abs/2505.13289)  
 **代码**: [ZIB-IOL/recon](https://github.com/ZIB-IOL/recon)  

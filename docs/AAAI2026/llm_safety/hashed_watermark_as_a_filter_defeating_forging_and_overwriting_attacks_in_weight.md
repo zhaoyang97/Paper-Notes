@@ -14,8 +14,12 @@ tags:
   - "白盒水印"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hashed Watermark as a Filter: A Unified Defense Against Forging and Overwriting Attacks in Neural Network Watermarking
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/](https://papernotes.org/AAAI2026/llm_safety/hashed_watermark_as_a_filter_defeating_forging_and_overwriting_attacks_in_weight/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.11137](https://arxiv.org/abs/2507.11137)  
 **代码**: [GitHub](https://github.com/AIResearch-Group/NeuralMark)  

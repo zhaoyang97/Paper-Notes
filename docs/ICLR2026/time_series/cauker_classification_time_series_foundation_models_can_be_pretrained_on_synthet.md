@@ -13,8 +13,12 @@ tags:
   - "缩放定律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet/](https://papernotes.org/ICLR2026/time_series/cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xBW2FIfswU](https://openreview.net/forum?id=xBW2FIfswU)  
 **代码**: https://github.com/ShifengXIE/CauKer  

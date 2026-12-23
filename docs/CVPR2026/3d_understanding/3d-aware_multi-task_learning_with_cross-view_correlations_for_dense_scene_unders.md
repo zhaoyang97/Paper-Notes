@@ -13,8 +13,12 @@ tags:
   - "稠密预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-Aware Multi-Task Learning with Cross-View Correlations for Dense Scene Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/](https://papernotes.org/CVPR2026/3d_understanding/3d-aware_multi-task_learning_with_cross-view_correlations_for_dense_scene_unders/)  
 **会议**: CVPR 2026  
 **代码**: https://github.com/WeiHongLee/CrossView3DMTL  
 **领域**: 3D表示与场景理解  

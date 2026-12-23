@@ -13,8 +13,12 @@ tags:
   - "结构化预后事件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structural Prognostic Event Modeling for Multimodal Cancer Survival Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis/](https://papernotes.org/ICLR2026/computational_biology/structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WqCRSn2WAY](https://openreview.net/forum?id=WqCRSn2WAY)  
 **论文**: [OpenReview](https://openreview.net/forum?id=WqCRSn2WAY)  

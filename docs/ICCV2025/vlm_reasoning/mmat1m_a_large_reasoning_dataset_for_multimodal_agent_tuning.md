@@ -13,8 +13,12 @@ tags:
   - "reasoning dataset"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/mmat1m_a_large_reasoning_dataset_for_multimodal_agent_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMAT-1M: A Large Reasoning Dataset for Multimodal Agent Tuning
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/mmat1m_a_large_reasoning_dataset_for_multimodal_agent_tuning/](https://papernotes.org/ICCV2025/vlm_reasoning/mmat1m_a_large_reasoning_dataset_for_multimodal_agent_tuning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.21924](https://arxiv.org/abs/2507.21924)  
 **代码**: [https://github.com/VIS-MPU-Agent/MMAT-1M](https://github.com/VIS-MPU-Agent/MMAT-1M)  

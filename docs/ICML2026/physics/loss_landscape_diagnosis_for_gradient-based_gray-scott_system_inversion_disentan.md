@@ -14,8 +14,12 @@ tags:
   - "梯度优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/loss_landscape_diagnosis_for_gradient-based_gray-scott_system_inversion_disentan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Loss Landscape Diagnosis for Gradient-Based Gray-Scott System Inversion: Disentangling the Roles of PINN Components
 
+**网页版**: [https://papernotes.org/ICML2026/physics/loss_landscape_diagnosis_for_gradient-based_gray-scott_system_inversion_disentan/](https://papernotes.org/ICML2026/physics/loss_landscape_diagnosis_for_gradient-based_gray-scott_system_inversion_disentan/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.11258](https://arxiv.org/abs/2606.11258)  
 **代码**: https://github.com/Yan-Yang-bot/bp_inversion  

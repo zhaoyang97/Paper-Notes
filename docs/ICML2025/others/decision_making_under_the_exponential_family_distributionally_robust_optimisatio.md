@@ -12,8 +12,12 @@ tags:
   - "KL divergence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/decision_making_under_the_exponential_family_distributionally_robust_optimisatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRO-BAS: Decision Making under the Exponential Family DRO with Bayesian Ambiguity Sets
 
+**网页版**: [https://papernotes.org/ICML2025/others/decision_making_under_the_exponential_family_distributionally_robust_optimisatio/](https://papernotes.org/ICML2025/others/decision_making_under_the_exponential_family_distributionally_robust_optimisatio/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2411.16829](https://arxiv.org/abs/2411.16829)  
 **代码**: 无  

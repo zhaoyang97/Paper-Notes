@@ -13,8 +13,12 @@ tags:
   - "贝叶斯更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning the Context of Errors: Black-Box Online Adaptation of Time Series Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/](https://papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.14222](https://arxiv.org/abs/2606.14222)  
 **代码**: [https://github.com/Fifthky/ORCA](https://github.com/Fifthky/ORCA)  

@@ -13,8 +13,12 @@ tags:
   - "零样本预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/pinfdit_energy-based_physics-informed_diffusion_transformers_for_general-purpose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PINFDiT: Energy-Based Physics-Informed Diffusion Transformers for General-purpose Time Series Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/pinfdit_energy-based_physics-informed_diffusion_transformers_for_general-purpose/](https://papernotes.org/ICLR2026/physics/pinfdit_energy-based_physics-informed_diffusion_transformers_for_general-purpose/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EphTlUJ4XN](https://openreview.net/forum?id=EphTlUJ4XN)  
 **代码**: 待确认  

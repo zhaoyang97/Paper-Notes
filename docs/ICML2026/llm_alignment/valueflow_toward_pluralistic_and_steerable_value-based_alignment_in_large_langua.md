@@ -13,8 +13,12 @@ tags:
   - "层次化嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/valueflow_toward_pluralistic_and_steerable_value-based_alignment_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/valueflow_toward_pluralistic_and_steerable_value-based_alignment_in_large_langua/](https://papernotes.org/ICML2026/llm_alignment/valueflow_toward_pluralistic_and_steerable_value-based_alignment_in_large_langua/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.03160](https://arxiv.org/abs/2602.03160)  
 **代码**: 待确认  

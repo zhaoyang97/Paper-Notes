@@ -7,7 +7,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayerLock: Non-collapsing Representation Learning with Progressive Freezing
+
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/](https://papernotes.org/ICCV2025/self_supervised/layerlock_non-collapsing_representation_learning_with_progressive_freezing/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

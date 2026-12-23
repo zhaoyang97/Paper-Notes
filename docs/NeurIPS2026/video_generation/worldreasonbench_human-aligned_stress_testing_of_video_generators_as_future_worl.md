@@ -12,8 +12,12 @@ tags:
   - "人类偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/worldreasonbench_human-aligned_stress_testing_of_video_generators_as_future_worl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldReasonBench: Human-Aligned Stress Testing of Video Generators as Future World-State Predictors
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/worldreasonbench_human-aligned_stress_testing_of_video_generators_as_future_worl/](https://papernotes.org/NeurIPS2026/video_generation/worldreasonbench_human-aligned_stress_testing_of_video_generators_as_future_worl/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10434](https://arxiv.org/abs/2605.10434)  
 **OpenReview**: [https://openreview.net/forum?id=x1JYbqADOo](https://openreview.net/forum?id=x1JYbqADOo)  

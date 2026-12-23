@@ -13,8 +13,12 @@ tags:
   - "LLM 预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/adagc_enhancing_llm_pretraining_stability_via_adaptive_gradient_clipping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaGC: Enhancing LLM Pretraining Stability via Adaptive Gradient Clipping
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/adagc_enhancing_llm_pretraining_stability_via_adaptive_gradient_clipping/](https://papernotes.org/ICML2026/optimization/adagc_enhancing_llm_pretraining_stability_via_adaptive_gradient_clipping/)  
 **会议**: ICML 2026  
 **arXiv**: [2502.11034](https://arxiv.org/abs/2502.11034)  
 **代码**: PaddlePaddle/PaddleFleet（Research/AdaGC）  

@@ -12,8 +12,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/fastmcts_a_simple_sampling_strategy_for_data_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastMCTS: A Simple Sampling Strategy for Data Synthesis
 
+**网页版**: [https://papernotes.org/ACL2025/others/fastmcts_a_simple_sampling_strategy_for_data_synthesis/](https://papernotes.org/ACL2025/others/fastmcts_a_simple_sampling_strategy_for_data_synthesis/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11476](https://arxiv.org/abs/2502.11476)  
 **代码**: 无（论文声明即将发布）  

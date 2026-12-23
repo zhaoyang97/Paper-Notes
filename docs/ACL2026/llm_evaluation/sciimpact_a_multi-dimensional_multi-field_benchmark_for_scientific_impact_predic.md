@@ -13,8 +13,12 @@ tags:
   - "多任务指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/sciimpact_a_multi-dimensional_multi-field_benchmark_for_scientific_impact_predic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciImpact: A Multi-Dimensional, Multi-Field Benchmark for Scientific Impact Prediction
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/sciimpact_a_multi-dimensional_multi-field_benchmark_for_scientific_impact_predic/](https://papernotes.org/ACL2026/llm_evaluation/sciimpact_a_multi-dimensional_multi-field_benchmark_for_scientific_impact_predic/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17141](https://arxiv.org/abs/2604.17141)  
 **代码**: [项目主页](https://flypig23.github.io/sciimpact-homepage/)  

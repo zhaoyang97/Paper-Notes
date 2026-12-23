@@ -13,8 +13,12 @@ tags:
   - "子图嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mesh Mamba: A Unified State Space Model for Saliency Prediction in Non-Textured and Textured Meshes
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/](https://papernotes.org/CVPR2025/3d_understanding/mesh_mamba_a_unified_state_space_model_for_saliency_prediction_in_non-textured_a/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.01466](https://arxiv.org/abs/2504.01466)  
 **代码**: [https://github.com/kaviezhang/MeshMamba](https://github.com/kaviezhang/MeshMamba)  

@@ -13,8 +13,12 @@ tags:
   - "指标组合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/lswag_zero_shot_nas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L-SWAG: Layer-Sample Wise Activation with Gradients information for Zero-Shot NAS on Vision Transformers
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/lswag_zero_shot_nas/](https://papernotes.org/CVPR2025/interpretability/lswag_zero_shot_nas/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.07300](https://arxiv.org/abs/2505.07300)  
 **代码**: 无  

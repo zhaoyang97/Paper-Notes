@@ -12,8 +12,12 @@ tags:
   - "精确采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/energy-efficient_random_variate_generation_via_compressed_lookup_tables/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy-Efficient Random Variate Generation via Compressed Lookup Tables
 
+**网页版**: [https://papernotes.org/ICLR2026/others/energy-efficient_random_variate_generation_via_compressed_lookup_tables/](https://papernotes.org/ICLR2026/others/energy-efficient_random_variate_generation_via_compressed_lookup_tables/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hRY0ytSnM0](https://openreview.net/forum?id=hRY0ytSnM0)  
 **代码**: 无  

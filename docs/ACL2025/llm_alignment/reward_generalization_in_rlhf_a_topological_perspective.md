@@ -13,8 +13,12 @@ tags:
   - "generalization bounds"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/reward_generalization_in_rlhf_a_topological_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Generalization in RLHF: A Topological Perspective
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/reward_generalization_in_rlhf_a_topological_perspective/](https://papernotes.org/ACL2025/llm_alignment/reward_generalization_in_rlhf_a_topological_perspective/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2402.10184](https://arxiv.org/abs/2402.10184)  
 **代码**: 无  

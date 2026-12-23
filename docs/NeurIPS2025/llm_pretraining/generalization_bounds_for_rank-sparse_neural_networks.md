@@ -13,8 +13,12 @@ tags:
   - "样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/generalization_bounds_for_rank-sparse_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization Bounds for Rank-sparse Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/generalization_bounds_for_rank-sparse_neural_networks/](https://papernotes.org/NeurIPS2025/llm_pretraining/generalization_bounds_for_rank-sparse_neural_networks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21945](https://arxiv.org/abs/2510.21945)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "MPM仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/physgm_large_physical_gaussian_4d_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysGM: Large Physical Gaussian Model for Feed-Forward 4D Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/physgm_large_physical_gaussian_4d_synthesis/](https://papernotes.org/CVPR2026/3d_generation/physgm_large_physical_gaussian_4d_synthesis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2508.13911](https://arxiv.org/abs/2508.13911)  
 **代码**: [项目页面](https://hihixiaolv.github.io/PhysGM.github.io/)  

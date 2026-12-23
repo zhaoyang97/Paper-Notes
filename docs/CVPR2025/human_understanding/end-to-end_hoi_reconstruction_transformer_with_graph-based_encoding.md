@@ -13,8 +13,12 @@ tags:
   - "网格重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-End HOI Reconstruction Transformer with Graph-based Encoding
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/](https://papernotes.org/CVPR2025/human_understanding/end-to-end_hoi_reconstruction_transformer_with_graph-based_encoding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.06012](https://arxiv.org/abs/2503.06012)  
 **代码**: [https://hoi-tg.github.io/](https://hoi-tg.github.io/)  

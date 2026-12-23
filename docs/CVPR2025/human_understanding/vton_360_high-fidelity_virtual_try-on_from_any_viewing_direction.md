@@ -13,8 +13,12 @@ tags:
   - "服装纹理保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/vton_360_high-fidelity_virtual_try-on_from_any_viewing_direction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VTON 360: High-Fidelity Virtual Try-On from Any Viewing Direction
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/vton_360_high-fidelity_virtual_try-on_from_any_viewing_direction/](https://papernotes.org/CVPR2025/human_understanding/vton_360_high-fidelity_virtual_try-on_from_any_viewing_direction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12165](https://arxiv.org/abs/2503.12165)  
 **代码**: [项目页面](https://scnuhealthy.github.io/VTON360)  

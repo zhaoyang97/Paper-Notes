@@ -13,8 +13,12 @@ tags:
   - "可变码率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/perceptual_neural_video_compression_with_color_separation_and_rank_chain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perceptual Neural Video Compression with Color Separation and Rank Chain
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/perceptual_neural_video_compression_with_color_separation_and_rank_chain/](https://papernotes.org/CVPR2026/model_compression/perceptual_neural_video_compression_with_color_separation_and_rank_chain/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_Perceptual_Neural_Video_Compression_with_Color_Separation_and_Rank_Chain_CVPR_2026_paper.html)  
 **代码**: https://github.com/lxz-nan/PNVC-CR  

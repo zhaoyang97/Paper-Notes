@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/risk-sensitive_reinforcement_learning_for_alleviating_exploration_dilemmas_in_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Risk-Sensitive Reinforcement Learning for Alleviating Exploration Dilemmas in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/risk-sensitive_reinforcement_learning_for_alleviating_exploration_dilemmas_in_la/](https://papernotes.org/ICLR2026/reinforcement_learning/risk-sensitive_reinforcement_learning_for_alleviating_exploration_dilemmas_in_la/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7kC8ORye4l](https://openreview.net/forum?id=7kC8ORye4l)  
 **领域**: 强化学习 / LLM 推理  

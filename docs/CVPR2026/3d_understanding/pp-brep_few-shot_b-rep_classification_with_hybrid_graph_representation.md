@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pp-brep_few-shot_b-rep_classification_with_hybrid_graph_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PP-Brep: Few-Shot B-rep Classification with Hybrid Graph Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pp-brep_few-shot_b-rep_classification_with_hybrid_graph_representation/](https://papernotes.org/CVPR2026/3d_understanding/pp-brep_few-shot_b-rep_classification_with_hybrid_graph_representation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hao_PP-Brep_Few-Shot_B-rep_Classification_with_Hybrid_Graph_Representation_CVPR_2026_paper.html)  
 **代码**: 无  

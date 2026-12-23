@@ -13,8 +13,12 @@ tags:
   - "偏置分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Real-world Human Behavior Simulation: Benchmarking Large Language Models on Long-horizon, Cross-scenario, Heterogeneous Behavior Traces
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_mode/](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_real-world_human_behavior_simulation_benchmarking_large_language_mode/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.08362](https://arxiv.org/abs/2604.08362)  
 **代码**: [https://github.com/OmniBehavior/OmniBehavior](https://github.com/OmniBehavior/OmniBehavior)  

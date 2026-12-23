@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/towards_high_data_efficiency_in_reinforcement_learning_with_verifiable_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards High Data Efficiency in Reinforcement Learning with Verifiable Reward
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/towards_high_data_efficiency_in_reinforcement_learning_with_verifiable_reward/](https://papernotes.org/ICLR2026/reinforcement_learning/towards_high_data_efficiency_in_reinforcement_learning_with_verifiable_reward/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sruA4AZmZI](https://openreview.net/forum?id=sruA4AZmZI)  
 **代码**: https://github.com/RUCAIBox/DEPO  

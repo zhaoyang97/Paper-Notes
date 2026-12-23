@@ -14,8 +14,12 @@ tags:
   - "Low-Rank"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/mixture_of_mini_experts_overcoming_the_linear_layer_bottleneck_in_multiple_insta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Mini Experts: Overcoming the Linear Layer Bottleneck in Multiple Instance Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/mixture_of_mini_experts_overcoming_the_linear_layer_bottleneck_in_multiple_insta/](https://papernotes.org/ICLR2026/medical_imaging/mixture_of_mini_experts_overcoming_the_linear_layer_bottleneck_in_multiple_insta/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S5Io33pc78](https://openreview.net/forum?id=S5Io33pc78)  
 **代码**: [https://github.com/mahmoodlab/mammoth](https://github.com/mahmoodlab/mammoth)  

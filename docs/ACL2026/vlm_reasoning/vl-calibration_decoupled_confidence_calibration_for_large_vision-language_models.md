@@ -13,8 +13,12 @@ tags:
   - "幻觉抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/vl-calibration_decoupled_confidence_calibration_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VL-Calibration: Decoupled Confidence Calibration for Large Vision-Language Models Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/vl-calibration_decoupled_confidence_calibration_for_large_vision-language_models/](https://papernotes.org/ACL2026/vlm_reasoning/vl-calibration_decoupled_confidence_calibration_for_large_vision-language_models/)  
 **会议**: ACL2026  
 **arXiv**: [2604.09529](https://arxiv.org/abs/2604.09529)  
 **代码**: https://github.com/Mr-Loevan/VL-Calibration  

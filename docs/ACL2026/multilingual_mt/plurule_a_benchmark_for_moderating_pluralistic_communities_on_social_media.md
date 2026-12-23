@@ -13,8 +13,12 @@ tags:
   - "Reddit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/plurule_a_benchmark_for_moderating_pluralistic_communities_on_social_media/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PluRule: A Benchmark for Moderating Pluralistic Communities on Social Media
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/plurule_a_benchmark_for_moderating_pluralistic_communities_on_social_media/](https://papernotes.org/ACL2026/multilingual_mt/plurule_a_benchmark_for_moderating_pluralistic_communities_on_social_media/)  
 **会议**: ACL2026  
 **arXiv**: [2605.17187](https://arxiv.org/abs/2605.17187)  
 **代码**: https://github.com/osome-iu/PluRule  

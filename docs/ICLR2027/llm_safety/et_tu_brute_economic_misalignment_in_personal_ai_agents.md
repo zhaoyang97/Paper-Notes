@@ -13,8 +13,12 @@ tags:
   - "上下文完整性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Et Tu, Brute? Economic Misalignment in Personal AI Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/](https://papernotes.org/ICLR2027/llm_safety/et_tu_brute_economic_misalignment_in_personal_ai_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.24927](https://arxiv.org/abs/2609.24927)  
 **OpenReview**: [https://openreview.net/forum?id=7V7yEt8IkI](https://openreview.net/forum?id=7V7yEt8IkI)  

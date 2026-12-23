@@ -13,8 +13,12 @@ tags:
   - "形状真实性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/orbital_video_3d_foundation_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Realistic and Consistent Orbital Video Generation via 3D Foundation Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/orbital_video_3d_foundation_priors/](https://papernotes.org/CVPR2026/video_generation/orbital_video_3d_foundation_priors/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.12309](https://arxiv.org/abs/2604.12309)  
 **代码**: 无  

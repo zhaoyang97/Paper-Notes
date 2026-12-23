@@ -13,8 +13,12 @@ tags:
   - "LLM 工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/deliberate_evolution_agentic_reasoning_for_sample-efficient_symbolic_regression_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deliberate Evolution: Agentic Reasoning for Sample-Efficient Symbolic Regression with LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/deliberate_evolution_agentic_reasoning_for_sample-efficient_symbolic_regression_/](https://papernotes.org/ICML2026/llm_reasoning/deliberate_evolution_agentic_reasoning_for_sample-efficient_symbolic_regression_/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.04360](https://arxiv.org/abs/2606.04360)  
 **代码**: https://github.com/Xinyu-Pang/Deliberate-Evolution (有)  

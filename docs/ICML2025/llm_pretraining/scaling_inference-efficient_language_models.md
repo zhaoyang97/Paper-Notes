@@ -13,8 +13,12 @@ tags:
   - "Morph-1B"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/scaling_inference-efficient_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Inference-Efficient Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/scaling_inference-efficient_language_models/](https://papernotes.org/ICML2025/llm_pretraining/scaling_inference-efficient_language_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.18107](https://arxiv.org/abs/2501.18107)  
 **代码**: [https://github.com/Waterpine/open-lm-morph](https://github.com/Waterpine/open-lm-morph)  

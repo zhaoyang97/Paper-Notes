@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/characterizing_the_expressivity_of_local_attention_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing the Expressivity of Local Attention in Transformers
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/characterizing_the_expressivity_of_local_attention_in_transformers/](https://papernotes.org/ACL2026/llm_nlp/characterizing_the_expressivity_of_local_attention_in_transformers/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.00768](https://arxiv.org/abs/2605.00768)  
 **代码**: 无（理论 + 复现脚本基于 Delétang 等 2023 / Li & Cotterell 2025）  

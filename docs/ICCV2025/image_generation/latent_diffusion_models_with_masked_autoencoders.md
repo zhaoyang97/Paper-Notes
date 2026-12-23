@@ -13,8 +13,12 @@ tags:
   - "潜空间平滑性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/latent_diffusion_models_with_masked_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Diffusion Models with Masked AutoEncoders
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/latent_diffusion_models_with_masked_autoencoders/](https://papernotes.org/ICCV2025/image_generation/latent_diffusion_models_with_masked_autoencoders/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.09984](https://arxiv.org/abs/2507.09984)  
 **代码**: [https://github.com/isno0907/ldmae](https://github.com/isno0907/ldmae)  

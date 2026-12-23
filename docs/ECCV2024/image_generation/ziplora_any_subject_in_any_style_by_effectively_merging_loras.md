@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/ziplora_any_subject_in_any_style_by_effectively_merging_loras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZipLoRA: Any Subject in Any Style by Effectively Merging LoRAs
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/ziplora_any_subject_in_any_style_by_effectively_merging_loras/](https://papernotes.org/ECCV2024/image_generation/ziplora_any_subject_in_any_style_by_effectively_merging_loras/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.13600](https://arxiv.org/abs/2311.13600)  
 **领域**: 模型压缩

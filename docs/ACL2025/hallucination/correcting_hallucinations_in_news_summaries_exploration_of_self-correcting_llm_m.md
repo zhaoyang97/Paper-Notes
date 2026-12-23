@@ -13,8 +13,12 @@ tags:
   - "LLM后处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/correcting_hallucinations_in_news_summaries_exploration_of_self-correcting_llm_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correcting Hallucinations in News Summaries: Exploration of Self-Correcting LLM Methods with External Knowledge
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/correcting_hallucinations_in_news_summaries_exploration_of_self-correcting_llm_m/](https://papernotes.org/ACL2025/hallucination/correcting_hallucinations_in_news_summaries_exploration_of_self-correcting_llm_m/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.19607](https://arxiv.org/abs/2506.19607)  
 **代码**: [GitHub](https://github.com/jvladika/HalluCorrect)  

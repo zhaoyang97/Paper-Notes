@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mobile_vton_ondevice_virtual_tryon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mobile-VTON: High-Fidelity On-Device Virtual Try-On
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mobile_vton_ondevice_virtual_tryon/](https://papernotes.org/CVPR2026/human_understanding/mobile_vton_ondevice_virtual_tryon/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00947](https://arxiv.org/abs/2603.00947)  
 **代码**: 有 ([https://zhenchenwan.github.io/Mobile-VTON/](https://zhenchenwan.github.io/Mobile-VTON/))  

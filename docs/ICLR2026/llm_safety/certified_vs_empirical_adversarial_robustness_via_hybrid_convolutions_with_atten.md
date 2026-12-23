@@ -14,8 +14,12 @@ tags:
   - "医学影像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/certified_vs_empirical_adversarial_robustness_via_hybrid_convolutions_with_atten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyCAS：用混合卷积与注意力随机性，同时打通认证鲁棒与经验鲁棒
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/certified_vs_empirical_adversarial_robustness_via_hybrid_convolutions_with_atten/](https://papernotes.org/ICLR2026/llm_safety/certified_vs_empirical_adversarial_robustness_via_hybrid_convolutions_with_atten/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sYk9GaFHEf](https://openreview.net/forum?id=sYk9GaFHEf)  
 **代码**: [https://github.com/misti1203/HyCAS](https://github.com/misti1203/HyCAS)  

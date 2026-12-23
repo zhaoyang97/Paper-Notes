@@ -13,8 +13,12 @@ tags:
   - "少步文本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/the_diffusion_duality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Diffusion Duality
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/the_diffusion_duality/](https://papernotes.org/ICML2025/model_compression/the_diffusion_duality/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.10892](https://arxiv.org/abs/2506.10892)  
 **代码**: [https://s-sahoo.com/duo](https://s-sahoo.com/duo) (有，含 checkpoint)  

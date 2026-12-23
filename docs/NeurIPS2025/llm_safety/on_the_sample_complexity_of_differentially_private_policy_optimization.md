@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/on_the_sample_complexity_of_differentially_private_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Sample Complexity of Differentially Private Policy Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/on_the_sample_complexity_of_differentially_private_policy_optimization/](https://papernotes.org/NeurIPS2025/llm_safety/on_the_sample_complexity_of_differentially_private_policy_optimization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21060](https://arxiv.org/abs/2510.21060)  
 **作者**: Yi He (Wayne State University), Xingyu Zhou (Wayne State University)  

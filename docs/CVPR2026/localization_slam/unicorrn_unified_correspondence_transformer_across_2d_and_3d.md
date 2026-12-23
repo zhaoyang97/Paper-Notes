@@ -13,8 +13,12 @@ tags:
   - "统一模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/unicorrn_unified_correspondence_transformer_across_2d_and_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCorrn: Unified Correspondence Transformer Across 2D and 3D
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/unicorrn_unified_correspondence_transformer_across_2d_and_3d/](https://papernotes.org/CVPR2026/localization_slam/unicorrn_unified_correspondence_transformer_across_2d_and_3d/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.04044](https://arxiv.org/abs/2605.04044)  
 **代码**: https://neu-vi.github.io/UniCorrn/ (项目主页)  

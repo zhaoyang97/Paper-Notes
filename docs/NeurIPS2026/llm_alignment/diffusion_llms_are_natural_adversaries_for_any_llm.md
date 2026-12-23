@@ -13,8 +13,12 @@ tags:
   - "条件补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/diffusion_llms_are_natural_adversaries_for_any_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion LLMs are Natural Adversaries for any LLM
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/diffusion_llms_are_natural_adversaries_for_any_llm/](https://papernotes.org/NeurIPS2026/llm_alignment/diffusion_llms_are_natural_adversaries_for_any_llm/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.00203](https://arxiv.org/abs/2511.00203)  
 **代码**: [https://github.com/davecasp/llm-inpainting-attack](https://github.com/davecasp/llm-inpainting-attack)  

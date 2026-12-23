@@ -13,8 +13,12 @@ tags:
   - "鲁棒性评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/tamas_benchmarking_adversarial_risks_in_multi-agent_llm_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAMAS: Benchmarking Adversarial Risks in Multi-Agent LLM Systems
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/tamas_benchmarking_adversarial_risks_in_multi-agent_llm_systems/](https://papernotes.org/ICML2025/llm_safety/tamas_benchmarking_adversarial_risks_in_multi-agent_llm_systems/)  
 **会议**: ICML 2025  
 **arXiv**: [2511.05269](https://arxiv.org/abs/2511.05269)  
 **代码**: [https://github.com/microsoft/TAMAS](https://github.com/microsoft/TAMAS)  

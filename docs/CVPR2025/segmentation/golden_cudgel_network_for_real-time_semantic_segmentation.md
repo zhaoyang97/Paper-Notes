@@ -13,8 +13,12 @@ tags:
   - "Cityscapes"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/golden_cudgel_network_for_real-time_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Golden Cudgel Network for Real-Time Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/golden_cudgel_network_for_real-time_semantic_segmentation/](https://papernotes.org/CVPR2025/segmentation/golden_cudgel_network_for_real-time_semantic_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.03325](https://arxiv.org/abs/2503.03325)  
 **代码**: [GitHub](https://github.com/gyyang23/GCNet)  

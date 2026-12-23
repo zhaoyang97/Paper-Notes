@@ -13,8 +13,12 @@ tags:
   - "Evo-GDPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution/](https://papernotes.org/ICLR2027/llm_agent/jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.25593](https://arxiv.org/abs/2608.25593)  
 **OpenReview**: [https://openreview.net/forum?id=K8auhusu7J](https://openreview.net/forum?id=K8auhusu7J)  

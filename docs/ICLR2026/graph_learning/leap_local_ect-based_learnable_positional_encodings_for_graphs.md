@@ -13,8 +13,12 @@ tags:
   - "可微拓扑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/leap_local_ect-based_learnable_positional_encodings_for_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEAP: Local ECT-Based Learnable Positional Encodings for Graphs
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/leap_local_ect-based_learnable_positional_encodings_for_graphs/](https://papernotes.org/ICLR2026/graph_learning/leap_local_ect-based_learnable_positional_encodings_for_graphs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8XFPhByERc](https://openreview.net/forum?id=8XFPhByERc)  
 **代码**: 待确认  

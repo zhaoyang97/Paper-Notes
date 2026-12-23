@@ -13,8 +13,12 @@ tags:
   - "树编辑距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/articulatearena_a_metric_for_articulated_kinematics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArticulateArena: A Metric for Articulated Kinematics
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/articulatearena_a_metric_for_articulated_kinematics/](https://papernotes.org/ICLR2027/robotics/articulatearena_a_metric_for_articulated_kinematics/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33931](https://arxiv.org/abs/2609.33931)  
 **OpenReview**: [https://openreview.net/forum?id=uXMvBKVv3M](https://openreview.net/forum?id=uXMvBKVv3M)  

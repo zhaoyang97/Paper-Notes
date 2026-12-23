@@ -13,8 +13,12 @@ tags:
   - "数据效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/a_highdimensional_statistical_method_for_optimizing_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A High-Dimensional Statistical Method for Optimizing Transfer Quantities in Multi-Source Transfer Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/a_highdimensional_statistical_method_for_optimizing_transfer/](https://papernotes.org/NeurIPS2025/learning_theory/a_highdimensional_statistical_method_for_optimizing_transfer/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.04242](https://arxiv.org/abs/2502.04242)  
 **代码**: [https://github.com/zqy0126/OTQMS](https://github.com/zqy0126/OTQMS)  

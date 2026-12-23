@@ -14,8 +14,12 @@ tags:
   - "变体增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/diva-grpo_enhancing_multimodal_reasoning_through_difficulty-adaptive_variant_adv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIVA-GRPO: Enhancing Multimodal Reasoning through Difficulty-Adaptive Variant Advantage
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/diva-grpo_enhancing_multimodal_reasoning_through_difficulty-adaptive_variant_adv/](https://papernotes.org/ICLR2026/vlm_reasoning/diva-grpo_enhancing_multimodal_reasoning_through_difficulty-adaptive_variant_adv/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01106](https://arxiv.org/abs/2603.01106)  
 **代码**: [Siaaaaaa1/DIVA-GRPO](https://github.com/Siaaaaaa1/DIVA-GRPO)  

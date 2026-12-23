@@ -13,8 +13,12 @@ tags:
   - "一步生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/expocm_exposure-aware_one-step_generative_single-image_hdr_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpoCM: Exposure-Aware One-Step Generative Single-Image HDR Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/expocm_exposure-aware_one-step_generative_single-image_hdr_reconstruction/](https://papernotes.org/CVPR2026/image_restoration/expocm_exposure-aware_one-step_generative_single-image_hdr_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ExpoCM_Exposure-Aware_One-Step_Generative_Single-Image_HDR_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://github.com/AoyuLiu01/ExpoCM  

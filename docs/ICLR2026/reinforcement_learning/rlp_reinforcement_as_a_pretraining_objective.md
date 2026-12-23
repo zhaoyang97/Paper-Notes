@@ -12,8 +12,12 @@ tags:
   - "下一token预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rlp_reinforcement_as_a_pretraining_objective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLP: Reinforcement as a Pretraining Objective
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rlp_reinforcement_as_a_pretraining_objective/](https://papernotes.org/ICLR2026/reinforcement_learning/rlp_reinforcement_as_a_pretraining_objective/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.01265](https://arxiv.org/abs/2510.01265)  
 **代码**: 无  

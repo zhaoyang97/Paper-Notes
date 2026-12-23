@@ -13,8 +13,12 @@ tags:
   - "立场论文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/democratizing_llm_efficiency_from_hyperscale_optimizations_to_universal_deployab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Democratizing LLM Efficiency: From Hyperscale Optimizations to Universal Deployability
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/democratizing_llm_efficiency_from_hyperscale_optimizations_to_universal_deployab/](https://papernotes.org/AAAI2026/llm_safety/democratizing_llm_efficiency_from_hyperscale_optimizations_to_universal_deployab/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.20662](https://arxiv.org/abs/2511.20662)  
 **代码**: 无  

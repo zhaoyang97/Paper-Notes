@@ -13,8 +13,12 @@ tags:
   - "解码超参数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/agent-gwo_collaborative_agents_for_dynamic_prompt_optimization_in_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent-GWO: Collaborative Agents for Dynamic Prompt Optimization in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/agent-gwo_collaborative_agents_for_dynamic_prompt_optimization_in_large_language/](https://papernotes.org/ACL2026/llm_agent/agent-gwo_collaborative_agents_for_dynamic_prompt_optimization_in_large_language/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18612](https://arxiv.org/abs/2604.18612)  
 **代码**: 即将公开  

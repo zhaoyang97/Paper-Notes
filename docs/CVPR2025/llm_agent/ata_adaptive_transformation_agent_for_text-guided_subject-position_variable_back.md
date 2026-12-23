@@ -12,8 +12,12 @@ tags:
   - "background generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/ata_adaptive_transformation_agent_for_text-guided_subject-position_variable_back/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATA: Adaptive Transformation Agent for Text-Guided Subject-Position Variable Background Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/ata_adaptive_transformation_agent_for_text-guided_subject-position_variable_back/](https://papernotes.org/CVPR2025/llm_agent/ata_adaptive_transformation_agent_for_text-guided_subject-position_variable_back/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.01603](https://arxiv.org/abs/2504.01603)  
 **代码**: 无  

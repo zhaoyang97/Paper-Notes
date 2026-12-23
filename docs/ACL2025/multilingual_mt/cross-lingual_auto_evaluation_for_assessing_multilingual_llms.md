@@ -14,8 +14,12 @@ tags:
   - "Low-Resource Languages"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_auto_evaluation_for_assessing_multilingual_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Lingual Auto Evaluation for Assessing Multilingual LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_auto_evaluation_for_assessing_multilingual_llms/](https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_auto_evaluation_for_assessing_multilingual_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.13394](https://arxiv.org/abs/2410.13394)  
 **代码**: [github.com/CIA](https://github.com/CIA) / [huggingface.co/CIA-Suite](https://huggingface.co/CIA-Suite)  

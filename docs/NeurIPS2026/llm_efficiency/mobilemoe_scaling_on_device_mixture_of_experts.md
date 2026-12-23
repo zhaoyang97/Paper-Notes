@@ -13,8 +13,12 @@ tags:
   - "算子融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileMoE: Scaling On-Device Mixture of Experts
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/](https://papernotes.org/NeurIPS2026/llm_efficiency/mobilemoe_scaling_on_device_mixture_of_experts/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.27358](https://arxiv.org/abs/2605.27358)  
 **领域**: LLM效率  

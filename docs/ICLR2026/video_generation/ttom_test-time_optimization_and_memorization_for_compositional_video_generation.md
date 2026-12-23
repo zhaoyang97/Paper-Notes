@@ -13,8 +13,12 @@ tags:
   - "注意力对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/ttom_test-time_optimization_and_memorization_for_compositional_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTOM: Test-Time Optimization and Memorization for Compositional Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/ttom_test-time_optimization_and_memorization_for_compositional_video_generation/](https://papernotes.org/ICLR2026/video_generation/ttom_test-time_optimization_and_memorization_for_compositional_video_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.07940](https://arxiv.org/abs/2510.07940)  
 **代码**: [https://ttom-t2v.github.io/](https://ttom-t2v.github.io/)  

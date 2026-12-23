@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracing Agentic Failure from the Flow of Success
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/](https://papernotes.org/NeurIPS2026/llm_agent/tracing_agentic_failure_from_the_flow_of_success/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.12747](https://arxiv.org/abs/2607.12747)  
 **OpenReview**: [https://openreview.net/forum?id=dPFKov09YE](https://openreview.net/forum?id=dPFKov09YE)  

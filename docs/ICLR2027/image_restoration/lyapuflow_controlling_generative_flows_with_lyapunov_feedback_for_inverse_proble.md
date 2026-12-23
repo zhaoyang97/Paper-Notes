@@ -13,8 +13,12 @@ tags:
   - "物理约束生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/lyapuflow_controlling_generative_flows_with_lyapunov_feedback_for_inverse_proble/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LyapuFlow: Controlling Generative Flows with Lyapunov Feedback for Inverse Problems
 
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/lyapuflow_controlling_generative_flows_with_lyapunov_feedback_for_inverse_proble/](https://papernotes.org/ICLR2027/image_restoration/lyapuflow_controlling_generative_flows_with_lyapunov_feedback_for_inverse_proble/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04326](https://arxiv.org/abs/2610.04326)  
 **OpenReview**: [https://openreview.net/forum?id=og3q6q0PxP](https://openreview.net/forum?id=og3q6q0PxP)  

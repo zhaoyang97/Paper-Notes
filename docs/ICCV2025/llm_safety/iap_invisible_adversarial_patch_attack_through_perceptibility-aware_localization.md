@@ -13,8 +13,12 @@ tags:
   - "补丁防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/iap_invisible_adversarial_patch_attack_through_perceptibility-aware_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IAP: Invisible Adversarial Patch Attack through Perceptibility-Aware Localization
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/iap_invisible_adversarial_patch_attack_through_perceptibility-aware_localization/](https://papernotes.org/ICCV2025/llm_safety/iap_invisible_adversarial_patch_attack_through_perceptibility-aware_localization/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.06856](https://arxiv.org/abs/2507.06856)  
 **代码**: [https://github.com/subratkishoredutta/IAP](https://github.com/subratkishoredutta/IAP)  

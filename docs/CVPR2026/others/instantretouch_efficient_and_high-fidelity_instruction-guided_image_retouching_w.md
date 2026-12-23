@@ -12,8 +12,12 @@ tags:
   - "内容保真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/instantretouch_efficient_and_high-fidelity_instruction-guided_image_retouching_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InstantRetouch: Efficient and High-Fidelity Instruction-Guided Image Retouching with Bilateral Space
 
+**网页版**: [https://papernotes.org/CVPR2026/others/instantretouch_efficient_and_high-fidelity_instruction-guided_image_retouching_w/](https://papernotes.org/CVPR2026/others/instantretouch_efficient_and_high-fidelity_instruction-guided_image_retouching_w/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_InstantRetouch_Efficient_and_High-Fidelity_Instruction-Guided_Image_Retouching_with_Bilateral_Space_CVPR_2026_paper.html)  
 **代码**: https://openimaginglab.github.io/InstantRetouch/ （项目页）  

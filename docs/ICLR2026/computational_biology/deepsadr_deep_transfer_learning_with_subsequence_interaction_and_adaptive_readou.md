@@ -13,8 +13,12 @@ tags:
   - "细胞系到患者迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/deepsadr_deep_transfer_learning_with_subsequence_interaction_and_adaptive_readou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepSADR: Deep Transfer Learning with Subsequence Interaction and Adaptive Readout for Cancer Drug Response Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/deepsadr_deep_transfer_learning_with_subsequence_interaction_and_adaptive_readou/](https://papernotes.org/ICLR2026/computational_biology/deepsadr_deep_transfer_learning_with_subsequence_interaction_and_adaptive_readou/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jrFJWpDZvq](https://openreview.net/forum?id=jrFJWpDZvq)  
 **代码**: https://github.com/ZYPssss/DeepSADR  

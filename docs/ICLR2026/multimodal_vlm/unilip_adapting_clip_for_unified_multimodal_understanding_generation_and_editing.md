@@ -13,8 +13,12 @@ tags:
   - "图像编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/unilip_adapting_clip_for_unified_multimodal_understanding_generation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniLIP：改造 CLIP 以统一多模态理解、生成与编辑
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/unilip_adapting_clip_for_unified_multimodal_understanding_generation_and_editing/](https://papernotes.org/ICLR2026/multimodal_vlm/unilip_adapting_clip_for_unified_multimodal_understanding_generation_and_editing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6tx4BGjwJP](https://openreview.net/forum?id=6tx4BGjwJP)  
 **代码**: https://github.com/nnnth/UniLIP  

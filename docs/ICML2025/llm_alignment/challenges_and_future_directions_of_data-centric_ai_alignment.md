@@ -13,8 +13,12 @@ tags:
   - "feedback reliability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Challenges and Future Directions of Data-Centric AI Alignment
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/](https://papernotes.org/ICML2025/llm_alignment/challenges_and_future_directions_of_data-centric_ai_alignment/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.01957](https://arxiv.org/abs/2410.01957)  
 **代码**: 无  

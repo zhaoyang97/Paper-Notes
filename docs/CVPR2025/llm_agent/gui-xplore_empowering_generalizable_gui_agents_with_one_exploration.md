@@ -13,8 +13,12 @@ tags:
   - "多任务评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/gui-xplore_empowering_generalizable_gui_agents_with_one_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUI-Xplore: Empowering Generalizable GUI Agents with One Exploration
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/gui-xplore_empowering_generalizable_gui_agents_with_one_exploration/](https://papernotes.org/CVPR2025/llm_agent/gui-xplore_empowering_generalizable_gui_agents_with_one_exploration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17709](https://arxiv.org/abs/2503.17709)  
 **代码**: 待确认  

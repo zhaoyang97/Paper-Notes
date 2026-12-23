@@ -13,8 +13,12 @@ tags:
   - "Reference-guided Generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/imagerag_dynamic_image_retrieval_for_reference-guided_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImageRAG: Dynamic Image Retrieval for Reference-Guided Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/imagerag_dynamic_image_retrieval_for_reference-guided_image_generation/](https://papernotes.org/ICLR2026/image_generation/imagerag_dynamic_image_retrieval_for_reference-guided_image_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VT3tTfXrDi](https://openreview.net/forum?id=VT3tTfXrDi)  
 **代码/主页**: [https://rotem-shalev.github.io/ImageRAG](https://rotem-shalev.github.io/ImageRAG)  

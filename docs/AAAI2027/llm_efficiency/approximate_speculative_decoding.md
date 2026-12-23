@@ -12,8 +12,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_efficiency/approximate_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Approximate Speculative Decoding
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_efficiency/approximate_speculative_decoding/](https://papernotes.org/AAAI2027/llm_efficiency/approximate_speculative_decoding/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2608.03447](https://arxiv.org/abs/2608.03447)  
 **代码**: [https://github.com/Kissmetothemoon/ASD](https://github.com/Kissmetothemoon/ASD)  

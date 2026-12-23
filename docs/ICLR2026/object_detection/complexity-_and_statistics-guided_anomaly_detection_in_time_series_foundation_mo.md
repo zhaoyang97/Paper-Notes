@@ -13,8 +13,12 @@ tags:
   - "自适应集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/complexity-_and_statistics-guided_anomaly_detection_in_time_series_foundation_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complexity- and Statistics-Guided Anomaly Detection in Time Series Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/complexity-_and_statistics-guided_anomaly_detection_in_time_series_foundation_mo/](https://papernotes.org/ICLR2026/object_detection/complexity-_and_statistics-guided_anomaly_detection_in_time_series_foundation_mo/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rBt9aW3Mx7](https://openreview.net/forum?id=rBt9aW3Mx7)  
 **代码**: 待确认  

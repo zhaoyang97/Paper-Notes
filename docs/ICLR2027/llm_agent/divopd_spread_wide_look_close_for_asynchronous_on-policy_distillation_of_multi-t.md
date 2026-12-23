@@ -13,8 +13,12 @@ tags:
   - "教师介入恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DivOPD: Spread Wide, Look Close for Asynchronous On-Policy Distillation of Multi-turn Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t/](https://papernotes.org/ICLR2027/llm_agent/divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34838](https://arxiv.org/abs/2609.34838)  
 **OpenReview**: [https://openreview.net/forum?id=UVPZsieErl](https://openreview.net/forum?id=UVPZsieErl)  

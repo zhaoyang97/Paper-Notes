@@ -13,8 +13,12 @@ tags:
   - "在线自我提升"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/translating_flow_to_policy_via_hindsight_online_imitation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Translating Flow to Policy via Hindsight Online Imitation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/translating_flow_to_policy_via_hindsight_online_imitation/](https://papernotes.org/ICLR2026/robotics/translating_flow_to_policy_via_hindsight_online_imitation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dQ6d5bgXtM](https://openreview.net/forum?id=dQ6d5bgXtM)  
 **项目页**: [https://dwjshift.github.io/HinFlow](https://dwjshift.github.io/HinFlow)  

@@ -15,8 +15,12 @@ tags:
   - "MRI reconstruction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/sgd_jittering_a_training_strategy_for_robust_and_accurate_model-based_architectu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGD Jittering: A Training Strategy for Robust and Accurate Model-Based Architectures
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/sgd_jittering_a_training_strategy_for_robust_and_accurate_model-based_architectu/](https://papernotes.org/ICML2025/medical_imaging/sgd_jittering_a_training_strategy_for_robust_and_accurate_model-based_architectu/)  
 **会议**: ICML2025  
 **arXiv**: [2410.14667](https://arxiv.org/abs/2410.14667)  
 **代码**: 待确认  

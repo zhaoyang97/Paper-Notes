@@ -13,8 +13,12 @@ tags:
   - "自适应先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fairness-Aware Multi-view Evidential Learning with Adaptive Prior
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/](https://papernotes.org/ICLR2026/llm_safety/fairness-aware_multi-view_evidential_learning_with_adaptive_prior/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VaqTJ5srKa](https://openreview.net/forum?id=VaqTJ5srKa)  
 **代码**: 已作为补充材料上传（论文未给出公开 GitHub 链接）  

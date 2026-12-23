@@ -13,8 +13,12 @@ tags:
   - "dynamic scenes"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/dense_dispersed_structured_light_for_hyperspectral_3d_imaging_of_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Dispersed Structured Light for Hyperspectral 3D Imaging of Dynamic Scenes
 
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/dense_dispersed_structured_light_for_hyperspectral_3d_imaging_of_dynamic_scenes/](https://papernotes.org/CVPR2025/remote_sensing/dense_dispersed_structured_light_for_hyperspectral_3d_imaging_of_dynamic_scenes/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01140](https://arxiv.org/abs/2412.01140)  
 **代码**: —  

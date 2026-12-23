@@ -13,8 +13,12 @@ tags:
   - "Hooke's Law analogy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/language_models_resist_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models Resist Alignment: Evidence From Data Compression
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/language_models_resist_alignment/](https://papernotes.org/ACL2025/model_compression/language_models_resist_alignment/)  
 **会议**: ACL 2025 (Best Paper Award)  
 **arXiv**: [2406.06144](https://arxiv.org/abs/2406.06144)  
 **代码**: [pku-lm-resist-alignment.github.io](https://pku-lm-resist-alignment.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "可理解性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/enhancing_the_comprehensibility_of_text_explanations_via_unsupervised_concept_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing the Comprehensibility of Text Explanations via Unsupervised Concept Discovery
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/enhancing_the_comprehensibility_of_text_explanations_via_unsupervised_concept_di/](https://papernotes.org/ACL2025/llm_nlp/enhancing_the_comprehensibility_of_text_explanations_via_unsupervised_concept_di/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2505.20293](https://arxiv.org/abs/2505.20293)  
 **代码**: [项目页面](https://vicki-sun.github.io/projects/ECO-Concept)  

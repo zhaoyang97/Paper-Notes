@@ -13,8 +13,12 @@ tags:
   - "整数线性规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/lampq_towards_accurate_layer-wise_mixed_precision_quantization_for_vision_transf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LampQ: Towards Accurate Layer-wise Mixed Precision Quantization for Vision Transformers
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/lampq_towards_accurate_layer-wise_mixed_precision_quantization_for_vision_transf/](https://papernotes.org/AAAI2026/object_detection/lampq_towards_accurate_layer-wise_mixed_precision_quantization_for_vision_transf/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10004](https://arxiv.org/abs/2511.10004)  
 **代码**: 无  

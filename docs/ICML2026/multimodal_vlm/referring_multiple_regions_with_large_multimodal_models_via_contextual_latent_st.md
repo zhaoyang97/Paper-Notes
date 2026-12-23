@@ -13,8 +13,12 @@ tags:
   - "LMM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/referring_multiple_regions_with_large_multimodal_models_via_contextual_latent_st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Referring Multiple Regions with Large Multimodal Models via Contextual Latent Steering
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/referring_multiple_regions_with_large_multimodal_models_via_contextual_latent_st/](https://papernotes.org/ICML2026/multimodal_vlm/referring_multiple_regions_with_large_multimodal_models_via_contextual_latent_st/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01827](https://arxiv.org/abs/2605.01827)  
 **代码**: https://github.com/xing0047/csteer.git (有)  

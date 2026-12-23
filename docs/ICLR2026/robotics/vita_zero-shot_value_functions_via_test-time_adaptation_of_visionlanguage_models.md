@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vita_zero-shot_value_functions_via_test-time_adaptation_of_visionlanguage_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VITA: Zero-Shot Value Functions via Test-Time Adaptation of Vision–Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vita_zero-shot_value_functions_via_test-time_adaptation_of_visionlanguage_models/](https://papernotes.org/ICLR2026/robotics/vita_zero-shot_value_functions_via_test-time_adaptation_of_visionlanguage_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V35oo1SVGH](https://openreview.net/forum?id=V35oo1SVGH)  
 **论文**: [Project Website](https://chziakas.github.io/vita/)  

@@ -14,8 +14,12 @@ tags:
   - "自动标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/human_uncertainty-aware_data_selection_and_automatic_labeling_in_visual_question/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Uncertainty-Aware Data Selection and Automatic Labeling in Visual Question Answering
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/human_uncertainty-aware_data_selection_and_automatic_labeling_in_visual_question/](https://papernotes.org/ICLR2026/multimodal_vlm/human_uncertainty-aware_data_selection_and_automatic_labeling_in_visual_question/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LuZjiUNuFL](https://openreview.net/forum?id=LuZjiUNuFL)  
 **代码**: [https://github.com/emsuno/hadola](https://github.com/emsuno/hadola)  

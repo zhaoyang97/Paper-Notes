@@ -13,8 +13,12 @@ tags:
   - "幻觉抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI-for-Science Low-code Platform with Bayesian Adversarial Multi-Agent Framework
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/](https://papernotes.org/ICLR2026/llm_agent/ai-for-science_low-code_platform_with_bayesian_adversarial_multi-agent_framework/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Cug26Y0RlT](https://openreview.net/forum?id=Cug26Y0RlT)  
 **代码**: 待确认  

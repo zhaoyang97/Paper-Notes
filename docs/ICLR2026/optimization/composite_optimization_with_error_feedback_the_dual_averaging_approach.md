@@ -13,8 +13,12 @@ tags:
   - "虚拟迭代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/composite_optimization_with_error_feedback_the_dual_averaging_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composite Optimization with Error Feedback: the Dual Averaging Approach
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/composite_optimization_with_error_feedback_the_dual_averaging_approach/](https://papernotes.org/ICLR2026/optimization/composite_optimization_with_error_feedback_the_dual_averaging_approach/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PSmakC4sw5](https://openreview.net/forum?id=PSmakC4sw5)  
 **代码**: https://github.com/mlolab/comp-opt-da_iclr  

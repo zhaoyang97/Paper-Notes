@@ -14,8 +14,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/resp-agent_an_agent-based_system_for_multimodal_respiratory_sound_generation_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resp-Agent: An Agent-Based System for Multimodal Respiratory Sound Generation and Disease Diagnosis
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/resp-agent_an_agent-based_system_for_multimodal_respiratory_sound_generation_and/](https://papernotes.org/ICLR2026/medical_nlp/resp-agent_an_agent-based_system_for_multimodal_respiratory_sound_generation_and/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.15909](https://arxiv.org/abs/2602.15909)  
 **代码**: [github.com/zpforlove/Resp-Agent](https://github.com/zpforlove/Resp-Agent)  

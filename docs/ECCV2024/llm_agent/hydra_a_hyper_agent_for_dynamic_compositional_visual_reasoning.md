@@ -12,8 +12,12 @@ tags:
   - "visual foundation models"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HYDRA: A Hyper Agent for Dynamic Compositional Visual Reasoning
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/](https://papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.12884](https://arxiv.org/abs/2403.12884)  
 **代码**: [https://github.com/ControlNet/HYDRA](https://github.com/ControlNet/HYDRA)  

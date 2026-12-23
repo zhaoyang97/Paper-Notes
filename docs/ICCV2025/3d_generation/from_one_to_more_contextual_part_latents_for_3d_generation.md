@@ -13,8 +13,12 @@ tags:
   - "部件编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/from_one_to_more_contextual_part_latents_for_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From One to More: Contextual Part Latents for 3D Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/from_one_to_more_contextual_part_latents_for_3d_generation/](https://papernotes.org/ICCV2025/3d_generation/from_one_to_more_contextual_part_latents_for_3d_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.08772](https://arxiv.org/abs/2507.08772)  
 **代码**: [项目页](https://copart3d.github.io)  

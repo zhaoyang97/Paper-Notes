@@ -13,8 +13,12 @@ tags:
   - "VLM对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/s2h-dpo_hardness-aware_preference_optimization_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2H-DPO: Hardness-Aware Preference Optimization for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/s2h-dpo_hardness-aware_preference_optimization_for_vision-language_models/](https://papernotes.org/ACL2026/llm_alignment/s2h-dpo_hardness-aware_preference_optimization_for_vision-language_models/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18512](https://arxiv.org/abs/2604.18512)  
 **代码**: 无  

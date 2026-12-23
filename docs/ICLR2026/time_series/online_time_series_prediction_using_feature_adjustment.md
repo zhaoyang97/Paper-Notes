@@ -13,8 +13,12 @@ tags:
   - "时间序列预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/online_time_series_prediction_using_feature_adjustment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Time Series Prediction Using Feature Adjustment
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/online_time_series_prediction_using_feature_adjustment/](https://papernotes.org/ICLR2026/time_series/online_time_series_prediction_using_feature_adjustment/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.03810](https://arxiv.org/abs/2509.03810)  
 **代码**: [有](https://github.com/xiannanhuang/ADAPT-Z)  

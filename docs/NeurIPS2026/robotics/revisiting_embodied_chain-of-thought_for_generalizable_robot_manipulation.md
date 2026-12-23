@@ -14,8 +14,12 @@ tags:
   - "思维链丢弃"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Embodied Chain-of-Thought for Generalizable Robot Manipulation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/](https://papernotes.org/NeurIPS2026/robotics/revisiting_embodied_chain-of-thought_for_generalizable_robot_manipulation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.03784](https://arxiv.org/abs/2606.03784)  
 **领域**: 机器人/具身智能  

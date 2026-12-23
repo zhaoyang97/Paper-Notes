@@ -13,8 +13,12 @@ tags:
   - "遥感"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/gewdiff_geometric_enhanced_wavelet-based_diffusion_model_for_hyperspectral_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEWDiff: Geometric Enhanced Wavelet-based Diffusion Model for Hyperspectral Image Super-resolution
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/gewdiff_geometric_enhanced_wavelet-based_diffusion_model_for_hyperspectral_image/](https://papernotes.org/AAAI2026/image_generation/gewdiff_geometric_enhanced_wavelet-based_diffusion_model_for_hyperspectral_image/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07103](https://arxiv.org/abs/2511.07103)  
 **代码**: [https://github.com/zhu-xlab/GEWDiff](https://github.com/zhu-xlab/GEWDiff)  

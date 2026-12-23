@@ -13,8 +13,12 @@ tags:
   - "Focal Loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/damap_distance-aware_mapnet_for_high_quality_hd_map_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAMap: Distance-aware MapNet for High Quality HD Map Construction
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/damap_distance-aware_mapnet_for_high_quality_hd_map_construction/](https://papernotes.org/ICCV2025/autonomous_driving/damap_distance-aware_mapnet_for_high_quality_hd_map_construction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.22675](https://arxiv.org/abs/2510.22675)  
 **代码**: [github.com/jpdong-xjtu/DAMap](https://github.com/jpdong-xjtu/DAMap)  

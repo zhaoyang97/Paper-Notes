@@ -13,8 +13,12 @@ tags:
   - "分层拓扑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/segmentation-guided_layer-wise_image_vectorization_with_gradient_fills/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segmentation-Guided Layer-Wise Image Vectorization with Gradient Fills
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/segmentation-guided_layer-wise_image_vectorization_with_gradient_fills/](https://papernotes.org/ECCV2024/segmentation/segmentation-guided_layer-wise_image_vectorization_with_gradient_fills/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.15741](https://arxiv.org/abs/2408.15741)  
 **代码**: 无（基于 DiffVG 和 PyTorch 实现）  

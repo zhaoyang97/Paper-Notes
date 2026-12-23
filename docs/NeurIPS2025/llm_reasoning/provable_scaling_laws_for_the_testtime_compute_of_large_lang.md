@@ -15,8 +15,12 @@ tags:
   - "可证明保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/provable_scaling_laws_for_the_testtime_compute_of_large_lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable Scaling Laws for the Test-Time Compute of Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/provable_scaling_laws_for_the_testtime_compute_of_large_lang/](https://papernotes.org/NeurIPS2025/llm_reasoning/provable_scaling_laws_for_the_testtime_compute_of_large_lang/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.19477](https://arxiv.org/abs/2411.19477)  
 **代码**: [GitHub](https://github.com/pan-x-c/AgentScope/tree/feature/pxc/paper_provable/examples/paper_provable_scaling_law)  

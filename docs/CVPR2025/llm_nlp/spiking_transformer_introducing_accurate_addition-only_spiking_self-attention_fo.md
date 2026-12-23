@@ -13,8 +13,12 @@ tags:
   - "混合脉冲神经元"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/spiking_transformer_introducing_accurate_addition-only_spiking_self-attention_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spiking Transformer: Introducing Accurate Addition-Only Spiking Self-Attention for Transformer
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/spiking_transformer_introducing_accurate_addition-only_spiking_self-attention_fo/](https://papernotes.org/CVPR2025/llm_nlp/spiking_transformer_introducing_accurate_addition-only_spiking_self-attention_fo/)  
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: LLM/NLP  

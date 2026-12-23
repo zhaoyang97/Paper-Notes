@@ -13,8 +13,12 @@ tags:
   - "MLE-Bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/can_we_predict_before_executing_machine_learning_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can We Predict Before Executing Machine Learning Agents?
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/can_we_predict_before_executing_machine_learning_agents/](https://papernotes.org/ACL2026/llm_evaluation/can_we_predict_before_executing_machine_learning_agents/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.05930](https://arxiv.org/abs/2601.05930)  
 **代码**: https://github.com/zjunlp/predict-before-execute  

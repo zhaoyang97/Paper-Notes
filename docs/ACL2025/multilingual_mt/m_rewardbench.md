@@ -13,8 +13,12 @@ tags:
   - "偏好漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/m_rewardbench/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M-RewardBench: Evaluating Reward Models in Multilingual Settings
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/m_rewardbench/](https://papernotes.org/ACL2025/multilingual_mt/m_rewardbench/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.15522](https://arxiv.org/abs/2410.15522)  
 **代码**: [https://github.com/for-ai/m-rewardbench](https://github.com/for-ai/m-rewardbench)  

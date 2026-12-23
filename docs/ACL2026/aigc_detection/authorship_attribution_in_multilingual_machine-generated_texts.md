@@ -13,8 +13,12 @@ tags:
   - "MULTITuDE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/authorship_attribution_in_multilingual_machine-generated_texts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Authorship Attribution in Multilingual Machine-Generated Texts
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/authorship_attribution_in_multilingual_machine-generated_texts/](https://papernotes.org/ACL2026/aigc_detection/authorship_attribution_in_multilingual_machine-generated_texts/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.01656](https://arxiv.org/abs/2508.01656)  
 **代码**: 待确认  

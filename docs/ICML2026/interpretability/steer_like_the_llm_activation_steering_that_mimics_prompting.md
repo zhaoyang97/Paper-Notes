@@ -13,8 +13,12 @@ tags:
   - "PSR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/steer_like_the_llm_activation_steering_that_mimics_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steer Like the LLM: Activation Steering that Mimics Prompting
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/steer_like_the_llm_activation_steering_that_mimics_prompting/](https://papernotes.org/ICML2026/interpretability/steer_like_the_llm_activation_steering_that_mimics_prompting/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.03907](https://arxiv.org/abs/2605.03907)  
 **代码**: <https://github.com/Nokia-Bell-Labs/steer-like-the-llm>  

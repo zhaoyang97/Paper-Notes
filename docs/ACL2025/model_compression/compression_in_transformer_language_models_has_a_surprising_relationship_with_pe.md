@@ -13,8 +13,12 @@ tags:
   - "压缩与泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/compression_in_transformer_language_models_has_a_surprising_relationship_with_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compression in Transformer Language Models Has a Surprising Relationship with Performance
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/compression_in_transformer_language_models_has_a_surprising_relationship_with_pe/](https://papernotes.org/ACL2025/model_compression/compression_in_transformer_language_models_has_a_surprising_relationship_with_pe/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 模型压缩  

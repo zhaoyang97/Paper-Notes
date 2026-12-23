@@ -13,8 +13,12 @@ tags:
   - "合成数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayeredFlow: A Real-World Benchmark for Non-Lambertian Multi-Layer Optical Flow
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/](https://papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.05688](https://arxiv.org/abs/2409.05688)  
 **代码**: 有 ([https://layeredflow.cs.princeton.edu](https://layeredflow.cs.princeton.edu))  

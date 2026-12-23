@@ -13,8 +13,12 @@ tags:
   - "编辑距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/from_pixel_to_precision_enhancing_handwritten_mathematical_expression_recognitio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Pixel to Precision: Enhancing Handwritten Mathematical Expression Recognition with Image-Level Reward
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/from_pixel_to_precision_enhancing_handwritten_mathematical_expression_recognitio/](https://papernotes.org/CVPR2026/llm_alignment/from_pixel_to_precision_enhancing_handwritten_mathematical_expression_recognitio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_From_Pixel_to_Precision_Enhancing_Handwritten_Mathematical_Expression_Recognition_with_CVPR_2026_paper.html)  
 **代码**: 无  

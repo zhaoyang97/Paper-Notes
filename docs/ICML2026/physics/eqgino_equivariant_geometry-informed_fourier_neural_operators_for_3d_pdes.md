@@ -13,8 +13,12 @@ tags:
   - "偏微分方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/eqgino_equivariant_geometry-informed_fourier_neural_operators_for_3d_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EqGINO: Equivariant Geometry-Informed Fourier Neural Operators for 3D PDEs
 
+**网页版**: [https://papernotes.org/ICML2026/physics/eqgino_equivariant_geometry-informed_fourier_neural_operators_for_3d_pdes/](https://papernotes.org/ICML2026/physics/eqgino_equivariant_geometry-informed_fourier_neural_operators_for_3d_pdes/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.03260](https://arxiv.org/abs/2606.03260)  
 **代码**: 论文中说"available at this URL"，未给出具体仓库  

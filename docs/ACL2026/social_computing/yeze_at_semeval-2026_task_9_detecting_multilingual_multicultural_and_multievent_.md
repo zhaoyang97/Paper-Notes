@@ -13,8 +13,12 @@ tags:
   - "异构集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/yeze_at_semeval-2026_task_9_detecting_multilingual_multicultural_and_multievent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YEZE at SemEval-2026 Task 9: Detecting Multilingual, Multicultural and Multievent Online Polarization via Heterogeneous Ensembling
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/yeze_at_semeval-2026_task_9_detecting_multilingual_multicultural_and_multievent_/](https://papernotes.org/ACL2026/social_computing/yeze_at_semeval-2026_task_9_detecting_multilingual_multicultural_and_multievent_/)  
 **会议**: ACL2026  
 **arXiv**: [2605.06231](https://arxiv.org/abs/2605.06231)  
 **代码**: https://github.com/FezeGo/SemEval-2026-Task9-Polar  

@@ -12,8 +12,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/are_pixel-wise_metrics_reliable_for_sparse-view_computed_tomography_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Pixel-Wise Metrics Reliable for Sparse-View Computed Tomography Reconstruction?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/are_pixel-wise_metrics_reliable_for_sparse-view_computed_tomography_reconstructi/](https://papernotes.org/NeurIPS2025/medical_imaging/are_pixel-wise_metrics_reliable_for_sparse-view_computed_tomography_reconstructi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.02093](https://arxiv.org/abs/2506.02093)  
 **代码**: [GitHub](https://github.com/MrGiovanni/CARE)  

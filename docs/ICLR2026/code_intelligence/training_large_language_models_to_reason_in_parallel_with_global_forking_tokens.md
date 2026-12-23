@@ -13,8 +13,12 @@ tags:
   - "test-time compute"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/training_large_language_models_to_reason_in_parallel_with_global_forking_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Large Language Models To Reason In Parallel With Global Forking Tokens
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/training_large_language_models_to_reason_in_parallel_with_global_forking_tokens/](https://papernotes.org/ICLR2026/code_intelligence/training_large_language_models_to_reason_in_parallel_with_global_forking_tokens/)  
 **会议**: ICLR2026  
 **arXiv**: [2510.05132](https://arxiv.org/abs/2510.05132)  
 **代码**: [Sheng-J/SSFT](https://github.com/Sheng-J/SSFT)  

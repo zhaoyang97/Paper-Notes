@@ -13,8 +13,12 @@ tags:
   - "视觉锚定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/beyond_semantic_search_towards_referential_anchoring_in_composed_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Semantic Search: Towards Referential Anchoring in Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/beyond_semantic_search_towards_referential_anchoring_in_composed_image_retrieval/](https://papernotes.org/CVPR2026/object_detection/beyond_semantic_search_towards_referential_anchoring_in_composed_image_retrieval/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.05393](https://arxiv.org/abs/2604.05393)  
 **代码**: [项目页](https://hahajun1101.github.io/OACIR/)  

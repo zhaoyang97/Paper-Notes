@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/understanding_differential_transformer_unchains_pretrained_self-attentions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Differential Transformer Unchains Pretrained Self-Attentions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/understanding_differential_transformer_unchains_pretrained_self-attentions/](https://papernotes.org/NeurIPS2025/model_compression/understanding_differential_transformer_unchains_pretrained_self-attentions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16333](https://arxiv.org/abs/2505.16333)  
 **代码**: 无  

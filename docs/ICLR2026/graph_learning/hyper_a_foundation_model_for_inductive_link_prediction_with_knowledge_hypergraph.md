@@ -14,8 +14,12 @@ tags:
   - "条件消息传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/hyper_a_foundation_model_for_inductive_link_prediction_with_knowledge_hypergraph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HYPER: A Foundation Model for Inductive Link Prediction with Knowledge Hypergraphs
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/hyper_a_foundation_model_for_inductive_link_prediction_with_knowledge_hypergraph/](https://papernotes.org/ICLR2026/graph_learning/hyper_a_foundation_model_for_inductive_link_prediction_with_knowledge_hypergraph/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/HxyScotthuang/HYPER](https://github.com/HxyScotthuang/HYPER)  
 **领域**: 图学习 / 知识超图 / 基础模型  

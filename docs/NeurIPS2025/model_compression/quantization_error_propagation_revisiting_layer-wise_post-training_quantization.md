@@ -11,8 +11,12 @@ tags:
   - "low-bit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/quantization_error_propagation_revisiting_layer-wise_post-training_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantization Error Propagation: Revisiting Layer-Wise Post-Training Quantization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/quantization_error_propagation_revisiting_layer-wise_post-training_quantization/](https://papernotes.org/NeurIPS2025/model_compression/quantization_error_propagation_revisiting_layer-wise_post-training_quantization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.09629](https://arxiv.org/abs/2504.09629)  
 **代码**: [GitHub](https://github.com/FujitsuResearch/qep)  

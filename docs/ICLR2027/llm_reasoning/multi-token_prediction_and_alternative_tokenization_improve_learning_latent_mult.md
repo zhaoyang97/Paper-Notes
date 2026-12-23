@@ -13,8 +13,12 @@ tags:
   - "词元化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Token Prediction and Alternative Tokenization Improve Learning Latent Multi-Hop Graph Search at Scale
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/](https://papernotes.org/ICLR2027/llm_reasoning/multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31439](https://arxiv.org/abs/2610.31439)  
 **OpenReview**: [https://openreview.net/forum?id=Ty1kT3NAss](https://openreview.net/forum?id=Ty1kT3NAss)  

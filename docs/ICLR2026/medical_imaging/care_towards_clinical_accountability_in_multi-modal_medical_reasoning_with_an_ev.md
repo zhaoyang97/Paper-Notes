@@ -13,8 +13,12 @@ tags:
   - "临床可问责性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARE: Towards Clinical Accountability in Multi-Modal Medical Reasoning with an Evidence-Grounded Agentic Framework
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev/](https://papernotes.org/ICLR2026/medical_imaging/care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01607](https://arxiv.org/abs/2603.01607)  
 **代码**: [https://xypb.github.io/CARE-Project-Page/](https://xypb.github.io/CARE-Project-Page/)  

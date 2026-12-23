@@ -13,8 +13,12 @@ tags:
   - "知识解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALTER: Asymmetric LoRA for Token-Entropy-Guided Unlearning of LLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/](https://papernotes.org/AAAI2026/llm_safety/alter_asymmetric_lora_for_token-entropy-guided_unlearning_of/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.01792v1](https://arxiv.org/abs/2603.01792v1)  
 **代码**: [https://github.com/MastrOrigami/ALTER.git](https://github.com/MastrOrigami/ALTER.git)  

@@ -13,8 +13,12 @@ tags:
   - "热成像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/thermalgen_style-disentangled_flow-based_generative_models_for_rgb-to-thermal_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThermalGen: Style-Disentangled Flow-Based Generative Models for RGB-to-Thermal Image Translation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/thermalgen_style-disentangled_flow-based_generative_models_for_rgb-to-thermal_im/](https://papernotes.org/NeurIPS2025/image_generation/thermalgen_style-disentangled_flow-based_generative_models_for_rgb-to-thermal_im/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.24878](https://arxiv.org/abs/2509.24878)  
 **代码**: [项目页面](https://xjh19971.github.io/ThermalGen)  

@@ -13,8 +13,12 @@ tags:
   - "组合推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/vlsu_mapping_the_limits_of_joint_multimodal_understanding_for_ai_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLSU: Mapping the Limits of Joint Multimodal Understanding for AI Safety
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/vlsu_mapping_the_limits_of_joint_multimodal_understanding_for_ai_safety/](https://papernotes.org/ICLR2026/multimodal_vlm/vlsu_mapping_the_limits_of_joint_multimodal_understanding_for_ai_safety/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OzPAI04hi5](https://openreview.net/forum?id=OzPAI04hi5)  
 **代码**: https://github.com/apple/ml-vlsu  

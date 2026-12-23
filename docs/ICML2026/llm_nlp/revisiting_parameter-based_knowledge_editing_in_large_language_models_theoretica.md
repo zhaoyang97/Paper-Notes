@@ -13,8 +13,12 @@ tags:
   - "检索增强基线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Parameter-Based Knowledge Editing in Large Language Models: Theoretical Limits and Empirical Evidence
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/](https://papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00570](https://arxiv.org/abs/2606.00570)  
 **代码**: 论文提及 GitHub 链接（具体 URL 待确认）  

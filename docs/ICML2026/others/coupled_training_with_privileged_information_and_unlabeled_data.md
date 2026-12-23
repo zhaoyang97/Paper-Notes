@@ -12,8 +12,12 @@ tags:
   - "greedy selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/coupled_training_with_privileged_information_and_unlabeled_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coupled Training with Privileged Information and Unlabeled Data
 
+**网页版**: [https://papernotes.org/ICML2026/others/coupled_training_with_privileged_information_and_unlabeled_data/](https://papernotes.org/ICML2026/others/coupled_training_with_privileged_information_and_unlabeled_data/)  
 **会议**: ICML2026  
 **arXiv**: [2605.23268](https://arxiv.org/abs/2605.23268)  
 **代码**: 暂未公开  

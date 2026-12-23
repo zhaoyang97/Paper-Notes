@@ -13,8 +13,12 @@ tags:
   - "训练免"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Decoding: Mitigating Hallucinations in Large Vision-Language Models via History-Aware Residual Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/](https://papernotes.org/CVPR2026/hallucination/residual_decoding_mitigating_hallucinations_in_large_vision-language_models_via_/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.01047](https://arxiv.org/abs/2602.01047)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/toward_the_frontiers_of_reliable_diffusion_sampling_via_adversarial_sinkhorn_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASAG: Toward the Frontiers of Reliable Diffusion Sampling via Adversarial Sinkhorn Attention Guidance
 
+**网页版**: [https://papernotes.org/AAAI2026/others/toward_the_frontiers_of_reliable_diffusion_sampling_via_adversarial_sinkhorn_att/](https://papernotes.org/AAAI2026/others/toward_the_frontiers_of_reliable_diffusion_sampling_via_adversarial_sinkhorn_att/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07499](https://arxiv.org/abs/2511.07499)  
 **代码**: 无  

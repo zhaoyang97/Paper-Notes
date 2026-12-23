@@ -13,8 +13,12 @@ tags:
   - "工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/memophishagent_memory-augmented_multi-modal_llm_agent_for_phishing_url_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemoPhishAgent: Memory-Augmented Multi-Modal LLM Agent for Phishing URL Detection
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/memophishagent_memory-augmented_multi-modal_llm_agent_for_phishing_url_detection/](https://papernotes.org/ACL2026/llm_safety/memophishagent_memory-augmented_multi-modal_llm_agent_for_phishing_url_detection/)  
 **会议**: ACL 2026  
 **arXiv**: [2602.21394](https://arxiv.org/abs/2602.21394)  
 **代码**: [GitHub](https://github.com/XuanChen-xc/MemoPhishAgent)  

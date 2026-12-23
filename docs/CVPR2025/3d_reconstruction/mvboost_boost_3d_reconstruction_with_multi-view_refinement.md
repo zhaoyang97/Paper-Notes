@@ -13,8 +13,12 @@ tags:
   - "LoRA微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVBoost: Boost 3D Reconstruction with Multi-View Refinement
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/](https://papernotes.org/CVPR2025/3d_reconstruction/mvboost_boost_3d_reconstruction_with_multi-view_refinement/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17772](https://arxiv.org/abs/2411.17772)  
 **代码**: [https://github.com/Piggy-ch/MVBoost](https://github.com/Piggy-ch/MVBoost)  

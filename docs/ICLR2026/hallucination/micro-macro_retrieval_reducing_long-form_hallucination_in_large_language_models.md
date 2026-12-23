@@ -14,8 +14,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/micro-macro_retrieval_reducing_long-form_hallucination_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Micro-Macro Retrieval: Reducing Long-Form Hallucination in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/micro-macro_retrieval_reducing_long-form_hallucination_in_large_language_models/](https://papernotes.org/ICLR2026/hallucination/micro-macro_retrieval_reducing_long-form_hallucination_in_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ABdgMoJhlO](https://openreview.net/forum?id=ABdgMoJhlO)  
 **代码**: [https://github.com/WoodScene/M2R](https://github.com/WoodScene/M2R)  

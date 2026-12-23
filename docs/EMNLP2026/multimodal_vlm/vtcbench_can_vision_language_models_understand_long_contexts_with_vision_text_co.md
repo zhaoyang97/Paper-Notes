@@ -12,8 +12,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VTCBench: Can Vision-Language Models Understand Long Contexts with Vision-Text Compression?
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/](https://papernotes.org/EMNLP2026/multimodal_vlm/vtcbench_can_vision_language_models_understand_long_contexts_with_vision_text_co/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.145/)  
 **代码**: [https://moenupa.github.io/VTCBench/](https://moenupa.github.io/VTCBench/)  

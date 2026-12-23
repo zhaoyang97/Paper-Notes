@@ -13,8 +13,12 @@ tags:
   - "部分域适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/elastic_optimal_transport_theory_application_and_empirical_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elastic Optimal Transport: Theory, Application, and Empirical Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/elastic_optimal_transport_theory_application_and_empirical_evaluation/](https://papernotes.org/ICLR2026/optimization/elastic_optimal_transport_theory_application_and_empirical_evaluation/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview: gG09r15HhQ](https://openreview.net/forum?id=gG09r15HhQ)  
 **代码**: 论文补充材料提供，未公开 GitHub 仓库  

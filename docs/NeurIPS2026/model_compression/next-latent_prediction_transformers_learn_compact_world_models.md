@@ -13,8 +13,12 @@ tags:
   - "递归表征压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/next-latent_prediction_transformers_learn_compact_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Next-Latent Prediction Transformers Learn Compact World Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/next-latent_prediction_transformers_learn_compact_world_models/](https://papernotes.org/NeurIPS2026/model_compression/next-latent_prediction_transformers_learn_compact_world_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.05963](https://arxiv.org/abs/2511.05963)  
 **代码**: [https://github.com/JaydenTeoh/NextLat](https://github.com/JaydenTeoh/NextLat)  

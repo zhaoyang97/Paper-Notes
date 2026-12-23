@@ -13,8 +13,12 @@ tags:
   - "强对偶性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/unlearning_in_diffusion_models_a_unified_framework_with_kl_divergence_and_likeli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 扩散模型中的遗忘：基于 KL 散度和似然约束的统一框架
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/unlearning_in_diffusion_models_a_unified_framework_with_kl_divergence_and_likeli/](https://papernotes.org/ICML2026/image_generation/unlearning_in_diffusion_models_a_unified_framework_with_kl_divergence_and_likeli/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30825](https://arxiv.org/abs/2605.30825)  
 **代码**: 待确认  

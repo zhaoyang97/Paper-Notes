@@ -14,8 +14,12 @@ tags:
   - "数据地图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Singular: Revealing the Value of Multiple Generations in Benchmark Evaluation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/](https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_singular_revealing_the_value_of_multiple_generations_in_benchmark_eva/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.08943](https://arxiv.org/abs/2502.08943)  
 **作者**: Wenbo Zhang, Hengrui Cai (UC Irvine), Wenyu Chen (Meta)

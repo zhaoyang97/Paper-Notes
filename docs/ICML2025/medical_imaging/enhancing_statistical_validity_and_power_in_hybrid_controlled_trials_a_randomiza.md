@@ -13,8 +13,12 @@ tags:
   - "有限样本推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/enhancing_statistical_validity_and_power_in_hybrid_controlled_trials_a_randomiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Statistical Validity and Power in Hybrid Controlled Trials: A Randomization Inference Approach with Conformal Selective Borrowing
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/enhancing_statistical_validity_and_power_in_hybrid_controlled_trials_a_randomiza/](https://papernotes.org/ICML2025/medical_imaging/enhancing_statistical_validity_and_power_in_hybrid_controlled_trials_a_randomiza/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.11713](https://arxiv.org/abs/2410.11713)  
 **代码**: 无  

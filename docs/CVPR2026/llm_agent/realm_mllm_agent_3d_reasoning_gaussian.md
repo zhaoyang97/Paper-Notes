@@ -13,8 +13,12 @@ tags:
   - "3D场景编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/realm_mllm_agent_3d_reasoning_gaussian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REALM: An MLLM-Agent Framework for Open World 3D Reasoning Segmentation and Editing on Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/realm_mllm_agent_3d_reasoning_gaussian/](https://papernotes.org/CVPR2026/llm_agent/realm_mllm_agent_3d_reasoning_gaussian/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.16410](https://arxiv.org/abs/2510.16410)  
 **代码**: [https://ChangyueShi.github.io/REALM](https://ChangyueShi.github.io/REALM)  

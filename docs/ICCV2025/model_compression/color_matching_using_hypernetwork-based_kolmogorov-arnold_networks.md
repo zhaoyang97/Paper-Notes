@@ -16,8 +16,12 @@ tags:
   - "lightweight"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/color_matching_using_hypernetwork-based_kolmogorov-arnold_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Color Matching Using Hypernetwork-Based Kolmogorov-Arnold Networks (cmKAN)
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/color_matching_using_hypernetwork-based_kolmogorov-arnold_networks/](https://papernotes.org/ICCV2025/model_compression/color_matching_using_hypernetwork-based_kolmogorov-arnold_networks/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.11781](https://arxiv.org/abs/2503.11781)  
 **代码**: [https://github.com/gosha20777/cmKAN](https://github.com/gosha20777/cmKAN)  

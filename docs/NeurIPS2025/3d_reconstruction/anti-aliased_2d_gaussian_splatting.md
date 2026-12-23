@@ -13,8 +13,12 @@ tags:
   - "Mip 滤波"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anti-Aliased 2D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/](https://papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.11252](https://arxiv.org/abs/2506.11252)  
 **作者**: Mae Younes, Adnane Boukhayma (INRIA France, University of Rennes, CNRS, IRISA)  

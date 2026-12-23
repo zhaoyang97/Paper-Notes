@@ -12,8 +12,12 @@ tags:
   - "域不变特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/target-agnostic_calibration_under_distribution_shift_with_frequency-aware_gradie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Target-Agnostic Calibration under Distribution Shift with Frequency-Aware Gradient Rectification
 
+**网页版**: [https://papernotes.org/ICML2026/others/target-agnostic_calibration_under_distribution_shift_with_frequency-aware_gradie/](https://papernotes.org/ICML2026/others/target-agnostic_calibration_under_distribution_shift_with_frequency-aware_gradie/)  
 **会议**: ICML 2026  
 **arXiv**: [2508.19830](https://arxiv.org/abs/2508.19830)  
 **代码**: https://github.com/YilinZhang107/FGR-Calib (有)  

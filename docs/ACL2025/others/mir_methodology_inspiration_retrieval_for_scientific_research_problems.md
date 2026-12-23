@@ -12,8 +12,12 @@ tags:
   - "论文检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/mir_methodology_inspiration_retrieval_for_scientific_research_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIR: Methodology Inspiration Retrieval for Scientific Research Problems
 
+**网页版**: [https://papernotes.org/ACL2025/others/mir_methodology_inspiration_retrieval_for_scientific_research_problems/](https://papernotes.org/ACL2025/others/mir_methodology_inspiration_retrieval_for_scientific_research_problems/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00249](https://arxiv.org/abs/2506.00249)  
 **代码**: 无  

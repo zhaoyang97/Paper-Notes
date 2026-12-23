@@ -13,8 +13,12 @@ tags:
   - "opinion dynamics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/usdc_a_dataset_of_underlineuser_underlinestance_and_underlinedogmatism_in_long_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # USDC: A Dataset of User Stance and Dogmatism in Long Conversations
 
+**网页版**: [https://papernotes.org/ACL2025/others/usdc_a_dataset_of_underlineuser_underlinestance_and_underlinedogmatism_in_long_u/](https://papernotes.org/ACL2025/others/usdc_a_dataset_of_underlineuser_underlinestance_and_underlinedogmatism_in_long_u/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2406.16833](https://arxiv.org/abs/2406.16833)  
 **代码**: [GitHub](https://github.com/mounikamarreddy/USDC)  

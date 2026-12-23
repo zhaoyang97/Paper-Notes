@@ -13,8 +13,12 @@ tags:
   - "图稀疏化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/geofree-coseg_unsupervised_point_cloud-image_cross-modal_co-segmentation_without/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoFree-CoSeg: Unsupervised Point Cloud-Image Cross-Modal Co-Segmentation Without Geometric Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/geofree-coseg_unsupervised_point_cloud-image_cross-modal_co-segmentation_without/](https://papernotes.org/CVPR2026/3d_understanding/geofree-coseg_unsupervised_point_cloud-image_cross-modal_co-segmentation_without/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duan_GeoFree-CoSeg_Unsupervised_Point_Cloud-Image_Cross-Modal_Co-Segmentation_Without_Geometric_Alignment_CVPR_2026_paper.html)  
 **代码**: 未公开  

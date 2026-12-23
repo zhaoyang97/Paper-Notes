@@ -12,8 +12,12 @@ tags:
   - "固定参数可解性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/improving_decision_trees_through_the_lens_of_parameterized_local_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Decision Trees through the Lens of Parameterized Local Search
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/improving_decision_trees_through_the_lens_of_parameterized_local_search/](https://papernotes.org/NeurIPS2025/others/improving_decision_trees_through_the_lens_of_parameterized_local_search/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12726](https://arxiv.org/abs/2510.12726)  
 **作者**: Juha Harviainen, Frank Sommer, Manuel Sorge

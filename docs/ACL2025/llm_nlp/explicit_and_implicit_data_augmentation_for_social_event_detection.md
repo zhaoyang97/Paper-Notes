@@ -7,7 +7,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/explicit_and_implicit_data_augmentation_for_social_event_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explicit and Implicit Data Augmentation for Social Event Detection
+
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/explicit_and_implicit_data_augmentation_for_social_event_detection/](https://papernotes.org/ACL2025/llm_nlp/explicit_and_implicit_data_augmentation_for_social_event_detection/)  
 
 | 属性 | 内容 |
 |------|------|

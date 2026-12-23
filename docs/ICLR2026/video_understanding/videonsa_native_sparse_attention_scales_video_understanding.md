@@ -11,8 +11,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/videonsa_native_sparse_attention_scales_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoNSA: Native Sparse Attention Scales Video Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/videonsa_native_sparse_attention_scales_video_understanding/](https://papernotes.org/ICLR2026/video_understanding/videonsa_native_sparse_attention_scales_video_understanding/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.02295](https://arxiv.org/abs/2510.02295)  
 **代码**: 无  

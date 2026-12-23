@@ -13,8 +13,12 @@ tags:
   - "端到端控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/uast_unified_active_search_and_tracking_for_arbitrary_targets_with_uavs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UAST: Unified Active Search and Tracking for Arbitrary Targets with UAVs
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/uast_unified_active_search_and_tracking_for_arbitrary_targets_with_uavs/](https://papernotes.org/CVPR2026/robotics/uast_unified_active_search_and_tracking_for_arbitrary_targets_with_uavs/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_UAST_Unified_Active_Search_and_Tracking_for_Arbitrary_Targets_with_CVPR_2026_paper.html)  
 **代码**: https://github.com/qinliangql/UAST  

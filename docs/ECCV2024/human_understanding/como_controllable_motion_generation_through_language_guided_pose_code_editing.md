@@ -13,8 +13,12 @@ tags:
   - "text-to-motion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/como_controllable_motion_generation_through_language_guided_pose_code_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMo: Controllable Motion Generation Through Language Guided Pose Code Editing
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/como_controllable_motion_generation_through_language_guided_pose_code_editing/](https://papernotes.org/ECCV2024/human_understanding/como_controllable_motion_generation_through_language_guided_pose_code_editing/)  
 **会议**: ECCV2024  
 **arXiv**: [2403.13900](https://arxiv.org/abs/2403.13900)  
 **代码**: [yh2371/CoMo](https://github.com/yh2371/CoMo)  

@@ -13,8 +13,12 @@ tags:
   - "超维高斯"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/orientation-anchored_hyper-gaussian_for_4d_reconstruction_from_casual_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Orientation-anchored Hyper-Gaussian for 4D Reconstruction from Casual Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/orientation-anchored_hyper-gaussian_for_4d_reconstruction_from_casual_videos/](https://papernotes.org/NeurIPS2025/3d_reconstruction/orientation-anchored_hyper-gaussian_for_4d_reconstruction_from_casual_videos/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23492](https://arxiv.org/abs/2509.23492)  
 **代码**: 有 (OriGS)  

@@ -14,8 +14,12 @@ tags:
   - "奖励-成本权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/gas_enhancing_reward-cost_balance_of_generative_model-assisted_offline_safe_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAS: Enhancing Reward-Cost Balance of Generative Model-assisted Offline Safe RL
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/gas_enhancing_reward-cost_balance_of_generative_model-assisted_offline_safe_rl/](https://papernotes.org/ICLR2026/reinforcement_learning/gas_enhancing_reward-cost_balance_of_generative_model-assisted_offline_safe_rl/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sGrrKMK0cn](https://openreview.net/forum?id=sGrrKMK0cn)  
 **代码**: 待确认  

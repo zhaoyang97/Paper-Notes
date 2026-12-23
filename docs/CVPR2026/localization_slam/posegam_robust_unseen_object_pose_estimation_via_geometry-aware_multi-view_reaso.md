@@ -13,8 +13,12 @@ tags:
   - "合成数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/posegam_robust_unseen_object_pose_estimation_via_geometry-aware_multi-view_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseGAM: Robust Unseen Object Pose Estimation via Geometry-Aware Multi-View Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/posegam_robust_unseen_object_pose_estimation_via_geometry-aware_multi-view_reaso/](https://papernotes.org/CVPR2026/localization_slam/posegam_robust_unseen_object_pose_estimation_via_geometry-aware_multi-view_reaso/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_PoseGAM_Robust_Unseen_Object_Pose_Estimation_via_Geometry-Aware_Multi-View_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://windvchen.github.io/PoseGAM （项目页）  

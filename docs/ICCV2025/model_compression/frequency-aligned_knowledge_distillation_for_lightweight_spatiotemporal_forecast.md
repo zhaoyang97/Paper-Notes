@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/frequency-aligned_knowledge_distillation_for_lightweight_spatiotemporal_forecast/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDKD: Frequency-Aligned Knowledge Distillation for Lightweight Spatiotemporal Forecasting
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/frequency-aligned_knowledge_distillation_for_lightweight_spatiotemporal_forecast/](https://papernotes.org/ICCV2025/model_compression/frequency-aligned_knowledge_distillation_for_lightweight_spatiotemporal_forecast/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.02939](https://arxiv.org/abs/2507.02939)  
 **代码**: [https://github.com/itsnotacie/SDKD](https://github.com/itsnotacie/SDKD)  

@@ -13,8 +13,12 @@ tags:
   - "子AGI风险"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Models Erode Human Temporal Learning Through Market Selection
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/](https://papernotes.org/ICML2026/llm_safety/generative_models_erode_human_temporal_learning_through_market_selection/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.06572](https://arxiv.org/abs/2606.06572)  
 **代码**: 无（理论 / 立场论文）  

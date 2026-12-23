@@ -13,8 +13,12 @@ tags:
   - "多文档分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/t5score_a_methodology_for_automatically_assessing_the_quality_of_llm_generated_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T5Score: A Methodology for Automatically Assessing the Quality of LLM Generated Multi-Document Topic Sets
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/t5score_a_methodology_for_automatically_assessing_the_quality_of_llm_generated_m/](https://papernotes.org/ACL2025/llm_nlp/t5score_a_methodology_for_automatically_assessing_the_quality_of_llm_generated_m/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.17390](https://arxiv.org/abs/2407.17390)  
 **代码**: [GitHub](https://github.com/itamartrainin/Tpower5Score)  

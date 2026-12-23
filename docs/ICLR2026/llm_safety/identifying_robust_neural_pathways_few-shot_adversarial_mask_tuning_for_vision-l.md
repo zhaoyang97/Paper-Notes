@@ -14,8 +14,12 @@ tags:
   - "特征对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/identifying_robust_neural_pathways_few-shot_adversarial_mask_tuning_for_vision-l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying Robust Neural Pathways: Few-Shot Adversarial Mask Tuning for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/identifying_robust_neural_pathways_few-shot_adversarial_mask_tuning_for_vision-l/](https://papernotes.org/ICLR2026/llm_safety/identifying_robust_neural_pathways_few-shot_adversarial_mask_tuning_for_vision-l/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kzGkXpW4FT](https://openreview.net/forum?id=kzGkXpW4FT)  
 **代码**: [https://github.com/wonjeongchoi/AdvMask](https://github.com/wonjeongchoi/AdvMask)  

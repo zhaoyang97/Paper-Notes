@@ -13,8 +13,12 @@ tags:
   - "拉普拉斯平滑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/difference-aware_retrieval_policies_for_imitation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Difference-Aware Retrieval Policies for Imitation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/difference-aware_retrieval_policies_for_imitation_learning/](https://papernotes.org/ICLR2026/robotics/difference-aware_retrieval_policies_for_imitation_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9AA27en4go](https://openreview.net/forum?id=9AA27en4go)  
 **代码**: 待确认  

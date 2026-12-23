@@ -13,8 +13,12 @@ tags:
   - "形变场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TG-Field: Geometry-Aware Radiative Gaussian Fields for Tomographic Reconstruction
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/](https://papernotes.org/AAAI2026/medical_imaging/tg-field_geometry-aware_radiative_gaussian_fields_for_tomographic_reconstruction/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.11705](https://arxiv.org/abs/2602.11705)  
 **代码**: 无  

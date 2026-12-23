@@ -13,8 +13,12 @@ tags:
   - "日语模糊发音"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/data-efficient_targeted_token-level_preference_optimization_for_llm-based_text-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-efficient Targeted Token-level Preference Optimization for LLM-based Text-to-Speech
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/data-efficient_targeted_token-level_preference_optimization_for_llm-based_text-t/](https://papernotes.org/ACL2026/audio_speech/data-efficient_targeted_token-level_preference_optimization_for_llm-based_text-t/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.05799](https://arxiv.org/abs/2510.05799)  
 **代码**: 论文未公开说明（缓存中未给出仓库链接）  

@@ -13,8 +13,12 @@ tags:
   - "可解释性指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORTEX: Learning to Share and Specialize in Dense Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/](https://papernotes.org/ICLR2027/llm_pretraining/cortex_learning_to_share_and_specialize_in_dense_language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34449](https://arxiv.org/abs/2609.34449)  
 **OpenReview**: [https://openreview.net/forum?id=eNPLqnZHfT](https://openreview.net/forum?id=eNPLqnZHfT)  

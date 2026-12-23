@@ -13,8 +13,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/model_immunization_from_a_condition_number_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Immunization from a Condition Number Perspective
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/model_immunization_from_a_condition_number_perspective/](https://papernotes.org/ICML2025/image_generation/model_immunization_from_a_condition_number_perspective/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.23760](https://arxiv.org/abs/2505.23760)  
 **代码**: [amberyzheng/model-immunization-cond-num](https://github.com/amberyzheng/model-immunization-cond-num)  

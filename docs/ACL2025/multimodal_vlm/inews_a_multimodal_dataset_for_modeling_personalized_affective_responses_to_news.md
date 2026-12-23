@@ -14,8 +14,12 @@ tags:
   - "标注者特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/inews_a_multimodal_dataset_for_modeling_personalized_affective_responses_to_news/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iNews: A Multimodal Dataset for Modeling Personalized Affective Responses to News
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/inews_a_multimodal_dataset_for_modeling_personalized_affective_responses_to_news/](https://papernotes.org/ACL2025/multimodal_vlm/inews_a_multimodal_dataset_for_modeling_personalized_affective_responses_to_news/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.03335](https://arxiv.org/abs/2503.03335)  
 **代码**: 已开源（数据集公开）  

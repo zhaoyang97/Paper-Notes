@@ -13,8 +13,12 @@ tags:
   - "可解释规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/a_neuro-symbolic_framework_combining_inductive_and_deductive_reasoning_for_auton/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Neuro-Symbolic Framework Combining Inductive and Deductive Reasoning for Autonomous Driving Planning
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/a_neuro-symbolic_framework_combining_inductive_and_deductive_reasoning_for_auton/](https://papernotes.org/CVPR2025/autonomous_driving/a_neuro-symbolic_framework_combining_inductive_and_deductive_reasoning_for_auton/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12421](https://arxiv.org/abs/2603.12421)  
 **代码**: 无  

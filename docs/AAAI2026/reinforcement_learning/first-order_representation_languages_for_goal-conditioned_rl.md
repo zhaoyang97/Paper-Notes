@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/first-order_representation_languages_for_goal-conditioned_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # First-Order Representation Languages for Goal-Conditioned RL
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/first-order_representation_languages_for_goal-conditioned_rl/](https://papernotes.org/AAAI2026/reinforcement_learning/first-order_representation_languages_for_goal-conditioned_rl/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.19355](https://arxiv.org/abs/2512.19355)  
 **代码**: 无  

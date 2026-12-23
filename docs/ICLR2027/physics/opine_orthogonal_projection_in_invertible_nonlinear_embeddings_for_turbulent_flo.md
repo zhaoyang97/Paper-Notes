@@ -13,8 +13,12 @@ tags:
   - "子空间跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OPINE: Orthogonal Projection in Invertible Nonlinear Embeddings for Turbulent Flows
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo/](https://papernotes.org/ICLR2027/physics/opine_orthogonal_projection_in_invertible_nonlinear_embeddings_for_turbulent_flo/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.00216](https://arxiv.org/abs/2611.00216)  
 **OpenReview**: [https://openreview.net/forum?id=sgtpPybHlA](https://openreview.net/forum?id=sgtpPybHlA)  

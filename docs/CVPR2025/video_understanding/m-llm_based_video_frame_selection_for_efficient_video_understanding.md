@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/m-llm_based_video_frame_selection_for_efficient_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M-LLM Based Video Frame Selection for Efficient Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/m-llm_based_video_frame_selection_for_efficient_video_understanding/](https://papernotes.org/CVPR2025/video_understanding/m-llm_based_video_frame_selection_for_efficient_video_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.19680](https://arxiv.org/abs/2502.19680)  
 **代码**: 无  

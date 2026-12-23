@@ -13,8 +13,12 @@ tags:
   - "entropy analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/image_generation/d-gen_automatic_distractor_generation_and_evaluation_for_reliable_assessment_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-GEN: Automatic Distractor Generation and Evaluation for Reliable Assessment of Generative Models
 
+**网页版**: [https://papernotes.org/ACL2025/image_generation/d-gen_automatic_distractor_generation_and_evaluation_for_reliable_assessment_of_/](https://papernotes.org/ACL2025/image_generation/d-gen_automatic_distractor_generation_and_evaluation_for_reliable_assessment_of_/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2504.13439](https://arxiv.org/abs/2504.13439)  
 **代码**: [GitHub](https://github.com/emorynlp/D-Gen)  

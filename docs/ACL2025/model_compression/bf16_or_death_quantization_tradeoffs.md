@@ -14,8 +14,12 @@ tags:
   - "vLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/bf16_or_death_quantization_tradeoffs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "Give Me BF16 or Give Me Death"? Accuracy-Performance Trade-Offs in LLM Quantization
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/bf16_or_death_quantization_tradeoffs/](https://papernotes.org/ACL2025/model_compression/bf16_or_death_quantization_tradeoffs/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.02355](https://arxiv.org/abs/2411.02355)  
 **代码**: 无  

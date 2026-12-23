@@ -13,8 +13,12 @@ tags:
   - "基准重构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/are_near-tied_llm_rankings_robust_to_family-dif-guided_benchmark_recomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition?
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/are_near-tied_llm_rankings_robust_to_family-dif-guided_benchmark_recomposition/](https://papernotes.org/ICLR2027/llm_evaluation/are_near-tied_llm_rankings_robust_to_family-dif-guided_benchmark_recomposition/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.00482](https://arxiv.org/abs/2609.00482)  
 **代码**: [https://github.com/qiaoyuan667/near-tie-robustness](https://github.com/qiaoyuan667/near-tie-robustness)  

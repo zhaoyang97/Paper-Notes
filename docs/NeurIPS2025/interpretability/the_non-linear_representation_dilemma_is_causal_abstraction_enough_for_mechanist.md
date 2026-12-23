@@ -13,8 +13,12 @@ tags:
   - "Interchange Intervention"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/the_non-linear_representation_dilemma_is_causal_abstraction_enough_for_mechanist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Non-Linear Representation Dilemma: Is Causal Abstraction Enough for Mechanistic Interpretability?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/the_non-linear_representation_dilemma_is_causal_abstraction_enough_for_mechanist/](https://papernotes.org/NeurIPS2025/interpretability/the_non-linear_representation_dilemma_is_causal_abstraction_enough_for_mechanist/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2507.08802](https://arxiv.org/abs/2507.08802)  
 **代码**: 待确认  

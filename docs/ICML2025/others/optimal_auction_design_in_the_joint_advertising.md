@@ -12,8 +12,12 @@ tags:
   - "神经网络机制设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/optimal_auction_design_in_the_joint_advertising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Auction Design in the Joint Advertising
 
+**网页版**: [https://papernotes.org/ICML2025/others/optimal_auction_design_in_the_joint_advertising/](https://papernotes.org/ICML2025/others/optimal_auction_design_in_the_joint_advertising/)  
 **会议**: ICML2025  
 **arXiv**: [2507.07418](https://arxiv.org/abs/2507.07418)  
 **代码**: 未公开  

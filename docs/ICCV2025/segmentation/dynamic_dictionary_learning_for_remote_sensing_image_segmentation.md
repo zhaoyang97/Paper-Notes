@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/dynamic_dictionary_learning_for_remote_sensing_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Dictionary Learning for Remote Sensing Image Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/dynamic_dictionary_learning_for_remote_sensing_image_segmentation/](https://papernotes.org/ICCV2025/segmentation/dynamic_dictionary_learning_for_remote_sensing_image_segmentation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.06683](https://arxiv.org/abs/2503.06683)  
 **代码**: [D2LS](https://anonymous.4open.science/r/D2LS-8267/)  

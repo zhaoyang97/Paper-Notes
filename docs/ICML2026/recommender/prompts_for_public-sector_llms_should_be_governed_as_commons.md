@@ -13,8 +13,12 @@ tags:
   - "多元价值聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/prompts_for_public-sector_llms_should_be_governed_as_commons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompts for Public-Sector LLMs Should Be Governed as Commons
 
+**网页版**: [https://papernotes.org/ICML2026/recommender/prompts_for_public-sector_llms_should_be_governed_as_commons/](https://papernotes.org/ICML2026/recommender/prompts_for_public-sector_llms_should_be_governed_as_commons/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00873](https://arxiv.org/abs/2606.00873)  
 **代码**: 无（position paper + pilot 数据集）  

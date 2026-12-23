@@ -13,8 +13,12 @@ tags:
   - "虚拟特征正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/dino_eats_clip_adapting_beyond_knowns_for_open-set_3d_object_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DINO Eats CLIP: Adapting Beyond Knowns for Open-set 3D Object Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/dino_eats_clip_adapting_beyond_knowns_for_open-set_3d_object_retrieval/](https://papernotes.org/CVPR2026/3d_understanding/dino_eats_clip_adapting_beyond_knowns_for_open-set_3d_object_retrieval/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.19432](https://arxiv.org/abs/2604.19432)  
 **代码**: 待确认  

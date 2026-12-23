@@ -13,8 +13,12 @@ tags:
   - "GAN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/merit_multi-domain_efficient_raw_image_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MERIT: Multi-domain Efficient RAW Image Translation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/merit_multi-domain_efficient_raw_image_translation/](https://papernotes.org/CVPR2026/image_generation/merit_multi-domain_efficient_raw_image_translation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_MERIT_Multi-domain_Efficient_RAW_Image_Translation_CVPR_2026_paper.html)  
 **代码**: 有（论文称已开源，链接待确认）  

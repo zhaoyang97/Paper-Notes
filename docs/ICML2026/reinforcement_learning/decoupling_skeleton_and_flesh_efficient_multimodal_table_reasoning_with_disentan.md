@@ -13,8 +13,12 @@ tags:
   - "子表证据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/decoupling_skeleton_and_flesh_efficient_multimodal_table_reasoning_with_disentan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Skeleton and Flesh: Efficient Multimodal Table Reasoning with Disentangled Alignment and Structure-aware Guidance
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/decoupling_skeleton_and_flesh_efficient_multimodal_table_reasoning_with_disentan/](https://papernotes.org/ICML2026/reinforcement_learning/decoupling_skeleton_and_flesh_efficient_multimodal_table_reasoning_with_disentan/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.03491](https://arxiv.org/abs/2602.03491)  
 **代码**: https://github.com/AAAndy-Zhu/TableVLM  

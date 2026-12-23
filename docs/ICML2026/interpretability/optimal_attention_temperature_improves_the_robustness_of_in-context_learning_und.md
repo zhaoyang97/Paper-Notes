@@ -13,8 +13,12 @@ tags:
   - "approximate softmax"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/optimal_attention_temperature_improves_the_robustness_of_in-context_learning_und/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Attention Temperature Improves the Robustness of In-Context Learning under Distribution Shift in High Dimensions
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/optimal_attention_temperature_improves_the_robustness_of_in-context_learning_und/](https://papernotes.org/ICML2026/interpretability/optimal_attention_temperature_improves_the_robustness_of_in-context_learning_und/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.01292](https://arxiv.org/abs/2511.01292)  
 **代码**: 未公开  

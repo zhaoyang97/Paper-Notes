@@ -13,8 +13,12 @@ tags:
   - "可解释学生建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/others/automated_knowledge_component_generation_for_interpretable_knowledge_tracing_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Knowledge Component Generation and Interpretable Knowledge Tracing in Coding Problems
 
+**网页版**: [https://papernotes.org/ACL2026/others/automated_knowledge_component_generation_for_interpretable_knowledge_tracing_in_/](https://papernotes.org/ACL2026/others/automated_knowledge_component_generation_for_interpretable_knowledge_tracing_in_/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2502.18632](https://arxiv.org/abs/2502.18632)  
 **代码**: https://github.com/umass-ml4ed/kcgen-kt  

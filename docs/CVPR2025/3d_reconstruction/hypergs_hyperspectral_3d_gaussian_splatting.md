@@ -13,8 +13,12 @@ tags:
   - "spectral reconstruction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/hypergs_hyperspectral_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperGS: Hyperspectral 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/hypergs_hyperspectral_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/hypergs_hyperspectral_3d_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.12849](https://arxiv.org/abs/2412.12849)  
 **代码**: 未公开  

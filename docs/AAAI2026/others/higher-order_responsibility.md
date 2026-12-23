@@ -12,8 +12,12 @@ tags:
   - "polynomial hierarchy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/higher-order_responsibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Higher-Order Responsibility
 
+**网页版**: [https://papernotes.org/AAAI2026/others/higher-order_responsibility/](https://papernotes.org/AAAI2026/others/higher-order_responsibility/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.01003](https://arxiv.org/abs/2506.01003)  
 **代码**: 无  

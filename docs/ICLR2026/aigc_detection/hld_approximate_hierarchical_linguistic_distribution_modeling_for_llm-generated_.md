@@ -14,8 +14,12 @@ tags:
   - "XGBoost"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/hld_approximate_hierarchical_linguistic_distribution_modeling_for_llm-generated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HLD: Approximate Hierarchical Linguistic Distribution Modeling for LLM-Generated Text Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/hld_approximate_hierarchical_linguistic_distribution_modeling_for_llm-generated_/](https://papernotes.org/ICLR2026/aigc_detection/hld_approximate_hierarchical_linguistic_distribution_modeling_for_llm-generated_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l9mqzHROGu](https://openreview.net/forum?id=l9mqzHROGu)  
 **代码**: [https://github.com/nefugr/HLD-Detector](https://github.com/nefugr/HLD-Detector)  

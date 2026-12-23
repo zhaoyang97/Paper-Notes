@@ -14,8 +14,12 @@ tags:
   - "reward ensemble"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/follow-your-preference_towards_preference-aligned_image_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Follow-Your-Preference: Towards Preference-Aligned Image Inpainting
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/follow-your-preference_towards_preference-aligned_image_inpainting/](https://papernotes.org/ICLR2026/image_generation/follow-your-preference_towards_preference-aligned_image_inpainting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n6XbPGStit](https://openreview.net/forum?id=n6XbPGStit)  
 **代码**: [https://github.com/shenytzzz/Follow-Your-Preference](https://github.com/shenytzzz/Follow-Your-Preference)  

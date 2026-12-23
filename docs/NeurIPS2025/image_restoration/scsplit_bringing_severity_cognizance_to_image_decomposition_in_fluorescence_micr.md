@@ -13,8 +13,12 @@ tags:
   - "bleedthrough removal"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/scsplit_bringing_severity_cognizance_to_image_decomposition_in_fluorescence_micr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # scSplit: Bringing Severity Cognizance to Image Decomposition in Fluorescence Microscopy
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/scsplit_bringing_severity_cognizance_to_image_decomposition_in_fluorescence_micr/](https://papernotes.org/NeurIPS2025/image_restoration/scsplit_bringing_severity_cognizance_to_image_decomposition_in_fluorescence_micr/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2503.22983](https://arxiv.org/abs/2503.22983)  
 **代码**: [juglab/scSplit](https://github.com/juglab/scSplit/)  

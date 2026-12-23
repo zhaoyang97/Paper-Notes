@@ -13,8 +13,12 @@ tags:
   - "小样本估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/prior-data_fitted_networks_for_in-context_off-policy_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prior-Data Fitted Networks for In-Context Off-Policy Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/prior-data_fitted_networks_for_in-context_off-policy_evaluation/](https://papernotes.org/ICLR2027/reinforcement_learning/prior-data_fitted_networks_for_in-context_off-policy_evaluation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.34035](https://arxiv.org/abs/2610.34035)  
 **OpenReview**: [https://openreview.net/forum?id=oCe9jXGzQE](https://openreview.net/forum?id=oCe9jXGzQE)  

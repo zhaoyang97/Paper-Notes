@@ -15,8 +15,12 @@ tags:
   - "有限差分估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/the_data_manifold_under_the_microscope/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Data Manifold under the Microscope
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/the_data_manifold_under_the_microscope/](https://papernotes.org/ICML2026/learning_theory/the_data_manifold_under_the_microscope/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.15760](https://arxiv.org/abs/2606.15760)  
 **代码**: https://github.com/koulakis/manifold-microscope (有)  

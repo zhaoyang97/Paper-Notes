@@ -13,8 +13,12 @@ tags:
   - "临床应用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/benchmarking_endoscopic_surgical_image_restoration_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Endoscopic Surgical Image Restoration and Beyond
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/benchmarking_endoscopic_surgical_image_restoration_and_beyond/](https://papernotes.org/CVPR2026/medical_imaging/benchmarking_endoscopic_surgical_image_restoration_and_beyond/)  
 **会议**: CVPR 2026  
 **arXiv**: [2505.19161](https://arxiv.org/abs/2505.19161)  
 **代码**: [https://github.com/PJLallen/Surgical-Image-Restoration](https://github.com/PJLallen/Surgical-Image-Restoration)  

@@ -13,8 +13,12 @@ tags:
   - "越狱鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Models That Know How Evaluations Are Designed Score Safer
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/](https://papernotes.org/NeurIPS2026/llm_safety/models_that_know_how_evaluations_are_designed_score_safer/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.28591](https://arxiv.org/abs/2605.28591)  
 **论文**: [https://arxiv.org/abs/2605.28591](https://arxiv.org/abs/2605.28591)  

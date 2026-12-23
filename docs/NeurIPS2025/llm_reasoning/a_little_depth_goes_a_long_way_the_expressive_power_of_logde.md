@@ -13,8 +13,12 @@ tags:
   - "计算复杂性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/a_little_depth_goes_a_long_way_the_expressive_power_of_logde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Little Depth Goes a Long Way: The Expressive Power of Log-Depth Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/a_little_depth_goes_a_long_way_the_expressive_power_of_logde/](https://papernotes.org/NeurIPS2025/llm_reasoning/a_little_depth_goes_a_long_way_the_expressive_power_of_logde/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.03961](https://arxiv.org/abs/2503.03961)  
 **代码**: 有（camera-ready 版本中提供）  

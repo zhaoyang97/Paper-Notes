@@ -13,8 +13,12 @@ tags:
   - "图卷积网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/novel_class_discovery_for_point_cloud_segmentation_via_joint_learning_of_causal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Novel Class Discovery for Point Cloud Segmentation via Joint Learning of Causal Representation and Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/novel_class_discovery_for_point_cloud_segmentation_via_joint_learning_of_causal_/](https://papernotes.org/NeurIPS2025/3d_understanding/novel_class_discovery_for_point_cloud_segmentation_via_joint_learning_of_causal_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.13307](https://arxiv.org/abs/2510.13307)  
 **代码**: 暂无  

@@ -12,8 +12,12 @@ tags:
   - "semantic representation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/temporal_slowness_in_central_vision_drives_semantic_object_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Slowness in Central Vision Drives Semantic Object Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/temporal_slowness_in_central_vision_drives_semantic_object_learning/](https://papernotes.org/ICLR2026/self_supervised/temporal_slowness_in_central_vision_drives_semantic_object_learning/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.04462](https://arxiv.org/abs/2602.04462)  
 **代码**: 无  

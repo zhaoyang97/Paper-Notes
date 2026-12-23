@@ -13,8 +13,12 @@ tags:
   - "safety-utility trade-off"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/agentalign_navigating_safety_alignment_in_the_shift_from_informative_to_agentic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentAlign: Navigating Safety Alignment in the Shift from Informative to Agentic LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/agentalign_navigating_safety_alignment_in_the_shift_from_informative_to_agentic_/](https://papernotes.org/ACL2025/llm_alignment/agentalign_navigating_safety_alignment_in_the_shift_from_informative_to_agentic_/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23020](https://arxiv.org/abs/2505.23020)  
 **代码**: [https://github.com/](https://github.com/) (已开源，具体链接见论文)  

@@ -13,8 +13,12 @@ tags:
   - "语言复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/hskbenchmark_modeling_and_benchmarking_chinese_second_language_acquisition_in_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSKBenchmark: Modeling and Benchmarking Chinese Second Language Acquisition in Large Language Models through Curriculum Tuning
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/hskbenchmark_modeling_and_benchmarking_chinese_second_language_acquisition_in_la/](https://papernotes.org/AAAI2026/interpretability/hskbenchmark_modeling_and_benchmarking_chinese_second_language_acquisition_in_la/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.15574](https://arxiv.org/abs/2511.15574)  
 **代码**: [GitHub](https://github.com/CharlesYang030/HSKB)  

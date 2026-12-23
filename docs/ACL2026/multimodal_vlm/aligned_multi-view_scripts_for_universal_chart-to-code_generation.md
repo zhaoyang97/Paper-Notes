@@ -13,8 +13,12 @@ tags:
   - "MoE 投影器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/aligned_multi-view_scripts_for_universal_chart-to-code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligned Multi-View Scripts for Universal Chart-to-Code Generation
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/aligned_multi-view_scripts_for_universal_chart-to-code_generation/](https://papernotes.org/ACL2026/multimodal_vlm/aligned_multi-view_scripts_for_universal_chart-to-code_generation/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.24559](https://arxiv.org/abs/2604.24559)  
 **代码**: [GitHub](https://github.com/Zhihan72/CharLuMA)  

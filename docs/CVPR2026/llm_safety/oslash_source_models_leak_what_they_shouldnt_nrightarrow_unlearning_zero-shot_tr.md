@@ -13,8 +13,12 @@ tags:
   - "零样本迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/oslash_source_models_leak_what_they_shouldnt_nrightarrow_unlearning_zero-shot_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ⊘ Source Models Leak What They Shouldn't ↛: Unlearning Zero-Shot Transfer in Domain Adaptation Through Adversarial Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/oslash_source_models_leak_what_they_shouldnt_nrightarrow_unlearning_zero-shot_tr/](https://papernotes.org/CVPR2026/llm_safety/oslash_source_models_leak_what_they_shouldnt_nrightarrow_unlearning_zero-shot_tr/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.08238](https://arxiv.org/abs/2604.08238)  
 **代码**: [https://github.com/D-Arnav/SCADA](https://github.com/D-Arnav/SCADA)  

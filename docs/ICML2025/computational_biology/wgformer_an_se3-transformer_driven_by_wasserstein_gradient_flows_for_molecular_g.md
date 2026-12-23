@@ -13,8 +13,12 @@ tags:
   - "autoencoder"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/wgformer_an_se3-transformer_driven_by_wasserstein_gradient_flows_for_molecular_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WGFormer: An SE(3)-Transformer Driven by Wasserstein Gradient Flows for Molecular Generation
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/wgformer_an_se3-transformer_driven_by_wasserstein_gradient_flows_for_molecular_g/](https://papernotes.org/ICML2025/computational_biology/wgformer_an_se3-transformer_driven_by_wasserstein_gradient_flows_for_molecular_g/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.09795](https://arxiv.org/abs/2410.09795)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Qwen2.5 / Mistral-Nemo"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/bits_pilani_at_semeval-2026_task_9_structured_supervised_fine-tuning_with_dpo_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BITS Pilani at SemEval-2026 Task 9: Structured Supervised Fine-Tuning with DPO Refinement for Polarization Detection
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/bits_pilani_at_semeval-2026_task_9_structured_supervised_fine-tuning_with_dpo_re/](https://papernotes.org/ACL2026/social_computing/bits_pilani_at_semeval-2026_task_9_structured_supervised_fine-tuning_with_dpo_re/)  
 **会议**: ACL 2026 (SemEval workshop)  
 **arXiv**: [2604.11121](https://arxiv.org/abs/2604.11121)  
 **代码**: https://github.com/atharva7-g/POLAR-SemEval-Submission  

@@ -13,8 +13,12 @@ tags:
   - "自适应温度采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/thyme_think_beyond_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thyme: Think Beyond Images
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/thyme_think_beyond_images/](https://papernotes.org/ICLR2026/vlm_reasoning/thyme_think_beyond_images/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gCWLkqK45O](https://openreview.net/forum?id=gCWLkqK45O)  
 **领域**: 多模态VLM / LLM推理  

@@ -13,8 +13,12 @@ tags:
   - "SAC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/space-sampled_value_decay_forgetting_mechanisms_for_non-stationary_deep_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Space-sampled Value Decay: Forgetting Mechanisms for Non-stationary Deep Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/space-sampled_value_decay_forgetting_mechanisms_for_non-stationary_deep_reinforc/](https://papernotes.org/ICML2026/reinforcement_learning/space-sampled_value_decay_forgetting_mechanisms_for_non-stationary_deep_reinforc/)  
 **会议**: ICML2026（EIML Workshop）  
 **arXiv**: [2606.11797](https://arxiv.org/abs/2606.11797)  
 **代码**: 未公开（基于 Stable-Baselines3 + Non-stationary Gym）  

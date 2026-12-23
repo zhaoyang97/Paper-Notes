@@ -13,8 +13,12 @@ tags:
   - "隐状态表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/hista_and_numca_estimate_state_value_effectively_for_llm_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hista and Numca: Estimate State Value Effectively for LLM Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/hista_and_numca_estimate_state_value_effectively_for_llm_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/hista_and_numca_estimate_state_value_effectively_for_llm_reinforcement_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29782](https://arxiv.org/abs/2605.29782)  
 **代码**: https://github.com/VOXXXX1874/Hista  

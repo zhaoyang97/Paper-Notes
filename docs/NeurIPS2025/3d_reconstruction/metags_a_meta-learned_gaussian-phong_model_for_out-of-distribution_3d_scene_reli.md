@@ -13,8 +13,12 @@ tags:
   - "Blinn-Phong模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaGS: A Meta-Learned Gaussian-Phong Model for Out-of-Distribution 3D Scene Relighting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/](https://papernotes.org/NeurIPS2025/3d_reconstruction/metags_a_meta-learned_gaussian-phong_model_for_out-of-distribution_3d_scene_reli/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2405.20791](https://arxiv.org/abs/2405.20791)  
 **代码**: 暂无  

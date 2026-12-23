@@ -13,8 +13,12 @@ tags:
   - "长度校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/verifier-free_rl_for_llms_via_intrinsic_gradient-norm_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verifier-Free RL for LLMs via Intrinsic Gradient-Norm Reward
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/verifier-free_rl_for_llms_via_intrinsic_gradient-norm_reward/](https://papernotes.org/ACL2026/reinforcement_learning/verifier-free_rl_for_llms_via_intrinsic_gradient-norm_reward/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.09920](https://arxiv.org/abs/2605.09920)  
 **代码**: https://github.com/ZJUSCL/VIGOR  

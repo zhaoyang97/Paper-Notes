@@ -14,8 +14,12 @@ tags:
   - "尾部感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/differentiable_semantic_meta-learning_framework_for_long-tail_motion_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Semantic Meta-Learning Framework for Long-Tail Motion Forecasting in Autonomous Driving
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/differentiable_semantic_meta-learning_framework_for_long-tail_motion_forecasting/](https://papernotes.org/AAAI2026/autonomous_driving/differentiable_semantic_meta-learning_framework_for_long-tail_motion_forecasting/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06649](https://arxiv.org/abs/2511.06649)  
 **代码**: 暂无  

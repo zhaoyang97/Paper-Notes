@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/repurposing_synthetic_data_for_fine-grained_search_agent_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Repurposing Synthetic Data for Fine-grained Search Agent Supervision
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/repurposing_synthetic_data_for_fine-grained_search_agent_supervision/](https://papernotes.org/ICLR2026/llm_agent/repurposing_synthetic_data_for_fine-grained_search_agent_supervision/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CByVWPpb8T](https://openreview.net/forum?id=CByVWPpb8T)  
 **代码**: 待确认  

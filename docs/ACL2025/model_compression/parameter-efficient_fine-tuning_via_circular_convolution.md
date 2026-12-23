@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/parameter-efficient_fine-tuning_via_circular_convolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C3A: Parameter-Efficient Fine-Tuning via Circular Convolution
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/parameter-efficient_fine-tuning_via_circular_convolution/](https://papernotes.org/ACL2025/model_compression/parameter-efficient_fine-tuning_via_circular_convolution/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.19342](https://arxiv.org/abs/2407.19342)  
 **代码**: [https://huggingface.co/docs/peft](https://huggingface.co/docs/peft) (集成到 HuggingFace PEFT)  

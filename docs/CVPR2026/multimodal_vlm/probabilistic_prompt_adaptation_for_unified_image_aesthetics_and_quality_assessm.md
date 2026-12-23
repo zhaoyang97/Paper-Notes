@@ -13,8 +13,12 @@ tags:
   - "概率混合模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/probabilistic_prompt_adaptation_for_unified_image_aesthetics_and_quality_assessm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Prompt Adaptation for Unified Image Aesthetics and Quality Assessment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/probabilistic_prompt_adaptation_for_unified_image_aesthetics_and_quality_assessm/](https://papernotes.org/CVPR2026/multimodal_vlm/probabilistic_prompt_adaptation_for_unified_image_aesthetics_and_quality_assessm/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hara_Probabilistic_Prompt_Adaptation_for_Unified_Image_Aesthetics_and_Quality_Assessment_CVPR_2026_paper.html)  
 **代码**: 待确认  

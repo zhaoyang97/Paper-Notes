@@ -13,8 +13,12 @@ tags:
   - "DINOv2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/your_vit_is_secretly_an_image_segmentation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your ViT is Secretly an Image Segmentation Model
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/your_vit_is_secretly_an_image_segmentation_model/](https://papernotes.org/CVPR2025/segmentation/your_vit_is_secretly_an_image_segmentation_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19108](https://arxiv.org/abs/2503.19108)  
 **代码**: [https://www.tue-mps.org/eomt/](https://www.tue-mps.org/eomt/)  

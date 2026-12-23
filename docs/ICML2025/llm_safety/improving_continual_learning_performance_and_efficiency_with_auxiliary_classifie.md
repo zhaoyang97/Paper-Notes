@@ -13,8 +13,12 @@ tags:
   - "dynamic inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/improving_continual_learning_performance_and_efficiency_with_auxiliary_classifie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Continual Learning Performance and Efficiency with Auxiliary Classifiers
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/improving_continual_learning_performance_and_efficiency_with_auxiliary_classifie/](https://papernotes.org/ICML2025/llm_safety/improving_continual_learning_performance_and_efficiency_with_auxiliary_classifie/)  
 **会议**: ICML 2025  
 **arXiv**: [2403.07404](https://arxiv.org/abs/2403.07404)  
 **代码**: [https://anonymous.4open.science/r/ContinualEE](https://anonymous.4open.science/r/ContinualEE) (待公开)  

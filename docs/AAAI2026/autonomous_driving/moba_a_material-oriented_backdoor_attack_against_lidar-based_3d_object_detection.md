@@ -13,8 +13,12 @@ tags:
   - "材料建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/moba_a_material-oriented_backdoor_attack_against_lidar-based_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOBA: A Material-Oriented Backdoor Attack against LiDAR-based 3D Object Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/moba_a_material-oriented_backdoor_attack_against_lidar-based_3d_object_detection/](https://papernotes.org/AAAI2026/autonomous_driving/moba_a_material-oriented_backdoor_attack_against_lidar-based_3d_object_detection/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09999](https://arxiv.org/abs/2511.09999)  
 **代码**: 无  

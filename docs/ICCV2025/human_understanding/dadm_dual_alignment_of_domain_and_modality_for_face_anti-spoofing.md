@@ -13,8 +13,12 @@ tags:
   - "不变风险最小化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/dadm_dual_alignment_of_domain_and_modality_for_face_anti-spoofing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DADM: Dual Alignment of Domain and Modality for Face Anti-Spoofing
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/dadm_dual_alignment_of_domain_and_modality_for_face_anti-spoofing/](https://papernotes.org/ICCV2025/human_understanding/dadm_dual_alignment_of_domain_and_modality_for_face_anti-spoofing/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.00429](https://arxiv.org/abs/2503.00429)  
 **代码**: [GitHub](https://github.com/)  

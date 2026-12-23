@@ -13,8 +13,12 @@ tags:
   - "proxy reference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/on_the_robust_approximation_of_asr_metrics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Robust Approximation of ASR Metrics
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/on_the_robust_approximation_of_asr_metrics/](https://papernotes.org/ACL2025/audio_speech/on_the_robust_approximation_of_asr_metrics/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12408](https://arxiv.org/abs/2502.12408)  
 **代码**: 无  

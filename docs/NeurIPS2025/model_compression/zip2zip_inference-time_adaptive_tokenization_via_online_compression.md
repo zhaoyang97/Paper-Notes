@@ -14,8 +14,12 @@ tags:
   - "动态嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/zip2zip_inference-time_adaptive_tokenization_via_online_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # zip2zip: Inference-Time Adaptive Tokenization via Online Compression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/zip2zip_inference-time_adaptive_tokenization_via_online_compression/](https://papernotes.org/NeurIPS2025/model_compression/zip2zip_inference-time_adaptive_tokenization_via_online_compression/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01084](https://arxiv.org/abs/2506.01084)  
 **代码**: [https://github.com/epfl-dlab/zip2zip](https://github.com/epfl-dlab/zip2zip)  

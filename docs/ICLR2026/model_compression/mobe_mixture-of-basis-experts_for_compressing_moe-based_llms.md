@@ -12,8 +12,12 @@ tags:
   - "重建误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/mobe_mixture-of-basis-experts_for_compressing_moe-based_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoBE: Mixture-of-Basis-Experts for Compressing MoE-based LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/mobe_mixture-of-basis-experts_for_compressing_moe-based_llms/](https://papernotes.org/ICLR2026/model_compression/mobe_mixture-of-basis-experts_for_compressing_moe-based_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8RV6H50OSf](https://openreview.net/forum?id=8RV6H50OSf)  
 **代码**: 待确认  

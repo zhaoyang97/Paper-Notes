@@ -14,8 +14,12 @@ tags:
   - "数字孪生"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/personalization_of_large_foundation_models_for_health_interventions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalization of Large Foundation Models for Health Interventions
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/personalization_of_large_foundation_models_for_health_interventions/](https://papernotes.org/AAAI2026/medical_imaging/personalization_of_large_foundation_models_for_health_interventions/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.03482](https://arxiv.org/abs/2601.03482)  
 **代码**: 无  

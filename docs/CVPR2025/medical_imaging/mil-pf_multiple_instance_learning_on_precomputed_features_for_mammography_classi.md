@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/mil-pf_multiple_instance_learning_on_precomputed_features_for_mammography_classi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIL-PF: Multiple Instance Learning on Precomputed Features for Mammography Classification
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/mil-pf_multiple_instance_learning_on_precomputed_features_for_mammography_classi/](https://papernotes.org/CVPR2025/medical_imaging/mil-pf_multiple_instance_learning_on_precomputed_features_for_mammography_classi/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.09374](https://arxiv.org/abs/2603.09374)  
 **代码**: 已开源  

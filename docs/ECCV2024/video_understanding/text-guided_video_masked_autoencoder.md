@@ -13,8 +13,12 @@ tags:
   - "动作识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Guided Video Masked Autoencoder
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/](https://papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.00759](https://arxiv.org/abs/2408.00759)  
 **代码**: 未提及  

@@ -13,8 +13,12 @@ tags:
   - "EpicPRM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/an_efficient_and_precise_training_data_construction_framework_for_process-superv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Efficient and Precise Training Data Construction Framework for Process-Supervised Reward Model in Mathematical Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/an_efficient_and_precise_training_data_construction_framework_for_process-superv/](https://papernotes.org/ACL2025/llm_reasoning/an_efficient_and_precise_training_data_construction_framework_for_process-superv/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.02382](https://arxiv.org/abs/2503.02382)  
 **代码**: [https://github.com/xiaolizh1/EpicPRM](https://github.com/xiaolizh1/EpicPRM)  

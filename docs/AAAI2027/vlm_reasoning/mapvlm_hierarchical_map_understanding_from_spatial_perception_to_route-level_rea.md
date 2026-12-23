@@ -12,8 +12,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_reasoning/mapvlm_hierarchical_map_understanding_from_spatial_perception_to_route-level_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapVLM: Hierarchical Map Understanding from Spatial Perception to Route-Level Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2027/vlm_reasoning/mapvlm_hierarchical_map_understanding_from_spatial_perception_to_route-level_rea/](https://papernotes.org/AAAI2027/vlm_reasoning/mapvlm_hierarchical_map_understanding_from_spatial_perception_to_route-level_rea/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.10468](https://arxiv.org/abs/2612.10468)  
 **领域**: VLM Reasoning  

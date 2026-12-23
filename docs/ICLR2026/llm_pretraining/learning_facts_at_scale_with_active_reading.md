@@ -13,8 +13,12 @@ tags:
   - "持续预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/learning_facts_at_scale_with_active_reading/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Facts at Scale with Active Reading
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/learning_facts_at_scale_with_active_reading/](https://papernotes.org/ICLR2026/llm_pretraining/learning_facts_at_scale_with_active_reading/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mRi2cJDtIS](https://openreview.net/forum?id=mRi2cJDtIS)  
 **代码/模型**: 公开 WikiExpert-8B 模型与 1T-token 合成数据集  

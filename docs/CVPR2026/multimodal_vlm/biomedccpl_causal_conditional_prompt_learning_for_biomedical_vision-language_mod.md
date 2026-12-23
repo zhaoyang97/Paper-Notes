@@ -13,8 +13,12 @@ tags:
   - "front-door 调整"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/biomedccpl_causal_conditional_prompt_learning_for_biomedical_vision-language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiomedCCPL: Causal Conditional Prompt Learning for Biomedical Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/biomedccpl_causal_conditional_prompt_learning_for_biomedical_vision-language_mod/](https://papernotes.org/CVPR2026/multimodal_vlm/biomedccpl_causal_conditional_prompt_learning_for_biomedical_vision-language_mod/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_BiomedCCPL_Causal_Conditional_Prompt_Learning_for_Biomedical_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/burgers0708/BiomedCCPL  

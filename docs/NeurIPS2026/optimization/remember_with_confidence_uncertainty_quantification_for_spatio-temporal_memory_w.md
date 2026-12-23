@@ -13,8 +13,12 @@ tags:
   - "概率保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/remember_with_confidence_uncertainty_quantification_for_spatio-temporal_memory_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Remember with Confidence: Uncertainty Quantification for Spatio-temporal Memory with Probabilistic Guarantees
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/remember_with_confidence_uncertainty_quantification_for_spatio-temporal_memory_w/](https://papernotes.org/NeurIPS2026/optimization/remember_with_confidence_uncertainty_quantification_for_spatio-temporal_memory_w/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.08277](https://arxiv.org/abs/2606.08277)  
 **OpenReview**: [https://openreview.net/forum?id=TjgsCOJn16](https://openreview.net/forum?id=TjgsCOJn16)  

@@ -13,8 +13,12 @@ tags:
   - "高分辨率推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/dage_dual-stream_architecture_for_efficient_and_fine-grained_geometry_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAGE: Dual-Stream Architecture for Efficient and Fine-Grained Geometry Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/dage_dual-stream_architecture_for_efficient_and_fine-grained_geometry_estimation/](https://papernotes.org/CVPR2026/model_compression/dage_dual-stream_architecture_for_efficient_and_fine-grained_geometry_estimation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.03744](https://arxiv.org/abs/2603.03744)  
 **代码**: [https://github.com/dage-site](https://github.com/dage-site)  

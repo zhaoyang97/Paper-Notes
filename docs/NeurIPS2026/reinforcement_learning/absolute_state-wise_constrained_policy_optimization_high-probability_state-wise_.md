@@ -13,8 +13,12 @@ tags:
   - "极大马尔可夫决策过程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Absolute State-wise Constrained Policy Optimization: High-Probability State-wise Constraints Satisfaction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/](https://papernotes.org/NeurIPS2026/reinforcement_learning/absolute_state-wise_constrained_policy_optimization_high-probability_state-wise_/)  
 **会议**: NeurIPS 2024 / 2026  
 **arXiv**: [2410.01212](https://arxiv.org/abs/2410.01212)  
 **代码**: [https://github.com/intelligent-control-lab/Absolute-State-wise-Constrained-Policy-Optimization](https://github.com/intelligent-control-lab/Absolute-State-wise-Constrained-Policy-Optimization)  

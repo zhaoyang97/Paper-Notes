@@ -13,8 +13,12 @@ tags:
   - "外观生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/gap_gaussianize_any_point_clouds_with_text_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAP: Gaussianize Any Point Clouds with Text Guidance
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/gap_gaussianize_any_point_clouds_with_text_guidance/](https://papernotes.org/ICCV2025/image_generation/gap_gaussianize_any_point_clouds_with_text_guidance/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.05631](https://arxiv.org/abs/2508.05631)  
 **代码**: [项目页面](https://weiqi-zhang.github.io/GAP)  

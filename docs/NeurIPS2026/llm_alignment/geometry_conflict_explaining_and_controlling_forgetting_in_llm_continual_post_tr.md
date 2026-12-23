@@ -13,8 +13,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/geometry_conflict_explaining_and_controlling_forgetting_in_llm_continual_post_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry Conflict: Explaining and Controlling Forgetting in LLM Continual Post-Training
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/geometry_conflict_explaining_and_controlling_forgetting_in_llm_continual_post_tr/](https://papernotes.org/NeurIPS2026/llm_alignment/geometry_conflict_explaining_and_controlling_forgetting_in_llm_continual_post_tr/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09608](https://arxiv.org/abs/2605.09608)  
 **代码**: [https://github.com/wyy-code/GCWM](https://github.com/wyy-code/GCWM)  

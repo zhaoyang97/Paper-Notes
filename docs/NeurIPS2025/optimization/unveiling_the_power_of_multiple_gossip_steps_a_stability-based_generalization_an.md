@@ -13,8 +13,12 @@ tags:
   - "数据异构性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/unveiling_the_power_of_multiple_gossip_steps_a_stability-based_generalization_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Power of Multiple Gossip Steps: A Stability-Based Generalization Analysis in Decentralized Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/unveiling_the_power_of_multiple_gossip_steps_a_stability-based_generalization_an/](https://papernotes.org/NeurIPS2025/optimization/unveiling_the_power_of_multiple_gossip_steps_a_stability-based_generalization_an/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.07980](https://arxiv.org/abs/2510.07980)  
 **代码**: 无  

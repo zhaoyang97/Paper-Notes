@@ -13,8 +13,12 @@ tags:
   - "cross-lingual"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/the_hidden_space_of_safety_understanding_preference-tuned_llms_in_multilingual_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Hidden Space of Safety: Understanding Preference-Tuned LLMs in Multilingual Contexts
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/the_hidden_space_of_safety_understanding_preference-tuned_llms_in_multilingual_c/](https://papernotes.org/ACL2025/multilingual_mt/the_hidden_space_of_safety_understanding_preference-tuned_llms_in_multilingual_c/)  
 **会议**: ACL2025  
 **arXiv**: [2504.02708](https://arxiv.org/abs/2504.02708)  
 **代码**: 待确认  

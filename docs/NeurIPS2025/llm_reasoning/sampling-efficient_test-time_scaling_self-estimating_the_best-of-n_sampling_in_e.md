@@ -13,8 +13,12 @@ tags:
   - "token efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/sampling-efficient_test-time_scaling_self-estimating_the_best-of-n_sampling_in_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sampling-Efficient Test-Time Scaling: Self-Estimating the Best-of-N Sampling in Early Decoding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/sampling-efficient_test-time_scaling_self-estimating_the_best-of-n_sampling_in_e/](https://papernotes.org/NeurIPS2025/llm_reasoning/sampling-efficient_test-time_scaling_self-estimating_the_best-of-n_sampling_in_e/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.01422](https://arxiv.org/abs/2503.01422)  
 **代码**: [https://github.com/Alsace08/ST-BoN](https://github.com/Alsace08/ST-BoN)  

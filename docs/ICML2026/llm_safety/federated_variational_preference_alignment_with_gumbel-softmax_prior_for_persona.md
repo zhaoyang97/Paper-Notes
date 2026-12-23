@@ -13,8 +13,12 @@ tags:
   - "个性化 RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated Variational Preference Alignment with Gumbel-Softmax Prior for Personalized User Preferences
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/](https://papernotes.org/ICML2026/llm_safety/federated_variational_preference_alignment_with_gumbel-softmax_prior_for_persona/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30873](https://arxiv.org/abs/2605.30873)  
 **代码**: 待确认  

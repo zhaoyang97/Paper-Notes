@@ -13,8 +13,12 @@ tags:
   - "能量模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/di-bm_distribution-guided_expert_specialization_for_multi-task_behavior_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Di-BM: Distribution-Guided Expert Specialization for Multi-Task Behavior Models
 
+**网页版**: [https://papernotes.org/AAAI2027/robotics/di-bm_distribution-guided_expert_specialization_for_multi-task_behavior_models/](https://papernotes.org/AAAI2027/robotics/di-bm_distribution-guided_expert_specialization_for_multi-task_behavior_models/)  
 **会议**: AAAI 2027（作者自报录用）  
 **arXiv**: [2601.12397](https://arxiv.org/abs/2601.12397)  
 **代码**: [https://github.com/robotnav-bot/Di-BM](https://github.com/robotnav-bot/Di-BM)  

@@ -13,8 +13,12 @@ tags:
   - "QA 基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/mdbench_a_synthetic_multi-document_reasoning_benchmark_generated_with_knowledge_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDBench: A Synthetic Multi-Document Reasoning Benchmark Generated with Knowledge Guidance
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/mdbench_a_synthetic_multi-document_reasoning_benchmark_generated_with_knowledge_/](https://papernotes.org/ACL2025/llm_evaluation/mdbench_a_synthetic_multi-document_reasoning_benchmark_generated_with_knowledge_/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.14927](https://arxiv.org/abs/2506.14927)  
 **代码**: [GitHub](https://github.com/jpeper/MDBench)  

@@ -13,8 +13,12 @@ tags:
   - "持久同调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/topocellgen_generating_histopathology_cell_topology_with_a_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoCellGen: Generating Histopathology Cell Topology with a Diffusion Model
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/topocellgen_generating_histopathology_cell_topology_with_a_diffusion_model/](https://papernotes.org/CVPR2025/medical_imaging/topocellgen_generating_histopathology_cell_topology_with_a_diffusion_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06011](https://arxiv.org/abs/2412.06011)  
 **代码**: [GitHub](https://github.com/Melon-Xu/TopoCellGen)  

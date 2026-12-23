@@ -13,8 +13,12 @@ tags:
   - "边界框预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/large-scale_pre-training_for_grounded_video_caption_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large-scale Pre-training for Grounded Video Caption Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/large-scale_pre-training_for_grounded_video_caption_generation/](https://papernotes.org/ICCV2025/object_detection/large-scale_pre-training_for_grounded_video_caption_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.10781](https://arxiv.org/abs/2503.10781)  
 **代码**: [项目主页](https://ekazakos.github.io/grounded_video_caption_generation/)  

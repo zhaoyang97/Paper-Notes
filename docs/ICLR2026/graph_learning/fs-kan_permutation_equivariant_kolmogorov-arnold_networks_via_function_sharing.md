@@ -14,8 +14,12 @@ tags:
   - "数据高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/fs-kan_permutation_equivariant_kolmogorov-arnold_networks_via_function_sharing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FS-KAN: Permutation Equivariant Kolmogorov-Arnold Networks via Function Sharing
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/fs-kan_permutation_equivariant_kolmogorov-arnold_networks_via_function_sharing/](https://papernotes.org/ICLR2026/graph_learning/fs-kan_permutation_equivariant_kolmogorov-arnold_networks_via_function_sharing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l4m4HK6gJN](https://openreview.net/forum?id=l4m4HK6gJN)  
 **代码**: 待确认  

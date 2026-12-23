@@ -13,8 +13,12 @@ tags:
   - "幻觉抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Canoe: Teaching LLMs to Maintain Contextual Faithfulness via Synthetic Tasks and RL
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/](https://papernotes.org/AAAI2026/llm_nlp/teaching_large_language_models_to_maintain_contextual_faithfulness_via_synthetic/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2505.16483](https://arxiv.org/abs/2505.16483)  
 **代码**: [GitHub](https://github.com/S1s-Z/CANOE)  

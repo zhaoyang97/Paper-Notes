@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/when_top-ranked_recommendations_fail_modeling_multi-granular_negative_feedback_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Top-ranked Recommendations Fail: Modeling Multi-Granular Negative Feedback for Explainable and Robust Video Recommendation
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/when_top-ranked_recommendations_fail_modeling_multi-granular_negative_feedback_f/](https://papernotes.org/AAAI2026/recommender/when_top-ranked_recommendations_fail_modeling_multi-granular_negative_feedback_f/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18700](https://arxiv.org/abs/2511.18700)  
 **代码**: 无  

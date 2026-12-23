@@ -14,8 +14,12 @@ tags:
   - "generative prior"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/interp3d_correspondence-aware_interpolation_for_generative_textured_3d_morphing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interp3D: Correspondence-aware Interpolation for Generative Textured 3D Morphing
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/interp3d_correspondence-aware_interpolation_for_generative_textured_3d_morphing/](https://papernotes.org/ICLR2026/3d_generation/interp3d_correspondence-aware_interpolation_for_generative_textured_3d_morphing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=au6cziMtGM](https://openreview.net/forum?id=au6cziMtGM)  
 **代码**: [https://github.com/xiaolul2/Interp3D](https://github.com/xiaolul2/Interp3D)  

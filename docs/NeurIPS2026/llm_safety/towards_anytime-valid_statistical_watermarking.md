@@ -13,8 +13,12 @@ tags:
   - "投机采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/towards_anytime-valid_statistical_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Anytime-Valid Statistical Watermarking
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/towards_anytime-valid_statistical_watermarking/](https://papernotes.org/NeurIPS2026/llm_safety/towards_anytime-valid_statistical_watermarking/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.17608](https://arxiv.org/abs/2602.17608)  
 **OpenReview**: [https://openreview.net/forum?id=xbsjNKS4Iq](https://openreview.net/forum?id=xbsjNKS4Iq)  

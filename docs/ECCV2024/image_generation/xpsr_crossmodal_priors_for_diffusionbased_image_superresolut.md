@@ -13,8 +13,12 @@ tags:
   - "ControlNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XPSR: Cross-modal Priors for Diffusion-based Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/](https://papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.05049](https://arxiv.org/abs/2403.05049)  
 **代码**: [https://github.com/qyp2000/XPSR](https://github.com/qyp2000/XPSR)  

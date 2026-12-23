@@ -7,7 +7,12 @@ tags:
   - "物理/科学计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/scaling_laws_and_pathologies_of_single-layer_pinns_network_width_and_pde_nonline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws and Pathologies of Single-Layer PINNs: Network Width and PDE Nonlinearity
+
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/scaling_laws_and_pathologies_of_single-layer_pinns_network_width_and_pde_nonline/](https://papernotes.org/NeurIPS2025/physics/scaling_laws_and_pathologies_of_single-layer_pinns_network_width_and_pde_nonline/)  
 
 ## 元信息
 - **会议**: NeurIPS 2025

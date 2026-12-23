@@ -13,8 +13,12 @@ tags:
   - "多视图一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/dense-sfm_structure_from_motion_with_dense_consistent_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense-SfM: Structure from Motion with Dense Consistent Matching
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/dense-sfm_structure_from_motion_with_dense_consistent_matching/](https://papernotes.org/CVPR2025/localization_slam/dense-sfm_structure_from_motion_with_dense_consistent_matching/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.14277](https://arxiv.org/abs/2501.14277)  
 **代码**: [https://icetea-cv.github.io/densesfm/](https://icetea-cv.github.io/densesfm/)  

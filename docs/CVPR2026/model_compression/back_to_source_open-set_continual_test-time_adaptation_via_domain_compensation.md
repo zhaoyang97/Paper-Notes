@@ -13,8 +13,12 @@ tags:
   - "视觉提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/back_to_source_open-set_continual_test-time_adaptation_via_domain_compensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Back to Source: Open-Set Continual Test-Time Adaptation via Domain Compensation
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/back_to_source_open-set_continual_test-time_adaptation_via_domain_compensation/](https://papernotes.org/CVPR2026/model_compression/back_to_source_open-set_continual_test-time_adaptation_via_domain_compensation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.21772](https://arxiv.org/abs/2604.21772)  
 **代码**: https://github.com/ekyle0522/DOCO (有)  

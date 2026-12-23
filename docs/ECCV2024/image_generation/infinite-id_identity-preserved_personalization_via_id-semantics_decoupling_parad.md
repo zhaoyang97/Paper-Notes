@@ -13,8 +13,12 @@ tags:
   - "SDXL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/infinite-id_identity-preserved_personalization_via_id-semantics_decoupling_parad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Infinite-ID: Identity-preserved Personalization via ID-semantics Decoupling Paradigm
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/infinite-id_identity-preserved_personalization_via_id-semantics_decoupling_parad/](https://papernotes.org/ECCV2024/image_generation/infinite-id_identity-preserved_personalization_via_id-semantics_decoupling_parad/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.11781](https://arxiv.org/abs/2403.11781)  
 **代码**: [项目主页](https://infinite-id.github.io/)  

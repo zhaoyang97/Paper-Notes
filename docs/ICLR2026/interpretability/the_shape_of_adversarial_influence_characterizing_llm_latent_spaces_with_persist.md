@@ -13,8 +13,12 @@ tags:
   - "提示注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Shape of Adversarial Influence: Characterizing LLM Latent Spaces with Persistent Homology
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist/](https://papernotes.org/ICLR2026/interpretability/the_shape_of_adversarial_influence_characterizing_llm_latent_spaces_with_persist/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v2PglvLLKT](https://openreview.net/forum?id=v2PglvLLKT)  
 **代码**: 待确认  

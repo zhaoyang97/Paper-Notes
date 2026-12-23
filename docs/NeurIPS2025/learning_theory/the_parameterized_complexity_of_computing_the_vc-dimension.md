@@ -14,8 +14,12 @@ tags:
   - "超图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/the_parameterized_complexity_of_computing_the_vc-dimension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Parameterized Complexity of Computing the VC-Dimension
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/the_parameterized_complexity_of_computing_the_vc-dimension/](https://papernotes.org/NeurIPS2025/learning_theory/the_parameterized_complexity_of_computing_the_vc-dimension/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17451](https://arxiv.org/abs/2510.17451)  
 **代码**: 无（纯理论工作）  

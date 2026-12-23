@@ -12,8 +12,12 @@ tags:
   - "无监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/dcmatch_unsupervised_multi-shape_matching_with_dual-level_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DcMatch: Unsupervised Multi-Shape Matching with Dual-Level Consistency
 
+**网页版**: [https://papernotes.org/AAAI2026/others/dcmatch_unsupervised_multi-shape_matching_with_dual-level_consistency/](https://papernotes.org/AAAI2026/others/dcmatch_unsupervised_multi-shape_matching_with_dual-level_consistency/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.01204](https://arxiv.org/abs/2509.01204)  
 **代码**: [YeTianwei/DcMatch](https://github.com/YeTianwei/DcMatch)  

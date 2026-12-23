@@ -13,8 +13,12 @@ tags:
   - "synthetic graph"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/breaking_the_n15_additive_error_barrier_for_private_and_efficient_graph_sparsifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the n^{1.5} Additive Error Barrier for Private and Efficient Graph Sparsification
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/breaking_the_n15_additive_error_barrier_for_private_and_efficient_graph_sparsifi/](https://papernotes.org/ICML2025/llm_safety/breaking_the_n15_additive_error_barrier_for_private_and_efficient_graph_sparsifi/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.01873](https://arxiv.org/abs/2507.01873)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "隐私-效用权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/adaptive_text_anonymization_learning_privacy-utility_trade-offs_via_prompt_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Text Anonymization: Learning Privacy-Utility Trade-offs via Prompt Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/adaptive_text_anonymization_learning_privacy-utility_trade-offs_via_prompt_optim/](https://papernotes.org/ACL2026/llm_safety/adaptive_text_anonymization_learning_privacy-utility_trade-offs_via_prompt_optim/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2602.20743](https://arxiv.org/abs/2602.20743)  
 **代码**: [https://github.com/gabrielloiseau/adaptive-text-anonymization](https://github.com/gabrielloiseau/adaptive-text-anonymization)  

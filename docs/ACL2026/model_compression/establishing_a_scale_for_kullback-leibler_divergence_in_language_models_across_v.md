@@ -13,8 +13,12 @@ tags:
   - "异常扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/establishing_a_scale_for_kullback-leibler_divergence_in_language_models_across_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Establishing a Scale for Kullback–Leibler Divergence in Language Models Across Various Settings
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/establishing_a_scale_for_kullback-leibler_divergence_in_language_models_across_v/](https://papernotes.org/ACL2026/model_compression/establishing_a_scale_for_kullback-leibler_divergence_in_language_models_across_v/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2505.15353](https://arxiv.org/abs/2505.15353)  
 **代码**: [GitHub](https://github.com/shimo-lab/modelmap)  

@@ -13,8 +13,12 @@ tags:
   - "深度诱导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/minor_first_major_last_a_depth-induced_implicit_bias_of_sharpness-aware_minimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minor First, Major Last: A Depth-Induced Implicit Bias of Sharpness-Aware Minimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/minor_first_major_last_a_depth-induced_implicit_bias_of_sharpness-aware_minimiza/](https://papernotes.org/ICLR2026/optimization/minor_first_major_last_a_depth-induced_implicit_bias_of_sharpness-aware_minimiza/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.08290](https://arxiv.org/abs/2603.08290)  
 **代码**: 无  

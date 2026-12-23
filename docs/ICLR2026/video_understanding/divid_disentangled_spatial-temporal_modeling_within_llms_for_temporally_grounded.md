@@ -13,8 +13,12 @@ tags:
   - "Grounded VideoQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/divid_disentangled_spatial-temporal_modeling_within_llms_for_temporally_grounded/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divid: Disentangled Spatial-Temporal Modeling within LLMs for Temporally Grounded Video Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/divid_disentangled_spatial-temporal_modeling_within_llms_for_temporally_grounded/](https://papernotes.org/ICLR2026/video_understanding/divid_disentangled_spatial-temporal_modeling_within_llms_for_temporally_grounded/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mrViXFfrsU](https://openreview.net/forum?id=mrViXFfrsU)  
 **代码**: 暂未公开  

@@ -13,8 +13,12 @@ tags:
   - "帕累托前沿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/flexrank_nested_low-rank_knowledge_decomposition_for_adaptive_model_deployment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexRank: Nested Low-Rank Knowledge Decomposition for Adaptive Model Deployment
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/flexrank_nested_low-rank_knowledge_decomposition_for_adaptive_model_deployment/](https://papernotes.org/ICML2026/llm_pretraining/flexrank_nested_low-rank_knowledge_decomposition_for_adaptive_model_deployment/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.02680](https://arxiv.org/abs/2602.02680)  
 **代码**: https://github.com/RickZack/FlexRank  

@@ -13,8 +13,12 @@ tags:
   - "Trustworthy AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/attention_gathers_mlps_compose_a_causal_analysis_of_an_action-outcome_circuit_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Gathers, MLPs Compose: A Causal Analysis of an Action-Outcome Circuit in VideoViT
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/attention_gathers_mlps_compose_a_causal_analysis_of_an_action-outcome_circuit_in/](https://papernotes.org/AAAI2026/interpretability/attention_gathers_mlps_compose_a_causal_analysis_of_an_action-outcome_circuit_in/)  
 **会议**: AAAI2026  
 **arXiv**: [2603.11142](https://arxiv.org/abs/2603.11142)  
 **代码**: 待确认  

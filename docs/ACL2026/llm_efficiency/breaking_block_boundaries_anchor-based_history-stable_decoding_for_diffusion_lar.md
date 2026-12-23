@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/breaking_block_boundaries_anchor-based_history-stable_decoding_for_diffusion_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Block Boundaries: Anchor-based History-stable Decoding for Diffusion Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/breaking_block_boundaries_anchor-based_history-stable_decoding_for_diffusion_lar/](https://papernotes.org/ACL2026/llm_efficiency/breaking_block_boundaries_anchor-based_history-stable_decoding_for_diffusion_lar/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.08964](https://arxiv.org/abs/2604.08964)  
 **代码**: [GitHub](https://github.com/zs1314/AHD)  

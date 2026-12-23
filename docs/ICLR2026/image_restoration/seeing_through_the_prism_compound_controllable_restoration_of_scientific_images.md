@@ -13,8 +13,12 @@ tags:
   - "科学图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/seeing_through_the_prism_compound_controllable_restoration_of_scientific_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Through the PRISM: Compound & Controllable Restoration of Scientific Images
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/seeing_through_the_prism_compound_controllable_restoration_of_scientific_images/](https://papernotes.org/ICLR2026/image_restoration/seeing_through_the_prism_compound_controllable_restoration_of_scientific_images/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CQ0U1wZYoy](https://openreview.net/forum?id=CQ0U1wZYoy)  
 **代码**: 有（论文称已开源，缓存未给出具体链接）  

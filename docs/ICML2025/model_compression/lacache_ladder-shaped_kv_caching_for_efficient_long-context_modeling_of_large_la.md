@@ -13,8 +13,12 @@ tags:
   - "LLM 高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/lacache_ladder-shaped_kv_caching_for_efficient_long-context_modeling_of_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaCache: Ladder-Shaped KV Caching for Efficient Long-Context Modeling of Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/lacache_ladder-shaped_kv_caching_for_efficient_long-context_modeling_of_large_la/](https://papernotes.org/ICML2025/model_compression/lacache_ladder-shaped_kv_caching_for_efficient_long-context_modeling_of_large_la/)  
 **会议**: ICML2025  
 **arXiv**: [2507.14204](https://arxiv.org/abs/2507.14204)  
 **代码**: [GATECH-EIC/LaCache](https://github.com/GATECH-EIC/LaCache)  

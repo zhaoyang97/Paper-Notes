@@ -13,8 +13,12 @@ tags:
   - "系统辨识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tuning the burn-in phase in training recurrent neural networks improves their performance
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe/](https://papernotes.org/ICLR2026/time_series/tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.10911](https://arxiv.org/abs/2602.10911)  
 **领域**: 时间序列  

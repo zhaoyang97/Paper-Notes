@@ -14,8 +14,12 @@ tags:
   - "地理标签评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/doppelgangers_improved_visual_disambiguation_with_geometric_3d_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doppelgangers++: Improved Visual Disambiguation with Geometric 3D Features
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/doppelgangers_improved_visual_disambiguation_with_geometric_3d_features/](https://papernotes.org/CVPR2025/localization_slam/doppelgangers_improved_visual_disambiguation_with_geometric_3d_features/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.05826](https://arxiv.org/abs/2412.05826)  
 **代码**: 未开源（发布时间待定）  

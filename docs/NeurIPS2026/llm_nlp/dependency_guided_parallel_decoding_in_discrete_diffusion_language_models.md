@@ -13,8 +13,12 @@ tags:
   - "总变差距离界限"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dependency-Guided Parallel Decoding in Discrete Diffusion Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/](https://papernotes.org/NeurIPS2026/llm_nlp/dependency_guided_parallel_decoding_in_discrete_diffusion_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.02560](https://arxiv.org/abs/2604.02560)  
 **代码**: [https://github.com/liranringel/DEMASK](https://github.com/liranringel/DEMASK)  

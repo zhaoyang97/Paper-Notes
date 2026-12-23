@@ -14,8 +14,12 @@ tags:
   - "score maximization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Generative Auto-bidding with Offline Reward Evaluation and Policy Search
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear/](https://papernotes.org/ICLR2026/reinforcement_learning/enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kMuQBgPIdg](https://openreview.net/forum?id=kMuQBgPIdg)  
 **代码**: 待确认  

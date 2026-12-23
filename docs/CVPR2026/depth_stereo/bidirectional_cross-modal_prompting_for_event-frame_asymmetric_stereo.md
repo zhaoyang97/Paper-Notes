@@ -13,8 +13,12 @@ tags:
   - "跨模态提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/bidirectional_cross-modal_prompting_for_event-frame_asymmetric_stereo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bidirectional Cross-Modal Prompting for Event-Frame Asymmetric Stereo
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/bidirectional_cross-modal_prompting_for_event-frame_asymmetric_stereo/](https://papernotes.org/CVPR2026/depth_stereo/bidirectional_cross-modal_prompting_for_event-frame_asymmetric_stereo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Bidirectional_Cross-Modal_Prompting_for_Event-Frame_Asymmetric_Stereo_CVPR_2026_paper.html)  
 **代码**: https://github.com/xnh97/BiCMPStereo  

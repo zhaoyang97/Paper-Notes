@@ -13,8 +13,12 @@ tags:
   - "blended sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/inverfill_one-step_inversion_for_enhanced_few-step_diffusion_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InverFill: One-Step Inversion for Enhanced Few-Step Diffusion Inpainting
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/inverfill_one-step_inversion_for_enhanced_few-step_diffusion_inpainting/](https://papernotes.org/CVPR2026/image_generation/inverfill_one-step_inversion_for_enhanced_few-step_diffusion_inpainting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Vu_InverFill_One-Step_Inversion_for_Enhanced_Few-Step_Diffusion_Inpainting_CVPR_2026_paper.html)  
 **代码**: 无  

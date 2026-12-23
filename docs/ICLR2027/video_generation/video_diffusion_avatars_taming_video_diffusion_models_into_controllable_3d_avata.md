@@ -13,8 +13,12 @@ tags:
   - "新视角重演"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Diffusion Avatars: Taming Video Diffusion Models into Controllable 3D Avatars
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/](https://papernotes.org/ICLR2027/video_generation/video_diffusion_avatars_taming_video_diffusion_models_into_controllable_3d_avata/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.23772](https://arxiv.org/abs/2610.23772)  
 **OpenReview**: [https://openreview.net/forum?id=ZpqxgJ9Swp](https://openreview.net/forum?id=ZpqxgJ9Swp)  

@@ -12,8 +12,12 @@ tags:
   - "超额损失下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/networked_information_aggregation_for_binary_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Networked Information Aggregation for Binary Classification
 
+**网页版**: [https://papernotes.org/ICML2026/others/networked_information_aggregation_for_binary_classification/](https://papernotes.org/ICML2026/others/networked_information_aggregation_for_binary_classification/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01082](https://arxiv.org/abs/2605.01082)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "生成式合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/objectmorpher_3d-aware_image_editing_via_deformable_3dgs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ObjectMorpher: 3D-Aware Image Editing via Deformable 3DGS
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/objectmorpher_3d-aware_image_editing_via_deformable_3dgs/](https://papernotes.org/CVPR2026/image_generation/objectmorpher_3d-aware_image_editing_via_deformable_3dgs/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_ObjectMorpher_3D-Aware_Image_Editing_via_Deformable_3DGS_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "去偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/prototype-based_causal_intervention_for_multi-label_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prototype-based Causal Intervention for Multi-Label Image Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/others/prototype-based_causal_intervention_for_multi-label_image_classification/](https://papernotes.org/CVPR2026/others/prototype-based_causal_intervention_for_multi-label_image_classification/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Prototype-based_Causal_Intervention_for_Multi-Label_Image_Classification_CVPR_2026_paper.html)  
 **代码**: https://github.com/JustinLiam/ProCI  

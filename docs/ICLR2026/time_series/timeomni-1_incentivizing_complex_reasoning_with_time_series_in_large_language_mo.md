@@ -13,8 +13,12 @@ tags:
   - "因果发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/timeomni-1_incentivizing_complex_reasoning_with_time_series_in_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeOmni-1: Incentivizing Complex Reasoning with Time Series in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/timeomni-1_incentivizing_complex_reasoning_with_time_series_in_large_language_mo/](https://papernotes.org/ICLR2026/time_series/timeomni-1_incentivizing_complex_reasoning_with_time_series_in_large_language_mo/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.24803](https://arxiv.org/abs/2509.24803)  
 **代码**: [GitHub](https://github.com/AntonGuan/TimeOmni-1)  

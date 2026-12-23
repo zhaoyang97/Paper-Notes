@@ -13,8 +13,12 @@ tags:
   - "curvature-guided augmentation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/movsemcl_movement-semantics_contrastive_learning_for_trajectory_similarity_exten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MovSemCL: Movement-Semantics Contrastive Learning for Trajectory Similarity (Extension)
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/movsemcl_movement-semantics_contrastive_learning_for_trajectory_similarity_exten/](https://papernotes.org/AAAI2026/object_detection/movsemcl_movement-semantics_contrastive_learning_for_trajectory_similarity_exten/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.12061](https://arxiv.org/abs/2511.12061)  
 **代码**: [https://github.com/ryanlaics/MovSemCL](https://github.com/ryanlaics/MovSemCL)  

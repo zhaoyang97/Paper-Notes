@@ -13,8 +13,12 @@ tags:
   - "对称性处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectified Point Flow: Generic Point Cloud Pose Estimation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/](https://papernotes.org/NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05282](https://arxiv.org/abs/2506.05282)  
 **代码**: [项目主页](https://rectified-pointflow.github.io/)  

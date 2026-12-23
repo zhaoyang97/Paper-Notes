@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/mars2_scaling_multi-agent_tree_search_via_reinforcement_learning_for_code_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARS2: Scaling Multi-Agent Tree Search via Reinforcement Learning for Code Generation
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/mars2_scaling_multi-agent_tree_search_via_reinforcement_learning_for_code_genera/](https://papernotes.org/ACL2026/code_intelligence/mars2_scaling_multi-agent_tree_search_via_reinforcement_learning_for_code_genera/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.14564](https://arxiv.org/abs/2604.14564)  
 **代码**: [https://github.com/TsinghuaC3I/MARTI](https://github.com/TsinghuaC3I/MARTI)  

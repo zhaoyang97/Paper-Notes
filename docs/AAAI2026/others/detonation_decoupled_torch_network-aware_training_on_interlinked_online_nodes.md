@@ -12,8 +12,12 @@ tags:
   - "大规模语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/detonation_decoupled_torch_network-aware_training_on_interlinked_online_nodes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeToNATION: Decoupled Torch Network-Aware Training on Interlinked Online Nodes
 
+**网页版**: [https://papernotes.org/AAAI2026/others/detonation_decoupled_torch_network-aware_training_on_interlinked_online_nodes/](https://papernotes.org/AAAI2026/others/detonation_decoupled_torch_network-aware_training_on_interlinked_online_nodes/)  
 **会议**: AAAI 2026  
 **arXiv**: [2502.06728](https://arxiv.org/abs/2502.06728)  
 **代码**: [github.com/schneiderkamplab/DeToNATION](https://github.com/schneiderkamplab/DeToNATION)  

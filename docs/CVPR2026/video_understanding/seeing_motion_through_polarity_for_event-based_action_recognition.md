@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/seeing_motion_through_polarity_for_event-based_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Motion Through Polarity for Event-based Action Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/seeing_motion_through_polarity_for_event-based_action_recognition/](https://papernotes.org/CVPR2026/video_understanding/seeing_motion_through_polarity_for_event-based_action_recognition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_Seeing_Motion_Through_Polarity_for_Event-based_Action_Recognition_CVPR_2026_paper.html)  
 **代码**: 无  

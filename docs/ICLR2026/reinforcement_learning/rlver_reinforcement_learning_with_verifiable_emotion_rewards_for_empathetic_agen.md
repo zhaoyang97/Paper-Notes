@@ -13,8 +13,12 @@ tags:
   - "PPO/GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rlver_reinforcement_learning_with_verifiable_emotion_rewards_for_empathetic_agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLVER: Reinforcement Learning with Verifiable Emotion Rewards for Empathetic Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rlver_reinforcement_learning_with_verifiable_emotion_rewards_for_empathetic_agen/](https://papernotes.org/ICLR2026/reinforcement_learning/rlver_reinforcement_learning_with_verifiable_emotion_rewards_for_empathetic_agen/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P7wBg0vPTh](https://openreview.net/forum?id=P7wBg0vPTh)  
 **代码**: https://github.com/Tencent/DigitalHuman/tree/main/RLVER  

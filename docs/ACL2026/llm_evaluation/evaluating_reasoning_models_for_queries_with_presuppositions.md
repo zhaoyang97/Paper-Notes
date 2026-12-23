@@ -13,8 +13,12 @@ tags:
   - "误信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/evaluating_reasoning_models_for_queries_with_presuppositions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Reasoning Models for Queries with Presuppositions
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/evaluating_reasoning_models_for_queries_with_presuppositions/](https://papernotes.org/ACL2026/llm_evaluation/evaluating_reasoning_models_for_queries_with_presuppositions/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.03050](https://arxiv.org/abs/2605.03050)  
 **代码**: https://github.com/weakit/equip  

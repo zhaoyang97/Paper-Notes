@@ -13,8 +13,12 @@ tags:
   - "Lyapunov 稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/a_physics-inspired_optimizer_velocity_regularized_adam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Physics-Inspired Optimizer: Velocity Regularized Adam
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/a_physics-inspired_optimizer_velocity_regularized_adam/](https://papernotes.org/ICLR2026/image_generation/a_physics-inspired_optimizer_velocity_regularized_adam/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6BhduwrCp3](https://openreview.net/forum?id=6BhduwrCp3)  
 **代码**: 待确认  

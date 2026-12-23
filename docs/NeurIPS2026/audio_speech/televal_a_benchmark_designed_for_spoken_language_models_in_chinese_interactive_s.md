@@ -13,8 +13,12 @@ tags:
   - "字幕陷阱 (Caption Trap)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TELEVAL: A Benchmark Designed for Spoken Language Models in Chinese Interactive Scenarios
 
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/](https://papernotes.org/NeurIPS2026/audio_speech/televal_a_benchmark_designed_for_spoken_language_models_in_chinese_interactive_s/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.18061](https://arxiv.org/abs/2507.18061)  
 **领域**: 语音与音频处理  

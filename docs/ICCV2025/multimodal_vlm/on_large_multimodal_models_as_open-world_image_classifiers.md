@@ -13,8 +13,12 @@ tags:
   - "图像分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/on_large_multimodal_models_as_open-world_image_classifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Large Multimodal Models as Open-World Image Classifiers
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/on_large_multimodal_models_as_open-world_image_classifiers/](https://papernotes.org/ICCV2025/multimodal_vlm/on_large_multimodal_models_as_open-world_image_classifiers/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.21851](https://arxiv.org/abs/2503.21851)  
 **代码**: [GitHub](https://github.com/altndrr/lmms-owc)  

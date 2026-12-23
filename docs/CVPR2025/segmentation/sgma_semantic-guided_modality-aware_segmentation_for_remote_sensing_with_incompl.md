@@ -13,8 +13,12 @@ tags:
   - "遥感图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/sgma_semantic-guided_modality-aware_segmentation_for_remote_sensing_with_incompl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGMA: Semantic-Guided Modality-Aware Segmentation for Remote Sensing with Incomplete Multimodal Data
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/sgma_semantic-guided_modality-aware_segmentation_for_remote_sensing_with_incompl/](https://papernotes.org/CVPR2025/segmentation/sgma_semantic-guided_modality-aware_segmentation_for_remote_sensing_with_incompl/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.02505](https://arxiv.org/abs/2603.02505)  
 **代码**: 待确认  

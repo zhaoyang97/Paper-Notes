@@ -13,8 +13,12 @@ tags:
   - "意识指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/recon-ipsundrum_an_inspectable_recurrent_persistence_loop_agent_with_affect-coup/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCoN-Ipsundrum: An Inspectable Recurrent Persistence Loop Agent with Affect-Coupled Cognition
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/recon-ipsundrum_an_inspectable_recurrent_persistence_loop_agent_with_affect-coup/](https://papernotes.org/AAAI2026/medical_imaging/recon-ipsundrum_an_inspectable_recurrent_persistence_loop_agent_with_affect-coup/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.23232](https://arxiv.org/abs/2602.23232)  
 **代码**: [GitHub](https://github.com/xcellect/recips)  

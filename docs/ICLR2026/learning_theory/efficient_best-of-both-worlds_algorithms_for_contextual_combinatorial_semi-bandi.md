@@ -15,8 +15,12 @@ tags:
   - "Bregman 投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/efficient_best-of-both-worlds_algorithms_for_contextual_combinatorial_semi-bandi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Best-of-Both-Worlds Algorithms for Contextual Combinatorial Semi-Bandits
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/efficient_best-of-both-worlds_algorithms_for_contextual_combinatorial_semi-bandi/](https://papernotes.org/ICLR2026/learning_theory/efficient_best-of-both-worlds_algorithms_for_contextual_combinatorial_semi-bandi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OW2vWSdBgW](https://openreview.net/forum?id=OW2vWSdBgW)  
 **代码**: 无  

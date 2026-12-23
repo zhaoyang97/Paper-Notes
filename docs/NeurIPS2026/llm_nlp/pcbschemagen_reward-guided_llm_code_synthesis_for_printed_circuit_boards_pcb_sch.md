@@ -13,8 +13,12 @@ tags:
   - "汤普森采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/pcbschemagen_reward-guided_llm_code_synthesis_for_printed_circuit_boards_pcb_sch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCBSchemaGen: Reward-Guided LLM Code Synthesis for Printed Circuit Boards (PCB) Schematic Design with Structured Verification
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/pcbschemagen_reward-guided_llm_code_synthesis_for_printed_circuit_boards_pcb_sch/](https://papernotes.org/NeurIPS2026/llm_nlp/pcbschemagen_reward-guided_llm_code_synthesis_for_printed_circuit_boards_pcb_sch/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00510](https://arxiv.org/abs/2602.00510)  
 **OpenReview**: [https://openreview.net/forum?id=tSDSSdj4mC](https://openreview.net/forum?id=tSDSSdj4mC)  

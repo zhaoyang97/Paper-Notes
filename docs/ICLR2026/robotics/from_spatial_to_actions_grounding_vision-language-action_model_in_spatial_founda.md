@@ -13,8 +13,12 @@ tags:
   - "机器人操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/from_spatial_to_actions_grounding_vision-language-action_model_in_spatial_founda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Spatial to Actions: Grounding Vision-Language-Action Model in Spatial Foundation Priors
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/from_spatial_to_actions_grounding_vision-language-action_model_in_spatial_founda/](https://papernotes.org/ICLR2026/robotics/from_spatial_to_actions_grounding_vision-language-action_model_in_spatial_founda/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.17439](https://arxiv.org/abs/2510.17439)  
 **代码**: [有](https://falcon-vla.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "社区适应性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/among_us_language_of_conspiracy_theorists_on_mainstream_reddit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Among Us: Language of Conspiracy Theorists on Mainstream Reddit
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/among_us_language_of_conspiracy_theorists_on_mainstream_reddit/](https://papernotes.org/ACL2026/social_computing/among_us_language_of_conspiracy_theorists_on_mainstream_reddit/)  
 **会议**: ACL 2026  
 **arXiv**: [2506.05086](https://arxiv.org/abs/2506.05086)  
 **代码**: 无  

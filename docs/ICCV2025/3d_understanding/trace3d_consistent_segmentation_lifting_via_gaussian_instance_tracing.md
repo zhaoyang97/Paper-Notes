@@ -14,8 +14,12 @@ tags:
   - "密度控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/trace3d_consistent_segmentation_lifting_via_gaussian_instance_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trace3D: Consistent Segmentation Lifting via Gaussian Instance Tracing
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/trace3d_consistent_segmentation_lifting_via_gaussian_instance_tracing/](https://papernotes.org/ICCV2025/3d_understanding/trace3d_consistent_segmentation_lifting_via_gaussian_instance_tracing/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.03227](https://arxiv.org/abs/2508.03227)  
 **领域**: 3D表示与场景理解  

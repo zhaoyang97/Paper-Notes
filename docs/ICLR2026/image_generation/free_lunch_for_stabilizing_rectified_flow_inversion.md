@@ -13,8 +13,12 @@ tags:
   - "速度场校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/free_lunch_for_stabilizing_rectified_flow_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free Lunch for Stabilizing Rectified Flow Inversion
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/free_lunch_for_stabilizing_rectified_flow_inversion/](https://papernotes.org/ICLR2026/image_generation/free_lunch_for_stabilizing_rectified_flow_inversion/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.11850](https://arxiv.org/abs/2602.11850)  
 **代码**: 无  

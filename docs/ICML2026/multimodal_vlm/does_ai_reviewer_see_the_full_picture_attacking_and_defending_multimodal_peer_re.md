@@ -13,8 +13,12 @@ tags:
   - "嵌入检索防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/does_ai_reviewer_see_the_full_picture_attacking_and_defending_multimodal_peer_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does AI Reviewer See the Full Picture? Attacking and Defending Multimodal Peer Review
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/does_ai_reviewer_see_the_full_picture_attacking_and_defending_multimodal_peer_re/](https://papernotes.org/ICML2026/multimodal_vlm/does_ai_reviewer_see_the_full_picture_attacking_and_defending_multimodal_peer_re/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.12716](https://arxiv.org/abs/2606.12716)  
 **代码**: 待确认  

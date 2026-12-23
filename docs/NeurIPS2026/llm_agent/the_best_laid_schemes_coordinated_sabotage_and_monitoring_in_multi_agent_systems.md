@@ -13,8 +13,12 @@ tags:
   - "AI安全与对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/the_best_laid_schemes_coordinated_sabotage_and_monitoring_in_multi_agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/the_best_laid_schemes_coordinated_sabotage_and_monitoring_in_multi_agent_systems/](https://papernotes.org/NeurIPS2026/llm_agent/the_best_laid_schemes_coordinated_sabotage_and_monitoring_in_multi_agent_systems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.29178](https://arxiv.org/abs/2605.29178)  
 **OpenReview**: [https://openreview.net/forum?id=4f5ZeIKhaC](https://openreview.net/forum?id=4f5ZeIKhaC)  

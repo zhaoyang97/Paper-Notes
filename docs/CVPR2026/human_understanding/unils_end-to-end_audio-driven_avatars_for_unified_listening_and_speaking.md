@@ -13,8 +13,12 @@ tags:
   - "两阶段训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unils_end-to-end_audio-driven_avatars_for_unified_listening_and_speaking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniLS: End-to-End Audio-Driven Avatars for Unified Listening and Speaking
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unils_end-to-end_audio-driven_avatars_for_unified_listening_and_speaking/](https://papernotes.org/CVPR2026/human_understanding/unils_end-to-end_audio-driven_avatars_for_unified_listening_and_speaking/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.09327](https://arxiv.org/abs/2512.09327)  
 **代码**: 无  

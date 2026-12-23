@@ -13,8 +13,12 @@ tags:
   - "工具检索智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPADER: Step-wise Peer Advantage with Diversity-Aware Exploration Rewards for Multi-Answer Question Answering
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/](https://papernotes.org/EMNLP2026/llm_nlp/spader_step_wise_peer_advantage_with_diversity_aware_exploration_rewards_for_mul/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.894/)  
 **代码**: [https://github.com/KhanCold/spader](https://github.com/KhanCold/spader)  

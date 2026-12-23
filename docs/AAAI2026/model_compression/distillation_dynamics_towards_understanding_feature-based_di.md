@@ -13,8 +13,12 @@ tags:
   - "负迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/distillation_dynamics_towards_understanding_feature-based_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distillation Dynamics: Towards Understanding Feature-Based Distillation in Vision Transformers
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/distillation_dynamics_towards_understanding_feature-based_di/](https://papernotes.org/AAAI2026/model_compression/distillation_dynamics_towards_understanding_feature-based_di/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06848](https://arxiv.org/abs/2511.06848)  
 **代码**: [GitHub](https://github.com/thy960112/Distillation-Dynamics)  

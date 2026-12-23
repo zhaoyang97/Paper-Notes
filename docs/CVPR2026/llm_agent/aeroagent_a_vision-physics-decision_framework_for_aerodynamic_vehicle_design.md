@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/aeroagent_a_vision-physics-decision_framework_for_aerodynamic_vehicle_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AeroAgent: A Vision-Physics-Decision Framework for Aerodynamic Vehicle Design
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/aeroagent_a_vision-physics-decision_framework_for_aerodynamic_vehicle_design/](https://papernotes.org/CVPR2026/llm_agent/aeroagent_a_vision-physics-decision_framework_for_aerodynamic_vehicle_design/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_AeroAgent_A_Vision-Physics-Decision_Framework_for_Aerodynamic_Vehicle_Design_CVPR_2026_paper.html)  
 **代码**: 未公开  

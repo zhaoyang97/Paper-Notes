@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/marc_memory-augmented_rl_token_compression_for_efficient_video_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARC: Memory-Augmented RL Token Compression for Efficient Video Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/marc_memory-augmented_rl_token_compression_for_efficient_video_un/](https://papernotes.org/ICLR2026/autonomous_driving/marc_memory-augmented_rl_token_compression_for_efficient_video_un/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.07915](https://arxiv.org/abs/2510.07915)  
 **代码**: 有 (Project Web / Code / Model 均提供)  

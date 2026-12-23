@@ -13,8 +13,12 @@ tags:
   - "优化拟合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/pico_reconstructing_3d_people_in_contact_with_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PICO: Reconstructing 3D People In Contact with Objects
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/pico_reconstructing_3d_people_in_contact_with_objects/](https://papernotes.org/CVPR2025/human_understanding/pico_reconstructing_3d_people_in_contact_with_objects/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.17695](https://arxiv.org/abs/2504.17695)  
 **代码**: [https://pico.is.tue.mpg.de](https://pico.is.tue.mpg.de)  

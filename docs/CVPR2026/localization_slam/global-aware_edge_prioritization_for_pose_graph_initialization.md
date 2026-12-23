@@ -13,8 +13,12 @@ tags:
   - "边排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/global-aware_edge_prioritization_for_pose_graph_initialization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global-Aware Edge Prioritization for Pose Graph Initialization
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/global-aware_edge_prioritization_for_pose_graph_initialization/](https://papernotes.org/CVPR2026/localization_slam/global-aware_edge_prioritization_for_pose_graph_initialization/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21963](https://arxiv.org/abs/2602.21963)  
 **代码**: [GitHub](https://github.com/weitong8591/global_edge_prior)  

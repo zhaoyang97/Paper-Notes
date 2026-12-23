@@ -13,8 +13,12 @@ tags:
   - "TICC时序聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/exploring_timeline_control_for_facial_motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Timeline Control for Facial Motion Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/exploring_timeline_control_for_facial_motion_generation/](https://papernotes.org/CVPR2025/human_understanding/exploring_timeline_control_for_facial_motion_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.20861](https://arxiv.org/abs/2505.20861)  
 **代码**: 无  

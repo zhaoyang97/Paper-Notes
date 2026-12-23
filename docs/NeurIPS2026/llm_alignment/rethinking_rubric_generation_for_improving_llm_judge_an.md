@@ -13,8 +13,12 @@ tags:
   - "递归分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Rubric Generation for Improving LLM Judge and Reward Modeling for Open-ended Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/](https://papernotes.org/NeurIPS2026/llm_alignment/rethinking_rubric_generation_for_improving_llm_judge_an/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.05125](https://arxiv.org/abs/2602.05125)  
 **代码**: [https://github.com/meta-llama/llama-models](https://github.com/meta-llama/llama-models)  

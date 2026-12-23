@@ -13,8 +13,12 @@ tags:
   - "射电星系分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/natural_gradient_descent_for_improving_variational_inference_based_classificatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Natural Gradient Descent for Improving Variational Inference Based Classification of Radio Galaxies
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/natural_gradient_descent_for_improving_variational_inference_based_classificatio/](https://papernotes.org/NeurIPS2025/optimization/natural_gradient_descent_for_improving_variational_inference_based_classificatio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.13224](https://arxiv.org/abs/2511.13224)  
 **代码**: [有](https://github.com/devinamhn/RadioGalaxies-BNNs)  

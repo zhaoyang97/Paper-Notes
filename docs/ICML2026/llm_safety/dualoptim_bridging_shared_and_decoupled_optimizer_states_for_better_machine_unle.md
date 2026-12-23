@@ -13,8 +13,12 @@ tags:
   - "AdamW"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualOptim+: Bridging Shared and Decoupled Optimizer States for Better Machine Unlearning in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/](https://papernotes.org/ICML2026/llm_safety/dualoptim_bridging_shared_and_decoupled_optimizer_states_for_better_machine_unle/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21539](https://arxiv.org/abs/2605.21539)  
 **代码**: https://github.com/CityU-MLO/DualOptimPlus  

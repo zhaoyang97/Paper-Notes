@@ -13,8 +13,12 @@ tags:
   - "共享投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/skipcat_rank-maximized_low-rank_compression_of_large_language_models_via_shared_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkipCat: Rank-Maximized Low-Rank Compression of Large Language Models via Shared Projection and Block Skipping
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/skipcat_rank-maximized_low-rank_compression_of_large_language_models_via_shared_/](https://papernotes.org/AAAI2026/model_compression/skipcat_rank-maximized_low-rank_compression_of_large_language_models_via_shared_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.13494](https://arxiv.org/abs/2512.13494)  
 **代码**: 无  

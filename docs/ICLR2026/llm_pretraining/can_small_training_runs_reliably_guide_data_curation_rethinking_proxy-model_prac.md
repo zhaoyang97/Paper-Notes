@@ -13,8 +13,12 @@ tags:
   - "可迁移性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/can_small_training_runs_reliably_guide_data_curation_rethinking_proxy-model_prac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Small Training Runs Reliably Guide Data Curation? Rethinking Proxy-Model Practice
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/can_small_training_runs_reliably_guide_data_curation_rethinking_proxy-model_prac/](https://papernotes.org/ICLR2026/llm_pretraining/can_small_training_runs_reliably_guide_data_curation_rethinking_proxy-model_prac/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2FZC0c06jP](https://openreview.net/forum?id=2FZC0c06jP)  
 **代码**: 待确认  

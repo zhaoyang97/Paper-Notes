@@ -13,8 +13,12 @@ tags:
   - "3D animation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/human_understanding/how_to_move_your_dragon_text-to-motion_synthesis_for_large-vocabulary_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Move Your Dragon: Text-to-Motion Synthesis for Large-Vocabulary Objects
 
+**网页版**: [https://papernotes.org/ICML2025/human_understanding/how_to_move_your_dragon_text-to-motion_synthesis_for_large-vocabulary_objects/](https://papernotes.org/ICML2025/human_understanding/how_to_move_your_dragon_text-to-motion_synthesis_for_large-vocabulary_objects/)  
 **会议**: ICML2025  
 **arXiv**: [2503.04257](https://arxiv.org/abs/2503.04257)  
 **代码**: 计划开源（含数据 pipeline、模型代码和标注 caption）  

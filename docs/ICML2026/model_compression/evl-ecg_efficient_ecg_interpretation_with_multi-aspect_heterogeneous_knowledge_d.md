@@ -13,8 +13,12 @@ tags:
   - "几何关系匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/evl-ecg_efficient_ecg_interpretation_with_multi-aspect_heterogeneous_knowledge_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVL-ECG: Efficient ECG Interpretation With Multi-Aspect Heterogeneous Knowledge Distillation
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/evl-ecg_efficient_ecg_interpretation_with_multi-aspect_heterogeneous_knowledge_d/](https://papernotes.org/ICML2026/model_compression/evl-ecg_efficient_ecg_interpretation_with_multi-aspect_heterogeneous_knowledge_d/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29977](https://arxiv.org/abs/2605.29977)  
 **代码**: 待确认  

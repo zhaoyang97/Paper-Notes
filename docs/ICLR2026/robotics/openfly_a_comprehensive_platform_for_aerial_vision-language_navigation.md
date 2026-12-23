@@ -14,8 +14,12 @@ tags:
   - "3D高斯溅射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenFly: A Comprehensive Platform for Aerial Vision-Language Navigation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/](https://papernotes.org/ICLR2026/robotics/openfly_a_comprehensive_platform_for_aerial_vision-language_navigation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.18041](https://arxiv.org/abs/2502.18041)  
 **代码**: 有(开源)  

@@ -13,8 +13,12 @@ tags:
   - "多模态情感建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/towards_authentic_movie_dubbing_with_retrieve-augmented_director-actor_interacti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Authentic Movie Dubbing with Retrieve-Augmented Director-Actor Interaction Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/towards_authentic_movie_dubbing_with_retrieve-augmented_director-actor_interacti/](https://papernotes.org/AAAI2026/audio_speech/towards_authentic_movie_dubbing_with_retrieve-augmented_director-actor_interacti/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14249](https://arxiv.org/abs/2511.14249)  
 **代码**: [https://github.com/AI-S2-Lab/Authentic-Dubber](https://github.com/AI-S2-Lab/Authentic-Dubber)  

@@ -11,8 +11,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/seeing_the_unseen_a_frequency_prompt_guided_transformer_for_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing the Unseen: A Frequency Prompt Guided Transformer for Image Restoration
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/seeing_the_unseen_a_frequency_prompt_guided_transformer_for_image_restoration/](https://papernotes.org/ECCV2024/image_restoration/seeing_the_unseen_a_frequency_prompt_guided_transformer_for_image_restoration/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.00288](https://arxiv.org/abs/2404.00288)  
 **代码**: [https://github.com/joshyZhou/FPro](https://github.com/joshyZhou/FPro)  

@@ -13,8 +13,12 @@ tags:
   - "NLP模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/beyond_logits_aligning_feature_dynamics_for_effective_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Logits: Aligning Feature Dynamics for Effective Knowledge Distillation
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/beyond_logits_aligning_feature_dynamics_for_effective_knowledge_distillation/](https://papernotes.org/ACL2025/model_compression/beyond_logits_aligning_feature_dynamics_for_effective_knowledge_distillation/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 模型压缩  

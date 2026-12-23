@@ -13,8 +13,12 @@ tags:
   - "two-timescale dynamics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/a_theoretical_framework_for_grokking_interpolation_followed_by_riemannian_norm_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Theoretical Framework for Grokking: Interpolation followed by Riemannian Norm Minimisation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/a_theoretical_framework_for_grokking_interpolation_followed_by_riemannian_norm_m/](https://papernotes.org/NeurIPS2025/others/a_theoretical_framework_for_grokking_interpolation_followed_by_riemannian_norm_m/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2505.20172](https://arxiv.org/abs/2505.20172)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "风险分散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/stable_shift-tolerant_allocation_via_black-litterman_using_conditional_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STABLE: Shift-Tolerant Allocation via Black–Litterman Using Conditional Diffusion Estimates
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/stable_shift-tolerant_allocation_via_black-litterman_using_conditional_diffusion/](https://papernotes.org/ICLR2026/time_series/stable_shift-tolerant_allocation_via_black-litterman_using_conditional_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VltZQpfarw](https://openreview.net/forum?id=VltZQpfarw)  
 **领域**: 时间序列 / 金融 AI / 扩散模型  

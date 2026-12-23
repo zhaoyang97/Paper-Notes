@@ -13,8 +13,12 @@ tags:
   - "sliding-window reranking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/retrieve_only_relevant_tables_whether_few_or_many_adaptive_table_retrieval_metho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieve Only Relevant Tables Whether Few or Many: Adaptive Table Retrieval Method
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/retrieve_only_relevant_tables_whether_few_or_many_adaptive_table_retrieval_metho/](https://papernotes.org/ACL2026/information_retrieval/retrieve_only_relevant_tables_whether_few_or_many_adaptive_table_retrieval_metho/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.18766](https://arxiv.org/abs/2605.18766)  
 **代码**: 文中称提供代码和数据（cache 未含具体 URL）  

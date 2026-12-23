@@ -13,8 +13,12 @@ tags:
   - "MAD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context Learning for Multi-Agent Discussion
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/](https://papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EUu8TILWpR](https://openreview.net/forum?id=EUu8TILWpR)  
 **代码**: https://github.com/HansenHua/M2CL-ICLR26  

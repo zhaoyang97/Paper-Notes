@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/trident_cross-domain_trajectory_spatio-temporal_representation_via_distance-pres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRIDENT: Cross-Domain Trajectory Spatio-Temporal Representation via Distance-Preserving Triplet Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/trident_cross-domain_trajectory_spatio-temporal_representation_via_distance-pres/](https://papernotes.org/ICLR2026/time_series/trident_cross-domain_trajectory_spatio-temporal_representation_via_distance-pres/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gOk3o4lMRD](https://openreview.net/forum?id=gOk3o4lMRD)  
 **领域**: 时空序列 / 轨迹表示学习 / 自监督度量学习  

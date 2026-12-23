@@ -13,8 +13,12 @@ tags:
   - "长程实验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EurekaBench: Measuring Agentic Ability to Discover New Scientific Insights
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights/](https://papernotes.org/ICLR2027/llm_evaluation/eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.00492](https://arxiv.org/abs/2610.00492)  
 **领域**: LLM 评测  

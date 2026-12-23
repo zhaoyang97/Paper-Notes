@@ -14,8 +14,12 @@ tags:
   - "BPE 分词"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/legato_large-scale_end-to-end_generalizable_approach_to_typeset_omr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEGATO: Large-scale End-to-end Generalizable Approach to Typeset OMR
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/legato_large-scale_end-to-end_generalizable_approach_to_typeset_omr/](https://papernotes.org/ICLR2026/multimodal_vlm/legato_large-scale_end-to-end_generalizable_approach_to_typeset_omr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RdtQiM9gyB](https://openreview.net/forum?id=RdtQiM9gyB)  
 **代码**: [https://github.com/guang-yng/legato](https://github.com/guang-yng/legato)  

@@ -13,8 +13,12 @@ tags:
   - "对抗式奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/rapid3_tri-level_reinforced_acceleration_policies_for_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAPID$^3$: Tri-Level Reinforced Acceleration Policies for Diffusion Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/rapid3_tri-level_reinforced_acceleration_policies_for_diffusion_transformer/](https://papernotes.org/ICLR2026/model_compression/rapid3_tri-level_reinforced_acceleration_policies_for_diffusion_transformer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sQ0g6EkpF7](https://openreview.net/forum?id=sQ0g6EkpF7)  
 **代码**: https://github.com/NUS-HPC-AI-Lab/RAPID3  

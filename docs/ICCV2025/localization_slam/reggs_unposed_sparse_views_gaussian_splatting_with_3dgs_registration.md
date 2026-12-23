@@ -13,8 +13,12 @@ tags:
   - "高斯配准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/reggs_unposed_sparse_views_gaussian_splatting_with_3dgs_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RegGS: Unposed Sparse Views Gaussian Splatting with 3DGS Registration
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/reggs_unposed_sparse_views_gaussian_splatting_with_3dgs_registration/](https://papernotes.org/ICCV2025/localization_slam/reggs_unposed_sparse_views_gaussian_splatting_with_3dgs_registration/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.08136](https://arxiv.org/abs/2507.08136)  
 **代码**: [项目页面](https://3dagentworld.github.io/reggs/)  

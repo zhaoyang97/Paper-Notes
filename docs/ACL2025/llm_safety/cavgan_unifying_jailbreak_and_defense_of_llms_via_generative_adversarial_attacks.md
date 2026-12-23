@@ -14,8 +14,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/cavgan_unifying_jailbreak_and_defense_of_llms_via_generative_adversarial_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAVGAN: Unifying Jailbreak and Defense of LLMs via Generative Adversarial Attacks
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/cavgan_unifying_jailbreak_and_defense_of_llms_via_generative_adversarial_attacks/](https://papernotes.org/ACL2025/llm_safety/cavgan_unifying_jailbreak_and_defense_of_llms_via_generative_adversarial_attacks/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.06043](https://arxiv.org/abs/2507.06043)  
 **代码**: [GitHub](https://github.com/NLPGM/CAVGAN)  

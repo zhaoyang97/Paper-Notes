@@ -13,8 +13,12 @@ tags:
   - "生态系统公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fairness under Competition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/](https://papernotes.org/NeurIPS2025/llm_safety/fairness_under_competition/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16291](https://arxiv.org/abs/2505.16291)  
 **代码**: [GitHub](https://github.com/eilamshapira/FairnessUnderCompetition)  

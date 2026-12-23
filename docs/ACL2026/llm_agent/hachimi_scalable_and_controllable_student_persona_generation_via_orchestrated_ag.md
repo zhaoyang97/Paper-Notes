@@ -13,8 +13,12 @@ tags:
   - "群体一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/hachimi_scalable_and_controllable_student_persona_generation_via_orchestrated_ag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HACHIMI: Scalable and Controllable Student Persona Generation via Orchestrated Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/hachimi_scalable_and_controllable_student_persona_generation_via_orchestrated_ag/](https://papernotes.org/ACL2026/llm_agent/hachimi_scalable_and_controllable_student_persona_generation_via_orchestrated_ag/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.04855](https://arxiv.org/abs/2603.04855)  
 **代码**: https://github.com/ZeroLoss-Lab/HACHIMI  

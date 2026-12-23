@@ -13,8 +13,12 @@ tags:
   - "心智理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Retrieval to Reconstruction: Constructing Evolvable Cognitive Memory for Long-Term Dialogue
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/](https://papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1014/)  
 **代码**: [https://github.com/Silent-Rain02/CogMem](https://github.com/Silent-Rain02/CogMem)  

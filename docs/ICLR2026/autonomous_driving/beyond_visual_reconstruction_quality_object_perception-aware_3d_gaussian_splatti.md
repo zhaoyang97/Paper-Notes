@@ -13,8 +13,12 @@ tags:
   - "场景生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/beyond_visual_reconstruction_quality_object_perception-aware_3d_gaussian_splatti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Visual Reconstruction Quality: Object Perception-aware 3D Gaussian Splatting for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/beyond_visual_reconstruction_quality_object_perception-aware_3d_gaussian_splatti/](https://papernotes.org/ICLR2026/autonomous_driving/beyond_visual_reconstruction_quality_object_perception-aware_3d_gaussian_splatti/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PmQlMTBmpa](https://openreview.net/forum?id=PmQlMTBmpa)  
 **代码**: https://github.com/Shanicky-RenzhiWang/Perception-aware-3DGS  

@@ -13,8 +13,12 @@ tags:
   - "结构熵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_pretraining/elspr_evaluator_llm_training_data_self-purification_on_non-transitive_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELSPR: Evaluator LLM Training Data Self-Purification on Non-Transitive Preferences
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_pretraining/elspr_evaluator_llm_training_data_self-purification_on_non-transitive_preference/](https://papernotes.org/AAAI2026/llm_pretraining/elspr_evaluator_llm_training_data_self-purification_on_non-transitive_preference/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.17691](https://arxiv.org/abs/2505.17691)  
 **代码**: [https://github.com/yy0525/ELSPR](https://github.com/yy0525/ELSPR)  

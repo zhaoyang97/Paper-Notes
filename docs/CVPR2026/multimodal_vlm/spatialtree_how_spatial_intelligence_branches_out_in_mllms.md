@@ -13,8 +13,12 @@ tags:
   - "auto-think RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/spatialtree_how_spatial_intelligence_branches_out_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialTree: How Spatial Intelligence Branches Out in MLLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/spatialtree_how_spatial_intelligence_branches_out_in_mllms/](https://papernotes.org/CVPR2026/multimodal_vlm/spatialtree_how_spatial_intelligence_branches_out_in_mllms/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_SpatialTree_How_Spatial_Intelligence_Branches_Out_in_MLLMs_CVPR_2026_paper.html)  
 **代码**: 无  

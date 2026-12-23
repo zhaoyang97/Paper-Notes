@@ -13,8 +13,12 @@ tags:
   - "染色感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/fluoclip_stain-aware_focus_quality_assessment_in_fluorescence_microscopy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FluoCLIP: Stain-Aware Focus Quality Assessment in Fluorescence Microscopy
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/fluoclip_stain-aware_focus_quality_assessment_in_fluorescence_microscopy/](https://papernotes.org/CVPR2026/multimodal_vlm/fluoclip_stain-aware_focus_quality_assessment_in_fluorescence_microscopy/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.23791](https://arxiv.org/abs/2602.23791)  
 **代码**: 待确认  

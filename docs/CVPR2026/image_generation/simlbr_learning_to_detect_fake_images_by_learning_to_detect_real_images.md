@@ -13,8 +13,12 @@ tags:
   - "DINOv3"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/simlbr_learning_to_detect_fake_images_by_learning_to_detect_real_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimLBR: Learning to Detect Fake Images by Learning to Detect Real Images
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/simlbr_learning_to_detect_fake_images_by_learning_to_detect_real_images/](https://papernotes.org/CVPR2026/image_generation/simlbr_learning_to_detect_fake_images_by_learning_to_detect_real_images/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20412](https://arxiv.org/abs/2602.20412)  
 **代码**: 有（将在HuggingFace和GitHub发布）  

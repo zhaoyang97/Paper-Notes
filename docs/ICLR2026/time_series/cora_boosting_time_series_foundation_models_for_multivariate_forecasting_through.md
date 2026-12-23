@@ -13,8 +13,12 @@ tags:
   - "低秩分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/cora_boosting_time_series_foundation_models_for_multivariate_forecasting_through/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoRA: Boosting Time Series Foundation Models for Multivariate Forecasting through Correlation-aware Adapter
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/cora_boosting_time_series_foundation_models_for_multivariate_forecasting_through/](https://papernotes.org/ICLR2026/time_series/cora_boosting_time_series_foundation_models_for_multivariate_forecasting_through/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JRlNrcTllN](https://openreview.net/forum?id=JRlNrcTllN)  
 **代码**: https://github.com/decisionintelligence/CoRA  

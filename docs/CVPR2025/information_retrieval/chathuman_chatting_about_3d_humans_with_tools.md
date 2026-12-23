@@ -14,8 +14,12 @@ tags:
   - "LLaVA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/chathuman_chatting_about_3d_humans_with_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChatHuman: Chatting about 3D Humans with Tools
 
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/chathuman_chatting_about_3d_humans_with_tools/](https://papernotes.org/CVPR2025/information_retrieval/chathuman_chatting_about_3d_humans_with_tools/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.04533](https://arxiv.org/abs/2405.04533)  
 **代码**: 待确认  

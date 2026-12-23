@@ -13,8 +13,12 @@ tags:
   - "艺术网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TreeMeshGPT: Artistic Mesh Generation with Autoregressive Tree Sequencing
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/](https://papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.11629](https://arxiv.org/abs/2503.11629)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "模型操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/textual_supervision_enhances_geospatial_representations_in_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Textual Supervision Enhances Geospatial Representations in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/textual_supervision_enhances_geospatial_representations_in_vision-language_model/](https://papernotes.org/ICML2026/interpretability/textual_supervision_enhances_geospatial_representations_in_vision-language_model/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07172](https://arxiv.org/abs/2606.07172)  
 **代码**: https://github.com/marceloslo/Textual-Supervision-Enhances-Geospatial-Representations  

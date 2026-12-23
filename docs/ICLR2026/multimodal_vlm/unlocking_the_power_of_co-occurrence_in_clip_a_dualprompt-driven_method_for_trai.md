@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/unlocking_the_power_of_co-occurrence_in_clip_a_dualprompt-driven_method_for_trai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking the Power of Co-Occurrence in CLIP: A DualPrompt-Driven Method for Training-Free Zero-Shot Multi-Label Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/unlocking_the_power_of_co-occurrence_in_clip_a_dualprompt-driven_method_for_trai/](https://papernotes.org/ICLR2026/multimodal_vlm/unlocking_the_power_of_co-occurrence_in_clip_a_dualprompt-driven_method_for_trai/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QGXVZ0OPLy](https://openreview.net/forum?id=QGXVZ0OPLy)  
 **领域**: 多模态VLM  

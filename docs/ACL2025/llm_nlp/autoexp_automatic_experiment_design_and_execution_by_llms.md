@@ -13,8 +13,12 @@ tags:
   - "代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/autoexp_automatic_experiment_design_and_execution_by_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoExp: Automatic Experiment Design and Execution by LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/autoexp_automatic_experiment_design_and_execution_by_llms/](https://papernotes.org/ACL2025/llm_nlp/autoexp_automatic_experiment_design_and_execution_by_llms/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM/NLP  

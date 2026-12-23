@@ -12,8 +12,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaST-VLA: Thinking in Latent Spatio-Temporal Space for Vision-Language-Action in Autonomous Driving
 
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/](https://papernotes.org/NeurIPS2026/autonomous_driving/last_vla_thinking_in_latent_spatio_temporal_space_for_vision_language_actio/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.01928](https://arxiv.org/abs/2603.01928)  
 **代码**: [https://github.com/xxxx/LaST-VLA](https://github.com/xxxx/LaST-VLA)  

@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/filmcomposer_llm-driven_music_production_for_silent_film_clips/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FilmComposer: LLM-Driven Music Production for Silent Film Clips
+
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/filmcomposer_llm-driven_music_production_for_silent_film_clips/](https://papernotes.org/CVPR2025/image_generation/filmcomposer_llm-driven_music_production_for_silent_film_clips/)  
 
 ## 一句话总结
 

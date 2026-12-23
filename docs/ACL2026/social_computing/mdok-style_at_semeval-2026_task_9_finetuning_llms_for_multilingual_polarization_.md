@@ -13,8 +13,12 @@ tags:
   - "同形字攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/mdok-style_at_semeval-2026_task_9_finetuning_llms_for_multilingual_polarization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mdok-style at SemEval-2026 Task 9: Finetuning LLMs for Multilingual Polarization Detection
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/mdok-style_at_semeval-2026_task_9_finetuning_llms_for_multilingual_polarization_/](https://papernotes.org/ACL2026/social_computing/mdok-style_at_semeval-2026_task_9_finetuning_llms_for_multilingual_polarization_/)  
 **会议**: ACL 2026 (SemEval-2026 Task 9 system paper)  
 **arXiv**: [2605.02695](https://arxiv.org/abs/2605.02695)  
 **代码**: https://github.com/kinit-sk/mdok-style-polar2026  

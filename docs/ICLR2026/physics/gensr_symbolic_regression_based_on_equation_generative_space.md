@@ -14,8 +14,12 @@ tags:
   - "贝叶斯推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenSR: Symbolic Regression based on Equation Generative Space
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space/](https://papernotes.org/ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8emIjwUQZg](https://openreview.net/forum?id=8emIjwUQZg)  
 **代码**: [https://github.com/tokaka22/ICLR26-GENSR](https://github.com/tokaka22/ICLR26-GENSR)  

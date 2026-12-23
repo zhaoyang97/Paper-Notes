@@ -13,8 +13,12 @@ tags:
   - "可扩展生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Group Choreography via Variational Phase Manifold Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/](https://papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.18839](https://arxiv.org/abs/2407.18839)  
 **代码**: 无（AIOZ出品）  

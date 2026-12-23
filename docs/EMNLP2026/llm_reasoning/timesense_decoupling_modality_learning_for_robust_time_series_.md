@@ -13,8 +13,12 @@ tags:
   - "EvalTS 基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeSense: 解耦模态学习赋能高鲁棒性时间序列推理
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/](https://papernotes.org/EMNLP2026/llm_reasoning/timesense_decoupling_modality_learning_for_robust_time_series_/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1216/)  
 **代码**: [https://github.com/NetManAIOps/TimeSense](https://github.com/NetManAIOps/TimeSense)  

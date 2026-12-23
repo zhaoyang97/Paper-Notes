@@ -13,8 +13,12 @@ tags:
   - "coreset selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/data_whisperer_data_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Whisperer: Efficient Data Selection for Task-Specific LLM Fine-Tuning via Few-Shot In-Context Learning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/data_whisperer_data_selection/](https://papernotes.org/ACL2025/llm_pretraining/data_whisperer_data_selection/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.12212](https://arxiv.org/abs/2505.12212)  
 **代码**: [https://github.com/gszfwsb/Data-Whisperer](https://github.com/gszfwsb/Data-Whisperer)  

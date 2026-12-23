@@ -13,8 +13,12 @@ tags:
   - "部分标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/csot_cross-scan_object_transfer_for_semi-supervised_lidar_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSOT: Cross-Scan Object Transfer for Semi-Supervised LiDAR Object Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/csot_cross-scan_object_transfer_for_semi-supervised_lidar_object_detection/](https://papernotes.org/ECCV2024/autonomous_driving/csot_cross-scan_object_transfer_for_semi-supervised_lidar_object_detection/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/JinglinZhan/CSOT](https://github.com/JinglinZhan/CSOT)  
 **领域**: 自动驾驶 / 3D目标检测  

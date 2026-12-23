@@ -13,8 +13,12 @@ tags:
   - "token压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/ga-vln_geometry-aware_bev_representation_for_efficient_vision-language_navigatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GA-VLN: Geometry-Aware BEV Representation for Efficient Vision-Language Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/ga-vln_geometry-aware_bev_representation_for_efficient_vision-language_navigatio/](https://papernotes.org/CVPR2026/robotics/ga-vln_geometry-aware_bev_representation_for_efficient_vision-language_navigatio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_GA-VLN_Geometry-Aware_BEV_Representation_for_Efficient_Vision-Language_Navigation_CVPR_2026_paper.html)  
 **代码**: 无  

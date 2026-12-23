@@ -13,8 +13,12 @@ tags:
   - "跨国分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/quantifying_climate_policy_action_and_its_links_to_development_outcomes_a_cross-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying Climate Policy Action and Its Links to Development Outcomes: A Cross-National Data-Driven Analysis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/quantifying_climate_policy_action_and_its_links_to_development_outcomes_a_cross-/](https://papernotes.org/NeurIPS2025/multilingual_mt/quantifying_climate_policy_action_and_its_links_to_development_outcomes_a_cross-/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17425](https://arxiv.org/abs/2510.17425)  
 **代码**: [GitHub](https://github.com/booktrackerGirl/climate_change_policy_analysis)  

@@ -12,8 +12,12 @@ tags:
   - "声音恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/hearing_the_room_through_the_shape_of_the_drum_modal-guided_sound_recovery_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations
 
+**网页版**: [https://papernotes.org/CVPR2026/others/hearing_the_room_through_the_shape_of_the_drum_modal-guided_sound_recovery_from_/](https://papernotes.org/CVPR2026/others/hearing_the_room_through_the_shape_of_the_drum_modal-guided_sound_recovery_from_/)  
 **会议**: CVPR 2026  
 **论文**: [项目主页 / CVF Open Access](https://shaibagon.github.io/hearing_the_shape_of_the_drum)  
 **代码**: 无（仅项目主页，含音频 demo）  

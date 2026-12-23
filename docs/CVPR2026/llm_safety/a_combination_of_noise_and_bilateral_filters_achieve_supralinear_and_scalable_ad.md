@@ -13,8 +13,12 @@ tags:
   - "超线性增益"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Combination of Noise and Bilateral Filters Achieve Supralinear and Scalable Adversarial Robustness in CNNs
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/](https://papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/)  
 **会议**: CVPR 2026  
 **代码**: 无  
 **领域**: 安全  

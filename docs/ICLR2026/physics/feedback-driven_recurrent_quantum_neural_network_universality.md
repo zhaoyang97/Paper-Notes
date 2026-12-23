@@ -13,8 +13,12 @@ tags:
   - "NISQ"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/feedback-driven_recurrent_quantum_neural_network_universality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feedback-driven Recurrent Quantum Neural Network Universality
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/feedback-driven_recurrent_quantum_neural_network_universality/](https://papernotes.org/ICLR2026/physics/feedback-driven_recurrent_quantum_neural_network_universality/)  
 **会议**: ICLR2026  
 **arXiv**: [2506.16332](https://arxiv.org/abs/2506.16332)  
 **代码**: 无  

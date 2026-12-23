@@ -13,8 +13,12 @@ tags:
   - "Gauss-Newton"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deceptron: Learned Local Inverses for Fast and Stable Physics Inversion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/](https://papernotes.org/NeurIPS2025/llm_safety/deceptron_learned_local_inverses_for_fast_and_stable_physics_inversion/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2511.21076](https://arxiv.org/abs/2511.21076)  
 **代码**: [aadityakachhadiya/deceptron-ml4ps2025](https://github.com/aadityakachhadiya/deceptron-ml4ps2025)  

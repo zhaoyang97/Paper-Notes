@@ -13,8 +13,12 @@ tags:
   - "灾难遗忘抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/mixture_of_noise_for_pre-trained_model-based_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Noise for Pre-Trained Model-Based Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/mixture_of_noise_for_pre-trained_model-based_class-incremental_learning/](https://papernotes.org/NeurIPS2025/model_compression/mixture_of_noise_for_pre-trained_model-based_class-incremental_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16738](https://arxiv.org/abs/2509.16738)  
 **代码**: [https://github.com/ASCIIJK/MiN-NeurIPS2025](https://github.com/ASCIIJK/MiN-NeurIPS2025)  

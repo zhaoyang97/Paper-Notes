@@ -13,8 +13,12 @@ tags:
   - "代价体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/ea3d_event-augmented_3d_diffusion_for_generalizable_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EA3D: Event-Augmented 3D Diffusion for Generalizable Novel View Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/ea3d_event-augmented_3d_diffusion_for_generalizable_novel_view_synthesis/](https://papernotes.org/ICLR2026/3d_reconstruction/ea3d_event-augmented_3d_diffusion_for_generalizable_novel_view_synthesis/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YwawhlWdtm](https://openreview.net/forum?id=YwawhlWdtm)  
 **代码**: 待确认  

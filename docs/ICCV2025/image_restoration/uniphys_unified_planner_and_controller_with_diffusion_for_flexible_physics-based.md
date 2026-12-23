@@ -12,8 +12,12 @@ tags:
   - "文本驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/uniphys_unified_planner_and_controller_with_diffusion_for_flexible_physics-based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPhys: Unified Planner and Controller with Diffusion for Flexible Physics-Based Character Control
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/uniphys_unified_planner_and_controller_with_diffusion_for_flexible_physics-based/](https://papernotes.org/ICCV2025/image_restoration/uniphys_unified_planner_and_controller_with_diffusion_for_flexible_physics-based/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.12540](https://arxiv.org/abs/2504.12540)  
 **代码**: [项目主页](https://wuyan01.github.io/uniphys-project/)  

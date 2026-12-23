@@ -13,8 +13,12 @@ tags:
   - "视频问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/videomind_a_chain-of-lora_agent_for_temporal-grounded_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoMind: A Chain-of-LoRA Agent for Temporal-Grounded Video Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/videomind_a_chain-of-lora_agent_for_temporal-grounded_video_reasoning/](https://papernotes.org/ICLR2026/llm_agent/videomind_a_chain-of-lora_agent_for_temporal-grounded_video_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.13444](https://arxiv.org/abs/2503.13444)  
 **代码**: [https://github.com/yeliudev/VideoMind](https://videomind.github.io/)  

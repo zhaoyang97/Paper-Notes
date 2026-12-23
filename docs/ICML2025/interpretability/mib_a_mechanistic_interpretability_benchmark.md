@@ -14,8 +14,12 @@ tags:
   - "attribution patching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/mib_a_mechanistic_interpretability_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIB: A Mechanistic Interpretability Benchmark
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/mib_a_mechanistic_interpretability_benchmark/](https://papernotes.org/ICML2025/interpretability/mib_a_mechanistic_interpretability_benchmark/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.13151](https://arxiv.org/abs/2504.13151)  
 **代码**: [有](https://github.com/)  

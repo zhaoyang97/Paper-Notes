@@ -13,8 +13,12 @@ tags:
   - "核聚变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/gyroswin_5d_surrogates_for_gyrokinetic_plasma_turbulence_simulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/gyroswin_5d_surrogates_for_gyrokinetic_plasma_turbulence_simulations/](https://papernotes.org/NeurIPS2025/physics/gyroswin_5d_surrogates_for_gyrokinetic_plasma_turbulence_simulations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07314](https://arxiv.org/abs/2510.07314)  
 **代码**: [ml-jku/neural-gyrokinetics](https://github.com/ml-jku/neural-gyrokinetics)  

@@ -13,8 +13,12 @@ tags:
   - "chain-of-question"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/punchbench_mllm_punchline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PunchBench: Benchmarking MLLMs in Multimodal Punchline Comprehension
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/punchbench_mllm_punchline/](https://papernotes.org/ACL2025/multimodal_vlm/punchbench_mllm_punchline/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.11906](https://arxiv.org/abs/2412.11906)  
 **代码**: [https://github.com/OuyangKun10/PunchBench](https://github.com/OuyangKun10/PunchBench)  

@@ -13,8 +13,12 @@ tags:
   - "context length vulnerability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/many_shot_attacks_long_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Really Matters in Many-Shot Attacks? An Empirical Study of Long-Context Vulnerabilities in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/many_shot_attacks_long_context/](https://papernotes.org/ACL2025/llm_efficiency/many_shot_attacks_long_context/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19773](https://arxiv.org/abs/2505.19773)  
 **代码**: 无  

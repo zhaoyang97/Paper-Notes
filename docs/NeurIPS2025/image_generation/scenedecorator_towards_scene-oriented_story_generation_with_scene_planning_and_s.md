@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/scenedecorator_towards_scene-oriented_story_generation_with_scene_planning_and_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneDecorator: Towards Scene-Oriented Story Generation with Scene Planning and Scene Consistency
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/scenedecorator_towards_scene-oriented_story_generation_with_scene_planning_and_s/](https://papernotes.org/NeurIPS2025/image_generation/scenedecorator_towards_scene-oriented_story_generation_with_scene_planning_and_s/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22994](https://arxiv.org/abs/2510.22994)  
 **代码**: [https://lulupig12138.github.io/SceneDecorator](https://lulupig12138.github.io/SceneDecorator) (项目页面)  

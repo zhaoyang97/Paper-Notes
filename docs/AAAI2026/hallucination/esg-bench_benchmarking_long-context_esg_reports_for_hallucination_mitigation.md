@@ -12,8 +12,12 @@ tags:
   - "合规性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/esg-bench_benchmarking_long-context_esg_reports_for_hallucination_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ESG-Bench: Benchmarking Long-Context ESG Reports for Hallucination Mitigation
 
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/esg-bench_benchmarking_long-context_esg_reports_for_hallucination_mitigation/](https://papernotes.org/AAAI2026/hallucination/esg-bench_benchmarking_long-context_esg_reports_for_hallucination_mitigation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.13154](https://arxiv.org/abs/2603.13154)  
 **代码**: 有  

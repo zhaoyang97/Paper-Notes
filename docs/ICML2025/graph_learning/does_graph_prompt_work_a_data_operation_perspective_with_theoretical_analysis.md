@@ -13,8 +13,12 @@ tags:
   - "误差上界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/does_graph_prompt_work_a_data_operation_perspective_with_theoretical_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Graph Prompt Work? A Data Operation Perspective with Theoretical Analysis
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/does_graph_prompt_work_a_data_operation_perspective_with_theoretical_analysis/](https://papernotes.org/ICML2025/graph_learning/does_graph_prompt_work_a_data_operation_perspective_with_theoretical_analysis/)  
 **会议**: ICML2025  
 **arXiv**: [2410.01635](https://arxiv.org/abs/2410.01635)  
 **代码**: [GitHub - dgpw](https://github.com/qunzhongwang/dgpw)  

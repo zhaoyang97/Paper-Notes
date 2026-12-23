@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/beyond_prompt_degradation_prototype-guided_dual-pool_prompting_for_incremental_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Prompt Degradation: Prototype-Guided Dual-Pool Prompting for Incremental Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/beyond_prompt_degradation_prototype-guided_dual-pool_prompting_for_incremental_o/](https://papernotes.org/CVPR2026/object_detection/beyond_prompt_degradation_prototype-guided_dual-pool_prompting_for_incremental_o/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02286](https://arxiv.org/abs/2603.02286)  
 **代码**: [有](https://github.com/zyt95579/PDP_IOD/tree/main)  

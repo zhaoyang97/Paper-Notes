@@ -14,8 +14,12 @@ tags:
   - "privacy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/gaussian_certified_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Certified Unlearning in High Dimensions: A Hypothesis Testing Approach
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/gaussian_certified_unlearning/](https://papernotes.org/ICLR2026/llm_safety/gaussian_certified_unlearning/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.13094](https://arxiv.org/abs/2510.13094)  
 **代码**: [匿名仓库](https://anonymous.4open.science/r/unlearning-E14D)  

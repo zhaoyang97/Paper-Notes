@@ -13,8 +13,12 @@ tags:
   - "基础模型微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/local_precise_refinement_a_dual-gated_mixture-of-experts_for_enhancing_foundatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Precise Refinement: A Dual-Gated Mixture-of-Experts for Enhancing Foundation Model Generalization against Spectral Shifts
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/local_precise_refinement_a_dual-gated_mixture-of-experts_for_enhancing_foundatio/](https://papernotes.org/CVPR2026/remote_sensing/local_precise_refinement_a_dual-gated_mixture-of-experts_for_enhancing_foundatio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Local_Precise_Refinement_A_Dual-Gated_Mixture-of-Experts_for_Enhancing_Foundation_Model_CVPR_2026_paper.html)  
 **代码**: 项目页 https://nudt-sawlab.github.io/SpectralMoE/ （代码待开源）  

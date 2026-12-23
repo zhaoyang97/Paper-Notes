@@ -13,8 +13,12 @@ tags:
   - "领域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Integrated Reconfigurable Adapters: A Unified Framework for Settings with Multiple Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/](https://papernotes.org/NeurIPS2025/physics/memory-integrated_reconfigurable_adapters_a_unified_framework_for_settings_with_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00940](https://arxiv.org/abs/2512.00940)  
 **代码**: [https://snimm.github.io/mira_web/](https://snimm.github.io/mira_web/)  

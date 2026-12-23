@@ -14,8 +14,12 @@ tags:
   - "online-to-batch conversion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/gradient-variation_online_adaptivity_for_accelerated_optimization_with_hölder_sm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Variation Online Adaptivity for Accelerated Optimization with Hölder Smoothness
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/gradient-variation_online_adaptivity_for_accelerated_optimization_with_hölder_sm/](https://papernotes.org/NeurIPS2025/reinforcement_learning/gradient-variation_online_adaptivity_for_accelerated_optimization_with_hölder_sm/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02276](https://arxiv.org/abs/2511.02276)  
 **作者**: Yuheng Zhao, Yu-Hu Yan, Kfir Yehuda Levy, Peng Zhao (Nanjing University / Technion)

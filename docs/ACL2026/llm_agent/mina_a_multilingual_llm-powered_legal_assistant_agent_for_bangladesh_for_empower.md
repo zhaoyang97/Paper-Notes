@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/mina_a_multilingual_llm-powered_legal_assistant_agent_for_bangladesh_for_empower/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mina: A Multilingual LLM-Powered Legal Assistant Agent for Bangladesh
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/mina_a_multilingual_llm-powered_legal_assistant_agent_for_bangladesh_for_empower/](https://papernotes.org/ACL2026/llm_agent/mina_a_multilingual_llm-powered_legal_assistant_agent_for_bangladesh_for_empower/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2511.08605](https://arxiv.org/abs/2511.08605)  
 **代码**: [GitHub](https://github.com/)  

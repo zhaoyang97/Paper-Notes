@@ -13,8 +13,12 @@ tags:
   - "构象预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/tetragt_tetrahedral_geometry-driven_explicit_token_interactions_with_graph_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TetraGT: Tetrahedral Geometry-Driven Explicit Token Interactions with Graph Transformer for Molecular Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/tetragt_tetrahedral_geometry-driven_explicit_token_interactions_with_graph_trans/](https://papernotes.org/ICLR2026/computational_biology/tetragt_tetrahedral_geometry-driven_explicit_token_interactions_with_graph_trans/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3WVihbSW0i](https://openreview.net/forum?id=3WVihbSW0i)  
 **代码**: https://github.com/xkxxfyf/TetraGT  

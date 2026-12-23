@@ -13,8 +13,12 @@ tags:
   - "特征相似度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/met3r_measuring_multi-view_consistency_in_generated_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEt3R: Measuring Multi-View Consistency in Generated Images
 
+**网页版**: [https://papernotes.org/CVPR2025/others/met3r_measuring_multi-view_consistency_in_generated_images/](https://papernotes.org/CVPR2025/others/met3r_measuring_multi-view_consistency_in_generated_images/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.06336](https://arxiv.org/abs/2501.06336)  
 **代码**: [https://geometric-rl.mpi-inf.mpg.de/met3r/](https://geometric-rl.mpi-inf.mpg.de/met3r/)  

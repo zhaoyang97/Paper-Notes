@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Scalable Measure of Loss Landscape Curvature for Analyzing the Training Dynamics of LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/](https://papernotes.org/NeurIPS2026/llm_pretraining/a_scalable_measure_of_loss_landscape_curvature_for_analyzing_the_training_dynami/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.16979](https://arxiv.org/abs/2601.16979)  
 **OpenReview**: [https://openreview.net/forum?id=5l3JqAoTnr](https://openreview.net/forum?id=5l3JqAoTnr)  

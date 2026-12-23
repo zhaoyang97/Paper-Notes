@@ -13,8 +13,12 @@ tags:
   - "检测公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/dia-harm_dialectal_disparities_in_harmful_content_detection_across_50_english_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIA-HARM: Dialectal Disparities in Harmful Content Detection Across 50 English Dialects
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/dia-harm_dialectal_disparities_in_harmful_content_detection_across_50_english_di/](https://papernotes.org/ACL2026/social_computing/dia-harm_dialectal_disparities_in_harmful_content_detection_across_50_english_di/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05318](https://arxiv.org/abs/2604.05318)  
 **代码**: [https://github.com/jsl5710/dia-harm](https://github.com/jsl5710/dia-harm)  

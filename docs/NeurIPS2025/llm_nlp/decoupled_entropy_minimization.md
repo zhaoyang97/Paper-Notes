@@ -13,8 +13,12 @@ tags:
   - "reward collapse"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/decoupled_entropy_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled Entropy Minimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/decoupled_entropy_minimization/](https://papernotes.org/NeurIPS2025/llm_nlp/decoupled_entropy_minimization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03256](https://arxiv.org/abs/2511.03256)  
 **代码**: [https://github.com/HAIV-Lab/DEM](https://github.com/HAIV-Lab/DEM)  

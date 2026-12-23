@@ -13,8 +13,12 @@ tags:
   - "智能体评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Joint Audio-Video Generation Models Understand Physics?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/](https://papernotes.org/NeurIPS2026/video_generation/do_joint_audio_video_generation_models_understand_physics/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07061](https://arxiv.org/abs/2605.07061)  
 **代码**: [https://github.com/ZijunCui02/AV-Phys-Bench](https://github.com/ZijunCui02/AV-Phys-Bench)  

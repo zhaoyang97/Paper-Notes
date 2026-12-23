@@ -13,8 +13,12 @@ tags:
   - "城市规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/multimodal_data_fusion_to_capture_dynamic_interactions_between_built_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Data Fusion to Capture Dynamic Interactions between Built Environment and Vulnerable Older Adults
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/multimodal_data_fusion_to_capture_dynamic_interactions_between_built_environment/](https://papernotes.org/AAAI2026/autonomous_driving/multimodal_data_fusion_to_capture_dynamic_interactions_between_built_environment/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.11545](https://arxiv.org/abs/2601.11545)  
 **代码**: 无  

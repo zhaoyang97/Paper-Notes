@@ -13,8 +13,12 @@ tags:
   - "面部动画"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/rgbavatar_reduced_gaussian_blendshapes_for_online_modeling_of_head_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RGBAvatar: Reduced Gaussian Blendshapes for Online Modeling of Head Avatars
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/rgbavatar_reduced_gaussian_blendshapes_for_online_modeling_of_head_avatars/](https://papernotes.org/CVPR2025/human_understanding/rgbavatar_reduced_gaussian_blendshapes_for_online_modeling_of_head_avatars/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12886](https://arxiv.org/abs/2503.12886)  
 **代码**: [github.com/gapszju/RGBAvatar](https://github.com/gapszju/RGBAvatar)  

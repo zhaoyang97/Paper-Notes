@@ -13,8 +13,12 @@ tags:
   - "行为克隆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/learning_to_grasp_anything_by_playing_with_random_toys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Grasp Anything By Playing with Random Toys
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/learning_to_grasp_anything_by_playing_with_random_toys/](https://papernotes.org/ICLR2026/robotics/learning_to_grasp_anything_by_playing_with_random_toys/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NZDaMcpXZm](https://openreview.net/forum?id=NZDaMcpXZm)  
 **代码**: [https://lego-grasp.github.io/](https://lego-grasp.github.io/)  

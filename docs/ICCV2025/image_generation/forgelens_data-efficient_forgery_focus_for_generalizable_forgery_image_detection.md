@@ -13,8 +13,12 @@ tags:
   - "泛化能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/forgelens_data-efficient_forgery_focus_for_generalizable_forgery_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForgeLens: Data-Efficient Forgery Focus for Generalizable Forgery Image Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/forgelens_data-efficient_forgery_focus_for_generalizable_forgery_image_detection/](https://papernotes.org/ICCV2025/image_generation/forgelens_data-efficient_forgery_focus_for_generalizable_forgery_image_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2408.13697](https://arxiv.org/abs/2408.13697)  
 **代码**: [GitHub](https://github.com/Yingjian-Chen/ForgeLens)  

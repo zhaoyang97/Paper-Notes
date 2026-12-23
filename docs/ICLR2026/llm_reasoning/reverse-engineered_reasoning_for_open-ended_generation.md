@@ -13,8 +13,12 @@ tags:
   - "思维链数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/reverse-engineered_reasoning_for_open-ended_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reverse-Engineered Reasoning for Open-Ended Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/reverse-engineered_reasoning_for_open-ended_generation/](https://papernotes.org/ICLR2026/llm_reasoning/reverse-engineered_reasoning_for_open-ended_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aK9JneKTL8](https://openreview.net/forum?id=aK9JneKTL8)  
 **代码**: 待确认（开源了 DeepWriting-20K 数据集与 DeepWriter-8B 模型）  

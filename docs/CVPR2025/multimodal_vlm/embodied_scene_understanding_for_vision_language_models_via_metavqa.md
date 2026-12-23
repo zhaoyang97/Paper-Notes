@@ -13,8 +13,12 @@ tags:
   - "闭环驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/embodied_scene_understanding_for_vision_language_models_via_metavqa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied Scene Understanding for Vision Language Models via MetaVQA
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/embodied_scene_understanding_for_vision_language_models_via_metavqa/](https://papernotes.org/CVPR2025/multimodal_vlm/embodied_scene_understanding_for_vision_language_models_via_metavqa/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.09167](https://arxiv.org/abs/2501.09167)  
 **代码**: [https://metadriverse.github.io/metavqa](https://metadriverse.github.io/metavqa)  

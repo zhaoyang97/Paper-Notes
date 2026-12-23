@@ -13,8 +13,12 @@ tags:
   - "训练动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping the Emergence of Regularization-Driven Dynamics in Grokking
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/](https://papernotes.org/ICLR2027/optimization/mapping_the_emergence_of_regularization-driven_dynamics_in_grokking/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.25813](https://arxiv.org/abs/2608.25813)  
 **OpenReview**: [https://openreview.net/forum?id=1nK74FrfKK](https://openreview.net/forum?id=1nK74FrfKK)  

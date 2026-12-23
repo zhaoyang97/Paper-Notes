@@ -13,8 +13,12 @@ tags:
   - "多模态基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/attend_to_anything_foundation_model_for_unified_human_attention_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attend to Anything: Foundation Model for Unified Human Attention Modeling
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/attend_to_anything_foundation_model_for_unified_human_attention_modeling/](https://papernotes.org/ICML2026/audio_speech/attend_to_anything_foundation_model_for_unified_human_attention_modeling/)  
 **会议**: ICML2026  
 **arXiv**: [2606.03540](https://arxiv.org/abs/2606.03540)  
 **代码**: https://github.com/wz-zhao/Attend-to-Anything  

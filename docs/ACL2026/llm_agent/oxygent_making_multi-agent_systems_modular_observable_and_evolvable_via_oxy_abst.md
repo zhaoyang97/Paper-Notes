@@ -13,8 +13,12 @@ tags:
   - "持续演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OxyGent: Making Multi-Agent Systems Modular, Observable, and Evolvable via Oxy Abstraction
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/](https://papernotes.org/ACL2026/llm_agent/oxygent_making_multi-agent_systems_modular_observable_and_evolvable_via_oxy_abst/)  
 **会议**: ACL2026  
 **arXiv**: [2604.25602](https://arxiv.org/abs/2604.25602)  
 **代码**: https://github.com/jd-opensource/OxyGent  

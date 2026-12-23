@@ -13,8 +13,12 @@ tags:
   - "多尺度课程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/hermite-ngp_gradient-augmented_hash_encoding_for_learning_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hermite-NGP: Gradient-Augmented Hash Encoding for Learning PDEs
 
+**网页版**: [https://papernotes.org/ICML2026/physics/hermite-ngp_gradient-augmented_hash_encoding_for_learning_pdes/](https://papernotes.org/ICML2026/physics/hermite-ngp_gradient-augmented_hash_encoding_for_learning_pdes/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24774](https://arxiv.org/abs/2605.24774)  
 **代码**: 待确认  

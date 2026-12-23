@@ -13,8 +13,12 @@ tags:
   - "交互一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/dancetogether_generating_interactive_multi-person_video_without_identity_driftin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DanceTogether: Generating Interactive Multi-Person Video without Identity Drifting
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/dancetogether_generating_interactive_multi-person_video_without_identity_driftin/](https://papernotes.org/ICLR2026/video_generation/dancetogether_generating_interactive_multi-person_video_without_identity_driftin/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7VEECFBzmm](https://openreview.net/forum?id=7VEECFBzmm)  
 **代码**: 待确认  

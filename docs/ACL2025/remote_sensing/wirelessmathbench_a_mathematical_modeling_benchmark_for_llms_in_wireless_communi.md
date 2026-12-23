@@ -13,8 +13,12 @@ tags:
   - "公式推导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/remote_sensing/wirelessmathbench_a_mathematical_modeling_benchmark_for_llms_in_wireless_communi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WirelessMathBench: A Mathematical Modeling Benchmark for LLMs in Wireless Communications
 
+**网页版**: [https://papernotes.org/ACL2025/remote_sensing/wirelessmathbench_a_mathematical_modeling_benchmark_for_llms_in_wireless_communi/](https://papernotes.org/ACL2025/remote_sensing/wirelessmathbench_a_mathematical_modeling_benchmark_for_llms_in_wireless_communi/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.14354](https://arxiv.org/abs/2505.14354)  
 **代码**: [https://lixin.ai/WirelessMathBench](https://lixin.ai/WirelessMathBench)  

@@ -13,8 +13,12 @@ tags:
   - "噪声标签学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/tvhighlights_llm-guided_human-free_collaborative_training_for_video_highlight_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TVHighlights: LLM-Guided Human-Free Collaborative Training for Video Highlight Detection in Movies and TV Dramas
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/tvhighlights_llm-guided_human-free_collaborative_training_for_video_highlight_de/](https://papernotes.org/CVPR2026/video_understanding/tvhighlights_llm-guided_human-free_collaborative_training_for_video_highlight_de/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_TVHighlights_LLM-Guided_Human-Free_Collaborative_Training_for_Video_Highlight_Detection_in_CVPR_2026_paper.html)  
 **领域**: 视频理解  

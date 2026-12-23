@@ -13,8 +13,12 @@ tags:
   - "JudgeBench-Pro"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiasScope: Towards Automated Detection of Bias in LLM-as-a-Judge Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation/](https://papernotes.org/ICLR2026/llm_evaluation/biasscope_towards_automated_detection_of_bias_in_llm-as-a-judge_evaluation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.09383](https://arxiv.org/abs/2602.09383)  
 **代码**: [https://github.com](https://github.com) (有，含代码和JudgeBench-Pro数据)  

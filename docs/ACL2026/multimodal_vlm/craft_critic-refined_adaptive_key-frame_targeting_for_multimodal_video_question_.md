@@ -13,8 +13,12 @@ tags:
   - "critic refinement"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/craft_critic-refined_adaptive_key-frame_targeting_for_multimodal_video_question_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRAFT: Critic-Refined Adaptive Key-Frame Targeting for Multimodal Video Question Answering
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/craft_critic-refined_adaptive_key-frame_targeting_for_multimodal_video_question_/](https://papernotes.org/ACL2026/multimodal_vlm/craft_critic-refined_adaptive_key-frame_targeting_for_multimodal_video_question_/)  
 **会议**: ACL2026  
 **arXiv**: [2605.19075](https://arxiv.org/abs/2605.19075)  
 **代码**: https://github.com/bhosalems/CRAFT  

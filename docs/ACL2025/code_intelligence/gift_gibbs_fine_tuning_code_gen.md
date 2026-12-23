@@ -13,8 +13,12 @@ tags:
   - "边际分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/gift_gibbs_fine_tuning_code_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GiFT: Gibbs Fine-Tuning for Code Generation
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/gift_gibbs_fine_tuning_code_gen/](https://papernotes.org/ACL2025/code_intelligence/gift_gibbs_fine_tuning_code_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11466](https://arxiv.org/abs/2502.11466)  
 **代码**: [https://github.com/Alex-HaochenLi/GiFT](https://github.com/Alex-HaochenLi/GiFT)  

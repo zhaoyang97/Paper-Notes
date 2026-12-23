@@ -14,8 +14,12 @@ tags:
   - "structural centrality"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/opinion_maximization_in_social_networks_by_modifying_internal_opinions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Opinion Maximization in Social Networks by Modifying Internal Opinions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/opinion_maximization_in_social_networks_by_modifying_internal_opinions/](https://papernotes.org/NeurIPS2025/llm_nlp/opinion_maximization_in_social_networks_by_modifying_internal_opinions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17226](https://arxiv.org/abs/2510.17226)  
 **代码**: 待确认  

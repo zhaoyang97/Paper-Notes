@@ -13,8 +13,12 @@ tags:
   - "零空间投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/hierarchical_semantic_tree_anchoring_for_clip-based_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Semantic Tree Anchoring for CLIP-based Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/hierarchical_semantic_tree_anchoring_for_clip-based_class-incremental_learning/](https://papernotes.org/NeurIPS2026/multimodal_vlm/hierarchical_semantic_tree_anchoring_for_clip-based_class-incremental_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.15633](https://arxiv.org/abs/2511.15633)  
 **代码**: [https://github.com/LAMDA-CL/NeurIPS2026-HASTEN](https://github.com/LAMDA-CL/NeurIPS2026-HASTEN)  

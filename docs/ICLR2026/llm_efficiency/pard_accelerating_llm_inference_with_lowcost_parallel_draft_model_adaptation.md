@@ -13,8 +13,12 @@ tags:
   - "训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/pard_accelerating_llm_inference_with_lowcost_parallel_draft_model_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARD: Accelerating LLM Inference with Low-Cost Parallel Draft Model Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/pard_accelerating_llm_inference_with_lowcost_parallel_draft_model_adaptation/](https://papernotes.org/ICLR2026/llm_efficiency/pard_accelerating_llm_inference_with_lowcost_parallel_draft_model_adaptation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XbOyv7iVGL](https://openreview.net/forum?id=XbOyv7iVGL)  
 **代码**: https://github.com/AMD-AGI/PARD  

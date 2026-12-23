@@ -13,8 +13,12 @@ tags:
   - "AI安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/tear_temporal-aware_automated_red-teaming_for_text-to-video_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEAR: Temporal-aware Automated Red-teaming for Text-to-Video Models
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/tear_temporal-aware_automated_red-teaming_for_text-to-video_models/](https://papernotes.org/CVPR2026/video_generation/tear_temporal-aware_automated_red-teaming_for_text-to-video_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.21145](https://arxiv.org/abs/2511.21145)  
 **代码**: 无  

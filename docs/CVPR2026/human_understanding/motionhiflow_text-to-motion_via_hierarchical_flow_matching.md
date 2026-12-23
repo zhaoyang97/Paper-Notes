@@ -13,8 +13,12 @@ tags:
   - "关节位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/motionhiflow_text-to-motion_via_hierarchical_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionHiFlow: Text-to-Motion via Hierarchical Flow Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/motionhiflow_text-to-motion_via_hierarchical_flow_matching/](https://papernotes.org/CVPR2026/human_understanding/motionhiflow_text-to-motion_via_hierarchical_flow_matching/)  
 **会议**: CVPR2026  
 **arXiv**: [2604.23264](https://arxiv.org/abs/2604.23264)  
 **代码**: https://github.com/ai-lh/MotionHiFlow  

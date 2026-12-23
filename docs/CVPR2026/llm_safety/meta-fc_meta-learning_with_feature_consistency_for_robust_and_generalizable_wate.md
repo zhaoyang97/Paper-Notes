@@ -13,8 +13,12 @@ tags:
   - "即插即用训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-FC: Meta-Learning with Feature Consistency for Robust and Generalizable Watermarking
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/](https://papernotes.org/CVPR2026/llm_safety/meta-fc_meta-learning_with_feature_consistency_for_robust_and_generalizable_wate/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Meta-FC_Meta-Learning_with_Feature_Consistency_for_Robust_and_Generalizable_Watermarking_CVPR_2026_paper.html)  
 **代码**: 已开源（论文称 open-source，⚠️ 具体地址以原文为准）  

@@ -15,8 +15,12 @@ tags:
   - "motif 稀疏化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/quantum_algorithms_for_triangle_cut_sparsification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantum Algorithms for Triangle Cut Sparsification
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/quantum_algorithms_for_triangle_cut_sparsification/](https://papernotes.org/ICML2026/learning_theory/quantum_algorithms_for_triangle_cut_sparsification/)  
 **会议**: ICML2026  
 **arXiv**: [2606.06287](https://arxiv.org/abs/2606.06287)  
 **代码**: 无（纯理论论文）  

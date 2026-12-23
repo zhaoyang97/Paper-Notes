@@ -13,8 +13,12 @@ tags:
   - "终身学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/memp_exploring_agent_procedural_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mem^p: Exploring Agent Procedural Memory
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/memp_exploring_agent_procedural_memory/](https://papernotes.org/ACL2026/llm_agent/memp_exploring_agent_procedural_memory/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.06433](https://arxiv.org/abs/2508.06433)  
 **代码**: [GitHub](https://github.com/zjunlp/MemP)  

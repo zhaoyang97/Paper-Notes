@@ -13,8 +13,12 @@ tags:
   - "自动驾驶感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapLightning: Online Vectorized HD Map Construction with 1D Map Tokens
 
+**网页版**: [https://papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/](https://papernotes.org/ICLR2027/autonomous_driving/maplightning_online_vectorized_hd_map_construction_with_1d_map_tokens/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01905](https://arxiv.org/abs/2610.01905)  
 **OpenReview**: [https://openreview.net/forum?id=Arz3pUTRwB](https://openreview.net/forum?id=Arz3pUTRwB)  

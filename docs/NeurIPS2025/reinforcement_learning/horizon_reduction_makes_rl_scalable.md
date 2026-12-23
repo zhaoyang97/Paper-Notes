@@ -13,8 +13,12 @@ tags:
   - "goal-conditioned RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/horizon_reduction_makes_rl_scalable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Horizon Reduction Makes RL Scalable
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/horizon_reduction_makes_rl_scalable/](https://papernotes.org/NeurIPS2025/reinforcement_learning/horizon_reduction_makes_rl_scalable/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04168](https://arxiv.org/abs/2506.04168)  
 **代码**: 无  

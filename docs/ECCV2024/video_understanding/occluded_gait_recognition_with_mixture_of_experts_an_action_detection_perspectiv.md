@@ -13,8 +13,12 @@ tags:
   - "步态数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Occluded Gait Recognition with Mixture of Experts: An Action Detection Perspective
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/](https://papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/BNU-IVC/OccGait](https://github.com/BNU-IVC/OccGait)  
 **领域**: 视频理解 / 行人识别  

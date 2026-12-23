@@ -13,8 +13,12 @@ tags:
   - "码本利用率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/arcvq-vae_a_spherical_vector_quantization_framework_with_arccosine_additive_marg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArcVQ-VAE: A Spherical Vector Quantization Framework with ArcCosine Additive Margin
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/arcvq-vae_a_spherical_vector_quantization_framework_with_arccosine_additive_marg/](https://papernotes.org/ICML2026/model_compression/arcvq-vae_a_spherical_vector_quantization_framework_with_arccosine_additive_marg/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.13517](https://arxiv.org/abs/2605.13517)  
 **代码**: https://github.com/goals4292/ArcVQ-VAE  

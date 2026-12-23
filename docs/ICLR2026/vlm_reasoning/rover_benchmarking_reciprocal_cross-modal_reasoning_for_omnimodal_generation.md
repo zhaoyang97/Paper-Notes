@@ -13,8 +13,12 @@ tags:
   - "VLM-as-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/rover_benchmarking_reciprocal_cross-modal_reasoning_for_omnimodal_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROVER: Benchmarking Reciprocal Cross-Modal Reasoning for Omnimodal Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/rover_benchmarking_reciprocal_cross-modal_reasoning_for_omnimodal_generation/](https://papernotes.org/ICLR2026/vlm_reasoning/rover_benchmarking_reciprocal_cross-modal_reasoning_for_omnimodal_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gu3DRaDWiI](https://openreview.net/forum?id=gu3DRaDWiI)  
 **论文**: https://roverbench.github.io  

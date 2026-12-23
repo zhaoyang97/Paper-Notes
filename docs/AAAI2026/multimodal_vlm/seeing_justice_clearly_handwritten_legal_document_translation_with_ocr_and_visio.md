@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/seeing_justice_clearly_handwritten_legal_document_translation_with_ocr_and_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Justice Clearly: Handwritten Legal Document Translation with OCR and Vision-Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/seeing_justice_clearly_handwritten_legal_document_translation_with_ocr_and_visio/](https://papernotes.org/AAAI2026/multimodal_vlm/seeing_justice_clearly_handwritten_legal_document_translation_with_ocr_and_visio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.18004](https://arxiv.org/abs/2512.18004)  
 **代码**: [github](https://github.com/anviksha-lab-iitk/SJC)  

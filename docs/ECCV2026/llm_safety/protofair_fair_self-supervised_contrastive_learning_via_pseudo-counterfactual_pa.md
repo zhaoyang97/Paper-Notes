@@ -13,8 +13,12 @@ tags:
   - "聚类原型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/protofair_fair_self-supervised_contrastive_learning_via_pseudo-counterfactual_pa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProtoFair: Fair Self-Supervised Contrastive Learning via Pseudo-Counterfactual Pairs
 
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/protofair_fair_self-supervised_contrastive_learning_via_pseudo-counterfactual_pa/](https://papernotes.org/ECCV2026/llm_safety/protofair_fair_self-supervised_contrastive_learning_via_pseudo-counterfactual_pa/)  
 **会议**: ECCV 2026  
 **arXiv**: [2605.01971](https://arxiv.org/abs/2605.01971)  
 **代码**: 无  

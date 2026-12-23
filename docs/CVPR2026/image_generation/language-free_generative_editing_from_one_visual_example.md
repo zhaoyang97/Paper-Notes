@@ -13,8 +13,12 @@ tags:
   - "训练免"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/language-free_generative_editing_from_one_visual_example/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-Free Generative Editing from One Visual Example
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/language-free_generative_editing_from_one_visual_example/](https://papernotes.org/CVPR2026/image_generation/language-free_generative_editing_from_one_visual_example/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25441](https://arxiv.org/abs/2603.25441)  
 **代码**: [项目主页](https://omaralezaby.github.io/vdc/)  

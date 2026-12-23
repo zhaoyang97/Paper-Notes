@@ -13,8 +13,12 @@ tags:
   - "graph classification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/graph_tokenization_for_bridging_graphs_and_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Tokenization for Bridging Graphs and Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/graph_tokenization_for_bridging_graphs_and_transformers/](https://papernotes.org/ICLR2026/graph_learning/graph_tokenization_for_bridging_graphs_and_transformers/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.11099](https://arxiv.org/abs/2603.11099)  
 **代码**: 有（补充材料中提供）  

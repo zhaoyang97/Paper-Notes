@@ -14,8 +14,12 @@ tags:
   - "CLIP语义空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/expressive_score-based_priors_for_distribution_matching_with_geometry-preserving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expressive Score-Based Priors for Distribution Matching with Geometry-Preserving Regularization
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/expressive_score-based_priors_for_distribution_matching_with_geometry-preserving/](https://papernotes.org/ICML2025/image_generation/expressive_score-based_priors_for_distribution_matching_with_geometry-preserving/)  
 **会议**: ICML2025  
 **arXiv**: [2506.14607](https://arxiv.org/abs/2506.14607)  
 **代码**: [inouye-lab/SAUB](https://github.com/inouye-lab/SAUB)  

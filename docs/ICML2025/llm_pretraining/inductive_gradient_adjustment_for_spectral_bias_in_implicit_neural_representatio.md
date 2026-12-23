@@ -13,8 +13,12 @@ tags:
   - "Training Dynamics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/inductive_gradient_adjustment_for_spectral_bias_in_implicit_neural_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inductive Gradient Adjustment for Spectral Bias in Implicit Neural Representations
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/inductive_gradient_adjustment_for_spectral_bias_in_implicit_neural_representatio/](https://papernotes.org/ICML2025/llm_pretraining/inductive_gradient_adjustment_for_spectral_bias_in_implicit_neural_representatio/)  
 **会议**: ICML2025  
 **arXiv**: [2410.13271](https://arxiv.org/abs/2410.13271)  
 **代码**: [LabShuHangGU/IGA-INR](https://github.com/LabShuHangGU/IGA-INR)  

@@ -14,8 +14,12 @@ tags:
   - "自适应冗余分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/darts_distribution-aware_active_rollout_trajectory_shaping_for_accelerating_llm_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DARTS: Distribution-Aware Active Rollout Trajectory Shaping for Accelerating LLM Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/darts_distribution-aware_active_rollout_trajectory_shaping_for_accelerating_llm_/](https://papernotes.org/ICML2026/reinforcement_learning/darts_distribution-aware_active_rollout_trajectory_shaping_for_accelerating_llm_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30859](https://arxiv.org/abs/2605.30859)  
 **代码**: 论文摘要标注 "Source code available at: URL"（占位，待开源后确认）  

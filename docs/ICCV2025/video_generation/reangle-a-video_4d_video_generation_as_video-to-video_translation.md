@@ -15,8 +15,12 @@ tags:
   - "DUSt3R"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/reangle-a-video_4d_video_generation_as_video-to-video_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reangle-A-Video: 4D Video Generation as Video-to-Video Translation
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/reangle-a-video_4d_video_generation_as_video-to-video_translation/](https://papernotes.org/ICCV2025/video_generation/reangle-a-video_4d_video_generation_as_video-to-video_translation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.09151](https://arxiv.org/abs/2503.09151)  
 **领域**: 视频生成·4D生成  

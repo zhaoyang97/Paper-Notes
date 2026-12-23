@@ -14,8 +14,12 @@ tags:
   - "无历史预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/micro-macro_coupled_koopman_modeling_on_graph_for_traffic_flow_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Micro-Macro Coupled Koopman Modeling on Graph for Traffic Flow Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/micro-macro_coupled_koopman_modeling_on_graph_for_traffic_flow_prediction/](https://papernotes.org/ICLR2026/autonomous_driving/micro-macro_coupled_koopman_modeling_on_graph_for_traffic_flow_prediction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fhDqFk4DgI](https://openreview.net/forum?id=fhDqFk4DgI)  
 **代码**: 论文承诺开源（匿名仓库）  

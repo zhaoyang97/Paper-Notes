@@ -13,8 +13,12 @@ tags:
   - "feature compression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/anytime_continual_learning_for_open_vocabulary_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anytime Continual Learning for Open Vocabulary Classification
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/anytime_continual_learning_for_open_vocabulary_classification/](https://papernotes.org/ECCV2024/model_compression/anytime_continual_learning_for_open_vocabulary_classification/)  
 **会议**: ECCV2024  
 **arXiv**: [2409.08518](https://arxiv.org/abs/2409.08518)  
 **代码**: [GitHub](https://github.com/jessemelpolio/AnytimeCL)  

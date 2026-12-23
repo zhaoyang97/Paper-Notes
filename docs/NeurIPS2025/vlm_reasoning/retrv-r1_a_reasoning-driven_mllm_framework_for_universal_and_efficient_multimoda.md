@@ -13,8 +13,12 @@ tags:
   - "DeepSeek-R1"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/retrv-r1_a_reasoning-driven_mllm_framework_for_universal_and_efficient_multimoda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrv-R1: A Reasoning-Driven MLLM Framework for Universal and Efficient Multimodal Retrieval
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/retrv-r1_a_reasoning-driven_mllm_framework_for_universal_and_efficient_multimoda/](https://papernotes.org/NeurIPS2025/vlm_reasoning/retrv-r1_a_reasoning-driven_mllm_framework_for_universal_and_efficient_multimoda/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.02745](https://arxiv.org/abs/2510.02745)  
 **代码**: 暂无  

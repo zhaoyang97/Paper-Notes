@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/sc-captioner_improving_image_captioning_with_self-correction_by_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SC-Captioner: Improving Image Captioning with Self-Correction by Reinforcement Learning
+
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/sc-captioner_improving_image_captioning_with_self-correction_by_reinforcement_le/](https://papernotes.org/ICCV2025/multimodal_vlm/sc-captioner_improving_image_captioning_with_self-correction_by_reinforcement_le/)  
 
 ## 元信息
 - **会议**: ICCV 2025

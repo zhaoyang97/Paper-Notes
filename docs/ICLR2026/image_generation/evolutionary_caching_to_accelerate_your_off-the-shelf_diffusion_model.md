@@ -13,8 +13,12 @@ tags:
   - "训练-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/evolutionary_caching_to_accelerate_your_off-the-shelf_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolutionary Caching to Accelerate Your Off-the-Shelf Diffusion Model
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/evolutionary_caching_to_accelerate_your_off-the-shelf_diffusion_model/](https://papernotes.org/ICLR2026/image_generation/evolutionary_caching_to_accelerate_your_off-the-shelf_diffusion_model/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.15682](https://arxiv.org/abs/2506.15682)  
 **代码**: 有 ([项目页面](https://research.aniaggarwal.com/ecad))  

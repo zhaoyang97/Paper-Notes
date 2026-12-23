@@ -13,8 +13,12 @@ tags:
   - "domain-specific"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/seedbench_a_multi-task_benchmark_for_evaluating_large_language_models_in_seed_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeedBench: A Multi-task Benchmark for Evaluating Large Language Models in Seed Science
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/seedbench_a_multi-task_benchmark_for_evaluating_large_language_models_in_seed_sc/](https://papernotes.org/ACL2025/llm_evaluation/seedbench_a_multi-task_benchmark_for_evaluating_large_language_models_in_seed_sc/)  
 **会议**: ACL2025  
 **arXiv**: [2505.13220](https://arxiv.org/abs/2505.13220)  
 **代码**: [open-sciencelab/SeedBench](https://github.com/open-sciencelab/SeedBench)  

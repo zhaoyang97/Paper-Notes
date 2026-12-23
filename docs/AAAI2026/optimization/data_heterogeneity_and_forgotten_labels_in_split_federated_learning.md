@@ -13,8 +13,12 @@ tags:
   - "处理顺序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/data_heterogeneity_and_forgotten_labels_in_split_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Heterogeneity and Forgotten Labels in Split Federated Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/data_heterogeneity_and_forgotten_labels_in_split_federated_learning/](https://papernotes.org/AAAI2026/optimization/data_heterogeneity_and_forgotten_labels_in_split_federated_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09736](https://arxiv.org/abs/2511.09736)  
 **代码**: [GitHub](https://github.com/jtirana98/Hydra-CF-in-SFL)  

@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/jointdiff_bridging_continuous_and_discrete_in_multi-agent_trajectory_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JointDiff: Bridging Continuous and Discrete in Multi-Agent Trajectory Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/jointdiff_bridging_continuous_and_discrete_in_multi-agent_trajectory_generation/](https://papernotes.org/ICLR2026/image_generation/jointdiff_bridging_continuous_and_discrete_in_multi-agent_trajectory_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.22522](https://arxiv.org/abs/2509.22522)  
 **代码**: [GitHub](https://github.com/kognia/JointDiff)（项目页面提及）  

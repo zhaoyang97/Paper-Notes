@@ -15,8 +15,12 @@ tags:
   - "VQ-VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/focalcodec_low-bitrate_speech_coding_via_focal_modulation_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FocalCodec: Low-Bitrate Speech Coding via Focal Modulation Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/focalcodec_low-bitrate_speech_coding_via_focal_modulation_networks/](https://papernotes.org/NeurIPS2025/image_generation/focalcodec_low-bitrate_speech_coding_via_focal_modulation_networks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.04465](https://arxiv.org/abs/2502.04465)  
 **代码**: [lucadellalib/focalcodec-web](https://lucadellalib.github.io/focalcodec-web/)  

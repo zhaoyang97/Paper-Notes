@@ -13,8 +13,12 @@ tags:
   - "跨任务迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self_improvement_through_emergent_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaN: Recursive Self-Improvement through Emergent Depth
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self_improvement_through_emergent_depth/](https://papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self_improvement_through_emergent_depth/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.24735](https://arxiv.org/abs/2608.24735)  
 **代码**: [https://github.com/minnesotanlp/meta-n](https://github.com/minnesotanlp/meta-n)  

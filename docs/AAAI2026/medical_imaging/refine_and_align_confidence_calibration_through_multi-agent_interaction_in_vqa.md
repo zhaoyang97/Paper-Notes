@@ -14,8 +14,12 @@ tags:
   - "医学影像问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/refine_and_align_confidence_calibration_through_multi-agent_interaction_in_vqa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refine and Align: Confidence Calibration through Multi-Agent Interaction in VQA
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/refine_and_align_confidence_calibration_through_multi-agent_interaction_in_vqa/](https://papernotes.org/AAAI2026/medical_imaging/refine_and_align_confidence_calibration_through_multi-agent_interaction_in_vqa/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11169](https://arxiv.org/abs/2511.11169)  
 **代码**: [ayushp88/AgenticCalibration](https://github.com/ayushp88/AgenticCalibration)  

@@ -14,8 +14,12 @@ tags:
   - "NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_large_language_models_address_open-target_stance_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Large Language Models Address Open-Target Stance Detection?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_large_language_models_address_open-target_stance_detection/](https://papernotes.org/ACL2025/llm_nlp/can_large_language_models_address_open-target_stance_detection/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.00222](https://arxiv.org/abs/2409.00222)  
 **代码**: [AbuUbaida/opentarget](https://github.com/AbuUbaida/opentarget)  

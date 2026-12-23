@@ -12,8 +12,12 @@ tags:
   - "内在难度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/your_model_is_overconfident_and_other_lies_we_tell_ourselves/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Model is Overconfident, and Other Lies We Tell Ourselves
 
+**网页版**: [https://papernotes.org/ACL2025/others/your_model_is_overconfident_and_other_lies_we_tell_ourselves/](https://papernotes.org/ACL2025/others/your_model_is_overconfident_and_other_lies_we_tell_ourselves/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.01235](https://arxiv.org/abs/2503.01235)  
 **代码**: 无  

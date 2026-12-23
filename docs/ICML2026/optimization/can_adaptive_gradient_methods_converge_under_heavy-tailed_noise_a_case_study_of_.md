@@ -13,8 +13,12 @@ tags:
   - "收敛速率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/can_adaptive_gradient_methods_converge_under_heavy-tailed_noise_a_case_study_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Adaptive Gradient Methods Converge under Heavy-Tailed Noise? A Case Study of AdaGrad
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/can_adaptive_gradient_methods_converge_under_heavy-tailed_noise_a_case_study_of_/](https://papernotes.org/ICML2026/optimization/can_adaptive_gradient_methods_converge_under_heavy-tailed_noise_a_case_study_of_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.18694](https://arxiv.org/abs/2605.18694)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "跨模态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Angular Gradient Sign Method: Uncovering Vulnerabilities in Hyperbolic Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/](https://papernotes.org/AAAI2026/llm_safety/angular_gradient_sign_method_uncovering_vulnerabilities_in_h/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12985v2](https://arxiv.org/abs/2511.12985v2)  
 **代码**: 无  

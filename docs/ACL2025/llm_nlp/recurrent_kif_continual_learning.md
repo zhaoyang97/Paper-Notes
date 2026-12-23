@@ -13,8 +13,12 @@ tags:
   - "模型合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/recurrent_kif_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recurrent Knowledge Identification and Fusion for Language Model Continual Learning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/recurrent_kif_continual_learning/](https://papernotes.org/ACL2025/llm_nlp/recurrent_kif_continual_learning/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.17510](https://arxiv.org/abs/2502.17510)  
 **代码**: [https://github.com/WoodScene/Recurrent_KIF](https://github.com/WoodScene/Recurrent_KIF)  

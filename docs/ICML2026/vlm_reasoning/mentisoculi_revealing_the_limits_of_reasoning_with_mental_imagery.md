@@ -13,8 +13,12 @@ tags:
   - "生成-解释错误"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/mentisoculi_revealing_the_limits_of_reasoning_with_mental_imagery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MentisOculi: Revealing the Limits of Reasoning with Mental Imagery
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/mentisoculi_revealing_the_limits_of_reasoning_with_mental_imagery/](https://papernotes.org/ICML2026/vlm_reasoning/mentisoculi_revealing_the_limits_of_reasoning_with_mental_imagery/)  
 **会议**: ICML2026  
 **arXiv**: [2602.02465](https://arxiv.org/abs/2602.02465)  
 **代码**: 有（论文称随文发布生成器代码，⚠️ 具体仓库以原文为准）  

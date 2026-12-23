@@ -12,8 +12,12 @@ tags:
   - "suitability signals"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/suitability_filter_a_statistical_framework_for_classifier_evaluation_in_real-wor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Suitability Filter: A Statistical Framework for Classifier Evaluation in Real-World Settings
 
+**网页版**: [https://papernotes.org/ICML2025/others/suitability_filter_a_statistical_framework_for_classifier_evaluation_in_real-wor/](https://papernotes.org/ICML2025/others/suitability_filter_a_statistical_framework_for_classifier_evaluation_in_real-wor/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.22356](https://arxiv.org/abs/2505.22356)  
 **代码**: 无  

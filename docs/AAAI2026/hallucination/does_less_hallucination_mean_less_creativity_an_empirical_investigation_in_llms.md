@@ -13,8 +13,12 @@ tags:
   - "收敛性思维"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/does_less_hallucination_mean_less_creativity_an_empirical_investigation_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Less Hallucination Mean Less Creativity? An Empirical Investigation in LLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/does_less_hallucination_mean_less_creativity_an_empirical_investigation_in_llms/](https://papernotes.org/AAAI2026/hallucination/does_less_hallucination_mean_less_creativity_an_empirical_investigation_in_llms/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.11509](https://arxiv.org/abs/2512.11509)  
 **代码**: 无  

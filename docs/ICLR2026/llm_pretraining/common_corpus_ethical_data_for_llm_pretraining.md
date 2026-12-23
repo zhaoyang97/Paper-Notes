@@ -15,8 +15,12 @@ tags:
   - "AI legislation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/common_corpus_ethical_data_for_llm_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Common Corpus: The Largest Collection of Ethical Data for LLM Pre-Training
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/common_corpus_ethical_data_for_llm_pretraining/](https://papernotes.org/ICLR2026/llm_pretraining/common_corpus_ethical_data_for_llm_pretraining/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2506.01732](https://arxiv.org/abs/2506.01732)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/PleIAs/common_corpus)  

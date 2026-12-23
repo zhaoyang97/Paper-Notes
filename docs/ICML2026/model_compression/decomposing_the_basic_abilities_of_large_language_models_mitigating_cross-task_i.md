@@ -13,8 +13,12 @@ tags:
   - "正交基础能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/decomposing_the_basic_abilities_of_large_language_models_mitigating_cross-task_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposing the Basic Abilities of Large Language Models: Mitigating Cross-Task Interference in Multi-Task Instruct-Tuning
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/decomposing_the_basic_abilities_of_large_language_models_mitigating_cross-task_i/](https://papernotes.org/ICML2026/model_compression/decomposing_the_basic_abilities_of_large_language_models_mitigating_cross-task_i/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05676](https://arxiv.org/abs/2605.05676)  
 **代码**: https://github.com/wangbing1416/BADIT  

@@ -13,8 +13,12 @@ tags:
   - "师生蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/coopdiff_a_diffusion-guided_approach_for_cooperation_under_corruptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoopDiff: A Diffusion-Guided Approach for Cooperation under Corruptions
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/coopdiff_a_diffusion-guided_approach_for_cooperation_under_corruptions/](https://papernotes.org/CVPR2026/autonomous_driving/coopdiff_a_diffusion-guided_approach_for_cooperation_under_corruptions/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_CoopDiff_A_Diffusion-Guided_Approach_for_Cooperation_under_Corruptions_CVPR_2026_paper.html)  
 **代码**: 待确认  

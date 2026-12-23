@@ -13,8 +13,12 @@ tags:
   - "低功耗传感器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/a_bit_is_all_you_need_efficient_video_capture_via_single_bit_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Bit is All You Need! Efficient Video Capture via Single Bit Imaging
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/a_bit_is_all_you_need_efficient_video_capture_via_single_bit_imaging/](https://papernotes.org/CVPR2026/image_restoration/a_bit_is_all_you_need_efficient_video_capture_via_single_bit_imaging/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gandikota_A_Bit_is_All_You_Need_Efficient_Video_Capture_via_CVPR_2026_paper.html)  
 **代码**: 无  

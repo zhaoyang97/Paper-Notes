@@ -13,8 +13,12 @@ tags:
   - "agent-as-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GROKE: Vision-Free Navigation Instruction Evaluation via Graph Reasoning on OpenStreetMap
 
+**网页版**: [https://papernotes.org/ACL2026/robotics/groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens/](https://papernotes.org/ACL2026/robotics/groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.07375](https://arxiv.org/abs/2601.07375)  
 **代码**: https://anonymous.4open.science/r/groke (匿名)  

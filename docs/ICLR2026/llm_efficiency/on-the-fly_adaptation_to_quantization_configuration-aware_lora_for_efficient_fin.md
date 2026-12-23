@@ -13,8 +13,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/on-the-fly_adaptation_to_quantization_configuration-aware_lora_for_efficient_fin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On-the-Fly Adaptation to Quantization: Configuration-Aware LoRA for Efficient Fine-Tuning of Quantized LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/on-the-fly_adaptation_to_quantization_configuration-aware_lora_for_efficient_fin/](https://papernotes.org/ICLR2026/llm_efficiency/on-the-fly_adaptation_to_quantization_configuration-aware_lora_for_efficient_fin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9OUg0nJE72](https://openreview.net/forum?id=9OUg0nJE72)  
 **代码**: https://github.com/rG223/CoA-LoRA  

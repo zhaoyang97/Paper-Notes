@@ -13,8 +13,12 @@ tags:
   - "优势分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/vlm_reasoning/anchoring_what_matters_a_dual_level_learning_framework_for_visually_grounded_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchoring What Matters: A Dual-Level Learning Framework for Visually-Grounded Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/EMNLP2026/vlm_reasoning/anchoring_what_matters_a_dual_level_learning_framework_for_visually_grounded_mul/](https://papernotes.org/EMNLP2026/vlm_reasoning/anchoring_what_matters_a_dual_level_learning_framework_for_visually_grounded_mul/)  
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.1051/](https://aclanthology.org/2026.emnlp-main.1051/)  
 **代码**: [https://github.com/simon-sxx/PIVOT](https://github.com/simon-sxx/PIVOT)  

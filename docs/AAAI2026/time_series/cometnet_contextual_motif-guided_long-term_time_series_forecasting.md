@@ -13,8 +13,12 @@ tags:
   - "频域分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/cometnet_contextual_motif-guided_long-term_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CometNet: Contextual Motif-guided Long-term Time Series Forecasting
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/cometnet_contextual_motif-guided_long-term_time_series_forecasting/](https://papernotes.org/AAAI2026/time_series/cometnet_contextual_motif-guided_long-term_time_series_forecasting/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08049](https://arxiv.org/abs/2511.08049)  
 **代码**: 无  

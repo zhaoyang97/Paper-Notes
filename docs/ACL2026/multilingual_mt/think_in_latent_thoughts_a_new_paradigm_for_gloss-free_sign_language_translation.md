@@ -13,8 +13,12 @@ tags:
   - "双流解码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/think_in_latent_thoughts_a_new_paradigm_for_gloss-free_sign_language_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think in Latent Thoughts: A New Paradigm for Gloss-Free Sign Language Translation
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/think_in_latent_thoughts_a_new_paradigm_for_gloss-free_sign_language_translation/](https://papernotes.org/ACL2026/multilingual_mt/think_in_latent_thoughts_a_new_paradigm_for_gloss-free_sign_language_translation/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.15301](https://arxiv.org/abs/2604.15301)  
 **代码**: [GitHub](https://github.com/fletcherjiang/SignThought)  

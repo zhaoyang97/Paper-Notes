@@ -13,8 +13,12 @@ tags:
   - "隐式动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/emma_extracting_multiple_physical_parameters_from_multimodal_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMMA: Extracting Multiple physical parameters from Multimodal Data
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/emma_extracting_multiple_physical_parameters_from_multimodal_data/](https://papernotes.org/CVPR2026/multimodal_vlm/emma_extracting_multiple_physical_parameters_from_multimodal_data/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.24047](https://arxiv.org/abs/2605.24047)  
 **代码**: https://github.com/ImpactLabASU/EMMA-CVPR2026 (有)  

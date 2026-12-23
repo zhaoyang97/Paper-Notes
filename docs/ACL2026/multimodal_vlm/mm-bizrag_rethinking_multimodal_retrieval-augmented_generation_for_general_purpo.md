@@ -13,8 +13,12 @@ tags:
   - "FastRAGEval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/mm-bizrag_rethinking_multimodal_retrieval-augmented_generation_for_general_purpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-BizRAG: Rethinking Multimodal Retrieval-Augmented Generation for General Purpose Enterprise Q&A
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/mm-bizrag_rethinking_multimodal_retrieval-augmented_generation_for_general_purpo/](https://papernotes.org/ACL2026/multimodal_vlm/mm-bizrag_rethinking_multimodal_retrieval-augmented_generation_for_general_purpo/)  
 **会议**: ACL2026  
 **arXiv**: [2606.04231](https://arxiv.org/abs/2606.04231)  
 **代码**: 无（cache 未给出开源仓库）  

@@ -14,8 +14,12 @@ tags:
   - "奖励过优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/best-of-n_through_the_smoothing_lens_kl_divergence_and_regret_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Best-of-N through the Smoothing Lens: KL Divergence and Regret Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/best-of-n_through_the_smoothing_lens_kl_divergence_and_regret_analysis/](https://papernotes.org/ICLR2026/learning_theory/best-of-n_through_the_smoothing_lens_kl_divergence_and_regret_analysis/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tCv1D3M7Lb](https://openreview.net/forum?id=tCv1D3M7Lb)  
 **代码**: 待确认  

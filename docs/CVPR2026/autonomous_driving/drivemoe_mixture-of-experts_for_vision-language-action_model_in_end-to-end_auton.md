@@ -13,8 +13,12 @@ tags:
   - "闭环评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/drivemoe_mixture-of-experts_for_vision-language-action_model_in_end-to-end_auton/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveMoE: Mixture-of-Experts for Vision-Language-Action Model in End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/drivemoe_mixture-of-experts_for_vision-language-action_model_in_end-to-end_auton/](https://papernotes.org/CVPR2026/autonomous_driving/drivemoe_mixture-of-experts_for_vision-language-action_model_in_end-to-end_auton/)  
 **会议**: CVPR 2026  
 **arXiv**: [2505.16278](https://arxiv.org/abs/2505.16278)  
 **代码**: https://thinklab-sjtu.github.io/DriveMoE/ (项目主页)  

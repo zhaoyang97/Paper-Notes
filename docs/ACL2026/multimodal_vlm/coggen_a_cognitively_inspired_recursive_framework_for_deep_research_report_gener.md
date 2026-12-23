@@ -13,8 +13,12 @@ tags:
   - "多智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/coggen_a_cognitively_inspired_recursive_framework_for_deep_research_report_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogGen: A Cognitively Inspired Recursive Framework for Deep Research Report Generation
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/coggen_a_cognitively_inspired_recursive_framework_for_deep_research_report_gener/](https://papernotes.org/ACL2026/multimodal_vlm/coggen_a_cognitively_inspired_recursive_framework_for_deep_research_report_gener/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17072](https://arxiv.org/abs/2604.17072)  
 **代码**: [GitHub](https://github.com/NJUNLP/CogGen)  

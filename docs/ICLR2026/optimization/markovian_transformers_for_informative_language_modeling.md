@@ -14,8 +14,12 @@ tags:
   - "信息论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/markovian_transformers_for_informative_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Markovian Transformers for Informative Language Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/markovian_transformers_for_informative_language_modeling/](https://papernotes.org/ICLR2026/optimization/markovian_transformers_for_informative_language_modeling/)  
 **会议**: ICLR 2026  
 **arXiv**: [2404.18988](https://arxiv.org/abs/2404.18988)  
 **作者**: Scott W. Viteri, Max Lamparth, Peter Chatain, Clark Barrett (Stanford University)

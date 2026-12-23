@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/dycon_dynamic_reasoning_control_via_evolving_difficulty_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DyCon: Dynamic Reasoning Control via Evolving Difficulty Modeling
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/dycon_dynamic_reasoning_control_via_evolving_difficulty_modeling/](https://papernotes.org/ICML2026/llm_reasoning/dycon_dynamic_reasoning_control_via_evolving_difficulty_modeling/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07108](https://arxiv.org/abs/2606.07108)  
 **代码**: https://github.com/yu-lin-li/DyCon  

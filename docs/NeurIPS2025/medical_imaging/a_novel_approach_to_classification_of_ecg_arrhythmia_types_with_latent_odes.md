@@ -13,8 +13,12 @@ tags:
   - "采样率鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/a_novel_approach_to_classification_of_ecg_arrhythmia_types_with_latent_odes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Novel Approach to Classification of ECG Arrhythmia Types with Latent ODEs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/a_novel_approach_to_classification_of_ecg_arrhythmia_types_with_latent_odes/](https://papernotes.org/NeurIPS2025/medical_imaging/a_novel_approach_to_classification_of_ecg_arrhythmia_types_with_latent_odes/)  
 **会议**: NeurIPS 2025 (Workshop: Learning from Time Series for Health)  
 **arXiv**: [2511.16933](https://arxiv.org/abs/2511.16933)  
 **代码**: 无  

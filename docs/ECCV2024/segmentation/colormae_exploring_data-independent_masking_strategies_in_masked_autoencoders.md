@@ -13,8 +13,12 @@ tags:
   - "ViT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ColorMAE: Exploring Data-Independent Masking Strategies in Masked AutoEncoders
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/](https://papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13036](https://arxiv.org/abs/2407.13036)  
 **代码**: [GitHub](https://carloshinojosa.me/project/colormae)  

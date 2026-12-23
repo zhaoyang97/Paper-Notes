@@ -13,8 +13,12 @@ tags:
   - "条件流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/amodal_depth_anything_amodal_depth_estimation_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Amodal Depth Anything: Amodal Depth Estimation in the Wild
 
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/amodal_depth_anything_amodal_depth_estimation_in_the_wild/](https://papernotes.org/ICCV2025/depth_stereo/amodal_depth_anything_amodal_depth_estimation_in_the_wild/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.02336](https://arxiv.org/abs/2412.02336)  
 **代码**: [https://github.com/zhyever/Amodal-Depth-Anything](https://github.com/zhyever/Amodal-Depth-Anything)  

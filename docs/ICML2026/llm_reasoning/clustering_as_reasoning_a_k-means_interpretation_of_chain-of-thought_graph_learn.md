@@ -13,8 +13,12 @@ tags:
   - "语义-结构对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/clustering_as_reasoning_a_k-means_interpretation_of_chain-of-thought_graph_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clustering as Reasoning: A $k$-Means Interpretation of Chain-of-Thought Graph Learning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/clustering_as_reasoning_a_k-means_interpretation_of_chain-of-thought_graph_learn/](https://papernotes.org/ICML2026/llm_reasoning/clustering_as_reasoning_a_k-means_interpretation_of_chain-of-thought_graph_learn/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24867](https://arxiv.org/abs/2605.24867)  
 **代码**: https://github.com/Uncnbb/KCoT  

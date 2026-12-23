@@ -13,8 +13,12 @@ tags:
   - "有效样本数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/paws_preference_learning_with_advantage-weighted_segments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAWS: Preference Learning with Advantage-Weighted Segments
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/paws_preference_learning_with_advantage-weighted_segments/](https://papernotes.org/ICML2026/reinforcement_learning/paws_preference_learning_with_advantage-weighted_segments/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.11982](https://arxiv.org/abs/2606.11982)  
 **代码**: https://ataranovic.github.io/PAWS-webpage/ (项目主页含代码)  

@@ -13,8 +13,12 @@ tags:
   - "多视角生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/](https://papernotes.org/ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.24981](https://arxiv.org/abs/2609.24981)  
 **OpenReview**: [https://openreview.net/forum?id=jDSV8YrtWR](https://openreview.net/forum?id=jDSV8YrtWR)  

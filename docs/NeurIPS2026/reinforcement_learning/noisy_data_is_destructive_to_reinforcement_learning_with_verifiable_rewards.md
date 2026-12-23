@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noisy Data is Destructive to Reinforcement Learning with Verifiable Rewards
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/](https://papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.16140](https://arxiv.org/abs/2603.16140)  
 **OpenReview**: [https://openreview.net/forum?id=UY4F6bcSSP](https://openreview.net/forum?id=UY4F6bcSSP)  

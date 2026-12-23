@@ -13,8 +13,12 @@ tags:
   - "立场论文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/position_on_llm-assisted_peer_review_addressing_reviewer_gap_through_mentoring_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position on LLM-Assisted Peer Review: Addressing Reviewer Gap through Mentoring and Feedback
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/position_on_llm-assisted_peer_review_addressing_reviewer_gap_through_mentoring_a/](https://papernotes.org/AAAI2026/llm_nlp/position_on_llm-assisted_peer_review_addressing_reviewer_gap_through_mentoring_a/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.09182](https://arxiv.org/abs/2601.09182)  
 **代码**: 无  

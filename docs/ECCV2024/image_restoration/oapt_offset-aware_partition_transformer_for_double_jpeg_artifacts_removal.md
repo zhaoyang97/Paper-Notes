@@ -13,8 +13,12 @@ tags:
   - "模式聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/oapt_offset-aware_partition_transformer_for_double_jpeg_artifacts_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OAPT: Offset-Aware Partition Transformer for Double JPEG Artifacts Removal
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/oapt_offset-aware_partition_transformer_for_double_jpeg_artifacts_removal/](https://papernotes.org/ECCV2024/image_restoration/oapt_offset-aware_partition_transformer_for_double_jpeg_artifacts_removal/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.11480](https://arxiv.org/abs/2408.11480)  
 **代码**: [https://github.com/QMoQ/OAPT.git](https://github.com/QMoQ/OAPT.git)  

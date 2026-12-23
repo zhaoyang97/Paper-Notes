@@ -13,8 +13,12 @@ tags:
   - "inference-time mitigation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/large_language_models_are_overconfident_in_their_own_responses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models Are Overconfident in Their Own Responses
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/large_language_models_are_overconfident_in_their_own_responses/](https://papernotes.org/ACL2026/llm_alignment/large_language_models_are_overconfident_in_their_own_responses/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2606.03437](https://arxiv.org/abs/2606.03437)  
 **代码**: 未在缓存中看到公开代码链接  

@@ -14,8 +14,12 @@ tags:
   - "音频编解码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/hq-svc_towards_high-quality_zero-shot_singing_voice_conversion_in_low-resource_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HQ-SVC: Towards High-Quality Zero-Shot Singing Voice Conversion in Low-Resource Scenarios
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/hq-svc_towards_high-quality_zero-shot_singing_voice_conversion_in_low-resource_s/](https://papernotes.org/AAAI2026/audio_speech/hq-svc_towards_high-quality_zero-shot_singing_voice_conversion_in_low-resource_s/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08496](https://arxiv.org/abs/2511.08496)  
 **代码**: [ShawnPi233/HQ-SVC](https://github.com/ShawnPi233/HQ-SVC)  

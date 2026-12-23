@@ -13,8 +13,12 @@ tags:
   - "奖励模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/sdiareward_modeling_and_benchmarking_spoken_dialogue_rewards_with_modality_and_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDiaReward: Modeling and Benchmarking Spoken Dialogue Rewards with Modality and Colloquialness
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/sdiareward_modeling_and_benchmarking_spoken_dialogue_rewards_with_modality_and_c/](https://papernotes.org/ACL2026/audio_speech/sdiareward_modeling_and_benchmarking_spoken_dialogue_rewards_with_modality_and_c/)  
 **会议**: ACL2026  
 **arXiv**: [2603.14889](https://arxiv.org/abs/2603.14889)  
 **代码**: https://github.com/MM-Speech/SDiaReward/  

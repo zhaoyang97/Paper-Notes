@@ -13,8 +13,12 @@ tags:
   - "Steering Vectors"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/language_specific_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Language-Specific Features in Large Language Models via Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/language_specific_features/](https://papernotes.org/ACL2025/model_compression/language_specific_features/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.05111](https://arxiv.org/abs/2505.05111)  
 **代码**: [https://github.com/Aatrox103/multilingual-llm-features](https://github.com/Aatrox103/multilingual-llm-features)  

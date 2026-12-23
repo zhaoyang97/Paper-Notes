@@ -13,8 +13,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/predicting_video_slot_attention_queries_from_random_slot-feature_pairs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting Video Slot Attention Queries from Random Slot-Feature Pairs
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/predicting_video_slot_attention_queries_from_random_slot-feature_pairs/](https://papernotes.org/AAAI2026/video_understanding/predicting_video_slot_attention_queries_from_random_slot-feature_pairs/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.01345](https://arxiv.org/abs/2508.01345)  
 **代码**: [https://github.com/Genera1Z/RandSF.Q](https://github.com/Genera1Z/RandSF.Q)  

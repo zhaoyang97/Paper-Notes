@@ -14,8 +14,12 @@ tags:
   - "ABC sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/geometric_autoencoder_priors_for_bayesian_inversion_learn_first_observe_later/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Autoencoder Priors for Bayesian Inversion: Learn First Observe Later
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/geometric_autoencoder_priors_for_bayesian_inversion_learn_first_observe_later/](https://papernotes.org/ICLR2026/physics/geometric_autoencoder_priors_for_bayesian_inversion_learn_first_observe_later/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QMMlaI9VbR](https://openreview.net/forum?id=QMMlaI9VbR)  
 **代码**: [https://github.com/gduthe/GABI](https://github.com/gduthe/GABI)  

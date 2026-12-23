@@ -8,8 +8,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/tram_global_trajectory_and_motion_of_3d_humans_from_in-the-wild_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRAM: Global Trajectory and Motion of 3D Humans from in-the-wild Videos
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/tram_global_trajectory_and_motion_of_3d_humans_from_in-the-wild_videos/](https://papernotes.org/ECCV2024/human_understanding/tram_global_trajectory_and_motion_of_3d_humans_from_in-the-wild_videos/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.17346](https://arxiv.org/abs/2403.17346)  
 **代码**: [项目页](https://yufu-wang.github.io/tram4d/)  

@@ -13,8 +13,12 @@ tags:
   - "人-场景交互评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/information_retrieval/monster_a_unified_model_for_motion_scene_text_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MonSTeR: a Unified Model for Motion, Scene, Text Retrieval
 
+**网页版**: [https://papernotes.org/ICCV2025/information_retrieval/monster_a_unified_model_for_motion_scene_text_retrieval/](https://papernotes.org/ICCV2025/information_retrieval/monster_a_unified_model_for_motion_scene_text_retrieval/)  
 **会议**: ICCV 2025  
 **代码**: [GitHub](https://github.com/colloroneluca/MonSTeR)  
 **领域**: 信息检索  

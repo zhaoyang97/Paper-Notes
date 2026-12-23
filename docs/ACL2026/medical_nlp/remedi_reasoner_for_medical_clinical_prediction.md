@@ -13,8 +13,12 @@ tags:
   - "困难样本再生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/remedi_reasoner_for_medical_clinical_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReMedi: Reasoner for Medical Clinical Prediction
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/remedi_reasoner_for_medical_clinical_prediction/](https://papernotes.org/ACL2026/medical_nlp/remedi_reasoner_for_medical_clinical_prediction/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.01474](https://arxiv.org/abs/2605.01474)  
 **代码**: 未见公开代码  

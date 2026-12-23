@@ -14,8 +14,12 @@ tags:
   - "校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/leveraging_robust_optimization_for_llm_alignment_under_distribution_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Robust Optimization for LLM Alignment under Distribution Shifts
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/leveraging_robust_optimization_for_llm_alignment_under_distribution_shifts/](https://papernotes.org/NeurIPS2025/llm_evaluation/leveraging_robust_optimization_for_llm_alignment_under_distribution_shifts/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.05831](https://arxiv.org/abs/2504.05831)  
 **代码**: 待确认  

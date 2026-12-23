@@ -10,8 +10,12 @@ tags:
 date: "2026-10-30"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Patches to Trajectories: Privileged Process Supervision for Software-Engineering Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/](https://papernotes.org/NeurIPS2026/code_intelligence/from_patches_to_trajectories_privileged_process_supervision_for_software_enginee/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21996](https://arxiv.org/abs/2605.21996)  
 **领域**: 代码智能  

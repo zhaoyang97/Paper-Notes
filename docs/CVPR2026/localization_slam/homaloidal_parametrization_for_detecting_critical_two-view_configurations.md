@@ -13,8 +13,12 @@ tags:
   - "同伦网"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/homaloidal_parametrization_for_detecting_critical_two-view_configurations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Homaloidal parametrization for detecting critical two-view configurations
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/homaloidal_parametrization_for_detecting_critical_two-view_configurations/](https://papernotes.org/CVPR2026/localization_slam/homaloidal_parametrization_for_detecting_critical_two-view_configurations/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Madhavan_Homaloidal_parametrization_for_detecting_critical_two-view_configurations_CVPR_2026_paper.html)  
 **代码**: https://github.com/rakshith95/degeneracy-homoloidal  

@@ -13,8 +13,12 @@ tags:
   - "ControlNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/generative_photomontage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Photomontage
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/generative_photomontage/](https://papernotes.org/CVPR2025/image_generation/generative_photomontage/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.07116](https://arxiv.org/abs/2408.07116)  
 **代码**: [https://github.com/seanjliu/generative_photomontage](https://github.com/seanjliu/generative_photomontage)  

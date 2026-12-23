@@ -13,8 +13,12 @@ tags:
   - "内容偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/sef-clgc_at_semeval-2026_task_11_logical_notation_impact_on_language_model_perfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEF-CLGC at SemEval-2026 Task 11: Logical Notation Impact on Language Model Performance
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/sef-clgc_at_semeval-2026_task_11_logical_notation_impact_on_language_model_perfo/](https://papernotes.org/ACL2026/llm_nlp/sef-clgc_at_semeval-2026_task_11_logical_notation_impact_on_language_model_perfo/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.09157](https://arxiv.org/abs/2606.09157)  
 **代码**: 模型权重已开源（HuggingFace: HannaAbiAkl/LOGIC-NL-CLIF-Flan-T5-Large 等）  

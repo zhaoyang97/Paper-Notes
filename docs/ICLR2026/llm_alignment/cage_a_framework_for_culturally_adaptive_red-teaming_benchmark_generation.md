@@ -13,8 +13,12 @@ tags:
   - "benchmark generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/cage_a_framework_for_culturally_adaptive_red-teaming_benchmark_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAGE: A Framework for Culturally Adaptive Red-Teaming Benchmark Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/cage_a_framework_for_culturally_adaptive_red-teaming_benchmark_generation/](https://papernotes.org/ICLR2026/llm_alignment/cage_a_framework_for_culturally_adaptive_red-teaming_benchmark_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.20170](https://arxiv.org/abs/2602.20170)  
 **代码**: [https://github.com/selectstar-ai/CAGE-paper](https://github.com/selectstar-ai/CAGE-paper)  

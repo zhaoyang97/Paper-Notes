@@ -13,8 +13,12 @@ tags:
   - "headroom 测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/prompt_optimization_is_a_coin_flip_diagnosing_when_it_helps_in_compound_ai_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt Optimization Is a Coin Flip: Diagnosing When It Helps in Compound AI Systems
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/prompt_optimization_is_a_coin_flip_diagnosing_when_it_helps_in_compound_ai_syste/](https://papernotes.org/ICML2026/interpretability/prompt_optimization_is_a_coin_flip_diagnosing_when_it_helps_in_compound_ai_syste/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.14585](https://arxiv.org/abs/2604.14585)  
 **代码**: 无  

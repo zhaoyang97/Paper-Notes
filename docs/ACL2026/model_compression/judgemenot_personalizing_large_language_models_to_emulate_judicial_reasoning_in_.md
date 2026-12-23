@@ -13,8 +13,12 @@ tags:
   - "合成指令数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/judgemenot_personalizing_large_language_models_to_emulate_judicial_reasoning_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JudgeMeNot: Personalizing Large Language Models to Emulate Judicial Reasoning in Hebrew
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/judgemenot_personalizing_large_language_models_to_emulate_judicial_reasoning_in_/](https://papernotes.org/ACL2026/model_compression/judgemenot_personalizing_large_language_models_to_emulate_judicial_reasoning_in_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18041](https://arxiv.org/abs/2604.18041)  
 **代码**: [GitHub](https://github.com/Socially-Embedded-Lab/JudgeMeNot)  

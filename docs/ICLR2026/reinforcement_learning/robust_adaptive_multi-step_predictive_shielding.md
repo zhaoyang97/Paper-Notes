@@ -13,8 +13,12 @@ tags:
   - "高维控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/robust_adaptive_multi-step_predictive_shielding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAMPS：鲁棒自适应多步预测护盾
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/robust_adaptive_multi-step_predictive_shielding/](https://papernotes.org/ICLR2026/reinforcement_learning/robust_adaptive_multi-step_predictive_shielding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2bbqHOWFTU](https://openreview.net/forum?id=2bbqHOWFTU)  
 **论文**: [项目主页](https://ambadkar.com/ramps)  

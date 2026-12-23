@@ -14,8 +14,12 @@ tags:
   - "OOD检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/learning_credal_ensembles_via_distributionally_robust_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Credal Ensembles via Distributionally Robust Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/learning_credal_ensembles_via_distributionally_robust_optimization/](https://papernotes.org/ICML2026/learning_theory/learning_credal_ensembles_via_distributionally_robust_optimization/)  
 **会议**: ICML2026  
 **arXiv**: [2602.08470](https://arxiv.org/abs/2602.08470)  
 **代码**: https://github.com/Kaizheng-WANG/Learning-Credal-Ensembles-via-Distributionally-Robust-Optimization  

@@ -13,8 +13,12 @@ tags:
   - "音视频融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/haven_hierarchical_long_video_understanding_with_audiovisual_entity_cohesion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAVEN: Hierarchical Long Video Understanding with Audiovisual Entity Cohesion and Agentic Search
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/haven_hierarchical_long_video_understanding_with_audiovisual_entity_cohesion/](https://papernotes.org/CVPR2026/llm_agent/haven_hierarchical_long_video_understanding_with_audiovisual_entity_cohesion/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.13719](https://arxiv.org/abs/2601.13719)  
 **代码**: 无  

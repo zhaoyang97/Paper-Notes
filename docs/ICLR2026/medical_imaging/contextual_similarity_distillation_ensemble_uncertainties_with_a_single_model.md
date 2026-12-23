@@ -13,8 +13,12 @@ tags:
   - "稀疏奖励探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/contextual_similarity_distillation_ensemble_uncertainties_with_a_single_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Similarity Distillation: Ensemble Uncertainties with a Single Model
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/contextual_similarity_distillation_ensemble_uncertainties_with_a_single_model/](https://papernotes.org/ICLR2026/medical_imaging/contextual_similarity_distillation_ensemble_uncertainties_with_a_single_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=arms7s9dDK](https://openreview.net/forum?id=arms7s9dDK)  
 **代码**: https://github.com/anyboby/contextual-similarity-distillation （有，另含 VizDoom 复现仓）  

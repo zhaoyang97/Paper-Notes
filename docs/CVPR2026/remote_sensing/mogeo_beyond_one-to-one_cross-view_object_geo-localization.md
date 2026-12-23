@@ -13,8 +13,12 @@ tags:
   - "注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/mogeo_beyond_one-to-one_cross-view_object_geo-localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOGeo: Beyond One-to-One Cross-View Object Geo-localization
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/mogeo_beyond_one-to-one_cross-view_object_geo-localization/](https://papernotes.org/CVPR2026/remote_sensing/mogeo_beyond_one-to-one_cross-view_object_geo-localization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lv_MOGeo_Beyond_One-to-One_Cross-View_Object_Geo-localization_CVPR_2026_paper.html)  
 **代码**: https://github.com/LV-BO001/MOGeo （承诺开源）  

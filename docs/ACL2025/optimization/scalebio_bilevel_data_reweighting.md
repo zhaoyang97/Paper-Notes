@@ -13,8 +13,12 @@ tags:
   - "first-order method"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/optimization/scalebio_bilevel_data_reweighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleBiO: Scalable Bilevel Optimization for LLM Data Reweighting
 
+**网页版**: [https://papernotes.org/ACL2025/optimization/scalebio_bilevel_data_reweighting/](https://papernotes.org/ACL2025/optimization/scalebio_bilevel_data_reweighting/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.19976](https://arxiv.org/abs/2406.19976)  
 **代码**: 无  

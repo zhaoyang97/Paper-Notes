@@ -13,8 +13,12 @@ tags:
   - "T2I模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/image_generation/synthia_novel_concept_design_with_affordance_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthia: Novel Concept Design with Affordance Composition
 
+**网页版**: [https://papernotes.org/ACL2025/image_generation/synthia_novel_concept_design_with_affordance_composition/](https://papernotes.org/ACL2025/image_generation/synthia_novel_concept_design_with_affordance_composition/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.17793](https://arxiv.org/abs/2502.17793)  
 **代码**: 有 ([https://github.com/HyeonjeongHa/SYNTHIA](https://github.com/HyeonjeongHa/SYNTHIA))  

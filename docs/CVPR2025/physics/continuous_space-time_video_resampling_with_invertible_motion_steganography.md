@@ -13,8 +13,12 @@ tags:
   - "视频帧插值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Space-Time Video Resampling with Invertible Motion Steganography
 
+**网页版**: [https://papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/](https://papernotes.org/CVPR2025/physics/continuous_space-time_video_resampling_with_invertible_motion_steganography/)  
 **会议**: CVPR 2025  
 **代码**: 未公开  
 **领域**: 物理/科学计算  

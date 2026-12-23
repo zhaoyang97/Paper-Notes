@@ -13,8 +13,12 @@ tags:
   - "知识更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/hoh_a_dynamic_benchmark_for_evaluating_the_impact_of_outdated_information_on_ret/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoH: A Dynamic Benchmark for Evaluating the Impact of Outdated Information on Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/hoh_a_dynamic_benchmark_for_evaluating_the_impact_of_outdated_information_on_ret/](https://papernotes.org/ACL2025/information_retrieval/hoh_a_dynamic_benchmark_for_evaluating_the_impact_of_outdated_information_on_ret/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04800](https://arxiv.org/abs/2503.04800)  
 **代码**: [GitHub](https://github.com/0russwest0/HoH)  

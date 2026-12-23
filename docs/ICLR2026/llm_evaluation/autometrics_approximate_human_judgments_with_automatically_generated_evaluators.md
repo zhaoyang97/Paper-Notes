@@ -13,8 +13,12 @@ tags:
   - "代理奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/autometrics_approximate_human_judgments_with_automatically_generated_evaluators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoMetrics: Approximate Human Judgments with Automatically Generated Evaluators
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/autometrics_approximate_human_judgments_with_automatically_generated_evaluators/](https://papernotes.org/ICLR2026/llm_evaluation/autometrics_approximate_human_judgments_with_automatically_generated_evaluators/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ymJuBifPUy](https://openreview.net/forum?id=ymJuBifPUy)  
 **代码**: https://github.com/SALT-NLP/autometrics  

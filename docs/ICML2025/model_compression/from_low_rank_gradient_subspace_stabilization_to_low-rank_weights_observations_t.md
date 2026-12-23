@@ -14,8 +14,12 @@ tags:
   - "SVD分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/from_low_rank_gradient_subspace_stabilization_to_low-rank_weights_observations_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Low Rank Gradient Subspace Stabilization to Low-Rank Weights: Observations, Theories, and Applications
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/from_low_rank_gradient_subspace_stabilization_to_low-rank_weights_observations_t/](https://papernotes.org/ICML2025/model_compression/from_low_rank_gradient_subspace_stabilization_to_low-rank_weights_observations_t/)  
 **会议**: ICML2025  
 **arXiv**: [2407.11239](https://arxiv.org/abs/2407.11239)  
 **代码**: [VITA-Group/WeLore](https://github.com/VITA-Group/WeLore)  

@@ -13,8 +13,12 @@ tags:
   - "Gaussian Wigner Model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/graph_alignment_via_birkhoff_relaxation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Alignment via Birkhoff Relaxation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/graph_alignment_via_birkhoff_relaxation/](https://papernotes.org/NeurIPS2025/others/graph_alignment_via_birkhoff_relaxation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.05323](https://arxiv.org/abs/2503.05323)  
 **代码**: [smv30/convex_rel_for_graph_alignment](https://github.com/smv30/convex_rel_for_graph_alignment)  

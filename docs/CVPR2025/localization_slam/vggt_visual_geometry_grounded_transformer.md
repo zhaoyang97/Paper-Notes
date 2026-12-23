@@ -13,8 +13,12 @@ tags:
   - "点云跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/vggt_visual_geometry_grounded_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGGT: Visual Geometry Grounded Transformer
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/vggt_visual_geometry_grounded_transformer/](https://papernotes.org/CVPR2025/localization_slam/vggt_visual_geometry_grounded_transformer/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.11651](https://arxiv.org/abs/2503.11651)  
 **代码**: [github.com/facebookresearch/vggt](https://github.com/facebookresearch/vggt)  

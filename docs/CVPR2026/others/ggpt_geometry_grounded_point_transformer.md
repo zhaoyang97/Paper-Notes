@@ -13,8 +13,12 @@ tags:
   - "multi-view geometry"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/ggpt_geometry_grounded_point_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GGPT: Geometry-Grounded Point Transformer
 
+**网页版**: [https://papernotes.org/CVPR2026/others/ggpt_geometry_grounded_point_transformer/](https://papernotes.org/CVPR2026/others/ggpt_geometry_grounded_point_transformer/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.11174](https://arxiv.org/abs/2603.11174)  
 **代码**: [有](https://chenyutongthu.github.io/research/ggpt)  

@@ -15,8 +15,12 @@ tags:
   - "robotic manipulation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/drawer_digital_reconstruction_and_articulation_with_environment_realism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRAWER: Digital Reconstruction and Articulation with Environment Realism
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/drawer_digital_reconstruction_and_articulation_with_environment_realism/](https://papernotes.org/CVPR2025/robotics/drawer_digital_reconstruction_and_articulation_with_environment_realism/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.15278](https://arxiv.org/abs/2504.15278)  
 **机构**: UIUC / University of Washington / Allen Institute for AI / Cornell University

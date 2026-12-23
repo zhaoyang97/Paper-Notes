@@ -13,8 +13,12 @@ tags:
   - "机制解释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/interpreto_an_explainability_library_for_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpreto: An Explainability Library for Transformers
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/interpreto_an_explainability_library_for_transformers/](https://papernotes.org/ACL2026/interpretability/interpreto_an_explainability_library_for_transformers/)  
 **会议**: ACL2026  
 **arXiv**: [2512.09730](https://arxiv.org/abs/2512.09730)  
 **代码**: https://github.com/FOR-sight-ai/interpreto  

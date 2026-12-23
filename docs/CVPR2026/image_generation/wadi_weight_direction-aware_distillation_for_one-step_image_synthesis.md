@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/wadi_weight_direction-aware_distillation_for_one-step_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WaDi: Weight Direction-aware Distillation for One-step Image Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/wadi_weight_direction-aware_distillation_for_one-step_image_synthesis/](https://papernotes.org/CVPR2026/image_generation/wadi_weight_direction-aware_distillation_for_one-step_image_synthesis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.08258](https://arxiv.org/abs/2603.08258)  
 **代码**: [https://github.com/gudaochangsheng/WaDi](https://github.com/gudaochangsheng/WaDi)  

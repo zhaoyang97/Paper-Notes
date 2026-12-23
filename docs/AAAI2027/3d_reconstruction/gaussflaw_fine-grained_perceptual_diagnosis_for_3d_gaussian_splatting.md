@@ -13,8 +13,12 @@ tags:
   - "局部修正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/3d_reconstruction/gaussflaw_fine-grained_perceptual_diagnosis_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussFlaw: Fine-Grained Perceptual Diagnosis for 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/AAAI2027/3d_reconstruction/gaussflaw_fine-grained_perceptual_diagnosis_for_3d_gaussian_splatting/](https://papernotes.org/AAAI2027/3d_reconstruction/gaussflaw_fine-grained_perceptual_diagnosis_for_3d_gaussian_splatting/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2611.02767](https://arxiv.org/abs/2611.02767)  
 **领域**: 重建与渲染  

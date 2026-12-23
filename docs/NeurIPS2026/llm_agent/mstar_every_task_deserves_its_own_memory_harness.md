@@ -13,8 +13,12 @@ tags:
   - "具身规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/mstar_every_task_deserves_its_own_memory_harness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mstar: Every Task Deserves Its Own Memory Harness
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/mstar_every_task_deserves_its_own_memory_harness/](https://papernotes.org/NeurIPS2026/llm_agent/mstar_every_task_deserves_its_own_memory_harness/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.11811](https://arxiv.org/abs/2604.11811)  
 **OpenReview**: [https://openreview.net/forum?id=5rRtvbWTuR](https://openreview.net/forum?id=5rRtvbWTuR)  

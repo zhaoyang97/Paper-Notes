@@ -15,8 +15,12 @@ tags:
   - "Logistic 赌博机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/queue_length_regret_bounds_for_contextual_queueing_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Queue Length Regret Bounds for Contextual Queueing Bandits
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/queue_length_regret_bounds_for_contextual_queueing_bandits/](https://papernotes.org/ICLR2026/learning_theory/queue_length_regret_bounds_for_contextual_queueing_bandits/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bBPOcj5dOg](https://openreview.net/forum?id=bBPOcj5dOg)  
 **代码**: 待确认  

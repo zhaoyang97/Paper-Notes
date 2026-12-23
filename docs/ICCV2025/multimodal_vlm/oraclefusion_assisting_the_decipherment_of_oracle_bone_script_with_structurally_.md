@@ -14,8 +14,12 @@ tags:
   - "score distillation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/oraclefusion_assisting_the_decipherment_of_oracle_bone_script_with_structurally_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OracleFusion: Assisting the Decipherment of Oracle Bone Script with Structurally Constrained Semantic Typography
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/oraclefusion_assisting_the_decipherment_of_oracle_bone_script_with_structurally_/](https://papernotes.org/ICCV2025/multimodal_vlm/oraclefusion_assisting_the_decipherment_of_oracle_bone_script_with_structurally_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.21101](https://arxiv.org/abs/2506.21101)  
 **代码**: [GitHub](https://github.com/lcs0215/OracleFusion)  

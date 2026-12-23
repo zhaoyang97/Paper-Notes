@@ -13,8 +13,12 @@ tags:
   - "视频预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/video-gpt_via_next_clip_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-GPT via Next Clip Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/video-gpt_via_next_clip_diffusion/](https://papernotes.org/ICLR2026/video_generation/video-gpt_via_next_clip_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E0ZAcqy9TB](https://openreview.net/forum?id=E0ZAcqy9TB)  
 **代码**: 论文承诺开源（暂未给出仓库链接）  

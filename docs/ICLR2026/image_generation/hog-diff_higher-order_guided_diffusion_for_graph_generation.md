@@ -13,8 +13,12 @@ tags:
   - "扩散桥"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/hog-diff_higher-order_guided_diffusion_for_graph_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOG-Diff: Higher-Order Guided Diffusion for Graph Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/hog-diff_higher-order_guided_diffusion_for_graph_generation/](https://papernotes.org/ICLR2026/image_generation/hog-diff_higher-order_guided_diffusion_for_graph_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.04308](https://arxiv.org/abs/2502.04308)  
 **代码**: 无  

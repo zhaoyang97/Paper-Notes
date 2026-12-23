@@ -13,8 +13,12 @@ tags:
   - "CoT 标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/contextprm_leveraging_contextual_coherence_for_multi-domain_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ContextPRM: Leveraging Contextual Coherence for multi-domain Test-Time Scaling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/contextprm_leveraging_contextual_coherence_for_multi-domain_test-time_scaling/](https://papernotes.org/ICLR2026/llm_reasoning/contextprm_leveraging_contextual_coherence_for_multi-domain_test-time_scaling/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9H0gBsNjCv](https://openreview.net/forum?id=9H0gBsNjCv)  
 **代码**: https://github.com/shintaro329/ContextPRM  

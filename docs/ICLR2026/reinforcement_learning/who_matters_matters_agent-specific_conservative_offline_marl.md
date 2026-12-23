@@ -13,8 +13,12 @@ tags:
   - "信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/who_matters_matters_agent-specific_conservative_offline_marl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who Matters Matters: Agent-Specific Conservative Offline MARL
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/who_matters_matters_agent-specific_conservative_offline_marl/](https://papernotes.org/ICLR2026/reinforcement_learning/who_matters_matters_agent-specific_conservative_offline_marl/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oWzLIDYime](https://openreview.net/forum?id=oWzLIDYime)  
 **领域**: 强化学习 / 离线多智能体  

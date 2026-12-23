@@ -13,8 +13,12 @@ tags:
   - "Wikipedia风格改写"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/is_a_document_educational_or_just_wikipedia-style_--_pitfalls_of_classifier-base/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is a Document Educational or Just Wikipedia-Style? -- Pitfalls of Classifier-Based Quality Filtering
 
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/is_a_document_educational_or_just_wikipedia-style_--_pitfalls_of_classifier-base/](https://papernotes.org/ACL2026/llm_pretraining/is_a_document_educational_or_just_wikipedia-style_--_pitfalls_of_classifier-base/)  
 **会议**: ACL2026  
 **arXiv**: [2605.23721](https://arxiv.org/abs/2605.23721)  
 **代码**: https://github.com/mklimasz/cqf-pitfalls  

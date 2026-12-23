@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/poca_pareto-optimal_curriculum_alignment_for_visual_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POCA: Pareto-Optimal Curriculum Alignment for Visual Text Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/poca_pareto-optimal_curriculum_alignment_for_visual_text_generation/](https://papernotes.org/CVPR2026/image_generation/poca_pareto-optimal_curriculum_alignment_for_visual_text_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.24171](https://arxiv.org/abs/2604.24171)  
 **代码**: 无  

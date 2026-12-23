@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TwinRouterBench: Fast Static and Live Dynamic Evaluation for Realistic Agentic LLM Routing
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation/](https://papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18859](https://arxiv.org/abs/2605.18859)  
 **代码**: [https://github.com/CommonstackAI/TwinRouterBench](https://github.com/CommonstackAI/TwinRouterBench)  

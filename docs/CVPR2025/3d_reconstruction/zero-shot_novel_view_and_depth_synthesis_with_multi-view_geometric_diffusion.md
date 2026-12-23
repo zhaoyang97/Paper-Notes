@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVGD: Zero-Shot Novel View and Depth Synthesis with Multi-View Geometric Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/](https://papernotes.org/CVPR2025/3d_reconstruction/zero-shot_novel_view_and_depth_synthesis_with_multi-view_geometric_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.18804](https://arxiv.org/abs/2501.18804)  
 **代码**: [项目页面](https://mvgd.github.io/)  

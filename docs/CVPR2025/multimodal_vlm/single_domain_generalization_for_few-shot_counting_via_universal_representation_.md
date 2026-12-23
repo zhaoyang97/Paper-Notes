@@ -13,8 +13,12 @@ tags:
   - "视觉-语言原型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/single_domain_generalization_for_few-shot_counting_via_universal_representation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single Domain Generalization for Few-Shot Counting via Universal Representation Matching
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/single_domain_generalization_for_few-shot_counting_via_universal_representation_/](https://papernotes.org/CVPR2025/multimodal_vlm/single_domain_generalization_for_few-shot_counting_via_universal_representation_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.16778](https://arxiv.org/abs/2505.16778)  
 **代码**: [https://github.com/jbr97/URM](https://github.com/jbr97/URM)  

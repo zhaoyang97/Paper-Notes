@@ -13,8 +13,12 @@ tags:
   - "online learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/rccda_adaptive_model_updates_in_the_presence_of_concept_drift_under_a_constraine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RCCDA: Adaptive Model Updates in the Presence of Concept Drift under a Constrained Resource Budget
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/rccda_adaptive_model_updates_in_the_presence_of_concept_drift_under_a_constraine/](https://papernotes.org/NeurIPS2025/model_compression/rccda_adaptive_model_updates_in_the_presence_of_concept_drift_under_a_constraine/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24149](https://arxiv.org/abs/2505.24149)  
 **代码**: 无  

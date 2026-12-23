@@ -13,8 +13,12 @@ tags:
   - "局部统计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/deep_networks_learn_to_parse_uniform-depth_context-free_languages_from_local_sta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Networks Learn to Parse Uniform-Depth Context-Free Languages from Local Statistics
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/deep_networks_learn_to_parse_uniform-depth_context-free_languages_from_local_sta/](https://papernotes.org/ICML2026/llm_nlp/deep_networks_learn_to_parse_uniform-depth_context-free_languages_from_local_sta/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.06065](https://arxiv.org/abs/2602.06065)  
 **代码**: https://github.com/jackparley/learn_to_parse  

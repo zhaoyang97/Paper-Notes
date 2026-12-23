@@ -14,8 +14,12 @@ tags:
   - "ZeST"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/mari_material_retrieval_integration_across_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaRI: Material Retrieval Integration across Domains
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/mari_material_retrieval_integration_across_domains/](https://papernotes.org/CVPR2025/self_supervised/mari_material_retrieval_integration_across_domains/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08111](https://arxiv.org/abs/2503.08111)  
 **代码**: [项目页面](https://jianhuiwemi.github.io/MaRI)  

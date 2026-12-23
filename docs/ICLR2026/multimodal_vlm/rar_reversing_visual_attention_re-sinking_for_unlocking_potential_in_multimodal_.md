@@ -13,8 +13,12 @@ tags:
   - "无参数稀疏化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/rar_reversing_visual_attention_re-sinking_for_unlocking_potential_in_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAR: Reversing Visual Attention Re-Sinking for Unlocking Potential in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/rar_reversing_visual_attention_re-sinking_for_unlocking_potential_in_multimodal_/](https://papernotes.org/ICLR2026/multimodal_vlm/rar_reversing_visual_attention_re-sinking_for_unlocking_potential_in_multimodal_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xTbFeDhdRG](https://openreview.net/forum?id=xTbFeDhdRG)  
 **代码**: 待确认  

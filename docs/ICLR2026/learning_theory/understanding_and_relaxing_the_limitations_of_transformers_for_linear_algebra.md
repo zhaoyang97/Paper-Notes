@@ -14,8 +14,12 @@ tags:
   - "OOD 泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/understanding_and_relaxing_the_limitations_of_transformers_for_linear_algebra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Relaxing the Limitations of Transformers for Linear Algebra
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/understanding_and_relaxing_the_limitations_of_transformers_for_linear_algebra/](https://papernotes.org/ICLR2026/learning_theory/understanding_and_relaxing_the_limitations_of_transformers_for_linear_algebra/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GBkRMi3qjD](https://openreview.net/forum?id=GBkRMi3qjD)  
 **代码**: 有（论文中提供，"release code here"）  

@@ -15,8 +15,12 @@ tags:
   - "无数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/eraselora_mllm-driven_foreground_exclusion_and_background_subtype_aggregation_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EraseLoRA: MLLM-Driven Foreground Exclusion and Background Subtype Aggregation for Dataset-Free Object Removal
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/eraselora_mllm-driven_foreground_exclusion_and_background_subtype_aggregation_fo/](https://papernotes.org/ECCV2026/multimodal_vlm/eraselora_mllm-driven_foreground_exclusion_and_background_subtype_aggregation_fo/)  
 **会议**: ECCV 2026  
 **arXiv**: [2512.21545](https://arxiv.org/abs/2512.21545)  
 **代码**: [https://shjo-april.github.io/EraseLoRA](https://shjo-april.github.io/EraseLoRA) (有)  

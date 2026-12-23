@@ -13,8 +13,12 @@ tags:
   - "图像分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Occlusion-Aware Seamless Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/](https://papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.02182](https://arxiv.org/abs/2407.02182)  
 **代码**: [https://github.com/yihong-97/OASS](https://github.com/yihong-97/OASS)  

@@ -13,8 +13,12 @@ tags:
   - "可微正运动学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPARK: Sim-ready Part-level Articulated Reconstruction with VLM Knowledge
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/](https://papernotes.org/CVPR2026/3d_generation/spark_sim-ready_part-level_articulated_reconstruction_with_vlm_knowledge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_SPARK_Sim-ready_Part-level_Articulated_Reconstruction_with_VLM_Knowledge_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://heyumeng.com/SPARK-web/）  

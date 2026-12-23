@@ -13,8 +13,12 @@ tags:
   - "自动驾驶感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/distilling_diffusion_models_to_efficient_3d_lidar_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Diffusion Models to Efficient 3D LiDAR Scene Completion
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/distilling_diffusion_models_to_efficient_3d_lidar_scene_completion/](https://papernotes.org/ICCV2025/autonomous_driving/distilling_diffusion_models_to_efficient_3d_lidar_scene_completion/)  
 **会议**: ICCV 2025 (Oral)  
 **arXiv**: [2412.03515](https://arxiv.org/abs/2412.03515)  
 **代码**: [https://github.com/happyw1nd/ScoreLiDAR](https://github.com/happyw1nd/ScoreLiDAR)  

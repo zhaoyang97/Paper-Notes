@@ -13,8 +13,12 @@ tags:
   - "2D姿态建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/x-dancer_expressive_music_to_human_dance_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-Dancer: Expressive Music to Human Dance Video Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/x-dancer_expressive_music_to_human_dance_video_generation/](https://papernotes.org/ICCV2025/video_generation/x-dancer_expressive_music_to_human_dance_video_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.17414](https://arxiv.org/abs/2502.17414)  
 **代码**: [https://zeyuan-chen.com/X-Dancer/](https://zeyuan-chen.com/X-Dancer/) (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "long context"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/dac_prompt_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAC: A Dynamic Attention-aware Approach for Task-Agnostic Prompt Compression
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/dac_prompt_compression/](https://papernotes.org/ACL2025/model_compression/dac_prompt_compression/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.11942](https://arxiv.org/abs/2507.11942)  
 **代码**: [https://github.com/QQQ-yi/DAC](https://github.com/QQQ-yi/DAC)  

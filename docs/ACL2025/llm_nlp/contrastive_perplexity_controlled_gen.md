@@ -13,8 +13,12 @@ tags:
   - "硬负样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/contrastive_perplexity_controlled_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Perplexity for Controlled Generation: An Application in Detoxifying Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/contrastive_perplexity_controlled_gen/](https://papernotes.org/ACL2025/llm_nlp/contrastive_perplexity_controlled_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2401.08491](https://arxiv.org/abs/2401.08491)  
 **代码**: [https://github.com/SAP-samples/acl2025-contrastive-perplexity/](https://github.com/SAP-samples/acl2025-contrastive-perplexity/)  

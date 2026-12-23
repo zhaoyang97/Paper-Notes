@@ -13,8 +13,12 @@ tags:
   - "硬件选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/fuel_unveiling_environmental_impacts_of_llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FUEL: Unveiling Environmental Impacts of Large Language Model Serving: A Functional Unit View
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/fuel_unveiling_environmental_impacts_of_llm_serving/](https://papernotes.org/ACL2025/llm_efficiency/fuel_unveiling_environmental_impacts_of_llm_serving/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11256](https://arxiv.org/abs/2502.11256)  
 **代码**: [https://github.com/jojacola/FUEL](https://github.com/jojacola/FUEL)  

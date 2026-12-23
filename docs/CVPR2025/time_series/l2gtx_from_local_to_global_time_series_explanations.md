@@ -13,8 +13,12 @@ tags:
   - "event-based explanations"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/time_series/l2gtx_from_local_to_global_time_series_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L2GTX: From Local to Global Time Series Explanations
 
+**网页版**: [https://papernotes.org/CVPR2025/time_series/l2gtx_from_local_to_global_time_series_explanations/](https://papernotes.org/CVPR2025/time_series/l2gtx_from_local_to_global_time_series_explanations/)  
 **会议**: CVPR2025 (xAI-2026 / Springer proceedings)  
 **arXiv**: [2603.13065](https://arxiv.org/abs/2603.13065)  
 **代码**: 无  

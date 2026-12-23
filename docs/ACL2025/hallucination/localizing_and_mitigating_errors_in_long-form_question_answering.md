@@ -12,8 +12,12 @@ tags:
   - "答案精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/localizing_and_mitigating_errors_in_long-form_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-grained Hallucination Detection and Mitigation in Long-form Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/localizing_and_mitigating_errors_in_long-form_question_answering/](https://papernotes.org/ACL2025/hallucination/localizing_and_mitigating_errors_in_long-form_question_answering/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2407.11930](https://arxiv.org/abs/2407.11930)  
 **代码**: 有（论文提供）  

@@ -13,8 +13,12 @@ tags:
   - "robust evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/mmmu_pro_robust_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/mmmu_pro_robust_benchmark/](https://papernotes.org/ACL2025/multimodal_vlm/mmmu_pro_robust_benchmark/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.02813](https://arxiv.org/abs/2409.02813)  
 **代码**: [https://mmmu-benchmark.github.io/#leaderboard](https://mmmu-benchmark.github.io/#leaderboard)  

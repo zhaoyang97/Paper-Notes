@@ -13,8 +13,12 @@ tags:
   - "分类器引导采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/conditionally_site-independent_neural_evolution_of_antibody_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoSiNE: 条件位点独立的抗体序列神经进化模型
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/conditionally_site-independent_neural_evolution_of_antibody_sequences/](https://papernotes.org/ICML2026/computational_biology/conditionally_site-independent_neural_evolution_of_antibody_sequences/)  
 **会议**: ICML2026  
 **arXiv**: [2602.18982](https://arxiv.org/abs/2602.18982)  
 **代码**: https://github.com/thematrixmaster/cosine  

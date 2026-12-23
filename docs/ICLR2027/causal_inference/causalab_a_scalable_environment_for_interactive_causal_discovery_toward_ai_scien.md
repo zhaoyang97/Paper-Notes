@@ -13,8 +13,12 @@ tags:
   - "机制恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CausaLab: A Scalable Environment for Interactive Causal Discovery Toward AI Scientists
 
+**网页版**: [https://papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/](https://papernotes.org/ICLR2027/causal_inference/causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.26029](https://arxiv.org/abs/2605.26029)  
 **OpenReview**: [https://openreview.net/forum?id=9IGzOUlbcS](https://openreview.net/forum?id=9IGzOUlbcS)  

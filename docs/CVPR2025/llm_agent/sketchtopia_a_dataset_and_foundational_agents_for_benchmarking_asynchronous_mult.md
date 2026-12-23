@@ -13,8 +13,12 @@ tags:
   - "Agent评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/sketchtopia_a_dataset_and_foundational_agents_for_benchmarking_asynchronous_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sketchtopia: A Dataset and Foundational Agents for Benchmarking Asynchronous Multimodal Communication with Iconic Feedback
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/sketchtopia_a_dataset_and_foundational_agents_for_benchmarking_asynchronous_mult/](https://papernotes.org/CVPR2025/llm_agent/sketchtopia_a_dataset_and_foundational_agents_for_benchmarking_asynchronous_mult/)  
 **会议**: CVPR 2025  
 **代码**: [https://sketchtopia25.github.io/](https://sketchtopia25.github.io/)  
 **领域**: LLM Agent  

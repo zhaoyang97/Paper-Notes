@@ -12,8 +12,12 @@ tags:
   - "单调投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/atc_aggregate-then-calibrate_for_human-centered_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AtC: Aggregate-then-Calibrate for Human-centered Assessment
 
+**网页版**: [https://papernotes.org/ICLR2026/others/atc_aggregate-then-calibrate_for_human-centered_assessment/](https://papernotes.org/ICLR2026/others/atc_aggregate-then-calibrate_for_human-centered_assessment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XNbVoi9mfr](https://openreview.net/forum?id=XNbVoi9mfr)  
 **代码**: 待确认  

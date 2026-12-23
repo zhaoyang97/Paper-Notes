@@ -13,8 +13,12 @@ tags:
   - "预测方差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/tessar_geometry-aware_active_regression_via_dynamic_voronoi_tessellation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TESSAR: Geometry-Aware Active Regression via Dynamic Voronoi Tessellation
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/tessar_geometry-aware_active_regression_via_dynamic_voronoi_tessellation/](https://papernotes.org/ICLR2026/learning_theory/tessar_geometry-aware_active_regression_via_dynamic_voronoi_tessellation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mhfbu9von5](https://openreview.net/forum?id=mhfbu9von5)  
 **领域**: 主动学习 / 回归理论  

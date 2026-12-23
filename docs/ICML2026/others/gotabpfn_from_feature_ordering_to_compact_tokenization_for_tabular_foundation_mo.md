@@ -12,8 +12,12 @@ tags:
   - "子单元压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/gotabpfn_from_feature_ordering_to_compact_tokenization_for_tabular_foundation_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOTabPFN: From Feature Ordering to Compact Tokenization for Tabular Foundation Models on High-Dimensional Data
 
+**网页版**: [https://papernotes.org/ICML2026/others/gotabpfn_from_feature_ordering_to_compact_tokenization_for_tabular_foundation_mo/](https://papernotes.org/ICML2026/others/gotabpfn_from_feature_ordering_to_compact_tokenization_for_tabular_foundation_mo/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.05441](https://arxiv.org/abs/2606.05441)  
 **代码**: 待确认  

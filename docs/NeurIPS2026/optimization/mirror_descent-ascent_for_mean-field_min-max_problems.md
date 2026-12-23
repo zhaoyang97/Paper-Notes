@@ -13,8 +13,12 @@ tags:
   - "纳什均衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/mirror_descent-ascent_for_mean-field_min-max_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mirror Descent-Ascent for mean-field min-max problems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/mirror_descent-ascent_for_mean-field_min-max_problems/](https://papernotes.org/NeurIPS2026/optimization/mirror_descent-ascent_for_mean-field_min-max_problems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2402.08106](https://arxiv.org/abs/2402.08106)  
 **领域**: 优化算法 / Optimization  

@@ -13,8 +13,12 @@ tags:
   - "多模态评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/when_vision-language_models_judge_without_seeing_exposing_informativeness_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Vision-Language Models Judge Without Seeing: Exposing Informativeness Bias
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/when_vision-language_models_judge_without_seeing_exposing_informativeness_bias/](https://papernotes.org/ACL2026/llm_evaluation/when_vision-language_models_judge_without_seeing_exposing_informativeness_bias/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17768](https://arxiv.org/abs/2604.17768)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "LLM-as-Teacher"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/educationq_evaluating_llms_teaching_capabilities_through_multi-agent_dialogue_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EducationQ: Evaluating LLMs' Teaching Capabilities Through Multi-Agent Dialogue Framework
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/educationq_evaluating_llms_teaching_capabilities_through_multi-agent_dialogue_fr/](https://papernotes.org/ACL2025/llm_evaluation/educationq_evaluating_llms_teaching_capabilities_through_multi-agent_dialogue_fr/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.14928](https://arxiv.org/abs/2504.14928)  
 **代码**: [github](https://github.com/SunriserFuture/EducationQ)  

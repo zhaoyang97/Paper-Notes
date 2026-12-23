@@ -13,8 +13,12 @@ tags:
   - "局部异常定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/klip_localized_distribution_shift_detection_via_kl-divergence_with_diffusion_pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KLIP: localized distribution shift detection via KL-divergence with diffusion priors in Inverse Problems
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/klip_localized_distribution_shift_detection_via_kl-divergence_with_diffusion_pri/](https://papernotes.org/CVPR2026/medical_imaging/klip_localized_distribution_shift_detection_via_kl-divergence_with_diffusion_pri/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.31596](https://arxiv.org/abs/2605.31596)  
 **代码**: https://github.com/voilalab/KLIP (有)  

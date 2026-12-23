@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/dynamic_gaussian_splatting_from_defocused_and_motion-blurred_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Gaussian Splatting from Defocused and Motion-blurred Monocular Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/dynamic_gaussian_splatting_from_defocused_and_motion-blurred_monocular_videos/](https://papernotes.org/NeurIPS2025/3d_reconstruction/dynamic_gaussian_splatting_from_defocused_and_motion-blurred_monocular_videos/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10691](https://arxiv.org/abs/2510.10691)  
 **代码**: [hhhddddddd/dydeblur](https://github.com/hhhddddddd/dydeblur)  

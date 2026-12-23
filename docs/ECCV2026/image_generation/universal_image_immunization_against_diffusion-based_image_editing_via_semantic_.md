@@ -13,8 +13,12 @@ tags:
   - "交叉注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/universal_image_immunization_against_diffusion-based_image_editing_via_semantic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Image Immunization against Diffusion-based Image Editing via Semantic Injection
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/universal_image_immunization_against_diffusion-based_image_editing_via_semantic_/](https://papernotes.org/ECCV2026/image_generation/universal_image_immunization_against_diffusion-based_image_editing_via_semantic_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2602.14679](https://arxiv.org/abs/2602.14679)  
 **代码**: [https://ChanhuiLee1111.github.io/Universal-Immunization](https://ChanhuiLee1111.github.io/Universal-Immunization)  

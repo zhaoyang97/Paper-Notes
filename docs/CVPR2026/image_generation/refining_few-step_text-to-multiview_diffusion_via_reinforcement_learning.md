@@ -13,8 +13,12 @@ tags:
   - "跨视图一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/refining_few-step_text-to-multiview_diffusion_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refining Few-Step Text-to-Multiview Diffusion via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/refining_few-step_text-to-multiview_diffusion_via_reinforcement_learning/](https://papernotes.org/CVPR2026/image_generation/refining_few-step_text-to-multiview_diffusion_via_reinforcement_learning/)  
 **会议**: CVPR2026  
 **arXiv**: [2505.20107](https://arxiv.org/abs/2505.20107)  
 **代码**: [ZiyiZhang27/MVC-ZigAL](https://github.com/ZiyiZhang27/MVC-ZigAL)  

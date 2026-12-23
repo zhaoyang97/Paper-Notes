@@ -12,8 +12,12 @@ tags:
   - "透视-全景匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/hypevpr_exploring_hyperbolic_space_for_perspective_to_equirectangular_visual_pla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HypeVPR: Exploring Hyperbolic Space for Perspective to Equirectangular Visual Place Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/others/hypevpr_exploring_hyperbolic_space_for_perspective_to_equirectangular_visual_pla/](https://papernotes.org/CVPR2026/others/hypevpr_exploring_hyperbolic_space_for_perspective_to_equirectangular_visual_pla/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.04764](https://arxiv.org/abs/2506.04764)  
 **代码**: [https://suhan-woo.github.io/HypeVPR/](https://suhan-woo.github.io/HypeVPR/) (Project Page)  

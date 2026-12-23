@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/recad_reinforcement_learning_enhanced_parametric_cad_model_generation_with_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCAD: Reinforcement Learning Enhanced Parametric CAD Model Generation with Vision-Language Models
+
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/recad_reinforcement_learning_enhanced_parametric_cad_model_generation_with_visio/](https://papernotes.org/AAAI2026/multimodal_vlm/recad_reinforcement_learning_enhanced_parametric_cad_model_generation_with_visio/)  
 
 | 信息 | 内容 |
 |------|------|

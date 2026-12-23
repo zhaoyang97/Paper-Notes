@@ -13,8 +13,12 @@ tags:
   - "激活操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal and Interpretable Structures in LLM Compositional Tasks
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks/](https://papernotes.org/ICLR2027/interpretability/causal_and_interpretable_structures_in_llm_compositional_tasks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35970](https://arxiv.org/abs/2609.35970)  
 **领域**: 可解释性  

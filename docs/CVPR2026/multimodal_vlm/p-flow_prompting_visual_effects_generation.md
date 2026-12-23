@@ -13,8 +13,12 @@ tags:
   - "VLM 引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/p-flow_prompting_visual_effects_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P-Flow: Prompting Visual Effects Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/p-flow_prompting_visual_effects_generation/](https://papernotes.org/CVPR2026/multimodal_vlm/p-flow_prompting_visual_effects_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_P-Flow_Prompting_Visual_Effects_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/showlab/P-Flow  

@@ -13,8 +13,12 @@ tags:
   - "LoRA注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_generation/dreamrunner_fine-grained_compositional_story-to-video_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamRunner: Fine-Grained Compositional Story-to-Video Generation with Retrieval-Augmented Motion Adaptation
 
+**网页版**: [https://papernotes.org/AAAI2026/video_generation/dreamrunner_fine-grained_compositional_story-to-video_genera/](https://papernotes.org/AAAI2026/video_generation/dreamrunner_fine-grained_compositional_story-to-video_genera/)  
 **会议**: AAAI 2026  
 **arXiv**: [2411.16657](https://arxiv.org/abs/2411.16657)  
 **代码**: 未公开  

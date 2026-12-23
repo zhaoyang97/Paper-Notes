@@ -13,8 +13,12 @@ tags:
   - "分区求解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/divide_harmonize_then_conquer_it_shooting_multi-commodity_flow_problems_with_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide, Harmonize, Then Conquer It: Shooting Multi-Commodity Flow Problems with Multimodal Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/divide_harmonize_then_conquer_it_shooting_multi-commodity_flow_problems_with_mul/](https://papernotes.org/ICLR2026/reinforcement_learning/divide_harmonize_then_conquer_it_shooting_multi-commodity_flow_problems_with_mul/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.11057](https://arxiv.org/abs/2602.11057)  
 **代码**: [GitHub](https://github.com/Y-debug-sys/Pram)  

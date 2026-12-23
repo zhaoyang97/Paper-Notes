@@ -13,8 +13,12 @@ tags:
   - "SoftAdaLN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/adapting_a_pre-trained_single-cell_foundation_model_to_spatial_gene_expression_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HINGE: Adapting a Pre-trained Single-Cell Foundation Model to Spatial Gene Expression Generation from Histology Images
 
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/adapting_a_pre-trained_single-cell_foundation_model_to_spatial_gene_expression_g/](https://papernotes.org/CVPR2026/computational_biology/adapting_a_pre-trained_single-cell_foundation_model_to_spatial_gene_expression_g/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19766](https://arxiv.org/abs/2603.19766)  
 **代码**: [https://github.com/donghaifang/HINGE](https://github.com/donghaifang/HINGE)  

@@ -13,8 +13,12 @@ tags:
   - "推理时搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/test-time_alignment_for_large_language_models_via_textual_model_predictive_contr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Alignment for Large Language Models via Textual Model Predictive Control
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/test-time_alignment_for_large_language_models_via_textual_model_predictive_contr/](https://papernotes.org/ICLR2026/llm_alignment/test-time_alignment_for_large_language_models_via_textual_model_predictive_contr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DsS3xRPSs5](https://openreview.net/forum?id=DsS3xRPSs5)  
 **论文**: [Project Page](https://rl-bandits-lab.github.io/TMPC/)  

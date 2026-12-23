@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/ermoe_eigen-reparameterized_mixture-of-experts_for_stable_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ERMoE: Eigen-Reparameterized Mixture-of-Experts for Stable Routing and Interpretable Specialization
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/ermoe_eigen-reparameterized_mixture-of-experts_for_stable_routing/](https://papernotes.org/CVPR2026/interpretability/ermoe_eigen-reparameterized_mixture-of-experts_for_stable_routing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.10971](https://arxiv.org/abs/2511.10971)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/right_now_wrong_then_non-stationary_direct_preference_optimization_under_prefere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Right Now, Wrong Then: Non-Stationary Direct Preference Optimization under Preference Drift
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/right_now_wrong_then_non-stationary_direct_preference_optimization_under_prefere/](https://papernotes.org/ICML2025/optimization/right_now_wrong_then_non-stationary_direct_preference_optimization_under_prefere/)  
 **会议**: ICML 2025  
 **arXiv**: [2407.18676](https://arxiv.org/abs/2407.18676)  
 **代码**: 有（论文中提及提供代码，具体链接见论文脚注）  

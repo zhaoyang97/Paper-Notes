@@ -13,8 +13,12 @@ tags:
   - "训练期推断对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAVEN: Real-time Autoregressive Video Extrapolation with Consistency-model GRPO
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/](https://papernotes.org/NeurIPS2026/video_generation/raven_real-time_autoregressive_video_extrapolation_with_consistency-model_grpo/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15190](https://arxiv.org/abs/2605.15190)  
 **论文**: [https://arxiv.org/abs/2605.15190](https://arxiv.org/abs/2605.15190)  

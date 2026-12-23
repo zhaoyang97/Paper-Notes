@@ -13,8 +13,12 @@ tags:
   - "Markov Random Field"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/adaptive_frontier_exploration_on_graphs_with_applications_to_network-based_disea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Frontier Exploration on Graphs with Applications to Network-Based Disease Testing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/adaptive_frontier_exploration_on_graphs_with_applications_to_network-based_disea/](https://papernotes.org/NeurIPS2025/robotics/adaptive_frontier_exploration_on_graphs_with_applications_to_network-based_disea/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21671](https://arxiv.org/abs/2505.21671)  
 **代码**: 无  

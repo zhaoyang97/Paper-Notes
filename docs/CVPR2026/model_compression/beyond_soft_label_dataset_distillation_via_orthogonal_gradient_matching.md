@@ -13,8 +13,12 @@ tags:
   - "ImageNet-1K"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/beyond_soft_label_dataset_distillation_via_orthogonal_gradient_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Soft Label: Dataset Distillation via Orthogonal Gradient Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/beyond_soft_label_dataset_distillation_via_orthogonal_gradient_matching/](https://papernotes.org/CVPR2026/model_compression/beyond_soft_label_dataset_distillation_via_orthogonal_gradient_matching/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bo_Beyond_Soft_Label_Dataset_Distillation_via_Orthogonal_Gradient_Matching_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  

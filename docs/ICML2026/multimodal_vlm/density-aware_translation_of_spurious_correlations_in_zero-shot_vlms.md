@@ -13,8 +13,12 @@ tags:
   - "组鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/density-aware_translation_of_spurious_correlations_in_zero-shot_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Density-Aware Translation of Spurious Correlations in Zero-Shot VLMs
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/density-aware_translation_of_spurious_correlations_in_zero-shot_vlms/](https://papernotes.org/ICML2026/multimodal_vlm/density-aware_translation_of_spurious_correlations_in_zero-shot_vlms/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01710](https://arxiv.org/abs/2606.01710)  
 **代码**: https://github.com/AfsanehEB/DAT  

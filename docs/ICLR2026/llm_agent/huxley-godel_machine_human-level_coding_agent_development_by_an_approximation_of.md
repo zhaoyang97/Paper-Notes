@@ -13,8 +13,12 @@ tags:
   - "Gödel Machine"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/huxley-godel_machine_human-level_coding_agent_development_by_an_approximation_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/huxley-godel_machine_human-level_coding_agent_development_by_an_approximation_of/](https://papernotes.org/ICLR2026/llm_agent/huxley-godel_machine_human-level_coding_agent_development_by_an_approximation_of/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T0EiEuhOOL](https://openreview.net/forum?id=T0EiEuhOOL)  
 **代码**: https://github.com/metauto-ai/HGM  

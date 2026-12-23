@@ -14,8 +14,12 @@ tags:
   - "LLM 代理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/learning_to_lie_adversarial_attacks_on_human-ai_teams_and_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Lie: Adversarial Attacks on Human-AI Teams and LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/learning_to_lie_adversarial_attacks_on_human-ai_teams_and_llms/](https://papernotes.org/ICLR2026/llm_safety/learning_to_lie_adversarial_attacks_on_human-ai_teams_and_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Lqt5weP0Gr](https://openreview.net/forum?id=Lqt5weP0Gr)  
 **代码**: 待确认  

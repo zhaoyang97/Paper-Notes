@@ -7,7 +7,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/virne_a_comprehensive_benchmark_for_rl-based_network_resource_allocation_in_nfv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Virne: A Comprehensive Benchmark for RL-based Network Resource Allocation in NFV
+
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/virne_a_comprehensive_benchmark_for_rl-based_network_resource_allocation_in_nfv/](https://papernotes.org/ICLR2026/reinforcement_learning/virne_a_comprehensive_benchmark_for_rl-based_network_resource_allocation_in_nfv/)  
 
 ## 论文信息
 - **会议**: ICLR 2026

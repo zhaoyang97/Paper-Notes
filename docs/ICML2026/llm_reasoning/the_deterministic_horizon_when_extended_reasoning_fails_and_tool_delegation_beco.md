@@ -13,8 +13,12 @@ tags:
   - "状态追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/the_deterministic_horizon_when_extended_reasoning_fails_and_tool_delegation_beco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Deterministic Horizon: When Extended Reasoning Fails and Tool Delegation Becomes Necessary
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/the_deterministic_horizon_when_extended_reasoning_fails_and_tool_delegation_beco/](https://papernotes.org/ICML2026/llm_reasoning/the_deterministic_horizon_when_extended_reasoning_fails_and_tool_delegation_beco/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00376](https://arxiv.org/abs/2606.00376)  
 **代码**: 待确认  

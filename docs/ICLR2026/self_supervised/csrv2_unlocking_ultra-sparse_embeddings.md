@@ -13,8 +13,12 @@ tags:
   - "检索效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/csrv2_unlocking_ultra-sparse_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSRv2: Unlocking Ultra-Sparse Embeddings
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/csrv2_unlocking_ultra-sparse_embeddings/](https://papernotes.org/ICLR2026/self_supervised/csrv2_unlocking_ultra-sparse_embeddings/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CTpQW4yMUL](https://openreview.net/forum?id=CTpQW4yMUL)  
 **代码**: https://github.com/Y-Research-SBU/CSRv2  

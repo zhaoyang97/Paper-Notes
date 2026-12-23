@@ -13,8 +13,12 @@ tags:
   - "离线校验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/toolace-mt_non-autoregressive_generation_for_agentic_multi-turn_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolACE-MT: Non-Autoregressive Generation for Agentic Multi-Turn Interaction
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/toolace-mt_non-autoregressive_generation_for_agentic_multi-turn_interaction/](https://papernotes.org/ICLR2026/llm_agent/toolace-mt_non-autoregressive_generation_for_agentic_multi-turn_interaction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KznJt9Fhjc](https://openreview.net/forum?id=KznJt9Fhjc)  
 **代码**: 无  

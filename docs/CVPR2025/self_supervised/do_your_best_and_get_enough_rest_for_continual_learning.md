@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/do_your_best_and_get_enough_rest_for_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Your Best and Get Enough Rest for Continual Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/do_your_best_and_get_enough_rest_for_continual_learning/](https://papernotes.org/CVPR2025/self_supervised/do_your_best_and_get_enough_rest_for_continual_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18371](https://arxiv.org/abs/2503.18371)  
 **代码**: [https://github.com/hankyul2/ViewBatchModel](https://github.com/hankyul2/ViewBatchModel)  

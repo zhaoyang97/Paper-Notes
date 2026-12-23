@@ -13,8 +13,12 @@ tags:
   - "模型架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/ladder-residual_parallelism-aware_architecture_for_accelerating_large_model_infe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ladder Residual: Parallelism-Aware Architecture for Accelerating Large Model Inference
 
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/ladder-residual_parallelism-aware_architecture_for_accelerating_large_model_infe/](https://papernotes.org/ICML2025/llm_efficiency/ladder-residual_parallelism-aware_architecture_for_accelerating_large_model_infe/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.06589](https://arxiv.org/abs/2501.06589)  
 **代码**: 无（基于 gpt-fast 实现）  

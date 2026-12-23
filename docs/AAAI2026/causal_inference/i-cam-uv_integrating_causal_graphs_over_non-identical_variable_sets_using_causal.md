@@ -14,8 +14,12 @@ tags:
   - "combinatorial search"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/causal_inference/i-cam-uv_integrating_causal_graphs_over_non-identical_variable_sets_using_causal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I-CAM-UV: Integrating Causal Graphs over Non-Identical Variable Sets Using Causal Additive Models with Unobserved Variables
 
+**网页版**: [https://papernotes.org/AAAI2026/causal_inference/i-cam-uv_integrating_causal_graphs_over_non-identical_variable_sets_using_causal/](https://papernotes.org/AAAI2026/causal_inference/i-cam-uv_integrating_causal_graphs_over_non-identical_variable_sets_using_causal/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.03207](https://arxiv.org/abs/2603.03207)  
 **代码**: 未公开  

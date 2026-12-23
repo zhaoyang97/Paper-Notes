@@ -7,7 +7,12 @@ tags:
   - "VLM Reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/benchmarking_multimodal_mathematical_reasoning_with_explicit_visual_dependency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Multimodal Mathematical Reasoning with Explicit Visual Dependency
+
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/benchmarking_multimodal_mathematical_reasoning_with_explicit_visual_dependency/](https://papernotes.org/NeurIPS2026/vlm_reasoning/benchmarking_multimodal_mathematical_reasoning_with_explicit_visual_dependency/)  
 
 ## 论文速览
 

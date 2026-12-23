@@ -13,8 +13,12 @@ tags:
   - "任务泛化坍缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/wemmu_enhanced_bridging_of_vision-language_models_and_diffusion_models_via_noisy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeMMU: Enhanced Bridging of Vision-Language Models and Diffusion Models via Noisy Query Tokens
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/wemmu_enhanced_bridging_of_vision-language_models_and_diffusion_models_via_noisy/](https://papernotes.org/CVPR2026/multimodal_vlm/wemmu_enhanced_bridging_of_vision-language_models_and_diffusion_models_via_noisy/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_WeMMU_Enhanced_Bridging_of_Vision-Language_Models_and_Diffusion_Models_via_CVPR_2026_paper.html)  
 **代码**: 待确认  

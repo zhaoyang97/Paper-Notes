@@ -13,8 +13,12 @@ tags:
   - "世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/evlp_learning_unified_embodied_vision-language_planner_with_reinforced_supervise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVLP: Learning Unified Embodied Vision-Language Planner with Reinforced Supervised Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/evlp_learning_unified_embodied_vision-language_planner_with_reinforced_supervise/](https://papernotes.org/ICLR2026/robotics/evlp_learning_unified_embodied_vision-language_planner_with_reinforced_supervise/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eJcCW9oNfH](https://openreview.net/forum?id=eJcCW9oNfH)  
 **代码**: 待确认  

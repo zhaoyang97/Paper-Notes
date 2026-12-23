@@ -13,8 +13,12 @@ tags:
   - "联邦学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/understanding_the_robustness_of_distributed_self-supervised_learning_frameworks_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Robustness of Distributed Self-Supervised Learning Frameworks Against Non-IID Data
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/understanding_the_robustness_of_distributed_self-supervised_learning_frameworks_/](https://papernotes.org/ICLR2026/self_supervised/understanding_the_robustness_of_distributed_self-supervised_learning_frameworks_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c3yt5VSZPQ](https://openreview.net/forum?id=c3yt5VSZPQ)  
 **代码**: https://github.com/xuanyuLawrence/FedMAR-DecMAR  

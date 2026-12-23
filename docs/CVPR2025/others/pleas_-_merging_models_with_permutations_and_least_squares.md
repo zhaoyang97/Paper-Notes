@@ -12,8 +12,12 @@ tags:
   - "特征蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/pleas_-_merging_models_with_permutations_and_least_squares/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLeaS: Merging Models with Permutations and Least Squares
 
+**网页版**: [https://papernotes.org/CVPR2025/others/pleas_-_merging_models_with_permutations_and_least_squares/](https://papernotes.org/CVPR2025/others/pleas_-_merging_models_with_permutations_and_least_squares/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.02447](https://arxiv.org/abs/2407.02447)  
 **代码**: [https://github.com/SewoongLab/PLeaS-Merging](https://github.com/SewoongLab/PLeaS-Merging)  

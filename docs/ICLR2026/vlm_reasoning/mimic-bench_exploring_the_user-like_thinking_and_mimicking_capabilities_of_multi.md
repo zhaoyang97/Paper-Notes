@@ -14,8 +14,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mimic-bench_exploring_the_user-like_thinking_and_mimicking_capabilities_of_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIMIC-Bench: Exploring the User-Like Thinking and Mimicking Capabilities of Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mimic-bench_exploring_the_user-like_thinking_and_mimicking_capabilities_of_multi/](https://papernotes.org/ICLR2026/vlm_reasoning/mimic-bench_exploring_the_user-like_thinking_and_mimicking_capabilities_of_multi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=J7wc4G6woS](https://openreview.net/forum?id=J7wc4G6woS)  
 **代码**: 待公开（论文发表后释出 MIMIC-Data / MIMIC-Bench / MIMIC-Chat）  

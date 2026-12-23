@@ -14,8 +14,12 @@ tags:
   - "数据生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/detective_sam_adaptive_ai-image_forgery_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detective SAM: Adaptive AI-Image Forgery Localization
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/detective_sam_adaptive_ai-image_forgery_localization/](https://papernotes.org/ICLR2026/segmentation/detective_sam_adaptive_ai-image_forgery_localization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GKJHPHNFIx](https://openreview.net/forum?id=GKJHPHNFIx)  
 **代码**: 已开源（GitHub，含预训练权重 + AutoEditForge + 评测脚本）  

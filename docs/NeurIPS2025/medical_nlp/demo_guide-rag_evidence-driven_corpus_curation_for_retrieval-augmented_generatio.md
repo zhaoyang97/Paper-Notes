@@ -13,8 +13,12 @@ tags:
   - "临床问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/demo_guide-rag_evidence-driven_corpus_curation_for_retrieval-augmented_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demo: Guide-RAG: Evidence-Driven Corpus Curation for Retrieval-Augmented Generation in Long COVID
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/demo_guide-rag_evidence-driven_corpus_curation_for_retrieval-augmented_generatio/](https://papernotes.org/NeurIPS2025/medical_nlp/demo_guide-rag_evidence-driven_corpus_curation_for_retrieval-augmented_generatio/)  
 **会议**: NeurIPS 2025 (GenAI for Health Workshop)  
 **arXiv**: [2510.15782](https://arxiv.org/abs/2510.15782)  
 **代码**: 无  

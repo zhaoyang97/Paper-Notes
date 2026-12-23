@@ -13,8 +13,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/ie-srgs_an_internal-external_knowledge_fusion_framework_for_high-fidelity_3d_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IE-SRGS: An Internal-External Knowledge Fusion Framework for High-Fidelity 3D Gaussian Splatting Super-Resolution
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/ie-srgs_an_internal-external_knowledge_fusion_framework_for_high-fidelity_3d_gau/](https://papernotes.org/AAAI2026/3d_reconstruction/ie-srgs_an_internal-external_knowledge_fusion_framework_for_high-fidelity_3d_gau/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.22233](https://arxiv.org/abs/2511.22233)  
 **代码**: 未公开（审稿后释放）  

@@ -13,8 +13,12 @@ tags:
   - "深度伪造防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/dia_the_adversarial_exposure_of_deterministic_inversion_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIA: The Adversarial Exposure of Deterministic Inversion in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/dia_the_adversarial_exposure_of_deterministic_inversion_in_diffusion_models/](https://papernotes.org/ICCV2025/image_generation/dia_the_adversarial_exposure_of_deterministic_inversion_in_diffusion_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.00778](https://arxiv.org/abs/2510.00778)  
 **代码**: [https://anonymous.4open.science/r/DIA-13419/](https://anonymous.4open.science/r/DIA-13419/)  

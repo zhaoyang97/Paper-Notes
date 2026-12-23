@@ -13,8 +13,12 @@ tags:
   - "阈值校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/badscientist_can_a_research_agent_write_convincing_but_unsound_papers_that_fool_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BadScientist: Can a Research Agent Write Convincing but Unsound Papers that Fool LLM Reviewers?
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/badscientist_can_a_research_agent_write_convincing_but_unsound_papers_that_fool_/](https://papernotes.org/ACL2026/llm_evaluation/badscientist_can_a_research_agent_write_convincing_but_unsound_papers_that_fool_/)  
 **会议**: ACL2026  
 **arXiv**: [2510.18003](https://arxiv.org/abs/2510.18003)  
 **代码**: [项目主页 bad-scientist.github.io](https://bad-scientist.github.io)  

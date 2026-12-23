@@ -13,8 +13,12 @@ tags:
   - "校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/the_illusion_of_progress_a_critical_look_at_testtime_adaptat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Illusion of Progress? A Critical Look at Test-Time Adaptation for Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/the_illusion_of_progress_a_critical_look_at_testtime_adaptat/](https://papernotes.org/NeurIPS2025/multimodal_vlm/the_illusion_of_progress_a_critical_look_at_testtime_adaptat/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.24000](https://arxiv.org/abs/2506.24000)  
 **代码**: [https://github.com/TomSheng21/tta-vlm](https://github.com/TomSheng21/tta-vlm)  

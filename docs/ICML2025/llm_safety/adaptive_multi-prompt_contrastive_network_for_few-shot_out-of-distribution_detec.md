@@ -14,8 +14,12 @@ tags:
   - "自适应阈值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Multi-prompt Contrastive Network for Few-shot Out-of-distribution Detection
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/](https://papernotes.org/ICML2025/llm_safety/adaptive_multi-prompt_contrastive_network_for_few-shot_out-of-distribution_detec/)  
 **会议**: ICML2025  
 **arXiv**: [2506.17633](https://arxiv.org/abs/2506.17633)  
 **代码**: GitHub（作者声明开源）  

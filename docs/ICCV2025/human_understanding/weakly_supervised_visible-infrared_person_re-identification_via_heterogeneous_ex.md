@@ -13,8 +13,12 @@ tags:
   - "协同一致性学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/weakly_supervised_visible-infrared_person_re-identification_via_heterogeneous_ex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weakly Supervised Visible-Infrared Person Re-Identification via Heterogeneous Expert Collaborative Consistency Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/weakly_supervised_visible-infrared_person_re-identification_via_heterogeneous_ex/](https://papernotes.org/ICCV2025/human_understanding/weakly_supervised_visible-infrared_person_re-identification_via_heterogeneous_ex/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.12942](https://arxiv.org/abs/2507.12942)  
 **代码**: [GitHub](https://github.com/KongLingqi2333/WSL-VIReID)  

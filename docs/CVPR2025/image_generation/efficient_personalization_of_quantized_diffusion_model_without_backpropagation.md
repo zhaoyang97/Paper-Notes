@@ -13,8 +13,12 @@ tags:
   - "边缘设备"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/efficient_personalization_of_quantized_diffusion_model_without_backpropagation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Personalization of Quantized Diffusion Model without Backpropagation (ZOODiP)
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/efficient_personalization_of_quantized_diffusion_model_without_backpropagation/](https://papernotes.org/CVPR2025/image_generation/efficient_personalization_of_quantized_diffusion_model_without_backpropagation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14868](https://arxiv.org/abs/2503.14868)  
 **代码**: [https://github.com/ignoww/ZOODiP_project](https://github.com/ignoww/ZOODiP_project)  

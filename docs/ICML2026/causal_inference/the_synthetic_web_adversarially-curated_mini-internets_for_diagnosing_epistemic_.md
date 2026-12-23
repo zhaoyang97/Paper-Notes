@@ -13,8 +13,12 @@ tags:
   - "认知谦逊"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Synthetic Web: Adversarially-Curated Mini-Internets for Diagnosing Epistemic Weaknesses of Language Agents
 
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_/](https://papernotes.org/ICML2026/causal_inference/the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.00801](https://arxiv.org/abs/2603.00801)  
 **代码**: 无 (论文未提供)  

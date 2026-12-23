@@ -13,8 +13,12 @@ tags:
   - "神经元恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_efficiency/hierarchical_safety_realignment_lightweight_restoration_of_safety_in_pruned_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Safety Realignment: Lightweight Restoration of Safety in Pruned Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_efficiency/hierarchical_safety_realignment_lightweight_restoration_of_safety_in_pruned_larg/](https://papernotes.org/ACL2025/vlm_efficiency/hierarchical_safety_realignment_lightweight_restoration_of_safety_in_pruned_larg/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.16104](https://arxiv.org/abs/2505.16104)  
 **作者**: Yue Li, Xin Yi, Dongsheng Shi, Gerard de Melo, Xiaoling Wang, Linlin Wang (华东师范大学, HPI/波茨坦大学)

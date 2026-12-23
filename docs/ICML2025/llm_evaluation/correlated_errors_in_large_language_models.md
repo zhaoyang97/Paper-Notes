@@ -13,8 +13,12 @@ tags:
   - "劳动力市场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/correlated_errors_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correlated Errors in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/correlated_errors_in_large_language_models/](https://papernotes.org/ICML2025/llm_evaluation/correlated_errors_in_large_language_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.07962](https://arxiv.org/abs/2506.07962)  
 **代码**: [https://github.com/nikhgarg/llm_correlated_errors_public/](https://github.com/nikhgarg/llm_correlated_errors_public/)  

@@ -8,8 +8,12 @@ tags:
   - "推荐系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/tokenize_once_recommend_anywhere_unified_item_tokenization_for_multi-domain_llm-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tokenize Once, Recommend Anywhere: Unified Item Tokenization for Multi-domain LLM-based Recommendation
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/tokenize_once_recommend_anywhere_unified_item_tokenization_for_multi-domain_llm-/](https://papernotes.org/AAAI2026/recommender/tokenize_once_recommend_anywhere_unified_item_tokenization_for_multi-domain_llm-/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12922](https://arxiv.org/abs/2511.12922)  
 **代码**: [github.com/jackfrost168/UniTok](https://github.com/jackfrost168/UniTok)

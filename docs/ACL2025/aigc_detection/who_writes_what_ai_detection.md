@@ -13,8 +13,12 @@ tags:
   - "公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/who_writes_what_ai_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who Writes What: Unveiling the Impact of Author Roles on AI-generated Text Detection
 
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/who_writes_what_ai_detection/](https://papernotes.org/ACL2025/aigc_detection/who_writes_what_ai_detection/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12611](https://arxiv.org/abs/2502.12611)  
 **代码**: [https://github.com/leejamesss/AuthorAwareDetection](https://github.com/leejamesss/AuthorAwareDetection)  

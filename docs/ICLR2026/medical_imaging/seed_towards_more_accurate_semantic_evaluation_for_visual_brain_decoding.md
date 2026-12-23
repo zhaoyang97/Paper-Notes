@@ -7,7 +7,12 @@ tags:
   - "医学图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEED: Towards More Accurate Semantic Evaluation for Visual Brain Decoding
+
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding/](https://papernotes.org/ICLR2026/medical_imaging/seed_towards_more_accurate_semantic_evaluation_for_visual_brain_decoding/)  
 
 ## 元信息
 - **会议**: ICLR 2026

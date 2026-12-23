@@ -13,8 +13,12 @@ tags:
   - "在线推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/video_streaming_thinking_videollms_can_watch_and_think_simultaneously/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Streaming Thinking: VideoLLMs Can Watch and Think Simultaneously
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/video_streaming_thinking_videollms_can_watch_and_think_simultaneously/](https://papernotes.org/CVPR2025/video_understanding/video_streaming_thinking_videollms_can_watch_and_think_simultaneously/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12262](https://arxiv.org/abs/2603.12262)  
 **代码**: [https://github.com/1ranGuan/VST](https://github.com/1ranGuan/VST)  

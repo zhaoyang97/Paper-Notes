@@ -13,8 +13,12 @@ tags:
   - "内部纹理生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/gaussianfluent_gaussian_simulation_for_dynamic_scenes_with_mixed_materials/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianFluent: Gaussian Simulation for Dynamic Scenes with Mixed Materials
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/gaussianfluent_gaussian_simulation_for_dynamic_scenes_with_mixed_materials/](https://papernotes.org/CVPR2026/physics/gaussianfluent_gaussian_simulation_for_dynamic_scenes_with_mixed_materials/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_GaussianFluent_Gaussian_Simulation_for_Dynamic_Scenes_with_Mixed_Materials_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 <https://hb-pencil-zero.github.io/GaussianFluent/>）  

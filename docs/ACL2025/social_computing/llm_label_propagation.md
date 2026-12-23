@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/llm_label_propagation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synergizing LLMs with Global Label Propagation for Multimodal Fake News Detection
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/llm_label_propagation/](https://papernotes.org/ACL2025/social_computing/llm_label_propagation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00488](https://arxiv.org/abs/2506.00488)  
 **代码**: [https://github.com/TSCenter/GLPN-LLM](https://github.com/TSCenter/GLPN-LLM)  

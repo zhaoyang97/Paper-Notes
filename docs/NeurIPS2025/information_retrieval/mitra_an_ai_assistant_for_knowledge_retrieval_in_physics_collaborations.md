@@ -13,8 +13,12 @@ tags:
   - "物理实验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/mitra_an_ai_assistant_for_knowledge_retrieval_in_physics_collaborations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MITRA: An AI Assistant for Knowledge Retrieval in Physics Collaborations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/mitra_an_ai_assistant_for_knowledge_retrieval_in_physics_collaborations/](https://papernotes.org/NeurIPS2025/information_retrieval/mitra_an_ai_assistant_for_knowledge_retrieval_in_physics_collaborations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2603.09800](https://arxiv.org/abs/2603.09800)  
 **代码**: 待确认  

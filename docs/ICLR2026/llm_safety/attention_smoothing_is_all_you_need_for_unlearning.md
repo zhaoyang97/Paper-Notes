@@ -13,8 +13,12 @@ tags:
   - "知识遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/attention_smoothing_is_all_you_need_for_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Smoothing Is All You Need For Unlearning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/attention_smoothing_is_all_you_need_for_unlearning/](https://papernotes.org/ICLR2026/llm_safety/attention_smoothing_is_all_you_need_for_unlearning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01285](https://arxiv.org/abs/2603.01285)  
 **作者**: Saleh Zare Zade, Xiangyu Zhou, Sijia Liu, Dongxiao Zhu (Wayne State University, Michigan State University)  

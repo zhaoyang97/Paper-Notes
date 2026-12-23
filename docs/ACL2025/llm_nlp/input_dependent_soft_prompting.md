@@ -14,8 +14,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/input_dependent_soft_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Self-Attention for Input-Dependent Soft Prompting in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/input_dependent_soft_prompting/](https://papernotes.org/ACL2025/llm_nlp/input_dependent_soft_prompting/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.05629](https://arxiv.org/abs/2506.05629)  
 **代码**: 无  

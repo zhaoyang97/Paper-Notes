@@ -13,8 +13,12 @@ tags:
   - "ModelNet40"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/how_the_optimizer_shapes_learned_solutions_in_equivariant_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How the Optimizer Shapes Learned Solutions in Equivariant Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2026/others/how_the_optimizer_shapes_learned_solutions_in_equivariant_neural_networks/](https://papernotes.org/ICML2026/others/how_the_optimizer_shapes_learned_solutions_in_equivariant_neural_networks/)  
 **会议**: ICML2026 (Workshop on Weight-Space Symmetries)  
 **arXiv**: [2605.27662](https://arxiv.org/abs/2605.27662)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "CUDA并行"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/3dgs_lm_faster_gaussian_splatting_optimization_with_levenberg_marquardt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DGS-LM: Faster Gaussian-Splatting Optimization with Levenberg-Marquardt
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/3dgs_lm_faster_gaussian_splatting_optimization_with_levenberg_marquardt/](https://papernotes.org/ICCV2025/3d_reconstruction/3dgs_lm_faster_gaussian_splatting_optimization_with_levenberg_marquardt/)  
 **会议**: ICCV 2025  
 **代码**: [https://lukashoel.github.io/3DGS-LM/](https://lukashoel.github.io/3DGS-LM/)  
 **领域**: 重建与渲染  

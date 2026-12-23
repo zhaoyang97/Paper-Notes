@@ -15,8 +15,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flow_along_the_k-amplitude_for_generative_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Along the $K$-Amplitude for Generative Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flow_along_the_k-amplitude_for_generative_modeling/](https://papernotes.org/ICLR2026/image_generation/flow_along_the_k-amplitude_for_generative_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=O224NIizhz](https://openreview.net/forum?id=O224NIizhz)  
 **代码**: 待确认  

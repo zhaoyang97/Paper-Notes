@@ -13,8 +13,12 @@ tags:
   - "生成式AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/demo_generative_ai_helps_radiotherapy_planning_with_user_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demo: Generative AI helps Radiotherapy Planning with User Preference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/demo_generative_ai_helps_radiotherapy_planning_with_user_preference/](https://papernotes.org/NeurIPS2025/medical_imaging/demo_generative_ai_helps_radiotherapy_planning_with_user_preference/)  
 **会议**: NeurIPS 2025 (GenAI for Health Workshop) Best Paper  
 **arXiv**: [2512.08996](https://arxiv.org/abs/2512.08996)  
 **代码**: [Demo Video](https://huggingface.co/Jungle15/DoseProposerDemo)  

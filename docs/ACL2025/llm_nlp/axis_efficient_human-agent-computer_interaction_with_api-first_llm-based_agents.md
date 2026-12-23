@@ -14,8 +14,12 @@ tags:
   - "Human-Agent-Computer Interaction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/axis_efficient_human-agent-computer_interaction_with_api-first_llm-based_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AXIS: Efficient Human-Agent-Computer Interaction with API-First LLM-Based Agents
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/axis_efficient_human-agent-computer_interaction_with_api-first_llm-based_agents/](https://papernotes.org/ACL2025/llm_nlp/axis_efficient_human-agent-computer_interaction_with_api-first_llm-based_agents/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.17140](https://arxiv.org/abs/2409.17140)  
 **代码**: 未公开  

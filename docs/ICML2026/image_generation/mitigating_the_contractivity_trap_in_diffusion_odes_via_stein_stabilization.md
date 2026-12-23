@@ -13,8 +13,12 @@ tags:
   - "收缩性陷阱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/mitigating_the_contractivity_trap_in_diffusion_odes_via_stein_stabilization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating the Contractivity Trap in Diffusion ODEs via Stein Stabilization
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/mitigating_the_contractivity_trap_in_diffusion_odes_via_stein_stabilization/](https://papernotes.org/ICML2026/image_generation/mitigating_the_contractivity_trap_in_diffusion_odes_via_stein_stabilization/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07835](https://arxiv.org/abs/2606.07835)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "min-max 鲁棒优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/beyond_myopic_alignment_lookahead_optimization_for_online_class-incremental_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Myopic Alignment: Lookahead Optimization for Online Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/beyond_myopic_alignment_lookahead_optimization_for_online_class-incremental_lear/](https://papernotes.org/CVPR2026/self_supervised/beyond_myopic_alignment_lookahead_optimization_for_online_class-incremental_lear/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_Beyond_Myopic_Alignment_Lookahead_Optimization_for_Online_Class-Incremental_Learning_CVPR_2026_paper.html)  
 **代码**: 无  

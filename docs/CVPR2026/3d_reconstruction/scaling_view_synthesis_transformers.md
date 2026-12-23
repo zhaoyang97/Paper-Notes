@@ -14,8 +14,12 @@ tags:
   - "PRoPE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/scaling_view_synthesis_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling View Synthesis Transformers (SVSM)
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/scaling_view_synthesis_transformers/](https://papernotes.org/CVPR2026/3d_reconstruction/scaling_view_synthesis_transformers/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21341](https://arxiv.org/abs/2602.21341)  
 **代码**: [https://www.evn.kim/research/svsm](https://www.evn.kim/research/svsm)  

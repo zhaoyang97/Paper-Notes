@@ -13,8 +13,12 @@ tags:
   - "VisForm基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/evaluating_generative_models_via_one-dimensional_code_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Generative Models via One-Dimensional Code Distributions
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/evaluating_generative_models_via_one-dimensional_code_distributions/](https://papernotes.org/CVPR2026/image_generation/evaluating_generative_models_via_one-dimensional_code_distributions/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Evaluating_Generative_Models_via_One-Dimensional_Code_Distributions_CVPR_2026_paper.html)  
 **代码**: https://github.com/zexiJia/1d-Distance  

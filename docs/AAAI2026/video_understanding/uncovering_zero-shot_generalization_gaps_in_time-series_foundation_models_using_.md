@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/uncovering_zero-shot_generalization_gaps_in_time-series_foundation_models_using_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Zero-Shot Generalization Gaps in Time-Series Foundation Models Using Real-World Videos
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/uncovering_zero-shot_generalization_gaps_in_time-series_foundation_models_using_/](https://papernotes.org/AAAI2026/video_understanding/uncovering_zero-shot_generalization_gaps_in_time-series_foundation_models_using_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.26347](https://arxiv.org/abs/2509.26347)  
 **代码**: [github.com/DobricLilujun/benchmarking_nature_tsfm](https://github.com/DobricLilujun/benchmarking_nature_tsfm)  

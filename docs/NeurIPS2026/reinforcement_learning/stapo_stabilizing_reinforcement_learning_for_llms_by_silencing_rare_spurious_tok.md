@@ -13,8 +13,12 @@ tags:
   - "组相对策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAPO: Stabilizing Reinforcement Learning for LLMs by Silencing Rare Spurious Tokens
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/](https://papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.15620](https://arxiv.org/abs/2602.15620)  
 **OpenReview**: [https://openreview.net/forum?id=xnL7HqJSHm](https://openreview.net/forum?id=xnL7HqJSHm)  

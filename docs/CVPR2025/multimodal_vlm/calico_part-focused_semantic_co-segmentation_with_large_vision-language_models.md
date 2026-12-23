@@ -13,8 +13,12 @@ tags:
   - "参数高效适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/calico_part-focused_semantic_co-segmentation_with_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calico: Part-Focused Semantic Co-Segmentation with Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/calico_part-focused_semantic_co-segmentation_with_large_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/calico_part-focused_semantic_co-segmentation_with_large_vision-language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.19331](https://arxiv.org/abs/2412.19331)  
 **代码**: [https://plan-lab.github.io/calico](https://plan-lab.github.io/calico)  

@@ -15,8 +15,12 @@ tags:
   - "ImageNet 重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/discrete_variational_autoencoding_via_policy_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Variational Autoencoding via Policy Search
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/discrete_variational_autoencoding_via_policy_search/](https://papernotes.org/ICLR2026/image_generation/discrete_variational_autoencoding_via_policy_search/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wJhhCmbFzY](https://openreview.net/forum?id=wJhhCmbFzY)  
 **代码**: [drolet.io/daps](https://drolet.io/daps)  

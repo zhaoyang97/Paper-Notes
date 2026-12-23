@@ -13,8 +13,12 @@ tags:
   - "Multi-resolution"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/protein_structure_tokenization_via_geometric_byte_pair_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protein Structure Tokenization via Geometric Byte Pair Encoding
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/protein_structure_tokenization_via_geometric_byte_pair_encoding/](https://papernotes.org/ICLR2026/computational_biology/protein_structure_tokenization_via_geometric_byte_pair_encoding/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.11758](https://arxiv.org/abs/2511.11758)  
 **代码**: [GitHub](https://github.com/shiningsunnyday/PT-BPE)  

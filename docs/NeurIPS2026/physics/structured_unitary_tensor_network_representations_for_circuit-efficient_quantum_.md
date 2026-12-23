@@ -13,8 +13,12 @@ tags:
   - "量子机器学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Unitary Tensor Network Representations for Circuit-Efficient Quantum Data Encoding
 
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_/](https://papernotes.org/NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.16266](https://arxiv.org/abs/2602.16266)  
 **OpenReview**: [https://openreview.net/forum?id=aFs3FmmvmA](https://openreview.net/forum?id=aFs3FmmvmA)  

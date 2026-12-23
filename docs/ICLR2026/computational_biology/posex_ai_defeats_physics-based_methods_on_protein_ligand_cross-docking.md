@@ -13,8 +13,12 @@ tags:
   - "AI co-folding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/posex_ai_defeats_physics-based_methods_on_protein_ligand_cross-docking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseX: AI Defeats Physics-based Methods on Protein Ligand Cross-Docking
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/posex_ai_defeats_physics-based_methods_on_protein_ligand_cross-docking/](https://papernotes.org/ICLR2026/computational_biology/posex_ai_defeats_physics-based_methods_on_protein_ligand_cross-docking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qqzxKudD4T](https://openreview.net/forum?id=qqzxKudD4T)  
 **代码**: https://github.com/CataAI/PoseX （含数据集 https://huggingface.co/datasets/CataAI/PoseX）  

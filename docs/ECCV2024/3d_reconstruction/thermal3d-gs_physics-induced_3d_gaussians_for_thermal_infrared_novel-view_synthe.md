@@ -13,8 +13,12 @@ tags:
   - "大气传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thermal3D-GS: Physics-induced 3D Gaussians for Thermal Infrared Novel-view Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/](https://papernotes.org/ECCV2024/3d_reconstruction/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.08042](https://arxiv.org/abs/2409.08042)  
 **代码**: [项目页面](https://github.com/Thermal3DGS)  

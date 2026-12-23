@@ -13,8 +13,12 @@ tags:
   - "预算约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/near-optimal_online_deployment_and_routing_for_streaming_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Near-Optimal Online Deployment and Routing for Streaming LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/near-optimal_online_deployment_and_routing_for_streaming_llms/](https://papernotes.org/ICLR2026/llm_nlp/near-optimal_online_deployment_and_routing_for_streaming_llms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.17254](https://arxiv.org/abs/2506.17254)  
 **代码**: 无  

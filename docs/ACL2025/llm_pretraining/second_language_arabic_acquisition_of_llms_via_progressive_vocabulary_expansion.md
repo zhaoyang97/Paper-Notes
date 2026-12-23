@@ -14,8 +14,12 @@ tags:
   - "continual pre-training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/second_language_arabic_acquisition_of_llms_via_progressive_vocabulary_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Second Language (Arabic) Acquisition of LLMs via Progressive Vocabulary Expansion
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/second_language_arabic_acquisition_of_llms_via_progressive_vocabulary_expansion/](https://papernotes.org/ACL2025/llm_pretraining/second_language_arabic_acquisition_of_llms_via_progressive_vocabulary_expansion/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.12310](https://arxiv.org/abs/2412.12310)  
 **代码**: [FreedomIntelligence/AraLLaMa](https://github.com/FreedomIntelligence/AraLLaMa)  

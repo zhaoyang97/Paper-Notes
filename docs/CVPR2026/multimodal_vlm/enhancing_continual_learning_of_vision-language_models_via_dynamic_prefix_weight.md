@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_continual_learning_of_vision-language_models_via_dynamic_prefix_weight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Continual Learning of Vision-Language Models via Dynamic Prefix Weighting
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_continual_learning_of_vision-language_models_via_dynamic_prefix_weight/](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_continual_learning_of_vision-language_models_via_dynamic_prefix_weight/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.18075](https://arxiv.org/abs/2604.18075)  
 **代码**: https://github.com/YonseiML/dpw (有)  

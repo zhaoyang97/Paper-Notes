@@ -12,8 +12,12 @@ tags:
   - "跨任务泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/recommender/modellens_finding_the_best_for_your_task_from_myriads_of_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ModelLens: Finding the Best for Your Task from Myriads of Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/recommender/modellens_finding_the_best_for_your_task_from_myriads_of_models/](https://papernotes.org/NeurIPS2026/recommender/modellens_finding_the_best_for_your_task_from_myriads_of_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07075](https://arxiv.org/abs/2605.07075)  
 **OpenReview**: [https://openreview.net/forum?id=aorWdSFrIh](https://openreview.net/forum?id=aorWdSFrIh)  

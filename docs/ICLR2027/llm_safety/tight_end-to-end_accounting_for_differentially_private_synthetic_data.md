@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tight End-to-End Accounting for Differentially Private Synthetic Data
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/](https://papernotes.org/ICLR2027/llm_safety/tight_end-to-end_accounting_for_differentially_private_synthetic_data/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17249](https://arxiv.org/abs/2610.17249)  
 **OpenReview**: [https://openreview.net/forum?id=XDED9vSNBq](https://openreview.net/forum?id=XDED9vSNBq)  

@@ -12,8 +12,12 @@ tags:
   - "组合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/evaluating_gflownet_from_partial_episodes_for_stable_and_flexible_policy-based_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating GFlowNet from Partial Episodes for Stable and Flexible Policy-Based Training
 
+**网页版**: [https://papernotes.org/ICLR2026/others/evaluating_gflownet_from_partial_episodes_for_stable_and_flexible_policy-based_t/](https://papernotes.org/ICLR2026/others/evaluating_gflownet_from_partial_episodes_for_stable_and_flexible_policy-based_t/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01047](https://arxiv.org/abs/2603.01047)  
 **代码**: [github.com/niupuhua1234/Sub-EB](https://github.com/niupuhua1234/Sub-EB)  

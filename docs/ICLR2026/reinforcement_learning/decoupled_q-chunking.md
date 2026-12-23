@@ -13,8 +13,12 @@ tags:
   - "目标条件 RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/decoupled_q-chunking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled Q-Chunking
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/decoupled_q-chunking/](https://papernotes.org/ICLR2026/reinforcement_learning/decoupled_q-chunking/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aqGNdZQL9l](https://openreview.net/forum?id=aqGNdZQL9l)  
 **代码**: https://github.com/ColinQiyangLi/dqc  

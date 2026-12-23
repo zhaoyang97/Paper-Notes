@@ -13,8 +13,12 @@ tags:
   - "MRI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/pgr-net_prior-guided_roi_reasoning_network_for_brain_tumor_mri_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PGR-Net: Prior-Guided ROI Reasoning Network for Brain Tumor MRI Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/pgr-net_prior-guided_roi_reasoning_network_for_brain_tumor_mri_segmentation/](https://papernotes.org/CVPR2026/medical_imaging/pgr-net_prior-guided_roi_reasoning_network_for_brain_tumor_mri_segmentation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21626](https://arxiv.org/abs/2603.21626)  
 **代码**: [https://github.com/CNU-MedAI-Lab/PGR-Net](https://github.com/CNU-MedAI-Lab/PGR-Net)  

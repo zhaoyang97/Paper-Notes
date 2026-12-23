@@ -13,8 +13,12 @@ tags:
   - "horizon自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/swiftts_a_swift_selection_framework_for_time_series_pre-trained_models_via_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SwiftTS: A Swift Selection Framework for Time Series Pre-trained Models via Multi-task Meta-Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/swiftts_a_swift_selection_framework_for_time_series_pre-trained_models_via_multi/](https://papernotes.org/ICLR2026/time_series/swiftts_a_swift_selection_framework_for_time_series_pre-trained_models_via_multi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.23051](https://arxiv.org/abs/2510.23051)  
 **代码**: [GitHub](https://github.com/decisionintelligence/SwiftTS)  

@@ -13,8 +13,12 @@ tags:
   - "自动纠错"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/context_augmented_token-level_post-editing_for_human_interpreting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context Augmented Token-Level Post-Editing for Human Interpreting
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/context_augmented_token-level_post-editing_for_human_interpreting/](https://papernotes.org/ACL2025/multilingual_mt/context_augmented_token-level_post-editing_for_human_interpreting/)  
 **会议**: ACL 2025  
 **领域**: 多语言翻译  
 **关键词**: 口译后编辑、上下文增强、token级编辑、同声传译、自动纠错  

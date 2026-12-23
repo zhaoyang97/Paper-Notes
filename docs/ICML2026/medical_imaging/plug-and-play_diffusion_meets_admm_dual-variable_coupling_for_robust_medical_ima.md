@@ -13,8 +13,12 @@ tags:
   - "稳态偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/plug-and-play_diffusion_meets_admm_dual-variable_coupling_for_robust_medical_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Diffusion Meets ADMM: Dual-Variable Coupling for Robust Medical Image Reconstruction
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/plug-and-play_diffusion_meets_admm_dual-variable_coupling_for_robust_medical_ima/](https://papernotes.org/ICML2026/medical_imaging/plug-and-play_diffusion_meets_admm_dual-variable_coupling_for_robust_medical_ima/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.23214](https://arxiv.org/abs/2602.23214)  
 **代码**: https://github.com/duchenhe/DC-PnPDP (有)  

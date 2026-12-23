@@ -13,8 +13,12 @@ tags:
   - "密集奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/navimaster_learning_a_unified_policy_for_gui_and_embodied_navigation_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NaviMaster: Learning a Unified Policy for GUI and Embodied Navigation Tasks
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/navimaster_learning_a_unified_policy_for_gui_and_embodied_navigation_tasks/](https://papernotes.org/ACL2026/reinforcement_learning/navimaster_learning_a_unified_policy_for_gui_and_embodied_navigation_tasks/)  
 **会议**: ACL2026  
 **arXiv**: [2508.02046](https://arxiv.org/abs/2508.02046)  
 **代码**: https://iron-boyy.github.io/navimaster-page/  

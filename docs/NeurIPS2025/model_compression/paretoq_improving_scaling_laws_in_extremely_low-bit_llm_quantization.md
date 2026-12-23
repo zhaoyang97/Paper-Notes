@@ -13,8 +13,12 @@ tags:
   - "Pareto最优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/paretoq_improving_scaling_laws_in_extremely_low-bit_llm_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParetoQ: Improving Scaling Laws in Extremely Low-bit LLM Quantization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/paretoq_improving_scaling_laws_in_extremely_low-bit_llm_quantization/](https://papernotes.org/NeurIPS2025/model_compression/paretoq_improving_scaling_laws_in_extremely_low-bit_llm_quantization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.02631](https://arxiv.org/abs/2502.02631)  
 **代码**: 暂无  

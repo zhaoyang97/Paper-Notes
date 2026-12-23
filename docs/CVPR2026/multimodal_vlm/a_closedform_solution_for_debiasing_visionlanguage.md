@@ -13,8 +13,12 @@ tags:
   - "跨模态嵌入空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/a_closedform_solution_for_debiasing_visionlanguage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Closed-Form Solution for Debiasing Vision-Language Models with Utility Guarantees Across Modalities and Tasks
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/a_closedform_solution_for_debiasing_visionlanguage/](https://papernotes.org/CVPR2026/multimodal_vlm/a_closedform_solution_for_debiasing_visionlanguage/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12998](https://arxiv.org/abs/2603.12998)  
 **代码**: [有](https://github.com/Supltz/Debias_VLM)  

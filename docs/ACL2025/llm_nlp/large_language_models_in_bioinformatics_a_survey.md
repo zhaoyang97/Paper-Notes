@@ -14,8 +14,12 @@ tags:
   - "single-cell"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/large_language_models_in_bioinformatics_a_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models in Bioinformatics: A Survey
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/large_language_models_in_bioinformatics_a_survey/](https://papernotes.org/ACL2025/llm_nlp/large_language_models_in_bioinformatics_a_survey/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04490](https://arxiv.org/abs/2503.04490)  
 **代码**: 无  

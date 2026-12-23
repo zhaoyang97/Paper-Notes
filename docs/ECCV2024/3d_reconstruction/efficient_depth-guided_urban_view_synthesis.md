@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/efficient_depth-guided_urban_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Depth-Guided Urban View Synthesis (EDUS)
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/efficient_depth-guided_urban_view_synthesis/](https://papernotes.org/ECCV2024/3d_reconstruction/efficient_depth-guided_urban_view_synthesis/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12395](https://arxiv.org/abs/2407.12395)  
 **代码**: [https://xdimlab.github.io/EDUS/](https://xdimlab.github.io/EDUS/)  

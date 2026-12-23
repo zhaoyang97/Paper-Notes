@@ -12,8 +12,12 @@ tags:
   - "双奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/cccaption_dual-reward_reinforcement_learning_for_complete_and_correct_image_capt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CCCaption: Dual-Reward Reinforcement Learning for Complete and Correct Image Captioning
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/cccaption_dual-reward_reinforcement_learning_for_complete_and_correct_image_capt/](https://papernotes.org/CVPR2026/reinforcement_learning/cccaption_dual-reward_reinforcement_learning_for_complete_and_correct_image_capt/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21655](https://arxiv.org/abs/2602.21655)  
 **代码**: [https://github.com/ZhijiangTang/CCCaption](https://github.com/ZhijiangTang/CCCaption)  

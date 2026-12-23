@@ -13,8 +13,12 @@ tags:
   - "计算机视觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Staining and Locking Computer Vision Models without Retraining
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/](https://papernotes.org/ICCV2025/llm_safety/staining_and_locking_computer_vision_models_without_retraining/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22000](https://arxiv.org/abs/2507.22000)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "refusal direction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/dynamic_token_reweighting_for_robust_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Token Reweighting for Robust Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/dynamic_token_reweighting_for_robust_vision-language_models/](https://papernotes.org/CVPR2026/vlm_efficiency/dynamic_token_reweighting_for_robust_vision-language_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2505.17132](https://arxiv.org/abs/2505.17132)  
 **代码**: [GitHub](https://github.com/TanqiuJiang/DTR)  

@@ -13,8 +13,12 @@ tags:
   - "cache-patching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/functional_cache_grafting_robust_and_rapid_code-policy_synthesis_for_embodied_ag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functional Cache Grafting: Robust and Rapid Code-Policy Synthesis for Embodied Agents
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/functional_cache_grafting_robust_and_rapid_code-policy_synthesis_for_embodied_ag/](https://papernotes.org/ICML2026/robotics/functional_cache_grafting_robust_and_rapid_code-policy_synthesis_for_embodied_ag/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.13097](https://arxiv.org/abs/2606.13097)  
 **代码**: 待确认  

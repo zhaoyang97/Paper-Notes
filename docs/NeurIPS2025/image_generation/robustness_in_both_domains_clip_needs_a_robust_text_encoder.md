@@ -13,8 +13,12 @@ tags:
   - "Levenshtein距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/robustness_in_both_domains_clip_needs_a_robust_text_encoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustness in Both Domains: CLIP Needs a Robust Text Encoder
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/robustness_in_both_domains_clip_needs_a_robust_text_encoder/](https://papernotes.org/NeurIPS2025/image_generation/robustness_in_both_domains_clip_needs_a_robust_text_encoder/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03355](https://arxiv.org/abs/2506.03355)  
 **代码**: 有 (github.com/LIONS-EPFL/LEAF, huggingface.co/LEAF-CLIP)  

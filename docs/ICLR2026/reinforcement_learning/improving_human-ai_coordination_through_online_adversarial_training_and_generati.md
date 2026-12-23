@@ -14,8 +14,12 @@ tags:
   - "Overcooked"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/improving_human-ai_coordination_through_online_adversarial_training_and_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Human-AI Coordination through Online Adversarial Training and Generative Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/improving_human-ai_coordination_through_online_adversarial_training_and_generati/](https://papernotes.org/ICLR2026/reinforcement_learning/improving_human-ai_coordination_through_online_adversarial_training_and_generati/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AeehNfbHqD](https://openreview.net/forum?id=AeehNfbHqD)  
 **代码**: [https://sites.google.com/view/goat-2025/home](https://sites.google.com/view/goat-2025/home)  

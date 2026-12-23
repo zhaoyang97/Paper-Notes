@@ -13,8 +13,12 @@ tags:
   - "非迁移性学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/vision-language_model_ip_protection_via_prompt-based_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Model IP Protection via Prompt-based Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/vision-language_model_ip_protection_via_prompt-based_learning/](https://papernotes.org/CVPR2025/multimodal_vlm/vision-language_model_ip_protection_via_prompt-based_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.02393](https://arxiv.org/abs/2503.02393)  
 **代码**: [https://github.com/LyWang12/IP-CLIP](https://github.com/LyWang12/IP-CLIP)  

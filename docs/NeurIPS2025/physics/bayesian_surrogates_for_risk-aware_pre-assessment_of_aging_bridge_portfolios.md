@@ -13,8 +13,12 @@ tags:
   - "基础设施评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/bayesian_surrogates_for_risk-aware_pre-assessment_of_aging_bridge_portfolios/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Surrogates for Risk-Aware Pre-Assessment of Aging Bridge Portfolios
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/bayesian_surrogates_for_risk-aware_pre-assessment_of_aging_bridge_portfolios/](https://papernotes.org/NeurIPS2025/physics/bayesian_surrogates_for_risk-aware_pre-assessment_of_aging_bridge_portfolios/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25031](https://arxiv.org/abs/2509.25031)  
 **代码**: 无  

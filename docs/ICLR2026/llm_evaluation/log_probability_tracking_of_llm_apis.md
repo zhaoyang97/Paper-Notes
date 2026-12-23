@@ -13,8 +13,12 @@ tags:
   - "非确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/log_probability_tracking_of_llm_apis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Log Probability Tracking of LLM APIs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/log_probability_tracking_of_llm_apis/](https://papernotes.org/ICLR2026/llm_evaluation/log_probability_tracking_of_llm_apis/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.03816](https://arxiv.org/abs/2512.03816)  
 **代码**: [有](https://github.com/timothee-chauvin/track-llm-apis)  

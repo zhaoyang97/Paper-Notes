@@ -13,8 +13,12 @@ tags:
   - "自我验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/exposing_weaknesses_of_large_reasoning_models_through_graph_algorithm_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing Weaknesses of Large Reasoning Models through Graph Algorithm Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/exposing_weaknesses_of_large_reasoning_models_through_graph_algorithm_problems/](https://papernotes.org/ICLR2026/llm_reasoning/exposing_weaknesses_of_large_reasoning_models_through_graph_algorithm_problems/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Bklight999/GrAlgoBench](https://github.com/Bklight999/GrAlgoBench)  
 **领域**: LLM 推理 / 评测基准  

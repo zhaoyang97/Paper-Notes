@@ -13,8 +13,12 @@ tags:
   - "MaxEnt模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/ukp_psycontrol_at_semeval-2026_task_2_modeling_valence_and_arousal_dynamics_from/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UKP_Psycontrol at SemEval-2026 Task 2: Modeling Valence and Arousal Dynamics from Text
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/ukp_psycontrol_at_semeval-2026_task_2_modeling_valence_and_arousal_dynamics_from/](https://papernotes.org/ACL2026/model_compression/ukp_psycontrol_at_semeval-2026_task_2_modeling_valence_and_arousal_dynamics_from/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.21534](https://arxiv.org/abs/2604.21534)  
 **代码**: [GitHub](https://github.com/)  

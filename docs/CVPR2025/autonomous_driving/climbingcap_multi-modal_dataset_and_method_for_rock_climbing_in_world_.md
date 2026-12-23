@@ -14,8 +14,12 @@ tags:
   - "SMPL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/climbingcap_multi-modal_dataset_and_method_for_rock_climbing_in_world_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClimbingCap: Multi-Modal Dataset and Method for Rock Climbing in World Coordinate
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/climbingcap_multi-modal_dataset_and_method_for_rock_climbing_in_world_/](https://papernotes.org/CVPR2025/autonomous_driving/climbingcap_multi-modal_dataset_and_method_for_rock_climbing_in_world_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21268](https://arxiv.org/abs/2503.21268)  
 **代码**: [http://www.lidarhumanmotion.net/climbingcap/](http://www.lidarhumanmotion.net/climbingcap/)  

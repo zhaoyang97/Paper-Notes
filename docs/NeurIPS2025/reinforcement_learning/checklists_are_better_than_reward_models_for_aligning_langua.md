@@ -14,8 +14,12 @@ tags:
   - "对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/checklists_are_better_than_reward_models_for_aligning_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Checklists Are Better Than Reward Models For Aligning Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/checklists_are_better_than_reward_models_for_aligning_langua/](https://papernotes.org/NeurIPS2025/reinforcement_learning/checklists_are_better_than_reward_models_for_aligning_langua/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.18624](https://arxiv.org/abs/2507.18624)  
 **代码**: 已开源（WildChecklists 数据集 + 模型 + 代码）  

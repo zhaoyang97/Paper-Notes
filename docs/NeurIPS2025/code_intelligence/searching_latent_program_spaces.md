@@ -13,8 +13,12 @@ tags:
   - "变分推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/searching_latent_program_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Searching Latent Program Spaces
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/searching_latent_program_spaces/](https://papernotes.org/NeurIPS2025/code_intelligence/searching_latent_program_spaces/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2411.08706](https://arxiv.org/abs/2411.08706)  
 **代码**: 有（推测开源，基于 re-ARC 数据集训练）  

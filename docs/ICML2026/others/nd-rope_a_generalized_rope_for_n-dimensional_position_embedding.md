@@ -12,8 +12,12 @@ tags:
   - "分辨率外推"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/nd-rope_a_generalized_rope_for_n-dimensional_position_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # nD-RoPE: A Generalized RoPE for n-Dimensional Position Embedding
 
+**网页版**: [https://papernotes.org/ICML2026/others/nd-rope_a_generalized_rope_for_n-dimensional_position_embedding/](https://papernotes.org/ICML2026/others/nd-rope_a_generalized_rope_for_n-dimensional_position_embedding/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.12146](https://arxiv.org/abs/2606.12146)  
 **代码**: 待确认  

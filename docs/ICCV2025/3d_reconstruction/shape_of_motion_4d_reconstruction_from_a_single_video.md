@@ -13,8 +13,12 @@ tags:
   - "单目视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/shape_of_motion_4d_reconstruction_from_a_single_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shape of Motion: 4D Reconstruction from a Single Video
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/shape_of_motion_4d_reconstruction_from_a_single_video/](https://papernotes.org/ICCV2025/3d_reconstruction/shape_of_motion_4d_reconstruction_from_a_single_video/)  
 **会议**: ICCV 2025  
 **arXiv**: [2407.13764](https://arxiv.org/abs/2407.13764)  
 **代码**: [项目页面](https://shape-of-motion.github.io/)  

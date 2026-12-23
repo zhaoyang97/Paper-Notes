@@ -13,8 +13,12 @@ tags:
   - "统一压缩适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/sketch_to_adapt_fine-tunable_sketches_for_efficient_llm_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sketch to Adapt: Fine-Tunable Sketches for Efficient LLM Adaptation
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/sketch_to_adapt_fine-tunable_sketches_for_efficient_llm_adaptation/](https://papernotes.org/ICML2025/model_compression/sketch_to_adapt_fine-tunable_sketches_for_efficient_llm_adaptation/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.06364](https://arxiv.org/abs/2410.06364)  
 **代码**: 无公开代码  

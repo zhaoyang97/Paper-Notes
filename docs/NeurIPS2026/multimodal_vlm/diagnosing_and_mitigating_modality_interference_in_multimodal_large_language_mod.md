@@ -13,8 +13,12 @@ tags:
   - "一致性正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing and Mitigating Modality Interference in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/](https://papernotes.org/NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.19616](https://arxiv.org/abs/2505.19616)  
 **领域**: 多模态大模型  

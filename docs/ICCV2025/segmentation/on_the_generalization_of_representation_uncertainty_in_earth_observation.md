@@ -12,8 +12,12 @@ tags:
   - "不确定性泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/on_the_generalization_of_representation_uncertainty_in_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Generalization of Representation Uncertainty in Earth Observation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/on_the_generalization_of_representation_uncertainty_in_earth_observation/](https://papernotes.org/ICCV2025/segmentation/on_the_generalization_of_representation_uncertainty_in_earth_observation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07082](https://arxiv.org/abs/2503.07082)  
 **代码**: [GitHub](https://github.com/Orion-AI-Lab/EOUncertaintyGeneralization)  

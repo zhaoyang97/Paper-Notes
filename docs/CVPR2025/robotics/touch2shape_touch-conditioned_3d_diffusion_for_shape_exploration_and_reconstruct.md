@@ -13,8 +13,12 @@ tags:
   - "主动探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/touch2shape_touch-conditioned_3d_diffusion_for_shape_exploration_and_reconstruct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Touch2Shape: Touch-Conditioned 3D Diffusion for Shape Exploration and Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/touch2shape_touch-conditioned_3d_diffusion_for_shape_exploration_and_reconstruct/](https://papernotes.org/CVPR2025/robotics/touch2shape_touch-conditioned_3d_diffusion_for_shape_exploration_and_reconstruct/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.13091](https://arxiv.org/abs/2505.13091)  
 **代码**: 无  

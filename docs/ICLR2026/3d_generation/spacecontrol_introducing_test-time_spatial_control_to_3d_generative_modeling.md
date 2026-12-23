@@ -13,8 +13,12 @@ tags:
   - "超二次曲面"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaceControl: Introducing Test-Time Spatial Control to 3D Generative Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/](https://papernotes.org/ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mEqsCVI5sN](https://openreview.net/forum?id=mEqsCVI5sN)  
 **论文**: [Project Page](https://spacecontrol3d.github.io/)  

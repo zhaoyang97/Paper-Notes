@@ -13,8 +13,12 @@ tags:
   - "技术多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/a_study_of_llms39_preferences_for_libraries_and_programming_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Study of LLMs' Preferences for Libraries and Programming Languages
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/a_study_of_llms39_preferences_for_libraries_and_programming_languages/](https://papernotes.org/ACL2026/llm_nlp/a_study_of_llms39_preferences_for_libraries_and_programming_languages/)  
 **会议**: ACL 2026 (Findings)  
 **arXiv**: [2503.17181](https://arxiv.org/abs/2503.17181)  
 **代码**: [GitHub](https://github.com/itsluketwist/llm-code-bias)  

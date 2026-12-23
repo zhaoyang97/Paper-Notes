@@ -13,8 +13,12 @@ tags:
   - "数据库安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/masksql_safeguarding_privacy_for_llm-based_text-to-sql_via_abstraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskSQL: Safeguarding Privacy for LLM-Based Text-to-SQL via Abstraction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/masksql_safeguarding_privacy_for_llm-based_text-to-sql_via_abstraction/](https://papernotes.org/NeurIPS2025/llm_safety/masksql_safeguarding_privacy_for_llm-based_text-to-sql_via_abstraction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23459](https://arxiv.org/abs/2509.23459)  
 **代码**: [https://github.com/sepideh-abedini/MaskSQL](https://github.com/sepideh-abedini/MaskSQL)  

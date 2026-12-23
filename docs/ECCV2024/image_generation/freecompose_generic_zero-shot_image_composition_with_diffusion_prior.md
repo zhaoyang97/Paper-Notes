@@ -13,8 +13,12 @@ tags:
   - "语义图像合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeCompose: Generic Zero-Shot Image Composition with Diffusion Prior
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/](https://papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.04947](https://arxiv.org/abs/2407.04947)  
 **代码**: [GitHub](https://github.com/aim-uofa/FreeCompose)  

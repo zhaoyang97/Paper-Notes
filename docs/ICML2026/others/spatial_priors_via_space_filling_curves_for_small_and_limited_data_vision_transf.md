@@ -12,8 +12,12 @@ tags:
   - "归纳偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/spatial_priors_via_space_filling_curves_for_small_and_limited_data_vision_transf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Priors via Space Filling Curves for Small and Limited Data Vision Transformers
 
+**网页版**: [https://papernotes.org/ICML2026/others/spatial_priors_via_space_filling_curves_for_small_and_limited_data_vision_transf/](https://papernotes.org/ICML2026/others/spatial_priors_via_space_filling_curves_for_small_and_limited_data_vision_transf/)  
 **会议**: ICML2026  
 **arXiv**: [2606.14757](https://arxiv.org/abs/2606.14757)  
 **代码**: 有（论文标注 "Violin Code"，仓库以原文为准）  

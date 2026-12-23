@@ -13,8 +13,12 @@ tags:
   - "高效视觉架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/causal_inference/adventurer_optimizing_vision_mamba_architecture_designs_for_efficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adventurer: Optimizing Vision Mamba Architecture Designs for Efficiency
 
+**网页版**: [https://papernotes.org/CVPR2025/causal_inference/adventurer_optimizing_vision_mamba_architecture_designs_for_efficiency/](https://papernotes.org/CVPR2025/causal_inference/adventurer_optimizing_vision_mamba_architecture_designs_for_efficiency/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.07599](https://arxiv.org/abs/2410.07599)  
 **代码**: [https://github.com/wangf3014/Adventurer](https://github.com/wangf3014/Adventurer)  

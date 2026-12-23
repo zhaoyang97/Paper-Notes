@@ -15,8 +15,12 @@ tags:
   - "Sinkhorn"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/gcl-ot_graph_contrastive_learning_with_optimal_transport_for_heterophilic_text-a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GCL-OT: Graph Contrastive Learning with Optimal Transport for Heterophilic Text-Attributed Graphs
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/gcl-ot_graph_contrastive_learning_with_optimal_transport_for_heterophilic_text-a/](https://papernotes.org/AAAI2026/graph_learning/gcl-ot_graph_contrastive_learning_with_optimal_transport_for_heterophilic_text-a/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16778](https://arxiv.org/abs/2511.16778)  
 **代码**: [github.com/users-01/GCL-OT](https://github.com/users-01/GCL-OT)  

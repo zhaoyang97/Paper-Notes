@@ -13,8 +13,12 @@ tags:
   - "多视图一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ink3D: Sculpting 3D Assets with Extremely Complex Textures via Video Generative Models
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.01222](https://arxiv.org/abs/2607.01222)  
 **代码**: [https://github.com/YueHan99/Ink3D.TextureGen](https://github.com/YueHan99/Ink3D.TextureGen)  

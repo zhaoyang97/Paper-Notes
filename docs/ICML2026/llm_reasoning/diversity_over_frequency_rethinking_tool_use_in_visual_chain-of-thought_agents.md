@@ -13,8 +13,12 @@ tags:
   - "探索多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/diversity_over_frequency_rethinking_tool_use_in_visual_chain-of-thought_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity Over Frequency: Rethinking Tool Use in Visual Chain-of-Thought Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/diversity_over_frequency_rethinking_tool_use_in_visual_chain-of-thought_agents/](https://papernotes.org/ICML2026/llm_reasoning/diversity_over_frequency_rethinking_tool_use_in_visual_chain-of-thought_agents/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00096](https://arxiv.org/abs/2606.00096)  
 **代码**: https://scaffolded-exploration.github.io  

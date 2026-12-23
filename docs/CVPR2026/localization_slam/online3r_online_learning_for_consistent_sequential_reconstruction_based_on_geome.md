@@ -13,8 +13,12 @@ tags:
   - "一致性约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online3R: Online Learning for Consistent Sequential Reconstruction Based on Geometry Foundation Model
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/](https://papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Online3R_Online_Learning_for_Consistent_Sequential_Reconstruction_Based_on_Geometry_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://shunkaizhou.github.io/online3r-1.0/)  

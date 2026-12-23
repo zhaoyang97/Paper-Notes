@@ -13,8 +13,12 @@ tags:
   - "parameter sharing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Croppable Knowledge Graph Embedding
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/](https://papernotes.org/ACL2025/graph_learning/croppable_knowledge_graph_embedding/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.02779](https://arxiv.org/abs/2407.02779)  
 **代码**: 基于 OpenKE 框架实现  

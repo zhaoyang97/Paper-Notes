@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/quest_training_frontier_deep_research_agents_with_fully_synthetic_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quest: Training Frontier Deep Research Agents with Fully Synthetic Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/quest_training_frontier_deep_research_agents_with_fully_synthetic_tasks/](https://papernotes.org/NeurIPS2026/llm_agent/quest_training_frontier_deep_research_agents_with_fully_synthetic_tasks/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.24218](https://arxiv.org/abs/2605.24218)  
 **OpenReview**: [https://openreview.net/forum?id=eKFW4EIOJx](https://openreview.net/forum?id=eKFW4EIOJx)  

@@ -13,8 +13,12 @@ tags:
   - "矢量化地图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/stream_query_denoising_for_vectorized_hd-map_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stream Query Denoising for Vectorized HD-Map Construction
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/stream_query_denoising_for_vectorized_hd-map_construction/](https://papernotes.org/ECCV2024/autonomous_driving/stream_query_denoising_for_vectorized_hd-map_construction/)  
 **会议**: ECCV 2024  
 **arXiv**: [2401.09112](https://arxiv.org/abs/2401.09112)  
 **代码**: 论文中提及 code will be available soon  

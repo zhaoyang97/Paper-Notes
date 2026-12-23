@@ -13,8 +13,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/dna-detectllm_unveiling_ai-generated_text_via_a_dna-inspired_mutation-repair_par/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DNA-DetectLLM: Unveiling AI-Generated Text via a DNA-Inspired Mutation-Repair Paradigm
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/dna-detectllm_unveiling_ai-generated_text_via_a_dna-inspired_mutation-repair_par/](https://papernotes.org/NeurIPS2025/llm_safety/dna-detectllm_unveiling_ai-generated_text_via_a_dna-inspired_mutation-repair_par/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.15550](https://arxiv.org/abs/2509.15550)  
 **代码**: [github.com/Xiaoweizhu57/DNA-DetectLLM](https://github.com/Xiaoweizhu57/DNA-DetectLLM)  

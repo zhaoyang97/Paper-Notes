@@ -13,8 +13,12 @@ tags:
   - "非线性协议"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Secure Outlier-Aware Large Language Model Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/](https://papernotes.org/ICLR2026/llm_safety/secure_outlier-aware_large_language_model_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tmrjxq4d7w](https://openreview.net/forum?id=Tmrjxq4d7w)  
 **领域**: 安全  

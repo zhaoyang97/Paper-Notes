@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STSP: Spatial-Temporal Subspace Projection for Video Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/](https://papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/)  
 **会议**: ECCV 2024  
 **论文链接**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4106_ECCV_2024_paper.php)
 **代码**: 无  

@@ -15,8 +15,12 @@ tags:
   - "优化动态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/convergence_dynamics_of_over-parameterized_score_matching_for_a_single_gaussian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergence Dynamics of Over-Parameterized Score Matching for a Single Gaussian
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/convergence_dynamics_of_over-parameterized_score_matching_for_a_single_gaussian/](https://papernotes.org/ICLR2026/learning_theory/convergence_dynamics_of_over-parameterized_score_matching_for_a_single_gaussian/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VDIH6L8ANo](https://openreview.net/forum?id=VDIH6L8ANo)  
 **代码**: 补充材料中提供（论文未给公开仓库）  

@@ -13,8 +13,12 @@ tags:
   - "任务分组"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/boosting_vision-language_models_towards_cross-domain_incremental_object_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Vision-Language Models Towards Cross-Domain Incremental Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/boosting_vision-language_models_towards_cross-domain_incremental_object_detectio/](https://papernotes.org/CVPR2026/multimodal_vlm/boosting_vision-language_models_towards_cross-domain_incremental_object_detectio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Boosting_Vision-Language_Models_Towards_Cross-Domain_Incremental_Object_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/Never-wx/dgs  

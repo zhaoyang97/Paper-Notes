@@ -13,8 +13,12 @@ tags:
   - "6-DoF位姿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/asymloc_towards_asymmetric_feature_matching_for_efficient_visual_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AsymLoc: Towards Asymmetric Feature Matching for Efficient Visual Localization
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/asymloc_towards_asymmetric_feature_matching_for_efficient_visual_localization/](https://papernotes.org/CVPR2026/localization_slam/asymloc_towards_asymmetric_feature_matching_for_efficient_visual_localization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Omama_AsymLoc_Towards_Asymmetric_Feature_Matching_for_Efficient_Visual_Localization_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开仓库）  

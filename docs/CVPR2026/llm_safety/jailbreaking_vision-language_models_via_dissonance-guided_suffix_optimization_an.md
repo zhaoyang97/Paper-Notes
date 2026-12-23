@@ -13,8 +13,12 @@ tags:
   - "跨模型迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreaking Vision-Language Models via Dissonance-Guided Suffix Optimization and Image-Phrase Injection
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/](https://papernotes.org/CVPR2026/llm_safety/jailbreaking_vision-language_models_via_dissonance-guided_suffix_optimization_an/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pi_Jailbreaking_Vision-Language_Models_via_Dissonance-Guided_Suffix_Optimization_and_Image-Phrase_Injection_CVPR_2026_paper.html)  
 **代码**: https://github.com/TrustedLLM/DGSIP  

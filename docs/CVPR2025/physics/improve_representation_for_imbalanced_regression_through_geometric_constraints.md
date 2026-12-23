@@ -13,8 +13,12 @@ tags:
   - "代理驱动学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/improve_representation_for_imbalanced_regression_through_geometric_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improve Representation for Imbalanced Regression through Geometric Constraints
 
+**网页版**: [https://papernotes.org/CVPR2025/physics/improve_representation_for_imbalanced_regression_through_geometric_constraints/](https://papernotes.org/CVPR2025/physics/improve_representation_for_imbalanced_regression_through_geometric_constraints/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00876](https://arxiv.org/abs/2503.00876)  
 **代码**: 有  

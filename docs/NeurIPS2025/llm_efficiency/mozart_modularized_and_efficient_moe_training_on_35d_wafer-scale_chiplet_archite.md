@@ -13,8 +13,12 @@ tags:
   - "algorithm-hardware co-design"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/mozart_modularized_and_efficient_moe_training_on_35d_wafer-scale_chiplet_archite/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mozart: Modularized and Efficient MoE Training on 3.5D Wafer-Scale Chiplet Architectures
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/mozart_modularized_and_efficient_moe_training_on_35d_wafer-scale_chiplet_archite/](https://papernotes.org/NeurIPS2025/llm_efficiency/mozart_modularized_and_efficient_moe_training_on_35d_wafer-scale_chiplet_archite/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2603.07006](https://arxiv.org/abs/2603.07006)  
 **代码**: 无  

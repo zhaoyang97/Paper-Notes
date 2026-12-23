@@ -13,8 +13,12 @@ tags:
   - "WavLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/eta-wavlm_efficient_speaker_identity_removal_in_self-supervised_speech_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eta-WavLM: Efficient Speaker Identity Removal in Self-Supervised Speech Representations Using a Simple Linear Equation
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/eta-wavlm_efficient_speaker_identity_removal_in_self-supervised_speech_represent/](https://papernotes.org/ACL2025/audio_speech/eta-wavlm_efficient_speaker_identity_removal_in_self-supervised_speech_represent/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19273](https://arxiv.org/abs/2505.19273)  
 **代码**: [https://giuseppe-ruggiero.github.io/eta-wavlm-vc-demo/](https://giuseppe-ruggiero.github.io/eta-wavlm-vc-demo/) (有，含音频样例)  

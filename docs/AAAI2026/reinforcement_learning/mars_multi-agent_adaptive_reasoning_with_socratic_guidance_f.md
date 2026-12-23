@@ -13,8 +13,12 @@ tags:
   - "伪梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/mars_multi-agent_adaptive_reasoning_with_socratic_guidance_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARS: Multi-Agent Adaptive Reasoning with Socratic Guidance for Automated Prompt Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/mars_multi-agent_adaptive_reasoning_with_socratic_guidance_f/](https://papernotes.org/AAAI2026/reinforcement_learning/mars_multi-agent_adaptive_reasoning_with_socratic_guidance_f/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.16874](https://arxiv.org/abs/2503.16874)  
 **代码**: [https://github.com/exoskeletonzj/MARS](https://github.com/exoskeletonzj/MARS)  

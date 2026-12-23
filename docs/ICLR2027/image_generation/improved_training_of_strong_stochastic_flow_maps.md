@@ -14,8 +14,12 @@ tags:
   - "少步采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/improved_training_of_strong_stochastic_flow_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Training of Strong Stochastic Flow Maps
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/improved_training_of_strong_stochastic_flow_maps/](https://papernotes.org/ICLR2027/image_generation/improved_training_of_strong_stochastic_flow_maps/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.29605](https://arxiv.org/abs/2610.29605)  
 **OpenReview**: [https://openreview.net/forum?id=e972ELXH6t](https://openreview.net/forum?id=e972ELXH6t)  

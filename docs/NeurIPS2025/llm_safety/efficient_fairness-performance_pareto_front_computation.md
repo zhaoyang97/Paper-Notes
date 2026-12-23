@@ -13,8 +13,12 @@ tags:
   - "MIFPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/efficient_fairness-performance_pareto_front_computation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Fairness-Performance Pareto Front Computation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/efficient_fairness-performance_pareto_front_computation/](https://papernotes.org/NeurIPS2025/llm_safety/efficient_fairness-performance_pareto_front_computation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2409.17643](https://arxiv.org/abs/2409.17643)  
 **代码**: [bp6725/FairPareto](https://github.com/bp6725/FairPareto)  

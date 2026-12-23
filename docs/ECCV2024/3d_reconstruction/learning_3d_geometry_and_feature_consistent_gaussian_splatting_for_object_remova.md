@@ -13,8 +13,12 @@ tags:
   - "辐射场编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/learning_3d_geometry_and_feature_consistent_gaussian_splatting_for_object_remova/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning 3D Geometry and Feature Consistent Gaussian Splatting for Object Removal
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/learning_3d_geometry_and_feature_consistent_gaussian_splatting_for_object_remova/](https://papernotes.org/ECCV2024/3d_reconstruction/learning_3d_geometry_and_feature_consistent_gaussian_splatting_for_object_remova/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.13679](https://arxiv.org/abs/2404.13679)  
 **代码**: [有](https://w-ted.github.io/publications/gscream)  

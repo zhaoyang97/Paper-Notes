@@ -13,8 +13,12 @@ tags:
   - "推荐质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/harpo_hierarchical_agentic_reasoning_for_user-aligned_conversational_recommendat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HARPO: Hierarchical Agentic Reasoning for User-Aligned Conversational Recommendation
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/harpo_hierarchical_agentic_reasoning_for_user-aligned_conversational_recommendat/](https://papernotes.org/ACL2026/recommender/harpo_hierarchical_agentic_reasoning_for_user-aligned_conversational_recommendat/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10048](https://arxiv.org/abs/2604.10048)  
 **代码**: [https://anonymous.4open.science/r/HARPO-D881](https://anonymous.4open.science/r/HARPO-D881)  

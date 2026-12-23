@@ -13,8 +13,12 @@ tags:
   - "通信拓扑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hierarchical_attacks_for_multi-modal_multi-agent_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Attacks for Multi-Modal Multi-Agent Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hierarchical_attacks_for_multi-modal_multi-agent_reasoning/](https://papernotes.org/CVPR2026/multimodal_vlm/hierarchical_attacks_for_multi-modal_multi-agent_reasoning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.13213](https://arxiv.org/abs/2605.13213)  
 **代码**: 论文称将公开 benchmark（系统基于开源框架 OxyGent），暂无确认仓库  

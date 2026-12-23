@@ -12,8 +12,12 @@ tags:
   - "零空间约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/compiling_activation_steering_into_weights_via_null-space_constraints_for_stealt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compiling Activation Steering into Weights via Null-Space Constraints for Stealthy Backdoors
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/compiling_activation_steering_into_weights_via_null-space_constraints_for_stealt/](https://papernotes.org/ACL2026/llm_safety/compiling_activation_steering_into_weights_via_null-space_constraints_for_stealt/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.12359](https://arxiv.org/abs/2604.12359)  
 **代码**: 无  

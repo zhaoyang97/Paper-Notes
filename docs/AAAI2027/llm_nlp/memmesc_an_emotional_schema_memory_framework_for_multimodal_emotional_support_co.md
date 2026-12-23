@@ -12,8 +12,12 @@ tags:
   - "技能演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/](https://papernotes.org/AAAI2027/llm_nlp/memmesc_an_emotional_schema_memory_framework_for_multimodal_emotional_support_co/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核验）  
 **arXiv**: [2612.10920](https://arxiv.org/abs/2612.10920)  
 **代码**: [https://github.com/bj-jin/MemMESC](https://github.com/bj-jin/MemMESC)  

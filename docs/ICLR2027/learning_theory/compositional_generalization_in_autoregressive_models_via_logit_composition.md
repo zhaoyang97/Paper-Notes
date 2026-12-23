@@ -13,8 +13,12 @@ tags:
   - "模型合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/compositional_generalization_in_autoregressive_models_via_logit_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Generalization in Autoregressive Models via Logit Composition
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/compositional_generalization_in_autoregressive_models_via_logit_composition/](https://papernotes.org/ICLR2027/learning_theory/compositional_generalization_in_autoregressive_models_via_logit_composition/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.28304](https://arxiv.org/abs/2605.28304)  
 **OpenReview**: [https://openreview.net/forum?id=nUFEYWpezx](https://openreview.net/forum?id=nUFEYWpezx)  

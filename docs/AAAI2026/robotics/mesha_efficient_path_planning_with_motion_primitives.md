@@ -14,8 +14,12 @@ tags:
   - "移动机器人"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshA*: Efficient Path Planning With Motion Primitives
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/](https://papernotes.org/AAAI2026/robotics/mesha_efficient_path_planning_with_motion_primitives/)  
 **会议**: AAAI 2026  
 **arXiv**: [2412.10320](https://arxiv.org/abs/2412.10320)  
 **代码**: [https://github.com/PathPlanning/MeshAStar](https://github.com/PathPlanning/MeshAStar)  

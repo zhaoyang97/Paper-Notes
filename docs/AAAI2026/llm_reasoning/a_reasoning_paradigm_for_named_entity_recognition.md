@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/a_reasoning_paradigm_for_named_entity_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Reasoning Paradigm for Named Entity Recognition
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/a_reasoning_paradigm_for_named_entity_recognition/](https://papernotes.org/AAAI2026/llm_reasoning/a_reasoning_paradigm_for_named_entity_recognition/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11978](https://arxiv.org/abs/2511.11978)  
 **代码**: [https://github.com/HuiResearch/ReasoningIE](https://github.com/HuiResearch/ReasoningIE)  

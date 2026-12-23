@@ -13,8 +13,12 @@ tags:
   - "直接偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/mappo_maximum_a_posteriori_preference_optimization_with_prior_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaPPO: Maximum a Posteriori Preference Optimization with Prior Knowledge
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/mappo_maximum_a_posteriori_preference_optimization_with_prior_knowledge/](https://papernotes.org/NeurIPS2026/llm_alignment/mappo_maximum_a_posteriori_preference_optimization_with_prior_knowledge/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.21183](https://arxiv.org/abs/2507.21183)  
 **领域**: 大模型对齐  

@@ -14,8 +14,12 @@ tags:
   - "时间别名"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/retimegs_continuous-time_reconstruction_of_4d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RetimeGS: Continuous-Time Reconstruction of 4D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/retimegs_continuous-time_reconstruction_of_4d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/retimegs_continuous-time_reconstruction_of_4d_gaussian_splatting/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.13783](https://arxiv.org/abs/2603.13783)  
 **代码**: 无  

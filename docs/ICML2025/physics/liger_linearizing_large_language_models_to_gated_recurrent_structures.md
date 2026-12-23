@@ -13,8 +13,12 @@ tags:
   - "滑动窗口注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/liger_linearizing_large_language_models_to_gated_recurrent_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Liger: Linearizing Large Language Models to Gated Recurrent Structures
 
+**网页版**: [https://papernotes.org/ICML2025/physics/liger_linearizing_large_language_models_to_gated_recurrent_structures/](https://papernotes.org/ICML2025/physics/liger_linearizing_large_language_models_to_gated_recurrent_structures/)  
 **会议**: ICML2025  
 **arXiv**: [2503.01496](https://arxiv.org/abs/2503.01496)  
 **代码**: [OpenSparseLLMs/Linearization](https://github.com/OpenSparseLLMs/Linearization)  

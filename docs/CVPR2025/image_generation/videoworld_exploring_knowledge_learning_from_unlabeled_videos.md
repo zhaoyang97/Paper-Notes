@@ -13,8 +13,12 @@ tags:
   - "机器人控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/videoworld_exploring_knowledge_learning_from_unlabeled_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoWorld: Exploring Knowledge Learning from Unlabeled Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/videoworld_exploring_knowledge_learning_from_unlabeled_videos/](https://papernotes.org/CVPR2025/image_generation/videoworld_exploring_knowledge_learning_from_unlabeled_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.09781](https://arxiv.org/abs/2501.09781)  
 **代码**: [项目页面](https://VideoWorld.github.io/)  

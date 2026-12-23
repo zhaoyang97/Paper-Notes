@@ -13,8 +13,12 @@ tags:
   - "点云生长"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel-GS: Density Control with Pixel-aware Gradient for 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/](https://papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.15530](https://arxiv.org/abs/2403.15530)  
 **代码**: [https://github.com/zhengzhang01/Pixel-GS](https://github.com/zhengzhang01/Pixel-GS)  

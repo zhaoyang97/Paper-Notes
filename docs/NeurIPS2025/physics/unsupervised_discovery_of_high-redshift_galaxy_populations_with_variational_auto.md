@@ -13,8 +13,12 @@ tags:
   - "光谱聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/unsupervised_discovery_of_high-redshift_galaxy_populations_with_variational_auto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Discovery of High-Redshift Galaxy Populations with Variational Autoencoders
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/unsupervised_discovery_of_high-redshift_galaxy_populations_with_variational_auto/](https://papernotes.org/NeurIPS2025/physics/unsupervised_discovery_of_high-redshift_galaxy_populations_with_variational_auto/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2511.05439](https://arxiv.org/abs/2511.05439)  
 **代码**: [https://github.com/aayush3009/learnspec](https://github.com/aayush3009/learnspec)  

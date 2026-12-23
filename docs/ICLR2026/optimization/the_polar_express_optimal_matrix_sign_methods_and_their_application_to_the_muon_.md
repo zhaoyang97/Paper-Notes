@@ -13,8 +13,12 @@ tags:
   - "低精度训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_/](https://papernotes.org/ICLR2026/optimization/the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yRtgZ1K8hO](https://openreview.net/forum?id=yRtgZ1K8hO)  
 **代码**: https://github.com/NoahAmsel/PolarExpress  

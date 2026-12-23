@@ -12,8 +12,12 @@ tags:
   - "Cramér-Wold定理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/sphere-jepa_spherical_prediction_with_homogeneous_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPHERE-JEPA: Spherical Prediction with Homogeneous Embeddings
 
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/sphere-jepa_spherical_prediction_with_homogeneous_embeddings/](https://papernotes.org/NeurIPS2026/self_supervised/sphere-jepa_spherical_prediction_with_homogeneous_embeddings/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26900](https://arxiv.org/abs/2605.26900)  
 **OpenReview**: [https://openreview.net/forum?id=yZ1VgiAJie](https://openreview.net/forum?id=yZ1VgiAJie)  

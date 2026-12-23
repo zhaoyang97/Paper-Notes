@@ -13,8 +13,12 @@ tags:
   - "元素级推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/slideagent_hierarchical_agentic_framework_for_multi-page_visual_document_underst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SlideAgent: Hierarchical Agentic Framework for Multi-Page Visual Document Understanding
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/slideagent_hierarchical_agentic_framework_for_multi-page_visual_document_underst/](https://papernotes.org/ACL2026/multimodal_vlm/slideagent_hierarchical_agentic_framework_for_multi-page_visual_document_underst/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.26615](https://arxiv.org/abs/2510.26615)  
 **代码**: [SlideAgent](https://SlideAgent.github.io/)  

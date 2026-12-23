@@ -13,8 +13,12 @@ tags:
   - "组内方差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/embedding-perturbed_exploration_preference_optimization_for_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E²PO: Embedding-perturbed Exploration Preference Optimization for Flow Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/embedding-perturbed_exploration_preference_optimization_for_flow_models/](https://papernotes.org/ICML2026/image_generation/embedding-perturbed_exploration_preference_optimization_for_flow_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.15803](https://arxiv.org/abs/2605.15803)  
 **代码**: 待确认  

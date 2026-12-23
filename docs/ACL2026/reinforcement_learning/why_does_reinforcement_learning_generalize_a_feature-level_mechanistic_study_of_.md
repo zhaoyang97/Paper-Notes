@@ -13,8 +13,12 @@ tags:
   - "LLM后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/why_does_reinforcement_learning_generalize_a_feature-level_mechanistic_study_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Does Reinforcement Learning Generalize? A Feature-Level Mechanistic Study of Post-Training in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/why_does_reinforcement_learning_generalize_a_feature-level_mechanistic_study_of_/](https://papernotes.org/ACL2026/reinforcement_learning/why_does_reinforcement_learning_generalize_a_feature-level_mechanistic_study_of_/)  
 **会议**: ACL2026  
 **arXiv**: [2604.25011](https://arxiv.org/abs/2604.25011)  
 **代码**: https://github.com/danshi777/RL-generalization  

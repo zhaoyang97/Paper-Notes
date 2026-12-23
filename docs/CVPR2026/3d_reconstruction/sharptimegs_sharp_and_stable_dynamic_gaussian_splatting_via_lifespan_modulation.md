@@ -13,8 +13,12 @@ tags:
   - "静动平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SharpTimeGS: Sharp and Stable Dynamic Gaussian Splatting via Lifespan Modulation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/](https://papernotes.org/CVPR2026/3d_reconstruction/sharptimegs_sharp_and_stable_dynamic_gaussian_splatting_via_lifespan_modulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_SharpTimeGS_Sharp_and_Stable_Dynamic_Gaussian_Splatting_via_Lifespan_Modulation_CVPR_2026_paper.html)  
 **代码**: https://liaozhanfeng.github.io/SharpTimeGS（项目页）  

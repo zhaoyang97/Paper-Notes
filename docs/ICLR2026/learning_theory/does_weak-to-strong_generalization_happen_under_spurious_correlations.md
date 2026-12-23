@@ -14,8 +14,12 @@ tags:
   - "proportional asymptotics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/does_weak-to-strong_generalization_happen_under_spurious_correlations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Weak-to-strong Generalization Happen under Spurious Correlations?
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/does_weak-to-strong_generalization_happen_under_spurious_correlations/](https://papernotes.org/ICLR2026/learning_theory/does_weak-to-strong_generalization_happen_under_spurious_correlations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5hfa2itwGz](https://openreview.net/forum?id=5hfa2itwGz)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "局部 PCA 代理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manifold-Stable Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/](https://papernotes.org/ICLR2027/robotics/manifold-stable_flow_matching/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35454](https://arxiv.org/abs/2609.35454)  
 **OpenReview**: [https://openreview.net/forum?id=QCbrLkzuUX](https://openreview.net/forum?id=QCbrLkzuUX)  

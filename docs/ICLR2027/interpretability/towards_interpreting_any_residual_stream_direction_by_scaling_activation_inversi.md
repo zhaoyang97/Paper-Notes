@@ -12,8 +12,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards interpreting any residual stream direction by scaling activation inversion
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/](https://papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.08465](https://arxiv.org/abs/2611.08465)  
 **OpenReview**: [https://openreview.net/forum?id=zYteQwPojW](https://openreview.net/forum?id=zYteQwPojW)  

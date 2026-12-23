@@ -13,8 +13,12 @@ tags:
   - "分布外检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/p-drum_post-hoc_descriptor-based_residual_uncertainty_modeling_for_machine_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P-DRUM: Post-hoc Descriptor-based Residual Uncertainty Modeling for Machine Learning Potentials
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/p-drum_post-hoc_descriptor-based_residual_uncertainty_modeling_for_machine_learn/](https://papernotes.org/NeurIPS2025/graph_learning/p-drum_post-hoc_descriptor-based_residual_uncertainty_modeling_for_machine_learn/)  
 **会议**: NeurIPS 2025 (Workshop: ML4PS)  
 **arXiv**: [2509.02927](https://arxiv.org/abs/2509.02927)  
 **代码**: 无  

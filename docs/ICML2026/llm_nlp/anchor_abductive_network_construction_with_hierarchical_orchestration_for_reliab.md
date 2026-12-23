@@ -13,8 +13,12 @@ tags:
   - "hierarchical factor space"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/anchor_abductive_network_construction_with_hierarchical_orchestration_for_reliab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ANCHOR: Abductive Network Construction with Hierarchical Orchestration for Reliable Probability Inference in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/anchor_abductive_network_construction_with_hierarchical_orchestration_for_reliab/](https://papernotes.org/ICML2026/llm_nlp/anchor_abductive_network_construction_with_hierarchical_orchestration_for_reliab/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.10328](https://arxiv.org/abs/2605.10328)  
 **代码**: 未公开  

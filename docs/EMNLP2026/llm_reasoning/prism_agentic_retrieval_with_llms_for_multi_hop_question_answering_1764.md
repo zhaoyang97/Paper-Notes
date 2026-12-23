@@ -13,8 +13,12 @@ tags:
   - "上下文消歧"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/prism_agentic_retrieval_with_llms_for_multi_hop_question_answering_1764/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Agentic Retrieval with LLMs for Multi-Hop Question Answering
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/prism_agentic_retrieval_with_llms_for_multi_hop_question_answering_1764/](https://papernotes.org/EMNLP2026/llm_reasoning/prism_agentic_retrieval_with_llms_for_multi_hop_question_answering_1764/)  
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.1764/](https://aclanthology.org/2026.emnlp-main.1764/)  
 **代码**: [https://github.com/mahadi-nahid/PRISM](https://github.com/mahadi-nahid/PRISM)  

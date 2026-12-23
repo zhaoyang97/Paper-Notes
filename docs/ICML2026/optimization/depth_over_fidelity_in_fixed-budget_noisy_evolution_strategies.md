@@ -14,8 +14,12 @@ tags:
   - "零阶优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/depth_over_fidelity_in_fixed-budget_noisy_evolution_strategies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth over Fidelity in Fixed-Budget Noisy Evolution Strategies
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/depth_over_fidelity_in_fixed-budget_noisy_evolution_strategies/](https://papernotes.org/ICML2026/optimization/depth_over_fidelity_in_fixed-budget_noisy_evolution_strategies/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.06555](https://arxiv.org/abs/2606.06555)  
 **代码**: https://github.com/sichen-wang/Depth-over-Fidelity_ICML2026  

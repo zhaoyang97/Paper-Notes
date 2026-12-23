@@ -13,8 +13,12 @@ tags:
   - "UCE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/a_theoretical_analysis_of_detecting_large_model-generated_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Theoretical Analysis of Detecting Large Model-Generated Time Series
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/a_theoretical_analysis_of_detecting_large_model-generated_time_series/](https://papernotes.org/AAAI2026/time_series/a_theoretical_analysis_of_detecting_large_model-generated_time_series/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07104](https://arxiv.org/abs/2511.07104)  
 **代码**: 无  

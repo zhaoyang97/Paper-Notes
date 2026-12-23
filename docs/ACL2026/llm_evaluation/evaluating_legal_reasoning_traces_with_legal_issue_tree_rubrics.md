@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/evaluating_legal_reasoning_traces_with_legal_issue_tree_rubrics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Legal Reasoning Traces with Legal Issue Tree Rubrics
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/evaluating_legal_reasoning_traces_with_legal_issue_tree_rubrics/](https://papernotes.org/ACL2026/llm_evaluation/evaluating_legal_reasoning_traces_with_legal_issue_tree_rubrics/)  
 **会议**: ACL 2026  
 **arXiv**: [2512.01020](https://arxiv.org/abs/2512.01020)  
 **代码**: 论文声明全开源（GitHub repo）  

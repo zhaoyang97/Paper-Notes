@@ -15,8 +15,12 @@ tags:
   - "co-training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/simscale_learning_to_drive_via_real-world_simulation_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimScale: Learning to Drive via Real-World Simulation at Scale
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/simscale_learning_to_drive_via_real-world_simulation_at_scale/](https://papernotes.org/CVPR2026/autonomous_driving/simscale_learning_to_drive_via_real-world_simulation_at_scale/)  
 **会议**: CVPR 2026 (Oral)  
 **arXiv**: [2511.23369](https://arxiv.org/abs/2511.23369)  
 **代码**: [OpenDriveLab/SimScale](https://github.com/OpenDriveLab/SimScale)  

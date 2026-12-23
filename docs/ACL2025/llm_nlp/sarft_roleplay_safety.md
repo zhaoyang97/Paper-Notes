@@ -13,8 +13,12 @@ tags:
   - "Safety-Aware Fine-Tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sarft_roleplay_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beware of Your Po! Measuring and Mitigating AI Safety Risks in Role-Play Fine-Tuning of LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sarft_roleplay_safety/](https://papernotes.org/ACL2025/llm_nlp/sarft_roleplay_safety/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.20968](https://arxiv.org/abs/2502.20968)  
 **代码**: [https://github.com/yulinlp/SaRFT](https://github.com/yulinlp/SaRFT)  

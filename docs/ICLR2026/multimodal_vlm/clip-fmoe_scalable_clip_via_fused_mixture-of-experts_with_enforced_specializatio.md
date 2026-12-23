@@ -13,8 +13,12 @@ tags:
   - "长文本检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/clip-fmoe_scalable_clip_via_fused_mixture-of-experts_with_enforced_specializatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIP-FMoE: Scalable CLIP via Fused Mixture-of-Experts with Enforced Specialization
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/clip-fmoe_scalable_clip_via_fused_mixture-of-experts_with_enforced_specializatio/](https://papernotes.org/ICLR2026/multimodal_vlm/clip-fmoe_scalable_clip_via_fused_mixture-of-experts_with_enforced_specializatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RErUA45pI9](https://openreview.net/forum?id=RErUA45pI9)  
 **代码**: 待公开  

@@ -13,8 +13,12 @@ tags:
   - "对抗性操纵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/text-to-image_models_leave_identifiable_signatures_implications_for_leaderboard_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-to-Image Models Leave Identifiable Signatures: Implications for Leaderboard Security
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/text-to-image_models_leave_identifiable_signatures_implications_for_leaderboard_/](https://papernotes.org/NeurIPS2025/image_generation/text-to-image_models_leave_identifiable_signatures_implications_for_leaderboard_/)  
 **会议**: NeurIPS 2025 (Workshop: Lock-LLM)  
 **arXiv**: [2510.06525](https://arxiv.org/abs/2510.06525)  
 **代码**: 无  

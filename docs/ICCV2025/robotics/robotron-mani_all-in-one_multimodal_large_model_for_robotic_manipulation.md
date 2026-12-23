@@ -13,8 +13,12 @@ tags:
   - "数据对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/robotron-mani_all-in-one_multimodal_large_model_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboTron-Mani: All-in-One Multimodal Large Model for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/robotron-mani_all-in-one_multimodal_large_model_for_robotic_manipulation/](https://papernotes.org/ICCV2025/robotics/robotron-mani_all-in-one_multimodal_large_model_for_robotic_manipulation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.07215](https://arxiv.org/abs/2412.07215)  
 **代码**: [GitHub](https://github.com/EmbodiedAI-RoboTron/RoboTron-Mani)  

@@ -14,8 +14,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow_matching_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow-DPPO: Divergence Proximal Policy Optimization for Flow Matching Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow_matching_models/](https://papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow_matching_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.11025](https://arxiv.org/abs/2606.11025)  
 **OpenReview**: [https://openreview.net/forum?id=drpFiVnG8v](https://openreview.net/forum?id=drpFiVnG8v)  

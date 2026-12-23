@@ -13,8 +13,12 @@ tags:
   - "degradation synthesis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/deal_data-efficient_adversarial_learning_for_high-quality_infrared_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEAL: Data-Efficient Adversarial Learning for High-Quality Infrared Imaging
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/deal_data-efficient_adversarial_learning_for_high-quality_infrared_imaging/](https://papernotes.org/CVPR2025/llm_safety/deal_data-efficient_adversarial_learning_for_high-quality_infrared_imaging/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00905](https://arxiv.org/abs/2503.00905)  
 **代码**: [https://github.com/LiuZhu-CV/DEAL](https://github.com/LiuZhu-CV/DEAL)  

@@ -15,8 +15,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flowalign_trajectory-regularized_inversion-free_flow-based_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowAlign: Trajectory-Regularized, Inversion-Free Flow-based Image Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flowalign_trajectory-regularized_inversion-free_flow-based_image_editing/](https://papernotes.org/ICLR2026/image_generation/flowalign_trajectory-regularized_inversion-free_flow-based_image_editing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nyttIJfwW7](https://openreview.net/forum?id=nyttIJfwW7)  
 **代码**: 待确认  

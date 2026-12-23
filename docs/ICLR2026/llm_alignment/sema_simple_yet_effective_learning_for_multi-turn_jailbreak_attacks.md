@@ -13,8 +13,12 @@ tags:
   - "LLM安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/sema_simple_yet_effective_learning_for_multi-turn_jailbreak_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEMA: Simple yet Effective Learning for Multi-Turn Jailbreak Attacks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/sema_simple_yet_effective_learning_for_multi-turn_jailbreak_attacks/](https://papernotes.org/ICLR2026/llm_alignment/sema_simple_yet_effective_learning_for_multi-turn_jailbreak_attacks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.06854](https://arxiv.org/abs/2602.06854)  
 **代码**: [https://github.com/fmmarkmq/SEMA](https://github.com/fmmarkmq/SEMA)  

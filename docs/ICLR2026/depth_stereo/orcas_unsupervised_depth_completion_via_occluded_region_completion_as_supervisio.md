@@ -13,8 +13,12 @@ tags:
   - "Structure-from-Motion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORCaS: Unsupervised Depth Completion via Occluded Region Completion as Supervision
 
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/](https://papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v2skNLbrfF](https://openreview.net/forum?id=v2skNLbrfF)  
 **代码**: 待确认  

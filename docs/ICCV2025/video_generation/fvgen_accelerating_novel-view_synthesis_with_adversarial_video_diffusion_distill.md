@@ -13,8 +13,12 @@ tags:
   - "少步采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/fvgen_accelerating_novel-view_synthesis_with_adversarial_video_diffusion_distill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FVGen: Accelerating Novel-View Synthesis with Adversarial Video Diffusion Distillation
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/fvgen_accelerating_novel-view_synthesis_with_adversarial_video_diffusion_distill/](https://papernotes.org/ICCV2025/video_generation/fvgen_accelerating_novel-view_synthesis_with_adversarial_video_diffusion_distill/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.06392](https://arxiv.org/abs/2508.06392)  
 **代码**: [https://wbteng9526.github.io/fvgen/](https://wbteng9526.github.io/fvgen/)  

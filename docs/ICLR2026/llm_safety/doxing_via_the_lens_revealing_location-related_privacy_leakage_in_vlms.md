@@ -13,8 +13,12 @@ tags:
   - "视觉线索推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/doxing_via_the_lens_revealing_location-related_privacy_leakage_in_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doxing via the Lens: Revealing Location-related Privacy Leakage on Multi-modal Large Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/doxing_via_the_lens_revealing_location-related_privacy_leakage_in_vlms/](https://papernotes.org/ICLR2026/llm_safety/doxing_via_the_lens_revealing_location-related_privacy_leakage_in_vlms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2504.19373](https://arxiv.org/abs/2504.19373)  
 **代码**: [GitHub](https://github.com/SaFo-Lab/DoxBench)  

@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/jopp-3d_joint_open_vocabulary_semantic_segmentation_on_point_clouds_and_panorama/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JOPP-3D: Joint Open Vocabulary Semantic Segmentation on Point Clouds and Panoramas
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/jopp-3d_joint_open_vocabulary_semantic_segmentation_on_point_clouds_and_panorama/](https://papernotes.org/CVPR2025/3d_understanding/jopp-3d_joint_open_vocabulary_semantic_segmentation_on_point_clouds_and_panorama/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.06168](https://arxiv.org/abs/2603.06168)  
 **代码**: 待确认  

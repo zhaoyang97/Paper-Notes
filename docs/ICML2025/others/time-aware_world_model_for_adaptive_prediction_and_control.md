@@ -12,7 +12,12 @@ tags:
   - "multi-scale dynamics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/time-aware_world_model_for_adaptive_prediction_and_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-Aware World Model for Adaptive Prediction and Control
+
+**网页版**: [https://papernotes.org/ICML2025/others/time-aware_world_model_for_adaptive_prediction_and_control/](https://papernotes.org/ICML2025/others/time-aware_world_model_for_adaptive_prediction_and_control/)  
 
 ---
 

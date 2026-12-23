@@ -13,8 +13,12 @@ tags:
   - "低熵 token"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/reqat_achieving_full-precision_reasoning_accuracy_with_4-bit_floating-point_quan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReQAT: Achieving Full-Precision Reasoning Accuracy with 4-bit Floating-Point Quantization-Aware Training
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/reqat_achieving_full-precision_reasoning_accuracy_with_4-bit_floating-point_quan/](https://papernotes.org/ICML2026/model_compression/reqat_achieving_full-precision_reasoning_accuracy_with_4-bit_floating-point_quan/)  
 **会议**: ICML2026  
 **arXiv**: [2606.15682](https://arxiv.org/abs/2606.15682)  
 **代码**: https://github.com/aiha-lab/ReQAT  

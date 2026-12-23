@@ -15,8 +15,12 @@ tags:
   - "Littlestone维"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/avoiding_catastrophe_in_online_learning_by_asking_for_help/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Avoiding Catastrophe in Online Learning by Asking for Help
 
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/avoiding_catastrophe_in_online_learning_by_asking_for_help/](https://papernotes.org/ICML2025/learning_theory/avoiding_catastrophe_in_online_learning_by_asking_for_help/)  
 **会议**: ICML2025  
 **arXiv**: [2402.08062](https://arxiv.org/abs/2402.08062)  
 **代码**: 无  

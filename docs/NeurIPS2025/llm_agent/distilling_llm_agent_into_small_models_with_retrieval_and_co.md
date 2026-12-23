@@ -13,8 +13,12 @@ tags:
   - "CodeAct"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/distilling_llm_agent_into_small_models_with_retrieval_and_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling LLM Agent into Small Models with Retrieval and Code Tools
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/distilling_llm_agent_into_small_models_with_retrieval_and_co/](https://papernotes.org/NeurIPS2025/llm_agent/distilling_llm_agent_into_small_models_with_retrieval_and_co/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.17612](https://arxiv.org/abs/2505.17612)  
 **代码**: [https://github.com/Nardien/agent-distillation](https://github.com/Nardien/agent-distillation)  

@@ -13,8 +13,12 @@ tags:
   - "SVD 正交分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/a_temporal_and_content_co-awareness_latent_diffusion_for_controllable_hand_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Temporal and Content Co-Awareness Latent Diffusion for Controllable Hand Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/a_temporal_and_content_co-awareness_latent_diffusion_for_controllable_hand_image/](https://papernotes.org/CVPR2026/image_generation/a_temporal_and_content_co-awareness_latent_diffusion_for_controllable_hand_image/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hao_A_Temporal_and_Content_Co-Awareness_Latent_Diffusion_for_Controllable_Hand_CVPR_2026_paper.html)  
 **代码**: https://github.com/samukahs/TCCA  

@@ -13,8 +13,12 @@ tags:
   - "传感器融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/maestro_adaptive_sparse_attention_and_robust_learning_for_multimodal_dynamic_tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAESTRO: Adaptive Sparse Attention and Robust Learning for Multimodal Dynamic Time Series
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/maestro_adaptive_sparse_attention_and_robust_learning_for_multimodal_dynamic_tim/](https://papernotes.org/NeurIPS2025/time_series/maestro_adaptive_sparse_attention_and_robust_learning_for_multimodal_dynamic_tim/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.25278](https://arxiv.org/abs/2509.25278)  
 **代码**: [GitHub](https://github.com/payalmohapatra/MAESTRO)  

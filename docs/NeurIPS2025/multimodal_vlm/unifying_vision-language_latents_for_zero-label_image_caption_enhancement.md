@@ -13,8 +13,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/unifying_vision-language_latents_for_zero-label_image_caption_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Vision-Language Latents for Zero-Label Image Caption Enhancement
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/unifying_vision-language_latents_for_zero-label_image_caption_enhancement/](https://papernotes.org/NeurIPS2025/multimodal_vlm/unifying_vision-language_latents_for_zero-label_image_caption_enhancement/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12931](https://arxiv.org/abs/2510.12931)  
 **代码**: 暂无  

@@ -13,8 +13,12 @@ tags:
   - "离群值抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization/](https://papernotes.org/ICLR2027/model_compression/leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38166](https://arxiv.org/abs/2609.38166)  
 **OpenReview**: [https://openreview.net/forum?id=9a4dEL5xo8](https://openreview.net/forum?id=9a4dEL5xo8)  

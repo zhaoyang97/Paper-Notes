@@ -13,8 +13,12 @@ tags:
   - "可解释推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/recognition_through_reasoning_reinforcing_image_geo-localization_with_large_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recognition through Reasoning: Reinforcing Image Geo-localization with Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/recognition_through_reasoning_reinforcing_image_geo-localization_with_large_visi/](https://papernotes.org/NeurIPS2025/vlm_reasoning/recognition_through_reasoning_reinforcing_image_geo-localization_with_large_visi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.14674](https://arxiv.org/abs/2506.14674)  
 **代码**: [GitHub](https://github.com/lingli1996/GLOBE)  

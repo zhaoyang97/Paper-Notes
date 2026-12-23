@@ -13,8 +13,12 @@ tags:
   - "neurodegenerative disease"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing Human Semantic Navigation in Concept Production as Trajectories in Embedding Space
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i/](https://papernotes.org/ICLR2026/medical_imaging/characterizing_human_semantic_navigation_in_concept_production_as_trajectories_i/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.05971](https://arxiv.org/abs/2602.05971)  
 **代码**: [https://github.com/jesuinovieira/semtraj-iclr2026](https://github.com/jesuinovieira/semtraj-iclr2026)  

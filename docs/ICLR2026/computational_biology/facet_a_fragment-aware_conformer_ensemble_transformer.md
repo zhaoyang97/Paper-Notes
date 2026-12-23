@@ -13,8 +13,12 @@ tags:
   - "分子性质预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/facet_a_fragment-aware_conformer_ensemble_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FACET: A Fragment-Aware Conformer Ensemble Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/facet_a_fragment-aware_conformer_ensemble_transformer/](https://papernotes.org/ICLR2026/computational_biology/facet_a_fragment-aware_conformer_ensemble_transformer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cpwbXHvd2h](https://openreview.net/forum?id=cpwbXHvd2h)  
 **代码**: 已开源（论文内提供链接）  

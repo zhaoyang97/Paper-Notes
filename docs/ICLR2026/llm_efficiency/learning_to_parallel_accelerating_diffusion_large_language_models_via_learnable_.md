@@ -14,8 +14,12 @@ tags:
   - "KV-Cache"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/learning_to_parallel_accelerating_diffusion_large_language_models_via_learnable_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Parallel: Accelerating Diffusion Large Language Models via Learnable Parallel Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/learning_to_parallel_accelerating_diffusion_large_language_models_via_learnable_/](https://papernotes.org/ICLR2026/llm_efficiency/learning_to_parallel_accelerating_diffusion_large_language_models_via_learnable_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bFJ8Sdr224](https://openreview.net/forum?id=bFJ8Sdr224)  
 **代码**: 已开源（项目页 + GitHub，论文 abstract 中给出）  

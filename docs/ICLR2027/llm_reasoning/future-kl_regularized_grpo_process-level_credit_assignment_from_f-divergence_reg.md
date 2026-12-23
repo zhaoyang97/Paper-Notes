@@ -13,8 +13,12 @@ tags:
   - "强化学习推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Future-KL Regularized GRPO: Process-Level Credit Assignment from $f$-Divergence Regularization
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/](https://papernotes.org/ICLR2027/llm_reasoning/future-kl_regularized_grpo_process-level_credit_assignment_from_f-divergence_reg/)  
 **会议**: ICLR 2027  
 **arXiv**: [2601.10201](https://arxiv.org/abs/2601.10201)  
 **OpenReview**: [https://openreview.net/forum?id=Q5xY8DQkzw](https://openreview.net/forum?id=Q5xY8DQkzw)  

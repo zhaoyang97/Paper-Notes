@@ -13,8 +13,12 @@ tags:
   - "多奖励策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/vision-sr1_self-rewarding_vision-language_model_via_reasoning_decomposition_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-SR1: Self-Rewarding Vision-Language Model via Reasoning Decomposition and Multi-Reward Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/vision-sr1_self-rewarding_vision-language_model_via_reasoning_decomposition_and_/](https://papernotes.org/ICLR2026/vlm_reasoning/vision-sr1_self-rewarding_vision-language_model_via_reasoning_decomposition_and_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=C1M4ETatgM](https://openreview.net/forum?id=C1M4ETatgM)  
 **代码**: https://github.com/zli12321/Vision-SR1  

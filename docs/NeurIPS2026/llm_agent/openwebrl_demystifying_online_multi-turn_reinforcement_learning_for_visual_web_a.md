@@ -13,8 +13,12 @@ tags:
   - "奖励模型蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi-turn_reinforcement_learning_for_visual_web_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenWebRL: Demystifying Online Multi-turn Reinforcement Learning for Visual Web Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi-turn_reinforcement_learning_for_visual_web_a/](https://papernotes.org/NeurIPS2026/llm_agent/openwebrl_demystifying_online_multi-turn_reinforcement_learning_for_visual_web_a/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.02031](https://arxiv.org/abs/2606.02031)  
 **代码**: [https://github.com/openwebrl/OpenWebRL](https://openwebrl.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "飞点消除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/depth_stereo/pixel-perfect_depth_with_semantics-prompted_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel-Perfect Depth with Semantics-Prompted Diffusion Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/depth_stereo/pixel-perfect_depth_with_semantics-prompted_diffusion_transformers/](https://papernotes.org/NeurIPS2025/depth_stereo/pixel-perfect_depth_with_semantics-prompted_diffusion_transformers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07316](https://arxiv.org/abs/2510.07316)  
 **代码**: [项目主页](https://pixel-perfect-depth.github.io)  

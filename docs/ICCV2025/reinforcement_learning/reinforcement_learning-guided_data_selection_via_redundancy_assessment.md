@@ -14,8 +14,12 @@ tags:
   - "训练效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/reinforcement_learning/reinforcement_learning-guided_data_selection_via_redundancy_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL-Selector: Reinforcement Learning-Guided Data Selection via Redundancy Assessment
 
+**网页版**: [https://papernotes.org/ICCV2025/reinforcement_learning/reinforcement_learning-guided_data_selection_via_redundancy_assessment/](https://papernotes.org/ICCV2025/reinforcement_learning/reinforcement_learning-guided_data_selection_via_redundancy_assessment/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.21037](https://arxiv.org/abs/2506.21037)  
 **代码**: 待确认  

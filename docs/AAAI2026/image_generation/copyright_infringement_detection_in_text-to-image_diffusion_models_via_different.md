@@ -12,8 +12,12 @@ tags:
   - "machine unlearning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/copyright_infringement_detection_in_text-to-image_diffusion_models_via_different/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Copyright Infringement Detection in Text-to-Image Diffusion Models via Differential Privacy
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/copyright_infringement_detection_in_text-to-image_diffusion_models_via_different/](https://papernotes.org/AAAI2026/image_generation/copyright_infringement_detection_in_text-to-image_diffusion_models_via_different/)  
 **会议**: AAAI2026 Oral  
 **arXiv**: [2509.23022](https://arxiv.org/abs/2509.23022)  
 **代码**: [项目页面](https://leo-xfm.github.io/pubs/dpm)  

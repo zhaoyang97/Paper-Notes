@@ -13,8 +13,12 @@ tags:
   - "LLM推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/reasoning_with_exploration_an_entropy_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning with Exploration: An Entropy Perspective
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/reasoning_with_exploration_an_entropy_perspective/](https://papernotes.org/AAAI2026/reinforcement_learning/reasoning_with_exploration_an_entropy_perspective/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.14758](https://arxiv.org/abs/2506.14758)  
 **代码**: 无  

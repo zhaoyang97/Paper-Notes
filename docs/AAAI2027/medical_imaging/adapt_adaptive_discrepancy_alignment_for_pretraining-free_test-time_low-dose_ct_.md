@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/medical_imaging/adapt_adaptive_discrepancy_alignment_for_pretraining-free_test-time_low-dose_ct_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADAPT: Adaptive Discrepancy Alignment for Pretraining-Free Test-Time Low-Dose CT Restoration
 
+**网页版**: [https://papernotes.org/AAAI2027/medical_imaging/adapt_adaptive_discrepancy_alignment_for_pretraining-free_test-time_low-dose_ct_/](https://papernotes.org/AAAI2027/medical_imaging/adapt_adaptive_discrepancy_alignment_for_pretraining-free_test-time_low-dose_ct_/)  
 **会议**: AAAI 2027（录用据作者声明）  
 **arXiv**: [2612.08723](https://arxiv.org/abs/2612.08723)  
 **领域**: 医学图像  

@@ -13,8 +13,12 @@ tags:
   - "偏差分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/shuffling_the_data_extrapolating_the_step_sharper_bias_in_constant_step-size_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shuffling the Data, Stretching the Step-Size: Sharper Bias in Constant Step-Size SGD
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/shuffling_the_data_extrapolating_the_step_sharper_bias_in_constant_step-size_sgd/](https://papernotes.org/ICLR2026/optimization/shuffling_the_data_extrapolating_the_step_sharper_bias_in_constant_step-size_sgd/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QQZ53UtXgf](https://openreview.net/forum?id=QQZ53UtXgf)  
 **领域**: 优化理论 / 随机优化  

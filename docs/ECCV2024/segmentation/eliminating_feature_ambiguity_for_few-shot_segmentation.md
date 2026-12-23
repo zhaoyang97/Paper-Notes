@@ -13,8 +13,12 @@ tags:
   - "插件网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eliminating Feature Ambiguity for Few-Shot Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/](https://papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.09842](https://arxiv.org/abs/2407.09842)  
 **代码**: 有 ([https://github.com/Sam1224/AENet](https://github.com/Sam1224/AENet))  

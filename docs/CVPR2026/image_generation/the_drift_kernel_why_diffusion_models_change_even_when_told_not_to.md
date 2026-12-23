@@ -13,8 +13,12 @@ tags:
   - "扩散稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/the_drift_kernel_why_diffusion_models_change_even_when_told_not_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Drift Kernel: Why Diffusion Models Change Even When Told Not To
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/the_drift_kernel_why_diffusion_models_change_even_when_told_not_to/](https://papernotes.org/CVPR2026/image_generation/the_drift_kernel_why_diffusion_models_change_even_when_told_not_to/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ram_The_Drift_Kernel_Why_Diffusion_Models_Change_Even_When_Told_CVPR_2026_paper.html)  
 **代码**: 有（NoOp-Bench，作者承诺随论文释出）  

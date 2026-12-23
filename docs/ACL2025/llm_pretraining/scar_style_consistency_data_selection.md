@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/scar_style_consistency_data_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCAR: Data Selection via Style Consistency-Aware Response Ranking for Efficient Instruction-Tuning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/scar_style_consistency_data_selection/](https://papernotes.org/ACL2025/llm_pretraining/scar_style_consistency_data_selection/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.10882](https://arxiv.org/abs/2406.10882)  
 **代码**: [https://github.com/zhuang-li/SCAR](https://github.com/zhuang-li/SCAR)  

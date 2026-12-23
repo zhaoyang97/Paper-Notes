@@ -13,8 +13,12 @@ tags:
   - "跨模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/textovsr_text-guided_real-world_opera_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TextOVSR: Text-Guided Real-World Opera Video Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/textovsr_text-guided_real-world_opera_video_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/textovsr_text-guided_real-world_opera_video_super-resolution/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_TextOVSR_Text-Guided_Real-World_Opera_Video_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://github.com/ChangHua0/TextOVSR  

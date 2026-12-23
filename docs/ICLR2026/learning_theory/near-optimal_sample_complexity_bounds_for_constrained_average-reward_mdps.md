@@ -15,8 +15,12 @@ tags:
   - "Slater 常数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Near-Optimal Sample Complexity Bounds for Constrained Average-Reward MDPs
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps/](https://papernotes.org/ICLR2026/learning_theory/near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PCuvo9uIXK](https://openreview.net/forum?id=PCuvo9uIXK)  
 **代码**: 暂无（纯理论）  

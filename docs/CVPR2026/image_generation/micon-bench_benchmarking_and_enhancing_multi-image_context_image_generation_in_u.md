@@ -13,8 +13,12 @@ tags:
   - "检查点评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/micon-bench_benchmarking_and_enhancing_multi-image_context_image_generation_in_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MICON-Bench: Benchmarking and Enhancing Multi-Image Context Image Generation in Unified Multimodal Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/micon-bench_benchmarking_and_enhancing_multi-image_context_image_generation_in_u/](https://papernotes.org/CVPR2026/image_generation/micon-bench_benchmarking_and_enhancing_multi-image_context_image_generation_in_u/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19497](https://arxiv.org/abs/2602.19497)  
 **代码**: [https://github.com/Angusliuuu/MICON-Bench](https://github.com/Angusliuuu/MICON-Bench)  

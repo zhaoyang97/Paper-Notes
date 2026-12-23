@@ -13,8 +13,12 @@ tags:
   - "期望效用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/savoir_learning_social_savoir-faire_via_shapley-based_reward_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Savoir: Learning Social Savoir-Faire via Shapley-based Reward Attribution
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/savoir_learning_social_savoir-faire_via_shapley-based_reward_attribution/](https://papernotes.org/ACL2026/reinforcement_learning/savoir_learning_social_savoir-faire_via_shapley-based_reward_attribution/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18982](https://arxiv.org/abs/2604.18982)  
 **代码**: 无  

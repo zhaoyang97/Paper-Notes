@@ -13,8 +13,12 @@ tags:
   - "多模态大模型评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/realappiance_let_high-fidelity_appliance_assets_controllable_and_workable_as_ali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealAppliance: Let High-fidelity Appliance Assets Controllable and Workable as Aligned Real Manuals
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/realappiance_let_high-fidelity_appliance_assets_controllable_and_workable_as_ali/](https://papernotes.org/CVPR2026/robotics/realappiance_let_high-fidelity_appliance_assets_controllable_and_workable_as_ali/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_RealAppiance_Let_High-fidelity_Appliance_Assets_Controllable_and_Workable_as_Aligned_CVPR_2026_paper.html)  
 **代码**: https://realappliance.github.io/  

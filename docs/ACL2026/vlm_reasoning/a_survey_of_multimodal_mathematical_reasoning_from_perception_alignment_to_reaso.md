@@ -13,8 +13,12 @@ tags:
   - "executable intermediate"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/a_survey_of_multimodal_mathematical_reasoning_from_perception_alignment_to_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey of Multimodal Mathematical Reasoning: From Perception, Alignment to Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/a_survey_of_multimodal_mathematical_reasoning_from_perception_alignment_to_reaso/](https://papernotes.org/ACL2026/vlm_reasoning/a_survey_of_multimodal_mathematical_reasoning_from_perception_alignment_to_reaso/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.08291](https://arxiv.org/abs/2603.08291)  
 **代码**: Awesome Multimodal Mathematical Reasoning（GitHub 仓库，论文中给出链接）  

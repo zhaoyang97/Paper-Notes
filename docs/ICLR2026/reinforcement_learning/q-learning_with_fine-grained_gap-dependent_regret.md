@@ -13,8 +13,12 @@ tags:
   - "tabular MDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_fine-grained_gap-dependent_regret/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-Learning with Fine-Grained Gap-Dependent Regret
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_fine-grained_gap-dependent_regret/](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_fine-grained_gap-dependent_regret/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fE0RJto3Na](https://openreview.net/forum?id=fE0RJto3Na)  
 **代码**: 随附补充材料（synthetic 实验）  

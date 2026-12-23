@@ -14,8 +14,12 @@ tags:
   - "状态空间模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/futurefill_fast_generation_from_convolutional_sequence_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FutureFill: Fast Generation from Convolutional Sequence Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/futurefill_fast_generation_from_convolutional_sequence_models/](https://papernotes.org/ICLR2026/llm_efficiency/futurefill_fast_generation_from_convolutional_sequence_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t5GUEuIsxR](https://openreview.net/forum?id=t5GUEuIsxR)  
 **代码**: [dshah.io/futurefill](https://dshah.io/futurefill)  

@@ -14,8 +14,12 @@ tags:
   - "奖励黑客"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/deradiff_denoising_time_realignment_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeRaDiff: Denoising Time Realignment of Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/deradiff_denoising_time_realignment_of_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/deradiff_denoising_time_realignment_of_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TL4cvNviw6](https://openreview.net/forum?id=TL4cvNviw6)  
 **代码**: [github.com/itsShahain/DeRaDiff](https://github.com/itsShahain/DeRaDiff)  

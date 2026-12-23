@@ -13,8 +13,12 @@ tags:
   - "连续隐嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/monet_reasoning_in_latent_visual_space_beyond_image_and_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monet: Reasoning in Latent Visual Space Beyond Image and Language
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/monet_reasoning_in_latent_visual_space_beyond_image_and_language/](https://papernotes.org/CVPR2026/vlm_reasoning/monet_reasoning_in_latent_visual_space_beyond_image_and_language/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Monet_Reasoning_in_Latent_Visual_Space_Beyond_Image_and_Language_CVPR_2026_paper.html)  
 **代码**: https://github.com/NOVAglow646/Monet  

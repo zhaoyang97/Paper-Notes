@@ -13,8 +13,12 @@ tags:
   - "3D网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/tritex_learning_texture_from_a_single_mesh_via_triplane_semantic_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriTex: Learning Texture from a Single Mesh via Triplane Semantic Features
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/tritex_learning_texture_from_a_single_mesh_via_triplane_semantic_features/](https://papernotes.org/CVPR2025/3d_generation/tritex_learning_texture_from_a_single_mesh_via_triplane_semantic_features/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16630](https://arxiv.org/abs/2503.16630)  
 **代码**: [项目主页](https://danacohen95.github.io/TriTex/)  

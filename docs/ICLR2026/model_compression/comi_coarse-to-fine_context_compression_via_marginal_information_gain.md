@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/comi_coarse-to-fine_context_compression_via_marginal_information_gain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COMI: Coarse-to-fine Context Compression via Marginal Information Gain
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/comi_coarse-to-fine_context_compression_via_marginal_information_gain/](https://papernotes.org/ICLR2026/model_compression/comi_coarse-to-fine_context_compression_via_marginal_information_gain/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.01719](https://arxiv.org/abs/2602.01719)  
 **代码**: [https://github.com/Twilightaaa/COMI](https://github.com/Twilightaaa/COMI)  

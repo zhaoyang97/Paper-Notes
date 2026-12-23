@@ -13,8 +13,12 @@ tags:
   - "LLaMA Guard"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkGuard: Deliberative Slow Thinking Leads to Cautious Guardrails
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/](https://papernotes.org/ACL2025/llm_reasoning/thinkguard_deliberative_slow_thinking_leads_to_cautious_guardrails/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13458](https://arxiv.org/abs/2502.13458)  
 **代码**: [https://github.com/luka-group/ThinkGuard](https://github.com/luka-group/ThinkGuard)  

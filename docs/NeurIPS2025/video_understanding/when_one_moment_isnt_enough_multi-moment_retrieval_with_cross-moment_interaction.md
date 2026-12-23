@@ -13,8 +13,12 @@ tags:
   - "时刻检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/when_one_moment_isnt_enough_multi-moment_retrieval_with_cross-moment_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When One Moment Isn't Enough: Multi-Moment Retrieval with Cross-Moment Interactions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/when_one_moment_isnt_enough_multi-moment_retrieval_with_cross-moment_interaction/](https://papernotes.org/NeurIPS2025/video_understanding/when_one_moment_isnt_enough_multi-moment_retrieval_with_cross-moment_interaction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17218](https://arxiv.org/abs/2510.17218)  
 **代码**: [GitHub](https://github.com/Zhuo-Cao/QV-M2)  

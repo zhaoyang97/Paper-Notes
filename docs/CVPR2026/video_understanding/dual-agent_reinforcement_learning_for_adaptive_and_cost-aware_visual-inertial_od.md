@@ -14,8 +14,12 @@ tags:
   - "PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/dual-agent_reinforcement_learning_for_adaptive_and_cost-aware_visual-inertial_od/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Agent Reinforcement Learning for Adaptive and Cost-Aware Visual-Inertial Odometry
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/dual-agent_reinforcement_learning_for_adaptive_and_cost-aware_visual-inertial_od/](https://papernotes.org/CVPR2026/video_understanding/dual-agent_reinforcement_learning_for_adaptive_and_cost-aware_visual-inertial_od/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.21083](https://arxiv.org/abs/2511.21083)  
 **代码**: 待确认  

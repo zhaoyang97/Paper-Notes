@@ -14,8 +14,12 @@ tags:
   - "多智能体仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/horizonforge_driving_scene_editing_with_any_trajectories_and_any_vehicles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HorizonForge: Driving Scene Editing with Any Trajectories and Any Vehicles
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/horizonforge_driving_scene_editing_with_any_trajectories_and_any_vehicles/](https://papernotes.org/CVPR2026/autonomous_driving/horizonforge_driving_scene_editing_with_any_trajectories_and_any_vehicles/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.21333](https://arxiv.org/abs/2602.21333)  
 **代码**: [项目主页](https://horizonforge.github.io/)  

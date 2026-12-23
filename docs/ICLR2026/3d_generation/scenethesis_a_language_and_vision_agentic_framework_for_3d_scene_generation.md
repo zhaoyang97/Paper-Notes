@@ -13,8 +13,12 @@ tags:
   - "视觉基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/scenethesis_a_language_and_vision_agentic_framework_for_3d_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scenethesis: A Language and Vision Agentic Framework for 3D Scene Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/scenethesis_a_language_and_vision_agentic_framework_for_3d_scene_generation/](https://papernotes.org/ICLR2026/3d_generation/scenethesis_a_language_and_vision_agentic_framework_for_3d_scene_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SzhezVoaNB](https://openreview.net/forum?id=SzhezVoaNB)  
 **论文**: [NVIDIA Research 项目页](https://research.nvidia.com/labs/dir/scenethesis/)  

@@ -13,8 +13,12 @@ tags:
   - "运动捕捉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/occluded_human_body_capture_with_frequency_domain_denoising_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Occluded Human Body Capture with Frequency Domain Denoising Prior
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/occluded_human_body_capture_with_frequency_domain_denoising_prior/](https://papernotes.org/CVPR2026/human_understanding/occluded_human_body_capture_with_frequency_domain_denoising_prior/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Occluded_Human_Body_Capture_with_Frequency_Domain_Denoising_Prior_CVPR_2026_paper.html)  
 **代码**: https://github.com/boycehbz/FreqMotion  

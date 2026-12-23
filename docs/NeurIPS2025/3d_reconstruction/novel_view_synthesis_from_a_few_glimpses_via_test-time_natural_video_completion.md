@@ -13,8 +13,12 @@ tags:
   - "测试时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/novel_view_synthesis_from_a_few_glimpses_via_test-time_natural_video_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Novel View Synthesis from A Few Glimpses via Test-Time Natural Video Completion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/novel_view_synthesis_from_a_few_glimpses_via_test-time_natural_video_completion/](https://papernotes.org/NeurIPS2025/3d_reconstruction/novel_view_synthesis_from_a_few_glimpses_via_test-time_natural_video_completion/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.17932](https://arxiv.org/abs/2511.17932)  
 **作者**: Yan Xu, Yixing Wang, Stella X. Yu

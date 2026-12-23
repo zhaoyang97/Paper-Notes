@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/hgnet_scalable_foundation_model_for_automated_knowledge_graph_generation_from_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HGNet: Scalable Foundation Model for Automated Knowledge Graph Generation from Scientific Literature
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/hgnet_scalable_foundation_model_for_automated_knowledge_graph_generation_from_sc/](https://papernotes.org/ICLR2026/graph_learning/hgnet_scalable_foundation_model_for_automated_knowledge_graph_generation_from_sc/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NWd53rltx8](https://openreview.net/forum?id=NWd53rltx8)  
 **代码**: [https://github.com/basiralab/HGNet](https://github.com/basiralab/HGNet)（数据集 [SPHERE](https://github.com/basiralab/SPHERE)）  

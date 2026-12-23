@@ -14,8 +14,12 @@ tags:
   - "Mixture-of-Experts"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM1: Methods, Analysis & Insights from Multimodal LLM Pre-training
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/](https://papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.09611](https://arxiv.org/abs/2403.09611)  
 **代码**: 无（Apple 内部实现，使用 AXLearn 框架）  

@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/finground_detecting_and_grounding_financial_hallucinations_via_atomic_claim_veri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinGround: Detecting and Grounding Financial Hallucinations via Atomic Claim Verification
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/finground_detecting_and_grounding_financial_hallucinations_via_atomic_claim_veri/](https://papernotes.org/ACL2026/hallucination/finground_detecting_and_grounding_financial_hallucinations_via_atomic_claim_veri/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.23588](https://arxiv.org/abs/2604.23588)  
 **代码**: 未公开  

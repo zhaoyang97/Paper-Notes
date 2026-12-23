@@ -13,8 +13,12 @@ tags:
   - "少样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/anomaly_as_non-conformity_via_training-free_graph_laplacian_energy_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anomaly as Non-Conformity via Training-Free Graph Laplacian Energy Minimization
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/anomaly_as_non-conformity_via_training-free_graph_laplacian_energy_minimization/](https://papernotes.org/CVPR2026/object_detection/anomaly_as_non-conformity_via_training-free_graph_laplacian_energy_minimization/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.28428](https://arxiv.org/abs/2605.28428)  
 **代码**: 无（截至笔记时未公开）  

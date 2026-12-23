@@ -13,8 +13,12 @@ tags:
   - "注意力头校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_query-key_alignment_unlocks_latent_correct_answers_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Listening to the Wise Few: Query-Key Alignment Unlocks Latent Correct Answers in Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_query-key_alignment_unlocks_latent_correct_answers_in_/](https://papernotes.org/NeurIPS2026/interpretability/listening_to_the_wise_few_query-key_alignment_unlocks_latent_correct_answers_in_/)  
 **会议**: NeurIPS2026（任务清单归属；本文依据 arXiv v2）  
 **arXiv**: [2410.02343v2](https://arxiv.org/abs/2410.02343v2)  
 **领域**: 可解释性  

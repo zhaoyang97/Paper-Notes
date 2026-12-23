@@ -13,8 +13,12 @@ tags:
   - "端侧部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/evocomp_learning_visual_token_compression_for_multimodal_large_language_models_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoComp: Learning Visual Token Compression for Multimodal Large Language Models via Semantic-Guided Evolutionary Labeling
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/evocomp_learning_visual_token_compression_for_multimodal_large_language_models_v/](https://papernotes.org/CVPR2026/vlm_efficiency/evocomp_learning_visual_token_compression_for_multimodal_large_language_models_v/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.17087](https://arxiv.org/abs/2604.17087)  
 **代码**: 无（论文未提供）  

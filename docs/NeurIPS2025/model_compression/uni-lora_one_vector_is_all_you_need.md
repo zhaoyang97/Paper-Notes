@@ -13,8 +13,12 @@ tags:
   - "参数共享"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/uni-lora_one_vector_is_all_you_need/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-LoRA: One Vector is All You Need
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/uni-lora_one_vector_is_all_you_need/](https://papernotes.org/NeurIPS2025/model_compression/uni-lora_one_vector_is_all_you_need/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.00799](https://arxiv.org/abs/2506.00799)  
 **代码**: [GitHub](https://github.com/KaiyangLi1992/Uni-LoRA)  

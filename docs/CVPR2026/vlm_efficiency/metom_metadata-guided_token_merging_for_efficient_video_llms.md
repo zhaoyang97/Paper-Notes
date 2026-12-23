@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/metom_metadata-guided_token_merging_for_efficient_video_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeToM: Metadata-Guided Token Merging for Efficient Video LLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/metom_metadata-guided_token_merging_for_efficient_video_llms/](https://papernotes.org/CVPR2026/vlm_efficiency/metom_metadata-guided_token_merging_for_efficient_video_llms/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MeToM_Metadata-Guided_Token_Merging_for_Efficient_Video_LLMs_CVPR_2026_paper.html)  
 **代码**: 未公布  

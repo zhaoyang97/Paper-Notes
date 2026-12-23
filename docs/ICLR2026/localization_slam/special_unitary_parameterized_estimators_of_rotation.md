@@ -13,8 +13,12 @@ tags:
   - "旋转表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/special_unitary_parameterized_estimators_of_rotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Special Unitary Parameterized Estimators of Rotation
 
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/special_unitary_parameterized_estimators_of_rotation/](https://papernotes.org/ICLR2026/localization_slam/special_unitary_parameterized_estimators_of_rotation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VaS6xcDrTb](https://openreview.net/forum?id=VaS6xcDrTb)  
 **代码**: https://github.com/akschion/SUPER  

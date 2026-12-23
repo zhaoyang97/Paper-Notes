@@ -13,8 +13,12 @@ tags:
   - "越狱攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/curriculum_learning_for_safety_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curriculum Learning for Safety Alignment
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/curriculum_learning_for_safety_alignment/](https://papernotes.org/ICML2026/llm_alignment/curriculum_learning_for_safety_alignment/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26315](https://arxiv.org/abs/2605.26315)  
 **代码**: https://github.com/Sandeep5500/curriculum-learning-for-safety  

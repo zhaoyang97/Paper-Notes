@@ -13,8 +13,12 @@ tags:
   - "consumer simulation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/accelerate_creation_of_product_claims_using_generative_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerate Creation of Product Claims Using Generative AI
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/accelerate_creation_of_product_claims_using_generative_ai/](https://papernotes.org/NeurIPS2025/audio_speech/accelerate_creation_of_product_claims_using_generative_ai/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20652](https://arxiv.org/abs/2509.20652)  
 **代码**: 有 (GitHub)  

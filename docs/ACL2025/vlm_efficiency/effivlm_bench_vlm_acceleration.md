@@ -13,8 +13,12 @@ tags:
   - "Pareto最优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_efficiency/effivlm_bench_vlm_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EffiVLM-Bench: A Comprehensive Benchmark for Evaluating Training-Free Acceleration in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_efficiency/effivlm_bench_vlm_acceleration/](https://papernotes.org/ACL2025/vlm_efficiency/effivlm_bench_vlm_acceleration/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00479](https://arxiv.org/abs/2506.00479)  
 **代码**: [项目页面](https://effivlm-bench.github.io/)  

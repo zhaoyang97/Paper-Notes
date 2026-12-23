@@ -13,8 +13,12 @@ tags:
   - "LLM 生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/metfuse_figurative_fusion_between_metonymy_and_metaphor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetFuse: Figurative Fusion between Metonymy and Metaphor
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/metfuse_figurative_fusion_between_metonymy_and_metaphor/](https://papernotes.org/ACL2026/llm_nlp/metfuse_figurative_fusion_between_metonymy_and_metaphor/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.12919](https://arxiv.org/abs/2604.12919)  
 **代码**: https://github.com/cincynlp/MetFuse (有)  

@@ -13,8 +13,12 @@ tags:
   - "主动安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/if-guide_influence_function-guided_detoxification_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IF-GUIDE: Influence Function-Guided Detoxification of LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/if-guide_influence_function-guided_detoxification_of_llms/](https://papernotes.org/NeurIPS2025/social_computing/if-guide_influence_function-guided_detoxification_of_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01790](https://arxiv.org/abs/2506.01790)  
 **代码**: [GitHub](https://github.com/ztcoalson/IF-Guide)  

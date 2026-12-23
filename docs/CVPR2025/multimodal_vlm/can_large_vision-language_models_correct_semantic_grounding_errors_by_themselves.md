@@ -13,8 +13,12 @@ tags:
   - "iterative refinement"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/can_large_vision-language_models_correct_semantic_grounding_errors_by_themselves/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Large Vision-Language Models Correct Semantic Grounding Errors By Themselves?
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/can_large_vision-language_models_correct_semantic_grounding_errors_by_themselves/](https://papernotes.org/CVPR2025/multimodal_vlm/can_large_vision-language_models_correct_semantic_grounding_errors_by_themselves/)  
 **会议**: CVPR 2025  
 **arXiv**: [2404.06510](https://arxiv.org/abs/2404.06510)  
 **作者**: Yuan-Hong Liao, Rafid Mahmood, Sanja Fidler, David Acuna  

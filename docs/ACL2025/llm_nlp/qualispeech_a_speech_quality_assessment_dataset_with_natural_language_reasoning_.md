@@ -13,8 +13,12 @@ tags:
   - "推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/qualispeech_a_speech_quality_assessment_dataset_with_natural_language_reasoning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QualiSpeech: A Speech Quality Assessment Dataset with Natural Language Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/qualispeech_a_speech_quality_assessment_dataset_with_natural_language_reasoning_/](https://papernotes.org/ACL2025/llm_nlp/qualispeech_a_speech_quality_assessment_dataset_with_natural_language_reasoning_/)  
 **会议**: ACL2025  
 **arXiv**: [2503.20290](https://arxiv.org/abs/2503.20290)  
 **代码**: [HuggingFace: tsinghua-ee/QualiSpeech](https://huggingface.co/datasets/tsinghua-ee/QualiSpeech)  

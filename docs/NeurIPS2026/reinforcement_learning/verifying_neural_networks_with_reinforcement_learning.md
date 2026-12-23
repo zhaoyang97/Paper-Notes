@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/verifying_neural_networks_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verifying Neural Networks with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/verifying_neural_networks_with_reinforcement_learning/](https://papernotes.org/NeurIPS2026/reinforcement_learning/verifying_neural_networks_with_reinforcement_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2609.34553](https://arxiv.org/abs/2609.34553)  
 **领域**: 强化学习  

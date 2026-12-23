@@ -13,8 +13,12 @@ tags:
   - "鲁棒性评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/recommender/is_your_llm_as_a_recommender_agent_trustable_llms_recommendation_is_easily_hacke/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Your LLM-as-a-Recommender Agent Trustable? LLMs’ Recommendation is Easily Hacked by Biases (Preferences)
 
+**网页版**: [https://papernotes.org/NeurIPS2026/recommender/is_your_llm_as_a_recommender_agent_trustable_llms_recommendation_is_easily_hacke/](https://papernotes.org/NeurIPS2026/recommender/is_your_llm_as_a_recommender_agent_trustable_llms_recommendation_is_easily_hacke/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.17417](https://arxiv.org/abs/2603.17417)  
 **论文**: [https://arxiv.org/abs/2603.17417](https://arxiv.org/abs/2603.17417)  

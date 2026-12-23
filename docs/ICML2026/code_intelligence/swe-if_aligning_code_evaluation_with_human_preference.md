@@ -13,8 +13,12 @@ tags:
   - "人类偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/swe-if_aligning_code_evaluation_with_human_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE-IF: Aligning Code Evaluation with Human Preference
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/swe-if_aligning_code_evaluation_with_human_preference/](https://papernotes.org/ICML2026/code_intelligence/swe-if_aligning_code_evaluation_with_human_preference/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.07315](https://arxiv.org/abs/2510.07315)  
 **代码**: 见论文（Google DeepMind / UIUC）  

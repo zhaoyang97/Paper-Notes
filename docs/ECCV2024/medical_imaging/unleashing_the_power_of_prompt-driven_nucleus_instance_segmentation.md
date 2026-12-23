@@ -12,8 +12,12 @@ tags:
   - "Histopathology"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/unleashing_the_power_of_prompt-driven_nucleus_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing the Power of Prompt-driven Nucleus Instance Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/unleashing_the_power_of_prompt-driven_nucleus_instance_segmentation/](https://papernotes.org/ECCV2024/medical_imaging/unleashing_the_power_of_prompt-driven_nucleus_instance_segmentation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.15939](https://arxiv.org/abs/2311.15939)  
 **代码**: [https://github.com/windygoo/PromptNucSeg](https://github.com/windygoo/PromptNucSeg)  

@@ -13,8 +13,12 @@ tags:
   - "过程奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/rewatch-r1_boosting_complex_video_reasoning_in_large_vision-language_models_thro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReWatch-R1: Boosting Complex Video Reasoning in Large Vision-Language Models through Agentic Data Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/rewatch-r1_boosting_complex_video_reasoning_in_large_vision-language_models_thro/](https://papernotes.org/ICLR2026/vlm_reasoning/rewatch-r1_boosting_complex_video_reasoning_in_large_vision-language_models_thro/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xindJJLSr1](https://openreview.net/forum?id=xindJJLSr1)  
 **代码**: 项目页见论文（Project Page）  

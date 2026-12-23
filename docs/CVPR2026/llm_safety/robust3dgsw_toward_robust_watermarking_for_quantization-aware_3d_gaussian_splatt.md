@@ -13,8 +13,12 @@ tags:
   - "对抗扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/robust3dgsw_toward_robust_watermarking_for_quantization-aware_3d_gaussian_splatt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust3DGSW: Toward Robust Watermarking for Quantization-Aware 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/robust3dgsw_toward_robust_watermarking_for_quantization-aware_3d_gaussian_splatt/](https://papernotes.org/CVPR2026/llm_safety/robust3dgsw_toward_robust_watermarking_for_quantization-aware_3d_gaussian_splatt/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Robust3DGSW_Toward_Robust_Watermarking_for_Quantization-Aware_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -14,8 +14,12 @@ tags:
   - "CUDA 加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/laplacianformerrethinking_linear_attention_with_laplacian_kernel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaplacianFormer：用拉普拉斯核重新思考线性注意力
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/laplacianformerrethinking_linear_attention_with_laplacian_kernel/](https://papernotes.org/ICLR2026/model_compression/laplacianformerrethinking_linear_attention_with_laplacian_kernel/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bJZExGYWqx](https://openreview.net/forum?id=bJZExGYWqx)  
 **代码**: 论文称已开源（LaplacianFormer，链接见原文）  

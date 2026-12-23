@@ -13,8 +13,12 @@ tags:
   - "高难度动作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/a_plugandplay_physical_motion_restoration_approach_for_inthe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Plug-and-Play Physical Motion Restoration Approach for In-the-Wild High-Difficulty Motions
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/a_plugandplay_physical_motion_restoration_approach_for_inthe/](https://papernotes.org/ICCV2025/segmentation/a_plugandplay_physical_motion_restoration_approach_for_inthe/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.17377](https://arxiv.org/abs/2412.17377)  
 **代码**: [项目页](https://physicalmotionrestoration.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/curvature-adaptive_consistency_flow_matching_autonomous_trajectory_optimization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curvature-Adaptive Consistency Flow Matching: Autonomous Trajectory Optimization via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/curvature-adaptive_consistency_flow_matching_autonomous_trajectory_optimization_/](https://papernotes.org/ECCV2026/image_generation/curvature-adaptive_consistency_flow_matching_autonomous_trajectory_optimization_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.22394](https://arxiv.org/abs/2606.22394)  
 **代码**: 无  

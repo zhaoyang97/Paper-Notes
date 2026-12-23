@@ -13,8 +13,12 @@ tags:
   - "功能多数投票"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/duet_dual_execution_for_test_output_prediction_with_generated_code_and_pseudocod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DUET: Dual Execution for Test Output Prediction with Generated Code and Pseudocode
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/duet_dual_execution_for_test_output_prediction_with_generated_code_and_pseudocod/](https://papernotes.org/ACL2026/code_intelligence/duet_dual_execution_for_test_output_prediction_with_generated_code_and_pseudocod/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.11514](https://arxiv.org/abs/2604.11514)  
 **代码**: [GitHub](https://github.com/ldilab/DuET)  

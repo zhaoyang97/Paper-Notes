@@ -13,8 +13,12 @@ tags:
   - "数据集基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/hot3d_hand_and_object_tracking_in_3d_from_egocentric_multi-view_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOT3D: Hand and Object Tracking in 3D from Egocentric Multi-View Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/hot3d_hand_and_object_tracking_in_3d_from_egocentric_multi-view_videos/](https://papernotes.org/CVPR2025/human_understanding/hot3d_hand_and_object_tracking_in_3d_from_egocentric_multi-view_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19167](https://arxiv.org/abs/2411.19167)  
 **代码**: [https://facebookresearch.github.io/hot3d](https://facebookresearch.github.io/hot3d)  

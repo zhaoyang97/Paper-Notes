@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/layer-wise_alignment_examining_safety_alignment_across_image_encoder_layers_in_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layer-wise Alignment: Examining Safety Alignment Across Image Encoder Layers in Vision Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/layer-wise_alignment_examining_safety_alignment_across_image_encoder_layers_in_v/](https://papernotes.org/ICML2025/llm_alignment/layer-wise_alignment_examining_safety_alignment_across_image_encoder_layers_in_v/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2411.04291](https://arxiv.org/abs/2411.04291)  
 **代码**: 无  

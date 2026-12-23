@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/sti-bench_are_mllms_ready_for_precise_spatial-temporal_world_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STI-Bench: Are MLLMs Ready for Precise Spatial-Temporal World Understanding?
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/sti-bench_are_mllms_ready_for_precise_spatial-temporal_world_understanding/](https://papernotes.org/ICCV2025/multimodal_vlm/sti-bench_are_mllms_ready_for_precise_spatial-temporal_world_understanding/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.23765](https://arxiv.org/abs/2503.23765)  
 **代码**: [项目主页](https://mint-sjtu.github.io/STI-Bench.io/)  

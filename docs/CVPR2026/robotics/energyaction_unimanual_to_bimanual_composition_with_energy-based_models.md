@@ -13,8 +13,12 @@ tags:
   - "自适应去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/energyaction_unimanual_to_bimanual_composition_with_energy-based_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EnergyAction: Unimanual to Bimanual Composition with Energy-Based Models
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/energyaction_unimanual_to_bimanual_composition_with_energy-based_models/](https://papernotes.org/CVPR2026/robotics/energyaction_unimanual_to_bimanual_composition_with_energy-based_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_EnergyAction_Unimanual_to_Bimanual_Composition_with_Energy-Based_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/codeshop715/EnergyAction  

@@ -12,8 +12,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/pragworld_a_benchmark_evaluating_llms_local_world_model_under_minimal_linguistic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PragWorld: A Benchmark Evaluating LLMs' Local World Model under Minimal Linguistic Alterations and Conversational Dynamics
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/pragworld_a_benchmark_evaluating_llms_local_world_model_under_minimal_linguistic/](https://papernotes.org/AAAI2026/interpretability/pragworld_a_benchmark_evaluating_llms_local_world_model_under_minimal_linguistic/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13021](https://arxiv.org/abs/2511.13021)  
 **代码**: [https://github.com/SachinVashisth/PRAGWORLD](https://github.com/SachinVashisth/PRAGWORLD)  

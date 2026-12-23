@@ -13,8 +13,12 @@ tags:
   - "结构化基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing and Repairing Citation Failures in Generative Engine Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/](https://papernotes.org/NeurIPS2026/information_retrieval/diagnosing_and_repairing_citation_failures_in_generative_engine_optimization/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.09296](https://arxiv.org/abs/2603.09296)  
 **代码**: [https://github.com/zhihuat/agentgeo](https://github.com/zhihuat/agentgeo)  

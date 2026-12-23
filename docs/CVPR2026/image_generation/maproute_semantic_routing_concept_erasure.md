@@ -13,8 +13,12 @@ tags:
   - "即插即用适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/maproute_semantic_routing_concept_erasure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapRoute: Semantic Routing for Precise Concept Erasure with Mapper
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/maproute_semantic_routing_concept_erasure/](https://papernotes.org/CVPR2026/image_generation/maproute_semantic_routing_concept_erasure/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MapRoutePrecise-Concept_Erasing_Mappers_via_Semantic_Routing_CVPR_2026_paper.html)  
 **代码**: https://github.com/GG-li/MapRoute  

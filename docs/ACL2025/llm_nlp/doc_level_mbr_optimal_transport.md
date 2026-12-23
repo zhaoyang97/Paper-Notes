@@ -13,8 +13,12 @@ tags:
   - "机器翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/doc_level_mbr_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Document-Level Text Generation with Minimum Bayes Risk Decoding using Optimal Transport
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/doc_level_mbr_optimal_transport/](https://papernotes.org/ACL2025/llm_nlp/doc_level_mbr_optimal_transport/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23078](https://arxiv.org/abs/2505.23078)  
 **代码**: [https://github.com/jinnaiyuu/mbr-optimal-transport](https://github.com/jinnaiyuu/mbr-optimal-transport)  

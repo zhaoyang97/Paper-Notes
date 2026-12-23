@@ -13,8 +13,12 @@ tags:
   - "梯度扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/multi-class_support_vector_machine_with_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Class Support Vector Machine with Differential Privacy
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/multi-class_support_vector_machine_with_differential_privacy/](https://papernotes.org/NeurIPS2025/llm_safety/multi-class_support_vector_machine_with_differential_privacy/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04027](https://arxiv.org/abs/2510.04027)  
 **代码**: [GitHub](https://github.com/JinseongP/private_multiclass_svm)  

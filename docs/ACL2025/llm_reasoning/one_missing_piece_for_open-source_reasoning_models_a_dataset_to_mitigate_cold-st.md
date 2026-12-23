@@ -13,8 +13,12 @@ tags:
   - "思维预算控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/one_missing_piece_for_open-source_reasoning_models_a_dataset_to_mitigate_cold-st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Missing Piece for Open-Source Reasoning Models: A Dataset to Mitigate Cold-Starting Short CoT LLMs in RL
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/one_missing_piece_for_open-source_reasoning_models_a_dataset_to_mitigate_cold-st/](https://papernotes.org/ACL2025/llm_reasoning/one_missing_piece_for_open-source_reasoning_models_a_dataset_to_mitigate_cold-st/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.02338](https://arxiv.org/abs/2506.02338)  
 **代码**: 有（代码、数据集和模型公开发布）  

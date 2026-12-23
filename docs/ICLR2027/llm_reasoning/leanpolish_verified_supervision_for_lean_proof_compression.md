@@ -13,8 +13,12 @@ tags:
   - "形式化定理证明"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/leanpolish_verified_supervision_for_lean_proof_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeanPolish: Verified Supervision for Lean Proof Compression
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/leanpolish_verified_supervision_for_lean_proof_compression/](https://papernotes.org/ICLR2027/llm_reasoning/leanpolish_verified_supervision_for_lean_proof_compression/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38384](https://arxiv.org/abs/2609.38384)  
 **OpenReview**: [https://openreview.net/forum?id=yRmdNlDhJS](https://openreview.net/forum?id=yRmdNlDhJS)  

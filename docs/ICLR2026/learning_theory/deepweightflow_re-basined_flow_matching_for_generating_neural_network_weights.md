@@ -14,8 +14,12 @@ tags:
   - "Git Re-Basin"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/deepweightflow_re-basined_flow_matching_for_generating_neural_network_weights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepWeightFlow: Re-Basined Flow Matching for Generating Neural Network Weights
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/deepweightflow_re-basined_flow_matching_for_generating_neural_network_weights/](https://papernotes.org/ICLR2026/learning_theory/deepweightflow_re-basined_flow_matching_for_generating_neural_network_weights/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fOwsr1VTi8](https://openreview.net/forum?id=fOwsr1VTi8)  
 **代码**: https://github.com/NNeuralDynamics/DeepWeightFlow  

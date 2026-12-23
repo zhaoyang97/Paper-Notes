@@ -13,8 +13,12 @@ tags:
   - "对数 Sobolev 不等式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/mirror_mean-field_langevin_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mirror Mean-Field Langevin Dynamics
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/mirror_mean-field_langevin_dynamics/](https://papernotes.org/ICML2026/optimization/mirror_mean-field_langevin_dynamics/)  
 **会议**: ICML2026  
 **arXiv**: [2505.02621](https://arxiv.org/abs/2505.02621)  
 **代码**: 未公开  

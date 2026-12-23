@@ -14,8 +14,12 @@ tags:
   - "结构-标签相关性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/graph_representational_learning_when_does_more_expressivity_hurt_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Representational Learning: When Does More Expressivity Hurt Generalization?
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/graph_representational_learning_when_does_more_expressivity_hurt_generalization/](https://papernotes.org/ICLR2026/graph_learning/graph_representational_learning_when_does_more_expressivity_hurt_generalization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=C6vpifaZvU](https://openreview.net/forum?id=C6vpifaZvU)  
 **代码**: 已开源（GitHub，链接见原文）  

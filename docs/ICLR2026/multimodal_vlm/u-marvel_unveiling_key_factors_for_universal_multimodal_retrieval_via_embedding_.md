@@ -13,8 +13,12 @@ tags:
   - "重排蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/u-marvel_unveiling_key_factors_for_universal_multimodal_retrieval_via_embedding_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U-MARVEL: Unveiling Key Factors for Universal Multimodal Retrieval via Embedding Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/u-marvel_unveiling_key_factors_for_universal_multimodal_retrieval_via_embedding_/](https://papernotes.org/ICLR2026/multimodal_vlm/u-marvel_unveiling_key_factors_for_universal_multimodal_retrieval_via_embedding_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.14902](https://arxiv.org/abs/2507.14902)  
 **代码**: [GitHub](https://github.com/chaxjli/U-MARVEL)  

@@ -13,8 +13,12 @@ tags:
   - "V* bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/adatooler-v_adaptive_tool-use_for_images_and_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaTooler-V: Adaptive Tool-Use for Images and Videos
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/adatooler-v_adaptive_tool-use_for_images_and_videos/](https://papernotes.org/ACL2026/multimodal_vlm/adatooler-v_adaptive_tool-use_for_images_and_videos/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2512.16918](https://arxiv.org/abs/2512.16918)  
 **代码**: https://github.com/CYWang735/AdaTooler-V  

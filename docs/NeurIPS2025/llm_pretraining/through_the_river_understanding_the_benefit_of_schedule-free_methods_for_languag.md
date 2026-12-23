@@ -13,8 +13,12 @@ tags:
   - "大规模预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/through_the_river_understanding_the_benefit_of_schedule-free_methods_for_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Through the River: Understanding the Benefit of Schedule-Free Methods for Language Model Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/through_the_river_understanding_the_benefit_of_schedule-free_methods_for_languag/](https://papernotes.org/NeurIPS2025/llm_pretraining/through_the_river_understanding_the_benefit_of_schedule-free_methods_for_languag/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.09846](https://arxiv.org/abs/2507.09846)  
 **代码**: 无（基于公开 llm-baselines 代码库）  

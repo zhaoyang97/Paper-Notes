@@ -13,8 +13,12 @@ tags:
   - "可见性建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/taptrv3_spatial_and_temporal_context_foster_robust_tracking_of_any_point_in_long/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAPTRv3: Spatial and Temporal Context Foster Robust Tracking of Any Point in Long Video
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/taptrv3_spatial_and_temporal_context_foster_robust_tracking_of_any_point_in_long/](https://papernotes.org/ICLR2026/video_understanding/taptrv3_spatial_and_temporal_context_foster_robust_tracking_of_any_point_in_long/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=N3WAcxTX6J](https://openreview.net/forum?id=N3WAcxTX6J)  
 **代码**: 待发布  

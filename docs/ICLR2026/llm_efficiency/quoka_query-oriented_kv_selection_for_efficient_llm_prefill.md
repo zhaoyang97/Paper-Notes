@@ -13,8 +13,12 @@ tags:
   - "长上下文推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/quoka_query-oriented_kv_selection_for_efficient_llm_prefill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuoKA: Query-Oriented KV Selection for Efficient LLM Prefill
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/quoka_query-oriented_kv_selection_for_efficient_llm_prefill/](https://papernotes.org/ICLR2026/llm_efficiency/quoka_query-oriented_kv_selection_for_efficient_llm_prefill/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YS4N1YxXSM](https://openreview.net/forum?id=YS4N1YxXSM)  
 **代码**: 待确认  

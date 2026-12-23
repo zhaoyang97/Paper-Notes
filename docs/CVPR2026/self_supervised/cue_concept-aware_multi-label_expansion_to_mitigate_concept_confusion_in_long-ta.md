@@ -13,8 +13,12 @@ tags:
   - "LLM 语义近邻"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/cue_concept-aware_multi-label_expansion_to_mitigate_concept_confusion_in_long-ta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CUE: Concept-Aware Multi-Label Expansion to Mitigate Concept Confusion in Long-Tailed Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/cue_concept-aware_multi-label_expansion_to_mitigate_concept_confusion_in_long-ta/](https://papernotes.org/CVPR2026/self_supervised/cue_concept-aware_multi-label_expansion_to_mitigate_concept_confusion_in_long-ta/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.01309](https://arxiv.org/abs/2605.01309)  
 **代码**: https://github.com/zhangruichi/CUE (有)  

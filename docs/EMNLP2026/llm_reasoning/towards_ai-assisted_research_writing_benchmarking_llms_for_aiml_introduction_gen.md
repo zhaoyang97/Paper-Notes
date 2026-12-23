@@ -13,8 +13,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/towards_ai-assisted_research_writing_benchmarking_llms_for_aiml_introduction_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards AI-Assisted Research Writing: Benchmarking LLMs for AI/ML Introduction Generation
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/towards_ai-assisted_research_writing_benchmarking_llms_for_aiml_introduction_gen/](https://papernotes.org/EMNLP2026/llm_reasoning/towards_ai-assisted_research_writing_benchmarking_llms_for_aiml_introduction_gen/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1288/)  
 **代码**: [https://kgarg8.github.io/emnlp26-sciig/](https://kgarg8.github.io/emnlp26-sciig/)  

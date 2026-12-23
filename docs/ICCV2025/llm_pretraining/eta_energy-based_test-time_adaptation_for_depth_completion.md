@@ -13,8 +13,12 @@ tags:
   - "对抗扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_pretraining/eta_energy-based_test-time_adaptation_for_depth_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETA: Energy-based Test-time Adaptation for Depth Completion
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_pretraining/eta_energy-based_test-time_adaptation_for_depth_completion/](https://papernotes.org/ICCV2025/llm_pretraining/eta_energy-based_test-time_adaptation_for_depth_completion/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.05989](https://arxiv.org/abs/2508.05989)  
 **代码**: [https://fuzzythecat.github.io/eta](https://fuzzythecat.github.io/eta)  

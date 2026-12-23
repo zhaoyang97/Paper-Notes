@@ -13,8 +13,12 @@ tags:
   - "长上下文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/q-rag_long_context_multistep_retrieval_via_valuebased_embedder_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-RAG: Long Context Multi‑Step Retrieval via Value‑Based Embedder Training
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/q-rag_long_context_multistep_retrieval_via_valuebased_embedder_training/](https://papernotes.org/ICLR2026/information_retrieval/q-rag_long_context_multistep_retrieval_via_valuebased_embedder_training/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MS9nWFY7LG](https://openreview.net/forum?id=MS9nWFY7LG)  
 **代码**: https://github.com/griver/Q-RAG  

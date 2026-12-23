@@ -13,8 +13,12 @@ tags:
   - "主动推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/scale_self-uncertainty_conditioned_adaptive_looking_and_execution_for_vision-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCALE: Self-uncertainty Conditioned Adaptive Looking and Execution for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/scale_self-uncertainty_conditioned_adaptive_looking_and_execution_for_vision-lan/](https://papernotes.org/ICML2026/robotics/scale_self-uncertainty_conditioned_adaptive_looking_and_execution_for_vision-lan/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.04208](https://arxiv.org/abs/2602.04208)  
 **代码**: https://github.com/snumprlab/scale  

@@ -13,8 +13,12 @@ tags:
   - "多帧特征聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FutureDepth: Learning to Predict the Future Improves Video Depth Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/](https://papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.12953](https://arxiv.org/abs/2403.12953)  
 **代码**: 无（Qualcomm AI Research）  

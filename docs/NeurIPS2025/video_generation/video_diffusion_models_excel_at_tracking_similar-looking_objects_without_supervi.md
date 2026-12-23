@@ -13,8 +13,12 @@ tags:
   - "标签传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/video_diffusion_models_excel_at_tracking_similar-looking_objects_without_supervi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Diffusion Models Excel at Tracking Similar-Looking Objects Without Supervision
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/video_diffusion_models_excel_at_tracking_similar-looking_objects_without_supervi/](https://papernotes.org/NeurIPS2025/video_generation/video_diffusion_models_excel_at_tracking_similar-looking_objects_without_supervi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.02339](https://arxiv.org/abs/2512.02339)  
 **代码**: 无  

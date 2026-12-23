@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/stableguard_towards_unified_copyright_protection_and_tamper_localization_in_late/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StableGuard: Towards Unified Copyright Protection and Tamper Localization in Latent Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/stableguard_towards_unified_copyright_protection_and_tamper_localization_in_late/](https://papernotes.org/NeurIPS2025/image_generation/stableguard_towards_unified_copyright_protection_and_tamper_localization_in_late/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17993](https://arxiv.org/abs/2509.17993)  
 **代码**: [GitHub](https://github.com/Harxis/StableGuard)  

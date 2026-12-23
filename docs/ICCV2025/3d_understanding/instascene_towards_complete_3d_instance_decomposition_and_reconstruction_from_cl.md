@@ -7,7 +7,12 @@ tags:
   - "3D表示与场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/instascene_towards_complete_3d_instance_decomposition_and_reconstruction_from_cl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InstaScene: Towards Complete 3D Instance Decomposition and Reconstruction from Cluttered Scenes
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/instascene_towards_complete_3d_instance_decomposition_and_reconstruction_from_cl/](https://papernotes.org/ICCV2025/3d_understanding/instascene_towards_complete_3d_instance_decomposition_and_reconstruction_from_cl/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

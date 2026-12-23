@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/rank-aware_hyperbolic_alignment_for_vision-language_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rank-Aware Hyperbolic Alignment for Vision–Language Dataset Distillation
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/rank-aware_hyperbolic_alignment_for_vision-language_dataset_distillation/](https://papernotes.org/ECCV2026/multimodal_vlm/rank-aware_hyperbolic_alignment_for_vision-language_dataset_distillation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29464](https://arxiv.org/abs/2606.29464)  
 **代码**: 有（Project Page，仓库链接见原文）  

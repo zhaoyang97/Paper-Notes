@@ -13,8 +13,12 @@ tags:
   - "遮挡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/crosshoi_learning_cross-view_representations_for_monocular_3d_human-object_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossHOI: Learning Cross-View Representations for Monocular 3D Human-Object Interaction Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/crosshoi_learning_cross-view_representations_for_monocular_3d_human-object_inter/](https://papernotes.org/CVPR2026/human_understanding/crosshoi_learning_cross-view_representations_for_monocular_3d_human-object_inter/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Geng_CrossHOI_Learning_Cross-View_Representations_for_Monocular_3D_Human-Object_Interaction_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://github.com/peigeng99/CrossHOI.git  

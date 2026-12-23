@@ -13,8 +13,12 @@ tags:
   - "时空保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/ppe_positional_preservation_embedding_for_token_compression_in_multimodal_large_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PPE: Positional Preservation Embedding for Token Compression in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/ppe_positional_preservation_embedding_for_token_compression_in_multimodal_large_/](https://papernotes.org/ICLR2026/vlm_efficiency/ppe_positional_preservation_embedding_for_token_compression_in_multimodal_large_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.22936](https://arxiv.org/abs/2510.22936)  
 **代码**: [GitHub](https://github.com/MouxiaoHuang/PPE)  

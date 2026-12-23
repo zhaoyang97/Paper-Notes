@@ -13,8 +13,12 @@ tags:
   - "全身控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/wholebodyvla_towards_unified_latent_vla_for_whole-body_loco-manipulation_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WholeBodyVLA: Towards Unified Latent VLA for Whole-Body Loco-Manipulation Control
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/wholebodyvla_towards_unified_latent_vla_for_whole-body_loco-manipulation_control/](https://papernotes.org/ICLR2026/robotics/wholebodyvla_towards_unified_latent_vla_for_whole-body_loco-manipulation_control/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview / 项目页](https://opendrivelab.com/WholeBodyVLA)  
 **代码**: 项目页 https://opendrivelab.com/WholeBodyVLA （未明确开源仓库）  

@@ -13,8 +13,12 @@ tags:
   - "代理梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/spiking_transformer_with_spatial-temporal_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spiking Transformer with Spatial-Temporal Attention
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/spiking_transformer_with_spatial-temporal_attention/](https://papernotes.org/CVPR2025/llm_nlp/spiking_transformer_with_spatial-temporal_attention/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.19764](https://arxiv.org/abs/2409.19764)  
 **代码**: 无  

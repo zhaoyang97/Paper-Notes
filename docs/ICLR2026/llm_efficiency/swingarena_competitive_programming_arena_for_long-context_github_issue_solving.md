@@ -13,8 +13,12 @@ tags:
   - "多语言代码基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/swingarena_competitive_programming_arena_for_long-context_github_issue_solving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SwingArena: Adversarial Programming Arena for Long-context GitHub Issue Solving
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/swingarena_competitive_programming_arena_for_long-context_github_issue_solving/](https://papernotes.org/ICLR2026/llm_efficiency/swingarena_competitive_programming_arena_for_long-context_github_issue_solving/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2505.23932](https://arxiv.org/abs/2505.23932)  
 **代码**: [GitHub](https://github.com/) / [HuggingFace Dataset](https://huggingface.co/)  

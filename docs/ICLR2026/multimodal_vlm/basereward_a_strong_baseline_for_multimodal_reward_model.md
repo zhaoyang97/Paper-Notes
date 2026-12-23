@@ -13,8 +13,12 @@ tags:
   - "Naive-RM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/basereward_a_strong_baseline_for_multimodal_reward_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BaseReward: A Strong Baseline for Multimodal Reward Model
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/basereward_a_strong_baseline_for_multimodal_reward_model/](https://papernotes.org/ICLR2026/multimodal_vlm/basereward_a_strong_baseline_for_multimodal_reward_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EuN5iszF0a](https://openreview.net/forum?id=EuN5iszF0a)  
 **代码**: 待确认  

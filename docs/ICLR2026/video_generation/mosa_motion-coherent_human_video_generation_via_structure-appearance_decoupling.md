@@ -13,8 +13,12 @@ tags:
   - "密集跟踪损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/mosa_motion-coherent_human_video_generation_via_structure-appearance_decoupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoSA: Motion-Coherent Human Video Generation via Structure-Appearance Decoupling
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/mosa_motion-coherent_human_video_generation_via_structure-appearance_decoupling/](https://papernotes.org/ICLR2026/video_generation/mosa_motion-coherent_human_video_generation_via_structure-appearance_decoupling/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.17404](https://arxiv.org/abs/2508.17404)  
 **代码**: 无（将开源）  

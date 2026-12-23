@@ -13,8 +13,12 @@ tags:
   - "3D 高斯泼溅"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/luxremix_lighting_decomposition_and_remixing_for_indoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LuxRemix: Lighting Decomposition and Remixing for Indoor Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/luxremix_lighting_decomposition_and_remixing_for_indoor_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/luxremix_lighting_decomposition_and_remixing_for_indoor_scenes/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.15283](https://arxiv.org/abs/2601.15283)  
 **代码**: https://luxremix.github.io （项目页，含视频/交互 demo）  

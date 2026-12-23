@@ -12,8 +12,12 @@ tags:
   - "零成本代理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-GAS: Automated Proxy Discovery for Training-Free Generative Architecture Search
 
+**网页版**: [https://papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/](https://papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/lliai/Auto-GAS](https://github.com/lliai/Auto-GAS)  
 **领域**: 其他  

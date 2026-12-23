@@ -14,8 +14,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/glgenn_a_novel_parameter-light_equivariant_neural_networks_architecture_based_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLGENN: A Novel Parameter-Light Equivariant Neural Networks Architecture Based on Clifford Geometric Algebras
 
+**网页版**: [https://papernotes.org/ICML2025/others/glgenn_a_novel_parameter-light_equivariant_neural_networks_architecture_based_on/](https://papernotes.org/ICML2025/others/glgenn_a_novel_parameter-light_equivariant_neural_networks_architecture_based_on/)  
 **会议**: ICML2025  
 **arXiv**: [2506.09625](https://arxiv.org/abs/2506.09625)  
 **代码**: [GitHub](https://github.com/katyafilimoshina/glgenn)  

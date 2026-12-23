@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/segmentation/structure-centric_event_representation_for_event-mask-annotation-free_instance_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2027/segmentation/structure-centric_event_representation_for_event-mask-annotation-free_instance_s/](https://papernotes.org/AAAI2027/segmentation/structure-centric_event_representation_for_event-mask-annotation-free_instance_s/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2612.03261](https://arxiv.org/abs/2612.03261)  
 **领域**: 语义分割  

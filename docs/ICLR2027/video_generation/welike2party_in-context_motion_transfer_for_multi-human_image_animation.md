@@ -13,8 +13,12 @@ tags:
   - "旋转位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/welike2party_in-context_motion_transfer_for_multi-human_image_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/welike2party_in-context_motion_transfer_for_multi-human_image_animation/](https://papernotes.org/ICLR2027/video_generation/welike2party_in-context_motion_transfer_for_multi-human_image_animation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36937](https://arxiv.org/abs/2609.36937)  
 **OpenReview**: [https://openreview.net/forum?id=Na7wmY7P95](https://openreview.net/forum?id=Na7wmY7P95)  

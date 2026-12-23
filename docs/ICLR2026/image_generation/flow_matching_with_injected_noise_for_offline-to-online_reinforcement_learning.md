@@ -13,8 +13,12 @@ tags:
   - "熵引导采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flow_matching_with_injected_noise_for_offline-to-online_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Matching with Injected Noise for Offline-to-Online Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flow_matching_with_injected_noise_for_offline-to-online_reinforcement_learning/](https://papernotes.org/ICLR2026/image_generation/flow_matching_with_injected_noise_for_offline-to-online_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.18117](https://arxiv.org/abs/2602.18117)  
 **代码**: [GitHub](https://github.com/CTID282/FINO)  

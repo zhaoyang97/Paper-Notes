@@ -13,8 +13,12 @@ tags:
   - "帕累托前沿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentBaton: Efficient Model Collaboration in Agentic Tasks
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/](https://papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.35959](https://arxiv.org/abs/2610.35959)  
 **OpenReview**: [https://openreview.net/forum?id=ka5dWKsjwi](https://openreview.net/forum?id=ka5dWKsjwi)  

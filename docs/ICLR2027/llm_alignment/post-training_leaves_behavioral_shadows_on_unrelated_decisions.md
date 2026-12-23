@@ -13,8 +13,12 @@ tags:
   - "能力迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/post-training_leaves_behavioral_shadows_on_unrelated_decisions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-Training Leaves Behavioral Shadows on Unrelated Decisions
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/post-training_leaves_behavioral_shadows_on_unrelated_decisions/](https://papernotes.org/ICLR2027/llm_alignment/post-training_leaves_behavioral_shadows_on_unrelated_decisions/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.29233](https://arxiv.org/abs/2609.29233)  
 **OpenReview**: [https://openreview.net/forum?id=cmznEFc4Wo](https://openreview.net/forum?id=cmznEFc4Wo)  

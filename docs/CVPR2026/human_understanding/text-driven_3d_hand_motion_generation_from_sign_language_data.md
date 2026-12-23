@@ -13,8 +13,12 @@ tags:
   - "SMPL-X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/text-driven_3d_hand_motion_generation_from_sign_language_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Driven 3D Hand Motion Generation from Sign Language Data
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/text-driven_3d_hand_motion_generation_from_sign_language_data/](https://papernotes.org/CVPR2026/human_understanding/text-driven_3d_hand_motion_generation_from_sign_language_data/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bensabath_Text-Driven_3D_Hand_Motion_Generation_from_Sign_Language_Data_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://imagine.enpc.fr/~leore.bensabath/HandMDM，作者承诺开源模型与数据）  

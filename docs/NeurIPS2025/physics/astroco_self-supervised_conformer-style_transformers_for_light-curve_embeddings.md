@@ -14,8 +14,12 @@ tags:
   - "少样本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AstroCo: Self-Supervised Conformer-Style Transformers for Light-Curve Embeddings
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/](https://papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/)  
 **会议**: NeurIPS 2025 (ML4PS Workshop)  
 **arXiv**: [2509.24134](https://arxiv.org/abs/2509.24134)  
 **代码**: 待公开  

@@ -12,8 +12,12 @@ tags:
   - "LLM 重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/assembling_the_minds_mosaic_towards_eeg_semantic_intent_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Assembling the Mind's Mosaic: Towards EEG Semantic Intent Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/others/assembling_the_minds_mosaic_towards_eeg_semantic_intent_decoding/](https://papernotes.org/ICLR2026/others/assembling_the_minds_mosaic_towards_eeg_semantic_intent_decoding/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8OgJ2uhiu8](https://openreview.net/forum?id=8OgJ2uhiu8)  
 **代码**: 待确认  

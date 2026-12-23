@@ -13,8 +13,12 @@ tags:
   - "nuScenes"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/consisdrive_identity-preserving_driving_world_models_for_video_generation_by_ins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConsisDrive: Identity-Preserving Driving World Models for Video Generation by Instance Mask
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/consisdrive_identity-preserving_driving_world_models_for_video_generation_by_ins/](https://papernotes.org/ICLR2026/video_generation/consisdrive_identity-preserving_driving_world_models_for_video_generation_by_ins/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zgqFQM8VNe](https://openreview.net/forum?id=zgqFQM8VNe)  
 **代码**: 项目页 https://shanpoyang654.github.io/ConsisDrive/page.html  

@@ -14,8 +14,12 @@ tags:
   - "矢量化地图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/pseudomaptrainer_learning_online_mapping_without_hd_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PseudoMapTrainer: Learning Online Mapping without HD Maps
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/pseudomaptrainer_learning_online_mapping_without_hd_maps/](https://papernotes.org/ICCV2025/autonomous_driving/pseudomaptrainer_learning_online_mapping_without_hd_maps/)  
 **会议**: ICCV2025  
 **arXiv**: [2508.18788](https://arxiv.org/abs/2508.18788)  
 **代码**: [github.com/boschresearch/PseudoMapTrainer](https://github.com/boschresearch/PseudoMapTrainer)  

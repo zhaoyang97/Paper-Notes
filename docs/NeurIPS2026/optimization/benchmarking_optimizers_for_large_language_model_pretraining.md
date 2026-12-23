@@ -13,8 +13,12 @@ tags:
   - "超参数优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/benchmarking_optimizers_for_large_language_model_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Optimizers for Large Language Model Pretraining
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/benchmarking_optimizers_for_large_language_model_pretraining/](https://papernotes.org/NeurIPS2026/optimization/benchmarking_optimizers_for_large_language_model_pretraining/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.01440](https://arxiv.org/abs/2509.01440)  
 **代码**: [https://github.com/epfml/llm-optimizer-benchmark](https://github.com/epfml/llm-optimizer-benchmark)  

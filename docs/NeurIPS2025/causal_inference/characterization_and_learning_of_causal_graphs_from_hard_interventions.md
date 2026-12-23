@@ -14,8 +14,12 @@ tags:
   - "latent variables"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/characterization_and_learning_of_causal_graphs_from_hard_interventions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterization and Learning of Causal Graphs from Hard Interventions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/characterization_and_learning_of_causal_graphs_from_hard_interventions/](https://papernotes.org/NeurIPS2025/causal_inference/characterization_and_learning_of_causal_graphs_from_hard_interventions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.01037](https://arxiv.org/abs/2505.01037)  
 **作者**: Zihan Zhou, Muhammad Qasim Elahi, Murat Kocaoglu (Johns Hopkins / Purdue)  

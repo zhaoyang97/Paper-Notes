@@ -13,8 +13,12 @@ tags:
   - "Pareto优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Simple Graphs: Neural Multi-Objective Routing on Multigraphs
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs/](https://papernotes.org/ICLR2026/graph_learning/beyond_simple_graphs_neural_multi-objective_routing_on_multigraphs/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.22095](https://arxiv.org/abs/2506.22095)  
 **代码**: [https://github.com/filiprydin/GMS](https://github.com/filiprydin/GMS)  

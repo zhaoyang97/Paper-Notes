@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_pretraining/granalign_granularity-aware_alignment_framework_for_zero-shot_video_moment_retri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GranAlign: Granularity-Aware Alignment Framework for Zero-Shot Video Moment Retrieval
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_pretraining/granalign_granularity-aware_alignment_framework_for_zero-shot_video_moment_retri/](https://papernotes.org/AAAI2026/llm_pretraining/granalign_granularity-aware_alignment_framework_for_zero-shot_video_moment_retri/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.00584](https://arxiv.org/abs/2601.00584)  
 **代码**: 无  

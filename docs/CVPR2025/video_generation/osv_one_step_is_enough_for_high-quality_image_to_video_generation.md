@@ -13,8 +13,12 @@ tags:
   - "GAN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/osv_one_step_is_enough_for_high-quality_image_to_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSV: One Step is Enough for High-Quality Image to Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/osv_one_step_is_enough_for_high-quality_image_to_video_generation/](https://papernotes.org/CVPR2025/video_generation/osv_one_step_is_enough_for_high-quality_image_to_video_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.11367](https://arxiv.org/abs/2409.11367)  
 **代码**: 无  

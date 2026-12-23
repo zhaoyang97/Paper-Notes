@@ -13,8 +13,12 @@ tags:
   - "个性化机器人助手"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/coopera_continual_open_ended_human_robot_assistance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COOPERA: Continual Open-Ended Human-Robot Assistance
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/coopera_continual_open_ended_human_robot_assistance/](https://papernotes.org/NeurIPS2025/robotics/coopera_continual_open_ended_human_robot_assistance/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.23495](https://arxiv.org/abs/2510.23495)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "基础模型探针"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eval3D: Interpretable and Fine-grained Evaluation for 3D Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/](https://papernotes.org/CVPR2025/3d_generation/eval3d_interpretable_and_fine-grained_evaluation_for_3d_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.18509](https://arxiv.org/abs/2504.18509)  
 **代码**: [https://eval3d.github.io/](https://eval3d.github.io/)  

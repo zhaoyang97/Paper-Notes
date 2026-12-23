@@ -14,8 +14,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/conceptprism_concept_disentanglement_in_personalized_diffusion_models_via_residu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConceptPrism: Concept Disentanglement in Personalized Diffusion Models via Residual Token Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/conceptprism_concept_disentanglement_in_personalized_diffusion_models_via_residu/](https://papernotes.org/CVPR2026/segmentation/conceptprism_concept_disentanglement_in_personalized_diffusion_models_via_residu/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.19575](https://arxiv.org/abs/2602.19575)  
 **代码**: 待确认  

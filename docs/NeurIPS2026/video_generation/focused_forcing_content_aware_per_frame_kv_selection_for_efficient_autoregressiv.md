@@ -11,8 +11,12 @@ tags:
   - 扩散模型推理加速
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focused Forcing: Content-Aware Per-Frame KV Selection for Efficient Autoregressive Video Diffusion
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/](https://papernotes.org/NeurIPS2026/video_generation/focused_forcing_content_aware_per_frame_kv_selection_for_efficient_autoregressiv/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18346](https://arxiv.org/abs/2605.18346)  
 **代码**: [https://github.com/sjtu-caipl/focused-forcing](https://github.com/sjtu-caipl/focused-forcing)  

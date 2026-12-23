@@ -12,8 +12,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/llm_agent_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Interpretable Image Classification Through LLM Agents and Conditional Concept Bottleneck Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/llm_agent_image_classification/](https://papernotes.org/ACL2025/llm_agent/llm_agent_image_classification/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01334](https://arxiv.org/abs/2506.01334)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "时空神经场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/chal_causal-guided_hierarchical_anomaly-aware_learning_for_moving_infrared_small/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHAL: Causal-guided Hierarchical Anomaly-aware Learning for Moving Infrared Small Target Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/chal_causal-guided_hierarchical_anomaly-aware_learning_for_moving_infrared_small/](https://papernotes.org/CVPR2026/object_detection/chal_causal-guided_hierarchical_anomaly-aware_learning_for_moving_infrared_small/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duan_CHAL_Causal-guided_Hierarchical_Anomaly-aware_Learning_for_Moving_Infrared_Small_Target_CVPR_2026_paper.html)  
 **代码**: https://github.com/UESTC-nnLab/CHAL  

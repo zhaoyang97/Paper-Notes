@@ -13,8 +13,12 @@ tags:
   - "SAM2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/conversational_image_segmentation_grounding_abstract_concepts_with_scalable_supe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conversational Image Segmentation: Grounding Abstract Concepts with Scalable Supervision
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/conversational_image_segmentation_grounding_abstract_concepts_with_scalable_supe/](https://papernotes.org/CVPR2026/segmentation/conversational_image_segmentation_grounding_abstract_concepts_with_scalable_supe/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sahoo_Conversational_Image_Segmentation_Grounding_Abstract_Concepts_with_Scalable_Supervision_CVPR_2026_paper.html)  
 **代码**: https://glab-caltech.github.io/converseg （项目页）  

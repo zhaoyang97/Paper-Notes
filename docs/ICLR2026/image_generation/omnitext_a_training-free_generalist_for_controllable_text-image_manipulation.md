@@ -13,8 +13,12 @@ tags:
   - "风格可控重绘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/omnitext_a_training-free_generalist_for_controllable_text-image_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniText: A Training-Free Generalist for Controllable Text-Image Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/omnitext_a_training-free_generalist_for_controllable_text-image_manipulation/](https://papernotes.org/ICLR2026/image_generation/omnitext_a_training-free_generalist_for_controllable_text-image_manipulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zF7GyVXVw6](https://openreview.net/forum?id=zF7GyVXVw6)  
 **论文**: [Project Page](https://kaist-viclab.github.io/omnitext-site/)  

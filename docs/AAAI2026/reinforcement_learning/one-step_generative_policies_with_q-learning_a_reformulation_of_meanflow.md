@@ -13,8 +13,12 @@ tags:
   - "Q学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/one-step_generative_policies_with_q-learning_a_reformulation_of_meanflow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Generative Policies with Q-Learning: A Reformulation of MeanFlow
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/one-step_generative_policies_with_q-learning_a_reformulation_of_meanflow/](https://papernotes.org/AAAI2026/reinforcement_learning/one-step_generative_policies_with_q-learning_a_reformulation_of_meanflow/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13035](https://arxiv.org/abs/2511.13035)  
 **代码**: [https://github.com/HiccupRL/MeanFlowQL](https://github.com/HiccupRL/MeanFlowQL)  

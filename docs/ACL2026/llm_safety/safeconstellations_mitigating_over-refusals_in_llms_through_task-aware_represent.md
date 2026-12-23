@@ -13,8 +13,12 @@ tags:
   - "推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/safeconstellations_mitigating_over-refusals_in_llms_through_task-aware_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeConstellations: Mitigating Over-Refusals in LLMs Through Task-Aware Representation Steering
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/safeconstellations_mitigating_over-refusals_in_llms_through_task-aware_represent/](https://papernotes.org/ACL2026/llm_safety/safeconstellations_mitigating_over-refusals_in_llms_through_task-aware_represent/)  
 **会议**: ACL2026  
 **arXiv**: [2508.11290](https://arxiv.org/abs/2508.11290)  
 **代码**: https://github.com/Sakonii/SafeConstellations/  

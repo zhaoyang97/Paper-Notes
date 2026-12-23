@@ -13,8 +13,12 @@ tags:
   - "背景消除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/must_the_first_dataset_and_unified_framework_for_multispectral_uav_single_object/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUST: The First Dataset and Unified Framework for Multispectral UAV Single Object Tracking
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/must_the_first_dataset_and_unified_framework_for_multispectral_uav_single_object/](https://papernotes.org/CVPR2025/video_understanding/must_the_first_dataset_and_unified_framework_for_multispectral_uav_single_object/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17699](https://arxiv.org/abs/2503.17699)  
 **代码**: [https://github.com/q2479036243/MUST-Multispectral-UAV-Single-Object-Tracking](https://github.com/q2479036243/MUST-Multispectral-UAV-Single-Object-Tracking)  

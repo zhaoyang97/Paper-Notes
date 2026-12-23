@@ -15,8 +15,12 @@ tags:
   - "大批量训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/jackpot_align_actor-policy_distribution_for_scalable_and_stable_rl_for_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jackpot: Align Actor-Policy Distribution for Scalable and Stable RL for LLM
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/jackpot_align_actor-policy_distribution_for_scalable_and_stable_rl_for_llm/](https://papernotes.org/ICLR2026/reinforcement_learning/jackpot_align_actor-policy_distribution_for_scalable_and_stable_rl_for_llm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5RATVAQGPx](https://openreview.net/forum?id=5RATVAQGPx)  
 **代码**: [https://infini-ai-lab.github.io/jpt_website/](https://infini-ai-lab.github.io/jpt_website/)  

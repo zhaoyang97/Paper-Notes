@@ -13,8 +13,12 @@ tags:
   - "隐私攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/reference_recommendation_based_membership_inference_attack_against_hybrid-based_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reference Recommendation based Membership Inference Attack against Hybrid-based Recommender Systems
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/reference_recommendation_based_membership_inference_attack_against_hybrid-based_/](https://papernotes.org/AAAI2026/llm_safety/reference_recommendation_based_membership_inference_attack_against_hybrid-based_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.09442](https://arxiv.org/abs/2512.09442)  
 **代码**: 无（附录中提供了实现代码）  

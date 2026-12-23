@@ -13,8 +13,12 @@ tags:
   - "事实性校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/lovec_reinforcement_learning_for_better_verbalized_confidence_in_long-form_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoVeC: Reinforcement Learning for Better Verbalized Confidence in Long-Form Generations
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/lovec_reinforcement_learning_for_better_verbalized_confidence_in_long-form_gener/](https://papernotes.org/ACL2026/reinforcement_learning/lovec_reinforcement_learning_for_better_verbalized_confidence_in_long-form_gener/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.23912](https://arxiv.org/abs/2505.23912)  
 **代码**: https://github.com/caiqizh/LoVeC (有)  

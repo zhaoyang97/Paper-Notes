@@ -14,8 +14,12 @@ tags:
   - "PEFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/efficient_opamp_adaptation_for_zoom_attention_to_golden_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient OpAmp Adaptation for Zoom Attention to Golden Contexts
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/efficient_opamp_adaptation_for_zoom_attention_to_golden_contexts/](https://papernotes.org/ACL2025/model_compression/efficient_opamp_adaptation_for_zoom_attention_to_golden_contexts/)  
 **会议**: ACL 2025  
 **代码**: -  
 **领域**: 其他  

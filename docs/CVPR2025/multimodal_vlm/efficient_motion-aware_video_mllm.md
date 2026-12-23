@@ -13,8 +13,12 @@ tags:
   - "MotionBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/efficient_motion-aware_video_mllm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Motion-Aware Video MLLM
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/efficient_motion-aware_video_mllm/](https://papernotes.org/CVPR2025/multimodal_vlm/efficient_motion-aware_video_mllm/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.13016](https://arxiv.org/abs/2503.13016)  
 **代码**: 无  

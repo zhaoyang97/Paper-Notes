@@ -13,8 +13,12 @@ tags:
   - "开源模型安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sdd_self-degraded_defense_against_malicious_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDD: Self-Degraded Defense against Malicious Fine-tuning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sdd_self-degraded_defense_against_malicious_fine-tuning/](https://papernotes.org/ACL2025/llm_nlp/sdd_self-degraded_defense_against_malicious_fine-tuning/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.21182](https://arxiv.org/abs/2507.21182)  
 **代码**: [GitHub](https://github.com/ZeroNLP/SDD)  

@@ -13,8 +13,12 @@ tags:
   - "PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/task_tokens_a_flexible_approach_to_adapting_behavior_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task Tokens: A Flexible Approach to Adapting Behavior Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/task_tokens_a_flexible_approach_to_adapting_behavior_foundation_models/](https://papernotes.org/ICLR2026/reinforcement_learning/task_tokens_a_flexible_approach_to_adapting_behavior_foundation_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6T3wJQhvc3](https://openreview.net/forum?id=6T3wJQhvc3)  
 **代码**: 见补充材料（项目页 sites.google.com/view/task-tokens）  

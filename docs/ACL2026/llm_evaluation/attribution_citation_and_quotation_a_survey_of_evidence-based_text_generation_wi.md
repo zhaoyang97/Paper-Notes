@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/attribution_citation_and_quotation_a_survey_of_evidence-based_text_generation_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attribution, Citation, and Quotation: A Survey of Evidence-based Text Generation with Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/attribution_citation_and_quotation_a_survey_of_evidence-based_text_generation_wi/](https://papernotes.org/ACL2026/llm_evaluation/attribution_citation_and_quotation_a_survey_of_evidence-based_text_generation_wi/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.15396](https://arxiv.org/abs/2508.15396)  
 **代码**: [https://github.com/faerber-lab/AttributeCiteQuote](https://github.com/faerber-lab/AttributeCiteQuote)  

@@ -13,8 +13,12 @@ tags:
   - "Pretraining"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/optimizing_pre-training_data_mixtures_with_mixtures_of_data_expert_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Pre-Training Data Mixtures with Mixtures of Data Expert Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/optimizing_pre-training_data_mixtures_with_mixtures_of_data_expert_models/](https://papernotes.org/ACL2025/llm_pretraining/optimizing_pre-training_data_mixtures_with_mixtures_of_data_expert_models/)  
 **会议**: ACL2025  
 **arXiv**: [2502.15950](https://arxiv.org/abs/2502.15950)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/scope_intrinsic_semantic_space_control_for_mitigating_copyright_infringement_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCoPe: Intrinsic Semantic Space Control for Mitigating Copyright Infringement in LLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/scope_intrinsic_semantic_space_control_for_mitigating_copyright_infringement_in_/](https://papernotes.org/AAAI2026/interpretability/scope_intrinsic_semantic_space_control_for_mitigating_copyright_infringement_in_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07001](https://arxiv.org/abs/2511.07001)  
 **代码**: 无  

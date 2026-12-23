@@ -14,8 +14,12 @@ tags:
   - "覆盖率校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/estimating_semantic_alphabet_size_for_llm_uncertainty_quantification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Semantic Alphabet Size for LLM Uncertainty Quantification
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/estimating_semantic_alphabet_size_for_llm_uncertainty_quantification/](https://papernotes.org/ICLR2026/hallucination/estimating_semantic_alphabet_size_for_llm_uncertainty_quantification/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uYK6GPVg1O](https://openreview.net/forum?id=uYK6GPVg1O)  
 **代码**: 待确认  

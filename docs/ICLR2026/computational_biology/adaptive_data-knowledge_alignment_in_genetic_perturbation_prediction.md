@@ -13,8 +13,12 @@ tags:
   - "知识精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/adaptive_data-knowledge_alignment_in_genetic_perturbation_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Data-Knowledge Alignment in Genetic Perturbation Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/adaptive_data-knowledge_alignment_in_genetic_perturbation_prediction/](https://papernotes.org/ICLR2026/computational_biology/adaptive_data-knowledge_alignment_in_genetic_perturbation_prediction/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CxLaZWbUjc](https://openreview.net/forum?id=CxLaZWbUjc)  
 **代码**: 待确认  

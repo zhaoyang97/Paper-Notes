@@ -13,8 +13,12 @@ tags:
   - "I2V"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/realcam-i2v_real-world_image-to-video_generation_with_interactive_complex_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealCam-I2V: Real-World Image-to-Video Generation with Interactive Complex Camera Control
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/realcam-i2v_real-world_image-to-video_generation_with_interactive_complex_camera/](https://papernotes.org/ICCV2025/video_generation/realcam-i2v_real-world_image-to-video_generation_with_interactive_complex_camera/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.10059](https://arxiv.org/abs/2502.10059)  
 **代码**: [https://zgctroy.github.io/RealCam-I2V](https://zgctroy.github.io/RealCam-I2V)  

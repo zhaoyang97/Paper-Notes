@@ -13,8 +13,12 @@ tags:
   - "结构感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Structure-Aware Keypoint Correspondence for Category-Unified 3D Single Object Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/](https://papernotes.org/CVPR2026/localization_slam/generalizable_structure-aware_keypoint_correspondence_for_category-unified_3d_si/)  
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_Generalizable_Structure-Aware_Keypoint_Correspondence_for_Category-Unified_3D_Single_Object_Tracking_CVPR_2026_paper.html)  
 **代码**: 无  

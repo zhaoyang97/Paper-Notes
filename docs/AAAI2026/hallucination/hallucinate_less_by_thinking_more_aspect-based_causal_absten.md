@@ -13,8 +13,12 @@ tags:
   - "AIPW估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/hallucinate_less_by_thinking_more_aspect-based_causal_absten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucinate Less by Thinking More: Aspect-Based Causal Abstention for Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/hallucinate_less_by_thinking_more_aspect-based_causal_absten/](https://papernotes.org/AAAI2026/hallucination/hallucinate_less_by_thinking_more_aspect-based_causal_absten/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.17170](https://arxiv.org/abs/2511.17170)  
 **代码**: [https://github.com/vnht/abca](https://github.com/vnht/abca)  

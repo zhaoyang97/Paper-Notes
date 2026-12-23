@@ -13,8 +13,12 @@ tags:
   - "近优树"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/claritree_cholesky_and_lookahead_accelerations_for_regression_with_interpretable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLARITree: Cholesky and Lookahead Accelerations for Regression with Interpretable Piecewise Linear Trees
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/claritree_cholesky_and_lookahead_accelerations_for_regression_with_interpretable/](https://papernotes.org/ICML2026/interpretability/claritree_cholesky_and_lookahead_accelerations_for_regression_with_interpretable/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.12840](https://arxiv.org/abs/2606.12840)  
 **代码**: https://github.com/Yixiao-Wang-Stats/CLARITree  

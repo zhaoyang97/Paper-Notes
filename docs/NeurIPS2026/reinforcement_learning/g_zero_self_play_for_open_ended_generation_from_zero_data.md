@@ -15,8 +15,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/g_zero_self_play_for_open_ended_generation_from_zero_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G-Zero: Self-Play for Open-Ended Generation from Zero Data
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/g_zero_self_play_for_open_ended_generation_from_zero_data/](https://papernotes.org/NeurIPS2026/reinforcement_learning/g_zero_self_play_for_open_ended_generation_from_zero_data/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09959](https://arxiv.org/abs/2605.09959)  
 **代码**: [https://github.com/Chengsong-Huang/G-Zero](https://github.com/Chengsong-Huang/G-Zero)  

@@ -13,8 +13,12 @@ tags:
   - "VLM适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/synthetic_data_is_an_elegant_gift_for_continual_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Data is an Elegant GIFT for Continual Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/synthetic_data_is_an_elegant_gift_for_continual_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/synthetic_data_is_an_elegant_gift_for_continual_vision-language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.04229](https://arxiv.org/abs/2503.04229)  
 **代码**: [https://github.com/Luo-Jiaming/GIFT_CL](https://github.com/Luo-Jiaming/GIFT_CL)  

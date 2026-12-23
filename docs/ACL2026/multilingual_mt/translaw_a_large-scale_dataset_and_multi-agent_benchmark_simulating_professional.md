@@ -13,8 +13,12 @@ tags:
   - "人工评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/translaw_a_large-scale_dataset_and_multi-agent_benchmark_simulating_professional/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TransLaw: A Large-Scale Dataset and Multi-Agent Benchmark Simulating Professional Translation of Hong Kong Case Law
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/translaw_a_large-scale_dataset_and_multi-agent_benchmark_simulating_professional/](https://papernotes.org/ACL2026/multilingual_mt/translaw_a_large-scale_dataset_and_multi-agent_benchmark_simulating_professional/)  
 **会议**: ACL2026  
 **arXiv**: [2507.00875](https://arxiv.org/abs/2507.00875)  
 **代码**: 未公开代码链接（论文称释放 HKCFA Judgement 97-22 数据集）  

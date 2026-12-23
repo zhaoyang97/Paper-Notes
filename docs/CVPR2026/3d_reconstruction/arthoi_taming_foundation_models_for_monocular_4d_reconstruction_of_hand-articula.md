@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/arthoi_taming_foundation_models_for_monocular_4d_reconstruction_of_hand-articula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArtHOI: Taming Foundation Models for Monocular 4D Reconstruction of Hand-Articulated-Object Interactions
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/arthoi_taming_foundation_models_for_monocular_4d_reconstruction_of_hand-articula/](https://papernotes.org/CVPR2026/3d_reconstruction/arthoi_taming_foundation_models_for_monocular_4d_reconstruction_of_hand-articula/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25791](https://arxiv.org/abs/2603.25791)  
 **代码**: [https://arthoi-reconstruction.github.io](https://arthoi-reconstruction.github.io)  

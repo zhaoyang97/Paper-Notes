@@ -13,8 +13,12 @@ tags:
   - "表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/sample_efficient_offline_rl_via_t-symmetry_enforced_latent_state-stitching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample Efficient Offline RL via T-Symmetry Enforced Latent State-Stitching
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/sample_efficient_offline_rl_via_t-symmetry_enforced_latent_state-stitching/](https://papernotes.org/ICLR2026/reinforcement_learning/sample_efficient_offline_rl_via_t-symmetry_enforced_latent_state-stitching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FVLiw2g0n3](https://openreview.net/forum?id=FVLiw2g0n3)  
 **领域**: 强化学习 / 离线 RL  

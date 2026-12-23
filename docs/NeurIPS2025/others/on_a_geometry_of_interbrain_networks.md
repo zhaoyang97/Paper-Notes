@@ -12,8 +12,12 @@ tags:
   - "脑间同步性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/on_a_geometry_of_interbrain_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On a Geometry of Interbrain Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/on_a_geometry_of_interbrain_networks/](https://papernotes.org/NeurIPS2025/others/on_a_geometry_of_interbrain_networks/)  
 **会议**: NeurIPS 2025 (Symmetry and Geometry in Neural Representations Workshop)  
 **arXiv**: [2509.10650](https://arxiv.org/abs/2509.10650)  
 **代码**: 无  

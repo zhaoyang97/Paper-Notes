@@ -13,8 +13,12 @@ tags:
   - "可验证评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/ggbench_a_geometric_generative_reasoning_benchmark_for_unified_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GGBench: A Geometric Generative Reasoning Benchmark for Unified Multimodal Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/ggbench_a_geometric_generative_reasoning_benchmark_for_unified_multimodal_models/](https://papernotes.org/CVPR2026/vlm_reasoning/ggbench_a_geometric_generative_reasoning_benchmark_for_unified_multimodal_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_GGBench_A_Geometric_Generative_Reasoning_Benchmark_for_Unified_Multimodal_Models_CVPR_2026_paper.html)  
 **代码**: 正文未公开仓库链接（待确认）  

@@ -13,8 +13,12 @@ tags:
   - "跨语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/beyond_chunking_discourse-aware_hierarchical_retrieval_for_long_document_questio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Chunking: Discourse-Aware Hierarchical Retrieval for Long Document Question Answering
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/beyond_chunking_discourse-aware_hierarchical_retrieval_for_long_document_questio/](https://papernotes.org/ACL2026/information_retrieval/beyond_chunking_discourse-aware_hierarchical_retrieval_for_long_document_questio/)  
 **会议**: ACL 2026  
 **arXiv**: [2506.06313](https://arxiv.org/abs/2506.06313)  
 **代码**: <https://github.com/DreamH1gh/DISRetrieval>  

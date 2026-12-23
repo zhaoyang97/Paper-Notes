@@ -12,8 +12,12 @@ tags:
   - "Transductive Classifier"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/low-rank_few-shot_node_classification_by_node-level_graph_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Rank Few-Shot Node Classification by Node-Level Graph Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/low-rank_few-shot_node_classification_by_node-level_graph_diffusion/](https://papernotes.org/ICLR2026/graph_learning/low-rank_few-shot_node_classification_by_node-level_graph_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kXhh2lToaR](https://openreview.net/forum?id=kXhh2lToaR)  
 **代码**: [https://github.com/Statistical-Deep-Learning/LR-FGDM](https://github.com/Statistical-Deep-Learning/LR-FGDM)  

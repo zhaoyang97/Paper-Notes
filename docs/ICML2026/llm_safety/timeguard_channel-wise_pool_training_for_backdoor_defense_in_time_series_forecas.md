@@ -13,8 +13,12 @@ tags:
   - "可信机器学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/timeguard_channel-wise_pool_training_for_backdoor_defense_in_time_series_forecas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeGuard: Channel-wise Pool Training for Backdoor Defense in Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/timeguard_channel-wise_pool_training_for_backdoor_defense_in_time_series_forecas/](https://papernotes.org/ICML2026/llm_safety/timeguard_channel-wise_pool_training_for_backdoor_defense_in_time_series_forecas/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.22365](https://arxiv.org/abs/2605.22365)  
 **代码**: https://github.com/qducnguyen/TimeGuard  

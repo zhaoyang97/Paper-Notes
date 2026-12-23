@@ -15,8 +15,12 @@ tags:
   - "sensor corruption"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/admn_a_layerwise_adaptive_multimodal_network_for_dynamic_inp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADMN: A Layer-Wise Adaptive Multimodal Network for Dynamic Input Noise and Compute Resources
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/admn_a_layerwise_adaptive_multimodal_network_for_dynamic_inp/](https://papernotes.org/NeurIPS2025/multimodal_vlm/admn_a_layerwise_adaptive_multimodal_network_for_dynamic_inp/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.07862](https://arxiv.org/abs/2502.07862)  
 **代码**: [https://github.com/nesl/ADMN](https://github.com/nesl/ADMN)  

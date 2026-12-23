@@ -13,8 +13,12 @@ tags:
   - "生物物理仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/homeostatic_adaptation_of_optimal_population_codes_under_metabolic_stress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Homeostatic Adaptation of Optimal Population Codes under Metabolic Stress
 
+**网页版**: [https://papernotes.org/ICLR2026/others/homeostatic_adaptation_of_optimal_population_codes_under_metabolic_stress/](https://papernotes.org/ICLR2026/others/homeostatic_adaptation_of_optimal_population_codes_under_metabolic_stress/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LMvlwGkXpX](https://openreview.net/forum?id=LMvlwGkXpX)  
 **代码**: 待确认  

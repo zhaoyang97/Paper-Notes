@@ -14,8 +14,12 @@ tags:
   - "OptiX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/lidar-rt_gaussian-based_ray_tracing_for_dynamic_lidar_re-simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiDAR-RT: Gaussian-based Ray Tracing for Dynamic LiDAR Re-Simulation
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/lidar-rt_gaussian-based_ray_tracing_for_dynamic_lidar_re-simulation/](https://papernotes.org/CVPR2025/autonomous_driving/lidar-rt_gaussian-based_ray_tracing_for_dynamic_lidar_re-simulation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.15199](https://arxiv.org/abs/2412.15199)  
 **代码**: [zju3dv/LiDAR-RT](https://github.com/zju3dv/LiDAR-RT)  

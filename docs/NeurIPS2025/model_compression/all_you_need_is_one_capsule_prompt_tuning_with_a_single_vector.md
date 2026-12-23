@@ -12,8 +12,12 @@ tags:
   - "parameter efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/all_you_need_is_one_capsule_prompt_tuning_with_a_single_vector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All You Need is One: Capsule Prompt Tuning with a Single Vector
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/all_you_need_is_one_capsule_prompt_tuning_with_a_single_vector/](https://papernotes.org/NeurIPS2025/model_compression/all_you_need_is_one_capsule_prompt_tuning_with_a_single_vector/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16670](https://arxiv.org/abs/2510.16670)  
 **代码**: 无  

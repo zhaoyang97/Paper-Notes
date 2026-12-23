@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/state-covering_trajectory_stitching_for_diffusion_planners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # State-Covering Trajectory Stitching for Diffusion Planners
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/state-covering_trajectory_stitching_for_diffusion_planners/](https://papernotes.org/NeurIPS2025/image_generation/state-covering_trajectory_stitching_for_diffusion_planners/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.00895](https://arxiv.org/abs/2506.00895)  
 **代码**: [GitHub](https://github.com/leekwoon/scots/)  

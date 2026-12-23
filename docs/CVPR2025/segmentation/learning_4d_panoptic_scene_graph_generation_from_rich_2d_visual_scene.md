@@ -13,8 +13,12 @@ tags:
   - "3D场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/learning_4d_panoptic_scene_graph_generation_from_rich_2d_visual_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning 4D Panoptic Scene Graph Generation from Rich 2D Visual Scene
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/learning_4d_panoptic_scene_graph_generation_from_rich_2d_visual_scene/](https://papernotes.org/CVPR2025/segmentation/learning_4d_panoptic_scene_graph_generation_from_rich_2d_visual_scene/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15019](https://arxiv.org/abs/2503.15019)  
 **代码**: 无  

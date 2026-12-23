@@ -13,8 +13,12 @@ tags:
   - "pessimism"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/sample-efficient_tabular_self-play_for_offline_robust_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample-Efficient Tabular Self-Play for Offline Robust Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/sample-efficient_tabular_self-play_for_offline_robust_reinforcement_learning/](https://papernotes.org/NeurIPS2025/robotics/sample-efficient_tabular_self-play_for_offline_robust_reinforcement_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00352](https://arxiv.org/abs/2512.00352)  
 **代码**: 无  

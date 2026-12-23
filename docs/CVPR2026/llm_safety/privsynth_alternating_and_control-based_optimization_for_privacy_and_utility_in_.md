@@ -13,8 +13,12 @@ tags:
   - "数据选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrivSynth: Alternating and Control-Based Optimization for Privacy and Utility in Synthetic Data
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/](https://papernotes.org/CVPR2026/llm_safety/privsynth_alternating_and_control-based_optimization_for_privacy_and_utility_in_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_PrivSynth_Alternating_and_Control-Based_Optimization_for_Privacy_and_Utility_in_CVPR_2026_paper.html)  
 **代码**: 无  

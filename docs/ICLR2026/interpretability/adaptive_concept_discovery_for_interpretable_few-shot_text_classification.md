@@ -12,8 +12,12 @@ tags:
   - "LLM 概念生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/adaptive_concept_discovery_for_interpretable_few-shot_text_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Concept Discovery for Interpretable Few-Shot Text Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/adaptive_concept_discovery_for_interpretable_few-shot_text_classification/](https://papernotes.org/ICLR2026/interpretability/adaptive_concept_discovery_for_interpretable_few-shot_text_classification/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UZBQ7iZzYz](https://openreview.net/forum?id=UZBQ7iZzYz)  
 **代码**: https://github.com/alexiszlf/StructCBM  

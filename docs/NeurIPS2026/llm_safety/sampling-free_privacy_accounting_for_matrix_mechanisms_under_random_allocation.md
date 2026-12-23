@@ -13,8 +13,12 @@ tags:
   - "条件组合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/sampling-free_privacy_accounting_for_matrix_mechanisms_under_random_allocation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sampling-Free Privacy Accounting for Matrix Mechanisms under Random Allocation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/sampling-free_privacy_accounting_for_matrix_mechanisms_under_random_allocation/](https://papernotes.org/NeurIPS2026/llm_safety/sampling-free_privacy_accounting_for_matrix_mechanisms_under_random_allocation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.21636](https://arxiv.org/abs/2601.21636)  
 **OpenReview**: [https://openreview.net/forum?id=krYjrhQMCu](https://openreview.net/forum?id=krYjrhQMCu)  

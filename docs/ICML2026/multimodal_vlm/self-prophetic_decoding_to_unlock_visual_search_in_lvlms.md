@@ -13,8 +13,12 @@ tags:
   - "多步推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/self-prophetic_decoding_to_unlock_visual_search_in_lvlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Prophetic Decoding to Unlock Visual Search in LVLMs
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/self-prophetic_decoding_to_unlock_visual_search_in_lvlms/](https://papernotes.org/ICML2026/multimodal_vlm/self-prophetic_decoding_to_unlock_visual_search_in_lvlms/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28741](https://arxiv.org/abs/2605.28741)  
 **代码**: 暂未公布  

@@ -13,8 +13,12 @@ tags:
   - "贝叶斯滤波"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/](https://papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39166](https://arxiv.org/abs/2609.39166)  
 **OpenReview**: [https://openreview.net/forum?id=6P6jv40NjZ](https://openreview.net/forum?id=6P6jv40NjZ)  

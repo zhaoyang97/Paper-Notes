@@ -13,8 +13,12 @@ tags:
   - "层级基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/crosscheck-bench_diagnosing_compositional_failures_in_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossCheck-Bench: Diagnosing Compositional Failures in Multimodal Conflict Resolution
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/crosscheck-bench_diagnosing_compositional_failures_in_multim/](https://papernotes.org/AAAI2026/interpretability/crosscheck-bench_diagnosing_compositional_failures_in_multim/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.21717](https://arxiv.org/abs/2511.21717)  
 **代码**: [https://github.com/bytedance/CrossCheck-Bench](https://github.com/bytedance/CrossCheck-Bench)  

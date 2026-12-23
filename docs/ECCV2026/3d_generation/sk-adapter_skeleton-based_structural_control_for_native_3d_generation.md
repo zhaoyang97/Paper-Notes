@@ -13,8 +13,12 @@ tags:
   - "骨骼引导生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/sk-adapter_skeleton-based_structural_control_for_native_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SK-Adapter: Skeleton-Based Structural Control for Native 3D Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/sk-adapter_skeleton-based_structural_control_for_native_3d_generation/](https://papernotes.org/ECCV2026/3d_generation/sk-adapter_skeleton-based_structural_control_for_native_3d_generation/)  
 **会议**: ECCV2026  
 **arXiv**: [2603.14152](https://arxiv.org/abs/2603.14152)  
 **项目页**: https://sk-adapter.github.io/  

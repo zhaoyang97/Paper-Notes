@@ -13,8 +13,12 @@ tags:
   - "受众设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Menlo: From Preferences to Proficiency – Evaluating and Modeling Native-like Quality Across 47 Languages
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua/](https://papernotes.org/ICLR2026/reinforcement_learning/menlo_from_preferences_to_proficiency_--_evaluating_and_modeling_native-like_qua/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.26601](https://arxiv.org/abs/2509.26601)  
 **代码**: [https://huggingface.co/datasets/facebook/menlo](https://huggingface.co/datasets/facebook/menlo)  

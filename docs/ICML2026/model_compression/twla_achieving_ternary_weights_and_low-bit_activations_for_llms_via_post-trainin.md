@@ -13,8 +13,12 @@ tags:
   - "混合精度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/twla_achieving_ternary_weights_and_low-bit_activations_for_llms_via_post-trainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TWLA: Achieving Ternary Weights and Low-Bit Activations for LLMs via Post-Training Quantization
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/twla_achieving_ternary_weights_and_low-bit_activations_for_llms_via_post-trainin/](https://papernotes.org/ICML2026/model_compression/twla_achieving_ternary_weights_and_low-bit_activations_for_llms_via_post-trainin/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.13054](https://arxiv.org/abs/2606.13054)  
 **代码**: https://github.com/（论文标注为 TWLA，⚠️ 具体仓库地址以原文为准）  

@@ -13,8 +13,12 @@ tags:
   - "人类对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/opening_a_comprehensive_benchmark_for_judging_open-ended_interleaved_image-text_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenING: A Comprehensive Benchmark for Judging Open-ended Interleaved Image-Text Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/opening_a_comprehensive_benchmark_for_judging_open-ended_interleaved_image-text_/](https://papernotes.org/CVPR2025/multimodal_vlm/opening_a_comprehensive_benchmark_for_judging_open-ended_interleaved_image-text_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18499](https://arxiv.org/abs/2411.18499)  
 **代码**: [https://opening-benchmark.github.io](https://opening-benchmark.github.io)  

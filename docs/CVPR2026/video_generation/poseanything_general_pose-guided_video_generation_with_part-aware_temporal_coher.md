@@ -13,8 +13,12 @@ tags:
   - "相机运动控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/poseanything_general_pose-guided_video_generation_with_part-aware_temporal_coher/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseAnything: General Pose-guided Video Generation with Part-aware Temporal Coherence
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/poseanything_general_pose-guided_video_generation_with_part-aware_temporal_coher/](https://papernotes.org/CVPR2026/video_generation/poseanything_general_pose-guided_video_generation_with_part-aware_temporal_coher/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PoseAnything_General_Pose-guided_Video_Generation_with_Part-aware_Temporal_Coherence_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://ryan-w2024.github.io/project/PoseAnything/）  

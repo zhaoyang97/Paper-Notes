@@ -13,8 +13,12 @@ tags:
   - "代码修订"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/code_intelligence/ichart2code_benchmarking_multimodal_large_language_models_for_interactive_chart_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IChart2Code: Benchmarking Multimodal Large Language Models for Interactive Chart Code Generation
 
+**网页版**: [https://papernotes.org/AAAI2027/code_intelligence/ichart2code_benchmarking_multimodal_large_language_models_for_interactive_chart_/](https://papernotes.org/AAAI2027/code_intelligence/ichart2code_benchmarking_multimodal_large_language_models_for_interactive_chart_/)  
 **会议**: AAAI 2027（据作者自报，未独立核验）  
 **arXiv**: [2609.32413](https://arxiv.org/abs/2609.32413)  
 **领域**: 代码智能  

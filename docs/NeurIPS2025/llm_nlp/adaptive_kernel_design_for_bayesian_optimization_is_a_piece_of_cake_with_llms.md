@@ -13,8 +13,12 @@ tags:
   - "遗传算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/adaptive_kernel_design_for_bayesian_optimization_is_a_piece_of_cake_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Kernel Design for Bayesian Optimization Is a Piece of CAKE with LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/adaptive_kernel_design_for_bayesian_optimization_is_a_piece_of_cake_with_llms/](https://papernotes.org/NeurIPS2025/llm_nlp/adaptive_kernel_design_for_bayesian_optimization_is_a_piece_of_cake_with_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17998](https://arxiv.org/abs/2509.17998)  
 **代码**: [https://github.com/richardcsuwandi/cake](https://github.com/richardcsuwandi/cake)  

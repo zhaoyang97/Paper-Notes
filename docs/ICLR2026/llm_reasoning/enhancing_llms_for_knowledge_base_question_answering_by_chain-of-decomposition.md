@@ -13,8 +13,12 @@ tags:
   - "推理路径"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/enhancing_llms_for_knowledge_base_question_answering_by_chain-of-decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing LLMs for Knowledge Base Question Answering by Chain-of-Decomposition
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/enhancing_llms_for_knowledge_base_question_answering_by_chain-of-decomposition/](https://papernotes.org/ICLR2026/llm_reasoning/enhancing_llms_for_knowledge_base_question_answering_by_chain-of-decomposition/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4vfEo07rmv](https://openreview.net/forum?id=4vfEo07rmv)  
 **代码**: https://github.com/YonggangZhang9412/KBQA-CoD  

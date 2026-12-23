@@ -13,8 +13,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Taxonomies: How Property Induction Develops in Language Model Pre-training
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training/](https://papernotes.org/ICLR2027/llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.15836](https://arxiv.org/abs/2610.15836)  
 **OpenReview**: [https://openreview.net/forum?id=m5TLPK0U7O](https://openreview.net/forum?id=m5TLPK0U7O)  

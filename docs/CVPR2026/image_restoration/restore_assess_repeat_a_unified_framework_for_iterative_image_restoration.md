@@ -13,8 +13,12 @@ tags:
   - "迭代恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/restore_assess_repeat_a_unified_framework_for_iterative_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Restore, Assess, Repeat: A Unified Framework for Iterative Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/restore_assess_repeat_a_unified_framework_for_iterative_image_restoration/](https://papernotes.org/CVPR2026/image_restoration/restore_assess_repeat_a_unified_framework_for_iterative_image_restoration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Restore_Assess_Repeat_A_Unified_Framework_for_Iterative_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: [项目页](https://restore-assess-repeat.github.io/)  

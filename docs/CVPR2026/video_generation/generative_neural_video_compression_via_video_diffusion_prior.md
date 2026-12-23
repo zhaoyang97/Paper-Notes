@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/generative_neural_video_compression_via_video_diffusion_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Neural Video Compression via Video Diffusion Prior
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/generative_neural_video_compression_via_video_diffusion_prior/](https://papernotes.org/CVPR2026/video_generation/generative_neural_video_compression_via_video_diffusion_prior/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.05016](https://arxiv.org/abs/2512.05016)  
 **代码**: 无  

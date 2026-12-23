@@ -13,8 +13,12 @@ tags:
   - "短临预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/deepprim_a_physics-driven_3d_short-term_weather_forecaster_via_primitive_equatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepPrim: a Physics-Driven 3D Short-term Weather Forecaster via Primitive Equation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/deepprim_a_physics-driven_3d_short-term_weather_forecaster_via_primitive_equatio/](https://papernotes.org/ICLR2026/time_series/deepprim_a_physics-driven_3d_short-term_weather_forecaster_via_primitive_equatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EyyWd0hH0q](https://openreview.net/forum?id=EyyWd0hH0q)  
 **代码**: https://github.com/DAMO-DI-ML/DeepPrim  

@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/large_multi-modal_models_can_interpret_features_in_large_multi-modal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Multi-modal Models Can Interpret Features in Large Multi-modal Models
+
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/large_multi-modal_models_can_interpret_features_in_large_multi-modal_models/](https://papernotes.org/ICCV2025/multimodal_vlm/large_multi-modal_models_can_interpret_features_in_large_multi-modal_models/)  
 
 ## 基本信息
 

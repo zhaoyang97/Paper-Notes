@@ -14,8 +14,12 @@ tags:
   - "compressed sensing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/single_pixel_image_classification_using_an_ultrafast_digital_light_projector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single Pixel Image Classification using an Ultrafast Digital Light Projector
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/single_pixel_image_classification_using_an_ultrafast_digital_light_projector/](https://papernotes.org/CVPR2025/autonomous_driving/single_pixel_image_classification_using_an_ultrafast_digital_light_projector/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12036](https://arxiv.org/abs/2603.12036)  
 **代码**: 数据公开（链接见论文）  

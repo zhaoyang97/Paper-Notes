@@ -12,8 +12,12 @@ tags:
   - "可达性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/out_of_the_shadows_exploring_a_latent_space_for_neural_network_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Out of the Shadows: Exploring a Latent Space for Neural Network Verification
 
+**网页版**: [https://papernotes.org/ICLR2026/others/out_of_the_shadows_exploring_a_latent_space_for_neural_network_verification/](https://papernotes.org/ICLR2026/others/out_of_the_shadows_exploring_a_latent_space_for_neural_network_verification/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.17854](https://arxiv.org/abs/2505.17854)  
 **代码**: [CORA toolbox](https://cora.in.tum.de/)（MATLAB 实现）  

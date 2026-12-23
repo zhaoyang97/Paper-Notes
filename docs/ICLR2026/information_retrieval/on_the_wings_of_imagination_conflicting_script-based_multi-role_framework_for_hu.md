@@ -14,8 +14,12 @@ tags:
   - "多角色框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/on_the_wings_of_imagination_conflicting_script-based_multi-role_framework_for_hu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Wings of Imagination: Conflicting Script-based Multi-role Framework for Humor Caption Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/on_the_wings_of_imagination_conflicting_script-based_multi-role_framework_for_hu/](https://papernotes.org/ICLR2026/information_retrieval/on_the_wings_of_imagination_conflicting_script-based_multi-role_framework_for_hu/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.06423](https://arxiv.org/abs/2602.06423)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "模型-数据对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/controllable_federated_prompt_learning_at_test_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Federated Prompt Learning at Test Time
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/controllable_federated_prompt_learning_at_test_time/](https://papernotes.org/CVPR2026/multimodal_vlm/controllable_federated_prompt_learning_at_test_time/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Controllable_Federated_Prompt_Learning_at_Test_Time_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  

@@ -13,8 +13,12 @@ tags:
   - "多步工具编排"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedInsightBench: Evaluating Medical Analytics Agents on Multi-Modal Clinical Records
 
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/](https://papernotes.org/EMNLP2026/medical_nlp/medinsightbench_evaluating_medical_analytics_agents_on_multi_modal_cl/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1272/)  
 **领域**: 医疗 LLM  

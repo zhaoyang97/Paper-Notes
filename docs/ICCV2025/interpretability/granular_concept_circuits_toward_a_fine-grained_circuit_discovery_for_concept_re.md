@@ -12,8 +12,12 @@ tags:
   - "机械可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/interpretability/granular_concept_circuits_toward_a_fine-grained_circuit_discovery_for_concept_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Granular Concept Circuits: Toward a Fine-Grained Circuit Discovery for Concept Representations
 
+**网页版**: [https://papernotes.org/ICCV2025/interpretability/granular_concept_circuits_toward_a_fine-grained_circuit_discovery_for_concept_re/](https://papernotes.org/ICCV2025/interpretability/granular_concept_circuits_toward_a_fine-grained_circuit_discovery_for_concept_re/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.01728](https://arxiv.org/abs/2508.01728)  
 **代码**: [https://github.com/daheekwon/GCC](https://github.com/daheekwon/GCC)  

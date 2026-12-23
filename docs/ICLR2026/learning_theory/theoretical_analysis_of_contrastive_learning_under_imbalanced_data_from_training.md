@@ -14,8 +14,12 @@ tags:
   - "幅值剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/theoretical_analysis_of_contrastive_learning_under_imbalanced_data_from_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretical Analysis of Contrastive Learning under Imbalanced Data: From Training Dynamics to a Pruning Solution
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/theoretical_analysis_of_contrastive_learning_under_imbalanced_data_from_training/](https://papernotes.org/ICLR2026/learning_theory/theoretical_analysis_of_contrastive_learning_under_imbalanced_data_from_training/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DUXG9E8dEO](https://openreview.net/forum?id=DUXG9E8dEO)  
 **代码**: 待确认  

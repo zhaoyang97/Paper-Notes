@@ -14,8 +14,12 @@ tags:
   - "MLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/hsemotion_team_at_abaw-10_competition_facial_expression_recognition_valence-arou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSEmotion Team at ABAW-10 Competition: Facial Expression Recognition, Valence-Arousal Estimation, Action Unit Detection and Fine-Grained Violence Classification
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/hsemotion_team_at_abaw-10_competition_facial_expression_recognition_valence-arou/](https://papernotes.org/CVPR2025/human_understanding/hsemotion_team_at_abaw-10_competition_facial_expression_recognition_valence-arou/)  
 **会议**: CVPR 2025 (Workshop)  
 **arXiv**: [2603.12693](https://arxiv.org/abs/2603.12693)  
 **代码**: [EmotiEffLib](https://github.com/sb-ai-lab/EmotiEffLib) / [VD](https://github.com/kdtsypliakova/ABAW-10-Violence-Detection)  

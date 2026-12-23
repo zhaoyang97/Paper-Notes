@@ -13,8 +13,12 @@ tags:
   - "参考图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/geocomplete_geometry-aware_diffusion_for_reference-driven_image_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoComplete: Geometry-Aware Diffusion for Reference-Driven Image Completion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/geocomplete_geometry-aware_diffusion_for_reference-driven_image_completion/](https://papernotes.org/NeurIPS2025/image_restoration/geocomplete_geometry-aware_diffusion_for_reference-driven_image_completion/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.03110](https://arxiv.org/abs/2510.03110)  
 **代码**: 无  

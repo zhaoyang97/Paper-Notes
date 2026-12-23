@@ -13,8 +13,12 @@ tags:
   - "弹性计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Hierarchical Learning with Nested Subspace Networks for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/](https://papernotes.org/ICLR2026/llm_efficiency/deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.17874](https://arxiv.org/abs/2509.17874)  
 **代码**: [https://github.com/pauliusrauba/nested-subspace-networks](https://github.com/pauliusrauba/nested-subspace-networks)  

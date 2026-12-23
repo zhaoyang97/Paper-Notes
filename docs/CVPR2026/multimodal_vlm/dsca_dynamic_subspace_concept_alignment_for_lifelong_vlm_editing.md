@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/dsca_dynamic_subspace_concept_alignment_for_lifelong_vlm_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSCA: Dynamic Subspace Concept Alignment for Lifelong VLM Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/dsca_dynamic_subspace_concept_alignment_for_lifelong_vlm_editing/](https://papernotes.org/CVPR2026/multimodal_vlm/dsca_dynamic_subspace_concept_alignment_for_lifelong_vlm_editing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.07965](https://arxiv.org/abs/2604.07965)  
 **代码**: 无  

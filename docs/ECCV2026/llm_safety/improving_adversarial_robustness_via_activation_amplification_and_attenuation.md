@@ -13,8 +13,12 @@ tags:
   - "排名损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/improving_adversarial_robustness_via_activation_amplification_and_attenuation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Adversarial Robustness via Activation Amplification and Attenuation
 
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/improving_adversarial_robustness_via_activation_amplification_and_attenuation/](https://papernotes.org/ECCV2026/llm_safety/improving_adversarial_robustness_via_activation_amplification_and_attenuation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.27784](https://arxiv.org/abs/2606.27784)  
 **代码**: [https://github.com/tgoncalv/A3](https://github.com/tgoncalv/A3)  

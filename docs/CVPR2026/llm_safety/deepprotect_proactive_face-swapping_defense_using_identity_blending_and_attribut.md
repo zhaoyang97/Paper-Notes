@@ -13,8 +13,12 @@ tags:
   - "GAN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/deepprotect_proactive_face-swapping_defense_using_identity_blending_and_attribut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepProtect: Proactive Face-Swapping Defense using Identity Blending and Attribute Distortion
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/deepprotect_proactive_face-swapping_defense_using_identity_blending_and_attribut/](https://papernotes.org/CVPR2026/llm_safety/deepprotect_proactive_face-swapping_defense_using_identity_blending_and_attribut/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_DeepProtect_Proactive_Face-Swapping_Defense_using_Identity_Blending_and_Attribute_Distortion_CVPR_2026_paper.html)  
 **代码**: https://github.com/BACKAI/DeepProtect  

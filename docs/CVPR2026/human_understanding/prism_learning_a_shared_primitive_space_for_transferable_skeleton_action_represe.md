@@ -13,8 +13,12 @@ tags:
   - "长尾识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/prism_learning_a_shared_primitive_space_for_transferable_skeleton_action_represe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Learning a Shared Primitive Space for Transferable Skeleton Action Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/prism_learning_a_shared_primitive_space_for_transferable_skeleton_action_represe/](https://papernotes.org/CVPR2026/human_understanding/prism_learning_a_shared_primitive_space_for_transferable_skeleton_action_represe/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_PRISM_Learning_a_Shared_Primitive_Space_for_Transferable_Skeleton_Action_CVPR_2026_paper.html)  
 **代码**: [项目页](https://walker1126.github.io/PRISM-project)  

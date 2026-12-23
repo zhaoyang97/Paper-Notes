@@ -13,8 +13,12 @@ tags:
   - "风格控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EBDM: Exemplar-guided Image Translation with Brownian-bridge Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/](https://papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2410.09802](https://arxiv.org/abs/2410.09802)  
 **代码**: 无  

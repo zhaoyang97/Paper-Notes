@@ -14,8 +14,12 @@ tags:
   - "边缘推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/himae_hierarchical_masked_autoencoders_discover_resolution-specific_structure_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiMAE: Hierarchical Masked Autoencoders Discover Resolution-Specific Structure in Wearable Time Series
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/himae_hierarchical_masked_autoencoders_discover_resolution-specific_structure_in/](https://papernotes.org/ICLR2026/self_supervised/himae_hierarchical_masked_autoencoders_discover_resolution-specific_structure_in/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iPAy5VpGQa](https://openreview.net/forum?id=iPAy5VpGQa)  
 **代码**: 待确认  

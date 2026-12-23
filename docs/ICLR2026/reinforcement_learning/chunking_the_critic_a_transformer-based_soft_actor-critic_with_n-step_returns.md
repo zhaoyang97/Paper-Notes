@@ -14,8 +14,12 @@ tags:
   - "Target-free 训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/chunking_the_critic_a_transformer-based_soft_actor-critic_with_n-step_returns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chunking the Critic: A Transformer-based Soft Actor-Critic with N-Step Returns
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/chunking_the_critic_a_transformer-based_soft_actor-critic_with_n-step_returns/](https://papernotes.org/ICLR2026/reinforcement_learning/chunking_the_critic_a_transformer-based_soft_actor-critic_with_n-step_returns/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rb5eTktqbc](https://openreview.net/forum?id=rb5eTktqbc)  
 **代码**: 有（GitHub + Weights & Biases 日志，论文中提及）  

@@ -14,8 +14,12 @@ tags:
   - "leverage score"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_coreset_for_lasso_regression_problem_with_sensitivity_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Coreset for LASSO Regression Problem with Sensitivity Sampling
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_coreset_for_lasso_regression_problem_with_sensitivity_sampling/](https://papernotes.org/ICLR2026/learning_theory/on_coreset_for_lasso_regression_problem_with_sensitivity_sampling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aUlHK31TAz](https://openreview.net/forum?id=aUlHK31TAz)  
 **代码**: 待确认  

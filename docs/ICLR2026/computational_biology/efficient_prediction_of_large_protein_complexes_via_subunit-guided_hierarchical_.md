@@ -13,8 +13,12 @@ tags:
   - "大规模结构装配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/efficient_prediction_of_large_protein_complexes_via_subunit-guided_hierarchical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Prediction of Large Protein Complexes via Subunit-Guided Hierarchical Refinement
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/efficient_prediction_of_large_protein_complexes_via_subunit-guided_hierarchical_/](https://papernotes.org/ICLR2026/computational_biology/efficient_prediction_of_large_protein_complexes_via_subunit-guided_hierarchical_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0G8Cq9z2Hp](https://openreview.net/forum?id=0G8Cq9z2Hp)  
 **代码**: https://github.com/Luchixiang/HierAFold  

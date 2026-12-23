@@ -13,8 +13,12 @@ tags:
   - "多智能体系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skillgen_verified_inference-time_agent_skill_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillGen: Verified Inference-Time Agent Skill Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skillgen_verified_inference-time_agent_skill_synthesis/](https://papernotes.org/NeurIPS2026/llm_agent/skillgen_verified_inference-time_agent_skill_synthesis/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10999](https://arxiv.org/abs/2605.10999)  
 **OpenReview**: [https://openreview.net/forum?id=uhXX7721wa](https://openreview.net/forum?id=uhXX7721wa)  

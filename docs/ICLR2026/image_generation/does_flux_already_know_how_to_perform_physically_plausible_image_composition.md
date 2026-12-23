@@ -13,8 +13,12 @@ tags:
   - "physically plausible"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/does_flux_already_know_how_to_perform_physically_plausible_image_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does FLUX Already Know How to Perform Physically Plausible Image Composition?
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/does_flux_already_know_how_to_perform_physically_plausible_image_composition/](https://papernotes.org/ICLR2026/image_generation/does_flux_already_know_how_to_perform_physically_plausible_image_composition/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.21278](https://arxiv.org/abs/2509.21278)  
 **代码**: [GitHub](https://github.com/ZhumingLian/SHINE)  

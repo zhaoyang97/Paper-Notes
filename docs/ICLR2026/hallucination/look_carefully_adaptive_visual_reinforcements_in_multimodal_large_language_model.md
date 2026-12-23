@@ -13,8 +13,12 @@ tags:
   - "无训练推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Look Carefully: Adaptive Visual Reinforcements in Multimodal Large Language Models for Hallucination Mitigation
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model/](https://papernotes.org/ICLR2026/hallucination/look_carefully_adaptive_visual_reinforcements_in_multimodal_large_language_model/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.24041](https://arxiv.org/abs/2602.24041)  
 **代码**: 暂未公开  

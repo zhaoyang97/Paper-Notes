@@ -13,8 +13,12 @@ tags:
   - "中文文本质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-comIQ-ZH: A Human-Aligned Dataset and Benchmark for Fine-Grained Evaluation of E-commerce Posters with Chain-of-Thought
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_/](https://papernotes.org/CVPR2026/llm_reasoning/e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21698](https://arxiv.org/abs/2602.21698)  
 **代码**: [GitHub](https://github.com/4mm7/E-comIQ-ZH)  

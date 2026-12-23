@@ -13,8 +13,12 @@ tags:
   - "知识归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/the_atlas_of_in-context_learning_how_attention_heads_shape_in-context_retrieval_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Atlas of In-Context Learning: How Attention Heads Shape In-Context Retrieval Augmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/the_atlas_of_in-context_learning_how_attention_heads_shape_in-context_retrieval_/](https://papernotes.org/NeurIPS2025/llm_pretraining/the_atlas_of_in-context_learning_how_attention_heads_shape_in-context_retrieval_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15807](https://arxiv.org/abs/2505.15807)  
 **代码**: [https://github.com/pkhdipraja/in-context-atlas](https://github.com/pkhdipraja/in-context-atlas)  

@@ -13,8 +13,12 @@ tags:
   - "factuality"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/ndad_negative-direction_aware_decoding_for_large_language_models_via_controllabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NDAD: Negative-Direction Aware Decoding for Large Language Models via Controllable Hallucination Signal Injection
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/ndad_negative-direction_aware_decoding_for_large_language_models_via_controllabl/](https://papernotes.org/ICLR2026/hallucination/ndad_negative-direction_aware_decoding_for_large_language_models_via_controllabl/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fCZf20wK6p](https://openreview.net/forum?id=fCZf20wK6p)  
 **代码**: 待确认  

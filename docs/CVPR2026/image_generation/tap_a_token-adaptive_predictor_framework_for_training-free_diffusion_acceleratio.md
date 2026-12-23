@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/tap_a_token-adaptive_predictor_framework_for_training-free_diffusion_acceleratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAP: A Token-Adaptive Predictor Framework for Training-Free Diffusion Acceleration
+
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/tap_a_token-adaptive_predictor_framework_for_training-free_diffusion_acceleratio/](https://papernotes.org/CVPR2026/image_generation/tap_a_token-adaptive_predictor_framework_for_training-free_diffusion_acceleratio/)  
 
 ## 基本信息
 

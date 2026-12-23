@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/blurguard_a_simple_approach_for_robustifying_image_protection_against_ai-powered/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BlurGuard: A Simple Approach for Robustifying Image Protection Against AI-Powered Edit
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/blurguard_a_simple_approach_for_robustifying_image_protection_against_ai-powered/](https://papernotes.org/NeurIPS2025/image_generation/blurguard_a_simple_approach_for_robustifying_image_protection_against_ai-powered/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00143](https://arxiv.org/abs/2511.00143)  
 **代码**: 有  

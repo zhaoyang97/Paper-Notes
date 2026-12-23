@@ -13,8 +13,12 @@ tags:
   - "Sim-to-Real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/from_abstraction_to_instantiation_learning_behavioral_representation_for_vision-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Abstraction to Instantiation: Learning Behavioral Representation for Vision-Language-Action Model
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/from_abstraction_to_instantiation_learning_behavioral_representation_for_vision-/](https://papernotes.org/ICML2026/robotics/from_abstraction_to_instantiation_learning_behavioral_representation_for_vision-/)  
 **会议**: ICML 2026 Oral  
 **arXiv**: [2605.22671](https://arxiv.org/abs/2605.22671)  
 **代码**: [BehaviorVLA.github.io](https://BehaviorVLA.github.io)  

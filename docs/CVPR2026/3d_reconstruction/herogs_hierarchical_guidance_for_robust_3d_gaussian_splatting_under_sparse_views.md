@@ -13,8 +13,12 @@ tags:
   - "几何一致性剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/herogs_hierarchical_guidance_for_robust_3d_gaussian_splatting_under_sparse_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeroGS: Hierarchical Guidance for Robust 3D Gaussian Splatting under Sparse Views
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/herogs_hierarchical_guidance_for_robust_3d_gaussian_splatting_under_sparse_views/](https://papernotes.org/CVPR2026/3d_reconstruction/herogs_hierarchical_guidance_for_robust_3d_gaussian_splatting_under_sparse_views/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_HeroGS_Hierarchical_Guidance_for_Robust_3D_Gaussian_Splatting_under_Sparse_CVPR_2026_paper.html)  
 **代码**: 无  

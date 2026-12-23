@@ -13,8 +13,12 @@ tags:
   - "序列建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_effect_of_attention_head_count_on_transformer_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Effect of Attention Head Count on Transformer Approximation
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_effect_of_attention_head_count_on_transformer_approximation/](https://papernotes.org/ICLR2026/learning_theory/the_effect_of_attention_head_count_on_transformer_approximation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RJXwuAMUiI](https://openreview.net/forum?id=RJXwuAMUiI)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "T2I偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Direct Preference Optimization in Diffusion Models
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/](https://papernotes.org/AAAI2026/image_generation/rethinking_direct_preference_optimization_in_diffusion_models/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2505.18736](https://arxiv.org/abs/2505.18736)  
 **代码**: 有  

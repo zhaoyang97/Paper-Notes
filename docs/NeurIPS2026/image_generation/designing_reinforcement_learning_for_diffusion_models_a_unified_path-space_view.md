@@ -13,8 +13,12 @@ tags:
   - "核密度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Designing Reinforcement Learning for Diffusion Models: A Unified Path-Space View
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/](https://papernotes.org/NeurIPS2026/image_generation/designing_reinforcement_learning_for_diffusion_models_a_unified_path-space_view/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.14430](https://arxiv.org/abs/2608.14430)  
 **领域**: 图像生成  

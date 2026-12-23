@@ -13,8 +13,12 @@ tags:
   - "动态拓扑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/beyond_the_individual_virtualizing_multi-disciplinary_reasoning_for_clinical_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Individual: Virtualizing Multi-Disciplinary Reasoning for Clinical Intake via Collaborative Agents
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/beyond_the_individual_virtualizing_multi-disciplinary_reasoning_for_clinical_int/](https://papernotes.org/ACL2026/medical_nlp/beyond_the_individual_virtualizing_multi-disciplinary_reasoning_for_clinical_int/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.08927](https://arxiv.org/abs/2604.08927)  
 **代码**: [GitHub](https://github.com/HovChen/Aegle)  

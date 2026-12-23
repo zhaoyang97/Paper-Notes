@@ -13,8 +13,12 @@ tags:
   - "大规模数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/triplesumm_adaptive_triple-modality_fusion_for_video_summarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TripleSumm: Adaptive Triple-Modality Fusion for Video Summarization
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/triplesumm_adaptive_triple-modality_fusion_for_video_summarization/](https://papernotes.org/ICLR2026/audio_speech/triplesumm_adaptive_triple-modality_fusion_for_video_summarization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01169](https://arxiv.org/abs/2603.01169)  
 **代码**: [https://github.com/smkim37/TripleSumm](https://github.com/smkim37/TripleSumm)  

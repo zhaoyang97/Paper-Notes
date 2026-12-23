@@ -12,8 +12,12 @@ tags:
   - "效率–有效性解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/decoupled_conformal_optimisation_efficient_prediction_sets_via_independent_tunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled Conformal Optimisation: Efficient Prediction Sets via Independent Tuning and Calibration
 
+**网页版**: [https://papernotes.org/ICML2026/others/decoupled_conformal_optimisation_efficient_prediction_sets_via_independent_tunin/](https://papernotes.org/ICML2026/others/decoupled_conformal_optimisation_efficient_prediction_sets_via_independent_tunin/)  
 **会议**: ICML2026  
 **arXiv**: [2605.18354](https://arxiv.org/abs/2605.18354)  
 **代码**: 论文未提供公开链接  

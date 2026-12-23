@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_alignment/cad-llama_leveraging_large_language_models_for_computer-aided_design_parametric_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAD-Llama: Leveraging Large Language Models for Computer-Aided Design Parametric 3D Model Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_alignment/cad-llama_leveraging_large_language_models_for_computer-aided_design_parametric_/](https://papernotes.org/CVPR2025/llm_alignment/cad-llama_leveraging_large_language_models_for_computer-aided_design_parametric_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.04481](https://arxiv.org/abs/2505.04481)  
 **代码**: 无  

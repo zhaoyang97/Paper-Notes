@@ -13,8 +13,12 @@ tags:
   - "token 剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/seeing_what_matters_a_training-free_self-guided_framework_for_multimodal_detail_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing What Matters: A Training-Free Self-Guided Framework for Multimodal Detail Perception and Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/seeing_what_matters_a_training-free_self-guided_framework_for_multimodal_detail_/](https://papernotes.org/CVPR2026/vlm_reasoning/seeing_what_matters_a_training-free_self-guided_framework_for_multimodal_detail_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Seeing_What_Matters_A_Training-Free_Self-Guided_Framework_for_Multimodal_Detail_CVPR_2026_paper.html)  
 **代码**: 无  

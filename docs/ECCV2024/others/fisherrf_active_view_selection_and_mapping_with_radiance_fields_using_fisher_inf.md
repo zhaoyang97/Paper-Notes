@@ -12,8 +12,12 @@ tags:
   - "主动建图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/fisherrf_active_view_selection_and_mapping_with_radiance_fields_using_fisher_inf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FisherRF: Active View Selection and Mapping with Radiance Fields Using Fisher Information
 
+**网页版**: [https://papernotes.org/ECCV2024/others/fisherrf_active_view_selection_and_mapping_with_radiance_fields_using_fisher_inf/](https://papernotes.org/ECCV2024/others/fisherrf_active_view_selection_and_mapping_with_radiance_fields_using_fisher_inf/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.17874](https://arxiv.org/abs/2311.17874)  
 **代码**: 无  

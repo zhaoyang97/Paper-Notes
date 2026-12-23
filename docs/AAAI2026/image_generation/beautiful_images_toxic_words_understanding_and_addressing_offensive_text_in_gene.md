@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/beautiful_images_toxic_words_understanding_and_addressing_offensive_text_in_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beautiful Images, Toxic Words: Understanding and Addressing Offensive Text in Generated Images
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/beautiful_images_toxic_words_understanding_and_addressing_offensive_text_in_gene/](https://papernotes.org/AAAI2026/image_generation/beautiful_images_toxic_words_understanding_and_addressing_offensive_text_in_gene/)  
 **会议**: AAAI2026  
 **arXiv**: [2502.05066](https://arxiv.org/abs/2502.05066)  
 **代码**: [sprintml/ToxicBench](https://github.com/sprintml/ToxicBench) / [sprintml/SafeTextGen](https://github.com/sprintml/SafeTextGen)  

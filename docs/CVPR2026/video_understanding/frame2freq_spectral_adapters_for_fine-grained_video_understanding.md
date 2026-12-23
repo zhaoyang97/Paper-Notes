@@ -14,8 +14,12 @@ tags:
   - "Vision Foundation Model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/frame2freq_spectral_adapters_for_fine-grained_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frame2Freq: Spectral Adapters for Fine-Grained Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/frame2freq_spectral_adapters_for_fine-grained_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/frame2freq_spectral_adapters_for_fine-grained_video_understanding/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.18977](https://arxiv.org/abs/2602.18977)  
 **代码**: [th-nesh/Frame2Freq](https://github.com/th-nesh/Frame2Freq)  

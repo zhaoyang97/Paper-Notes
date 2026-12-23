@@ -13,8 +13,12 @@ tags:
   - "KV缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/knowing_when_to_stop_efficient_context_processing_via_latent_sufficiency_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/knowing_when_to_stop_efficient_context_processing_via_latent_sufficiency_signals/](https://papernotes.org/NeurIPS2025/interpretability/knowing_when_to_stop_efficient_context_processing_via_latent_sufficiency_signals/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01025](https://arxiv.org/abs/2502.01025)  
 **代码**: [GitHub](https://github.com/ruoyuxie/when-to-stop)  

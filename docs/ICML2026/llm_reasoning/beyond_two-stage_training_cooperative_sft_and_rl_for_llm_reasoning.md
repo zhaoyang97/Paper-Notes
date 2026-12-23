@@ -12,8 +12,12 @@ tags:
   - "元学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/beyond_two-stage_training_cooperative_sft_and_rl_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Two-Stage Training: Cooperative SFT and RL for LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/beyond_two-stage_training_cooperative_sft_and_rl_for_llm_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/beyond_two-stage_training_cooperative_sft_and_rl_for_llm_reasoning/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.06948](https://arxiv.org/abs/2509.06948)  
 **代码**: https://github.com/ChanLiang/BRIDGE  

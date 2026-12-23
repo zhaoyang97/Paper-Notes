@@ -13,8 +13,12 @@ tags:
   - "neural network verification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/two-stage_learning_of_stabilizing_neural_controllers_via_zubov_sampling_and_iter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Stage Learning of Stabilizing Neural Controllers via Zubov Sampling and Iterative Domain Expansion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/two-stage_learning_of_stabilizing_neural_controllers_via_zubov_sampling_and_iter/](https://papernotes.org/NeurIPS2025/llm_reasoning/two-stage_learning_of_stabilizing_neural_controllers_via_zubov_sampling_and_iter/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01356](https://arxiv.org/abs/2506.01356)  
 **代码**: [GitHub](https://github.com/Verified-Intelligence/Two-Stage_Neural_Controller_Training)  

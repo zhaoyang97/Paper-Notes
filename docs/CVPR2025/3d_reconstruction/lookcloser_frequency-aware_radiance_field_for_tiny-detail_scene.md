@@ -13,8 +13,12 @@ tags:
   - "自适应采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/lookcloser_frequency-aware_radiance_field_for_tiny-detail_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LookCloser: Frequency-aware Radiance Field for Tiny-Detail Scene (FA-NeRF)
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/lookcloser_frequency-aware_radiance_field_for_tiny-detail_scene/](https://papernotes.org/CVPR2025/3d_reconstruction/lookcloser_frequency-aware_radiance_field_for_tiny-detail_scene/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18513](https://arxiv.org/abs/2503.18513)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Node Classification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/unifying_and_enhancing_graph_transformers_via_a_hierarchical_mask_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying and Enhancing Graph Transformers via a Hierarchical Mask Framework
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/unifying_and_enhancing_graph_transformers_via_a_hierarchical_mask_framework/](https://papernotes.org/NeurIPS2025/graph_learning/unifying_and_enhancing_graph_transformers_via_a_hierarchical_mask_framework/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18825](https://arxiv.org/abs/2510.18825)  
 **代码**: [https://github.com/null-xyj/M3Dphormer](https://github.com/null-xyj/M3Dphormer)  

@@ -13,8 +13,12 @@ tags:
   - "零样本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/can_graph_neural_networks_learn_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Graph Neural Networks Learn Language with Extremely Weak Text Supervision?
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/can_graph_neural_networks_learn_language/](https://papernotes.org/ACL2025/graph_learning/can_graph_neural_networks_learn_language/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.08174](https://arxiv.org/abs/2412.08174)  
 **代码**: [Violet24K/Morpher](https://github.com/Violet24K/Morpher)  

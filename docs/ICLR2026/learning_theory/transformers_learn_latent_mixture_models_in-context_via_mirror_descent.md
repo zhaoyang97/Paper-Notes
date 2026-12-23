@@ -15,8 +15,12 @@ tags:
   - "隐变量推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/transformers_learn_latent_mixture_models_in-context_via_mirror_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers Learn Latent Mixture Models In-Context via Mirror Descent
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/transformers_learn_latent_mixture_models_in-context_via_mirror_descent/](https://papernotes.org/ICLR2026/learning_theory/transformers_learn_latent_mixture_models_in-context_via_mirror_descent/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SHidElLSVt](https://openreview.net/forum?id=SHidElLSVt)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "object discovery"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/compositional_scene_understanding_through_inverse_generative_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Scene Understanding through Inverse Generative Modeling
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/compositional_scene_understanding_through_inverse_generative_modeling/](https://papernotes.org/ICML2025/image_generation/compositional_scene_understanding_through_inverse_generative_modeling/)  
 **会议**: ICML2025  
 **arXiv**: [2505.21780](https://arxiv.org/abs/2505.21780)  
 **代码**: [energy-based-model/compositional-inference](https://energy-based-model.github.io/compositional-inference)  

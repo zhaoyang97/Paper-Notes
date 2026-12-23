@@ -14,8 +14,12 @@ tags:
   - "LLM+符号求解器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/language_models_and_logic_programs_for_trustworthy_tax_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models and Logic Programs for Trustworthy Tax Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/language_models_and_logic_programs_for_trustworthy_tax_reasoning/](https://papernotes.org/AAAI2026/llm_reasoning/language_models_and_logic_programs_for_trustworthy_tax_reasoning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.21051](https://arxiv.org/abs/2508.21051)  
 **代码**: [GitHub](https://github.com/wjurayj/legal_logic_programs)  

@@ -13,8 +13,12 @@ tags:
   - "长尾分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/chimeralora_multi-head_lora-guided_synthetic_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChimeraLoRA: Multi-Head LoRA-Guided Synthetic Datasets
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/chimeralora_multi-head_lora-guided_synthetic_datasets/](https://papernotes.org/CVPR2026/image_generation/chimeralora_multi-head_lora-guided_synthetic_datasets/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_ChimeraLoRA_Multi-Head_LoRA-Guided_Synthetic_Datasets_CVPR_2026_paper.html)  
 **代码**: https://cskhy16.github.io/chimeralora （项目页）  

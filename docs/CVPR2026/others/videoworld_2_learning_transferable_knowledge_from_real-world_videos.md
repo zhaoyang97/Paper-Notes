@@ -12,8 +12,12 @@ tags:
   - "长程操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/videoworld_2_learning_transferable_knowledge_from_real-world_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoWorld 2: Learning Transferable Knowledge from Real-world Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/others/videoworld_2_learning_transferable_knowledge_from_real-world_videos/](https://papernotes.org/CVPR2026/others/videoworld_2_learning_transferable_knowledge_from_real-world_videos/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_VideoWorld_2_Learning_Transferable_Knowledge_from_Real-world_Videos_CVPR_2026_paper.html)  
 **代码**: https://VideoWorld2.github.io/ （开源，含数据/模型）  

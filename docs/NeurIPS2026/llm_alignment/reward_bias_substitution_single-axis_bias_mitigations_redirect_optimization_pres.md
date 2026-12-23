@@ -13,8 +13,12 @@ tags:
   - "奖励黑客"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/reward_bias_substitution_single-axis_bias_mitigations_redirect_optimization_pres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Bias Substitution: Single-Axis Bias Mitigations Redirect Optimization Pressure
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/reward_bias_substitution_single-axis_bias_mitigations_redirect_optimization_pres/](https://papernotes.org/NeurIPS2026/llm_alignment/reward_bias_substitution_single-axis_bias_mitigations_redirect_optimization_pres/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.27996](https://arxiv.org/abs/2605.27996)  
 **论文**: [https://arxiv.org/abs/2605.27996](https://arxiv.org/abs/2605.27996) [https://openreview.net/forum?id=Auv9cgHOSa](https://openreview.net/forum?id=Auv9cgHOSa)  

@@ -13,8 +13,12 @@ tags:
   - "人工评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/reliable_eval_metrics_scientific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying Reliable Evaluation Metrics for Scientific Text Revision
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/reliable_eval_metrics_scientific/](https://papernotes.org/ACL2025/llm_nlp/reliable_eval_metrics_scientific/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04772](https://arxiv.org/abs/2506.04772)  
 **领域**: 其他  

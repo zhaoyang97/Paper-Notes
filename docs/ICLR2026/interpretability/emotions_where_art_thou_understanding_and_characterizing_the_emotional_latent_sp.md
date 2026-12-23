@@ -13,8 +13,12 @@ tags:
   - "激活引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/emotions_where_art_thou_understanding_and_characterizing_the_emotional_latent_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emotions Where Art Thou: Understanding and Characterizing the Emotional Latent Space of Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/emotions_where_art_thou_understanding_and_characterizing_the_emotional_latent_sp/](https://papernotes.org/ICLR2026/interpretability/emotions_where_art_thou_understanding_and_characterizing_the_emotional_latent_sp/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=72TN9UAtNI](https://openreview.net/forum?id=72TN9UAtNI)  
 **代码**: 待确认  

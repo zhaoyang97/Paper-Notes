@@ -13,8 +13,12 @@ tags:
   - "Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/the_consistency_critic_correcting_inconsistencies_in_generated_images_via_refere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Consistency Critic: Correcting Inconsistencies in Generated Images via Reference-Guided Attentive Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/the_consistency_critic_correcting_inconsistencies_in_generated_images_via_refere/](https://papernotes.org/CVPR2026/image_generation/the_consistency_critic_correcting_inconsistencies_in_generated_images_via_refere/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ouyang_The_Consistency_Critic_Correcting_Inconsistencies_in_Generated_Images_via_Reference-Guided_CVPR_2026_paper.html)  
 **代码**: https://ouyangziheng.github.io/ImageCritic-Page/  

@@ -13,8 +13,12 @@ tags:
   - "temperature scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/length-induced_embedding_collapse_in_plm-based_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Length-Induced Embedding Collapse in PLM-based Models
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/length-induced_embedding_collapse_in_plm-based_models/](https://papernotes.org/ACL2025/information_retrieval/length-induced_embedding_collapse_in_plm-based_models/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2410.24200](https://arxiv.org/abs/2410.24200)  
 **代码**: [GitHub](https://github.com/Yuqi-Zhou/Length_Collapse)  

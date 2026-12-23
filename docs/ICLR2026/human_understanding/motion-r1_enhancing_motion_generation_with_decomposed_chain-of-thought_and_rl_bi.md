@@ -14,8 +14,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/motion-r1_enhancing_motion_generation_with_decomposed_chain-of-thought_and_rl_bi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motion-R1: Enhancing Motion Generation with Decomposed Chain-of-Thought and RL Binding
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/motion-r1_enhancing_motion_generation_with_decomposed_chain-of-thought_and_rl_bi/](https://papernotes.org/ICLR2026/human_understanding/motion-r1_enhancing_motion_generation_with_decomposed_chain-of-thought_and_rl_bi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eXXsUer975](https://openreview.net/forum?id=eXXsUer975)  
 **项目主页**: [https://motion-r1.github.io/](https://motion-r1.github.io/)  

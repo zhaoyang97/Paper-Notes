@@ -13,8 +13,12 @@ tags:
   - "模型相似性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/the_triangle_of_similarity_a_multi-faceted_framework_for_comparing_neural_networ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Triangle of Similarity: A Multi-Faceted Framework for Comparing Neural Network Representations
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/the_triangle_of_similarity_a_multi-faceted_framework_for_comparing_neural_networ/](https://papernotes.org/AAAI2026/multimodal_vlm/the_triangle_of_similarity_a_multi-faceted_framework_for_comparing_neural_networ/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.17093](https://arxiv.org/abs/2601.17093)  
 **代码**: 无  

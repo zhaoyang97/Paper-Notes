@@ -12,8 +12,12 @@ tags:
   - "主观推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/supernova_event_dataset_interpreting_large_language_models_personality_through_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supernova Event Dataset: Interpreting Large Language Models' Personality through Critical Event Analysis
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/supernova_event_dataset_interpreting_large_language_models_personality_through_c/](https://papernotes.org/ICML2025/interpretability/supernova_event_dataset_interpreting_large_language_models_personality_through_c/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.12189](https://arxiv.org/abs/2506.12189)  
 **代码**: 无  

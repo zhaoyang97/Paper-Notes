@@ -14,8 +14,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Train Your Latent Diffusion Language Model Jointly with the Latent Space
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/](https://papernotes.org/NeurIPS2026/llm_pretraining/how_to_train_your_latent_diffusion_language_model_jointly_with_the_latent_space/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07933](https://arxiv.org/abs/2605.07933)  
 **领域**: 预训练  

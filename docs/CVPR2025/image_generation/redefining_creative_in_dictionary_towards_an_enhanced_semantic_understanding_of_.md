@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/redefining_creative_in_dictionary_towards_an_enhanced_semantic_understanding_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Redefining <Creative> in Dictionary: Towards an Enhanced Semantic Understanding of Creative Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/redefining_creative_in_dictionary_towards_an_enhanced_semantic_understanding_of_/](https://papernotes.org/CVPR2025/image_generation/redefining_creative_in_dictionary_towards_an_enhanced_semantic_understanding_of_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.24160](https://arxiv.org/abs/2410.24160)  
 **代码**: [https://github.com/fu-feng/CreTok](https://github.com/fu-feng/CreTok)  

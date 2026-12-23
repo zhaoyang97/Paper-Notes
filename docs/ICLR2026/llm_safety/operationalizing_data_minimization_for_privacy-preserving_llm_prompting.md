@@ -13,8 +13,12 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/operationalizing_data_minimization_for_privacy-preserving_llm_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Operationalizing Data Minimization for Privacy-Preserving LLM Prompting
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/operationalizing_data_minimization_for_privacy-preserving_llm_prompting/](https://papernotes.org/ICLR2026/llm_safety/operationalizing_data_minimization_for_privacy-preserving_llm_prompting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rpcnvW33EG](https://openreview.net/forum?id=rpcnvW33EG)  
 **代码**: 待确认  

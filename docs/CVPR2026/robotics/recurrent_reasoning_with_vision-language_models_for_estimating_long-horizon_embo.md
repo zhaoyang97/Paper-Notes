@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/recurrent_reasoning_with_vision-language_models_for_estimating_long-horizon_embo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recurrent Reasoning with Vision-Language Models for Estimating Long-Horizon Embodied Task Progress
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/recurrent_reasoning_with_vision-language_models_for_estimating_long-horizon_embo/](https://papernotes.org/CVPR2026/robotics/recurrent_reasoning_with_vision-language_models_for_estimating_long-horizon_embo/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.17312](https://arxiv.org/abs/2603.17312)  
 **代码**: [HuggingFace](https://huggingface.co/)  

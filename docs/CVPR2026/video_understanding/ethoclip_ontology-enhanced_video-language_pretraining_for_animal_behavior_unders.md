@@ -13,8 +13,12 @@ tags:
   - "数据稀缺"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EthoCLIP: Ontology-Enhanced Video-Language Pretraining for Animal Behavior Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/](https://papernotes.org/CVPR2026/video_understanding/ethoclip_ontology-enhanced_video-language_pretraining_for_animal_behavior_unders/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jing_EthoCLIP_Ontology-Enhanced_Video-Language_Pretraining_for_Animal_Behavior_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/PRIS-CV/AnimalBand （有）  

@@ -13,8 +13,12 @@ tags:
   - "大规模预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/seedprints_fingerprints_can_even_tell_which_seed_your_large_language_model_was_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeedPrints: Fingerprints Can Even Tell Which Seed Your Large Language Model Was Trained From
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/seedprints_fingerprints_can_even_tell_which_seed_your_large_language_model_was_t/](https://papernotes.org/ICLR2026/llm_safety/seedprints_fingerprints_can_even_tell_which_seed_your_large_language_model_was_t/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Kan6Z0zzZi](https://openreview.net/forum?id=Kan6Z0zzZi)  
 **代码**: https://github.com/YnezT0311/SeedPrints  

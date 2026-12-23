@@ -13,8 +13,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/multi-view_pyramid_transformer_look_coarser_to_see_broader/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-view Pyramid Transformer: Look Coarser to See Broader
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/multi-view_pyramid_transformer_look_coarser_to_see_broader/](https://papernotes.org/CVPR2026/3d_reconstruction/multi-view_pyramid_transformer_look_coarser_to_see_broader/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_Multi-view_Pyramid_Transformer_Look_Coarser_to_See_Broader_CVPR_2026_paper.html)  
 **代码**: 项目页 https://gynjn.github.io/MVP/  

@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/dualsplat_robust_3d_gaussian_splatting_via_pseudo-mask_bootstrapping_from_recons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualSplat: Robust 3D Gaussian Splatting via Pseudo-Mask Bootstrapping from Reconstruction Failures
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/dualsplat_robust_3d_gaussian_splatting_via_pseudo-mask_bootstrapping_from_recons/](https://papernotes.org/CVPR2026/3d_reconstruction/dualsplat_robust_3d_gaussian_splatting_via_pseudo-mask_bootstrapping_from_recons/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_DualSplat_Robust_3D_Gaussian_Splatting_via_Pseudo-Mask_Bootstrapping_from_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://lans1ot.github.io/DualSplat/ （项目页）  

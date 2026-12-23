@@ -13,8 +13,12 @@ tags:
   - "冻结主干"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention, Please! Revisiting Attentive Probing Through the Lens of Efficiency
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency/](https://papernotes.org/ICLR2026/interpretability/attention_please_revisiting_attentive_probing_through_the_lens_of_efficiency/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PXo0gtT7Al](https://openreview.net/forum?id=PXo0gtT7Al)  
 **代码**: https://vrg.fel.cvut.cz/ep/ (项目页)  

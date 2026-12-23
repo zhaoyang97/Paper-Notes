@@ -13,8 +13,12 @@ tags:
   - "奖励阻尼调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_flow_and_diffusion_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are we really tilting? The mechanics of reward guidance in flow and diffusion models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_flow_and_diffusion_mod/](https://papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_flow_and_diffusion_mod/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.02884](https://arxiv.org/abs/2606.02884)  
 **代码**: [https://github.com/sanjitdp/reward-guidance](https://github.com/sanjitdp/reward-guidance)  

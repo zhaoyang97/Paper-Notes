@@ -13,8 +13,12 @@ tags:
   - "集成鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/image_restoration/diffusedef_adversarial_defense/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffuseDef: Improved Robustness to Adversarial Attacks via Iterative Denoising
 
+**网页版**: [https://papernotes.org/ACL2025/image_restoration/diffusedef_adversarial_defense/](https://papernotes.org/ACL2025/image_restoration/diffusedef_adversarial_defense/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.00248](https://arxiv.org/abs/2407.00248)  
 **代码**: [https://github.com/Nickeilf/DiffuseDef](https://github.com/Nickeilf/DiffuseDef)  

@@ -13,8 +13,12 @@ tags:
   - "社会推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/costomcausal-oriented_steering_for_intrinsic_theory-of-mind_alignment_in_large_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoSToM: Causal-oriented Steering for Intrinsic Theory-of-Mind Alignment in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/costomcausal-oriented_steering_for_intrinsic_theory-of-mind_alignment_in_large_l/](https://papernotes.org/ACL2026/llm_nlp/costomcausal-oriented_steering_for_intrinsic_theory-of-mind_alignment_in_large_l/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10031](https://arxiv.org/abs/2604.10031)  
 **代码**: [GitHub](https://github.com/CGCL-codes/CoSToM)  

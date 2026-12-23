@@ -12,8 +12,12 @@ tags:
   - "超参数优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/agenttts_large_language_model_agent_for_testtime_computeopti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentTTS: Large Language Model Agent for Test-time Compute-optimal Scaling Strategy in Complex Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/agenttts_large_language_model_agent_for_testtime_computeopti/](https://papernotes.org/NeurIPS2025/llm_agent/agenttts_large_language_model_agent_for_testtime_computeopti/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.00890](https://arxiv.org/abs/2508.00890)  
 **代码**: [https://github.com/FairyFali/AgentTTS/](https://github.com/FairyFali/AgentTTS/)  

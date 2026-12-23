@@ -13,8 +13,12 @@ tags:
   - "困难样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Reranking at Inference Time for Hard Examples in Rhetorical Role Labeling
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/](https://papernotes.org/ACL2026/information_retrieval/semantic_reranking_at_inference_time_for_hard_examples_in_rhetorical_role_labeli/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.18007](https://arxiv.org/abs/2605.18007)  
 **代码**: [GitHub](https://github.com/AnasBelfathi/rise-framework)  

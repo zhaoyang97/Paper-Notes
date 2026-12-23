@@ -14,8 +14,12 @@ tags:
   - "免训练推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/mitigating_llm_over_refusal_via_dynamic_semantic_routing_calibration_1413/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating LLM Over-Refusal via Dynamic Semantic Routing Calibration
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/mitigating_llm_over_refusal_via_dynamic_semantic_routing_calibration_1413/](https://papernotes.org/EMNLP2026/llm_safety/mitigating_llm_over_refusal_via_dynamic_semantic_routing_calibration_1413/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1413/)  
 **领域**: LLM 安全  

@@ -13,8 +13,12 @@ tags:
   - "low-resource languages"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/mid_layer_crosslingual_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Middle-Layer Representation Alignment for Cross-Lingual Transfer in Fine-Tuned LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/mid_layer_crosslingual_alignment/](https://papernotes.org/ACL2025/multilingual_mt/mid_layer_crosslingual_alignment/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14830](https://arxiv.org/abs/2502.14830)  
 **代码**: [https://github.com/dannigt/mid-align](https://github.com/dannigt/mid-align)  

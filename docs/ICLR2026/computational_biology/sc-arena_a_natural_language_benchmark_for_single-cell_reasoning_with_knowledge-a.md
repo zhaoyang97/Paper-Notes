@@ -13,8 +13,12 @@ tags:
   - "自然语言任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/sc-arena_a_natural_language_benchmark_for_single-cell_reasoning_with_knowledge-a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SC-Arena：面向单细胞推理的自然语言基准与知识增强评测
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/sc-arena_a_natural_language_benchmark_for_single-cell_reasoning_with_knowledge-a/](https://papernotes.org/ICLR2026/computational_biology/sc-arena_a_natural_language_benchmark_for_single-cell_reasoning_with_knowledge-a/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5RcoUe1tA1](https://openreview.net/forum?id=5RcoUe1tA1)  
 **代码**: https://github.com/SUAT-AIRI/SC-Arena  

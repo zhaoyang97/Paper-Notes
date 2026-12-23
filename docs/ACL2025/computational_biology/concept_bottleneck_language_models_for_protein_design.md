@@ -13,8 +13,12 @@ tags:
   - "蛋白质语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/computational_biology/concept_bottleneck_language_models_for_protein_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept Bottleneck Language Models For Protein Design
 
+**网页版**: [https://papernotes.org/ACL2025/computational_biology/concept_bottleneck_language_models_for_protein_design/](https://papernotes.org/ACL2025/computational_biology/concept_bottleneck_language_models_for_protein_design/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 计算生物  

@@ -13,8 +13,12 @@ tags:
   - "吞吐量预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/a_queueing-theoretic_framework_for_stability_analysis_of_llm_inference_with_kv_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Queueing-Theoretic Framework for Stability Analysis of LLM Inference with KV Cache Memory Constraints
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/a_queueing-theoretic_framework_for_stability_analysis_of_llm_inference_with_kv_c/](https://papernotes.org/ICML2026/model_compression/a_queueing-theoretic_framework_for_stability_analysis_of_llm_inference_with_kv_c/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.04595](https://arxiv.org/abs/2605.04595)  
 **代码**: 论文附录提供  

@@ -13,8 +13,12 @@ tags:
   - "开放词汇"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/seeground_see_and_ground_for_zero-shot_open-vocabulary_3d_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeeGround: See and Ground for Zero-Shot Open-Vocabulary 3D Visual Grounding
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/seeground_see_and_ground_for_zero-shot_open-vocabulary_3d_visual_grounding/](https://papernotes.org/CVPR2025/3d_understanding/seeground_see_and_ground_for_zero-shot_open-vocabulary_3d_visual_grounding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04383](https://arxiv.org/abs/2412.04383)  
 **代码**: [https://seeground.github.io](https://seeground.github.io)  

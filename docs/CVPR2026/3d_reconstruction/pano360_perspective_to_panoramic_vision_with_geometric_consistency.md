@@ -13,8 +13,12 @@ tags:
   - "seam detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pano360: Perspective to Panoramic Vision with Geometric Consistency
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/](https://papernotes.org/CVPR2026/3d_reconstruction/pano360_perspective_to_panoramic_vision_with_geometric_consistency/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.12013](https://arxiv.org/abs/2603.12013)  
 **代码**: [KiMomota/Pano360](https://github.com/KiMomota/Pano360)  

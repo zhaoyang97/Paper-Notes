@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/bridging_domains_through_subspace-aware_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Domains through Subspace-Aware Model Merging
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/bridging_domains_through_subspace-aware_model_merging/](https://papernotes.org/CVPR2026/model_compression/bridging_domains_through_subspace-aware_model_merging/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chaves_Bridging_Domains_through_Subspace-Aware_Model_Merging_CVPR_2026_paper.html)  
 **代码**: https://github.com/VirtualSpaceman/score_cvpr26 (有)  

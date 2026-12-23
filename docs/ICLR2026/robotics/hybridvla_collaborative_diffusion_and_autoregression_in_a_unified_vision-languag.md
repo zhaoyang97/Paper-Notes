@@ -13,8 +13,12 @@ tags:
   - "协同集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/hybridvla_collaborative_diffusion_and_autoregression_in_a_unified_vision-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HybridVLA: Collaborative Diffusion and Autoregression in a Unified Vision-Language-Action Model
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/hybridvla_collaborative_diffusion_and_autoregression_in_a_unified_vision-languag/](https://papernotes.org/ICLR2026/robotics/hybridvla_collaborative_diffusion_and_autoregression_in_a_unified_vision-languag/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H1KDMNOKQn](https://openreview.net/forum?id=H1KDMNOKQn)  
 **代码**: 待确认  

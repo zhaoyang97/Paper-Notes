@@ -13,8 +13,12 @@ tags:
   - "元梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/optimizing_canaries_for_privacy_auditing_with_metagradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Canaries for Privacy Auditing with Metagradient Descent
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/optimizing_canaries_for_privacy_auditing_with_metagradient_descent/](https://papernotes.org/ICLR2026/llm_safety/optimizing_canaries_for_privacy_auditing_with_metagradient_descent/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3xkYXuHDA6](https://openreview.net/forum?id=3xkYXuHDA6)  
 **代码**: 待确认（论文承诺最终版放出公开仓库）  

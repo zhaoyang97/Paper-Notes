@@ -13,8 +13,12 @@ tags:
   - "置信度推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_binary_rewards_training_lms_to_reason_about_their_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Binary Rewards: Training LMs to Reason About Their Uncertainty
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/beyond_binary_rewards_training_lms_to_reason_about_their_uncertainty/](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_binary_rewards_training_lms_to_reason_about_their_uncertainty/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ASQ649zdHm](https://openreview.net/forum?id=ASQ649zdHm)  
 **代码**: 待确认  

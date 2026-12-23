@@ -13,8 +13,12 @@ tags:
   - "自适应跳层"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/routing_on_demand_dsnet_for_efficient_progressive_point_cloud_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Routing on Demand: DSNet for Efficient Progressive Point Cloud Denoising
 
+**网页版**: [https://papernotes.org/CVPR2026/others/routing_on_demand_dsnet_for_efficient_progressive_point_cloud_denoising/](https://papernotes.org/CVPR2026/others/routing_on_demand_dsnet_for_efficient_progressive_point_cloud_denoising/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Routing_on_Demand_DSNet_for_Efficient_Progressive_Point_Cloud_Denoising_CVPR_2026_paper.html)  
 **代码**: https://github.com/cz-61/DSNet  

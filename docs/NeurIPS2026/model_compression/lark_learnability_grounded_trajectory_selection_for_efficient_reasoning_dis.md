@@ -13,8 +13,12 @@ tags:
   - "卡方正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/lark_learnability_grounded_trajectory_selection_for_efficient_reasoning_dis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LARK: Learnability-Grounded Trajectory Selection for Efficient Reasoning Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/lark_learnability_grounded_trajectory_selection_for_efficient_reasoning_dis/](https://papernotes.org/NeurIPS2026/model_compression/lark_learnability_grounded_trajectory_selection_for_efficient_reasoning_dis/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30651](https://arxiv.org/abs/2605.30651)  
 **代码**: [https://github.com/Tianrun-Yu/LARK](https://github.com/Tianrun-Yu/LARK)  

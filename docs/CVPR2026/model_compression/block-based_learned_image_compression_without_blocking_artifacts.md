@@ -13,8 +13,12 @@ tags:
   - "免重训"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/block-based_learned_image_compression_without_blocking_artifacts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Block-based Learned Image Compression without Blocking Artifacts
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/block-based_learned_image_compression_without_blocking_artifacts/](https://papernotes.org/CVPR2026/model_compression/block-based_learned_image_compression_without_blocking_artifacts/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Block-based_Learned_Image_Compression_without_Blocking_Artifacts_CVPR_2026_paper.html)  
 **代码**: 无  

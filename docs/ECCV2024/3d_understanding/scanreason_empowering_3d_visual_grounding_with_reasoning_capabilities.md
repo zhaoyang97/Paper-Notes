@@ -13,8 +13,12 @@ tags:
   - "场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScanReason: Empowering 3D Visual Grounding with Reasoning Capabilities
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/](https://papernotes.org/ECCV2024/3d_understanding/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.01525](https://arxiv.org/abs/2407.01525)  
 **代码**: [https://github.com/ZCMax/ScanReason](https://github.com/ZCMax/ScanReason)  

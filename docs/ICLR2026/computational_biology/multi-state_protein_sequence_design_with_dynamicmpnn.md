@@ -15,8 +15,12 @@ tags:
   - "多态蛋白"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/multi-state_protein_sequence_design_with_dynamicmpnn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-state Protein Sequence Design with DynamicMPNN
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/multi-state_protein_sequence_design_with_dynamicmpnn/](https://papernotes.org/ICLR2026/computational_biology/multi-state_protein_sequence_design_with_dynamicmpnn/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4ptHfbHG3D](https://openreview.net/forum?id=4ptHfbHG3D)  
 **代码**: 待确认  

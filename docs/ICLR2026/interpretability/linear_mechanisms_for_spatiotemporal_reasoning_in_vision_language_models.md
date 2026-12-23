@@ -14,8 +14,12 @@ tags:
   - "视频时序推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/linear_mechanisms_for_spatiotemporal_reasoning_in_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linear Mechanisms for Spatiotemporal Reasoning in Vision Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/linear_mechanisms_for_spatiotemporal_reasoning_in_vision_language_models/](https://papernotes.org/ICLR2026/interpretability/linear_mechanisms_for_spatiotemporal_reasoning_in_vision_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2zXRGiorSu](https://openreview.net/forum?id=2zXRGiorSu)  
 **代码**: [https://github.com/Raphoo/linear-mech-vlms](https://github.com/Raphoo/linear-mech-vlms)  

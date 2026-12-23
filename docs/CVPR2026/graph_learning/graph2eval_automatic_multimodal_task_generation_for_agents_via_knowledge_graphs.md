@@ -14,8 +14,12 @@ tags:
   - "benchmark构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/graph_learning/graph2eval_automatic_multimodal_task_generation_for_agents_via_knowledge_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph2Eval: Automatic Multimodal Task Generation for Agents via Knowledge Graphs
 
+**网页版**: [https://papernotes.org/CVPR2026/graph_learning/graph2eval_automatic_multimodal_task_generation_for_agents_via_knowledge_graphs/](https://papernotes.org/CVPR2026/graph_learning/graph2eval_automatic_multimodal_task_generation_for_agents_via_knowledge_graphs/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.00507](https://arxiv.org/abs/2510.00507)  
 **代码**: [github.com/YurunChen/Graph2Eval](https://github.com/YurunChen/Graph2Eval)  

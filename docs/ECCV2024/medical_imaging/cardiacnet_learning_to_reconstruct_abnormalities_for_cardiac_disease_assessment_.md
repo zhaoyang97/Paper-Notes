@@ -13,8 +13,12 @@ tags:
   - "optimal transport"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/cardiacnet_learning_to_reconstruct_abnormalities_for_cardiac_disease_assessment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CardiacNet: Learning to Reconstruct Abnormalities for Cardiac Disease Assessment from Echocardiogram Videos
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/cardiacnet_learning_to_reconstruct_abnormalities_for_cardiac_disease_assessment_/](https://papernotes.org/ECCV2024/medical_imaging/cardiacnet_learning_to_reconstruct_abnormalities_for_cardiac_disease_assessment_/)  
 **会议**: ECCV2024  
 **arXiv**: [2410.20769](https://arxiv.org/abs/2410.20769)  
 **代码**: [xmed-lab/CardiacNet](https://github.com/xmed-lab/CardiacNet)  

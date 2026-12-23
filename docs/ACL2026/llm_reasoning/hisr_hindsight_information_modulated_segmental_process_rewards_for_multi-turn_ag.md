@@ -13,8 +13,12 @@ tags:
   - "PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/hisr_hindsight_information_modulated_segmental_process_rewards_for_multi-turn_ag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HISR: Hindsight Information Modulated Segmental Process Rewards for Multi-turn Agentic Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/hisr_hindsight_information_modulated_segmental_process_rewards_for_multi-turn_ag/](https://papernotes.org/ACL2026/llm_reasoning/hisr_hindsight_information_modulated_segmental_process_rewards_for_multi-turn_ag/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.18683](https://arxiv.org/abs/2603.18683)  
 **代码**: 即将开源  

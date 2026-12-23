@@ -13,8 +13,12 @@ tags:
   - "视觉token冗余"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/grouped_speculative_decoding_for_autoregressive_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grouped Speculative Decoding for Autoregressive Image Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/grouped_speculative_decoding_for_autoregressive_image_generation/](https://papernotes.org/ICCV2025/image_generation/grouped_speculative_decoding_for_autoregressive_image_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.07747](https://arxiv.org/abs/2508.07747)  
 **代码**: [GitHub](https://github.com/junhyukso/GSD)  

@@ -12,8 +12,12 @@ tags:
   - "层Laplacian"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/sheaf_cohomology_of_linear_predictive_coding_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sheaf Cohomology of Linear Predictive Coding Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/sheaf_cohomology_of_linear_predictive_coding_networks/](https://papernotes.org/NeurIPS2025/others/sheaf_cohomology_of_linear_predictive_coding_networks/)  
 **会议**: NeurIPS 2025 (Workshop: Symmetry and Geometry in Neural Representations)  
 **arXiv**: [2511.11092](https://arxiv.org/abs/2511.11092)  
 **代码**: 无  

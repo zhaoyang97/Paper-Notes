@@ -13,8 +13,12 @@ tags:
   - "单细胞轨迹推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/variational_regularized_unbalanced_optimal_transport_single_network_least_action/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Regularized Unbalanced Optimal Transport: Single Network, Least Action
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/variational_regularized_unbalanced_optimal_transport_single_network_least_action/](https://papernotes.org/NeurIPS2025/computational_biology/variational_regularized_unbalanced_optimal_transport_single_network_least_action/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11823](https://arxiv.org/abs/2505.11823)  
 **代码**: [GitHub](https://github.com/ZerooVector/VarRUOT)  

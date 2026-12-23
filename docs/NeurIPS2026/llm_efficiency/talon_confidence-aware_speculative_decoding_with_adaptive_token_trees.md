@@ -12,8 +12,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TALON: Confidence-Aware Speculative Decoding with Adaptive Token Trees
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/](https://papernotes.org/NeurIPS2026/llm_efficiency/talon_confidence-aware_speculative_decoding_with_adaptive_token_trees/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.07353](https://arxiv.org/abs/2601.07353)  
 **OpenReview**: [https://openreview.net/forum?id=bvEN7uoqUE](https://openreview.net/forum?id=bvEN7uoqUE)  

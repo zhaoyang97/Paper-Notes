@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/averimatec_a_dataset_for_automatic_verification_of_image-text_claims_with_eviden/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVerImaTeC: A Dataset for Automatic Verification of Image-Text Claims with Evidence from the Web
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/averimatec_a_dataset_for_automatic_verification_of_image-text_claims_with_eviden/](https://papernotes.org/NeurIPS2025/social_computing/averimatec_a_dataset_for_automatic_verification_of_image-text_claims_with_eviden/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17978](https://arxiv.org/abs/2505.17978)  
 **代码**: [https://github.com/abril4416/AVerImaTeC](https://github.com/abril4416/AVerImaTeC)  

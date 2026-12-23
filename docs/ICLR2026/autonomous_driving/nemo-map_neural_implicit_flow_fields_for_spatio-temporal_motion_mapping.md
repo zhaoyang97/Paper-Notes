@@ -13,8 +13,12 @@ tags:
   - "时空连续"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/nemo-map_neural_implicit_flow_fields_for_spatio-temporal_motion_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeMo-map: Neural Implicit Flow Fields for Spatio-Temporal Motion Mapping
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/nemo-map_neural_implicit_flow_fields_for_spatio-temporal_motion_mapping/](https://papernotes.org/ICLR2026/autonomous_driving/nemo-map_neural_implicit_flow_fields_for_spatio-temporal_motion_mapping/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.14827](https://arxiv.org/abs/2510.14827)  
 **代码**: 无  

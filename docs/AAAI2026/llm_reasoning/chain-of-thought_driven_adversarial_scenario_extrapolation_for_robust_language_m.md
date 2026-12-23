@@ -13,8 +13,12 @@ tags:
   - "inference-time defense"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/chain-of-thought_driven_adversarial_scenario_extrapolation_for_robust_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Thought Driven Adversarial Scenario Extrapolation for Robust Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/chain-of-thought_driven_adversarial_scenario_extrapolation_for_robust_language_m/](https://papernotes.org/AAAI2026/llm_reasoning/chain-of-thought_driven_adversarial_scenario_extrapolation_for_robust_language_m/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.17089](https://arxiv.org/abs/2505.17089)  
 **代码**: 无  

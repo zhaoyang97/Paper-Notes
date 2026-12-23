@@ -14,8 +14,12 @@ tags:
   - "VQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/prototype-based_knowledge_guidance_for_fine-grained_structured_radiology_reporti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prototype-Based Knowledge Guidance for Fine-Grained Structured Radiology Reporting
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/prototype-based_knowledge_guidance_for_fine-grained_structured_radiology_reporti/](https://papernotes.org/CVPR2025/medical_imaging/prototype-based_knowledge_guidance_for_fine-grained_structured_radiology_reporti/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.11938](https://arxiv.org/abs/2603.11938)  
 **代码**: 待发布  

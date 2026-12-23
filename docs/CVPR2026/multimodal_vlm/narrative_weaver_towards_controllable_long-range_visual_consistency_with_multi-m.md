@@ -13,8 +13,12 @@ tags:
   - "电商广告"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/narrative_weaver_towards_controllable_long-range_visual_consistency_with_multi-m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Narrative Weaver: Towards Controllable Long-Range Visual Consistency with Multi-Modal Conditioning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/narrative_weaver_towards_controllable_long-range_visual_consistency_with_multi-m/](https://papernotes.org/CVPR2026/multimodal_vlm/narrative_weaver_towards_controllable_long-range_visual_consistency_with_multi-m/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.06688](https://arxiv.org/abs/2603.06688)  
 **代码**: 待确认  

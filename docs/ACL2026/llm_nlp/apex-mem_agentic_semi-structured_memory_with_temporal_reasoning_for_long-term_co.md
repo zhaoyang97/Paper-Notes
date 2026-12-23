@@ -13,8 +13,12 @@ tags:
   - "GraphSQL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APEX-MEM: Agentic Semi-Structured Memory with Temporal Reasoning for Long-Term Conversational AI
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/](https://papernotes.org/ACL2026/llm_nlp/apex-mem_agentic_semi-structured_memory_with_temporal_reasoning_for_long-term_co/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.14362](https://arxiv.org/abs/2604.14362)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "嵌入范数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/bounds_of_chain-of-thought_robustness_reasoning_steps_embed_norms_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bounds of Chain-of-Thought Robustness: Reasoning Steps, Embed Norms, and Beyond
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/bounds_of_chain-of-thought_robustness_reasoning_steps_embed_norms_and_beyond/](https://papernotes.org/ICLR2026/learning_theory/bounds_of_chain-of-thought_robustness_reasoning_steps_embed_norms_and_beyond/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cusZbViSLd](https://openreview.net/forum?id=cusZbViSLd)  
 **代码**: 待确认  

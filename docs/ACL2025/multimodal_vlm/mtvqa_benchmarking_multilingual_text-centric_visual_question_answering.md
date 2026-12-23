@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/mtvqa_benchmarking_multilingual_text-centric_visual_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTVQA: Benchmarking Multilingual Text-Centric Visual Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/mtvqa_benchmarking_multilingual_text-centric_visual_question_answering/](https://papernotes.org/ACL2025/multimodal_vlm/mtvqa_benchmarking_multilingual_text-centric_visual_question_answering/)  
 **会议**: ACL 2025  
 **arXiv**: [2405.11985](https://arxiv.org/abs/2405.11985)  
 **代码**: [有](https://github.com/bytedance/MTVQA)  

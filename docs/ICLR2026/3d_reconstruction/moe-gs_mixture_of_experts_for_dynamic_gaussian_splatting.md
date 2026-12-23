@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/moe-gs_mixture_of_experts_for_dynamic_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoE-GS: Mixture of Experts for Dynamic Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/moe-gs_mixture_of_experts_for_dynamic_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/moe-gs_mixture_of_experts_for_dynamic_gaussian_splatting/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.19210](https://arxiv.org/abs/2510.19210)  
 **代码**: [https://cvsp-lab.github.io/MoE-GS](https://cvsp-lab.github.io/MoE-GS)  

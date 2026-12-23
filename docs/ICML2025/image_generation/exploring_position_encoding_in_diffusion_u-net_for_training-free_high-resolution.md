@@ -14,8 +14,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/exploring_position_encoding_in_diffusion_u-net_for_training-free_high-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Position Encoding in Diffusion U-Net for Training-free High-resolution Image Generation
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/exploring_position_encoding_in_diffusion_u-net_for_training-free_high-resolution/](https://papernotes.org/ICML2025/image_generation/exploring_position_encoding_in_diffusion_u-net_for_training-free_high-resolution/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.09830](https://arxiv.org/abs/2503.09830)  
 **作者**: Feng Zhou, Pu Cao, Yiyang Ma, Lu Yang, Jianqin Yin  

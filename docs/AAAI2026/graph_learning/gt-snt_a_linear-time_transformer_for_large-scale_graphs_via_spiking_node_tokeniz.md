@@ -13,8 +13,12 @@ tags:
   - "大规模图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/gt-snt_a_linear-time_transformer_for_large-scale_graphs_via_spiking_node_tokeniz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GT-SNT: A Linear-Time Transformer for Large-Scale Graphs via Spiking Node Tokenization
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/gt-snt_a_linear-time_transformer_for_large-scale_graphs_via_spiking_node_tokeniz/](https://papernotes.org/AAAI2026/graph_learning/gt-snt_a_linear-time_transformer_for_large-scale_graphs_via_spiking_node_tokeniz/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.11840](https://arxiv.org/abs/2504.11840)  
 **代码**: [https://github.com/Zhhuizhe/GT-SNT](https://github.com/Zhhuizhe/GT-SNT)  

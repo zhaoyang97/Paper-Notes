@@ -13,8 +13,12 @@ tags:
   - "免训练推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/reasoning_with_sampling_your_base_model_is_smarter_than_you_think/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning with Sampling: Your Base Model is Smarter Than You Think
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/reasoning_with_sampling_your_base_model_is_smarter_than_you_think/](https://papernotes.org/ICLR2026/llm_reasoning/reasoning_with_sampling_your_base_model_is_smarter_than_you_think/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vsgq2ldr4K](https://openreview.net/forum?id=Vsgq2ldr4K)  
 **代码**: 待确认  

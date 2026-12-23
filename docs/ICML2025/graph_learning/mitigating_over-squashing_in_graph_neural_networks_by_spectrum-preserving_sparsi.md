@@ -14,8 +14,12 @@ tags:
   - "节点分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/mitigating_over-squashing_in_graph_neural_networks_by_spectrum-preserving_sparsi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Over-Squashing in Graph Neural Networks by Spectrum-Preserving Sparsification
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/mitigating_over-squashing_in_graph_neural_networks_by_spectrum-preserving_sparsi/](https://papernotes.org/ICML2025/graph_learning/mitigating_over-squashing_in_graph_neural_networks_by_spectrum-preserving_sparsi/)  
 **会议**: ICML2025  
 **arXiv**: [2506.16110](https://arxiv.org/abs/2506.16110)  
 **代码**: [GitHub](https://github.com/Jinx-byebye/GOKU)  

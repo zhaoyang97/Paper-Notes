@@ -13,8 +13,12 @@ tags:
   - "RoPE compatibility"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/tensor_product_attention_is_all_you_need/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tensor Product Attention Is All You Need
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/tensor_product_attention_is_all_you_need/](https://papernotes.org/NeurIPS2025/llm_efficiency/tensor_product_attention_is_all_you_need/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2501.06425](https://arxiv.org/abs/2501.06425)  
 **代码**: [GitHub](https://github.com/tensorgi/TPA)  

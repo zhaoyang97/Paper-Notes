@@ -13,8 +13,12 @@ tags:
   - "深度梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/ogni-dc_robust_depth_completion_with_optimization-guided_neural_iterations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OGNI-DC: Robust Depth Completion with Optimization-Guided Neural Iterations
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/ogni-dc_robust_depth_completion_with_optimization-guided_neural_iterations/](https://papernotes.org/ECCV2024/llm_evaluation/ogni-dc_robust_depth_completion_with_optimization-guided_neural_iterations/)  
 **会议**: ECCV 2024  
 **arXiv**: [2406.11711](https://arxiv.org/abs/2406.11711)  
 **代码**: [https://github.com/princeton-vl/OGNI-DC](https://github.com/princeton-vl/OGNI-DC)  

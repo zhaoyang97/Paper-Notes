@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/labelany3d_label_any_object_3d_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LabelAny3D: Label Any Object 3D in the Wild
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/labelany3d_label_any_object_3d_in_the_wild/](https://papernotes.org/NeurIPS2025/autonomous_driving/labelany3d_label_any_object_3d_in_the_wild/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.01676](https://arxiv.org/abs/2601.01676)  
 **代码**: [项目页面](https://uva-computer-vision-lab.github.io/LabelAny3D/)  

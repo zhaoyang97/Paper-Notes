@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/inftybrush_controllable_large_image_synthesis_with_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ∞-Brush: Controllable Large Image Synthesis with Diffusion Models in Infinite Dimensions
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/inftybrush_controllable_large_image_synthesis_with_diffusion/](https://papernotes.org/ECCV2024/image_generation/inftybrush_controllable_large_image_synthesis_with_diffusion/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.14709](https://arxiv.org/abs/2407.14709)  
 **代码**: [https://github.com/cvlab-stonybrook/infinity-brush](https://github.com/cvlab-stonybrook/infinity-brush)  

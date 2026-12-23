@@ -13,8 +13,12 @@ tags:
   - "SFT 初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/internalizing_safety_understanding_in_large_reasoning_models_via_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Internalizing Safety Understanding in Large Reasoning Models via Verification
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/internalizing_safety_understanding_in_large_reasoning_models_via_verification/](https://papernotes.org/ICML2026/llm_reasoning/internalizing_safety_understanding_in_large_reasoning_models_via_verification/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.08930](https://arxiv.org/abs/2605.08930)  
 **代码**: https://github.com/AlphaLab-USTC/SInternal (有)  

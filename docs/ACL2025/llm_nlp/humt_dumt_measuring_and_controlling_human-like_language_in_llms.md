@@ -13,8 +13,12 @@ tags:
   - "user preference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/humt_dumt_measuring_and_controlling_human-like_language_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumT DumT: Measuring and Controlling Human-like Language in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/humt_dumt_measuring_and_controlling_human-like_language_in_llms/](https://papernotes.org/ACL2025/llm_nlp/humt_dumt_measuring_and_controlling_human-like_language_in_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13259](https://arxiv.org/abs/2502.13259)  
 **代码**: [github.com/myracheng/humtdumt](https://github.com/myracheng/humtdumt)  

@@ -13,8 +13,12 @@ tags:
   - "Focus-on-Vision提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/conflictvis_vision_knowledge_conflict/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Insight Over Sight: Exploring the Vision-Knowledge Conflicts in Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/conflictvis_vision_knowledge_conflict/](https://papernotes.org/ACL2025/multimodal_vlm/conflictvis_vision_knowledge_conflict/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.08145](https://arxiv.org/abs/2410.08145)  
 **代码**: 无（提供了benchmark数据）  

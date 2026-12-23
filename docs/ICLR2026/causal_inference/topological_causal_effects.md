@@ -13,8 +13,12 @@ tags:
   - "函数型结局"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/topological_causal_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topological Causal Effects
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/topological_causal_effects/](https://papernotes.org/ICLR2026/causal_inference/topological_causal_effects/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dYaos1ITw4](https://openreview.net/forum?id=dYaos1ITw4)  
 **代码**: https://github.com/kwangho-joshua-kim/top-causal-effect (有)  

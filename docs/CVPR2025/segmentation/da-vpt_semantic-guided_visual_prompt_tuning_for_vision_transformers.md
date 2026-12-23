@@ -12,8 +12,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/da-vpt_semantic-guided_visual_prompt_tuning_for_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DA-VPT: Semantic-Guided Visual Prompt Tuning for Vision Transformers
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/da-vpt_semantic-guided_visual_prompt_tuning_for_vision_transformers/](https://papernotes.org/CVPR2025/segmentation/da-vpt_semantic-guided_visual_prompt_tuning_for_vision_transformers/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.23694](https://arxiv.org/abs/2505.23694)  
 **代码**: [https://github.com/Noahsark/DA-VPT](https://github.com/Noahsark/DA-VPT)  

@@ -13,8 +13,12 @@ tags:
   - "谱偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing Frequencies and Pixels in Flow Matching
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/](https://papernotes.org/NeurIPS2026/image_generation/balancing_frequencies_and_pixels_in_flow_matching/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2609.02748](https://arxiv.org/abs/2609.02748)  
 **代码**: [https://github.com/LucasDegeorge/fv-loss](https://github.com/LucasDegeorge/fv-loss)  

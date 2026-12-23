@@ -13,8 +13,12 @@ tags:
   - "时空预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Connecting the Dots: A Machine Learning Ready Dataset for Ionospheric Forecasting Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting/](https://papernotes.org/NeurIPS2025/remote_sensing/connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting/)  
 **会议**: NeurIPS 2025 (Workshop on ML for Physical Sciences)  
 **arXiv**: [2511.15743](https://arxiv.org/abs/2511.15743)  
 **代码**: [GitHub](https://github.com/FrontierDevelopmentLab/2025-HL-Ionosphere)  

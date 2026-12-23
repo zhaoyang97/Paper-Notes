@@ -13,8 +13,12 @@ tags:
   - "Pareto优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/ea-vit_efficient_adaptation_for_elastic_vision_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EA-ViT: Efficient Adaptation for Elastic Vision Transformer
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/ea-vit_efficient_adaptation_for_elastic_vision_transformer/](https://papernotes.org/ICCV2025/model_compression/ea-vit_efficient_adaptation_for_elastic_vision_transformer/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.19360](https://arxiv.org/abs/2507.19360)  
 **代码**: [https://github.com/zcxcf/EA-ViT](https://github.com/zcxcf/EA-ViT)  

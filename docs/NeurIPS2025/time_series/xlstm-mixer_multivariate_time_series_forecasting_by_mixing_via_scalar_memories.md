@@ -13,8 +13,12 @@ tags:
   - "多变量预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/xlstm-mixer_multivariate_time_series_forecasting_by_mixing_via_scalar_memories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # xLSTM-Mixer: Multivariate Time Series Forecasting by Mixing via Scalar Memories
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/xlstm-mixer_multivariate_time_series_forecasting_by_mixing_via_scalar_memories/](https://papernotes.org/NeurIPS2025/time_series/xlstm-mixer_multivariate_time_series_forecasting_by_mixing_via_scalar_memories/)  
 **会议**: NeurIPS2025  
 **arXiv**: [2410.16928](https://arxiv.org/abs/2410.16928)  
 **作者**: Maurice Kraus, Felix Divo, Devendra Singh Dhami, Kristian Kersting (TU Darmstadt, TU Eindhoven)

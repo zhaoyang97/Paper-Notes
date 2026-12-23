@@ -13,8 +13,12 @@ tags:
   - "运动监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/reflow_self-correction_motion_learning_for_dynamic_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFlow: Self-correction Motion Learning for Dynamic Scene Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/reflow_self-correction_motion_learning_for_dynamic_scene_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/reflow_self-correction_motion_learning_for_dynamic_scene_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_ReFlow_Self-correction_Motion_Learning_for_Dynamic_Scene_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 项目页（论文中标注，具体地址待确认）  

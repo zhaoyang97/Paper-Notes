@@ -13,8 +13,12 @@ tags:
   - "retrieval cue"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/grounding_agent_memory_in_contextual_intent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding Agent Memory in Contextual Intent
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/grounding_agent_memory_in_contextual_intent/](https://papernotes.org/ACL2026/llm_agent/grounding_agent_memory_in_contextual_intent/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.10702](https://arxiv.org/abs/2601.10702)  
 **代码**: https://contextual-intent.github.io/ (有)  

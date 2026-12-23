@@ -13,8 +13,12 @@ tags:
   - "SpeechLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/stabletoken_a_noise-robust_semantic_speech_tokenizer_for_resilient_speechllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StableToken: A Noise-Robust Semantic Speech Tokenizer for Resilient SpeechLLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/stabletoken_a_noise-robust_semantic_speech_tokenizer_for_resilient_speechllms/](https://papernotes.org/ICLR2026/audio_speech/stabletoken_a_noise-robust_semantic_speech_tokenizer_for_resilient_speechllms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=17DNmdQ9aU](https://openreview.net/forum?id=17DNmdQ9aU)  
 **代码**: https://github.com/Tencent/StableToken  

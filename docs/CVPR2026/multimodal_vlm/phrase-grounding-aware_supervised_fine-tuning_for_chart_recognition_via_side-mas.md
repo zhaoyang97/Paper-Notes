@@ -13,8 +13,12 @@ tags:
   - "logit 贡献"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/phrase-grounding-aware_supervised_fine-tuning_for_chart_recognition_via_side-mas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phrase-Grounding-Aware Supervised Fine-Tuning for Chart Recognition via Side-Masked Attention
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/phrase-grounding-aware_supervised_fine-tuning_for_chart_recognition_via_side-mas/](https://papernotes.org/CVPR2026/multimodal_vlm/phrase-grounding-aware_supervised_fine-tuning_for_chart_recognition_via_side-mas/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ito_Phrase-Grounding-Aware_Supervised_Fine-Tuning_for_Chart_Recognition_via_Side-Masked_Attention_CVPR_2026_paper.html)  
 **代码**: https://github.com/jaxa/PGA-SFT （论文称即将开源）  

@@ -13,8 +13,12 @@ tags:
   - "可靠性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/born_a_transformer_--_always_a_transformer_on_the_effect_of_pretraining_on_archi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Born a Transformer – Always a Transformer? On the Effect of Pretraining on Architectural Abilities
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/born_a_transformer_--_always_a_transformer_on_the_effect_of_pretraining_on_archi/](https://papernotes.org/NeurIPS2025/llm_pretraining/born_a_transformer_--_always_a_transformer_on_the_effect_of_pretraining_on_archi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21785](https://arxiv.org/abs/2505.21785)  
 **代码**: [https://github.com/lacoco-lab/always_a_transformer](https://github.com/lacoco-lab/always_a_transformer)  

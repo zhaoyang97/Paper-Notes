@@ -13,8 +13,12 @@ tags:
   - "模态解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/prefill-time_intervention_for_mitigating_hallucination_in_large_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prefill-Time Intervention for Mitigating Hallucination in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/prefill-time_intervention_for_mitigating_hallucination_in_large_vision-language_/](https://papernotes.org/CVPR2026/hallucination/prefill-time_intervention_for_mitigating_hallucination_in_large_vision-language_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.25642](https://arxiv.org/abs/2604.25642)  
 **代码**: https://github.com/huaiyi66/PTI  

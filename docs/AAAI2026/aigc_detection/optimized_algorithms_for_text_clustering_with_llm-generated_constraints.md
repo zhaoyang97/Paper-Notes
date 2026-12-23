@@ -13,8 +13,12 @@ tags:
   - "局部搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/aigc_detection/optimized_algorithms_for_text_clustering_with_llm-generated_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimized Algorithms for Text Clustering with LLM-Generated Constraints
 
+**网页版**: [https://papernotes.org/AAAI2026/aigc_detection/optimized_algorithms_for_text_clustering_with_llm-generated_constraints/](https://papernotes.org/AAAI2026/aigc_detection/optimized_algorithms_for_text_clustering_with_llm-generated_constraints/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.11118](https://arxiv.org/abs/2601.11118)  
 **代码**: [https://github.com/weihong-wu/LSCK-HC](https://github.com/weihong-wu/LSCK-HC)  

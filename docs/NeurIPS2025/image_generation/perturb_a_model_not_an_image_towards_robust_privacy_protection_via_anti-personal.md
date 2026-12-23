@@ -13,8 +13,12 @@ tags:
   - "双路径优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/perturb_a_model_not_an_image_towards_robust_privacy_protection_via_anti-personal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perturb a Model, Not an Image: Towards Robust Privacy Protection via Anti-Personalized Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/perturb_a_model_not_an_image_towards_robust_privacy_protection_via_anti-personal/](https://papernotes.org/NeurIPS2025/image_generation/perturb_a_model_not_an_image_towards_robust_privacy_protection_via_anti-personal/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01307](https://arxiv.org/abs/2511.01307)  
 **代码**: [GitHub](https://github.com/KU-VGI/APDM)  

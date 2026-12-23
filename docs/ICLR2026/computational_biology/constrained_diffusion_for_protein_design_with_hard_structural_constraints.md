@@ -13,8 +13,12 @@ tags:
   - "motif scaffolding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/constrained_diffusion_for_protein_design_with_hard_structural_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Diffusion for Protein Design with Hard Structural Constraints
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/constrained_diffusion_for_protein_design_with_hard_structural_constraints/](https://papernotes.org/ICLR2026/computational_biology/constrained_diffusion_for_protein_design_with_hard_structural_constraints/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kkvqVRu2Zy](https://openreview.net/forum?id=kkvqVRu2Zy)  
 **代码**: 随补充材料发布（含 PDZ 基准）  

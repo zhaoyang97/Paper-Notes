@@ -13,8 +13,12 @@ tags:
   - "safety-utility 权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/alphaalign_incentivizing_safety_alignment_with_extremely_simplified_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlphaAlign: Incentivizing Safety Alignment with Extremely Simplified Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/alphaalign_incentivizing_safety_alignment_with_extremely_simplified_reinforcemen/](https://papernotes.org/ICLR2026/llm_alignment/alphaalign_incentivizing_safety_alignment_with_extremely_simplified_reinforcemen/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2XNb1JUKW3](https://openreview.net/forum?id=2XNb1JUKW3)  
 **代码**: https://github.com/zy20031230/AlphaAlign  

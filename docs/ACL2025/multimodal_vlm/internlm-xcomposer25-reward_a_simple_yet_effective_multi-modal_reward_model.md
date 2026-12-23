@@ -14,8 +14,12 @@ tags:
   - "数据清洗"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/internlm-xcomposer25-reward_a_simple_yet_effective_multi-modal_reward_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InternLM-XComposer2.5-Reward: A Simple Yet Effective Multi-Modal Reward Model
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/internlm-xcomposer25-reward_a_simple_yet_effective_multi-modal_reward_model/](https://papernotes.org/ACL2025/multimodal_vlm/internlm-xcomposer25-reward_a_simple_yet_effective_multi-modal_reward_model/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.12368](https://arxiv.org/abs/2501.12368)  
 **作者**: Yuhang Zang, Xiaoyi Dong, Pan Zhang, Yuhang Cao 等 (上海AI实验室, 港中文等)

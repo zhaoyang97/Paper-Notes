@@ -13,8 +13,12 @@ tags:
   - "DiT 加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/linearizing_vision_transformer_with_test-time_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linearizing Vision Transformer with Test-Time Training
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/linearizing_vision_transformer_with_test-time_training/](https://papernotes.org/ICML2026/image_generation/linearizing_vision_transformer_with_test-time_training/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02772](https://arxiv.org/abs/2605.02772)  
 **代码**: 暂未公开  

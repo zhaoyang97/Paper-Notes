@@ -13,8 +13,12 @@ tags:
   - "文生图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/towards_better_optimization_for_listwise_preference_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Better Optimization for Listwise Preference in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/towards_better_optimization_for_listwise_preference_in_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/towards_better_optimization_for_listwise_preference_in_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ippWaS9PG9](https://openreview.net/forum?id=ippWaS9PG9)  
 **领域**: 扩散模型 / 对齐RLHF  

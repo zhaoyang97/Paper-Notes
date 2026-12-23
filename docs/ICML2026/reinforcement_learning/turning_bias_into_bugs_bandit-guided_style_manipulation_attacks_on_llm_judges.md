@@ -13,8 +13,12 @@ tags:
   - "黑盒攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/turning_bias_into_bugs_bandit-guided_style_manipulation_attacks_on_llm_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turning Bias into Bugs: Bandit-Guided Style Manipulation Attacks on LLM Judges
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/turning_bias_into_bugs_bandit-guided_style_manipulation_attacks_on_llm_judges/](https://papernotes.org/ICML2026/reinforcement_learning/turning_bias_into_bugs_bandit-guided_style_manipulation_attacks_on_llm_judges/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26156](https://arxiv.org/abs/2605.26156)  
 **代码**: https://github.com/xianglinyang/llm-as-a-judge-attack  

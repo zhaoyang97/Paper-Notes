@@ -13,8 +13,12 @@ tags:
   - "人类基线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/noreval_a_norwegian_language_understanding_and_generation_evaluation_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NorEval: A Norwegian Language Understanding and Generation Evaluation Benchmark
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/noreval_a_norwegian_language_understanding_and_generation_evaluation_benchmark/](https://papernotes.org/ACL2025/llm_evaluation/noreval_a_norwegian_language_understanding_and_generation_evaluation_benchmark/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2504.07749](https://arxiv.org/abs/2504.07749)  
 **代码**: [https://github.com/ltgoslo/noreval](https://github.com/ltgoslo/noreval)  

@@ -13,8 +13,12 @@ tags:
   - "长文本理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/tadarag_task_adaptive_retrieval-augmented_generation_via_on-the-fly_knowledge_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAdaRAG: Task Adaptive Retrieval-Augmented Generation via On-the-Fly Knowledge Graph Construction
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/tadarag_task_adaptive_retrieval-augmented_generation_via_on-the-fly_knowledge_gr/](https://papernotes.org/AAAI2026/reinforcement_learning/tadarag_task_adaptive_retrieval-augmented_generation_via_on-the-fly_knowledge_gr/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12520](https://arxiv.org/abs/2511.12520)  
 **代码**: [github.com/IAAR-Shanghai/TAdaRAG](https://github.com/IAAR-Shanghai/TAdaRAG)  

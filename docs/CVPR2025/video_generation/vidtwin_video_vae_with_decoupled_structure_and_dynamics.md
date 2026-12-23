@@ -13,8 +13,12 @@ tags:
   - "Q-Former"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/vidtwin_video_vae_with_decoupled_structure_and_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VidTwin: Video VAE with Decoupled Structure and Dynamics
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/vidtwin_video_vae_with_decoupled_structure_and_dynamics/](https://papernotes.org/CVPR2025/video_generation/vidtwin_video_vae_with_decoupled_structure_and_dynamics/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.17726](https://arxiv.org/abs/2412.17726)  
 **代码**: [项目主页](https://aka.ms/vidtwin)  

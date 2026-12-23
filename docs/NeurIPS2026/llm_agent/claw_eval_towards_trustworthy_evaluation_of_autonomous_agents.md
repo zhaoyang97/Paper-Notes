@@ -13,8 +13,12 @@ tags:
   - "鲁棒性评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/claw_eval_towards_trustworthy_evaluation_of_autonomous_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLAW-Eval: Towards Trustworthy Evaluation of Autonomous Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/claw_eval_towards_trustworthy_evaluation_of_autonomous_agents/](https://papernotes.org/NeurIPS2026/llm_agent/claw_eval_towards_trustworthy_evaluation_of_autonomous_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.06132](https://arxiv.org/abs/2604.06132)  
 **代码**: [https://claw-eval.github.io](https://claw-eval.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "标签效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/morphseek_fine-grained_latent_representation-level_policy_optimization_for_defor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MorphSeek: Fine-grained Latent Representation-Level Policy Optimization for Deformable Image Registration
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/morphseek_fine-grained_latent_representation-level_policy_optimization_for_defor/](https://papernotes.org/CVPR2026/llm_alignment/morphseek_fine-grained_latent_representation-level_policy_optimization_for_defor/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MorphSeek_Fine-grained_Latent_Representation-Level_Policy_Optimization_for_Deformable_Image_Registration_CVPR_2026_paper.html)  
 **领域**: 医学图像配准 / 强化学习  

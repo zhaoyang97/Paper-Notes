@@ -13,8 +13,12 @@ tags:
   - "视觉语言分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/enhancing_few-shot_vision-language_classification_with_large_multimodal_model_fe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Few-Shot Vision-Language Classification with Large Multimodal Model Features
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/enhancing_few-shot_vision-language_classification_with_large_multimodal_model_fe/](https://papernotes.org/ICCV2025/multimodal_vlm/enhancing_few-shot_vision-language_classification_with_large_multimodal_model_fe/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.00142](https://arxiv.org/abs/2412.00142)  
 **代码**: 无  

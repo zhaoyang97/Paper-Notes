@@ -13,8 +13,12 @@ tags:
   - "颜色拮抗"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/bdnetbio-inspired_dual-backbone_small_object_detection_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BDNet: Bio-Inspired Dual-Backbone Small Object Detection Network
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/bdnetbio-inspired_dual-backbone_small_object_detection_network/](https://papernotes.org/CVPR2026/object_detection/bdnetbio-inspired_dual-backbone_small_object_detection_network/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guan_BDNetBio-Inspired_Dual-Backbone_Small_Object_Detection_Network_CVPR_2026_paper.html)  
 **代码**: 未公开  

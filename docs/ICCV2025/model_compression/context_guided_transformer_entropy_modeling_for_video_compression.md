@@ -13,8 +13,12 @@ tags:
   - "条件编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/context_guided_transformer_entropy_modeling_for_video_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context Guided Transformer Entropy Modeling for Video Compression
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/context_guided_transformer_entropy_modeling_for_video_compression/](https://papernotes.org/ICCV2025/model_compression/context_guided_transformer_entropy_modeling_for_video_compression/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.01852](https://arxiv.org/abs/2508.01852)  
 **代码**: [https://github.com/EIT-NLP/CGT](https://github.com/EIT-NLP/CGT)  

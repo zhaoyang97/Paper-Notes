@@ -13,8 +13,12 @@ tags:
   - "人机协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/towards_human-ai_accessibility_mapping_in_india_vlm-guided_annotations_and_poi-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Human-AI Accessibility Mapping in India: VLM-Guided Annotations and POI-Centric Analysis in Chandigarh
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/towards_human-ai_accessibility_mapping_in_india_vlm-guided_annotations_and_poi-c/](https://papernotes.org/AAAI2026/multimodal_vlm/towards_human-ai_accessibility_mapping_in_india_vlm-guided_annotations_and_poi-c/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.09216](https://arxiv.org/abs/2602.09216)  
 **代码**: 无（基于Project Sidewalk平台的定制部署）  

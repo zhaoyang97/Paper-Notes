@@ -13,8 +13,12 @@ tags:
   - "可解释动作评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoExo-Fitness: Towards Egocentric and Exocentric Full-Body Action Understanding
 
+**网页版**: [https://papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/](https://papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/)  
 **会议**: ECCV 2024  
 **arXiv**: [2406.08877](https://arxiv.org/abs/2406.08877)  
 **代码**: [GitHub](https://github.com/iSEE-Laboratory/EgoExo-Fitness)  

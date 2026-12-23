@@ -13,8 +13,12 @@ tags:
   - "鬼影抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/lrhdr_learning_representation-enhanced_hdr_video_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LRHDR: Learning Representation-enhanced HDR Video Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/lrhdr_learning_representation-enhanced_hdr_video_reconstruction/](https://papernotes.org/CVPR2026/image_restoration/lrhdr_learning_representation-enhanced_hdr_video_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_LRHDR_Learning_Representation-enhanced_HDR_Video_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 待确认  

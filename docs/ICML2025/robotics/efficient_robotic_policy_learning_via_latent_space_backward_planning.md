@@ -13,8 +13,12 @@ tags:
   - "长时域操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/efficient_robotic_policy_learning_via_latent_space_backward_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Robotic Policy Learning via Latent Space Backward Planning
 
+**网页版**: [https://papernotes.org/ICML2025/robotics/efficient_robotic_policy_learning_via_latent_space_backward_planning/](https://papernotes.org/ICML2025/robotics/efficient_robotic_policy_learning_via_latent_space_backward_planning/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.06861](https://arxiv.org/abs/2505.06861)  
 **代码**: [Project Page](https://lbp-authors.github.io)  

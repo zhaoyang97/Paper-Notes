@@ -13,8 +13,12 @@ tags:
   - "数据集设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/camera_control_for_text-to-image_generation_via_learning_viewpoint_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Camera Control for Text-to-Image Generation via Learning Viewpoint Tokens
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/camera_control_for_text-to-image_generation_via_learning_viewpoint_tokens/](https://papernotes.org/CVPR2026/image_generation/camera_control_for_text-to-image_generation_via_learning_viewpoint_tokens/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Camera_Control_for_Text-to-Image_Generation_via_Learning_Viewpoint_Tokens_CVPR_2026_paper.html)  
 **代码**: [项目页](https://randdl.github.io/viewtoken_control/)  

@@ -13,8 +13,12 @@ tags:
   - "VQ-VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/autoregressive_generation_with_b-rep_holistic_token_sequence_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoRegressive Generation with B-rep Holistic Token Sequence Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/autoregressive_generation_with_b-rep_holistic_token_sequence_representation/](https://papernotes.org/CVPR2026/3d_generation/autoregressive_generation_with_b-rep_holistic_token_sequence_representation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_AutoRegressive_Generation_with_B-rep_Holistic_Token_Sequence_Representation_CVPR_2026_paper.html)  
 **代码**: https://github.com/123qiang06/BrepARG  

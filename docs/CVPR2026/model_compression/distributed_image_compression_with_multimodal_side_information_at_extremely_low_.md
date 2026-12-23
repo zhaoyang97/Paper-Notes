@@ -13,8 +13,12 @@ tags:
   - "极低码率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/distributed_image_compression_with_multimodal_side_information_at_extremely_low_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributed Image Compression with Multimodal Side Information at Extremely Low Bitrates
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/distributed_image_compression_with_multimodal_side_information_at_extremely_low_/](https://papernotes.org/CVPR2026/model_compression/distributed_image_compression_with_multimodal_side_information_at_extremely_low_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Distributed_Image_Compression_with_Multimodal_Side_Information_at_Extremely_Low_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  

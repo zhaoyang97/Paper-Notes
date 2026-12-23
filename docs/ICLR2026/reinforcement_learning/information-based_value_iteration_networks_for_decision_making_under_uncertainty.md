@@ -14,8 +14,12 @@ tags:
   - "可微规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/information-based_value_iteration_networks_for_decision_making_under_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information-based Value Iteration Networks for Decision Making Under Uncertainty
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/information-based_value_iteration_networks_for_decision_making_under_uncertainty/](https://papernotes.org/ICLR2026/reinforcement_learning/information-based_value_iteration_networks_for_decision_making_under_uncertainty/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=if1Ndb6RWD](https://openreview.net/forum?id=if1Ndb6RWD)  
 **代码**: 待确认  

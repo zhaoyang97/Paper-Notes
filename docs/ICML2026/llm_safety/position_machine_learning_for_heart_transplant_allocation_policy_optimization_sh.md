@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_machine_learning_for_heart_transplant_allocation_policy_optimization_sh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Machine Learning for Heart Transplant Allocation Policy Optimization Should Account for Incentives
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_machine_learning_for_heart_transplant_allocation_policy_optimization_sh/](https://papernotes.org/ICML2026/llm_safety/position_machine_learning_for_heart_transplant_allocation_policy_optimization_sh/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.04990](https://arxiv.org/abs/2602.04990)  
 **代码**: 无（立场论文）  

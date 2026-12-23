@@ -12,8 +12,12 @@ tags:
   - "运动学与动力学分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/humanscore_benchmarking_human_motions_in_generated_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanScore: Benchmarking Human Motions in Generated Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/humanscore_benchmarking_human_motions_in_generated_videos/](https://papernotes.org/NeurIPS2026/human_understanding/humanscore_benchmarking_human_motions_in_generated_videos/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.20157](https://arxiv.org/abs/2604.20157)  
 **OpenReview**: [https://openreview.net/forum?id=YGSNuUj5dh](https://openreview.net/forum?id=YGSNuUj5dh)  

@@ -13,8 +13,12 @@ tags:
   - "特征对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/large_self-supervised_models_bridge_the_gap_in_domain_adaptive_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Self-Supervised Models Bridge the Gap in Domain Adaptive Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/large_self-supervised_models_bridge_the_gap_in_domain_adaptive_object_detection/](https://papernotes.org/CVPR2025/object_detection/large_self-supervised_models_bridge_the_gap_in_domain_adaptive_object_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23220](https://arxiv.org/abs/2503.23220)  
 **代码**: [https://github.com/TRAILab/DINO_Teacher](https://github.com/TRAILab/DINO_Teacher)  

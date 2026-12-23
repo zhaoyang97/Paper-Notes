@@ -13,8 +13,12 @@ tags:
   - "随机投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/grass_scalable_data_attribution_with_gradient_sparsification_and_sparse_projecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraSS: Scalable Data Attribution with Gradient Sparsification and Sparse Projection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/grass_scalable_data_attribution_with_gradient_sparsification_and_sparse_projecti/](https://papernotes.org/NeurIPS2025/model_compression/grass_scalable_data_attribution_with_gradient_sparsification_and_sparse_projecti/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18976](https://arxiv.org/abs/2505.18976)  
 **代码**: [GitHub](https://github.com/TRAIS-Lab/GraSS)  

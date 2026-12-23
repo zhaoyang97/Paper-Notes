@@ -15,8 +15,12 @@ tags:
   - "Fréchet/Gumbel 分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/testing_most_influential_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Testing Most Influential Sets
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/testing_most_influential_sets/](https://papernotes.org/ICLR2026/learning_theory/testing_most_influential_sets/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1a9daUteZn](https://openreview.net/forum?id=1a9daUteZn)  
 **代码**: https://github.com/konradld/testingMIS  

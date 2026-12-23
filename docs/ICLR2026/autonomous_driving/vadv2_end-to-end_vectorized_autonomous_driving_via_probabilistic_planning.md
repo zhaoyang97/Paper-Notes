@@ -13,8 +13,12 @@ tags:
   - "模仿学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/vadv2_end-to-end_vectorized_autonomous_driving_via_probabilistic_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VADv2: End-to-End Vectorized Autonomous Driving via Probabilistic Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/vadv2_end-to-end_vectorized_autonomous_driving_via_probabilistic_planning/](https://papernotes.org/ICLR2026/autonomous_driving/vadv2_end-to-end_vectorized_autonomous_driving_via_probabilistic_planning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0a4dA6eUHN](https://openreview.net/forum?id=0a4dA6eUHN)  
 **代码**: https://github.com/hustvl/VAD (有)  

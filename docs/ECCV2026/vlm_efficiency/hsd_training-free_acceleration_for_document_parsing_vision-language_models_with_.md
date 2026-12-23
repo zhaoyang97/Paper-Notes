@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/hsd_training-free_acceleration_for_document_parsing_vision-language_models_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSD: Training-Free Acceleration for Document Parsing Vision-Language Models with Hierarchical Speculative Decoding
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/hsd_training-free_acceleration_for_document_parsing_vision-language_models_with_/](https://papernotes.org/ECCV2026/vlm_efficiency/hsd_training-free_acceleration_for_document_parsing_vision-language_models_with_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2602.12957](https://arxiv.org/abs/2602.12957)  
 **代码**: [https://github.com/whlscut/HSD](https://github.com/whlscut/HSD)  

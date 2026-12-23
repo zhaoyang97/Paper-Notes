@@ -13,8 +13,12 @@ tags:
   - "科学发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/breaking_the_simplification_bottleneck_in_amortized_neural_symbolic_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Simplification Bottleneck in Amortized Neural Symbolic Regression
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/breaking_the_simplification_bottleneck_in_amortized_neural_symbolic_regression/](https://papernotes.org/ICML2026/interpretability/breaking_the_simplification_bottleneck_in_amortized_neural_symbolic_regression/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.08885](https://arxiv.org/abs/2602.08885)  
 **代码**: https://github.com/psaegert/flash-ansr  

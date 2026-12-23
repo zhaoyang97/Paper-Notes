@@ -13,8 +13,12 @@ tags:
   - "最坏情况优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/game_of_thought_robust_information_seeking_with_large_language_models_using_game/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Game of Thought: Robust Information Seeking with Large Language Models Using Game Theory
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/game_of_thought_robust_information_seeking_with_large_language_models_using_game/](https://papernotes.org/ICML2026/reinforcement_learning/game_of_thought_robust_information_seeking_with_large_language_models_using_game/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.01708](https://arxiv.org/abs/2602.01708)  
 **代码**: 无  

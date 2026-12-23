@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/edit_less_achieve_more_dynamic_sparse_neuron_masking_for_lifelong_knowledge_edit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit Less, Achieve More: Dynamic Sparse Neuron Masking for Lifelong Knowledge Editing in LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/edit_less_achieve_more_dynamic_sparse_neuron_masking_for_lifelong_knowledge_edit/](https://papernotes.org/NeurIPS2025/interpretability/edit_less_achieve_more_dynamic_sparse_neuron_masking_for_lifelong_knowledge_edit/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2510.22139](https://arxiv.org/abs/2510.22139)  
 **代码**: [LiuJinzhe-Keepgoing/NMKE](https://github.com/LiuJinzhe-Keepgoing/NMKE)  

@@ -14,8 +14,12 @@ tags:
   - "互信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/e²lora_efficient_and_effective_low-rank_adaptation_with_entropy-guided_adaptive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E²LoRA: Efficient and Effective Low-Rank Adaptation with Entropy-Guided Adaptive Sharing
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/e²lora_efficient_and_effective_low-rank_adaptation_with_entropy-guided_adaptive_/](https://papernotes.org/ICLR2026/model_compression/e²lora_efficient_and_effective_low-rank_adaptation_with_entropy-guided_adaptive_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IQttyo0460](https://openreview.net/forum?id=IQttyo0460)  
 **代码**: 待确认  

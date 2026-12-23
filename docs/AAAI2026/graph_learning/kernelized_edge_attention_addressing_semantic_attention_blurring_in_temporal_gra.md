@@ -13,8 +13,12 @@ tags:
   - "链接预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/kernelized_edge_attention_addressing_semantic_attention_blurring_in_temporal_gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kernelized Edge Attention: Addressing Semantic Attention Blurring in Temporal Graph Neural Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/kernelized_edge_attention_addressing_semantic_attention_blurring_in_temporal_gra/](https://papernotes.org/AAAI2026/graph_learning/kernelized_edge_attention_addressing_semantic_attention_blurring_in_temporal_gra/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.00596](https://arxiv.org/abs/2602.00596)  
 **代码**: 无  

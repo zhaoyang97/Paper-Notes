@@ -13,8 +13,12 @@ tags:
   - "理论分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnns_for_boolean_satisfiability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Expressive Power of GNNs for Boolean Satisfiability
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnns_for_boolean_satisfiability/](https://papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnns_for_boolean_satisfiability/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.08745](https://arxiv.org/abs/2602.08745)  
 **代码**: [GitHub](https://github.com/sakupeltonen/sat-expressivity)  

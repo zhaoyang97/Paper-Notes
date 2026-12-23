@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/tell_model_where_to_look_mitigating_hallucinations_in_mllms_by_vision-guided_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tell Model Where to Look: Mitigating Hallucinations in MLLMs by Vision-Guided Attention
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/tell_model_where_to_look_mitigating_hallucinations_in_mllms_by_vision-guided_att/](https://papernotes.org/CVPR2026/hallucination/tell_model_where_to_look_mitigating_hallucinations_in_mllms_by_vision-guided_att/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.20032](https://arxiv.org/abs/2511.20032)  
 **代码**: [github.com/beta-nlp/VGA](https://github.com/beta-nlp/VGA)  

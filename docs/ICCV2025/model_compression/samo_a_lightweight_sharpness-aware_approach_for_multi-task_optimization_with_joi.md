@@ -13,8 +13,12 @@ tags:
   - "层级归一化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/samo_a_lightweight_sharpness-aware_approach_for_multi-task_optimization_with_joi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAMO: A Lightweight Sharpness-Aware Approach for Multi-Task Optimization with Joint Global-Local Perturbation
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/samo_a_lightweight_sharpness-aware_approach_for_multi-task_optimization_with_joi/](https://papernotes.org/ICCV2025/model_compression/samo_a_lightweight_sharpness-aware_approach_for_multi-task_optimization_with_joi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.07883](https://arxiv.org/abs/2507.07883)  
 **代码**: [GitHub](https://github.com/OptMN-Lab/SAMO)  

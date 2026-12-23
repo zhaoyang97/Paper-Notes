@@ -13,8 +13,12 @@ tags:
   - "二阶优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/stabilizing_policy_gradients_for_sample-efficient_reinforcement_learning_in_llm_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stabilizing Policy Gradients for Sample-Efficient Reinforcement Learning in LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/stabilizing_policy_gradients_for_sample-efficient_reinforcement_learning_in_llm_/](https://papernotes.org/ICLR2026/llm_reasoning/stabilizing_policy_gradients_for_sample-efficient_reinforcement_learning_in_llm_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00819](https://arxiv.org/abs/2510.00819)  
 **代码**: [https://github.com/luckeciano/stable-pg-llm](https://github.com/luckeciano/stable-pg-llm)  

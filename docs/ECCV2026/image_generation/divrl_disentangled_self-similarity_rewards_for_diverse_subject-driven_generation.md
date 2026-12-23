@@ -13,8 +13,12 @@ tags:
   - "视觉语义匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/divrl_disentangled_self-similarity_rewards_for_diverse_subject-driven_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DivRL: Disentangled Self-Similarity Rewards for Diverse Subject-Driven Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/divrl_disentangled_self-similarity_rewards_for_diverse_subject-driven_generation/](https://papernotes.org/ECCV2026/image_generation/divrl_disentangled_self-similarity_rewards_for_diverse_subject-driven_generation/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.23950](https://arxiv.org/abs/2606.23950)  
 **代码**: [https://github.com/QianWangX/DivRL](https://github.com/QianWangX/DivRL)  

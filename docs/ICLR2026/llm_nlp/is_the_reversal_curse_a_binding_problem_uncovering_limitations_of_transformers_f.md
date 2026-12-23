@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/is_the_reversal_curse_a_binding_problem_uncovering_limitations_of_transformers_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is the Reversal Curse a Binding Problem? Uncovering Limitations of Transformers from a Basic Generalization Failure
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/is_the_reversal_curse_a_binding_problem_uncovering_limitations_of_transformers_f/](https://papernotes.org/ICLR2026/llm_nlp/is_the_reversal_curse_a_binding_problem_uncovering_limitations_of_transformers_f/)  
 **会议**: ICLR 2026  
 **arXiv**: [2504.01928](https://arxiv.org/abs/2504.01928)  
 **代码**: [GitHub](https://github.com/OSU-NLP-Group/reversal-curse-binding)  

@@ -13,8 +13,12 @@ tags:
   - "教师-学生蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/opening_the_sim-to-real_door_for_humanoid_pixel-to-action_policy_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Opening the Sim-to-Real Door for Humanoid Pixel-to-Action Policy Transfer
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/opening_the_sim-to-real_door_for_humanoid_pixel-to-action_policy_transfer/](https://papernotes.org/CVPR2026/robotics/opening_the_sim-to-real_door_for_humanoid_pixel-to-action_policy_transfer/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Opening_the_Sim-to-Real_Door_for_Humanoid_Pixel-to-Action_Policy_Transfer_CVPR_2026_paper.html)  
 **代码**: https://doorman-humanoid.github.io/ （项目页）  

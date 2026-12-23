@@ -13,8 +13,12 @@ tags:
   - "knowing-doing gap"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/exploration_with_foundation_models_capabilities_limitations_and_hybrid_approache/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploration with Foundation Models: Capabilities, Limitations, and Hybrid Approaches
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/exploration_with_foundation_models_capabilities_limitations_and_hybrid_approache/](https://papernotes.org/NeurIPS2025/reinforcement_learning/exploration_with_foundation_models_capabilities_limitations_and_hybrid_approache/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19924](https://arxiv.org/abs/2509.19924)  
 **代码**: 无  

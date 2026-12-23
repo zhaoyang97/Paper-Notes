@@ -13,8 +13,12 @@ tags:
   - "跨模型转移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/furina_fragmented_uncertainty-driven_refusal_instability_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Furina: Fragmented Uncertainty-Driven Refusal Instability Attack
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/furina_fragmented_uncertainty-driven_refusal_instability_attack/](https://papernotes.org/ICML2026/multimodal_vlm/furina_fragmented_uncertainty-driven_refusal_instability_attack/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26158](https://arxiv.org/abs/2605.26158)  
 **代码**: https://github.com/0xCavaliers/Furina_Jailbreak  

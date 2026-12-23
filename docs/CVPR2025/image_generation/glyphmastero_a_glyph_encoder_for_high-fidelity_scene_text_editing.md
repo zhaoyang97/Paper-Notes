@@ -13,8 +13,12 @@ tags:
   - "多语言文本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/glyphmastero_a_glyph_encoder_for_high-fidelity_scene_text_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GlyphMastero: A Glyph Encoder for High-Fidelity Scene Text Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/glyphmastero_a_glyph_encoder_for_high-fidelity_scene_text_editing/](https://papernotes.org/CVPR2025/image_generation/glyphmastero_a_glyph_encoder_for_high-fidelity_scene_text_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.04915](https://arxiv.org/abs/2505.04915)  
 **代码**: 无  

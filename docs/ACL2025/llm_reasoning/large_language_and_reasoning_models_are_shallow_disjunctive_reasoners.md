@@ -13,8 +13,12 @@ tags:
   - "OOD泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/large_language_and_reasoning_models_are_shallow_disjunctive_reasoners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language and Reasoning Models are Shallow Disjunctive Reasoners
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/large_language_and_reasoning_models_are_shallow_disjunctive_reasoners/](https://papernotes.org/ACL2025/llm_reasoning/large_language_and_reasoning_models_are_shallow_disjunctive_reasoners/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.23487](https://arxiv.org/abs/2503.23487)  
 **代码**: 无  

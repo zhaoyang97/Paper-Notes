@@ -15,8 +15,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/ewc-guided_diffusion_replay_for_exemplar-free_continual_learning_in_medical_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EWC-Guided Diffusion Replay for Exemplar-Free Continual Learning in Medical Imaging
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/ewc-guided_diffusion_replay_for_exemplar-free_continual_learning_in_medical_imag/](https://papernotes.org/NeurIPS2025/medical_imaging/ewc-guided_diffusion_replay_for_exemplar-free_continual_learning_in_medical_imag/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23906](https://arxiv.org/abs/2509.23906)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/nlprompt_noise-label_prompt_learning_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NLPrompt: Noise-Label Prompt Learning for Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/nlprompt_noise-label_prompt_learning_for_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/nlprompt_noise-label_prompt_learning_for_vision-language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01256](https://arxiv.org/abs/2412.01256)  
 **代码**: [https://github.com/qunovo/NLPrompt](https://github.com/qunovo/NLPrompt)  

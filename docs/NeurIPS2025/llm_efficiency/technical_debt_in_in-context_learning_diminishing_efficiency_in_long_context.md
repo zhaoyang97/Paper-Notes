@@ -13,8 +13,12 @@ tags:
   - "长上下文效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/technical_debt_in_in-context_learning_diminishing_efficiency_in_long_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Technical Debt in In-Context Learning: Diminishing Efficiency in Long Context
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/technical_debt_in_in-context_learning_diminishing_efficiency_in_long_context/](https://papernotes.org/NeurIPS2025/llm_efficiency/technical_debt_in_in-context_learning_diminishing_efficiency_in_long_context/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.04580](https://arxiv.org/abs/2502.04580)  
 **代码**: [GitHub](https://github.com/tjoo512/technical-debt-in-icl)  

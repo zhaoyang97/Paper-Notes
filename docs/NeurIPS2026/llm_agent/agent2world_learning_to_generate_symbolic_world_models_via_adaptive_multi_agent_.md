@@ -13,8 +13,12 @@ tags:
   - "拒绝采样微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agent2world_learning_to_generate_symbolic_world_models_via_adaptive_multi_agent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent2World: Learning to Generate Symbolic World Models via Adaptive Multi-Agent Feedback
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agent2world_learning_to_generate_symbolic_world_models_via_adaptive_multi_agent_/](https://papernotes.org/NeurIPS2026/llm_agent/agent2world_learning_to_generate_symbolic_world_models_via_adaptive_multi_agent_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.22336](https://arxiv.org/abs/2512.22336)  
 **OpenReview**: [https://openreview.net/forum?id=5YAV5SEvXG](https://openreview.net/forum?id=5YAV5SEvXG)  

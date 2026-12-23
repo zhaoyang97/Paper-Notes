@@ -13,8 +13,12 @@ tags:
   - "语言不一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/beyond_english-centric_training_how_reinforcement_learning_improves_cross-lingua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond English-Centric Training: How Reinforcement Learning Improves Cross-Lingual Reasoning in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/beyond_english-centric_training_how_reinforcement_learning_improves_cross-lingua/](https://papernotes.org/ICLR2026/llm_reasoning/beyond_english-centric_training_how_reinforcement_learning_improves_cross-lingua/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hdrG6SaTcA](https://openreview.net/forum?id=hdrG6SaTcA)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "无监督分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/](https://papernotes.org/ICLR2026/video_understanding/from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.03390](https://arxiv.org/abs/2602.03390)  
 **代码**: [https://github.com/hynnsk/SRL](https://github.com/hynnsk/SRL)  

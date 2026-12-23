@@ -13,8 +13,12 @@ tags:
   - "MPM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/physsplat_efficient_physics_simulation_for_3d_scenes_via_mllm-guided_gaussian_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysSplat: Efficient Physics Simulation for 3D Scenes via MLLM-Guided Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/physsplat_efficient_physics_simulation_for_3d_scenes_via_mllm-guided_gaussian_sp/](https://papernotes.org/ICCV2025/multimodal_vlm/physsplat_efficient_physics_simulation_for_3d_scenes_via_mllm-guided_gaussian_sp/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.12789](https://arxiv.org/abs/2411.12789)  
 **代码**: [项目页](https://github.com/PhysSplat)  

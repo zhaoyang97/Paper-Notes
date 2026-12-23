@@ -12,8 +12,12 @@ tags:
   - "distribution shift"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/ood-chameleon_is_algorithm_selection_for_ood_generalization_learnable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OOD-Chameleon: Is Algorithm Selection for OOD Generalization Learnable?
 
+**网页版**: [https://papernotes.org/ICML2025/others/ood-chameleon_is_algorithm_selection_for_ood_generalization_learnable/](https://papernotes.org/ICML2025/others/ood-chameleon_is_algorithm_selection_for_ood_generalization_learnable/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.02735](https://arxiv.org/abs/2410.02735)  
 **代码**: [GitHub - OOD-Chameleon](https://github.com/LiangzeJiang/OOD-Chameleon)  

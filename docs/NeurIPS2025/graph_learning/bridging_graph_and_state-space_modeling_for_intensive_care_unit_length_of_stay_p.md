@@ -13,8 +13,12 @@ tags:
   - "多视图图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/bridging_graph_and_state-space_modeling_for_intensive_care_unit_length_of_stay_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Graph and State-Space Modeling for Intensive Care Unit Length of Stay Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/bridging_graph_and_state-space_modeling_for_intensive_care_unit_length_of_stay_p/](https://papernotes.org/NeurIPS2025/graph_learning/bridging_graph_and_state-space_modeling_for_intensive_care_unit_length_of_stay_p/)  
 **会议**: NeurIPS 2025 (GenAI for Health Workshop)  
 **arXiv**: [2508.17554](https://arxiv.org/abs/2508.17554)  
 **代码**: [GitHub](https://github.com/ShuqiZi1/S2G-Net)  

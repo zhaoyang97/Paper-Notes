@@ -13,8 +13,12 @@ tags:
   - "量化感知训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/triqdef_disrupting_semantic_and_gradient_alignment_to_prevent_adversarial_patch_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriQDef：扰乱语义与梯度对齐，阻断量化网络中的对抗补丁迁移
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/triqdef_disrupting_semantic_and_gradient_alignment_to_prevent_adversarial_patch_/](https://papernotes.org/ICLR2026/llm_safety/triqdef_disrupting_semantic_and_gradient_alignment_to_prevent_adversarial_patch_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=acQP99PU8y](https://openreview.net/forum?id=acQP99PU8y)  
 **代码**: 无  

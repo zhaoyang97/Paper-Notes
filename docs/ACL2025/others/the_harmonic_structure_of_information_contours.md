@@ -13,8 +13,12 @@ tags:
   - "time scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/the_harmonic_structure_of_information_contours/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Harmonic Structure of Information Contours
 
+**网页版**: [https://papernotes.org/ACL2025/others/the_harmonic_structure_of_information_contours/](https://papernotes.org/ACL2025/others/the_harmonic_structure_of_information_contours/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03902](https://arxiv.org/abs/2506.03902)  
 **代码**: [GitHub](https://github.com/rycolab/harmonic-surprisal)  

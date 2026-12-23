@@ -14,8 +14,12 @@ tags:
   - "旋转流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeRoPE: Risk-specific Head-wise Embedding Rotation for Safe Generation in Rectified Flow Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/](https://papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SafeRoPE_Risk-specific_Head-wise_Embedding_Rotation_for_Safe_Generation_in_Rectified_CVPR_2026_paper.html)  
 **代码**: https://github.com/deng12yx/SafeRoPE  

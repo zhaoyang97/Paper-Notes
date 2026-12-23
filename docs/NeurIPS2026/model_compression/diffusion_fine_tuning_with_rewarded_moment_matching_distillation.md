@@ -13,8 +13,12 @@ tags:
   - "气象预报加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # diffusion fine-tuning with rewarded moment matching distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/](https://papernotes.org/NeurIPS2026/model_compression/diffusion_fine_tuning_with_rewarded_moment_matching_distillation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.30414](https://arxiv.org/abs/2606.30414)  
 **代码**: [https://github.com/google-deepmind/graphcast](https://github.com/google-deepmind/graphcast)  

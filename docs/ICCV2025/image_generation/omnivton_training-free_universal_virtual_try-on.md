@@ -13,8 +13,12 @@ tags:
   - "pose alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/omnivton_training-free_universal_virtual_try-on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVTON: Training-Free Universal Virtual Try-On
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/omnivton_training-free_universal_virtual_try-on/](https://papernotes.org/ICCV2025/image_generation/omnivton_training-free_universal_virtual_try-on/)  
 **会议**: ICCV2025  
 **arXiv**: [2507.15037](https://arxiv.org/abs/2507.15037)  
 **代码**: [GitHub](https://github.com/Jerome-Young/OmniVTON)  

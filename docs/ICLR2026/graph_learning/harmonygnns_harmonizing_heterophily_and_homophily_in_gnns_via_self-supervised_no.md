@@ -15,8 +15,12 @@ tags:
   - "动态掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/harmonygnns_harmonizing_heterophily_and_homophily_in_gnns_via_self-supervised_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HarmonyGNNs: Harmonizing Heterophily and Homophily in GNNs via Self-Supervised Node Encoding
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/harmonygnns_harmonizing_heterophily_and_homophily_in_gnns_via_self-supervised_no/](https://papernotes.org/ICLR2026/graph_learning/harmonygnns_harmonizing_heterophily_and_homophily_in_gnns_via_self-supervised_no/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mGxtoQY3GA](https://openreview.net/forum?id=mGxtoQY3GA)  
 **代码**: 已开源（论文中给出 GitHub 链接）  

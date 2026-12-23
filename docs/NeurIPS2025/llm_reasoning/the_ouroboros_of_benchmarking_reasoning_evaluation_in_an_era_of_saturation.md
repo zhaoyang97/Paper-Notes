@@ -14,8 +14,12 @@ tags:
   - "benchmark saturation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/the_ouroboros_of_benchmarking_reasoning_evaluation_in_an_era_of_saturation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Ouroboros of Benchmarking: Reasoning Evaluation in an Era of Saturation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/the_ouroboros_of_benchmarking_reasoning_evaluation_in_an_era_of_saturation/](https://papernotes.org/NeurIPS2025/llm_reasoning/the_ouroboros_of_benchmarking_reasoning_evaluation_in_an_era_of_saturation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01365](https://arxiv.org/abs/2511.01365)  
 **代码**: 无  

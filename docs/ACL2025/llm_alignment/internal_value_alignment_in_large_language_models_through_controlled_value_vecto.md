@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Internal Value Alignment in Large Language Models through Controlled Value Vector Activation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/](https://papernotes.org/ACL2025/llm_alignment/internal_value_alignment_in_large_language_models_through_controlled_value_vecto/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.11316](https://arxiv.org/abs/2507.11316)  
 **代码**: [https://github.com/hr-jin/ConVA](https://github.com/hr-jin/ConVA)  

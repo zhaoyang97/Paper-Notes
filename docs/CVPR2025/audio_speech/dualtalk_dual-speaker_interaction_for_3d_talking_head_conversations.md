@@ -7,7 +7,12 @@ tags:
   - "音频/语音"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/dualtalk_dual-speaker_interaction_for_3d_talking_head_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualTalk: Dual-Speaker Interaction for 3D Talking Head Conversations
+
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/dualtalk_dual-speaker_interaction_for_3d_talking_head_conversations/](https://papernotes.org/CVPR2025/audio_speech/dualtalk_dual-speaker_interaction_for_3d_talking_head_conversations/)  
 
 | 属性 | 值 |
 |------|------|

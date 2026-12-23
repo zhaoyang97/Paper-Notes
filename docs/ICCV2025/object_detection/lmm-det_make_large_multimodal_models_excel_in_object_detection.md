@@ -12,8 +12,12 @@ tags:
   - "推理优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/lmm-det_make_large_multimodal_models_excel_in_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LMM-Det: Make Large Multimodal Models Excel in Object Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/lmm-det_make_large_multimodal_models_excel_in_object_detection/](https://papernotes.org/ICCV2025/object_detection/lmm-det_make_large_multimodal_models_excel_in_object_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.18300](https://arxiv.org/abs/2507.18300)  
 **代码**: [github.com/360CVGroup/LMM-Det](https://github.com/360CVGroup/LMM-Det)  

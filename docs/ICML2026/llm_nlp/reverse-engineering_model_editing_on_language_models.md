@@ -13,8 +13,12 @@ tags:
   - "子空间伪装防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reverse-Engineering Model Editing on Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/](https://papernotes.org/ICML2026/llm_nlp/reverse-engineering_model_editing_on_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.10134](https://arxiv.org/abs/2602.10134)  
 **代码**: https://github.com/reanatom/EditingAttack  

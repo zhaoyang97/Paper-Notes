@@ -18,8 +18,12 @@ tags:
   - "混合时间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/from_predictors_to_samplers_via_the_training_trajectory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Predictors to Samplers via the Training Trajectory
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/from_predictors_to_samplers_via_the_training_trajectory/](https://papernotes.org/ICLR2026/learning_theory/from_predictors_to_samplers_via_the_training_trajectory/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JAOOOgzVUl](https://openreview.net/forum?id=JAOOOgzVUl)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "前馈位姿初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/physir-splat_physically_consistent_thermal_infrared_radiative_transfer_in_3d_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysIR-Splat: Physically Consistent Thermal Infrared Radiative Transfer in 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/physir-splat_physically_consistent_thermal_infrared_radiative_transfer_in_3d_gau/](https://papernotes.org/CVPR2026/3d_reconstruction/physir-splat_physically_consistent_thermal_infrared_radiative_transfer_in_3d_gau/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_PhysIR-Splat_Physically_Consistent_Thermal_Infrared_Radiative_Transfer_in_3D_Gaussian_CVPR_2026_paper.html)  
 **代码**: https://github.com/JingyuanGao0919/physir-splat  

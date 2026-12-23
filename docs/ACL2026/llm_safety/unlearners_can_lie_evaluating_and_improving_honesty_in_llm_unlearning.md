@@ -13,8 +13,12 @@ tags:
   - "ReVa"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/unlearners_can_lie_evaluating_and_improving_honesty_in_llm_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlearners Can Lie: Evaluating and Improving Honesty in LLM Unlearning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/unlearners_can_lie_evaluating_and_improving_honesty_in_llm_unlearning/](https://papernotes.org/ACL2026/llm_safety/unlearners_can_lie_evaluating_and_improving_honesty_in_llm_unlearning/)  
 **会议**: ACL2026  
 **arXiv**: [2605.08765](https://arxiv.org/abs/2605.08765)  
 **代码**: https://github.com/OPTML-Group/ReVa  

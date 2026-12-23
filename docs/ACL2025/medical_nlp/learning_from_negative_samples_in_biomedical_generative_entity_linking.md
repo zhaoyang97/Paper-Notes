@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/learning_from_negative_samples_in_biomedical_generative_entity_linking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ANGEL: Learning from Negative Samples in Biomedical Generative Entity Linking
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/learning_from_negative_samples_in_biomedical_generative_entity_linking/](https://papernotes.org/ACL2025/medical_nlp/learning_from_negative_samples_in_biomedical_generative_entity_linking/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.16493](https://arxiv.org/abs/2408.16493)  
 **代码**: 无  

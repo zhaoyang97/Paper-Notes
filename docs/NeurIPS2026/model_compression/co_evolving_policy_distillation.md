@@ -13,8 +13,12 @@ tags:
   - "多模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-Evolving Policy Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/](https://papernotes.org/NeurIPS2026/model_compression/co_evolving_policy_distillation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.27083](https://arxiv.org/abs/2604.27083)  
 **领域**: 模型压缩  

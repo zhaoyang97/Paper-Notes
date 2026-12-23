@@ -13,8 +13,12 @@ tags:
   - "LLM-as-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/illusions_of_the_gold_standard_a_large-scale_analysis_of_human_evaluation_protoc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Illusions of the Gold Standard: A Large-scale Analysis of Human Evaluation Protocols for Long-form Text Generation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/illusions_of_the_gold_standard_a_large-scale_analysis_of_human_evaluation_protoc/](https://papernotes.org/ACL2026/llm_evaluation/illusions_of_the_gold_standard_a_large-scale_analysis_of_human_evaluation_protoc/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.07936](https://arxiv.org/abs/2606.07936)  
 **代码**: https://github.com/larchlab/Illusions-of-the-Gold-Standard  

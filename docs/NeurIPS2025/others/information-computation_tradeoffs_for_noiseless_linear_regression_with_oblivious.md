@@ -12,8 +12,12 @@ tags:
   - "计算下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/information-computation_tradeoffs_for_noiseless_linear_regression_with_oblivious/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information-Computation Tradeoffs for Noiseless Linear Regression with Oblivious Contamination
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/information-computation_tradeoffs_for_noiseless_linear_regression_with_oblivious/](https://papernotes.org/NeurIPS2025/others/information-computation_tradeoffs_for_noiseless_linear_regression_with_oblivious/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10665](https://arxiv.org/abs/2510.10665)  
 **代码**: 无  

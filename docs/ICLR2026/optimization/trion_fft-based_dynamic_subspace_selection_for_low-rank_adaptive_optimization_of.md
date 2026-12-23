@@ -13,8 +13,12 @@ tags:
   - "FFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/trion_fft-based_dynamic_subspace_selection_for_low-rank_adaptive_optimization_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trion: FFT-based Dynamic Subspace Selection for Low-Rank Adaptive Optimization of LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/trion_fft-based_dynamic_subspace_selection_for_low-rank_adaptive_optimization_of/](https://papernotes.org/ICLR2026/optimization/trion_fft-based_dynamic_subspace_selection_for_low-rank_adaptive_optimization_of/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TkHjRwbMNl](https://openreview.net/forum?id=TkHjRwbMNl)  
 **代码**: https://github.com/IST-DASLab/Trion  

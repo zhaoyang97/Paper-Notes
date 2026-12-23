@@ -14,8 +14,12 @@ tags:
   - "少样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/moma_a_simple_modular_learning_framework_for_material_property_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoMa: A Simple Modular Learning Framework for Material Property Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/moma_a_simple_modular_learning_framework_for_material_property_prediction/](https://papernotes.org/ICLR2026/physics/moma_a_simple_modular_learning_framework_for_material_property_prediction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jiSt3M25TP](https://openreview.net/forum?id=jiSt3M25TP)  
 **代码**: [https://github.com/GenSI-THUAIR/MoMa](https://github.com/GenSI-THUAIR/MoMa)  

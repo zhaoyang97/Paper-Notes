@@ -13,8 +13,12 @@ tags:
   - "视频流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/streamsplat_towards_online_dynamic_3d_reconstruction_from_uncalibrated_video_str/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamSplat: Towards Online Dynamic 3D Reconstruction from Uncalibrated Video Streams
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/streamsplat_towards_online_dynamic_3d_reconstruction_from_uncalibrated_video_str/](https://papernotes.org/ICLR2026/3d_reconstruction/streamsplat_towards_online_dynamic_3d_reconstruction_from_uncalibrated_video_str/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.08862](https://arxiv.org/abs/2506.08862)  
 **代码**: [https://streamsplat3d.github.io/](https://streamsplat3d.github.io/)  

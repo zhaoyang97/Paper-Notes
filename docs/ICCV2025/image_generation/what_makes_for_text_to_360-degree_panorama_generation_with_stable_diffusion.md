@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/what_makes_for_text_to_360-degree_panorama_generation_with_stable_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes for Text to 360-degree Panorama Generation with Stable Diffusion?
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/what_makes_for_text_to_360-degree_panorama_generation_with_stable_diffusion/](https://papernotes.org/ICCV2025/image_generation/what_makes_for_text_to_360-degree_panorama_generation_with_stable_diffusion/)  
 
 ## 元信息
 - **会议**: ICCV 2025

@@ -13,8 +13,12 @@ tags:
   - "多模态大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/branchlora_continual_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Multimodal Continual Instruction Tuning with BranchLoRA
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/branchlora_continual_instruction/](https://papernotes.org/ACL2025/multimodal_vlm/branchlora_continual_instruction/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.02041](https://arxiv.org/abs/2506.02041)  
 **代码**: [GitHub](https://github.com/BladeDancer957/BranchLoRA)  

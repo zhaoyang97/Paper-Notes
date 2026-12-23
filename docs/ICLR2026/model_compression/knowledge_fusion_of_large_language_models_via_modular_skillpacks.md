@@ -13,8 +13,12 @@ tags:
   - "delta compression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/knowledge_fusion_of_large_language_models_via_modular_skillpacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Fusion of Large Language Models Via Modular Skillpacks
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/knowledge_fusion_of_large_language_models_via_modular_skillpacks/](https://papernotes.org/ICLR2026/model_compression/knowledge_fusion_of_large_language_models_via_modular_skillpacks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.18502](https://arxiv.org/abs/2505.18502)  
 **代码**: [duguodong7/GraftLLM](https://github.com/duguodong7/GraftLLM)  

@@ -13,8 +13,12 @@ tags:
   - "最小可复现文件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/gistify_codebase-level_understanding_via_runtime_execution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gistify: Codebase-Level Understanding via Runtime Execution
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/gistify_codebase-level_understanding_via_runtime_execution/](https://papernotes.org/ICLR2026/code_intelligence/gistify_codebase-level_understanding_via_runtime_execution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nmdDgo4OXC](https://openreview.net/forum?id=nmdDgo4OXC)  
 **代码**: [https://github.com/microsoft/gistify](https://github.com/microsoft/gistify)  

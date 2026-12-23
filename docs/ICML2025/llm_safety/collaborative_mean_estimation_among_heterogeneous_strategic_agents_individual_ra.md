@@ -14,8 +14,12 @@ tags:
   - "Nash equilibrium"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative Mean Estimation Among Heterogeneous Strategic Agents: Individual Rationality, Fairness, and Truthful Contribution
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/](https://papernotes.org/ICML2025/llm_safety/collaborative_mean_estimation_among_heterogeneous_strategic_agents_individual_ra/)  
 **会议**: ICML2025  
 **arXiv**: [2407.15881](https://arxiv.org/abs/2407.15881)  
 **代码**: 待确认  

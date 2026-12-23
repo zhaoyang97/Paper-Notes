@@ -12,8 +12,12 @@ tags:
   - "Wideformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/relieving_the_over-aggregating_effect_in_graph_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relieving the Over-Aggregating Effect in Graph Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/relieving_the_over-aggregating_effect_in_graph_transformers/](https://papernotes.org/NeurIPS2025/graph_learning/relieving_the_over-aggregating_effect_in_graph_transformers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21267](https://arxiv.org/abs/2510.21267)  
 **代码**: [https://github.com/sunjss/over-aggregating](https://github.com/sunjss/over-aggregating)  

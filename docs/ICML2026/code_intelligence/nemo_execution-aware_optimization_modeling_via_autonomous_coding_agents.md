@@ -13,8 +13,12 @@ tags:
   - "MBR 解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/nemo_execution-aware_optimization_modeling_via_autonomous_coding_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NEMO: Execution-Aware Optimization Modeling via Autonomous Coding Agents
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/nemo_execution-aware_optimization_modeling_via_autonomous_coding_agents/](https://papernotes.org/ICML2026/code_intelligence/nemo_execution-aware_optimization_modeling_via_autonomous_coding_agents/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21372](https://arxiv.org/abs/2601.21372)  
 **代码**: 数据/中间产物已发布在 [HuggingFace](https://huggingface.co/datasets/AnoushkaVyas/nemo-icml2026)（系统代码暂未开源）  

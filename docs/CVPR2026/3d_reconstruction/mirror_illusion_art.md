@@ -13,8 +13,12 @@ tags:
   - "3D打印"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mirror Illusion Art
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/](https://papernotes.org/CVPR2026/3d_reconstruction/mirror_illusion_art/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Mirror_Illusion_Art_CVPR_2026_paper.html)  
 **代码**: https://github.com/zxp555/AutoMIA  

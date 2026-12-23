@@ -12,8 +12,12 @@ tags:
   - "intent classification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/adavideorag_omnicontextual_adaptive_retrievalaugmented_effic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaVideoRAG: Omni-Contextual Adaptive Retrieval-Augmented Efficient Long Video Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/adavideorag_omnicontextual_adaptive_retrievalaugmented_effic/](https://papernotes.org/NeurIPS2025/video_understanding/adavideorag_omnicontextual_adaptive_retrievalaugmented_effic/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.13589](https://arxiv.org/abs/2506.13589)  
 **代码**: [https://github.com/xzc-zju/AdaVideoRAG](https://github.com/xzc-zju/AdaVideoRAG)  

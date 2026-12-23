@@ -13,8 +13,12 @@ tags:
   - "奖励设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/when_is_diversity_rewarded_in_cooperative_multi-agent_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Is Diversity Rewarded in Cooperative Multi-Agent Learning?
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/when_is_diversity_rewarded_in_cooperative_multi-agent_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/when_is_diversity_rewarded_in_cooperative_multi-agent_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uJCGMBO6Qx](https://openreview.net/forum?id=uJCGMBO6Qx)  
 **代码**: https://sites.google.com/view/hetgps  

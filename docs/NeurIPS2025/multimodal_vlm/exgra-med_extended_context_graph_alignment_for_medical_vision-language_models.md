@@ -13,8 +13,12 @@ tags:
   - "数据效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/exgra-med_extended_context_graph_alignment_for_medical_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExGra-Med: Extended Context Graph Alignment for Medical Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/exgra-med_extended_context_graph_alignment_for_medical_vision-language_models/](https://papernotes.org/NeurIPS2025/multimodal_vlm/exgra-med_extended_context_graph_alignment_for_medical_vision-language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.02615](https://arxiv.org/abs/2410.02615)  
 **代码**: 有（ExGra-Med 官方仓库）  

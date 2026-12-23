@@ -13,8 +13,12 @@ tags:
   - "公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/joint_vision-language_social_bias_removal_for_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Vision-Language Social Bias Removal for CLIP
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/joint_vision-language_social_bias_removal_for_clip/](https://papernotes.org/CVPR2025/multimodal_vlm/joint_vision-language_social_bias_removal_for_clip/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.12785](https://arxiv.org/abs/2411.12785)  
 **代码**: [https://github.com/](https://github.com/) (有，论文中提及)  

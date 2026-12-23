@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/glier_generative_legal_inference_and_evidence_ranking_for_legal_case_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLIER: Generative Legal Inference and Evidence Ranking for Legal Case Retrieval
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/glier_generative_legal_inference_and_evidence_ranking_for_legal_case_retrieval/](https://papernotes.org/ACL2026/information_retrieval/glier_generative_legal_inference_and_evidence_ranking_for_legal_case_retrieval/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.23779](https://arxiv.org/abs/2604.23779)  
 **代码**: 待确认  

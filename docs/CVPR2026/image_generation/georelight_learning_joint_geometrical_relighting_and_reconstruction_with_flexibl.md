@@ -13,8 +13,12 @@ tags:
   - "混合数据训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/georelight_learning_joint_geometrical_relighting_and_reconstruction_with_flexibl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoRelight: Learning Joint Geometrical Relighting and Reconstruction with Flexible Multi-Modal Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/georelight_learning_joint_geometrical_relighting_and_reconstruction_with_flexibl/](https://papernotes.org/CVPR2026/image_generation/georelight_learning_joint_geometrical_relighting_and_reconstruction_with_flexibl/)  
 **会议**: CVPR2026  
 **arXiv**: [2604.20715](https://arxiv.org/abs/2604.20715)  
 **代码**: 项目页 https://yuxuan-xue.com/georelight  

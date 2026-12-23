@@ -13,8 +13,12 @@ tags:
   - "数据集基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/avtrack_audio-visual_tracking_in_human-centric_complex_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVTrack: Audio-Visual Tracking in Human-centric Complex Scenes
 
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/avtrack_audio-visual_tracking_in_human-centric_complex_scenes/](https://papernotes.org/ICML2026/video_understanding/avtrack_audio-visual_tracking_in_human-centric_complex_scenes/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02724](https://arxiv.org/abs/2606.02724)  
 **代码**: https://github.com/FudanCVL/AVTrack (有)  

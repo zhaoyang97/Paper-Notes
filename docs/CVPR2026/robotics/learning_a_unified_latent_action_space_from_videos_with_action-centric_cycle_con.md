@@ -13,8 +13,12 @@ tags:
   - "跨本体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/learning_a_unified_latent_action_space_from_videos_with_action-centric_cycle_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning a Unified Latent Action Space from Videos with Action-centric Cycle Consistency
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/learning_a_unified_latent_action_space_from_videos_with_action-centric_cycle_con/](https://papernotes.org/CVPR2026/robotics/learning_a_unified_latent_action_space_from_videos_with_action-centric_cycle_con/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_a_Unified_Latent_Action_Space_from_Videos_with_Action-centric_CVPR_2026_paper.html)  
 **代码**: 待确认  

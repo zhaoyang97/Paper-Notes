@@ -13,8 +13,12 @@ tags:
   - "门控评测指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/mmgr_multi_modal_generative_reasoning_benchmark_and_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMGR: Multi-Modal Generative Reasoning Benchmark and Evaluation
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/mmgr_multi_modal_generative_reasoning_benchmark_and_evaluation/](https://papernotes.org/EMNLP2026/multimodal_vlm/mmgr_multi_modal_generative_reasoning_benchmark_and_evaluation/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1166/)  
 **代码**: [https://github.com/Zefan-Cai/MMGR](https://github.com/Zefan-Cai/MMGR)  

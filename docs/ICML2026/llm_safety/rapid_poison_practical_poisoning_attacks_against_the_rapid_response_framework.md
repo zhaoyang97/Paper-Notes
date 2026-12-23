@@ -14,8 +14,12 @@ tags:
   - "越狱检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/rapid_poison_practical_poisoning_attacks_against_the_rapid_response_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rapid Poison: Practical Poisoning Attacks Against the Rapid Response Framework
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/rapid_poison_practical_poisoning_attacks_against_the_rapid_response_framework/](https://papernotes.org/ICML2026/llm_safety/rapid_poison_practical_poisoning_attacks_against_the_rapid_response_framework/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.16242](https://arxiv.org/abs/2606.16242)  
 **代码**: https://github.com/DH-davidhuang/rapid-poison  

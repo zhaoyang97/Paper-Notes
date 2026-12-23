@@ -13,8 +13,12 @@ tags:
   - "FenCE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/improving_model_factuality_with_fine-grained_critique-based_evaluator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Model Factuality with Fine-grained Critique-based Evaluator
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/improving_model_factuality_with_fine-grained_critique-based_evaluator/](https://papernotes.org/ACL2025/llm_safety/improving_model_factuality_with_fine-grained_critique-based_evaluator/)  
 **会议**: ACL2025  
 **arXiv**: [2410.18359](https://arxiv.org/abs/2410.18359)  
 **代码**: 未公开  

@@ -17,8 +17,12 @@ tags:
   - "相关均衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_a_game_by_paying_the_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning a Game by Paying the Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_a_game_by_paying_the_agents/](https://papernotes.org/ICLR2026/learning_theory/learning_a_game_by_paying_the_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8yRtP2n8OK](https://openreview.net/forum?id=8yRtP2n8OK)  
 **代码**: 待确认（纯理论论文，无代码）  

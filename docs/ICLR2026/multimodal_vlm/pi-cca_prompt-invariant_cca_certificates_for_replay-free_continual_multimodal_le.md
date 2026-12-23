@@ -13,8 +13,12 @@ tags:
   - "零样本保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/pi-cca_prompt-invariant_cca_certificates_for_replay-free_continual_multimodal_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PI-CCA: Prompt-Invariant CCA Certificates for Replay-Free Continual Multimodal Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/pi-cca_prompt-invariant_cca_certificates_for_replay-free_continual_multimodal_le/](https://papernotes.org/ICLR2026/multimodal_vlm/pi-cca_prompt-invariant_cca_certificates_for_replay-free_continual_multimodal_le/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pn2H6YeOv2](https://openreview.net/forum?id=pn2H6YeOv2)  
 **代码**: 待确认  

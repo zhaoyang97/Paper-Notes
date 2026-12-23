@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/animator-centric_skeleton_generation_on_objects_with_fine-grained_details/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Animator-Centric Skeleton Generation on Objects with Fine-Grained Details
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/animator-centric_skeleton_generation_on_objects_with_fine-grained_details/](https://papernotes.org/CVPR2026/3d_generation/animator-centric_skeleton_generation_on_objects_with_fine-grained_details/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Animator-Centric_Skeleton_Generation_on_Objects_with_Fine-Grained_Details_CVPR_2026_paper.html)  
 **代码**: 待确认  

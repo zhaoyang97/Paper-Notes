@@ -12,8 +12,12 @@ tags:
   - "parameter-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/decision_tree_learning_on_product_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decision Tree Learning on Product Spaces
 
+**网页版**: [https://papernotes.org/ICML2026/others/decision_tree_learning_on_product_spaces/](https://papernotes.org/ICML2026/others/decision_tree_learning_on_product_spaces/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.12983](https://arxiv.org/abs/2605.12983)  
 **代码**: 无（理论论文）  

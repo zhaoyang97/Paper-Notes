@@ -13,8 +13,12 @@ tags:
   - "视频扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldStereo: Bridging Camera-Guided Video Generation and Scene Reconstruction via 3D Geometric Memories
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/](https://papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_WorldStereo_Bridging_Camera-Guided_Video_Generation_and_Scene_Reconstruction_via_3D_CVPR_2026_paper.html)  
 **代码**: https://github.com/FuchengSu/WorldStereo (待开源)  

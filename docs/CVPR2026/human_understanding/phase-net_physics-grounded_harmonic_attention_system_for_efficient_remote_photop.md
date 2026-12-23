@@ -14,8 +14,12 @@ tags:
   - "轻量模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/phase-net_physics-grounded_harmonic_attention_system_for_efficient_remote_photop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PHASE-Net: Physics-Grounded Harmonic Attention System for Efficient Remote Photoplethysmography Measurement
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/phase-net_physics-grounded_harmonic_attention_system_for_efficient_remote_photop/](https://papernotes.org/CVPR2026/human_understanding/phase-net_physics-grounded_harmonic_attention_system_for_efficient_remote_photop/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.24850](https://arxiv.org/abs/2509.24850)  
 **代码**: [GitHub](https://github.com/Alex036225/PhaseNet)  

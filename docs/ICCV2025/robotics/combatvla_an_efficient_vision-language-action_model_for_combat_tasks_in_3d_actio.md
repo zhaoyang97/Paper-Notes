@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/combatvla_an_efficient_vision-language-action_model_for_combat_tasks_in_3d_actio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CombatVLA: An Efficient Vision-Language-Action Model for Combat Tasks in 3D Action Role-Playing Games
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/combatvla_an_efficient_vision-language-action_model_for_combat_tasks_in_3d_actio/](https://papernotes.org/ICCV2025/robotics/combatvla_an_efficient_vision-language-action_model_for_combat_tasks_in_3d_actio/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.09527](https://arxiv.org/abs/2503.09527)  
 **代码**: [https://combatvla.github.io/](https://combatvla.github.io/)  

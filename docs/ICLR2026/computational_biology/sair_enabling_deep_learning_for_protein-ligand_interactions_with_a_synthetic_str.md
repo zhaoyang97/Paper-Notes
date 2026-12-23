@@ -13,8 +13,12 @@ tags:
   - "IC50"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/sair_enabling_deep_learning_for_protein-ligand_interactions_with_a_synthetic_str/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAIR: Enabling Deep Learning for Protein-Ligand Interactions with a Synthetic Structural Dataset
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/sair_enabling_deep_learning_for_protein-ligand_interactions_with_a_synthetic_str/](https://papernotes.org/ICLR2026/computational_biology/sair_enabling_deep_learning_for_protein-ligand_interactions_with_a_synthetic_str/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qgk2F6jxH4](https://openreview.net/forum?id=qgk2F6jxH4)  
 **代码**: 数据将于论文录用后公开（为匿名评审暂未给出链接）  

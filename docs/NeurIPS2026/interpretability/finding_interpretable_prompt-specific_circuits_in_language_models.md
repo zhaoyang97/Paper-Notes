@@ -13,8 +13,12 @@ tags:
   - "奇异值分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/finding_interpretable_prompt-specific_circuits_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding Interpretable Prompt-Specific Circuits in Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/finding_interpretable_prompt-specific_circuits_in_language_models/](https://papernotes.org/NeurIPS2026/interpretability/finding_interpretable_prompt-specific_circuits_in_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.13483](https://arxiv.org/abs/2602.13483)  
 **领域**: 可解释性  

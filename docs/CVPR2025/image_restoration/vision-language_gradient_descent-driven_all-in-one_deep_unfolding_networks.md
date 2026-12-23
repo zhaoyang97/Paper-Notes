@@ -13,8 +13,12 @@ tags:
   - "退化感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/vision-language_gradient_descent-driven_all-in-one_deep_unfolding_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Gradient Descent-driven All-in-One Deep Unfolding Networks
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/vision-language_gradient_descent-driven_all-in-one_deep_unfolding_networks/](https://papernotes.org/CVPR2025/image_restoration/vision-language_gradient_descent-driven_all-in-one_deep_unfolding_networks/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16930](https://arxiv.org/abs/2503.16930)  
 **代码**: [GitHub](https://github.com/xianggkl/VLU-Net)  

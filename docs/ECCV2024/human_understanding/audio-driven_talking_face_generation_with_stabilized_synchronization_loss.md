@@ -13,8 +13,12 @@ tags:
   - "GAN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/audio-driven_talking_face_generation_with_stabilized_synchronization_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Audio-Driven Talking Face Generation with Stabilized Synchronization Loss
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/audio-driven_talking_face_generation_with_stabilized_synchronization_loss/](https://papernotes.org/ECCV2024/human_understanding/audio-driven_talking_face_generation_with_stabilized_synchronization_loss/)  
 **会议**: ECCV2024  
 **arXiv**: [2307.09368](https://arxiv.org/abs/2307.09368)  
 **代码**: [yamand16/TalkingFaceGeneration](https://yamand16.github.io/TalkingFaceGeneration/)  

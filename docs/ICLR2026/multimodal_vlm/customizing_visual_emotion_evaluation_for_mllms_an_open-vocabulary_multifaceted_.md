@@ -13,8 +13,12 @@ tags:
   - "MVEI Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/customizing_visual_emotion_evaluation_for_mllms_an_open-vocabulary_multifaceted_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Customizing Visual Emotion Evaluation for MLLMs: An Open-vocabulary, Multifaceted, and Scalable Approach
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/customizing_visual_emotion_evaluation_for_mllms_an_open-vocabulary_multifaceted_/](https://papernotes.org/ICLR2026/multimodal_vlm/customizing_visual_emotion_evaluation_for_mllms_an_open-vocabulary_multifaceted_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21950](https://arxiv.org/abs/2509.21950)  
 **代码**: [GitHub](https://github.com/wdqqdw/MVEI)  

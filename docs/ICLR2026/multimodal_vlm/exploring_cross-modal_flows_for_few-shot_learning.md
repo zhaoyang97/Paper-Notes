@@ -14,8 +14,12 @@ tags:
   - "Velocity Field"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/exploring_cross-modal_flows_for_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Cross-Modal Flows for Few-Shot Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/exploring_cross-modal_flows_for_few-shot_learning/](https://papernotes.org/ICLR2026/multimodal_vlm/exploring_cross-modal_flows_for_few-shot_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ks6Gg8nd0y](https://openreview.net/forum?id=ks6Gg8nd0y)  
 **代码**: [HKUST-LongGroup/FMA](https://github.com/HKUST-LongGroup/FMA)  

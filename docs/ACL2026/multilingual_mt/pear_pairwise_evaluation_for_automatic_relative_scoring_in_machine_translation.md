@@ -13,8 +13,12 @@ tags:
   - "MBR 解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/pear_pairwise_evaluation_for_automatic_relative_scoring_in_machine_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PEAR: Pairwise Evaluation for Automatic Relative Scoring in Machine Translation
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/pear_pairwise_evaluation_for_automatic_relative_scoring_in_machine_translation/](https://papernotes.org/ACL2026/multilingual_mt/pear_pairwise_evaluation_for_automatic_relative_scoring_in_machine_translation/)  
 **会议**: ACL2026  
 **arXiv**: [2601.18006](https://arxiv.org/abs/2601.18006)  
 **代码**: https://github.com/prosho-97/pear  

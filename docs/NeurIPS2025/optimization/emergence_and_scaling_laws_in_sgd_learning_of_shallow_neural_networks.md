@@ -13,8 +13,12 @@ tags:
   - "multi-index model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/emergence_and_scaling_laws_in_sgd_learning_of_shallow_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergence and Scaling Laws in SGD Learning of Shallow Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/emergence_and_scaling_laws_in_sgd_learning_of_shallow_neural_networks/](https://papernotes.org/NeurIPS2025/optimization/emergence_and_scaling_laws_in_sgd_learning_of_shallow_neural_networks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.19983](https://arxiv.org/abs/2504.19983)  
 **代码**: 无  

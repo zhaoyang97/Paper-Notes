@@ -15,8 +15,12 @@ tags:
   - "FAMA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/from_recall_to_forgetting_benchmarking_long-term_memory_for_personalized_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/from_recall_to_forgetting_benchmarking_long-term_memory_for_personalized_agents/](https://papernotes.org/ACL2026/recommender/from_recall_to_forgetting_benchmarking_long-term_memory_for_personalized_agents/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.20006](https://arxiv.org/abs/2604.20006)  
 **代码**: [GitHub](https://github.com/geniesinc/Memora)  

@@ -13,8 +13,12 @@ tags:
   - "熵早退"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/thinkingvit_matryoshka_thinking_vision_transformer_for_elastic_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkingViT: Matryoshka Thinking Vision Transformer for Elastic Inference
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/thinkingvit_matryoshka_thinking_vision_transformer_for_elastic_inference/](https://papernotes.org/CVPR2026/model_compression/thinkingvit_matryoshka_thinking_vision_transformer_for_elastic_inference/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hojjat_ThinkingViT_Matryoshka_Thinking_Vision_Transformer_for_Elastic_Inference_CVPR_2026_paper.html)  
 **代码**: https://github.com/ds-kiel/ThinkingViT  

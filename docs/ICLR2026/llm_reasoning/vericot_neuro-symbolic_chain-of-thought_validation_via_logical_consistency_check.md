@@ -13,8 +13,12 @@ tags:
   - "SMT求解器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/vericot_neuro-symbolic_chain-of-thought_validation_via_logical_consistency_check/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VERICOT: Neuro-Symbolic Chain-of-Thought Validation via Logical Consistency Checks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/vericot_neuro-symbolic_chain-of-thought_validation_via_logical_consistency_check/](https://papernotes.org/ICLR2026/llm_reasoning/vericot_neuro-symbolic_chain-of-thought_validation_via_logical_consistency_check/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zHuV3Vatov](https://openreview.net/forum?id=zHuV3Vatov)  
 **代码**: 无  

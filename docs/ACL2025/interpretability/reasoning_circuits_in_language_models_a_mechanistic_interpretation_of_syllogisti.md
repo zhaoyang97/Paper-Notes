@@ -13,8 +13,12 @@ tags:
   - "中间项抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/reasoning_circuits_in_language_models_a_mechanistic_interpretation_of_syllogisti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Circuits in Language Models: A Mechanistic Interpretation of Syllogistic Inference
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/reasoning_circuits_in_language_models_a_mechanistic_interpretation_of_syllogisti/](https://papernotes.org/ACL2025/interpretability/reasoning_circuits_in_language_models_a_mechanistic_interpretation_of_syllogisti/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.08590](https://arxiv.org/abs/2408.08590)  
 **代码**: [https://github.com/neuro-symbolic-ai/Mechanistic-Interpretation-Syllogism](https://github.com/neuro-symbolic-ai/Mechanistic-Interpretation-Syllogism)  

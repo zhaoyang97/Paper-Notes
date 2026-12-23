@@ -13,8 +13,12 @@ tags:
   - "物体交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/hat-4d_lifting_monocular_video_for_4d_multi-object_interactions_via_human-agent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAT-4D: Lifting Monocular Video for 4D Multi-Object Interactions via Human-Agent Collaboration
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/hat-4d_lifting_monocular_video_for_4d_multi-object_interactions_via_human-agent_/](https://papernotes.org/ECCV2026/3d_reconstruction/hat-4d_lifting_monocular_video_for_4d_multi-object_interactions_via_human-agent_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28215](https://arxiv.org/abs/2606.28215)  
 **代码**: 有 (见项目主页)  

@@ -13,8 +13,12 @@ tags:
   - "难度梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/sipdo_closed-loop_prompt_optimization_via_synthetic_data_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIPDO: Closed-Loop Prompt Optimization via Synthetic Data Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/sipdo_closed-loop_prompt_optimization_via_synthetic_data_feedback/](https://papernotes.org/ICLR2026/llm_nlp/sipdo_closed-loop_prompt_optimization_via_synthetic_data_feedback/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kpT5rbbLdY](https://openreview.net/forum?id=kpT5rbbLdY)  
 **领域**: LLM / NLP（提示优化）  

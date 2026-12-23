@@ -12,8 +12,12 @@ tags:
   - "视觉基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/upsample_anything_a_simple_and_hard_to_beat_baseline_for_feature_upsampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Upsample Anything: A Simple and Hard to Beat Baseline for Feature Upsampling
 
+**网页版**: [https://papernotes.org/CVPR2026/others/upsample_anything_a_simple_and_hard_to_beat_baseline_for_feature_upsampling/](https://papernotes.org/CVPR2026/others/upsample_anything_a_simple_and_hard_to_beat_baseline_for_feature_upsampling/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Seo_Upsample_Anything_A_Simple_and_Hard_to_Beat_Baseline_for_CVPR_2026_paper.html)  
 **代码**: https://seominseok0429.github.io/Upsample-Anything/ (项目页)  

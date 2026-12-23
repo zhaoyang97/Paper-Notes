@@ -13,8 +13,12 @@ tags:
   - "概念组合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Muses: Designing, Composing, Generating Nonexistent Fantasy 3D Creatures without Training
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/](https://papernotes.org/CVPR2026/3d_generation/muses_designing_composing_generating_nonexistent_fantasy_3d_creatures_without_tr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Muses_Designing_Composing_Generating_Nonexistent_Fantasy_3D_Creatures_without_Training_CVPR_2026_paper.html)  
 **代码**: 项目页 https://luhexiao.github.io/Muses.github.io/  

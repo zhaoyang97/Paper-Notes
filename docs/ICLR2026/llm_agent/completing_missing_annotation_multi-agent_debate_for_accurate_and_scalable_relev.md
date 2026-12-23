@@ -13,8 +13,12 @@ tags:
   - "BRIDGE基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/completing_missing_annotation_multi-agent_debate_for_accurate_and_scalable_relev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Completing Missing Annotation: Multi-Agent Debate for Accurate and Scalable Relevance Assessment
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/completing_missing_annotation_multi-agent_debate_for_accurate_and_scalable_relev/](https://papernotes.org/ICLR2026/llm_agent/completing_missing_annotation_multi-agent_debate_for_accurate_and_scalable_relev/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.06526](https://arxiv.org/abs/2602.06526)  
 **代码**: [GitHub](https://github.com/DISL-Lab/DREAM-ICLR-26)  

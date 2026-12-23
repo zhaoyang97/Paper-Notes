@@ -13,8 +13,12 @@ tags:
   - "flow matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynaTok: Token-Based 4D Reconstruction from Partial Point Clouds
 
+**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/](https://papernotes.org/ICML2026/3d_reconstruction/dynatok_token-based_4d_reconstruction_from_partial_point_clouds/)  
 **会议**: ICML2026  
 **arXiv**: [2606.12189](https://arxiv.org/abs/2606.12189)  
 **代码**: 项目页 https://wrchen530.github.io/dynatok/（代码计划录用后开源）  

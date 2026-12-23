@@ -13,8 +13,12 @@ tags:
   - "理解-生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/timeomni-vl_unified_models_for_time_series_understanding_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeOmni-VL: Unified Models for Time Series Understanding and Generation
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/timeomni-vl_unified_models_for_time_series_understanding_and_generation/](https://papernotes.org/ICML2026/time_series/timeomni-vl_unified_models_for_time_series_understanding_and_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.17149](https://arxiv.org/abs/2602.17149)  
 **代码**: 待确认  

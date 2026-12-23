@@ -13,8 +13,12 @@ tags:
   - "RGB-only"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/unified_category-level_object_detection_and_pose_estimation_from_rgb_images_usin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Category-Level Object Detection and Pose Estimation from RGB Images using 3D Prototypes
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/unified_category-level_object_detection_and_pose_estimation_from_rgb_images_usin/](https://papernotes.org/ICCV2025/3d_understanding/unified_category-level_object_detection_and_pose_estimation_from_rgb_images_usin/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.02157](https://arxiv.org/abs/2508.02157)  
 **代码**: [GitHub](https://github.com/Fischer-Tom/unified-detection-and-pose-estimation)  

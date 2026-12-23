@@ -7,7 +7,12 @@ tags:
   - "推荐系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/crops_improving_dense_retrieval_with_cross-perspective_positive_samples_in_short/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CroPS: Improving Dense Retrieval with Cross-Perspective Positive Samples in Short-Video Search
+
+**网页版**: [https://papernotes.org/AAAI2026/recommender/crops_improving_dense_retrieval_with_cross-perspective_positive_samples_in_short/](https://papernotes.org/AAAI2026/recommender/crops_improving_dense_retrieval_with_cross-perspective_positive_samples_in_short/)  
 
 ## 基本信息
 

@@ -13,8 +13,12 @@ tags:
   - "全局先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/content-aware_mamba_for_learned_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Content-Aware Mamba for Learned Image Compression
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/content-aware_mamba_for_learned_image_compression/](https://papernotes.org/ICLR2026/image_restoration/content-aware_mamba_for_learned_image_compression/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WwDNiisZQm](https://openreview.net/forum?id=WwDNiisZQm)  
 **代码**: https://github.com/UnoC-727/CMIC  

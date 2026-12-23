@@ -14,8 +14,12 @@ tags:
   - "细胞生态位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/modeling_microenvironment_trajectories_on_spatial_transcriptomics_with_nicheflow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling Microenvironment Trajectories on Spatial Transcriptomics with NicheFlow
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/modeling_microenvironment_trajectories_on_spatial_transcriptomics_with_nicheflow/](https://papernotes.org/NeurIPS2025/computational_biology/modeling_microenvironment_trajectories_on_spatial_transcriptomics_with_nicheflow/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00977](https://arxiv.org/abs/2511.00977)  
 **作者**: Kristiyan Sakalyan, Alessandro Palma, Filippo Guerranti, Fabian J. Theis, Stephan Günnemann (TUM, Helmholtz Munich)  

@@ -13,8 +13,12 @@ tags:
   - "小分子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/benchmarking_agentic_systems_in_automated_scientific_information_extraction_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Agentic Systems in Automated Scientific Information Extraction with ChemX
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/benchmarking_agentic_systems_in_automated_scientific_information_extraction_with/](https://papernotes.org/NeurIPS2025/computational_biology/benchmarking_agentic_systems_in_automated_scientific_information_extraction_with/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.00795](https://arxiv.org/abs/2510.00795)  
 **代码**: [ChemX](https://ai-chem.github.io/ChemX)  

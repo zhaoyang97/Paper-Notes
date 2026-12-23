@@ -12,8 +12,12 @@ tags:
   - "ReLU网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/on_the_complexity-faithfulness_trade-off_of_gradient-based_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Complexity-Faithfulness Trade-off of Gradient-Based Explanations
 
+**网页版**: [https://papernotes.org/ICCV2025/others/on_the_complexity-faithfulness_trade-off_of_gradient-based_explanations/](https://papernotes.org/ICCV2025/others/on_the_complexity-faithfulness_trade-off_of_gradient-based_explanations/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.10490](https://arxiv.org/abs/2508.10490)  
 **代码**: [github.com/Amir-Mehrpanah/On-the-Complexity-Faithfulness-Trade-off-of-Gradient-Based-Explanations-ICCV25](https://github.com/Amir-Mehrpanah/On-the-Complexity-Faithfulness-Trade-off-of-Gradient-Based-Explanations-ICCV25/)  

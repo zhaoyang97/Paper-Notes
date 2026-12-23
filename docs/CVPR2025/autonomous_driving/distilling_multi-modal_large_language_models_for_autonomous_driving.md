@@ -13,8 +13,12 @@ tags:
   - "视觉规划器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/distilling_multi-modal_large_language_models_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Multi-modal Large Language Models for Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/distilling_multi-modal_large_language_models_for_autonomous_driving/](https://papernotes.org/CVPR2025/autonomous_driving/distilling_multi-modal_large_language_models_for_autonomous_driving/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.09757](https://arxiv.org/abs/2501.09757)  
 **代码**: 无  

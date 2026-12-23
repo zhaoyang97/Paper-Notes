@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/we-math_20_a_versatile_mathbook_system_for_incentivizing_visual_mathematical_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # We-Math 2.0: A Versatile MathBook System for Incentivizing Visual Mathematical Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/we-math_20_a_versatile_mathbook_system_for_incentivizing_visual_mathematical_rea/](https://papernotes.org/ICLR2026/vlm_reasoning/we-math_20_a_versatile_mathbook_system_for_incentivizing_visual_mathematical_rea/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I7fTPLT8A9](https://openreview.net/forum?id=I7fTPLT8A9)  
 **代码**: https://we-math2.github.io/ (项目主页)  

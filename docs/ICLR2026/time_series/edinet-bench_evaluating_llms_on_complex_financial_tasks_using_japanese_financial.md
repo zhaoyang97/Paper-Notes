@@ -13,8 +13,12 @@ tags:
   - "Japanese NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDINET-Bench: Evaluating LLMs on Complex Financial Tasks using Japanese Financial Statements
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial/](https://papernotes.org/ICLR2026/time_series/edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.08762](https://arxiv.org/abs/2506.08762)  
 **代码**: [GitHub](https://github.com/SakanaAI/EDINET-Bench)  

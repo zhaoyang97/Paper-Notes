@@ -13,8 +13,12 @@ tags:
   - "隐私知识擦除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/the_knowledge_microscope_features_as_better_analytical_lenses_than_neurons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Knowledge Microscope: Features as Better Analytical Lenses than Neurons
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/the_knowledge_microscope_features_as_better_analytical_lenses_than_neurons/](https://papernotes.org/ACL2025/interpretability/the_knowledge_microscope_features_as_better_analytical_lenses_than_neurons/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12483](https://arxiv.org/abs/2502.12483)  
 **代码**: 无（论文中提到 "Code and dataset will be available"）  

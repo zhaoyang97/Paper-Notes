@@ -15,8 +15,12 @@ tags:
   - "RVQ"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/brainomni_a_brain_foundation_model_for_unified_eeg_and_meg_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrainOmni: A Brain Foundation Model for Unified EEG and MEG Signals
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/brainomni_a_brain_foundation_model_for_unified_eeg_and_meg_signals/](https://papernotes.org/NeurIPS2025/medical_imaging/brainomni_a_brain_foundation_model_for_unified_eeg_and_meg_signals/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18185](https://arxiv.org/abs/2505.18185)  
 **代码**: [OpenTSLab/BrainOmni](https://github.com/OpenTSLab/BrainOmni)  

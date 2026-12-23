@@ -13,8 +13,12 @@ tags:
   - "模式覆盖-模式寻优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/continuously_augmented_discrete_diffusion_model_for_categorical_generative_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuously Augmented Discrete Diffusion model for Categorical Generative Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/continuously_augmented_discrete_diffusion_model_for_categorical_generative_model/](https://papernotes.org/ICLR2026/image_generation/continuously_augmented_discrete_diffusion_model_for_categorical_generative_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JNAZ3e7Bwt](https://openreview.net/forum?id=JNAZ3e7Bwt)  
 **代码**: https://github.com/apple/ml-CADD  

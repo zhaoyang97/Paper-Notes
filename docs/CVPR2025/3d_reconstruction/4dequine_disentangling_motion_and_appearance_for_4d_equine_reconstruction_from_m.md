@@ -13,8 +13,12 @@ tags:
   - "运动-外观解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DEquine: Disentangling Motion and Appearance for 4D Equine Reconstruction from Monocular Video
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/](https://papernotes.org/CVPR2025/3d_reconstruction/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.10125](https://arxiv.org/abs/2603.10125)  
 **代码**: [项目页](https://luoxue-star.github.io/4DEquine_Project_Page/)  

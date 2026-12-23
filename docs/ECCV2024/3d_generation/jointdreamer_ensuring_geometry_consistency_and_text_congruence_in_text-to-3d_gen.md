@@ -13,8 +13,12 @@ tags:
   - "能量函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JointDreamer: Ensuring Geometry Consistency and Text Congruence in Text-to-3D Generation via Joint Score Distillation
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/](https://papernotes.org/ECCV2024/3d_generation/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12291](https://arxiv.org/abs/2407.12291)  
 **代码**: [项目主页](https://jointdreamer.github.io)  

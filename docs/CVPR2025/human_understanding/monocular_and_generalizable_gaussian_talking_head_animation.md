@@ -14,8 +14,12 @@ tags:
   - "可泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/monocular_and_generalizable_gaussian_talking_head_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MGGTalk: Monocular and Generalizable Gaussian Talking Head Animation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/monocular_and_generalizable_gaussian_talking_head_animation/](https://papernotes.org/CVPR2025/human_understanding/monocular_and_generalizable_gaussian_talking_head_animation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.00665](https://arxiv.org/abs/2504.00665)  
 **代码**: [项目主页](https://scut-mmpr.github.io/MGGTalk-Homepage/)  

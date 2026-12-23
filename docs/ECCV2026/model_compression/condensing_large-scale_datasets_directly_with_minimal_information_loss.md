@@ -13,8 +13,12 @@ tags:
   - "特征匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/condensing_large-scale_datasets_directly_with_minimal_information_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Condensing Large-Scale Datasets Directly with Minimal Information Loss
 
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/condensing_large-scale_datasets_directly_with_minimal_information_loss/](https://papernotes.org/ECCV2026/model_compression/condensing_large-scale_datasets_directly_with_minimal_information_loss/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00916](https://arxiv.org/abs/2607.00916)  ⚠️ 疑似占位/未来日期（2026-07），以原文为准  
 **代码**: [https://github.com/LINs-lab/CIM](https://github.com/LINs-lab/CIM)  

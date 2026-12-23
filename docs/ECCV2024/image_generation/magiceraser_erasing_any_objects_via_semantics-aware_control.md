@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/magiceraser_erasing_any_objects_via_semantics-aware_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagicEraser: Erasing Any Objects via Semantics-Aware Control
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/magiceraser_erasing_any_objects_via_semantics-aware_control/](https://papernotes.org/ECCV2024/image_generation/magiceraser_erasing_any_objects_via_semantics-aware_control/)  
 **会议**: ECCV 2024  
 **arXiv**: [2410.10207](https://arxiv.org/abs/2410.10207)  
 **领域**: 图像生成

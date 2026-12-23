@@ -13,8 +13,12 @@ tags:
   - "多面体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/neural_stochastic_differential_equations_on_compact_state_spaces_theory_methods_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Stochastic Differential Equations on Compact State Spaces: Theory, Methods and Applications
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/neural_stochastic_differential_equations_on_compact_state_spaces_theory_methods_/](https://papernotes.org/ICML2025/medical_imaging/neural_stochastic_differential_equations_on_compact_state_spaces_theory_methods_/)  
 **会议**: ICML 2025  
 **arXiv**: [2508.17090](https://arxiv.org/abs/2508.17090)  
 **代码**: 无  

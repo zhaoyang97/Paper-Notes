@@ -13,8 +13,12 @@ tags:
   - "Fine-Grained Relationships"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/optimization/fine-grained_scene_graph_generation_via_sample-level_bias_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Scene Graph Generation via Sample-Level Bias Prediction
 
+**网页版**: [https://papernotes.org/ECCV2024/optimization/fine-grained_scene_graph_generation_via_sample-level_bias_prediction/](https://papernotes.org/ECCV2024/optimization/fine-grained_scene_graph_generation_via_sample-level_bias_prediction/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.19259](https://arxiv.org/abs/2407.19259)  
 **代码**: [Zhuzi24/SBG](https://github.com/Zhuzi24/SBG)  

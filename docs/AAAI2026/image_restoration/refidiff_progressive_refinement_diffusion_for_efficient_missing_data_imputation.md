@@ -13,8 +13,12 @@ tags:
   - "MNAR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/refidiff_progressive_refinement_diffusion_for_efficient_missing_data_imputation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefiDiff: Progressive Refinement Diffusion for Efficient Missing Data Imputation
 
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/refidiff_progressive_refinement_diffusion_for_efficient_missing_data_imputation/](https://papernotes.org/AAAI2026/image_restoration/refidiff_progressive_refinement_diffusion_for_efficient_missing_data_imputation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.14451](https://arxiv.org/abs/2505.14451)  
 **代码**: [GitHub](https://github.com/Atik-Ahamed/RefiDiff)  

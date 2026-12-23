@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mergemix_a_unified_augmentation_paradigm_for_visual_and_multi-modal_understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MergeMix: A Unified Augmentation Paradigm for Visual and Multi-Modal Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mergemix_a_unified_augmentation_paradigm_for_visual_and_multi-modal_understandin/](https://papernotes.org/ICLR2026/reinforcement_learning/mergemix_a_unified_augmentation_paradigm_for_visual_and_multi-modal_understandin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.23479](https://arxiv.org/abs/2510.23479)  
 **代码**: [https://github.com/JinXins/MergeMix](https://github.com/JinXins/MergeMix)  

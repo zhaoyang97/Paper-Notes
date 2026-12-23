@@ -14,8 +14,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PHD: Personalized 3D Human Body Fitting with Point Diffusion
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/](https://papernotes.org/ICCV2025/human_understanding/phd_personalized_3d_human_body_fitting_with_point_diffusion/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.21257](https://arxiv.org/abs/2508.21257)  
 **代码**: [https://PHD-Pose.github.io](https://PHD-Pose.github.io)  

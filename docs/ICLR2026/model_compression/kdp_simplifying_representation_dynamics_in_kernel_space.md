@@ -13,8 +13,12 @@ tags:
   - "LLM Compression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/kdp_simplifying_representation_dynamics_in_kernel_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KDP: Simplifying Representation Dynamics in Kernel Space
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/kdp_simplifying_representation_dynamics_in_kernel_space/](https://papernotes.org/ICLR2026/model_compression/kdp_simplifying_representation_dynamics_in_kernel_space/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=262LUKGdQn](https://openreview.net/forum?id=262LUKGdQn)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEA-RAFT: Simple, Efficient, Accurate RAFT for Optical Flow
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/](https://papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.14793](https://arxiv.org/abs/2405.14793)  
 **代码**: [https://github.com/princeton-vl/SEA-RAFT](https://github.com/princeton-vl/SEA-RAFT)  

@@ -13,8 +13,12 @@ tags:
   - "人类对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vlic_vision-language_models_as_perceptual_judges_for_human-aligned_image_compres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLIC: Vision-Language Models As Perceptual Judges for Human-Aligned Image Compression
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vlic_vision-language_models_as_perceptual_judges_for_human-aligned_image_compres/](https://papernotes.org/CVPR2026/multimodal_vlm/vlic_vision-language_models_as_perceptual_judges_for_human-aligned_image_compres/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sargent_VLIC_Vision-Language_Models_As_Perceptual_Judges_for_Human-Aligned_Image_Compression_CVPR_2026_paper.html)  
 **领域**: 图像压缩 / 扩散模型  

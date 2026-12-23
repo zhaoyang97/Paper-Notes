@@ -13,8 +13,12 @@ tags:
   - "光度立体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/a_real-world_display_inverse_rendering_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Real-world Display Inverse Rendering Dataset
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/a_real-world_display_inverse_rendering_dataset/](https://papernotes.org/ICCV2025/llm_evaluation/a_real-world_display_inverse_rendering_dataset/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.14411](https://arxiv.org/abs/2508.14411)  
 **代码**: [https://michaelcsj.github.io/DIR/](https://michaelcsj.github.io/DIR/)  

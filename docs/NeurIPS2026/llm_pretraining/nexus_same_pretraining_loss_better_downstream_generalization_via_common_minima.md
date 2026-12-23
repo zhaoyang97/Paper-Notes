@@ -13,8 +13,12 @@ tags:
   - "下游泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nexus: Same Pretraining Loss, Better Downstream Generalization via Common Minima
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/](https://papernotes.org/NeurIPS2026/llm_pretraining/nexus_same_pretraining_loss_better_downstream_generalization_via_common_minima/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.09258](https://arxiv.org/abs/2604.09258)  
 **OpenReview**: [https://openreview.net/forum?id=gEYdmlnR5G](https://openreview.net/forum?id=gEYdmlnR5G)  

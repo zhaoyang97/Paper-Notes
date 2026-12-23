@@ -14,8 +14,12 @@ tags:
   - "legal NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/llms_on_trial_evaluating_judicial_fairness_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs on Trial: Evaluating Judicial Fairness for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/llms_on_trial_evaluating_judicial_fairness_for_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/llms_on_trial_evaluating_judicial_fairness_for_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=C5Ihi4bVQt](https://openreview.net/forum?id=C5Ihi4bVQt)  
 **代码**: [https://github.com/THUYRan/LLM-Fairness](https://github.com/THUYRan/LLM-Fairness)  

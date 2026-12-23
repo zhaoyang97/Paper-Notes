@@ -15,8 +15,12 @@ tags:
   - "mini-bucket 启发式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/branch_and_bound_search_for_exact_map_inference_in_credal_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Branch and Bound Search for Exact MAP Inference in Credal Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/branch_and_bound_search_for_exact_map_inference_in_credal_networks/](https://papernotes.org/ICLR2026/learning_theory/branch_and_bound_search_for_exact_map_inference_in_credal_networks/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DTqbEtXXP3](https://openreview.net/forum?id=DTqbEtXXP3)  
 **代码**: 待确认（论文附录附带）  

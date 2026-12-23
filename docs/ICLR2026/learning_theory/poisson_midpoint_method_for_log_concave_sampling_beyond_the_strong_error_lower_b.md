@@ -15,8 +15,12 @@ tags:
   - "oracle 复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/poisson_midpoint_method_for_log_concave_sampling_beyond_the_strong_error_lower_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Poisson Midpoint Method for Log-Concave Sampling: Beyond the Strong Error Lower Bounds
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/poisson_midpoint_method_for_log_concave_sampling_beyond_the_strong_error_lower_b/](https://papernotes.org/ICLR2026/learning_theory/poisson_midpoint_method_for_log_concave_sampling_beyond_the_strong_error_lower_b/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j2wEu2ycTg](https://openreview.net/forum?id=j2wEu2ycTg)  
 **代码**: 待确认  

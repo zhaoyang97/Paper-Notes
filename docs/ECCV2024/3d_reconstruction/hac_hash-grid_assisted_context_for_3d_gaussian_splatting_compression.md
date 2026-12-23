@@ -13,8 +13,12 @@ tags:
   - "哈希网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAC: Hash-grid Assisted Context for 3D Gaussian Splatting Compression
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/](https://papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14530](https://arxiv.org/abs/2403.14530)  
 **代码**: [https://github.com/YihangChen-ee/HAC](https://github.com/YihangChen-ee/HAC)  

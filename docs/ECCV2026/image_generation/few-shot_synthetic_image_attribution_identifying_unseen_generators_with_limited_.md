@@ -13,8 +13,12 @@ tags:
   - "开放集分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/few-shot_synthetic_image_attribution_identifying_unseen_generators_with_limited_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Synthetic Image Attribution: Identifying Unseen Generators with Limited Samples
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/few-shot_synthetic_image_attribution_identifying_unseen_generators_with_limited_/](https://papernotes.org/ECCV2026/image_generation/few-shot_synthetic_image_attribution_identifying_unseen_generators_with_limited_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2509.25682](https://arxiv.org/abs/2509.25682)  
 **代码**: [https://github.com/teheperinko541/OmniDFA](https://github.com/teheperinko541/OmniDFA)  

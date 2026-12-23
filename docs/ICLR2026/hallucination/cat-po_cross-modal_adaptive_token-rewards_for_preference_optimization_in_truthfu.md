@@ -13,8 +13,12 @@ tags:
   - "真实性对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/cat-po_cross-modal_adaptive_token-rewards_for_preference_optimization_in_truthfu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cat-PO: Cross-modal Adaptive Token-rewards for Preference Optimization in Truthful Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/cat-po_cross-modal_adaptive_token-rewards_for_preference_optimization_in_truthfu/](https://papernotes.org/ICLR2026/hallucination/cat-po_cross-modal_adaptive_token-rewards_for_preference_optimization_in_truthfu/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iIbe6qDN0A](https://openreview.net/forum?id=iIbe6qDN0A)  
 **代码**: https://github.com/gavinzzx/CatPO  

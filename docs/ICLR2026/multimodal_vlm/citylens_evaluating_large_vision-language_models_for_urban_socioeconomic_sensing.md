@@ -13,8 +13,12 @@ tags:
   - "street view"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/citylens_evaluating_large_vision-language_models_for_urban_socioeconomic_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CityLens: Evaluating Large Vision-Language Models for Urban Socioeconomic Sensing
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/citylens_evaluating_large_vision-language_models_for_urban_socioeconomic_sensing/](https://papernotes.org/ICLR2026/multimodal_vlm/citylens_evaluating_large_vision-language_models_for_urban_socioeconomic_sensing/)  
 **会议**: ICLR2026  
 **arXiv**: [2506.00530](https://arxiv.org/abs/2506.00530)  
 **代码**: [https://github.com/tsinghua-fib-lab/CityLens](https://github.com/tsinghua-fib-lab/CityLens)  

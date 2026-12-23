@@ -12,8 +12,12 @@ tags:
   - "真实场景评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_restoration/evaluating_deepfake_detectors_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Deepfake Detectors in the Wild
 
+**网页版**: [https://papernotes.org/ICML2025/image_restoration/evaluating_deepfake_detectors_in_the_wild/](https://papernotes.org/ICML2025/image_restoration/evaluating_deepfake_detectors_in_the_wild/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.21905](https://arxiv.org/abs/2507.21905)  
 **代码**: [github.com/SumSubstance/Deepfake-Detectors-in-the-Wild](https://github.com/SumSubstance/Deepfake-Detectors-in-the-Wild)  

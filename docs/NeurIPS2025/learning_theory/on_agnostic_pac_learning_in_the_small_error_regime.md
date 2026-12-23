@@ -13,8 +13,12 @@ tags:
   - "VC 维"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/on_agnostic_pac_learning_in_the_small_error_regime/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Agnostic PAC Learning in the Small Error Regime
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/on_agnostic_pac_learning_in_the_small_error_regime/](https://papernotes.org/NeurIPS2025/learning_theory/on_agnostic_pac_learning_in_the_small_error_regime/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.09496](https://arxiv.org/abs/2502.09496)  
 **作者**: Julian Asilis, Mikael Møller Høgsgaard, Grigoris Velegkas

@@ -14,8 +14,12 @@ tags:
   - "程序理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/expvid_a_benchmark_for_experiment_video_understanding_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpVid: A Benchmark for Experiment Video Understanding & Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/expvid_a_benchmark_for_experiment_video_understanding_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/expvid_a_benchmark_for_experiment_video_understanding_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bj0ahFM4P0](https://openreview.net/forum?id=bj0ahFM4P0)  
 **代码**: [https://github.com/OpenGVLab/ExpVid](https://github.com/OpenGVLab/ExpVid)  

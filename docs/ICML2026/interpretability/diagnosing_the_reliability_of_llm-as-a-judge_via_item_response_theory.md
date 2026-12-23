@@ -13,8 +13,12 @@ tags:
   - "潜在质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/diagnosing_the_reliability_of_llm-as-a-judge_via_item_response_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing the Reliability of LLM-as-a-Judge via Item Response Theory
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/diagnosing_the_reliability_of_llm-as-a-judge_via_item_response_theory/](https://papernotes.org/ICML2026/interpretability/diagnosing_the_reliability_of_llm-as-a-judge_via_item_response_theory/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.00521](https://arxiv.org/abs/2602.00521)  
 **代码**: https://github.com/elu-lab/IRT-Judge  

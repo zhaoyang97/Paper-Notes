@@ -13,8 +13,12 @@ tags:
   - "劳动力经济学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/social_computing/working_with_ai_measuring_the_applicability_of_generative_ai_to_occupations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Working with AI: Measuring the Applicability of Generative AI to Occupations
 
+**网页版**: [https://papernotes.org/NeurIPS2026/social_computing/working_with_ai_measuring_the_applicability_of_generative_ai_to_occupations/](https://papernotes.org/NeurIPS2026/social_computing/working_with_ai_measuring_the_applicability_of_generative_ai_to_occupations/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.07935](https://arxiv.org/abs/2507.07935)  
 **代码**: [https://github.com/microsoft/working-with-ai](https://github.com/microsoft/working-with-ai)  

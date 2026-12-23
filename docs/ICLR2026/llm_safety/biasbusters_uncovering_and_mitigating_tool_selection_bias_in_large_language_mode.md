@@ -13,8 +13,12 @@ tags:
   - "debiasing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/biasbusters_uncovering_and_mitigating_tool_selection_bias_in_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiasBusters: Uncovering and Mitigating Tool Selection Bias in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/biasbusters_uncovering_and_mitigating_tool_selection_bias_in_large_language_mode/](https://papernotes.org/ICLR2026/llm_safety/biasbusters_uncovering_and_mitigating_tool_selection_bias_in_large_language_mode/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00307](https://arxiv.org/abs/2510.00307)  
 **代码**: [https://github.com/thierry123454/tool-selection-bias](https://github.com/thierry123454/tool-selection-bias)  

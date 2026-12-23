@@ -13,8 +13,12 @@ tags:
   - "多目标任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mem1_learning_to_synergize_memory_and_reasoning_for_efficient_long-horizon_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mem1_learning_to_synergize_memory_and_reasoning_for_efficient_long-horizon_agent/](https://papernotes.org/ICLR2026/llm_agent/mem1_learning_to_synergize_memory_and_reasoning_for_efficient_long-horizon_agent/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XY8AaxDSLb](https://openreview.net/forum?id=XY8AaxDSLb)  
 **代码**: [https://github.com/MIT-MI/MEM1](https://github.com/MIT-MI/MEM1)  

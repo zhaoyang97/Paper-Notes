@@ -13,8 +13,12 @@ tags:
   - "LLaVA-NeXT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/avg-llava_an_efficient_large_multimodal_model_with_adaptive_visual_granularity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVG-LLaVA: An Efficient Large Multimodal Model with Adaptive Visual Granularity
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/avg-llava_an_efficient_large_multimodal_model_with_adaptive_visual_granularity/](https://papernotes.org/ACL2025/multimodal_vlm/avg-llava_an_efficient_large_multimodal_model_with_adaptive_visual_granularity/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.02745](https://arxiv.org/abs/2410.02745)  
 **代码**: [GitHub](https://github.com/DeepLearnXMU/AVG-LLaVA)  

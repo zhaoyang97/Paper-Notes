@@ -13,8 +13,12 @@ tags:
   - "具身AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/physx-3d_physical-grounded_3d_asset_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysX-3D: Physical-Grounded 3D Asset Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/physx-3d_physical-grounded_3d_asset_generation/](https://papernotes.org/NeurIPS2025/3d_generation/physx-3d_physical-grounded_3d_asset_generation/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2507.12465](https://arxiv.org/abs/2507.12465)  
 **代码**: [项目主页](https://physx-3d.github.io/)  

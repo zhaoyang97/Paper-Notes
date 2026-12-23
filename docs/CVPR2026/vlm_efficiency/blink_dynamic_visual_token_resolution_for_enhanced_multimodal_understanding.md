@@ -13,8 +13,12 @@ tags:
   - "token超分辨率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/blink_dynamic_visual_token_resolution_for_enhanced_multimodal_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blink: Dynamic Visual Token Resolution for Enhanced Multimodal Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/blink_dynamic_visual_token_resolution_for_enhanced_multimodal_understanding/](https://papernotes.org/CVPR2026/vlm_efficiency/blink_dynamic_visual_token_resolution_for_enhanced_multimodal_understanding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.10548](https://arxiv.org/abs/2512.10548)  
 **代码**: 无  

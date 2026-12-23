@@ -14,8 +14,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/castle_a_comprehensive_benchmark_for_evaluating_student_tailored_personalized_sa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CASTLE: A Comprehensive Benchmark for Evaluating Student-Tailored Personalized Safety in Large Language Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/castle_a_comprehensive_benchmark_for_evaluating_student_tailored_personalized_sa/](https://papernotes.org/EMNLP2026/llm_evaluation/castle_a_comprehensive_benchmark_for_evaluating_student_tailored_personalized_sa/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1008/)  
 **代码**: [https://github.com/ECNU-RAIL/CASTLE-EMNLP2026](https://github.com/ECNU-RAIL/CASTLE-EMNLP2026)  

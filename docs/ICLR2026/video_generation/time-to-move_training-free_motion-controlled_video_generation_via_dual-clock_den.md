@@ -13,8 +13,12 @@ tags:
   - "外观控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/time-to-move_training-free_motion-controlled_video_generation_via_dual-clock_den/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-to-Move: Training-Free Motion-Controlled Video Generation via Dual-Clock Denoising
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/time-to-move_training-free_motion-controlled_video_generation_via_dual-clock_den/](https://papernotes.org/ICLR2026/video_generation/time-to-move_training-free_motion-controlled_video_generation_via_dual-clock_den/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OxO9OSYVw5](https://openreview.net/forum?id=OxO9OSYVw5)  
 **代码**: 待确认  

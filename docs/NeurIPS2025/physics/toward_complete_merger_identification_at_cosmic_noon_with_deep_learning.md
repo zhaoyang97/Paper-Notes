@@ -13,8 +13,12 @@ tags:
   - "Grad-CAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/toward_complete_merger_identification_at_cosmic_noon_with_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Complete Merger Identification at Cosmic Noon with Deep Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/toward_complete_merger_identification_at_cosmic_noon_with_deep_learning/](https://papernotes.org/NeurIPS2025/physics/toward_complete_merger_identification_at_cosmic_noon_with_deep_learning/)  
 **会议**: NeurIPS 2025 (ML4PS Workshop)  
 **arXiv**: [2511.15006](https://arxiv.org/abs/2511.15006)  
 **代码**: [https://github.com/alschechter/NeurIPSCosmicNoonMergerID](https://github.com/alschechter/NeurIPSCosmicNoonMergerID)  

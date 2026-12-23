@@ -13,8 +13,12 @@ tags:
   - "弱势道路使用者"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/mixed_signals_a_diverse_point_cloud_dataset_for_heterogeneous_lidar_v2x_collabor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixed Signals: A Diverse Point Cloud Dataset for Heterogeneous LiDAR V2X Collaboration
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/mixed_signals_a_diverse_point_cloud_dataset_for_heterogeneous_lidar_v2x_collabor/](https://papernotes.org/ICCV2025/autonomous_driving/mixed_signals_a_diverse_point_cloud_dataset_for_heterogeneous_lidar_v2x_collabor/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.14156](https://arxiv.org/abs/2502.14156)  
 **代码**: [https://mixedsignalsdataset.cs.cornell.edu/](https://mixedsignalsdataset.cs.cornell.edu/)  

@@ -13,8 +13,12 @@ tags:
   - "正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/understanding_the_statistical_accuracy-communication_trade-off_in_personalized_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Statistical Accuracy-Communication Trade-off in Personalized Federated Learning with Minimax Guarantees
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/understanding_the_statistical_accuracy-communication_trade-off_in_personalized_f/](https://papernotes.org/ICML2025/optimization/understanding_the_statistical_accuracy-communication_trade-off_in_personalized_f/)  
 **会议**: ICML2025  
 **arXiv**: [2410.08934](https://arxiv.org/abs/2410.08934)  
 **代码**: [ZLHe0/fedclup](https://github.com/ZLHe0/fedclup)  

@@ -13,8 +13,12 @@ tags:
   - "幸存者偏差消除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IterCAD: An Iterative Multimodal Agent for Visually-Grounded CAD Generation and Editing
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/](https://papernotes.org/EMNLP2026/multimodal_vlm/itercad_an_iterative_multimodal_agent_for_visually_grounded_1466/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1466/)  
 **代码**: [https://github.com/KnowledgeXLab/IterCAD](https://github.com/KnowledgeXLab/IterCAD)  

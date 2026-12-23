@@ -13,8 +13,12 @@ tags:
   - "LLM Fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/gift-sw_gaussian_noise_injected_fine-tuning_of_salient_weights_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIFT-SW: Gaussian Noise Injected Fine-Tuning of Salient Weights for LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/gift-sw_gaussian_noise_injected_fine-tuning_of_salient_weights_for_llms/](https://papernotes.org/ACL2025/llm_nlp/gift-sw_gaussian_noise_injected_fine-tuning_of_salient_weights_for_llms/)  
 **会议**: ACL2025  
 **arXiv**: [2408.15300](https://arxiv.org/abs/2408.15300)  
 **代码**: 有（论文中提到）  

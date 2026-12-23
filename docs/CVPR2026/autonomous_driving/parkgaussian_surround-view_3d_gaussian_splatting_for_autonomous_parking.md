@@ -13,8 +13,12 @@ tags:
   - "可微 IPM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/parkgaussian_surround-view_3d_gaussian_splatting_for_autonomous_parking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParkGaussian: Surround-view 3D Gaussian Splatting for Autonomous Parking
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/parkgaussian_surround-view_3d_gaussian_splatting_for_autonomous_parking/](https://papernotes.org/CVPR2026/autonomous_driving/parkgaussian_surround-view_3d_gaussian_splatting_for_autonomous_parking/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_ParkGaussian_Surround-view_3D_Gaussian_Splatting_for_Autonomous_Parking_CVPR_2026_paper.html)  
 **代码**: https://github.com/wm-research/ParkGaussian  

@@ -13,8 +13,12 @@ tags:
   - "Hessian-free 估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/self-destructive_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Destructive Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/self-destructive_language_models/](https://papernotes.org/ICLR2026/llm_safety/self-destructive_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ERNpUGr8M5](https://openreview.net/forum?id=ERNpUGr8M5)  
 **代码**: https://github.com/ZJUWYH/seam  

@@ -14,8 +14,12 @@ tags:
   - "LLM 压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_for_large_language_models_through_residual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Distillation for Large Language Models through Residual Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_for_large_language_models_through_residual_learning/](https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_for_large_language_models_through_residual_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dh6KxUxG20](https://openreview.net/forum?id=Dh6KxUxG20)  
 **代码**: 待确认  

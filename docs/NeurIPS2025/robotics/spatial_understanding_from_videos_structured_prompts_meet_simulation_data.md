@@ -13,8 +13,12 @@ tags:
   - "3D推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/spatial_understanding_from_videos_structured_prompts_meet_simulation_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Understanding from Videos: Structured Prompts Meet Simulation Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/spatial_understanding_from_videos_structured_prompts_meet_simulation_data/](https://papernotes.org/NeurIPS2025/robotics/spatial_understanding_from_videos_structured_prompts_meet_simulation_data/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.03642](https://arxiv.org/abs/2506.03642)  
 **代码**: [GitHub](https://github.com/Hyu-Zhang/SpatialMind)  

@@ -13,8 +13,12 @@ tags:
   - "核方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/nonparametric_teaching_of_attention_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonparametric Teaching of Attention Learners
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/nonparametric_teaching_of_attention_learners/](https://papernotes.org/ICLR2026/robotics/nonparametric_teaching_of_attention_learners/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.20461](https://arxiv.org/abs/2602.20461)  
 **领域**: 训练效率/学习理论  

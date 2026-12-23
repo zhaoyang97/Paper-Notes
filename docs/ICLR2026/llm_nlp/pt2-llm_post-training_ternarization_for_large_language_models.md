@@ -13,8 +13,12 @@ tags:
   - "列重排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/pt2-llm_post-training_ternarization_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PT2-LLM: Post-Training Ternarization for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/pt2-llm_post-training_ternarization_for_large_language_models/](https://papernotes.org/ICLR2026/llm_nlp/pt2-llm_post-training_ternarization_for_large_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.03267](https://arxiv.org/abs/2510.03267)  
 **代码**: [GitHub](https://github.com/XIANGLONGYAN/PT2-LLM)  

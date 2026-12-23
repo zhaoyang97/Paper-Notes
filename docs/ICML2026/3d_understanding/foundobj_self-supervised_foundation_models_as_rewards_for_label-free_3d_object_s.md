@@ -13,8 +13,12 @@ tags:
   - "TRELLIS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_understanding/foundobj_self-supervised_foundation_models_as_rewards_for_label-free_3d_object_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoundObj: Self-supervised Foundation Models as Rewards for Label-free 3D Object Segmentation
 
+**网页版**: [https://papernotes.org/ICML2026/3d_understanding/foundobj_self-supervised_foundation_models_as_rewards_for_label-free_3d_object_s/](https://papernotes.org/ICML2026/3d_understanding/foundobj_self-supervised_foundation_models_as_rewards_for_label-free_3d_object_s/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.27178](https://arxiv.org/abs/2605.27178)  
 **代码**: https://github.com/vLAR-group/FoundObj  

@@ -13,8 +13,12 @@ tags:
   - "评估可靠性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/time_series/temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Leakage in Search-Engine Date-Filtered Web Retrieval: A Retrospective Forecasting Case Study
 
+**网页版**: [https://papernotes.org/ACL2026/time_series/temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo/](https://papernotes.org/ACL2026/time_series/temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo/)  
 **会议**: ACL 2026  
 **arXiv**: [2602.00758](https://arxiv.org/abs/2602.00758)  
 **代码**: [GitHub](https://github.com/theolivecode/WebDataLeakageAudit)  

@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/cut_to_the_chase_training-free_multimodal_summarization_via_chain-of-events/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cut to the Chase: Training-free Multimodal Summarization via Chain-of-Events
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/cut_to_the_chase_training-free_multimodal_summarization_via_chain-of-events/](https://papernotes.org/CVPR2026/interpretability/cut_to_the_chase_training-free_multimodal_summarization_via_chain-of-events/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.06213](https://arxiv.org/abs/2603.06213)  
 **代码**: [GitHub](https://github.com/youxiaoxing/CoE)  

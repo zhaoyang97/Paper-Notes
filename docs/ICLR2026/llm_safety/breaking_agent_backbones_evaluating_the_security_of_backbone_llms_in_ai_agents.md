@@ -13,8 +13,12 @@ tags:
   - "安全 benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/breaking_agent_backbones_evaluating_the_security_of_backbone_llms_in_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Agent Backbones: Evaluating the Security of Backbone LLMs in AI Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/breaking_agent_backbones_evaluating_the_security_of_backbone_llms_in_ai_agents/](https://papernotes.org/ICLR2026/llm_safety/breaking_agent_backbones_evaluating_the_security_of_backbone_llms_in_ai_agents/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kga18ld70t](https://openreview.net/forum?id=kga18ld70t)  
 **代码**: 开源 benchmark + 数据集 + 评测代码（论文承诺 release，b3 benchmark）  

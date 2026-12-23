@@ -12,8 +12,12 @@ tags:
   - "细粒度分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/exploring_interpretability_for_visual_prompt_tuning_with_cross-layer_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Interpretability for Visual Prompt Tuning with Cross-layer Concepts
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/exploring_interpretability_for_visual_prompt_tuning_with_cross-layer_concepts/](https://papernotes.org/ICLR2026/interpretability/exploring_interpretability_for_visual_prompt_tuning_with_cross-layer_concepts/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.06084](https://arxiv.org/abs/2503.06084)  
 **代码**: [github.com/ThomasWangY/IVPT](https://github.com/ThomasWangY/IVPT)  

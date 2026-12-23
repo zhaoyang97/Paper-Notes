@@ -13,8 +13,12 @@ tags:
   - "推理扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/star-sql_self-taught_reasoner_for_text-to-sql/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STaR-SQL: Self-Taught Reasoner for Text-to-SQL
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/star-sql_self-taught_reasoner_for_text-to-sql/](https://papernotes.org/ACL2025/code_intelligence/star-sql_self-taught_reasoner_for_text-to-sql/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13550](https://arxiv.org/abs/2502.13550)  
 **代码**: 无  

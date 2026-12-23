@@ -14,8 +14,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/blink-twice_you_see_but_do_you_observe_a_reasoning_benchmark_on_visual_perceptio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BLINK-Twice: You See But Do You Observe? A Reasoning Benchmark on Visual Perception
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/blink-twice_you_see_but_do_you_observe_a_reasoning_benchmark_on_visual_perceptio/](https://papernotes.org/NeurIPS2025/llm_evaluation/blink-twice_you_see_but_do_you_observe_a_reasoning_benchmark_on_visual_perceptio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09361](https://arxiv.org/abs/2510.09361)  
 **代码**: [GitHub](https://github.com/PicoTrex/BLINK-Twice)  

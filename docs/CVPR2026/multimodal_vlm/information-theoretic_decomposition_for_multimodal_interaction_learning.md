@@ -13,8 +13,12 @@ tags:
   - "样本级自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/information-theoretic_decomposition_for_multimodal_interaction_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information-Theoretic Decomposition for Multimodal Interaction Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/information-theoretic_decomposition_for_multimodal_interaction_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/information-theoretic_decomposition_for_multimodal_interaction_learning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.11614](https://arxiv.org/abs/2606.11614)  
 **代码**: https://github.com/GeWu-Lab/DMIL (有)  

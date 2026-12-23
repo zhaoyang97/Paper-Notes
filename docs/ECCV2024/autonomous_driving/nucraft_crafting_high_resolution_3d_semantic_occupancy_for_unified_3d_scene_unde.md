@@ -13,8 +13,12 @@ tags:
   - "nuScenes"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/nucraft_crafting_high_resolution_3d_semantic_occupancy_for_unified_3d_scene_unde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # nuCraft: Crafting High Resolution 3D Semantic Occupancy for Unified 3D Scene Understanding
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/nucraft_crafting_high_resolution_3d_semantic_occupancy_for_unified_3d_scene_unde/](https://papernotes.org/ECCV2024/autonomous_driving/nucraft_crafting_high_resolution_3d_semantic_occupancy_for_unified_3d_scene_unde/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 自动驾驶  

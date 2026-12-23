@@ -13,8 +13,12 @@ tags:
   - "信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Augmented Lagrangian Predictive Coding
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/](https://papernotes.org/NeurIPS2026/learning_theory/augmented_lagrangian_predictive_coding/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.31022](https://arxiv.org/abs/2605.31022)  
 **OpenReview**: [https://openreview.net/forum?id=CBiJrxWtct](https://openreview.net/forum?id=CBiJrxWtct)  

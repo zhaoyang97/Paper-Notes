@@ -14,8 +14,12 @@ tags:
   - "数据中心"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fast_data_mixture_optimization_via_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Data Mixture Optimization via Gradient Descent
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fast_data_mixture_optimization_via_gradient_descent/](https://papernotes.org/ICLR2026/optimization/fast_data_mixture_optimization_via_gradient_descent/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5gFKVyohGd](https://openreview.net/forum?id=5gFKVyohGd)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "模态内去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/bootstrap_your_own_av-proxies_adaptive_contrastive_and_prototype_learning_for_au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrap Your Own AV-Proxies: Adaptive Contrastive and Prototype Learning for Audio-Visual Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/bootstrap_your_own_av-proxies_adaptive_contrastive_and_prototype_learning_for_au/](https://papernotes.org/CVPR2026/segmentation/bootstrap_your_own_av-proxies_adaptive_contrastive_and_prototype_learning_for_au/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Bootstrap_Your_Own_AV-Proxies_Adaptive_Contrastive_and_Prototype_Learning_for_CVPR_2026_paper.html)  
 **代码**: 无  

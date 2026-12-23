@@ -13,8 +13,12 @@ tags:
   - "非参数路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/sled-lora_streaming_lora_expert_discovery_for_metadata-free_continual_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLED-LoRA: Streaming LoRA Expert Discovery for Metadata-Free Continual Adaptation of Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2027/model_compression/sled-lora_streaming_lora_expert_discovery_for_metadata-free_continual_adaptation/](https://papernotes.org/AAAI2027/model_compression/sled-lora_streaming_lora_expert_discovery_for_metadata-free_continual_adaptation/)  
 **会议**: AAAI 2027（录用为作者在预印本中的自报，未独立核实）  
 **arXiv**: [2612.05200](https://arxiv.org/abs/2612.05200)  
 **代码**: [https://github.com/ManFenn/SLED-LoRA](https://github.com/ManFenn/SLED-LoRA)  

@@ -13,8 +13,12 @@ tags:
   - "频域扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/thermal_diffusion_matters_infrared_spatial-temporal_video_super-resolution_throu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thermal Diffusion Matters: Infrared Spatial-Temporal Video Super-Resolution through Heat Conduction Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/thermal_diffusion_matters_infrared_spatial-temporal_video_super-resolution_throu/](https://papernotes.org/CVPR2026/video_generation/thermal_diffusion_matters_infrared_spatial-temporal_video_super-resolution_throu/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Thermal_Diffusion_Matters_Infrared_Spatial-Temporal_Video_Super-Resolution_through_Heat_Conduction_CVPR_2026_paper.html)  
 **代码**: 无  

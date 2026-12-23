@@ -12,8 +12,12 @@ tags:
   - "占据扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/hilda_hierarchical_distillation_with_diffusion_for_advancing_self-supervised_lid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HilDA: Hierarchical Distillation with Diffusion for Advancing Self-Supervised LiDAR Pre-training
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/hilda_hierarchical_distillation_with_diffusion_for_advancing_self-supervised_lid/](https://papernotes.org/ECCV2026/autonomous_driving/hilda_hierarchical_distillation_with_diffusion_for_advancing_self-supervised_lid/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.20189](https://arxiv.org/abs/2606.20189)  
 **代码**: [https://maxiuw.github.io/hilda](https://maxiuw.github.io/hilda)  

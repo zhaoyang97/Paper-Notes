@@ -13,8 +13,12 @@ tags:
   - "特征-动态覆盖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/a_unifying_view_of_coverage_in_linear_off-policy_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unifying View of Coverage in Linear Off-Policy Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/a_unifying_view_of_coverage_in_linear_off-policy_evaluation/](https://papernotes.org/ICLR2026/reinforcement_learning/a_unifying_view_of_coverage_in_linear_off-policy_evaluation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19030](https://arxiv.org/abs/2601.19030)  
 **代码**: 无  

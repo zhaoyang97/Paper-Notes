@@ -13,8 +13,12 @@ tags:
   - "谱方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/estimating_hitting_times_locally_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Hitting Times Locally At Scale
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/estimating_hitting_times_locally_at_scale/](https://papernotes.org/NeurIPS2025/recommender/estimating_hitting_times_locally_at_scale/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04343](https://arxiv.org/abs/2511.04343)  
 **代码**: [https://github.com/tkhar/hitting-time-at-scale](https://github.com/tkhar/hitting-time-at-scale)  

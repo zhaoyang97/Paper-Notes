@@ -13,8 +13,12 @@ tags:
   - "音视频同步"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/video-guided_foley_sound_generation_with_multimodal_controls/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiFoley: Video-Guided Foley Sound Generation with Multimodal Controls
 
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/video-guided_foley_sound_generation_with_multimodal_controls/](https://papernotes.org/CVPR2025/audio_speech/video-guided_foley_sound_generation_with_multimodal_controls/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17698](https://arxiv.org/abs/2411.17698)  
 **代码**: [https://ificl.github.io/MultiFoley/](https://ificl.github.io/MultiFoley/)  

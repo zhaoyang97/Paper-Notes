@@ -13,8 +13,12 @@ tags:
   - "对象中心表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masking Matters: Unlocking the Spatial Reasoning Capabilities of LLMs for 3D Scene-Language Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/](https://papernotes.org/CVPR2026/3d_understanding/masking_matters_unlocking_the_spatial_reasoning_capabilities_of_llms_for_3d_scen/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.02487](https://arxiv.org/abs/2512.02487)  
 **代码**: [https://github.com/Jyerim/3D-SLIM](https://github.com/Jyerim/3D-SLIM)  

@@ -13,8 +13,12 @@ tags:
   - "泛化能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/probing_neural_combinatorial_optimization_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Neural Combinatorial Optimization Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/probing_neural_combinatorial_optimization_models/](https://papernotes.org/NeurIPS2025/optimization/probing_neural_combinatorial_optimization_models/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.22131](https://arxiv.org/abs/2510.22131)  
 **代码**: [GitHub](https://github.com/123zhangzq/NeurIPS2025_probing/)  

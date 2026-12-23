@@ -13,8 +13,12 @@ tags:
   - "RLVR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rm-r1_reward_modeling_as_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RM-R1: Reward Modeling as Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rm-r1_reward_modeling_as_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/rm-r1_reward_modeling_as_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.02387](https://arxiv.org/abs/2505.02387)  
 **代码**: [GitHub](https://github.com/RM-R1-UIUC/RM-R1)  

@@ -12,8 +12,12 @@ tags:
   - "Projective Consistency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/gaussrender_learning_3d_occupancy_with_gaussian_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussRender: Learning 3D Occupancy with Gaussian Rendering
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/gaussrender_learning_3d_occupancy_with_gaussian_rendering/](https://papernotes.org/ICCV2025/autonomous_driving/gaussrender_learning_3d_occupancy_with_gaussian_rendering/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.05040](https://arxiv.org/abs/2502.05040)  
 **代码**: [https://github.com/valeoai/GaussRender](https://github.com/valeoai/GaussRender)  

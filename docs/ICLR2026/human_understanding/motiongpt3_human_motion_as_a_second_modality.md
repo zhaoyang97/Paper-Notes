@@ -14,8 +14,12 @@ tags:
   - "多模态 LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/motiongpt3_human_motion_as_a_second_modality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionGPT3: Human Motion as a Second Modality
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/motiongpt3_human_motion_as_a_second_modality/](https://papernotes.org/ICLR2026/human_understanding/motiongpt3_human_motion_as_a_second_modality/)  
 **会议**: ICLR 2026  
 **arXiv**: 待确认（OpenReview: https://openreview.net/forum?id=Ha075JDMZR）  
 **代码**: https://github.com/OpenMotionLab/MotionGPT3  

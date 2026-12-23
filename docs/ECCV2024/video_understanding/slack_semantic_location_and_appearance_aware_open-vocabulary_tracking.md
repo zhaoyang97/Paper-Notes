@@ -13,8 +13,12 @@ tags:
   - "特征融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/slack_semantic_location_and_appearance_aware_open-vocabulary_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLAck: Semantic, Location, and Appearance Aware Open-Vocabulary Tracking
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/slack_semantic_location_and_appearance_aware_open-vocabulary_tracking/](https://papernotes.org/ECCV2024/video_understanding/slack_semantic_location_and_appearance_aware_open-vocabulary_tracking/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.11235](https://arxiv.org/abs/2409.11235)  
 **代码**: [https://github.com/siyuanliii/SLAck](https://github.com/siyuanliii/SLAck)  

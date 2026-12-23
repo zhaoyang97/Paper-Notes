@@ -14,8 +14,12 @@ tags:
   - "content moderation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/mllm-as-a-judge_for_image_safety_without_human_labeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MLLM-as-a-Judge for Image Safety without Human Labeling
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/mllm-as-a-judge_for_image_safety_without_human_labeling/](https://papernotes.org/CVPR2025/multimodal_vlm/mllm-as-a-judge_for_image_safety_without_human_labeling/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.00192](https://arxiv.org/abs/2501.00192)  
 **代码**: 未开源  

@@ -14,8 +14,12 @@ tags:
   - "导航"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/visual_planning_lets_think_only_with_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Planning: Let's Think Only with Images
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/visual_planning_lets_think_only_with_images/](https://papernotes.org/ICLR2026/robotics/visual_planning_lets_think_only_with_images/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2505.11409](https://arxiv.org/abs/2505.11409)  
 **代码**: [GitHub](https://github.com/yix8/VisualPlanning)  

@@ -13,8 +13,12 @@ tags:
   - "多智能体控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/taylor_representations_for_model-free_rl_in_networked_mdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taylor Representations for Model-Free RL in Networked MDPs
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/taylor_representations_for_model-free_rl_in_networked_mdps/](https://papernotes.org/ICLR2027/reinforcement_learning/taylor_representations_for_model-free_rl_in_networked_mdps/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.05456](https://arxiv.org/abs/2610.05456)  
 **OpenReview**: [https://openreview.net/forum?id=XZVJs2x43N](https://openreview.net/forum?id=XZVJs2x43N)  

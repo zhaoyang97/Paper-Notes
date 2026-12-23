@@ -14,8 +14,12 @@ tags:
   - "数据驱动控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/landing_with_the_score_riemannian_optimization_through_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Landing with the Score: Riemannian Optimization through Denoising
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/landing_with_the_score_riemannian_optimization_through_denoising/](https://papernotes.org/ICLR2026/optimization/landing_with_the_score_riemannian_optimization_through_denoising/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xZNoeX0z9f](https://openreview.net/forum?id=xZNoeX0z9f)  
 **代码**: 待确认  

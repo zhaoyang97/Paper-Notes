@@ -15,8 +15,12 @@ tags:
   - "随机效用模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/score-based_density_estimation_from_pairwise_comparisons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score-Based Density Estimation from Pairwise Comparisons
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/score-based_density_estimation_from_pairwise_comparisons/](https://papernotes.org/ICLR2026/learning_theory/score-based_density_estimation_from_pairwise_comparisons/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hYojmwkXwQ](https://openreview.net/forum?id=hYojmwkXwQ)  
 **代码**: https://github.com/petrus-mikkola/pairwise2diffusion  

@@ -13,8 +13,12 @@ tags:
   - "非刚体重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/reperformer_immersive_human-centric_volumetric_videos_from_playback_to_photoreal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RePerformer: Immersive Human-centric Volumetric Videos from Playback to Photoreal Reperformance
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/reperformer_immersive_human-centric_volumetric_videos_from_playback_to_photoreal/](https://papernotes.org/CVPR2025/human_understanding/reperformer_immersive_human-centric_volumetric_videos_from_playback_to_photoreal/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12242](https://arxiv.org/abs/2503.12242)  
 **代码**: [项目页面](https://moqiyinlun.github.io/Reperformer/)  

@@ -13,8 +13,12 @@ tags:
   - "注意力头"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/llm_circuit_analyses_consistent_across_training_and_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Circuit Analyses Are Consistent Across Training and Scale
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/llm_circuit_analyses_consistent_across_training_and_scale/](https://papernotes.org/AAAI2026/interpretability/llm_circuit_analyses_consistent_across_training_and_scale/)  
 **会议**: AAAI 2026  
 **arXiv**: [2407.10827](https://arxiv.org/abs/2407.10827)  
 **代码**: 无  

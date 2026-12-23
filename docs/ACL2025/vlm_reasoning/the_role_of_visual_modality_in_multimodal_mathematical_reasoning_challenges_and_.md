@@ -13,8 +13,12 @@ tags:
   - "数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/the_role_of_visual_modality_in_multimodal_mathematical_reasoning_challenges_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Role of Visual Modality in Multimodal Mathematical Reasoning: Challenges and Insights
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/the_role_of_visual_modality_in_multimodal_mathematical_reasoning_challenges_and_/](https://papernotes.org/ACL2025/vlm_reasoning/the_role_of_visual_modality_in_multimodal_mathematical_reasoning_challenges_and_/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04167](https://arxiv.org/abs/2503.04167)  
 **代码**: [GitHub](https://github.com/Yufang-Liu/visual_modality_role)  

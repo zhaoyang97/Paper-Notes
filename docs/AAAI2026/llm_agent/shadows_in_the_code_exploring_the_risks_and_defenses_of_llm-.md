@@ -13,8 +13,12 @@ tags:
   - "恶意软件家族"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shadows in the Code: Exploring the Risks and Defenses of LLM-based Multi-Agent Software Development Systems
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/](https://papernotes.org/AAAI2026/llm_agent/shadows_in_the_code_exploring_the_risks_and_defenses_of_llm-/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18467](https://arxiv.org/abs/2511.18467)  
 **代码**: [https://github.com/wxqkk0808/IMBIA](https://github.com/wxqkk0808/IMBIA)  

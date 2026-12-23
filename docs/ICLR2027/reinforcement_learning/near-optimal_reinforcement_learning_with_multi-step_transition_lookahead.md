@@ -13,8 +13,12 @@ tags:
   - "噪声预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Near-Optimal Reinforcement Learning with Multi-Step Transition Lookahead
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/](https://papernotes.org/ICLR2027/reinforcement_learning/near-optimal_reinforcement_learning_with_multi-step_transition_lookahead/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.11807](https://arxiv.org/abs/2609.11807)  
 **OpenReview**: [https://openreview.net/forum?id=IfWqfjO4eJ](https://openreview.net/forum?id=IfWqfjO4eJ)  

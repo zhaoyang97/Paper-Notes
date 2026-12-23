@@ -13,8 +13,12 @@ tags:
   - "文本到图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/dc-ar_efficient_masked_autoregressive_image_generation_with_deep_compression_hyb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DC-AR: Efficient Masked Autoregressive Image Generation with Deep Compression Hybrid Tokenizer
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/dc-ar_efficient_masked_autoregressive_image_generation_with_deep_compression_hyb/](https://papernotes.org/ICCV2025/image_generation/dc-ar_efficient_masked_autoregressive_image_generation_with_deep_compression_hyb/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04947](https://arxiv.org/abs/2507.04947)  
 **代码**: [https://github.com/dc-ai-projects/DC-AR](https://github.com/dc-ai-projects/DC-AR)  

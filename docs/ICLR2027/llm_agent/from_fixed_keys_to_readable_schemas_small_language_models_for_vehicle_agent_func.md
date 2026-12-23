@@ -13,8 +13,12 @@ tags:
   - "Functional Token"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Fixed Keys to Readable Schemas: Small Language Models for Vehicle Agent Function Calls
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func/](https://papernotes.org/ICLR2027/llm_agent/from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.09476](https://arxiv.org/abs/2609.09476)  
 **OpenReview**: [https://openreview.net/forum?id=rsy4r7SUT9](https://openreview.net/forum?id=rsy4r7SUT9)  

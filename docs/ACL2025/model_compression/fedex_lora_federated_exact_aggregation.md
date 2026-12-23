@@ -13,8 +13,12 @@ tags:
   - "残差修正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/fedex_lora_federated_exact_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedEx-LoRA: Exact Aggregation for Federated and Efficient Fine-Tuning of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/fedex_lora_federated_exact_aggregation/](https://papernotes.org/ACL2025/model_compression/fedex_lora_federated_exact_aggregation/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.09432](https://arxiv.org/abs/2410.09432)  
 **代码**: [https://github.com/RaghavSinghal10/fedex-lora](https://github.com/RaghavSinghal10/fedex-lora)  

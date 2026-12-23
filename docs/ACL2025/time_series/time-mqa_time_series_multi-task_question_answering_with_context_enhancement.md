@@ -13,8 +13,12 @@ tags:
   - "TSQA dataset"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/time_series/time-mqa_time_series_multi-task_question_answering_with_context_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-MQA: Time Series Multi-Task Question Answering with Context Enhancement
 
+**网页版**: [https://papernotes.org/ACL2025/time_series/time-mqa_time_series_multi-task_question_answering_with_context_enhancement/](https://papernotes.org/ACL2025/time_series/time-mqa_time_series_multi-task_question_answering_with_context_enhancement/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.01875](https://arxiv.org/abs/2503.01875)  
 **代码**: [HuggingFace](https://huggingface.co/Time-MQA) (有，含数据集和模型)  

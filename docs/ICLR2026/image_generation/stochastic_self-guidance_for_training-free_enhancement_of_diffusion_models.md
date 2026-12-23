@@ -15,8 +15,12 @@ tags:
   - "文生视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/stochastic_self-guidance_for_training-free_enhancement_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Self-Guidance for Training-Free Enhancement of Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/stochastic_self-guidance_for_training-free_enhancement_of_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/stochastic_self-guidance_for_training-free_enhancement_of_diffusion_models/)  
 **会议**: ICLR2026  
 **arXiv**: [2508.12880](https://arxiv.org/abs/2508.12880)  
 **代码**: [项目页](https://s2guidance.github.io/)  

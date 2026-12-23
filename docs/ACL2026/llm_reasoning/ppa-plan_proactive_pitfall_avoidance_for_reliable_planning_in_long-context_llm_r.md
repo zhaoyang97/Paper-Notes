@@ -13,8 +13,12 @@ tags:
   - "Plan-and-Execute"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/ppa-plan_proactive_pitfall_avoidance_for_reliable_planning_in_long-context_llm_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PPA-Plan: Proactive Pitfall Avoidance for Reliable Planning in Long-Context LLM Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/ppa-plan_proactive_pitfall_avoidance_for_reliable_planning_in_long-context_llm_r/](https://papernotes.org/ACL2026/llm_reasoning/ppa-plan_proactive_pitfall_avoidance_for_reliable_planning_in_long-context_llm_r/)  
 **会议**: ACL2026  
 **arXiv**: [2601.11908](https://arxiv.org/abs/2601.11908)  
 **代码**: 论文缓存中未给出公开仓库地址  

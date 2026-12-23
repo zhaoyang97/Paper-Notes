@@ -13,8 +13,12 @@ tags:
   - "人类标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/videophy-2_a_challenging_action-centric_physical_commonsense_evaluation_in_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoPhy-2: A Challenging Action-Centric Physical Commonsense Evaluation in Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/videophy-2_a_challenging_action-centric_physical_commonsense_evaluation_in_video/](https://papernotes.org/ICLR2026/video_generation/videophy-2_a_challenging_action-centric_physical_commonsense_evaluation_in_video/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HA8KSQW7SO](https://openreview.net/forum?id=HA8KSQW7SO)  
 **代码**: https://videophy2.github.io/  

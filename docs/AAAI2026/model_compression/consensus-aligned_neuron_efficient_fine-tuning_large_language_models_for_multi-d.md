@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/consensus-aligned_neuron_efficient_fine-tuning_large_language_models_for_multi-d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consensus-Aligned Neuron Efficient Fine-Tuning Large Language Models for Multi-Domain Machine Translation
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/consensus-aligned_neuron_efficient_fine-tuning_large_language_models_for_multi-d/](https://papernotes.org/AAAI2026/model_compression/consensus-aligned_neuron_efficient_fine-tuning_large_language_models_for_multi-d/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.05694](https://arxiv.org/abs/2602.05694)  
 **代码**: [GitHub](https://github.com/fortunatekiss/CANEFT)  

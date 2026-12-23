@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/liveedit_towards_real-time_diffusion-based_streaming_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveEdit: Towards Real-Time Diffusion-Based Streaming Video Editing
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/liveedit_towards_real-time_diffusion-based_streaming_video_editing/](https://papernotes.org/ECCV2026/video_generation/liveedit_towards_real-time_diffusion-based_streaming_video_editing/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.26740](https://arxiv.org/abs/2606.26740)  
 **代码**: 待确认（项目页 [https://live-edit.github.io](https://live-edit.github.io)）  

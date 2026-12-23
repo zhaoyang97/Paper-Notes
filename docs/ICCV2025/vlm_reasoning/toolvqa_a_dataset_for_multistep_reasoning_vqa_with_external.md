@@ -13,8 +13,12 @@ tags:
   - "LCS matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolVQA: A Dataset for Multi-step Reasoning VQA with External Tools
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external/](https://papernotes.org/ICCV2025/vlm_reasoning/toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.03284](https://arxiv.org/abs/2508.03284)  
 **代码**: [https://github.com/Fugtemypt123/ToolVQA-release](https://github.com/Fugtemypt123/ToolVQA-release)  

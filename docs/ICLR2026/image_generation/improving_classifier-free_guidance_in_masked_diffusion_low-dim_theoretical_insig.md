@@ -12,8 +12,12 @@ tags:
   - "column normalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/improving_classifier-free_guidance_in_masked_diffusion_low-dim_theoretical_insig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Classifier-Free Guidance in Masked Diffusion: Low-Dim Theoretical Insights with High-Dim Impact
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/improving_classifier-free_guidance_in_masked_diffusion_low-dim_theoretical_insig/](https://papernotes.org/ICLR2026/image_generation/improving_classifier-free_guidance_in_masked_diffusion_low-dim_theoretical_insig/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mMK9pvQJxf](https://openreview.net/forum?id=mMK9pvQJxf)  
 **代码**: 待确认  

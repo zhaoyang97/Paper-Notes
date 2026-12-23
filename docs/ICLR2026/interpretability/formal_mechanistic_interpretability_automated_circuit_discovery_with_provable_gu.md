@@ -13,8 +13,12 @@ tags:
   - "minimality"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/formal_mechanistic_interpretability_automated_circuit_discovery_with_provable_gu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Formal Mechanistic Interpretability: Automated Circuit Discovery with Provable Guarantees
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/formal_mechanistic_interpretability_automated_circuit_discovery_with_provable_gu/](https://papernotes.org/ICLR2026/interpretability/formal_mechanistic_interpretability_automated_circuit_discovery_with_provable_gu/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.16823](https://arxiv.org/abs/2602.16823)  
 **代码**: 无  

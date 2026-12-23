@@ -13,8 +13,12 @@ tags:
   - "链接预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/dyg-mamba_continuous_state_space_modeling_on_dynamic_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DyG-Mamba: Continuous State Space Modeling on Dynamic Graphs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/dyg-mamba_continuous_state_space_modeling_on_dynamic_graphs/](https://papernotes.org/NeurIPS2025/medical_imaging/dyg-mamba_continuous_state_space_modeling_on_dynamic_graphs/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2408.06966](https://arxiv.org/abs/2408.06966)  
 **代码**: [https://github.com/Clearloveyuan/DyG-Mamba](https://github.com/Clearloveyuan/DyG-Mamba)  

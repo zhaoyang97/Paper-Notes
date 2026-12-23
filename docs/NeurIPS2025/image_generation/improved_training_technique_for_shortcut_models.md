@@ -15,8 +15,12 @@ tags:
   - "EMA策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/improved_training_technique_for_shortcut_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Training Technique for Shortcut Models (iSM)
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/improved_training_technique_for_shortcut_models/](https://papernotes.org/NeurIPS2025/image_generation/improved_training_technique_for_shortcut_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21250](https://arxiv.org/abs/2510.21250)  
 **代码**: 未开源  

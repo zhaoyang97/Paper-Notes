@@ -13,8 +13,12 @@ tags:
   - "特征间隙"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/perturbation_bounds_for_low-rank_inverse_approximations_under_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perturbation Bounds for Low-Rank Inverse Approximations under Noise
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/perturbation_bounds_for_low-rank_inverse_approximations_under_noise/](https://papernotes.org/NeurIPS2025/model_compression/perturbation_bounds_for_low-rank_inverse_approximations_under_noise/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25571](https://arxiv.org/abs/2510.25571)  
 **代码**: 无  

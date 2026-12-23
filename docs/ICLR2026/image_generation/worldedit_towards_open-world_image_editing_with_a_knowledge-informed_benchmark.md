@@ -13,8 +13,12 @@ tags:
   - "强化学习奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/worldedit_towards_open-world_image_editing_with_a_knowledge-informed_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldEdit: Towards Open-World Image Editing with a Knowledge-Informed Benchmark
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/worldedit_towards_open-world_image_editing_with_a_knowledge-informed_benchmark/](https://papernotes.org/ICLR2026/image_generation/worldedit_towards_open-world_image_editing_with_a_knowledge-informed_benchmark/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview / Project Page](https://arxiv.org/abs/2026.worldedit)（⚠️ 缓存无 arXiv 号，以原文项目页为准）  
 **代码**: 见论文 Project Page（有）  

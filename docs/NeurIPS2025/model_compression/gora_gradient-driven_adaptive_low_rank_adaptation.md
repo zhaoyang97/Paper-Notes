@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/gora_gradient-driven_adaptive_low_rank_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoRA: Gradient-Driven Adaptive Low Rank Adaptation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/gora_gradient-driven_adaptive_low_rank_adaptation/](https://papernotes.org/NeurIPS2025/model_compression/gora_gradient-driven_adaptive_low_rank_adaptation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.12171](https://arxiv.org/abs/2502.12171)  
 **代码**: [GitHub](https://github.com/hhnqqq/MyTransformers)  

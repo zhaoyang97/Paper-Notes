@@ -12,7 +12,12 @@ tags:
   - "molecule-to-text"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/structural_reasoning_improves_molecular_understanding_of_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structural Reasoning Improves Molecular Understanding of LLM
+
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/structural_reasoning_improves_molecular_understanding_of_llm/](https://papernotes.org/ACL2025/llm_nlp/structural_reasoning_improves_molecular_understanding_of_llm/)  
 
 | 会议/期刊 | 年份 | 论文链接 | 代码 |
 |----------|------|---------|------|

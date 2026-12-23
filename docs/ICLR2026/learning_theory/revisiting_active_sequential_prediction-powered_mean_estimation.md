@@ -15,8 +15,12 @@ tags:
   - "查询概率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/revisiting_active_sequential_prediction-powered_mean_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Active Sequential Prediction-Powered Mean Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/revisiting_active_sequential_prediction-powered_mean_estimation/](https://papernotes.org/ICLR2026/learning_theory/revisiting_active_sequential_prediction-powered_mean_estimation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Iw0tMeLed8](https://openreview.net/forum?id=Iw0tMeLed8)  
 **代码**: 随补充材料提供（Jupyter notebook，复现 Figure 1 等）  

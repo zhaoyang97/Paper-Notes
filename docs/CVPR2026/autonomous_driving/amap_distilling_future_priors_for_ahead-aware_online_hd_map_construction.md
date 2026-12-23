@@ -13,8 +13,12 @@ tags:
   - "时序建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/amap_distilling_future_priors_for_ahead-aware_online_hd_map_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMap: Distilling Future Priors for Ahead-Aware Online HD Map Construction
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/amap_distilling_future_priors_for_ahead-aware_online_hd_map_construction/](https://papernotes.org/CVPR2026/autonomous_driving/amap_distilling_future_priors_for_ahead-aware_online_hd_map_construction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_AMap_Distilling_Future_Priors_for_Ahead-Aware_Online_HD_Map_Construction_CVPR_2026_paper.html)  
 **代码**: [项目页](https://buaa-rickyli.github.io/AMap/)  

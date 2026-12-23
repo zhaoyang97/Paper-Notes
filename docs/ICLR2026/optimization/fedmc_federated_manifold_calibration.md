@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fedmc_federated_manifold_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedMC: Federated Manifold Calibration
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fedmc_federated_manifold_calibration/](https://papernotes.org/ICLR2026/optimization/fedmc_federated_manifold_calibration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rxwwncarWj](https://openreview.net/forum?id=rxwwncarWj)  
 **代码**: 待确认  

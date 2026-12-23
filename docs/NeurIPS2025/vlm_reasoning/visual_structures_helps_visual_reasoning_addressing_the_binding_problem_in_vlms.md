@@ -14,8 +14,12 @@ tags:
   - "认知科学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/visual_structures_helps_visual_reasoning_addressing_the_binding_problem_in_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Structures Help Visual Reasoning: Addressing the Binding Problem in LVLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/visual_structures_helps_visual_reasoning_addressing_the_binding_problem_in_vlms/](https://papernotes.org/NeurIPS2025/vlm_reasoning/visual_structures_helps_visual_reasoning_addressing_the_binding_problem_in_vlms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.22146](https://arxiv.org/abs/2506.22146)  
 **代码**: [https://sharif-ml-lab.github.io/VISER/](https://sharif-ml-lab.github.io/VISER/)  

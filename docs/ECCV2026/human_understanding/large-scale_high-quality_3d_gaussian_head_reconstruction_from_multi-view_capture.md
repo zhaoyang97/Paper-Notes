@@ -13,8 +13,12 @@ tags:
   - "前馈网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/large-scale_high-quality_3d_gaussian_head_reconstruction_from_multi-view_capture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large-Scale High-Quality 3D Gaussian Head Reconstruction from Multi-View Captures
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/large-scale_high-quality_3d_gaussian_head_reconstruction_from_multi-view_capture/](https://papernotes.org/ECCV2026/human_understanding/large-scale_high-quality_3d_gaussian_head_reconstruction_from_multi-view_capture/)  
 **会议**: ECCV 2026  
 **arXiv**: [2605.04035](https://arxiv.org/abs/2605.04035)  
 **项目**: [https://apple.github.io/ml-headsup/](https://apple.github.io/ml-headsup/)  

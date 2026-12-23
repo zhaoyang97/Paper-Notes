@@ -13,8 +13,12 @@ tags:
   - "进化档案搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta$^n$: Recursive Self-Improvement through Emergent Depth
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth/](https://papernotes.org/NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.24735](https://arxiv.org/abs/2608.24735)  
 **OpenReview**: [https://openreview.net/forum?id=dbmUO9RPNq](https://openreview.net/forum?id=dbmUO9RPNq)  

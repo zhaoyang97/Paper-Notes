@@ -13,8 +13,12 @@ tags:
   - "数据筛选"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/when_data_is_the_algorithm_a_systematic_study_and_curation_of_preference_optimiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Data Is the Algorithm: A Systematic Study and Curation of Preference Optimization Datasets
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/when_data_is_the_algorithm_a_systematic_study_and_curation_of_preference_optimiz/](https://papernotes.org/ICLR2026/llm_alignment/when_data_is_the_algorithm_a_systematic_study_and_curation_of_preference_optimiz/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bmoh0i1nqE](https://openreview.net/forum?id=bmoh0i1nqE)  
 **代码**: 无（在 HuggingFace 公开了 6 个标注数据集与 UltraMix 混合集）  

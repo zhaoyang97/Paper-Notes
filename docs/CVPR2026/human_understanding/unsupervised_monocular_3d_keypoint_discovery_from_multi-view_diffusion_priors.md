@@ -13,8 +13,12 @@ tags:
   - "自监督重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unsupervised_monocular_3d_keypoint_discovery_from_multi-view_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Monocular 3D Keypoint Discovery from Multi-View Diffusion Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unsupervised_monocular_3d_keypoint_discovery_from_multi-view_diffusion_priors/](https://papernotes.org/CVPR2026/human_understanding/unsupervised_monocular_3d_keypoint_discovery_from_multi-view_diffusion_priors/)  
 **会议**: CVPR 2026  
 **arXiv**: [2507.12336](https://arxiv.org/abs/2507.12336)  
 **代码**: 无  

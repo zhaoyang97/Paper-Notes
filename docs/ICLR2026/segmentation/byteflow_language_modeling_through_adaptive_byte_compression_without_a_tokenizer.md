@@ -13,8 +13,12 @@ tags:
   - "self-tokenization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/byteflow_language_modeling_through_adaptive_byte_compression_without_a_tokenizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ByteFlow: Language Modeling through Adaptive Byte Compression without a Tokenizer
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/byteflow_language_modeling_through_adaptive_byte_compression_without_a_tokenizer/](https://papernotes.org/ICLR2026/segmentation/byteflow_language_modeling_through_adaptive_byte_compression_without_a_tokenizer/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.03583](https://arxiv.org/abs/2603.03583)  
 **代码**: 未公开  

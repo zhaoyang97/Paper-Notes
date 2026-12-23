@@ -13,8 +13,12 @@ tags:
   - "贝叶斯校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/bayesian_test-time_adaptation_via_dirichlet_feature_projection_and_gmm-driven_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Test-Time Adaptation via Dirichlet feature projection and GMM-Driven Inference for Motor Imagery EEG Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/bayesian_test-time_adaptation_via_dirichlet_feature_projection_and_gmm-driven_in/](https://papernotes.org/ICLR2026/self_supervised/bayesian_test-time_adaptation_via_dirichlet_feature_projection_and_gmm-driven_in/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VDg6Pv4S3v](https://openreview.net/forum?id=VDg6Pv4S3v)  
 **代码**: 待确认  

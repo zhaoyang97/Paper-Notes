@@ -13,8 +13,12 @@ tags:
   - "对齐与偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The World is Not Mono: Enabling Spatial Understanding in Large Audio-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/](https://papernotes.org/NeurIPS2026/audio_speech/the_world_is_not_mono_enabling_spatial_understanding_in_large_audio-language_mod/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.02954](https://arxiv.org/abs/2601.02954)  
 **OpenReview**: [https://openreview.net/forum?id=51hFveUNno](https://openreview.net/forum?id=51hFveUNno)  

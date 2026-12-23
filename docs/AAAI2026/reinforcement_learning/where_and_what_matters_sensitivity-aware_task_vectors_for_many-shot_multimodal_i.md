@@ -12,8 +12,12 @@ tags:
   - "激活空间调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/where_and_what_matters_sensitivity-aware_task_vectors_for_many-shot_multimodal_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where and What Matters: Sensitivity-Aware Task Vectors for Many-Shot Multimodal In-Context Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/where_and_what_matters_sensitivity-aware_task_vectors_for_many-shot_multimodal_i/](https://papernotes.org/AAAI2026/reinforcement_learning/where_and_what_matters_sensitivity-aware_task_vectors_for_many-shot_multimodal_i/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08246](https://arxiv.org/abs/2511.08246)  
 **代码**: [https://github.com/AMAP-ML/STV](https://github.com/AMAP-ML/STV)  

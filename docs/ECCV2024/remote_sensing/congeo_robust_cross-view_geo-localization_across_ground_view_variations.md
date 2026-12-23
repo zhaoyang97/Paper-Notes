@@ -13,8 +13,12 @@ tags:
   - "image retrieval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/remote_sensing/congeo_robust_cross-view_geo-localization_across_ground_view_variations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConGeo: Robust Cross-View Geo-Localization Across Ground View Variations
 
+**网页版**: [https://papernotes.org/ECCV2024/remote_sensing/congeo_robust_cross-view_geo-localization_across_ground_view_variations/](https://papernotes.org/ECCV2024/remote_sensing/congeo_robust_cross-view_geo-localization_across_ground_view_variations/)  
 **会议**: ECCV2024  
 **arXiv**: [2403.13965](https://arxiv.org/abs/2403.13965)  
 **代码**: [eceo-epfl/ConGeo](https://eceo-epfl.github.io/ConGeo/)  

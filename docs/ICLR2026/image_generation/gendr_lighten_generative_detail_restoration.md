@@ -13,8 +13,12 @@ tags:
   - "一致性蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/gendr_lighten_generative_detail_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenDR: Lighten Generative Detail Restoration
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/gendr_lighten_generative_detail_restoration/](https://papernotes.org/ICLR2026/image_generation/gendr_lighten_generative_detail_restoration/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.06790](https://arxiv.org/abs/2503.06790)  
 **代码**: 无  

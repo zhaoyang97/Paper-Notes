@@ -13,8 +13,12 @@ tags:
   - "N-hop Kabsch-Umeyama"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPose9D: Universal Category-Agnostic Object Pose Estimation
 
+**网页版**: [https://papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/](https://papernotes.org/ICLR2027/localization_slam/unipose9d_universal_category-agnostic_object_pose_estimation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.09985](https://arxiv.org/abs/2607.09985)  
 **OpenReview**: [https://openreview.net/forum?id=e7s283zt6q](https://openreview.net/forum?id=e7s283zt6q)  

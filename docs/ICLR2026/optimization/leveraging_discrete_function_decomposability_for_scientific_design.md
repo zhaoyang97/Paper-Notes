@@ -13,8 +13,12 @@ tags:
   - "蛋白设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/leveraging_discrete_function_decomposability_for_scientific_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Discrete Function Decomposability for Scientific Design
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/leveraging_discrete_function_decomposability_for_scientific_design/](https://papernotes.org/ICLR2026/optimization/leveraging_discrete_function_decomposability_for_scientific_design/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lndDn7i8W6](https://openreview.net/forum?id=lndDn7i8W6)  
 **代码**: https://github.com/james-bowden/DADO  

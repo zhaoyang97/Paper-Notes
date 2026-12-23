@@ -14,8 +14,12 @@ tags:
   - "双重稳健"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/conformalized_survival_counterfactuals_prediction_for_general_right-censored_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformalized Survival Counterfactuals Prediction for General Right-Censored Data
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/conformalized_survival_counterfactuals_prediction_for_general_right-censored_dat/](https://papernotes.org/ICLR2026/causal_inference/conformalized_survival_counterfactuals_prediction_for_general_right-censored_dat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1j0ormf8uI](https://openreview.net/forum?id=1j0ormf8uI)  
 **代码**: 待确认  

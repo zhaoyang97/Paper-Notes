@@ -13,8 +13,12 @@ tags:
   - "零样本3D重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/unik3d_universal_camera_monocular_3d_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniK3D: Universal Camera Monocular 3D Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/unik3d_universal_camera_monocular_3d_estimation/](https://papernotes.org/CVPR2025/depth_stereo/unik3d_universal_camera_monocular_3d_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16591](https://arxiv.org/abs/2503.16591)  
 **代码**: [GitHub](https://github.com/lpiccinelli-eth/unik3d)  

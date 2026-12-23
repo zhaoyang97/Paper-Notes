@@ -13,8 +13,12 @@ tags:
   - "视觉-语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/keeplora_continual_learning_with_residual_gradient_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KeepLoRA: Continual Learning with Residual Gradient Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/keeplora_continual_learning_with_residual_gradient_adaptation/](https://papernotes.org/ICLR2026/multimodal_vlm/keeplora_continual_learning_with_residual_gradient_adaptation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19659](https://arxiv.org/abs/2601.19659)  
 **代码**: [GitHub](https://github.com/MaolinLuo/KeepLoRA)  

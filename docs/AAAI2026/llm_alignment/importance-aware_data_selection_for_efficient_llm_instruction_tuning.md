@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/importance-aware_data_selection_for_efficient_llm_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Importance-Aware Data Selection for Efficient LLM Instruction Tuning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/importance-aware_data_selection_for_efficient_llm_instruction_tuning/](https://papernotes.org/AAAI2026/llm_alignment/importance-aware_data_selection_for_efficient_llm_instruction_tuning/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.07074](https://arxiv.org/abs/2511.07074)  
 **代码**: 无  

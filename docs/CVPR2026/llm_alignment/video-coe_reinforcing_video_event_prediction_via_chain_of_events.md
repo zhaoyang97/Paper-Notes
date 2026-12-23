@@ -13,8 +13,12 @@ tags:
   - "时序建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/video-coe_reinforcing_video_event_prediction_via_chain_of_events/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-CoE: Reinforcing Video Event Prediction via Chain of Events
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/video-coe_reinforcing_video_event_prediction_via_chain_of_events/](https://papernotes.org/CVPR2026/llm_alignment/video-coe_reinforcing_video_event_prediction_via_chain_of_events/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_Video-CoE_Reinforcing_Video_Event_Prediction_via_Chain_of_Events_CVPR_2026_paper.html)  
 **关键词**: 视频事件预测, 多模态大模型, 事件链, GRPO, 时序建模

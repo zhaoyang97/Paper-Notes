@@ -13,8 +13,12 @@ tags:
   - "遗传算法优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/diffbench_meets_diffagent_end-to-end_llm-driven_diffusion_ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffBench Meets DiffAgent: End-to-End LLM-Driven Diffusion Acceleration Code Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/diffbench_meets_diffagent_end-to-end_llm-driven_diffusion_ac/](https://papernotes.org/AAAI2026/code_intelligence/diffbench_meets_diffagent_end-to-end_llm-driven_diffusion_ac/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.03178](https://arxiv.org/abs/2601.03178)  
 **代码**: 未公开  

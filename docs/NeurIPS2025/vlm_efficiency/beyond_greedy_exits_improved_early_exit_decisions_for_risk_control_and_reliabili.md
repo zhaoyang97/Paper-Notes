@@ -13,8 +13,12 @@ tags:
   - "自适应阈值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_efficiency/beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Greedy Exits: Improved Early Exit Decisions for Risk Control and Reliability
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_efficiency/beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili/](https://papernotes.org/NeurIPS2025/vlm_efficiency/beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23666](https://arxiv.org/abs/2509.23666)  
 **代码**: 待确认  

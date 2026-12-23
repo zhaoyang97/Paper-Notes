@@ -13,8 +13,12 @@ tags:
   - "以物体为中心"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/metashadow_object-centered_shadow_detection_removal_and_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaShadow: Object-Centered Shadow Detection, Removal, and Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/metashadow_object-centered_shadow_detection_removal_and_synthesis/](https://papernotes.org/CVPR2025/image_generation/metashadow_object-centered_shadow_detection_removal_and_synthesis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.02635](https://arxiv.org/abs/2412.02635)  
 **代码**: 无  

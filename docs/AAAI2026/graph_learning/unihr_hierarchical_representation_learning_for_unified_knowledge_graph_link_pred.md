@@ -15,8 +15,12 @@ tags:
   - "层次化消息传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/unihr_hierarchical_representation_learning_for_unified_knowledge_graph_link_pred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniHR: Hierarchical Representation Learning for Unified Knowledge Graph Link Prediction
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/unihr_hierarchical_representation_learning_for_unified_knowledge_graph_link_pred/](https://papernotes.org/AAAI2026/graph_learning/unihr_hierarchical_representation_learning_for_unified_knowledge_graph_link_pred/)  
 **会议**: AAAI2026 Oral  
 **arXiv**: [2411.07019](https://arxiv.org/abs/2411.07019)  
 **作者**: Zhiqiang Liu, Yin Hua, Mingyang Chen, Yichi Zhang, Zhuo Chen, Lei Liang, Wen Zhang (ZJU)  

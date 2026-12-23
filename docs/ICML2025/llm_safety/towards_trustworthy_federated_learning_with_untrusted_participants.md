@@ -13,8 +13,12 @@ tags:
   - "关联噪声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/towards_trustworthy_federated_learning_with_untrusted_participants/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Trustworthy Federated Learning with Untrusted Participants
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/towards_trustworthy_federated_learning_with_untrusted_participants/](https://papernotes.org/ICML2025/llm_safety/towards_trustworthy_federated_learning_with_untrusted_participants/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.01874](https://arxiv.org/abs/2505.01874)  
 **代码**: 无（论文提及计划公开）  

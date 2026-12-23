@@ -13,8 +13,12 @@ tags:
   - "full-to-partial 蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/generative_diffusion_prior_distillation_for_long-context_knowledge_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Diffusion Prior Distillation for Long-Context Knowledge Transfer
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/generative_diffusion_prior_distillation_for_long-context_knowledge_transfer/](https://papernotes.org/ICLR2026/model_compression/generative_diffusion_prior_distillation_for_long-context_knowledge_transfer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e5tepxQfE1](https://openreview.net/forum?id=e5tepxQfE1)  
 **代码**: 待确认  

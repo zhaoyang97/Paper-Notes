@@ -13,8 +13,12 @@ tags:
   - "去噪器无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/ditch_the_denoiser_emergence_of_noise_robustness_in_self-supervised_learning_fro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ditch the Denoiser: Emergence of Noise Robustness in Self-Supervised Learning from Data Curriculum
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/ditch_the_denoiser_emergence_of_noise_robustness_in_self-supervised_learning_fro/](https://papernotes.org/NeurIPS2025/medical_imaging/ditch_the_denoiser_emergence_of_noise_robustness_in_self-supervised_learning_fro/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12191](https://arxiv.org/abs/2505.12191)  
 **代码**: [https://github.com/wenquanlu/noisy_dinov2](https://github.com/wenquanlu/noisy_dinov2)  

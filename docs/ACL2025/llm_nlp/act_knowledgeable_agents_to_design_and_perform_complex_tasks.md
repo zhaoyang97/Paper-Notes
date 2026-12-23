@@ -13,8 +13,12 @@ tags:
   - "结构化知识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/act_knowledgeable_agents_to_design_and_perform_complex_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACT: Knowledgeable Agents to Design and Perform Complex Tasks
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/act_knowledgeable_agents_to_design_and_perform_complex_tasks/](https://papernotes.org/ACL2025/llm_nlp/act_knowledgeable_agents_to_design_and_perform_complex_tasks/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 其他  

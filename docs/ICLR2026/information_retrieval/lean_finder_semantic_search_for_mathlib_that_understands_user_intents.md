@@ -14,8 +14,12 @@ tags:
   - "代码检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/lean_finder_semantic_search_for_mathlib_that_understands_user_intents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lean Finder: Semantic Search for Mathlib That Understands User Intents
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/lean_finder_semantic_search_for_mathlib_that_understands_user_intents/](https://papernotes.org/ICLR2026/information_retrieval/lean_finder_semantic_search_for_mathlib_that_understands_user_intents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5XNnnbEcu5](https://openreview.net/forum?id=5XNnnbEcu5)  
 **代码/主页**: [https://leanfinder.github.io](https://leanfinder.github.io)  

@@ -12,8 +12,12 @@ tags:
   - "manosphere"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/inducing_lexicons_of_in-group_language_with_socio-temporal_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inducing Lexicons of In-Group Language with Socio-Temporal Context
 
+**网页版**: [https://papernotes.org/ACL2025/others/inducing_lexicons_of_in-group_language_with_socio-temporal_context/](https://papernotes.org/ACL2025/others/inducing_lexicons_of_in-group_language_with_socio-temporal_context/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.19257](https://arxiv.org/abs/2409.19257)  
 **代码**: [GitHub](https://github.com/unimelb-nlp/listn)  

@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/mitigating_intra-_and_inter-modal_forgetting_in_continual_learning_of_unified_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Intra- and Inter-modal Forgetting in Continual Learning of Unified Multimodal Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/mitigating_intra-_and_inter-modal_forgetting_in_continual_learning_of_unified_mu/](https://papernotes.org/NeurIPS2025/image_generation/mitigating_intra-_and_inter-modal_forgetting_in_continual_learning_of_unified_mu/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.03125](https://arxiv.org/abs/2512.03125)  
 **代码**: [GitHub](https://github.com/Christina200/MoDE-official)  

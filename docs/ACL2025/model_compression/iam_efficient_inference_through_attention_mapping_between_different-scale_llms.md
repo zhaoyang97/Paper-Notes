@@ -8,8 +8,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/iam_efficient_inference_through_attention_mapping_between_different-scale_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IAM: Efficient Inference through Attention Mapping between Different-scale LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/iam_efficient_inference_through_attention_mapping_between_different-scale_llms/](https://papernotes.org/ACL2025/model_compression/iam_efficient_inference_through_attention_mapping_between_different-scale_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.11953](https://arxiv.org/abs/2507.11953)  
 **代码**: 无  

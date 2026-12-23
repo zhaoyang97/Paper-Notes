@@ -14,8 +14,12 @@ tags:
   - "几何编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/link_learning_instance-level_knowledge_from_vision-language_models_for_human-obj/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LINK: Learning Instance-level Knowledge from Vision-Language Models for Human-Object Interaction Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/link_learning_instance-level_knowledge_from_vision-language_models_for_human-obj/](https://papernotes.org/ICLR2026/human_understanding/link_learning_instance-level_knowledge_from_vision-language_models_for_human-obj/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CTdweIFocz](https://openreview.net/forum?id=CTdweIFocz)  
 **代码**: 待确认  

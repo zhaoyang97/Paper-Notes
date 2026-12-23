@@ -13,8 +13,12 @@ tags:
   - "安全对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/evorefuse_evolutionary_prompt_optimization_for_evaluation_and_mitigation_of_llm_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoRefuse: Evolutionary Prompt Optimization for Evaluation and Mitigation of LLM Over-Refusal to Pseudo-Malicious Instructions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/evorefuse_evolutionary_prompt_optimization_for_evaluation_and_mitigation_of_llm_/](https://papernotes.org/NeurIPS2025/llm_alignment/evorefuse_evolutionary_prompt_optimization_for_evaluation_and_mitigation_of_llm_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23473](https://arxiv.org/abs/2505.23473)  
 **代码**: https://github.com/FishT0ucher/EVOREFUSE  

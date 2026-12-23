@@ -13,8 +13,12 @@ tags:
   - "非同步相机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Gaussian Scene Reconstruction from Unsynchronized Videos
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/](https://papernotes.org/AAAI2026/3d_reconstruction/dynamic_gaussian_scene_reconstruction_from_unsynchronized_videos/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11175](https://arxiv.org/abs/2511.11175)  
 **代码**: 无  

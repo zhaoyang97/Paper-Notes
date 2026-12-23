@@ -13,8 +13,12 @@ tags:
   - "算法步骤评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/rpm-mcts_knowledge-retrieval_as_process_reward_model_with_monte_carlo_tree_searc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RPM-MCTS: Knowledge-Retrieval as Process Reward Model with Monte Carlo Tree Search for Code Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/rpm-mcts_knowledge-retrieval_as_process_reward_model_with_monte_carlo_tree_searc/](https://papernotes.org/AAAI2026/llm_reasoning/rpm-mcts_knowledge-retrieval_as_process_reward_model_with_monte_carlo_tree_searc/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.19895](https://arxiv.org/abs/2511.19895)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "高光谱图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/learning_exhaustive_correlation_for_spectral_super-resolution_where_spatial-spec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Exhaustive Correlation for Spectral Super-Resolution: Where Spatial-Spectral Attention Meets Linear Dependence
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/learning_exhaustive_correlation_for_spectral_super-resolution_where_spatial-spec/](https://papernotes.org/ECCV2024/image_restoration/learning_exhaustive_correlation_for_spectral_super-resolution_where_spatial-spec/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.12833](https://arxiv.org/abs/2312.12833)  
 **代码**: 待公开  

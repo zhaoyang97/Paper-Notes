@@ -14,8 +14,12 @@ tags:
   - "真实信息量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/dd-ranking_rethinking_the_evaluation_of_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DD-Ranking: Rethinking the Evaluation of Dataset Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/dd-ranking_rethinking_the_evaluation_of_dataset_distillation/](https://papernotes.org/NeurIPS2026/model_compression/dd-ranking_rethinking_the_evaluation_of_dataset_distillation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.13300](https://arxiv.org/abs/2505.13300)  
 **代码**: [https://github.com/NUS-HPC-AI-Lab/DD-Ranking.git](https://github.com/NUS-HPC-AI-Lab/DD-Ranking.git)  

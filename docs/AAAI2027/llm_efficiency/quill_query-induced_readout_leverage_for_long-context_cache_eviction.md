@@ -13,8 +13,12 @@ tags:
   - "随机特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/](https://papernotes.org/AAAI2027/llm_efficiency/quill_query-induced_readout_leverage_for_long-context_cache_eviction/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.08713](https://arxiv.org/abs/2612.08713)  
 **代码**: [https://github.com/nguyenngocbaocmt02/QUILL](https://github.com/nguyenngocbaocmt02/QUILL)  

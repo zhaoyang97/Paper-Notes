@@ -13,8 +13,12 @@ tags:
   - "自适应融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/hymoerec_hybrid_mixture-of-experts_for_sequential_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyMoERec: Hybrid Mixture-of-Experts for Sequential Recommendation
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/hymoerec_hybrid_mixture-of-experts_for_sequential_recommendation/](https://papernotes.org/AAAI2026/recommender/hymoerec_hybrid_mixture-of-experts_for_sequential_recommendation/)  
 **会议**: AAAI 2026 (Student Abstract)  
 **arXiv**: [2511.06388](https://arxiv.org/abs/2511.06388)  
 **代码**: 无  

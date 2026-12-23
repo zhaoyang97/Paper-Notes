@@ -13,8 +13,12 @@ tags:
   - "错误分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/errorradar_benchmarking_complex_mathematical_reasoning_of_multimodal_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ErrorRadar: Benchmarking Complex Mathematical Reasoning of Multimodal Large Language Models Via Error Detection
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/errorradar_benchmarking_complex_mathematical_reasoning_of_multimodal_large_langu/](https://papernotes.org/ACL2026/vlm_reasoning/errorradar_benchmarking_complex_mathematical_reasoning_of_multimodal_large_langu/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2410.04509](https://arxiv.org/abs/2410.04509)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "轮次控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Conversational Dynamics in Full-Duplex Spoken Models through Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/](https://papernotes.org/NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.07148](https://arxiv.org/abs/2607.07148)  
 **OpenReview**: [https://openreview.net/forum?id=Xv1Cz6907L](https://openreview.net/forum?id=Xv1Cz6907L)  

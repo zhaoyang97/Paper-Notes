@@ -13,8 +13,12 @@ tags:
   - "隐私基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/redacbench_can_ai_erase_your_secrets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RedacBench: Can AI Erase Your Secrets?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/redacbench_can_ai_erase_your_secrets/](https://papernotes.org/ICLR2026/llm_evaluation/redacbench_can_ai_erase_your_secrets/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wf73W2xatC](https://openreview.net/forum?id=wf73W2xatC)  
 **代码**: 待确认（提供 web playground：https://hyunjunian.github.io/redaction-playground/）  

@@ -13,8 +13,12 @@ tags:
   - "触觉交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PressTrack-HMR: Pressure-Based Top-Down Multi-Person Global Human Mesh Recovery
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/](https://papernotes.org/AAAI2026/human_understanding/presstrack-hmr_pressure-based_top-down_multi-person_global_human_mesh_recovery/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09147](https://arxiv.org/abs/2511.09147)  
 **代码**: [github.com/Jiayue-Yuan/PressTrack-HMR](https://github.com/Jiayue-Yuan/PressTrack-HMR)  

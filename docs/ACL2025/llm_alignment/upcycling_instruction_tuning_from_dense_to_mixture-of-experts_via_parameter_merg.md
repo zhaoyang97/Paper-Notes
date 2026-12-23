@@ -13,8 +13,12 @@ tags:
   - "路由初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/upcycling_instruction_tuning_from_dense_to_mixture-of-experts_via_parameter_merg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Upcycling Instruction Tuning from Dense to Mixture-of-Experts via Parameter Merging
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/upcycling_instruction_tuning_from_dense_to_mixture-of-experts_via_parameter_merg/](https://papernotes.org/ACL2025/llm_alignment/upcycling_instruction_tuning_from_dense_to_mixture-of-experts_via_parameter_merg/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.01610](https://arxiv.org/abs/2410.01610)  
 **代码**: 无  

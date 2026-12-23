@@ -13,8 +13,12 @@ tags:
   - "交互式系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/magicquill_v2_precise_and_interactive_image_editing_with_layered_visual_cues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagicQuill V2: Precise and Interactive Image Editing with Layered Visual Cues
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/magicquill_v2_precise_and_interactive_image_editing_with_layered_visual_cues/](https://papernotes.org/CVPR2026/image_generation/magicquill_v2_precise_and_interactive_image_editing_with_layered_visual_cues/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_MagicQuill_V2_Precise_and_Interactive_Image_Editing_with_Layered_Visual_CVPR_2026_paper.html)  
 **代码**: 待确认（仅有项目页 demo）  

@@ -13,8 +13,12 @@ tags:
   - "冷启动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/gthinker_towards_general_multimodal_reasoning_via_cue-guided_rethinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GThinker: Towards General Multimodal Reasoning via Cue-Guided Rethinking
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/gthinker_towards_general_multimodal_reasoning_via_cue-guided_rethinking/](https://papernotes.org/CVPR2026/vlm_reasoning/gthinker_towards_general_multimodal_reasoning_via_cue-guided_rethinking/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhan_GThinker_Towards_General_Multimodal_Reasoning_via_Cue-Guided_Rethinking_CVPR_2026_paper.html)  
 **代码**: https://github.com/jefferyZhan/GThinker (有)  

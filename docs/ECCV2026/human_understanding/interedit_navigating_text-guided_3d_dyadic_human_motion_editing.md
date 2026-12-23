@@ -13,8 +13,12 @@ tags:
   - "DCT频域对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/interedit_navigating_text-guided_3d_dyadic_human_motion_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterEdit: Navigating Text-Guided 3D Dyadic Human Motion Editing
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/interedit_navigating_text-guided_3d_dyadic_human_motion_editing/](https://papernotes.org/ECCV2026/human_understanding/interedit_navigating_text-guided_3d_dyadic_human_motion_editing/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.13082](https://arxiv.org/abs/2603.13082)  
 **代码**: [https://github.com/YNG916/InterEdit](https://github.com/YNG916/InterEdit)  

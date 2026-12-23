@@ -13,8 +13,12 @@ tags:
   - "Gaussian选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/spatialsplat_efficient_semantic_3d_from_sparse_unposed_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialSplat: Efficient Semantic 3D from Sparse Unposed Images
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/spatialsplat_efficient_semantic_3d_from_sparse_unposed_images/](https://papernotes.org/ICCV2025/3d_understanding/spatialsplat_efficient_semantic_3d_from_sparse_unposed_images/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.23044](https://arxiv.org/abs/2505.23044)  
 **代码**: [GitHub](https://github.com/shengyu724/SpatialSplat)  

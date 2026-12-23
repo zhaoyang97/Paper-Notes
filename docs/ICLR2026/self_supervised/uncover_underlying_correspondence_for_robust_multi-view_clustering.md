@@ -13,8 +13,12 @@ tags:
   - "鲁棒表征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/uncover_underlying_correspondence_for_robust_multi-view_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncover Underlying Correspondence for Robust Multi-view Clustering
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/uncover_underlying_correspondence_for_robust_multi-view_clustering/](https://papernotes.org/ICLR2026/self_supervised/uncover_underlying_correspondence_for_robust_multi-view_clustering/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a4S1nQay3b](https://openreview.net/forum?id=a4S1nQay3b)  
 **代码**: https://github.com/XLearning-SCU/2026-ICLR-CorreGen  

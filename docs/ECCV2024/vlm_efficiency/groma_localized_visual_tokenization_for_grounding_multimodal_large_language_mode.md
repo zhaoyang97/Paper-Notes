@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/vlm_efficiency/groma_localized_visual_tokenization_for_grounding_multimodal_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Groma: Localized Visual Tokenization for Grounding Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ECCV2024/vlm_efficiency/groma_localized_visual_tokenization_for_grounding_multimodal_large_language_mode/](https://papernotes.org/ECCV2024/vlm_efficiency/groma_localized_visual_tokenization_for_grounding_multimodal_large_language_mode/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.13013](https://arxiv.org/abs/2404.13013)  
 **代码**: [https://groma-mllm.github.io/](https://groma-mllm.github.io/)  

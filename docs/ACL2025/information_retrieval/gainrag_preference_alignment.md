@@ -13,8 +13,12 @@ tags:
   - "段落选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/gainrag_preference_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GainRAG: Preference Alignment in Retrieval-Augmented Generation through Gain Signal Synthesis
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/gainrag_preference_alignment/](https://papernotes.org/ACL2025/information_retrieval/gainrag_preference_alignment/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.18710](https://arxiv.org/abs/2505.18710)  
 **代码**: [https://github.com/liunian-Jay/GainRAG](https://github.com/liunian-Jay/GainRAG)  

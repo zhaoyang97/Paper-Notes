@@ -13,8 +13,12 @@ tags:
   - "锐度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/gradient_descent_with_large_step_size_restores_symmetry_in_deep_linear_networks_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Descent with Large Step Size Restores Symmetry in Deep Linear Networks with Multi-Pathway
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/gradient_descent_with_large_step_size_restores_symmetry_in_deep_linear_networks_/](https://papernotes.org/ICML2026/optimization/gradient_descent_with_large_step_size_restores_symmetry_in_deep_linear_networks_/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.05219](https://arxiv.org/abs/2606.05219)  
 **代码**: 待确认  

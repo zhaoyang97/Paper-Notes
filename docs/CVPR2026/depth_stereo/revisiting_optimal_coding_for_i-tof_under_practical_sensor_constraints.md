@@ -13,8 +13,12 @@ tags:
   - "互斥多抽头"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Optimal Coding for I-ToF under Practical Sensor Constraints
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/](https://papernotes.org/CVPR2026/depth_stereo/revisiting_optimal_coding_for_i-tof_under_practical_sensor_constraints/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Revisiting_Optimal_Coding_for_I-ToF_under_Practical_Sensor_Constraints_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "reference-frame strategy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/matanyone_2_scaling_video_matting_via_a_learned_quality_evaluator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatAnyone 2: Scaling Video Matting via a Learned Quality Evaluator
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/matanyone_2_scaling_video_matting_via_a_learned_quality_evaluator/](https://papernotes.org/CVPR2026/segmentation/matanyone_2_scaling_video_matting_via_a_learned_quality_evaluator/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.11782](https://arxiv.org/abs/2512.11782)  
 **代码**: [项目主页](https://pq-yang.github.io/projects/MatAnyone2/)  

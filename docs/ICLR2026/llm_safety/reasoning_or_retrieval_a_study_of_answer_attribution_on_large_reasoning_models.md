@@ -15,8 +15,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/reasoning_or_retrieval_a_study_of_answer_attribution_on_large_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning or Retrieval? A Study of Answer Attribution on Large Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/reasoning_or_retrieval_a_study_of_answer_attribution_on_large_reasoning_models/](https://papernotes.org/ICLR2026/llm_safety/reasoning_or_retrieval_a_study_of_answer_attribution_on_large_reasoning_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.24156](https://arxiv.org/abs/2509.24156)  
 **代码**: [ZJUWYH/FARL](https://github.com/ZJUWYH/FARL)  

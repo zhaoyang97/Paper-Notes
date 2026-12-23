@@ -13,8 +13,12 @@ tags:
   - "策略熵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/cgl_advancing_continual_gui_learning_via_reinforcement_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CGL: Advancing Continual GUI Learning via Reinforcement Fine-Tuning
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/cgl_advancing_continual_gui_learning_via_reinforcement_fine-tuning/](https://papernotes.org/CVPR2026/llm_agent/cgl_advancing_continual_gui_learning_via_reinforcement_fine-tuning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yao_CGL_Advancing_Continual_GUI_Learning_via_Reinforcement_Fine-Tuning_CVPR_2026_paper.html)  
 **代码**: 论文称将开源（benchmark / code / model），尚未给出仓库地址  

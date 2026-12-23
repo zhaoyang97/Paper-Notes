@@ -13,8 +13,12 @@ tags:
   - "多场景 VQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/multimodal_continual_learning_with_mllms_from_multi-scenario_perspectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Continual Learning with MLLMs from Multi-scenario Perspectives
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/multimodal_continual_learning_with_mllms_from_multi-scenario_perspectives/](https://papernotes.org/ICML2026/multimodal_vlm/multimodal_continual_learning_with_mllms_from_multi-scenario_perspectives/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.18507](https://arxiv.org/abs/2511.18507)  
 **代码**: 数据集发布在 [huggingface.co/datasets/Kaij00/MSVQA](https://huggingface.co/datasets/Kaij00/MSVQA)  

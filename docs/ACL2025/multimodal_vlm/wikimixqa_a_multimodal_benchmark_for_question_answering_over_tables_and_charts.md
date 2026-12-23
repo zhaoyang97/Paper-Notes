@@ -15,8 +15,12 @@ tags:
   - "跨模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/wikimixqa_a_multimodal_benchmark_for_question_answering_over_tables_and_charts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WikiMixQA: A Multimodal Benchmark for Question Answering over Tables and Charts
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/wikimixqa_a_multimodal_benchmark_for_question_answering_over_tables_and_charts/](https://papernotes.org/ACL2025/multimodal_vlm/wikimixqa_a_multimodal_benchmark_for_question_answering_over_tables_and_charts/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.15594](https://arxiv.org/abs/2506.15594)  
 **代码**: [GitHub](https://github.com/negar-foroutan/WikiMixQA)  

@@ -12,8 +12,12 @@ tags:
   - "电商支付"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/reinforcement_learning/llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Enhanced Self-Evolving Reinforcement Learning for Multi-Step E-Commerce Payment Fraud Risk Detection
 
+**网页版**: [https://papernotes.org/ACL2025/reinforcement_learning/llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym/](https://papernotes.org/ACL2025/reinforcement_learning/llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym/)  
 **会议**: ACL 2025  
 **arXiv**: [2509.18719](https://arxiv.org/abs/2509.18719)  
 **代码**: 无  

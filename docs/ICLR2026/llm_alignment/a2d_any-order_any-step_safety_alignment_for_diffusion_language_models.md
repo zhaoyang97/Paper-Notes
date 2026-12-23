@@ -12,8 +12,12 @@ tags:
   - "jailbreak"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/a2d_any-order_any-step_safety_alignment_for_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A2D: Any-Order, Any-Step Safety Alignment for Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/a2d_any-order_any-step_safety_alignment_for_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_alignment/a2d_any-order_any-step_safety_alignment_for_diffusion_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23286](https://arxiv.org/abs/2509.23286)  
 **代码**: 有  

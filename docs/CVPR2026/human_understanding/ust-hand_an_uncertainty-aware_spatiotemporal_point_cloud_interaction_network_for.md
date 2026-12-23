@@ -13,8 +13,12 @@ tags:
   - "时空注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UST-Hand: An Uncertainty-aware Spatiotemporal Point Cloud Interaction Network for 3D Self-supervised Hand Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/](https://papernotes.org/CVPR2026/human_understanding/ust-hand_an_uncertainty-aware_spatiotemporal_point_cloud_interaction_network_for/)  
 **会议**: CVPR2026  
 **arXiv**: [2605.17742](https://arxiv.org/abs/2605.17742)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "GRMHD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/from_black_hole_to_galaxy_neural_operator_framework_for_accretion_and_feedback_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Black Hole to Galaxy: Neural Operator Framework for Accretion and Feedback Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/from_black_hole_to_galaxy_neural_operator_framework_for_accretion_and_feedback_d/](https://papernotes.org/NeurIPS2025/physics/from_black_hole_to_galaxy_neural_operator_framework_for_accretion_and_feedback_d/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.01576](https://arxiv.org/abs/2512.01576)  
 **代码**: 无  

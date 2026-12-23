@@ -13,8 +13,12 @@ tags:
   - "Sharpness-Aware Minimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/on_the_learning_dynamics_of_two-layer_linear_networks_with_label_noise_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Learning Dynamics of Two-Layer Linear Networks with Label Noise SGD
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/on_the_learning_dynamics_of_two-layer_linear_networks_with_label_noise_sgd/](https://papernotes.org/AAAI2026/optimization/on_the_learning_dynamics_of_two-layer_linear_networks_with_label_noise_sgd/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2603.10397](https://arxiv.org/abs/2603.10397)  
 **代码**: [https://github.com/a-usually/Label-Noise-SGD](https://github.com/a-usually/Label-Noise-SGD)  

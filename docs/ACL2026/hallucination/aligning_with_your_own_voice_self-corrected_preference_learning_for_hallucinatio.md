@@ -13,8 +13,12 @@ tags:
   - "分布对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/aligning_with_your_own_voice_self-corrected_preference_learning_for_hallucinatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning with Your Own Voice: Self-Corrected Preference Learning for Hallucination Mitigation in LVLMs
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/aligning_with_your_own_voice_self-corrected_preference_learning_for_hallucinatio/](https://papernotes.org/ACL2026/hallucination/aligning_with_your_own_voice_self-corrected_preference_learning_for_hallucinatio/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.24395](https://arxiv.org/abs/2604.24395)  
 **代码**: 无  

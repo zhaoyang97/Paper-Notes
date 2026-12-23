@@ -13,8 +13,12 @@ tags:
   - "语义分组"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/robust_audio-visual_segmentation_via_audio-guided_visual_convergent_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Audio-Visual Segmentation via Audio-Guided Visual Convergent Alignment
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/robust_audio-visual_segmentation_via_audio-guided_visual_convergent_alignment/](https://papernotes.org/CVPR2025/segmentation/robust_audio-visual_segmentation_via_audio-guided_visual_convergent_alignment/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12847](https://arxiv.org/abs/2503.12847)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "隐式神经表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/physically-grounded_turbulence_mitigation_with_frame-shared_degradation_paramete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physically-Grounded Turbulence Mitigation with Frame-Shared Degradation Parameters
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/physically-grounded_turbulence_mitigation_with_frame-shared_degradation_paramete/](https://papernotes.org/CVPR2026/image_restoration/physically-grounded_turbulence_mitigation_with_frame-shared_degradation_paramete/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Physically-Grounded_Turbulence_Mitigation_with_Frame-Shared_Degradation_Parameters_CVPR_2026_paper.html)  
 **代码**: 无  

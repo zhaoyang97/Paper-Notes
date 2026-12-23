@@ -13,8 +13,12 @@ tags:
   - "quantile treatment effect"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/direct_doubly_robust_estimation_of_conditional_quantile_contrasts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direct Doubly Robust Estimation of Conditional Quantile Contrasts
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/direct_doubly_robust_estimation_of_conditional_quantile_contrasts/](https://papernotes.org/ICLR2026/causal_inference/direct_doubly_robust_estimation_of_conditional_quantile_contrasts/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19666](https://arxiv.org/abs/2601.19666)  
 **代码**: 补充材料中提供复现代码  

@@ -14,8 +14,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/unlocking_recursive_thinking_of_llms_alignment_via_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Recursive Thinking of LLMs: Alignment via Refinement
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/unlocking_recursive_thinking_of_llms_alignment_via_refinement/](https://papernotes.org/ACL2025/llm_nlp/unlocking_recursive_thinking_of_llms_alignment_via_refinement/)  
 **会议**: ACL2025  
 **arXiv**: [2506.06009](https://arxiv.org/abs/2506.06009)  
 **代码**: [Banner-Z/AvR](https://github.com/Banner-Z/AvR)  

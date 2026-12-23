@@ -13,8 +13,12 @@ tags:
   - "视频检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/mobileviclip_an_efficient_video-text_model_for_mobile_devices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileViCLIP: An Efficient Video-Text Model for Mobile Devices
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/mobileviclip_an_efficient_video-text_model_for_mobile_devices/](https://papernotes.org/ICCV2025/video_understanding/mobileviclip_an_efficient_video-text_model_for_mobile_devices/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.07312](https://arxiv.org/abs/2508.07312)  
 **代码**: [https://github.com/MCG-NJU/MobileViCLIP](https://github.com/MCG-NJU/MobileViCLIP)  

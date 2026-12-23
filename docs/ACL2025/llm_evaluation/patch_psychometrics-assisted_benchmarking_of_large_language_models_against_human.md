@@ -13,8 +13,12 @@ tags:
   - "benchmarking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/patch_psychometrics-assisted_benchmarking_of_large_language_models_against_human/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PATCH: Psychometrics-Assisted Benchmarking of LLMs Against Human Populations
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/patch_psychometrics-assisted_benchmarking_of_large_language_models_against_human/](https://papernotes.org/ACL2025/llm_evaluation/patch_psychometrics-assisted_benchmarking_of_large_language_models_against_human/)  
 **会议**: ACL 2025  
 **arXiv**: [2404.01799](https://arxiv.org/abs/2404.01799)  
 **代码**: 无  

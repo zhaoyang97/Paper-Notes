@@ -13,8 +13,12 @@ tags:
   - "关键点匹配评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flowfixer_towards_detail-preserving_subject-driven_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowFixer: Towards Detail-Preserving Subject-Driven Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flowfixer_towards_detail-preserving_subject-driven_generation/](https://papernotes.org/CVPR2026/image_generation/flowfixer_towards_detail-preserving_subject-driven_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jun_FlowFixer_Towards_Detail-Preserving_Subject-Driven_Generation_CVPR_2026_paper.html)  
 **代码**: 无  

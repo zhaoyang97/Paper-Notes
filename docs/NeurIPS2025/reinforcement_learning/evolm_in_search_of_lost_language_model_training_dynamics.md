@@ -13,8 +13,12 @@ tags:
   - "SFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/evolm_in_search_of_lost_language_model_training_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoLM: In Search of Lost Language Model Training Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/evolm_in_search_of_lost_language_model_training_dynamics/](https://papernotes.org/NeurIPS2025/reinforcement_learning/evolm_in_search_of_lost_language_model_training_dynamics/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2506.16029](https://arxiv.org/abs/2506.16029)  
 **代码**: 有（模型、数据、训练和评估 pipeline 全部开源）  

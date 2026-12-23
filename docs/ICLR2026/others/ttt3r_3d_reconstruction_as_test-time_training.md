@@ -13,8 +13,12 @@ tags:
   - "自适应学习率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/ttt3r_3d_reconstruction_as_test-time_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTT3R: 3D Reconstruction as Test-Time Training
 
+**网页版**: [https://papernotes.org/ICLR2026/others/ttt3r_3d_reconstruction_as_test-time_training/](https://papernotes.org/ICLR2026/others/ttt3r_3d_reconstruction_as_test-time_training/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aMs6FtNaY5](https://openreview.net/forum?id=aMs6FtNaY5)  
 **代码**: https://rover-xingyu.github.io/TTT3R  

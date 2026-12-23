@@ -13,8 +13,12 @@ tags:
   - "特权信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/teaching_molecular_dynamics_to_a_non-autoregressive_ionic_transport_predictor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching Molecular Dynamics to a Non-Autoregressive Ionic Transport Predictor
 
+**网页版**: [https://papernotes.org/ICML2026/physics/teaching_molecular_dynamics_to_a_non-autoregressive_ionic_transport_predictor/](https://papernotes.org/ICML2026/physics/teaching_molecular_dynamics_to_a_non-autoregressive_ionic_transport_predictor/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09311](https://arxiv.org/abs/2605.09311)  
 **代码**: https://github.com/jykim-git/MD.git (有)  

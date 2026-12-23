@@ -13,8 +13,12 @@ tags:
   - "大语言模型推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Draft in Parallel, Condition Through Depth: Adjacent Causal Injection for Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/](https://papernotes.org/ICLR2027/llm_efficiency/draft_in_parallel_condition_through_depth_adjacent_causal_injection_for_speculat/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36173](https://arxiv.org/abs/2609.36173)  
 **OpenReview**: [https://openreview.net/forum?id=FYP80cTIdc](https://openreview.net/forum?id=FYP80cTIdc)  

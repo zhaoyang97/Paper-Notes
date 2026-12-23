@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/open-vocabulary_bev_segmentation_with_3d-aware_geometric_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-Vocabulary BEV Segmentation with 3D-Aware Geometric Constraints
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/open-vocabulary_bev_segmentation_with_3d-aware_geometric_constraints/](https://papernotes.org/ECCV2026/autonomous_driving/open-vocabulary_bev_segmentation_with_3d-aware_geometric_constraints/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.24353](https://arxiv.org/abs/2606.24353)  
 **代码**: 待确认  

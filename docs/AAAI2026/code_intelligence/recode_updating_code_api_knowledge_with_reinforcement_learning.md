@@ -13,8 +13,12 @@ tags:
   - "版本迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/recode_updating_code_api_knowledge_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCode: Updating Code API Knowledge with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/recode_updating_code_api_knowledge_with_reinforcement_learning/](https://papernotes.org/AAAI2026/code_intelligence/recode_updating_code_api_knowledge_with_reinforcement_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.20495](https://arxiv.org/abs/2506.20495)  
 **代码**: [https://github.com/zjunlp/ReCode](https://github.com/zjunlp/ReCode)  

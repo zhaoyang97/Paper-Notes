@@ -13,8 +13,12 @@ tags:
   - "偏微分方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/saot_an_enhanced_locality-aware_spectral_transformer_for_solving_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAOT: An Enhanced Locality-Aware Spectral Transformer for Solving PDEs
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/saot_an_enhanced_locality-aware_spectral_transformer_for_solving_pdes/](https://papernotes.org/AAAI2026/physics/saot_an_enhanced_locality-aware_spectral_transformer_for_solving_pdes/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18777](https://arxiv.org/abs/2511.18777)  
 **代码**: [https://github.com/chenhong-zhou/SAOT](https://github.com/chenhong-zhou/SAOT)  

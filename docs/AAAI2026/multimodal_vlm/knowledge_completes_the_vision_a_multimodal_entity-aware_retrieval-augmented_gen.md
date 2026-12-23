@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/knowledge_completes_the_vision_a_multimodal_entity-aware_retrieval-augmented_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Completes the Vision: A Multimodal Entity-aware Retrieval-Augmented Generation Framework for News Image Captioning
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/knowledge_completes_the_vision_a_multimodal_entity-aware_retrieval-augmented_gen/](https://papernotes.org/AAAI2026/multimodal_vlm/knowledge_completes_the_vision_a_multimodal_entity-aware_retrieval-augmented_gen/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.21002](https://arxiv.org/abs/2511.21002)  
 **代码**: [https://github.com/youxiaoxing/MERGE](https://github.com/youxiaoxing/MERGE)  

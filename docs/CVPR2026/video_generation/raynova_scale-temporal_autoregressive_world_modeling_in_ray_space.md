@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RayNova: Scale-Temporal Autoregressive World Modeling in Ray Space
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/](https://papernotes.org/CVPR2026/video_generation/raynova_scale-temporal_autoregressive_world_modeling_in_ray_space/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20685](https://arxiv.org/abs/2602.20685)  
 **作者**: Yichen Xie, Chensheng Peng, Mazen Abdelfattah, Yihan Hu 等 (Applied Intuition, UC Berkeley)  

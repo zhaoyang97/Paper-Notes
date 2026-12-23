@@ -12,8 +12,12 @@ tags:
   - "geometric feature"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegPoint: Segment Any Point Cloud via Large Language Model
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/](https://papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13761](https://arxiv.org/abs/2407.13761)  
 **代码**: [https://heshuting555.github.io/SegPoint](https://heshuting555.github.io/SegPoint)  

@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/agentv-rl_scaling_reward_modeling_with_agentic_verifier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentV-RL: Scaling Reward Modeling with Agentic Verifier
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/agentv-rl_scaling_reward_modeling_with_agentic_verifier/](https://papernotes.org/ACL2026/llm_alignment/agentv-rl_scaling_reward_modeling_with_agentic_verifier/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.16004](https://arxiv.org/abs/2604.16004)  
 **代码**: 有 (GitHub)  

@@ -13,8 +13,12 @@ tags:
   - "细粒度视觉推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/visual-advantage_on-policy_distillation_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual-Advantage On-Policy Distillation for Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/visual-advantage_on-policy_distillation_for_vision-language_models/](https://papernotes.org/NeurIPS2026/multimodal_vlm/visual-advantage_on-policy_distillation_for_vision-language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21924](https://arxiv.org/abs/2605.21924)  
 **领域**: 多模态 VLM  

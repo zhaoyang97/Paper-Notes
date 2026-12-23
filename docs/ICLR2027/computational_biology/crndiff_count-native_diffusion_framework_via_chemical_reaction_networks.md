@@ -13,8 +13,12 @@ tags:
   - "稀有细胞群生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/crndiff_count-native_diffusion_framework_via_chemical_reaction_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRNDiff: Count-Native Diffusion Framework via Chemical Reaction Networks
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/crndiff_count-native_diffusion_framework_via_chemical_reaction_networks/](https://papernotes.org/ICLR2027/computational_biology/crndiff_count-native_diffusion_framework_via_chemical_reaction_networks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.31149](https://arxiv.org/abs/2609.31149)  
 **OpenReview**: [https://openreview.net/forum?id=MIu0NmpXXq](https://openreview.net/forum?id=MIu0NmpXXq)  

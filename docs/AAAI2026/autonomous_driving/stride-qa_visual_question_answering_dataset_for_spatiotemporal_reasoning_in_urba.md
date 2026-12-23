@@ -13,8 +13,12 @@ tags:
   - "VLM微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/stride-qa_visual_question_answering_dataset_for_spatiotemporal_reasoning_in_urba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRIDE-QA: Visual Question Answering Dataset for Spatiotemporal Reasoning in Urban Driving Scenes
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/stride-qa_visual_question_answering_dataset_for_spatiotemporal_reasoning_in_urba/](https://papernotes.org/AAAI2026/autonomous_driving/stride-qa_visual_question_answering_dataset_for_spatiotemporal_reasoning_in_urba/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.10427](https://arxiv.org/abs/2508.10427)  
 **代码**: [turingmotors/stride-qa](https://turingmotors.github.io/stride-qa/)  

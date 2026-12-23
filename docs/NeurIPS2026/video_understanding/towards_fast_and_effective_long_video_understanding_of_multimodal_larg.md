@@ -13,8 +13,12 @@ tags:
   - "3-sigma原则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/towards_fast_and_effective_long_video_understanding_of_multimodal_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Fast and Effective Long Video Understanding of Multimodal Large Language Models via Adaptive Quasi-Gaussian Sampling
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/towards_fast_and_effective_long_video_understanding_of_multimodal_larg/](https://papernotes.org/NeurIPS2026/video_understanding/towards_fast_and_effective_long_video_understanding_of_multimodal_larg/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.24187](https://arxiv.org/abs/2606.24187)  
 **代码**: [https://github.com/Zkayovo-xmu/AdaQ](https://github.com/Zkayovo-xmu/AdaQ)  

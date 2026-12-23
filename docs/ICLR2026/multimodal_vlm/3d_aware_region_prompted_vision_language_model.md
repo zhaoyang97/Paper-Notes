@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/3d_aware_region_prompted_vision_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SR-3D: 3D-Aware Region Prompted Vision Language Model
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/3d_aware_region_prompted_vision_language_model/](https://papernotes.org/ICLR2026/multimodal_vlm/3d_aware_region_prompted_vision_language_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=GTpf2NuwtR](https://openreview.net/forum?id=GTpf2NuwtR)  
 **代码**: [项目页](https://www.anjiecheng.me/sr3d)  

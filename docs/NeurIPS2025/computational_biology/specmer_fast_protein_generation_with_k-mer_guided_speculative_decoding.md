@@ -13,8 +13,12 @@ tags:
   - "批量选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/specmer_fast_protein_generation_with_k-mer_guided_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpecMER: Fast Protein Generation with K-mer Guided Speculative Decoding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/specmer_fast_protein_generation_with_k-mer_guided_speculative_decoding/](https://papernotes.org/NeurIPS2025/computational_biology/specmer_fast_protein_generation_with_k-mer_guided_speculative_decoding/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.21689](https://arxiv.org/abs/2509.21689)  
 **代码**: [https://github.com/amirgroup-codes/SpecMER.git](https://github.com/amirgroup-codes/SpecMER.git)  

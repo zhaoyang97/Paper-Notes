@@ -13,8 +13,12 @@ tags:
   - "部署反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/arcadia_toward_a_full-lifecycle_framework_for_embodied_lifelong_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Arcadia: Toward a Full-Lifecycle Framework for Embodied Lifelong Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/arcadia_toward_a_full-lifecycle_framework_for_embodied_lifelong_learning/](https://papernotes.org/CVPR2026/robotics/arcadia_toward_a_full-lifecycle_framework_for_embodied_lifelong_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Arcadia_Toward_a_Full-Lifecycle_Framework_for_Embodied_Lifelong_Learning_CVPR_2026_paper.html)  
 **代码**: 论文称开源标准化评测接口，但正文未给出明确仓库链接 ⚠️ 以原文为准  

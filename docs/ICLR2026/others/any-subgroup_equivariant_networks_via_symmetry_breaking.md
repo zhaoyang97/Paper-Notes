@@ -12,8 +12,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/any-subgroup_equivariant_networks_via_symmetry_breaking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any-Subgroup Equivariant Networks via Symmetry Breaking
 
+**网页版**: [https://papernotes.org/ICLR2026/others/any-subgroup_equivariant_networks_via_symmetry_breaking/](https://papernotes.org/ICLR2026/others/any-subgroup_equivariant_networks_via_symmetry_breaking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jz3d7nvtGz](https://openreview.net/forum?id=jz3d7nvtGz)  
 **代码**: https://github.com/amgoel21/perm_equivariance_graph_formulation  

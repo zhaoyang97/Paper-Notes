@@ -12,8 +12,12 @@ tags:
   - "训练专用蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/camgeo_sparse_camera-conditioned_image-to-video_generation_with_3d_geometry_prio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CamGeo: Sparse Camera-Conditioned Image-to-Video Generation with 3D Geometry Prior
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/camgeo_sparse_camera-conditioned_image-to-video_generation_with_3d_geometry_prio/](https://papernotes.org/ICML2026/video_generation/camgeo_sparse_camera-conditioned_image-to-video_generation_with_3d_geometry_prio/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30895](https://arxiv.org/abs/2605.30895)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "策略梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/deepprooflog_efficient_proving_in_deep_stochastic_logic_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepProofLog: Efficient Proving in Deep Stochastic Logic Programs
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/deepprooflog_efficient_proving_in_deep_stochastic_logic_programs/](https://papernotes.org/AAAI2026/reinforcement_learning/deepprooflog_efficient_proving_in_deep_stochastic_logic_programs/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.08581](https://arxiv.org/abs/2511.08581)  
 **代码**: [DeepProofLog/DPrL-AAAI](https://github.com/DeepProofLog/DPrL-AAAI)  

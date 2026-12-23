@@ -13,8 +13,12 @@ tags:
   - "离散优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Claudini: Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/](https://papernotes.org/NeurIPS2026/llm_safety/claudini_autoresearch_discovers_state_of_the_art_adversarial_attack_algorithms_f/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.24511](https://arxiv.org/abs/2603.24511)  
 **代码**: [https://github.com/romovpa/claudini](https://github.com/romovpa/claudini)  

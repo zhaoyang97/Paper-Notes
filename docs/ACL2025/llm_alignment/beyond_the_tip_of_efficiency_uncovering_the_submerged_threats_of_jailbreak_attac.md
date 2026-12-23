@@ -13,8 +13,12 @@ tags:
   - "安全评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/beyond_the_tip_of_efficiency_uncovering_the_submerged_threats_of_jailbreak_attac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Tip of Efficiency: Uncovering the Submerged Threats of Jailbreak Attacks in Small Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/beyond_the_tip_of_efficiency_uncovering_the_submerged_threats_of_jailbreak_attac/](https://papernotes.org/ACL2025/llm_alignment/beyond_the_tip_of_efficiency_uncovering_the_submerged_threats_of_jailbreak_attac/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.19883](https://arxiv.org/abs/2502.19883)  
 **代码**: 无  

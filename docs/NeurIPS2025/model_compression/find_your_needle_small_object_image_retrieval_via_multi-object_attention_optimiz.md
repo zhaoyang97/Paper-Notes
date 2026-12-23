@@ -13,8 +13,12 @@ tags:
   - "全局描述符"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/find_your_needle_small_object_image_retrieval_via_multi-object_attention_optimiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Find your Needle: Small Object Image Retrieval via Multi-Object Attention Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/find_your_needle_small_object_image_retrieval_via_multi-object_attention_optimiz/](https://papernotes.org/NeurIPS2025/model_compression/find_your_needle_small_object_image_retrieval_via_multi-object_attention_optimiz/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.07038](https://arxiv.org/abs/2503.07038)  
 **代码**: 有 ([GitHub](https://github.com/pihash2k/SoIR))  

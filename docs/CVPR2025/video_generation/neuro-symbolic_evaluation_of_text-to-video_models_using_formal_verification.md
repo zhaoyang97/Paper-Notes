@@ -13,8 +13,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/neuro-symbolic_evaluation_of_text-to-video_models_using_formal_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuS-V: Neuro-Symbolic Evaluation of Text-to-Video Models using Formal Verification
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/neuro-symbolic_evaluation_of_text-to-video_models_using_formal_verification/](https://papernotes.org/CVPR2025/video_generation/neuro-symbolic_evaluation_of_text-to-video_models_using_formal_verification/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16718](https://arxiv.org/abs/2411.16718)  
 **代码**: [https://utaustin-swarmlab.github.io/NeuS-V](https://utaustin-swarmlab.github.io/NeuS-V)  

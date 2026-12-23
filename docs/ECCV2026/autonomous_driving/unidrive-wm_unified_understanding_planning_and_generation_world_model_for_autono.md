@@ -13,8 +13,12 @@ tags:
   - "端到端驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/unidrive-wm_unified_understanding_planning_and_generation_world_model_for_autono/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniDrive-WM: Unified Understanding, Planning and Generation World Model for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/unidrive-wm_unified_understanding_planning_and_generation_world_model_for_autono/](https://papernotes.org/ECCV2026/autonomous_driving/unidrive-wm_unified_understanding_planning_and_generation_world_model_for_autono/)  
 **会议**: ECCV2026  
 **arXiv**: [2601.04453](https://arxiv.org/abs/2601.04453)  
 **代码**: 无  

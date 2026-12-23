@@ -15,8 +15,12 @@ tags:
   - "algorithmic creativity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/roll_the_dice_look_before_you_leap_going_beyond_the_creative_limits_of_next-toke/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Roll the Dice & Look Before You Leap: Going Beyond the Creative Limits of Next-Token Prediction
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/roll_the_dice_look_before_you_leap_going_beyond_the_creative_limits_of_next-toke/](https://papernotes.org/ICML2025/computational_biology/roll_the_dice_look_before_you_leap_going_beyond_the_creative_limits_of_next-toke/)  
 **会议**: ICML2025 Oral  
 **arXiv**: [2504.15266](https://arxiv.org/abs/2504.15266)  
 **代码**: [chenwu98/algorithmic-creativity](https://github.com/chenwu98/algorithmic-creativity)  

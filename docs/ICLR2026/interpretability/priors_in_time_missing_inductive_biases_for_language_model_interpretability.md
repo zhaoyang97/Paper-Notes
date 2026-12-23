@@ -13,8 +13,12 @@ tags:
   - "非平稳性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/priors_in_time_missing_inductive_biases_for_language_model_interpretability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Priors in Time: Missing Inductive Biases for Language Model Interpretability
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/priors_in_time_missing_inductive_biases_for_language_model_interpretability/](https://papernotes.org/ICLR2026/interpretability/priors_in_time_missing_inductive_biases_for_language_model_interpretability/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4J2e3nWiC8](https://openreview.net/forum?id=4J2e3nWiC8)  
 **代码**: 待确认  

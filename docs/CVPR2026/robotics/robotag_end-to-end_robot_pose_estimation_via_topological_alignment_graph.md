@@ -13,8 +13,12 @@ tags:
   - "无标注对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/robotag_end-to-end_robot_pose_estimation_via_topological_alignment_graph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboTAG: End-to-end Robot Pose Estimation via Topological Alignment Graph
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/robotag_end-to-end_robot_pose_estimation_via_topological_alignment_graph/](https://papernotes.org/CVPR2026/robotics/robotag_end-to-end_robot_pose_estimation_via_topological_alignment_graph/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RoboTAG_End-to-end_Robot_Pose_Estimation_via_Topological_Alignment_Graph_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "安全部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/efficient_fine-tuning_and_concept_suppression_for_pruned_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Fine-Tuning and Concept Suppression for Pruned Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/efficient_fine-tuning_and_concept_suppression_for_pruned_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/efficient_fine-tuning_and_concept_suppression_for_pruned_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.15341](https://arxiv.org/abs/2412.15341)  
 **代码**: [GitHub](https://github.com/rezashkv/bilevel-pruning)  

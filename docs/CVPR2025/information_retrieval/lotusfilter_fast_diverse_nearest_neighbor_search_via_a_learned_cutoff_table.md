@@ -13,8 +13,12 @@ tags:
   - "RAG检索去重"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/lotusfilter_fast_diverse_nearest_neighbor_search_via_a_learned_cutoff_table/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LotusFilter: Fast Diverse Nearest Neighbor Search via a Learned Cutoff Table
 
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/lotusfilter_fast_diverse_nearest_neighbor_search_via_a_learned_cutoff_table/](https://papernotes.org/CVPR2025/information_retrieval/lotusfilter_fast_diverse_nearest_neighbor_search_via_a_learned_cutoff_table/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.04790](https://arxiv.org/abs/2506.04790)  
 **代码**: [https://github.com/matsui528/lotf](https://github.com/matsui528/lotf)  

@@ -13,8 +13,12 @@ tags:
   - "安全对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/code-switching_red-teaming_llm_evaluation_for_safety_and_multilingual_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/code-switching_red-teaming_llm_evaluation_for_safety_and_multilingual_understand/](https://papernotes.org/ACL2025/multilingual_mt/code-switching_red-teaming_llm_evaluation_for_safety_and_multilingual_understand/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.15481](https://arxiv.org/abs/2406.15481)  
 **代码**: [https://github.com/haneul-yoo/csrt](https://github.com/haneul-yoo/csrt)  

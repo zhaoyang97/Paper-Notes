@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/detect_any_ai-counterfeited_text_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detect Any AI-Counterfeited Text Image
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/detect_any_ai-counterfeited_text_image/](https://papernotes.org/CVPR2026/llm_safety/detect_any_ai-counterfeited_text_image/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_Detect_Any_AI-Counterfeited_Text_Image_CVPR_2026_paper.html)  
 **代码**: https://github.com/qcf-568/DanceText  

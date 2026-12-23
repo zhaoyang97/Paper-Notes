@@ -14,8 +14,12 @@ tags:
   - "图问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/graph_descriptive_order_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Graph Descriptive Order Affect Solving Graph Problems with LLMs?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/graph_descriptive_order_llm/](https://papernotes.org/ACL2025/llm_nlp/graph_descriptive_order_llm/)  
 **会议**: ACL 2025  
 **arXiv**: [2402.07140](https://arxiv.org/abs/2402.07140)  
 **代码**: 无  

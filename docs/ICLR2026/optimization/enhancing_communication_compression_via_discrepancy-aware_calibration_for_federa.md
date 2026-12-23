@@ -14,8 +14,12 @@ tags:
   - "输出差异"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/enhancing_communication_compression_via_discrepancy-aware_calibration_for_federa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Communication Compression via Discrepancy-aware Calibration for Federated Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/enhancing_communication_compression_via_discrepancy-aware_calibration_for_federa/](https://papernotes.org/ICLR2026/optimization/enhancing_communication_compression_via_discrepancy-aware_calibration_for_federa/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Hude2v2AEX](https://openreview.net/forum?id=Hude2v2AEX)  
 **代码**: [https://github.com/wzy1026wzy/Discrepancy-aware-Compression-for-FL](https://github.com/wzy1026wzy/Discrepancy-aware-Compression-for-FL)  

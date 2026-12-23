@@ -14,8 +14,12 @@ tags:
   - "训练动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Layer Convolutional Autoencoders Trained on Normal Data Provably Detect Unseen Anomalies
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse/](https://papernotes.org/ICLR2026/learning_theory/two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FnbGlnKbIU](https://openreview.net/forum?id=FnbGlnKbIU)  
 **代码**: 无  

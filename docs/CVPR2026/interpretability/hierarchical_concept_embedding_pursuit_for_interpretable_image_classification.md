@@ -13,8 +13,12 @@ tags:
   - "匹配追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/hierarchical_concept_embedding_pursuit_for_interpretable_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Concept Embedding & Pursuit for Interpretable Image Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/hierarchical_concept_embedding_pursuit_for_interpretable_image_classification/](https://papernotes.org/CVPR2026/interpretability/hierarchical_concept_embedding_pursuit_for_interpretable_image_classification/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_Hierarchical_Concept_Embedding__Pursuit_for_Interpretable_Image_Classification_CVPR_2026_paper.html)  
 **代码**: https://github.com/nghiahhnguyen/hcep  

@@ -13,8 +13,12 @@ tags:
   - "少步生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Autoregressive Video Generation via Representation Adversarial Distillation
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/](https://papernotes.org/ICLR2027/video_generation/enhancing_autoregressive_video_generation_via_representation_adversarial_distill/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.40037](https://arxiv.org/abs/2609.40037)  
 **OpenReview**: [https://openreview.net/forum?id=usS4ezuqQp](https://openreview.net/forum?id=usS4ezuqQp)  

@@ -12,8 +12,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/lightspeed_geometric_dataset_distance_via_sliced_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lightspeed Geometric Dataset Distance via Sliced Optimal Transport
 
+**网页版**: [https://papernotes.org/ICML2025/others/lightspeed_geometric_dataset_distance_via_sliced_optimal_transport/](https://papernotes.org/ICML2025/others/lightspeed_geometric_dataset_distance_via_sliced_optimal_transport/)  
 **会议**: ICML2025  
 **arXiv**: [2501.18901](https://arxiv.org/abs/2501.18901)  
 **代码**: [hainn2803/s-OTDD](https://github.com/hainn2803/s-OTDD)  

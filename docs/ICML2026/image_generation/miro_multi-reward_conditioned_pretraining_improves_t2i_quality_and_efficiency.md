@@ -13,8 +13,12 @@ tags:
   - "推理时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/miro_multi-reward_conditioned_pretraining_improves_t2i_quality_and_efficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRO: 多奖励条件预训练同时提升 T2I 质量与效率
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/miro_multi-reward_conditioned_pretraining_improves_t2i_quality_and_efficiency/](https://papernotes.org/ICML2026/image_generation/miro_multi-reward_conditioned_pretraining_improves_t2i_quality_and_efficiency/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.25897](https://arxiv.org/abs/2510.25897)  
 **代码**: 有（论文声明 "Code and weights available here"）  

@@ -14,8 +14,12 @@ tags:
   - "MF-Think"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/music_flamingo_scaling_music_understanding_in_audio_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Music Flamingo: Scaling Music Understanding in Audio Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/music_flamingo_scaling_music_understanding_in_audio_language_models/](https://papernotes.org/ICLR2026/audio_speech/music_flamingo_scaling_music_understanding_in_audio_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RS7T9S16Bl](https://openreview.net/forum?id=RS7T9S16Bl)  
 **代码 / 项目主页**: [https://research.nvidia.com/labs/adlr/MF/](https://research.nvidia.com/labs/adlr/MF/)  

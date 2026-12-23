@@ -12,8 +12,12 @@ tags:
   - "低秩适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/pacola_guiding_low-rank_adaptation_with_paired-prototype_completion_for_visual_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PaCoLA: Guiding Low-Rank Adaptation with Paired-Prototype Completion for Visual Recognition with Missing Modalities
 
+**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/pacola_guiding_low-rank_adaptation_with_paired-prototype_completion_for_visual_r/](https://papernotes.org/AAAI2027/multimodal_vlm/pacola_guiding_low-rank_adaptation_with_paired-prototype_completion_for_visual_r/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.10402](https://arxiv.org/abs/2612.10402)  
 **代码**: [https://github.com/Jandsome/PaCoLA](https://github.com/Jandsome/PaCoLA)  

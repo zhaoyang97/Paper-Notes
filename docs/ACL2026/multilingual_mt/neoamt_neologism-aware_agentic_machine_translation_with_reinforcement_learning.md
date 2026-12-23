@@ -13,8 +13,12 @@ tags:
   - "Wiktionary"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/neoamt_neologism-aware_agentic_machine_translation_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeoAMT: Neologism-Aware Agentic Machine Translation with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/neoamt_neologism-aware_agentic_machine_translation_with_reinforcement_learning/](https://papernotes.org/ACL2026/multilingual_mt/neoamt_neologism-aware_agentic_machine_translation_with_reinforcement_learning/)  
 **会议**: ACL2026  
 **arXiv**: [2601.03790](https://arxiv.org/abs/2601.03790)  
 **代码**: https://github.com/gpgg/neoamt  

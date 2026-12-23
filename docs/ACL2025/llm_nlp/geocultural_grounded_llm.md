@@ -13,8 +13,12 @@ tags:
   - "多文化LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/geocultural_grounded_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Geo-Culturally Grounded LLM Generations
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/geocultural_grounded_llm/](https://papernotes.org/ACL2025/llm_nlp/geocultural_grounded_llm/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13497](https://arxiv.org/abs/2502.13497)  
 **代码**: 无  

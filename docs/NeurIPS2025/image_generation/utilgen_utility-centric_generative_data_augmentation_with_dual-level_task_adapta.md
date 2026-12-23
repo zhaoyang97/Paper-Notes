@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/utilgen_utility-centric_generative_data_augmentation_with_dual-level_task_adapta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UtilGen: Utility-Centric Generative Data Augmentation with Dual-Level Task Adaptation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/utilgen_utility-centric_generative_data_augmentation_with_dual-level_task_adapta/](https://papernotes.org/NeurIPS2025/image_generation/utilgen_utility-centric_generative_data_augmentation_with_dual-level_task_adapta/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24262](https://arxiv.org/abs/2510.24262)  
 **代码**: 暂无  

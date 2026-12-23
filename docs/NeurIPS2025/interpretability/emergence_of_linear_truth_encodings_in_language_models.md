@@ -13,8 +13,12 @@ tags:
   - "LayerNorm"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/emergence_of_linear_truth_encodings_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergence of Linear Truth Encodings in Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/emergence_of_linear_truth_encodings_in_language_models/](https://papernotes.org/NeurIPS2025/interpretability/emergence_of_linear_truth_encodings_in_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.15804](https://arxiv.org/abs/2510.15804)  
 **代码**: [https://github.com/shauli-ravfogel/truth-encoding-neurips](https://github.com/shauli-ravfogel/truth-encoding-neurips)  

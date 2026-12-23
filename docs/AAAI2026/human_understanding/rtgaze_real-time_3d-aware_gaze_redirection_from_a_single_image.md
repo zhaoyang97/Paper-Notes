@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/rtgaze_real-time_3d-aware_gaze_redirection_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RTGaze: Real-Time 3D-Aware Gaze Redirection from a Single Image
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/rtgaze_real-time_3d-aware_gaze_redirection_from_a_single_image/](https://papernotes.org/AAAI2026/human_understanding/rtgaze_real-time_3d-aware_gaze_redirection_from_a_single_image/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11289](https://arxiv.org/abs/2511.11289)  
 **代码**: 无  

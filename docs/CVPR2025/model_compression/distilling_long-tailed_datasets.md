@@ -13,8 +13,12 @@ tags:
   - "专家解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/distilling_long-tailed_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Long-tailed Datasets
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/distilling_long-tailed_datasets/](https://papernotes.org/CVPR2025/model_compression/distilling_long-tailed_datasets/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.14506](https://arxiv.org/abs/2408.14506)  
 **代码**: [https://github.com/ichbill/LTDD](https://github.com/ichbill/LTDD)  

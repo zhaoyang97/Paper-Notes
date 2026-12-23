@@ -13,8 +13,12 @@ tags:
   - "半监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution-Aware Robust Learning from Long-Tailed Data with Noisy Labels
 
+**网页版**: [https://papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/](https://papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.16802](https://arxiv.org/abs/2407.16802)  
 **代码**: [GitHub](https://github.com/JaesoonBaik1213/DaSC)  

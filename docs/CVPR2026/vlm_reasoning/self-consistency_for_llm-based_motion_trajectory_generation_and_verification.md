@@ -13,8 +13,12 @@ tags:
   - "无监督验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/self-consistency_for_llm-based_motion_trajectory_generation_and_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Consistency for LLM-Based Motion Trajectory Generation and Verification
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/self-consistency_for_llm-based_motion_trajectory_generation_and_verification/](https://papernotes.org/CVPR2026/vlm_reasoning/self-consistency_for_llm-based_motion_trajectory_generation_and_verification/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.29301](https://arxiv.org/abs/2603.29301)  
 **代码**: [majiaju.io/trajectory-self-consistency](https://majiaju.io/trajectory-self-consistency)  

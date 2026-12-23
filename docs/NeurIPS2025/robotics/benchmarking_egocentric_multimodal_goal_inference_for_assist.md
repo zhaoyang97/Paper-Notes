@@ -13,8 +13,12 @@ tags:
   - "VLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/benchmarking_egocentric_multimodal_goal_inference_for_assist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Egocentric Multimodal Goal Inference for Assistive Wearable Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/benchmarking_egocentric_multimodal_goal_inference_for_assist/](https://papernotes.org/NeurIPS2025/robotics/benchmarking_egocentric_multimodal_goal_inference_for_assist/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2510.22443](https://arxiv.org/abs/2510.22443)  
 **代码**: [https://github.com/facebookresearch/WAGIBench/](https://github.com/facebookresearch/WAGIBench/)  

@@ -13,8 +13,12 @@ tags:
   - "隐喻检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/multimm_cultural_metaphor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiMM: Cultural Bias Matters — Cross-Cultural Benchmark for Multimodal Metaphors
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/multimm_cultural_metaphor/](https://papernotes.org/ACL2025/multimodal_vlm/multimm_cultural_metaphor/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.06987](https://arxiv.org/abs/2506.06987)  
 **代码**: [GitHub](https://github.com/DUTIR-YSQ/MultiMM)  

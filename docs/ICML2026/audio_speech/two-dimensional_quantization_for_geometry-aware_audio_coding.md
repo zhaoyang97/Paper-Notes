@@ -13,8 +13,12 @@ tags:
   - "隐式码本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/two-dimensional_quantization_for_geometry-aware_audio_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Dimensional Quantization for Geometry-Aware Audio Coding
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/two-dimensional_quantization_for_geometry-aware_audio_coding/](https://papernotes.org/ICML2026/audio_speech/two-dimensional_quantization_for_geometry-aware_audio_coding/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.01537](https://arxiv.org/abs/2512.01537)  
 **代码**: https://github.com/tashQ/Q2D2 (有)  

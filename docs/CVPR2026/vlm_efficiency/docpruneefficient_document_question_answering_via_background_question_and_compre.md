@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/docpruneefficient_document_question_answering_via_background_question_and_compre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DocPrune: Efficient Document Question Answering via Background, Question, and Comprehension-aware Token Pruning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/docpruneefficient_document_question_answering_via_background_question_and_compre/](https://papernotes.org/CVPR2026/vlm_efficiency/docpruneefficient_document_question_answering_via_background_question_and_compre/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.22281](https://arxiv.org/abs/2604.22281)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "语义引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/sg-lora_semantic-guided_lora_parameters_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SG-LoRA: Semantic-guided LoRA Parameters Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/sg-lora_semantic-guided_lora_parameters_generation/](https://papernotes.org/CVPR2026/model_compression/sg-lora_semantic-guided_lora_parameters_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SG-LoRA_Semantic-guided_LoRA_Parameters_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/keepgoingjkg/SG-LoRA  

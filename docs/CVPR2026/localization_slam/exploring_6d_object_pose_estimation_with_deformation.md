@@ -13,8 +13,12 @@ tags:
   - "网格配准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring 6D Object Pose Estimation with Deformation
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/](https://papernotes.org/CVPR2026/localization_slam/exploring_6d_object_pose_estimation_with_deformation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.06720](https://arxiv.org/abs/2604.06720)  
 **代码**: https://desope-6d.github.io/ (项目主页)  

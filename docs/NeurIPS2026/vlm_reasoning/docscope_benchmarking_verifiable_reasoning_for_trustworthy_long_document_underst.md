@@ -13,8 +13,12 @@ tags:
   - "细粒度审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/](https://papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08888](https://arxiv.org/abs/2605.08888)  
 **代码**: [https://github.com/MiliLab/DocScope](https://github.com/MiliLab/DocScope)  

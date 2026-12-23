@@ -13,8 +13,12 @@ tags:
   - "轻量化推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/lightweight_optimal-transport_harmonization_on_edge_devices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lightweight Optimal-Transport Harmonization on Edge Devices
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/lightweight_optimal-transport_harmonization_on_edge_devices/](https://papernotes.org/AAAI2026/model_compression/lightweight_optimal-transport_harmonization_on_edge_devices/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.12785](https://arxiv.org/abs/2511.12785)  
 **代码**: [github](https://github.com/maria-larchenko/mkl-harmonizer)  

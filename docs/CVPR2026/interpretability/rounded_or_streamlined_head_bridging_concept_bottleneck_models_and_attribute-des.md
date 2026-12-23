@@ -13,8 +13,12 @@ tags:
   - "part-attribute"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/rounded_or_streamlined_head_bridging_concept_bottleneck_models_and_attribute-des/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rounded or Streamlined Head? Bridging Concept Bottleneck Models and Attribute-Described Object Parts
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/rounded_or_streamlined_head_bridging_concept_bottleneck_models_and_attribute-des/](https://papernotes.org/CVPR2026/interpretability/rounded_or_streamlined_head_bridging_concept_bottleneck_models_and_attribute-des/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Rounded_or_Streamlined_Head_Bridging_Concept_Bottleneck_Models_and_Attribute-Described_CVPR_2026_paper.html)  
 **代码**: 无（作者称数据集与代码将公开，截至成稿未见链接）  

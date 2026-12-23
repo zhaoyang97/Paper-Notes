@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_evaluation/unigoal_towards_universal_zero-shot_goal-oriented_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniGoal: Towards Universal Zero-shot Goal-oriented Navigation
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_evaluation/unigoal_towards_universal_zero-shot_goal-oriented_navigation/](https://papernotes.org/CVPR2025/llm_evaluation/unigoal_towards_universal_zero-shot_goal-oriented_navigation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.10630](https://arxiv.org/abs/2503.10630)  
 **代码**: 无  

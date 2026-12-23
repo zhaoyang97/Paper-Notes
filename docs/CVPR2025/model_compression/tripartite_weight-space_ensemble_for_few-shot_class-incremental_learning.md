@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/tripartite_weight-space_ensemble_for_few-shot_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tripartite Weight-Space Ensemble for Few-Shot Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/tripartite_weight-space_ensemble_for_few-shot_class-incremental_learning/](https://papernotes.org/CVPR2025/model_compression/tripartite_weight-space_ensemble_for_few-shot_class-incremental_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.15720](https://arxiv.org/abs/2506.15720)  
 **代码**: 无  

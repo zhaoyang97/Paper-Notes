@@ -13,8 +13,12 @@ tags:
   - "任意分辨率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/any-resolution_ai-generated_image_detection_by_spectral_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPAI: Any-Resolution AI-Generated Image Detection by Spectral Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/any-resolution_ai-generated_image_detection_by_spectral_learning/](https://papernotes.org/CVPR2025/image_generation/any-resolution_ai-generated_image_detection_by_spectral_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19417](https://arxiv.org/abs/2411.19417)  
 **代码**: [https://mever-team.github.io/spai](https://mever-team.github.io/spai)  

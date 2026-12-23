@@ -13,8 +13,12 @@ tags:
   - "Schema引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/which_bird_does_not_have_wings_negative-constrained_kgqa_with_schema-guided_sema/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which bird does not have wings: Negative-constrained KGQA with Schema-guided Semantic Matching and Self-directed Refinement
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/which_bird_does_not_have_wings_negative-constrained_kgqa_with_schema-guided_sema/](https://papernotes.org/ACL2026/graph_learning/which_bird_does_not_have_wings_negative-constrained_kgqa_with_schema-guided_sema/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.14749](https://arxiv.org/abs/2604.14749)  
 **代码**: [https://github.com/midannii/CUCKOO](https://github.com/midannii/CUCKOO)  

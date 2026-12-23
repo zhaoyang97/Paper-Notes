@@ -13,8 +13,12 @@ tags:
   - "自适应优化器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/gradient_descent_as_loss_landscape_navigation_a_normative_framework_for_deriving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Descent as Loss Landscape Navigation: a Normative Framework for Deriving Learning Rules
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/gradient_descent_as_loss_landscape_navigation_a_normative_framework_for_deriving/](https://papernotes.org/NeurIPS2025/optimization/gradient_descent_as_loss_landscape_navigation_a_normative_framework_for_deriving/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26997](https://arxiv.org/abs/2510.26997)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "SHAP/LIME"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/exploration_of_perceptual_speech_features_for_clinical_decision-support_in_menta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploration of Perceptual Speech Features for Clinical Decision-Support in Mental Health Care
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/exploration_of_perceptual_speech_features_for_clinical_decision-support_in_menta/](https://papernotes.org/ACL2026/audio_speech/exploration_of_perceptual_speech_features_for_clinical_decision-support_in_menta/)  
 **会议**: ACL2026  
 **arXiv**: [2605.24678](https://arxiv.org/abs/2605.24678)  
 **代码**: 无公开代码（cache 未见源码仓库）  

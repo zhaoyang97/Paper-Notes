@@ -13,8 +13,12 @@ tags:
   - "时间定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuLA-Bench: A Multilingual Long-Form Audio Understanding Benchmark via Multi-Tier Auditing
 
+**网页版**: [https://papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/](https://papernotes.org/ICLR2027/audio_speech/mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.23416](https://arxiv.org/abs/2609.23416)  
 **OpenReview**: [https://openreview.net/forum?id=Hx3GpkaQ5T](https://openreview.net/forum?id=Hx3GpkaQ5T)  

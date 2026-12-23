@@ -13,8 +13,12 @@ tags:
   - "快速推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/turbofill_adapting_few-step_text-to-image_model_for_fast_image_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TurboFill: Adapting Few-Step Text-to-Image Model for Fast Image Inpainting
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/turbofill_adapting_few-step_text-to-image_model_for_fast_image_inpainting/](https://papernotes.org/CVPR2025/image_generation/turbofill_adapting_few-step_text-to-image_model_for_fast_image_inpainting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.00996](https://arxiv.org/abs/2504.00996)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "ImageNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/when_do_models_actually_decide_mapping_the_layer-wise_decision_timeline_in_pretr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Do Models Actually Decide? Mapping the Layer-Wise Decision Timeline in Pretrained Neural Networks
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/when_do_models_actually_decide_mapping_the_layer-wise_decision_timeline_in_pretr/](https://papernotes.org/CVPR2026/interpretability/when_do_models_actually_decide_mapping_the_layer-wise_decision_timeline_in_pretr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_When_Do_Models_Actually_Decide_Mapping_the_Layer-Wise_Decision_Timeline_CVPR_2026_paper.html)  
 **代码**: 待确认  

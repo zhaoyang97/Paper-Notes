@@ -12,8 +12,12 @@ tags:
   - "降水估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/synweather_weather_observation_data_synthesis_across_multiple_regions_and_variab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynWeather: Weather Observation Data Synthesis across Multiple Regions and Variables via a General Diffusion Transformer
 
+**网页版**: [https://papernotes.org/AAAI2026/others/synweather_weather_observation_data_synthesis_across_multiple_regions_and_variab/](https://papernotes.org/AAAI2026/others/synweather_weather_observation_data_synthesis_across_multiple_regions_and_variab/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08291](https://arxiv.org/abs/2511.08291)  
 **代码**: [https://github.com/Dtdtxuky/SynWeather](https://github.com/Dtdtxuky/SynWeather)  

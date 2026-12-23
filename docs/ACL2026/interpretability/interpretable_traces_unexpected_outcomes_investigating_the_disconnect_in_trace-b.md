@@ -12,8 +12,12 @@ tags:
   - "推理链忠实度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/interpretable_traces_unexpected_outcomes_investigating_the_disconnect_in_trace-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Traces, Unexpected Outcomes: Investigating the Disconnect in Trace-Based Knowledge Distillation
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/interpretable_traces_unexpected_outcomes_investigating_the_disconnect_in_trace-b/](https://papernotes.org/ACL2026/interpretability/interpretable_traces_unexpected_outcomes_investigating_the_disconnect_in_trace-b/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.13792](https://arxiv.org/abs/2505.13792)  
 **代码**: 有（GitHub）  

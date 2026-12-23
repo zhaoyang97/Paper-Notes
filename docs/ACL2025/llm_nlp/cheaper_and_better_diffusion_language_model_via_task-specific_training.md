@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cheaper_and_better_diffusion_language_model_via_task-specific_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cheaper and Better Diffusion Language Model via Task-Specific Training
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cheaper_and_better_diffusion_language_model_via_task-specific_training/](https://papernotes.org/ACL2025/llm_nlp/cheaper_and_better_diffusion_language_model_via_task-specific_training/)  
 **会议**: ACL 2025  
 **领域**: LLM/NLP  
 **关键词**: 扩散语言模型, 任务特定训练, 文本生成, 去噪效率, 推理加速

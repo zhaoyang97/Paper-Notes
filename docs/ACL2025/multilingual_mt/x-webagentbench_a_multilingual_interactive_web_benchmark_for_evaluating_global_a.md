@@ -13,8 +13,12 @@ tags:
   - "规划与交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/x-webagentbench_a_multilingual_interactive_web_benchmark_for_evaluating_global_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-WebAgentBench: A Multilingual Interactive Web Benchmark for Evaluating Global Agentic System
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/x-webagentbench_a_multilingual_interactive_web_benchmark_for_evaluating_global_a/](https://papernotes.org/ACL2025/multilingual_mt/x-webagentbench_a_multilingual_interactive_web_benchmark_for_evaluating_global_a/)  
 **会议**: ACL 2025 Findings  
 **arXiv**: [2505.15372](https://arxiv.org/abs/2505.15372)  
 **代码**: 无  

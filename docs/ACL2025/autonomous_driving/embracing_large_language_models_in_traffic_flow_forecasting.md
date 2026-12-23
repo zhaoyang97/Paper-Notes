@@ -13,8 +13,12 @@ tags:
   - "Ranking Loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/autonomous_driving/embracing_large_language_models_in_traffic_flow_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embracing Large Language Models in Traffic Flow Forecasting
 
+**网页版**: [https://papernotes.org/ACL2025/autonomous_driving/embracing_large_language_models_in_traffic_flow_forecasting/](https://papernotes.org/ACL2025/autonomous_driving/embracing_large_language_models_in_traffic_flow_forecasting/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.12201](https://arxiv.org/abs/2412.12201)  
 **代码**: [https://github.com/YushengZhao/LEAF](https://github.com/YushengZhao/LEAF)  

@@ -13,8 +13,12 @@ tags:
   - "缩放律预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mordal_automated_pretrained_model_selection_for_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mordal: Automated Pretrained Model Selection for Vision Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mordal_automated_pretrained_model_selection_for_vision_language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/mordal_automated_pretrained_model_selection_for_vision_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZQiO12xlJq](https://openreview.net/forum?id=ZQiO12xlJq)  
 **代码**: [https://github.com/SymbioticLab/Mordal](https://github.com/SymbioticLab/Mordal)  

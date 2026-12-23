@@ -15,8 +15,12 @@ tags:
   - "自我评估偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/measuring_stability_beyond_accuracy_in_small_open-source_medical_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Stability Beyond Accuracy in Small Open-Source Medical Large Language Models for Pediatric Endocrinology
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/measuring_stability_beyond_accuracy_in_small_open-source_medical_large_language_/](https://papernotes.org/AAAI2026/medical_nlp/measuring_stability_beyond_accuracy_in_small_open-source_medical_large_language_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.11567](https://arxiv.org/abs/2601.11567)  
 **代码**: [GitHub](https://github.com/vanessadamario/SmallMedLLMs-PedEndo)  

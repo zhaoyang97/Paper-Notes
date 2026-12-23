@@ -14,8 +14,12 @@ tags:
   - "predictive coding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/contrastive_consolidation_of_top-down_modulations_achieves_sparsely_supervised_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Consolidation of Top-Down Modulations Achieves Sparsely Supervised Continual Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/contrastive_consolidation_of_top-down_modulations_achieves_sparsely_supervised_c/](https://papernotes.org/NeurIPS2025/physics/contrastive_consolidation_of_top-down_modulations_achieves_sparsely_supervised_c/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14125](https://arxiv.org/abs/2505.14125)  
 **代码**: [有](https://arxiv.org/abs/2505.14125)（见论文链接）  

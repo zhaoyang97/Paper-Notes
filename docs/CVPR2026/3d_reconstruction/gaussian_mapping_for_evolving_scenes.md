@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gaussian_mapping_for_evolving_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Mapping for Evolving Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gaussian_mapping_for_evolving_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/gaussian_mapping_for_evolving_scenes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yugay_Gaussian_Mapping_for_Evolving_Scenes_CVPR_2026_paper.html)  
 **代码**: https://vladimiryugay.github.io/game （项目页，开源）  

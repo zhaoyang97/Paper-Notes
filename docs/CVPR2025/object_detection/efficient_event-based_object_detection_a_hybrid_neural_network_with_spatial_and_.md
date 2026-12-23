@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/efficient_event-based_object_detection_a_hybrid_neural_network_with_spatial_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Event-Based Object Detection: A Hybrid Neural Network with Spatial and Temporal Attention
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/efficient_event-based_object_detection_a_hybrid_neural_network_with_spatial_and_/](https://papernotes.org/CVPR2025/object_detection/efficient_event-based_object_detection_a_hybrid_neural_network_with_spatial_and_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2403.10173](https://arxiv.org/abs/2403.10173)  
 **代码**: 无  

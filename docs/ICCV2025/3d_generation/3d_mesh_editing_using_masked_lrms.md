@@ -13,8 +13,12 @@ tags:
   - "Multi-view Consistency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/3d_mesh_editing_using_masked_lrms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Mesh Editing using Masked LRMs
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/3d_mesh_editing_using_masked_lrms/](https://papernotes.org/ICCV2025/3d_generation/3d_mesh_editing_using_masked_lrms/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.08641](https://arxiv.org/abs/2412.08641)  
 **代码**: [https://chocolatebiscuit.github.io/MaskedLRM/](https://chocolatebiscuit.github.io/MaskedLRM/)  

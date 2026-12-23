@@ -13,8 +13,12 @@ tags:
   - "波形检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/cerebragloss_instruction-tuning_a_large_vision-language_model_for_fine-grained_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CerebraGloss: Instruction-Tuning a Large Vision-Language Model for Fine-Grained Clinical EEG Interpretation
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/cerebragloss_instruction-tuning_a_large_vision-language_model_for_fine-grained_c/](https://papernotes.org/ICLR2026/medical_imaging/cerebragloss_instruction-tuning_a_large_vision-language_model_for_fine-grained_c/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Xi1jkajWi9](https://openreview.net/forum?id=Xi1jkajWi9)  
 **代码**: https://github.com/iewug/CerebraGloss  

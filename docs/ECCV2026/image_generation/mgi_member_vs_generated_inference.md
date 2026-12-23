@@ -13,8 +13,12 @@ tags:
   - "自编码器一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/mgi_member_vs_generated_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MGI: Member vs Generated Inference
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/mgi_member_vs_generated_inference/](https://papernotes.org/ECCV2026/image_generation/mgi_member_vs_generated_inference/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.23872](https://arxiv.org/abs/2606.23872)  
 **代码**: 无  

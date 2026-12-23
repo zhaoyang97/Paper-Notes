@@ -12,8 +12,12 @@ tags:
   - "LLM推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/reinforcement_learning/treerl_tree_search_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TreeRL: LLM Reinforcement Learning with On-Policy Tree Search
 
+**网页版**: [https://papernotes.org/ACL2025/reinforcement_learning/treerl_tree_search_rl/](https://papernotes.org/ACL2025/reinforcement_learning/treerl_tree_search_rl/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.11902](https://arxiv.org/abs/2506.11902)  
 **代码**: [https://github.com/THUDM/TreeRL](https://github.com/THUDM/TreeRL)  

@@ -13,8 +13,12 @@ tags:
   - "FNO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/iterative_refinement_neural_operators_are_learned_fixed-point_solvers_a_principl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iterative Refinement Neural Operators are Learned Fixed-Point Solvers: A Principled Approach to Spectral Bias Mitigation
 
+**网页版**: [https://papernotes.org/ICML2026/physics/iterative_refinement_neural_operators_are_learned_fixed-point_solvers_a_principl/](https://papernotes.org/ICML2026/physics/iterative_refinement_neural_operators_are_learned_fixed-point_solvers_a_principl/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.24041](https://arxiv.org/abs/2605.24041)  
 **代码**: https://github.com/xiaotianliu-dartmouth/Iterative_Refinement_Neural_Operator (有)  

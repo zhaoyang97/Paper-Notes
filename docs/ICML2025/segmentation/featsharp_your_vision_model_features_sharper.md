@@ -13,8 +13,12 @@ tags:
   - "瓦片融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/featsharp_your_vision_model_features_sharper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FeatSharp: Your Vision Model Features, Sharper
 
+**网页版**: [https://papernotes.org/ICML2025/segmentation/featsharp_your_vision_model_features_sharper/](https://papernotes.org/ICML2025/segmentation/featsharp_your_vision_model_features_sharper/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.16025](https://arxiv.org/abs/2502.16025)  
 **代码**: [https://github.com/NVlabs/FeatSharp](https://github.com/NVlabs/FeatSharp)  

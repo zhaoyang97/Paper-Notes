@@ -12,8 +12,12 @@ tags:
   - "形态分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/is_linguistically-motivated_data_augmentation_worth_it/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Linguistically-Motivated Data Augmentation Worth It?
 
+**网页版**: [https://papernotes.org/ACL2025/others/is_linguistically-motivated_data_augmentation_worth_it/](https://papernotes.org/ACL2025/others/is_linguistically-motivated_data_augmentation_worth_it/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03593](https://arxiv.org/abs/2506.03593)  
 **代码**: [GitHub](https://github.com/lecs-lab/is-ling-augmentation-worth-it)  

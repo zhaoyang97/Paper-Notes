@@ -13,8 +13,12 @@ tags:
   - "强化学习后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long-horizon_agentic_search_for_efficiency_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Search More, Think Less: Rethinking Long-Horizon Agentic Search for Efficiency and Generalization
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long-horizon_agentic_search_for_efficiency_and/](https://papernotes.org/NeurIPS2026/llm_agent/search_more_think_less_rethinking_long-horizon_agentic_search_for_efficiency_and/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.22675](https://arxiv.org/abs/2602.22675)  
 **代码**: [https://github.com/WoooooGen/SMTL](https://github.com/WoooooGen/SMTL)  

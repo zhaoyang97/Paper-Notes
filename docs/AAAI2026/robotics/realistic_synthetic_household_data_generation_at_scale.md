@@ -13,8 +13,12 @@ tags:
   - "具身AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/realistic_synthetic_household_data_generation_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Realistic Synthetic Household Data Generation at Scale
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/realistic_synthetic_household_data_generation_at_scale/](https://papernotes.org/AAAI2026/robotics/realistic_synthetic_household_data_generation_at_scale/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.07243](https://arxiv.org/abs/2602.07243)  
 **代码**: 无  

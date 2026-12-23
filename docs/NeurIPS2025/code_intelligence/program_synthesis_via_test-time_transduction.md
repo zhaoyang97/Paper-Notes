@@ -14,8 +14,12 @@ tags:
   - "edge cases"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/program_synthesis_via_test-time_transduction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Program Synthesis via Test-Time Transduction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/program_synthesis_via_test-time_transduction/](https://papernotes.org/NeurIPS2025/code_intelligence/program_synthesis_via_test-time_transduction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17393](https://arxiv.org/abs/2509.17393)  
 **代码**: [GitHub](https://github.com/klee972/SYNTRA)  

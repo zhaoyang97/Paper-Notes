@@ -13,8 +13,12 @@ tags:
   - "Zero-shot泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/dear_fine-grained_vlm_adaptation_by_decomposing_attention_head_roles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeAR: Fine-Grained VLM Adaptation by Decomposing Attention Head Roles
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/dear_fine-grained_vlm_adaptation_by_decomposing_attention_head_roles/](https://papernotes.org/CVPR2026/multimodal_vlm/dear_fine-grained_vlm_adaptation_by_decomposing_attention_head_roles/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01111](https://arxiv.org/abs/2603.01111)  
 **代码**: [GitHub](https://github.com/wellsssssss/DeAR)  

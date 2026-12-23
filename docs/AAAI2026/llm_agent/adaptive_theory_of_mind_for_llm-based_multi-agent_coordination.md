@@ -13,8 +13,12 @@ tags:
   - "专家建议"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/adaptive_theory_of_mind_for_llm-based_multi-agent_coordination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Theory of Mind for LLM-based Multi-Agent Coordination
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/adaptive_theory_of_mind_for_llm-based_multi-agent_coordination/](https://papernotes.org/AAAI2026/llm_agent/adaptive_theory_of_mind_for_llm-based_multi-agent_coordination/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.16264](https://arxiv.org/abs/2603.16264)  
 **代码**: [https://github.com/ChunjiangMonkey/Adaptive-ToM](https://github.com/ChunjiangMonkey/Adaptive-ToM)  

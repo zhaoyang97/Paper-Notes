@@ -13,8 +13,12 @@ tags:
   - "遮挡补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/mv2uv_generating_high-quality_uv_texture_maps_with_multiview_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MV2UV: Generating High-quality UV Texture Maps with Multiview Prompts
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/mv2uv_generating_high-quality_uv_texture_maps_with_multiview_prompts/](https://papernotes.org/CVPR2026/3d_generation/mv2uv_generating_high-quality_uv_texture_maps_with_multiview_prompts/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MV2UV_Generating_High-quality_UV_Texture_Maps_with_Multiview_Prompts_CVPR_2026_paper.html)  
 **代码**: 未提及  

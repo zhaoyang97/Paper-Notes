@@ -13,8 +13,12 @@ tags:
   - "特征混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/uwav_uncertainty-weighted_weakly-supervised_audio-visual_video_parsing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UWAV: Uncertainty-Weighted Weakly-Supervised Audio-Visual Video Parsing
 
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/uwav_uncertainty-weighted_weakly-supervised_audio-visual_video_parsing/](https://papernotes.org/CVPR2025/audio_speech/uwav_uncertainty-weighted_weakly-supervised_audio-visual_video_parsing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.09615](https://arxiv.org/abs/2505.09615)  
 **代码**: 有（待公开）  

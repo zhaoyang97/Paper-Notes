@@ -14,8 +14,12 @@ tags:
   - "Infinigen"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/what_makes_good_synthetic_training_data_for_zero-shot_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes Good Synthetic Training Data for Zero-Shot Stereo Matching?
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/what_makes_good_synthetic_training_data_for_zero-shot_stereo_matching/](https://papernotes.org/CVPR2026/depth_stereo/what_makes_good_synthetic_training_data_for_zero-shot_stereo_matching/)  
 **会议**: CVPR2026  
 **arXiv**: [2504.16930](https://arxiv.org/abs/2504.16930)  
 **代码**: 无（论文提到将开源程序化生成代码，但缓存中未包含具体链接）  

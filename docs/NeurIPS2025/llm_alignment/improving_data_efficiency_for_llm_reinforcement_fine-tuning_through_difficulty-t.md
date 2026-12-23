@@ -14,8 +14,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/improving_data_efficiency_for_llm_reinforcement_fine-tuning_through_difficulty-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Data Efficiency for LLM Reinforcement Fine-tuning Through Difficulty-targeted Online Data Selection and Rollout Replay
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/improving_data_efficiency_for_llm_reinforcement_fine-tuning_through_difficulty-t/](https://papernotes.org/NeurIPS2025/llm_alignment/improving_data_efficiency_for_llm_reinforcement_fine-tuning_through_difficulty-t/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05316](https://arxiv.org/abs/2506.05316)  
 **代码**: [GitHub](https://github.com/ASTRAL-Group/data-efficient-llm-rl/)  

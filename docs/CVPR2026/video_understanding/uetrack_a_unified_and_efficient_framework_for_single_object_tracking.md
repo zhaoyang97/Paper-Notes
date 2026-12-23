@@ -1,5 +1,9 @@
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/uetrack_a_unified_and_efficient_framework_for_single_object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UETrack: A Unified and Efficient Framework for Single Object Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/uetrack_a_unified_and_efficient_framework_for_single_object_tracking/](https://papernotes.org/CVPR2026/video_understanding/uetrack_a_unified_and_efficient_framework_for_single_object_tracking/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01412](https://arxiv.org/abs/2603.01412)  
 **代码**: [https://github.com/kangben258/UETrack](https://github.com/kangben258/UETrack)  

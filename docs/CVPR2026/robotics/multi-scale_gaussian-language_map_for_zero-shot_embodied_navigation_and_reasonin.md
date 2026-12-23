@@ -13,8 +13,12 @@ tags:
   - "多尺度语义"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/multi-scale_gaussian-language_map_for_zero-shot_embodied_navigation_and_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Scale Gaussian-Language Map for Zero-shot Embodied Navigation and Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/multi-scale_gaussian-language_map_for_zero-shot_embodied_navigation_and_reasonin/](https://papernotes.org/CVPR2026/robotics/multi-scale_gaussian-language_map_for_zero-shot_embodied_navigation_and_reasonin/)  
 **会议**: CVPR2026  
 **arXiv**: [2605.01736](https://arxiv.org/abs/2605.01736)  
 **代码**: https://github.com/sx-zhang/GLMap  

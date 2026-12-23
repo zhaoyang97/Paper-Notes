@@ -13,8 +13,12 @@ tags:
   - "Iterative Multi-Layer Editing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/neuron-level_sequential_editing_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neuron-Level Sequential Editing for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/neuron-level_sequential_editing_for_large_language_models/](https://papernotes.org/ACL2025/llm_safety/neuron-level_sequential_editing_for_large_language_models/)  
 **会议**: ACL2025  
 **arXiv**: [2410.04045](https://arxiv.org/abs/2410.04045)  
 **代码**: [GitHub](https://github.com/jianghoucheng/NSE)  

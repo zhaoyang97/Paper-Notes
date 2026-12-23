@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/fastopd_on-policy_distillation_for_lightweight_vla_deployment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastOPD: On-Policy Distillation for Lightweight VLA Deployment
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/fastopd_on-policy_distillation_for_lightweight_vla_deployment/](https://papernotes.org/ICLR2027/robotics/fastopd_on-policy_distillation_for_lightweight_vla_deployment/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02832](https://arxiv.org/abs/2610.02832)  
 **OpenReview**: [https://openreview.net/forum?id=ccYdNI4WnD](https://openreview.net/forum?id=ccYdNI4WnD)  

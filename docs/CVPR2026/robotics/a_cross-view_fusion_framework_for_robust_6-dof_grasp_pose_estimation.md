@@ -13,8 +13,12 @@ tags:
   - "圆柱坐标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/a_cross-view_fusion_framework_for_robust_6-dof_grasp_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Cross-view Fusion Framework for Robust 6-DoF Grasp Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/a_cross-view_fusion_framework_for_robust_6-dof_grasp_pose_estimation/](https://papernotes.org/CVPR2026/robotics/a_cross-view_fusion_framework_for_robust_6-dof_grasp_pose_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_A_Cross-view_Fusion_Framework_for_Robust_6-DoF_Grasp_Pose_Estimation_CVPR_2026_paper.html)  
 **代码**: 有（论文称已开源，链接见正文 GitHub）  

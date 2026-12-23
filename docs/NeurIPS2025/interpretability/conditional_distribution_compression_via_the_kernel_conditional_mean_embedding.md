@@ -13,8 +13,12 @@ tags:
   - "data compression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/conditional_distribution_compression_via_the_kernel_conditional_mean_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional Distribution Compression via the Kernel Conditional Mean Embedding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/conditional_distribution_compression_via_the_kernel_conditional_mean_embedding/](https://papernotes.org/NeurIPS2025/interpretability/conditional_distribution_compression_via_the_kernel_conditional_mean_embedding/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.10139](https://arxiv.org/abs/2504.10139)  
 **代码**: 无  

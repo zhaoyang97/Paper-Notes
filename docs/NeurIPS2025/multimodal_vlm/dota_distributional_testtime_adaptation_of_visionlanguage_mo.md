@@ -13,8 +13,12 @@ tags:
   - "零样本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/dota_distributional_testtime_adaptation_of_visionlanguage_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DOTA: DistributiOnal Test-time Adaptation of Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/dota_distributional_testtime_adaptation_of_visionlanguage_mo/](https://papernotes.org/NeurIPS2025/multimodal_vlm/dota_distributional_testtime_adaptation_of_visionlanguage_mo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2409.19375](https://arxiv.org/abs/2409.19375)  
 **代码**: 无（论文提及将发布）  

@@ -13,8 +13,12 @@ tags:
   - "联合建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/clothe_and_pose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clothe and Pose
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/clothe_and_pose/](https://papernotes.org/CVPR2026/human_understanding/clothe_and_pose/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sharma_Clothe_and_Pose_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -12,8 +12,12 @@ tags:
   - "几何条件化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/physics/bridging_geometry_and_parameters_asymmetric_prior_distillation_for_aerodynamic_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Geometry and Parameters: Asymmetric Prior Distillation for Aerodynamic Operator Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/physics/bridging_geometry_and_parameters_asymmetric_prior_distillation_for_aerodynamic_o/](https://papernotes.org/AAAI2027/physics/bridging_geometry_and_parameters_asymmetric_prior_distillation_for_aerodynamic_o/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.09491](https://arxiv.org/abs/2612.09491)  
 **领域**: 物理/科学计算  

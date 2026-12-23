@@ -12,8 +12,12 @@ tags:
   - "代理误差度量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/coresets_for_clustering_under_stochastic_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coresets for Clustering Under Stochastic Noise
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/coresets_for_clustering_under_stochastic_noise/](https://papernotes.org/NeurIPS2025/others/coresets_for_clustering_under_stochastic_noise/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23438](https://arxiv.org/abs/2510.23438)  
 **领域**: 其他  

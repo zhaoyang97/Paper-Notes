@@ -13,8 +13,12 @@ tags:
   - "数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/persona-pruner_sculpting_lightweight_models_for_role-playing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persona-Pruner: Sculpting Lightweight Models for Role-Playing
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/persona-pruner_sculpting_lightweight_models_for_role-playing/](https://papernotes.org/ICML2026/model_compression/persona-pruner_sculpting_lightweight_models_for_role-playing/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.14695](https://arxiv.org/abs/2606.14695)  
 **代码**: https://github.com/jsu-kim/Persona-Pruner  

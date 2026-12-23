@@ -13,8 +13,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/scalable_and_accurate_graph_reasoning_with_llm-based_multi-agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable and Accurate Graph Reasoning with LLM-Based Multi-Agents
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/scalable_and_accurate_graph_reasoning_with_llm-based_multi-agents/](https://papernotes.org/AAAI2026/llm_agent/scalable_and_accurate_graph_reasoning_with_llm-based_multi-agents/)  
 **会议**: AAAI 2026  
 **arXiv**: [2410.05130](https://arxiv.org/abs/2410.05130)  
 **代码**: 无  

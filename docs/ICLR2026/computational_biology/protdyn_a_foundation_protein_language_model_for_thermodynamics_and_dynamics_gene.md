@@ -13,8 +13,12 @@ tags:
   - "多时间尺度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/protdyn_a_foundation_protein_language_model_for_thermodynamics_and_dynamics_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProTDyn: A Foundation Protein Language Model for Thermodynamics and Dynamics Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/protdyn_a_foundation_protein_language_model_for_thermodynamics_and_dynamics_gene/](https://papernotes.org/ICLR2026/computational_biology/protdyn_a_foundation_protein_language_model_for_thermodynamics_and_dynamics_gene/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fvCHkWbdgX](https://openreview.net/forum?id=fvCHkWbdgX)  
 **代码**: https://github.com/Harrydirk41/ProTDyn  

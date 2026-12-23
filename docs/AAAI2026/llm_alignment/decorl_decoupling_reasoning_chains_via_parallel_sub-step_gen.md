@@ -13,8 +13,12 @@ tags:
   - "模块化推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/decorl_decoupling_reasoning_chains_via_parallel_sub-step_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeCoRL: Decoupling Reasoning Chains via Parallel Sub-Step Generation and Cascaded Reinforcement for Interpretable and Scalable RLHF
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/decorl_decoupling_reasoning_chains_via_parallel_sub-step_gen/](https://papernotes.org/AAAI2026/llm_alignment/decorl_decoupling_reasoning_chains_via_parallel_sub-step_gen/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.19097](https://arxiv.org/abs/2511.19097)  
 **代码**: 无  

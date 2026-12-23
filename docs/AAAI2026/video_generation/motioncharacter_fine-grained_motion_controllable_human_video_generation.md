@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_generation/motioncharacter_fine-grained_motion_controllable_human_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionCharacter: Fine-Grained Motion Controllable Human Video Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/video_generation/motioncharacter_fine-grained_motion_controllable_human_video_generation/](https://papernotes.org/AAAI2026/video_generation/motioncharacter_fine-grained_motion_controllable_human_video_generation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2411.18281](https://arxiv.org/abs/2411.18281)  
 **代码**: [https://motioncharacter.github.io/](https://motioncharacter.github.io/)  

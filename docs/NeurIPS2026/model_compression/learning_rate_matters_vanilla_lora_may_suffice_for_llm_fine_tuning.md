@@ -13,8 +13,12 @@ tags:
   - "经验基准重估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/learning_rate_matters_vanilla_lora_may_suffice_for_llm_fine_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/learning_rate_matters_vanilla_lora_may_suffice_for_llm_fine_tuning/](https://papernotes.org/NeurIPS2026/model_compression/learning_rate_matters_vanilla_lora_may_suffice_for_llm_fine_tuning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.04998](https://arxiv.org/abs/2602.04998)  
 **代码**: [https://github.com/yuang-lee/lr-matters-lora](https://github.com/yuang-lee/lr-matters-lora)  

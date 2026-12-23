@@ -13,8 +13,12 @@ tags:
   - "过度批判"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/medfact_benchmarking_the_fact-checking_capabilities_of_large_language_models_on_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedFact: Benchmarking the Fact-Checking Capabilities of Large Language Models on Chinese Medical Texts
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/medfact_benchmarking_the_fact-checking_capabilities_of_large_language_models_on_/](https://papernotes.org/ACL2026/medical_nlp/medfact_benchmarking_the_fact-checking_capabilities_of_large_language_models_on_/)  
 **会议**: ACL2026  
 **arXiv**: [2509.12440](https://arxiv.org/abs/2509.12440)  
 **代码**: 项目页 https://iflytek-medical-southchina.github.io/MedFact/  

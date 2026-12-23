@@ -14,8 +14,12 @@ tags:
   - "自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/knolling_bot_teaching_robots_the_human_notion_of_tidiness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knolling Bot: Teaching Robots the Human Notion of Tidiness
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/knolling_bot_teaching_robots_the_human_notion_of_tidiness/](https://papernotes.org/NeurIPS2025/robotics/knolling_bot_teaching_robots_the_human_notion_of_tidiness/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2310.04566](https://arxiv.org/abs/2310.04566)  
 **代码**: [https://github.com/yuhanghu/knolling](https://github.com/yuhanghu/knolling) (有，含数据集和基准)  

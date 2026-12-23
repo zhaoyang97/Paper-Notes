@@ -14,8 +14,12 @@ tags:
   - "关联记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/local_linear_attention_an_optimal_interpolation_of_linear_and_softmax_attention_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Linear Attention: An Optimal Interpolation of Linear and Softmax Attention for Test-Time Regression
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/local_linear_attention_an_optimal_interpolation_of_linear_and_softmax_attention_/](https://papernotes.org/ICLR2026/llm_efficiency/local_linear_attention_an_optimal_interpolation_of_linear_and_softmax_attention_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WGpzi489XY](https://openreview.net/forum?id=WGpzi489XY)  
 **代码**: 待确认  

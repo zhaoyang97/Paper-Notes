@@ -13,8 +13,12 @@ tags:
   - "CoT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/evolutionary_multimodal_reasoning_via_hierarchical_semantic_representation_for_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolutionary Multimodal Reasoning via Hierarchical Semantic Representation for Intent Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/evolutionary_multimodal_reasoning_via_hierarchical_semantic_representation_for_i/](https://papernotes.org/CVPR2026/multimodal_vlm/evolutionary_multimodal_reasoning_via_hierarchical_semantic_representation_for_i/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.03827](https://arxiv.org/abs/2603.03827)  
 **代码**: [GitHub](https://github.com/thuiar/HIER)  

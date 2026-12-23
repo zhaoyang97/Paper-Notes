@@ -14,8 +14,12 @@ tags:
   - "MaintainBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/maintaincoder_maintainable_code_generation_under_dynamic_requirements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaintainCoder: Maintainable Code Generation Under Dynamic Requirements
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/maintaincoder_maintainable_code_generation_under_dynamic_requirements/](https://papernotes.org/NeurIPS2025/code_intelligence/maintaincoder_maintainable_code_generation_under_dynamic_requirements/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.24260](https://arxiv.org/abs/2503.24260)  
 **代码**: [https://github.com/IAAR-Shanghai/MaintainCoder](https://github.com/IAAR-Shanghai/MaintainCoder)  

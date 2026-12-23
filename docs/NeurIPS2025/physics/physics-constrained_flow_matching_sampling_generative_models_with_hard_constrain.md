@@ -13,8 +13,12 @@ tags:
   - "零样本推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/physics-constrained_flow_matching_sampling_generative_models_with_hard_constrain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Constrained Flow Matching: Sampling Generative Models with Hard Constraints
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/physics-constrained_flow_matching_sampling_generative_models_with_hard_constrain/](https://papernotes.org/NeurIPS2025/physics/physics-constrained_flow_matching_sampling_generative_models_with_hard_constrain/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04171](https://arxiv.org/abs/2506.04171)  
 **代码**: [Python](https://github.com/cpfpengfei/PCFM) / [Julia](https://github.com/utkarsh530/PCFM.jl)  

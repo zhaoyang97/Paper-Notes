@@ -12,8 +12,12 @@ tags:
   - "泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/radar_learning_to_route_with_asymmetry-aware_distance_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RADAR: Learning to Route with Asymmetry-aware Distance Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/others/radar_learning_to_route_with_asymmetry-aware_distance_representations/](https://papernotes.org/ICLR2026/others/radar_learning_to_route_with_asymmetry-aware_distance_representations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lWdxX5s9T1](https://openreview.net/forum?id=lWdxX5s9T1)  
 **代码**: https://github.com/yihang0410/RADAR  

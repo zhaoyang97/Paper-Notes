@@ -14,8 +14,12 @@ tags:
   - "lazy training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_convergence_of_two-layer_kolmogorov-arnold_networks_with_first-layer_trai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Convergence of Two-Layer Kolmogorov-Arnold Networks with First-Layer Training
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_convergence_of_two-layer_kolmogorov-arnold_networks_with_first-layer_trai/](https://papernotes.org/ICLR2026/learning_theory/on_the_convergence_of_two-layer_kolmogorov-arnold_networks_with_first-layer_trai/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=buuwRBYfrP](https://openreview.net/forum?id=buuwRBYfrP)  
 **代码**: 待确认  

@@ -15,8 +15,12 @@ tags:
   - "社区参与"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/livs_a_pluralistic_alignment_dataset_for_inclusive_public_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIVS: A Pluralistic Alignment Dataset for Inclusive Public Spaces
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/livs_a_pluralistic_alignment_dataset_for_inclusive_public_spaces/](https://papernotes.org/ICML2025/image_generation/livs_a_pluralistic_alignment_dataset_for_inclusive_public_spaces/)  
 **会议**: ICML2025  
 **arXiv**: [2503.01894](https://arxiv.org/abs/2503.01894)  
 **代码**: [mid-space.one](https://mid-space.one)  

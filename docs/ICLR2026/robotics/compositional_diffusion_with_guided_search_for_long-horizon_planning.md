@@ -14,8 +14,12 @@ tags:
   - "inference-time scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/compositional_diffusion_with_guided_search_for_long-horizon_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Diffusion with Guided Search for Long-Horizon Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/compositional_diffusion_with_guided_search_for_long-horizon_planning/](https://papernotes.org/ICLR2026/robotics/compositional_diffusion_with_guided_search_for_long-horizon_planning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=b8avf4F2hn](https://openreview.net/forum?id=b8avf4F2hn)  
 **项目主页**: [https://cdgsearch.github.io/](https://cdgsearch.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "主动探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal-PIK: Causality-based Physical Reasoning with a Physics-Informed Kernel
 
+**网页版**: [https://papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/](https://papernotes.org/ICML2025/physics/causal-pik_causality-based_physical_reasoning_with_a_physics-informed_kernel/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.22861](https://arxiv.org/abs/2505.22861)  
 **代码**: 无  

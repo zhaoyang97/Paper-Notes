@@ -13,8 +13,12 @@ tags:
   - "大规模场景数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-Fixer: Coarse-to-Fine In-place Completion for 3D Scenes from a Single Image
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/](https://papernotes.org/CVPR2026/3d_generation/3d-fixer_coarse-to-fine_in-place_completion_for_3d_scenes_from_a_single_image/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04406](https://arxiv.org/abs/2604.04406)  
 **代码**: [项目页](https://zx-yin.github.io/3dfixer) (即将公开)  

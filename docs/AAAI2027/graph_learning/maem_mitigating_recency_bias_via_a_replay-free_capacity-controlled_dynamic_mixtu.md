@@ -13,8 +13,12 @@ tags:
   - "无回放蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/graph_learning/maem_mitigating_recency_bias_via_a_replay-free_capacity-controlled_dynamic_mixtu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAEM: Mitigating Recency Bias via a Replay-Free, Capacity-Controlled Dynamic Mixture of Experts for Class-Incremental Graph Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/graph_learning/maem_mitigating_recency_bias_via_a_replay-free_capacity-controlled_dynamic_mixtu/](https://papernotes.org/AAAI2027/graph_learning/maem_mitigating_recency_bias_via_a_replay-free_capacity-controlled_dynamic_mixtu/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2610.20238](https://arxiv.org/abs/2610.20238)  
 **领域**: 图学习  

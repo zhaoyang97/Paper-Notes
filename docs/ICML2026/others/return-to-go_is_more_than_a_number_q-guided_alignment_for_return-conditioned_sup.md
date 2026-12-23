@@ -12,8 +12,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/return-to-go_is_more_than_a_number_q-guided_alignment_for_return-conditioned_sup/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Return-to-Go is More Than a Number: Q-Guided Alignment for Return-Conditioned Supervised Learning
 
+**网页版**: [https://papernotes.org/ICML2026/others/return-to-go_is_more_than_a_number_q-guided_alignment_for_return-conditioned_sup/](https://papernotes.org/ICML2026/others/return-to-go_is_more_than_a_number_q-guided_alignment_for_return-conditioned_sup/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29028](https://arxiv.org/abs/2605.29028)  
 **代码**: 待确认  

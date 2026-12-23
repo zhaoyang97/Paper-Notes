@@ -14,8 +14,12 @@ tags:
   - "本体嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/protsae_disentangling_and_interpreting_protein_language_models_via_semantically-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProtSAE: Disentangling and Interpreting Protein Language Models via Semantically-Guided Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/protsae_disentangling_and_interpreting_protein_language_models_via_semantically-/](https://papernotes.org/AAAI2026/computational_biology/protsae_disentangling_and_interpreting_protein_language_models_via_semantically-/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.05309](https://arxiv.org/abs/2509.05309)  
 **代码**: [nju-websoft/ProtSAE](https://github.com/nju-websoft/ProtSAE)  

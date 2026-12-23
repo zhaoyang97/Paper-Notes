@@ -13,8 +13,12 @@ tags:
   - "自包含框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/auggen_synthetic_augmentation_using_diffusion_models_can_imp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AugGen: Synthetic Augmentation using Diffusion Models Can Improve Recognition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/auggen_synthetic_augmentation_using_diffusion_models_can_imp/](https://papernotes.org/NeurIPS2025/image_generation/auggen_synthetic_augmentation_using_diffusion_models_can_imp/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.11544](https://arxiv.org/abs/2503.11544)  
 **代码**: [https://parsa-ra.github.io/auggen/](https://parsa-ra.github.io/auggen/) (项目页面)  

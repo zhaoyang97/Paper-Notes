@@ -13,8 +13,12 @@ tags:
   - "骨骼-文本匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/bridging_the_skeleton_text_modality_gap_diffusion_powered_modality_alignment_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Skeleton-Text Modality Gap: Diffusion-Powered Modality Alignment for Zero-shot Skeleton-based Action Recognition
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/bridging_the_skeleton_text_modality_gap_diffusion_powered_modality_alignment_for/](https://papernotes.org/ICCV2025/image_generation/bridging_the_skeleton_text_modality_gap_diffusion_powered_modality_alignment_for/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.10745](https://arxiv.org/abs/2411.10745)  
 **代码**: [https://kaist-viclab.github.io/TDSM_site](https://kaist-viclab.github.io/TDSM_site)  

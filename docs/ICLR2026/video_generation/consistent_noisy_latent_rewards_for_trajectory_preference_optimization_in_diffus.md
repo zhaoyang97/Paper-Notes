@@ -13,8 +13,12 @@ tags:
   - "T2V"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/consistent_noisy_latent_rewards_for_trajectory_preference_optimization_in_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Noisy Latent Rewards for Trajectory Preference Optimization in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/consistent_noisy_latent_rewards_for_trajectory_preference_optimization_in_diffus/](https://papernotes.org/ICLR2026/video_generation/consistent_noisy_latent_rewards_for_trajectory_preference_optimization_in_diffus/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qGihS60jfT](https://openreview.net/forum?id=qGihS60jfT)  
 **代码**: TAPO（论文称将开源，缓存中未给出可访问 URL）  

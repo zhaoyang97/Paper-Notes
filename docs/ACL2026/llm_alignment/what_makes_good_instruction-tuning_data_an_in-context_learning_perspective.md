@@ -13,8 +13,12 @@ tags:
   - "多样性约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/what_makes_good_instruction-tuning_data_an_in-context_learning_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes Good Instruction-Tuning Data? An In-Context Learning Perspective
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/what_makes_good_instruction-tuning_data_an_in-context_learning_perspective/](https://papernotes.org/ACL2026/llm_alignment/what_makes_good_instruction-tuning_data_an_in-context_learning_perspective/)  
 **会议**: ACL2026  
 **arXiv**: [2604.25132](https://arxiv.org/abs/2604.25132)  
 **代码**: https://github.com/trust-nlp/SyntheticData-Curator  

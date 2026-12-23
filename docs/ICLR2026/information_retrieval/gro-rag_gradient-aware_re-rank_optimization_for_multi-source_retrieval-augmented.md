@@ -14,8 +14,12 @@ tags:
   - "生成损失对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/gro-rag_gradient-aware_re-rank_optimization_for_multi-source_retrieval-augmented/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRO-RAG: Gradient-aware Re-rank Optimization for Multi-source Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/gro-rag_gradient-aware_re-rank_optimization_for_multi-source_retrieval-augmented/](https://papernotes.org/ICLR2026/information_retrieval/gro-rag_gradient-aware_re-rank_optimization_for_multi-source_retrieval-augmented/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5zdubHFutd](https://openreview.net/forum?id=5zdubHFutd)  
 **代码**: 待确认  

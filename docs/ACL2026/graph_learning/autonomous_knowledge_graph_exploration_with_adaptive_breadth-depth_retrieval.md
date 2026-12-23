@@ -13,8 +13,12 @@ tags:
   - "轨迹蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autonomous Knowledge Graph Exploration with Adaptive Breadth-Depth Retrieval
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval/](https://papernotes.org/ACL2026/graph_learning/autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.13969](https://arxiv.org/abs/2601.13969)  
 **代码**: https://github.com/mims-harvard/ark  

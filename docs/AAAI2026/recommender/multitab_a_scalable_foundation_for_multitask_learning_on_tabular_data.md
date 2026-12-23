@@ -13,8 +13,12 @@ tags:
   - "合成数据基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/multitab_a_scalable_foundation_for_multitask_learning_on_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiTab: A Scalable Foundation for Multitask Learning on Tabular Data
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/multitab_a_scalable_foundation_for_multitask_learning_on_tabular_data/](https://papernotes.org/AAAI2026/recommender/multitab_a_scalable_foundation_for_multitask_learning_on_tabular_data/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09970](https://arxiv.org/abs/2511.09970)  
 **代码**: [Armanfard-Lab/MultiTab](https://github.com/Armanfard-Lab/MultiTab)  

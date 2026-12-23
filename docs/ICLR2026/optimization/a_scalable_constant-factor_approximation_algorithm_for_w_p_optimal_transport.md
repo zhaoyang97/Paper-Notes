@@ -13,8 +13,12 @@ tags:
   - "双色最近对"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/a_scalable_constant-factor_approximation_algorithm_for_w_p_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Scalable Constant-Factor Approximation Algorithm for $W_p$ Optimal Transport
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/a_scalable_constant-factor_approximation_algorithm_for_w_p_optimal_transport/](https://papernotes.org/ICLR2026/optimization/a_scalable_constant-factor_approximation_algorithm_for_w_p_optimal_transport/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RPQKJxrEPs](https://openreview.net/forum?id=RPQKJxrEPs)  
 **代码**: https://anonymous.4open.science/r/anon_matching-2B3B/ （匿名仓库，proof-of-concept Python 实现）  

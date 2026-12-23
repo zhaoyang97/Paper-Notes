@@ -7,7 +7,12 @@ tags:
   - "信息检索/RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/information_retrieval/langbridge_interpreting_image_as_a_combination_of_language_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangBridge: Interpreting Image as a Combination of Language Embeddings
+
+**网页版**: [https://papernotes.org/ICCV2025/information_retrieval/langbridge_interpreting_image_as_a_combination_of_language_embeddings/](https://papernotes.org/ICCV2025/information_retrieval/langbridge_interpreting_image_as_a_combination_of_language_embeddings/)  
 
 ## 基本信息
 

@@ -13,8 +13,12 @@ tags:
   - "SWE-bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/eet_experience-driven_early_termination_for_cost-efficient_software_engineering_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EET: Experience-Driven Early Termination for Cost-Efficient Software Engineering Agents
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/eet_experience-driven_early_termination_for_cost-efficient_software_engineering_/](https://papernotes.org/ACL2026/code_intelligence/eet_experience-driven_early_termination_for_cost-efficient_software_engineering_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.05777](https://arxiv.org/abs/2601.05777)  
 **代码**: [GitHub](https://github.com/IanWalls/EET)  

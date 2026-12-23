@@ -13,8 +13,12 @@ tags:
   - "对抗扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/sparse_tokens_suffice_jailbreaking_audio_language_models_via_token-aware_gradien/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Tokens Suffice: Jailbreaking Audio Language Models via Token-Aware Gradient Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/sparse_tokens_suffice_jailbreaking_audio_language_models_via_token-aware_gradien/](https://papernotes.org/ICML2026/audio_speech/sparse_tokens_suffice_jailbreaking_audio_language_models_via_token-aware_gradien/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.04700](https://arxiv.org/abs/2605.04700)  
 **代码**: 未公开  

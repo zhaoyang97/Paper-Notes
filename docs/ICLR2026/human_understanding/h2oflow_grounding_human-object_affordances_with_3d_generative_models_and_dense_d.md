@@ -14,8 +14,12 @@ tags:
   - "Synthetic Data"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H2OFlow: Grounding Human-Object Affordances with 3D Generative Models and Dense Diffused Flows
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/](https://papernotes.org/ICLR2026/human_understanding/h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QhqJ1DCp1X](https://openreview.net/forum?id=QhqJ1DCp1X)  
 **代码**: 待确认  

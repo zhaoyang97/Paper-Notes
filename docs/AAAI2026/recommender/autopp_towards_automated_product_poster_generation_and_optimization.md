@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/autopp_towards_automated_product_poster_generation_and_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoPP: Towards Automated Product Poster Generation and Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/autopp_towards_automated_product_poster_generation_and_optimization/](https://papernotes.org/AAAI2026/recommender/autopp_towards_automated_product_poster_generation_and_optimization/)  
 **会议**: AAAI2026  
 **arXiv**: [2512.21921](https://arxiv.org/abs/2512.21921)  
 **代码**: [JD-GenX/AutoPP](https://github.com/JD-GenX/AutoPP)  

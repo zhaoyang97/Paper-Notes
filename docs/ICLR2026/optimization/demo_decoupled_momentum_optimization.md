@@ -13,8 +13,12 @@ tags:
   - "top-k 稀疏化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/demo_decoupled_momentum_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeMo: Decoupled Momentum Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/demo_decoupled_momentum_optimization/](https://papernotes.org/ICLR2026/optimization/demo_decoupled_momentum_optimization/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=U9oewpa7cn](https://openreview.net/forum?id=U9oewpa7cn)  
 **代码**: https://github.com/bloc97/DeMo  

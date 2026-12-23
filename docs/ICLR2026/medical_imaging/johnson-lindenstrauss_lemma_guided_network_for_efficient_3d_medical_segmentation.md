@@ -14,8 +14,12 @@ tags:
   - "PET/CT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/johnson-lindenstrauss_lemma_guided_network_for_efficient_3d_medical_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Johnson-Lindenstrauss Lemma Guided Network for Efficient 3D Medical Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/johnson-lindenstrauss_lemma_guided_network_for_efficient_3d_medical_segmentation/](https://papernotes.org/ICLR2026/medical_imaging/johnson-lindenstrauss_lemma_guided_network_for_efficient_3d_medical_segmentation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fmWlDfCFMR](https://openreview.net/forum?id=fmWlDfCFMR)  
 **代码**: [https://github.com/JinPLu/VeloxSeg](https://github.com/JinPLu/VeloxSeg)  

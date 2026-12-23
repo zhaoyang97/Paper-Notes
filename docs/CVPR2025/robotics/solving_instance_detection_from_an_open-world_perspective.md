@@ -13,8 +13,12 @@ tags:
   - "NeRF数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/solving_instance_detection_from_an_open-world_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Instance Detection from an Open-World Perspective
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/solving_instance_detection_from_an_open-world_perspective/](https://papernotes.org/CVPR2025/robotics/solving_instance_detection_from_an_open-world_perspective/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00359](https://arxiv.org/abs/2503.00359)  
 **代码**: [项目主页](https://shenqq377.github.io/IDOW)  

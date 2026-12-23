@@ -12,8 +12,12 @@ tags:
   - "vocabulary"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/coral_speculative_drafting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORAL: Learning Consistent Representations across Multi-step Training with Lighter Speculative Drafter
 
+**网页版**: [https://papernotes.org/ACL2025/others/coral_speculative_drafting/](https://papernotes.org/ACL2025/others/coral_speculative_drafting/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.16880](https://arxiv.org/abs/2502.16880)  
 **代码**: 无  

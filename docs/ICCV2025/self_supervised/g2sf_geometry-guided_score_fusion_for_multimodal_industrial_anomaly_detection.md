@@ -13,8 +13,12 @@ tags:
   - "点云-RGB融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G2SF: Geometry-Guided Score Fusion for Multimodal Industrial Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/](https://papernotes.org/ICCV2025/self_supervised/g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.10091](https://arxiv.org/abs/2503.10091)  
 **代码**: [GitHub](https://github.com/ctaoaa/G2SF)  

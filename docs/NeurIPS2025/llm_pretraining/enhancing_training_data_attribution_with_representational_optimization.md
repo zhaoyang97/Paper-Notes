@@ -13,8 +13,12 @@ tags:
   - "数据选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_training_data_attribution_with_representational_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Training Data Attribution with Representational Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_training_data_attribution_with_representational_optimization/](https://papernotes.org/NeurIPS2025/llm_pretraining/enhancing_training_data_attribution_with_representational_optimization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18513](https://arxiv.org/abs/2505.18513)  
 **代码**: [github.com/sunnweiwei/AirRep](https://github.com/sunnweiwei/AirRep)  

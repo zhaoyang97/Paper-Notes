@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Guided Modeling of Foundation Features Enables Generalizable Object Shape Deformation Learning
 
+**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/](https://papernotes.org/ICML2026/3d_reconstruction/geometry-guided_modeling_of_foundation_features_enables_generalizable_object_sha/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29661](https://arxiv.org/abs/2605.29661)  
 **代码**: https://GODeform.github.io/ (项目主页，代码状态待确认)  

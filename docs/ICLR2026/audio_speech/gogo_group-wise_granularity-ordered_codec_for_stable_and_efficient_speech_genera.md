@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/gogo_group-wise_granularity-ordered_codec_for_stable_and_efficient_speech_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gogo: Group-wise Granularity-ordered Codec for Stable and Efficient Speech Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/gogo_group-wise_granularity-ordered_codec_for_stable_and_efficient_speech_genera/](https://papernotes.org/ICLR2026/audio_speech/gogo_group-wise_granularity-ordered_codec_for_stable_and_efficient_speech_genera/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JbLmIoWwDC](https://openreview.net/forum?id=JbLmIoWwDC)  
 **代码**: Demo 页 https://happycolor.github.io/gogo （无开源仓库）  

@@ -13,8 +13,12 @@ tags:
   - "视频多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/tspo_temporal_sampling_policy_optimization_for_long-form_video_language_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TSPO: Temporal Sampling Policy Optimization for Long-form Video Language Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/tspo_temporal_sampling_policy_optimization_for_long-form_video_language_understa/](https://papernotes.org/AAAI2026/video_understanding/tspo_temporal_sampling_policy_optimization_for_long-form_video_language_understa/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.04369](https://arxiv.org/abs/2508.04369)  
 **代码**: [https://github.com/Hui-design/TSPO](https://github.com/Hui-design/TSPO)  

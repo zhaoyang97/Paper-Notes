@@ -13,8 +13,12 @@ tags:
   - "联合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/jtpro_a_joint_tool-prompt_reflective_optimization_framework_for_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JTPRO: A Joint Tool-Prompt Reflective Optimization Framework for Language Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/jtpro_a_joint_tool-prompt_reflective_optimization_framework_for_language_agents/](https://papernotes.org/ACL2026/llm_reasoning/jtpro_a_joint_tool-prompt_reflective_optimization_framework_for_language_agents/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.19821](https://arxiv.org/abs/2604.19821)  
 **代码**: 无  

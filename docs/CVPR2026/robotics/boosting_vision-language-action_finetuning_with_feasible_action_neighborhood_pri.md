@@ -13,8 +13,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/boosting_vision-language-action_finetuning_with_feasible_action_neighborhood_pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Vision-Language-Action Finetuning with Feasible Action Neighborhood Prior
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/boosting_vision-language-action_finetuning_with_feasible_action_neighborhood_pri/](https://papernotes.org/CVPR2026/robotics/boosting_vision-language-action_finetuning_with_feasible_action_neighborhood_pri/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.01570](https://arxiv.org/abs/2604.01570)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "TIFA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/the_illusion_of_high_utility_in_safety_alignment_of_text-to-image_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Illusion of High Utility in Safety Alignment of Text-to-Image Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/the_illusion_of_high_utility_in_safety_alignment_of_text-to-image_diffusion_mode/](https://papernotes.org/ECCV2026/image_generation/the_illusion_of_high_utility_in_safety_alignment_of_text-to-image_diffusion_mode/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00402](https://arxiv.org/abs/2607.00402)  
 **代码**: [https://adeelyousaf.github.io/SAGE_ECCV26_Project_Page/](https://adeelyousaf.github.io/SAGE_ECCV26_Project_Page/)  

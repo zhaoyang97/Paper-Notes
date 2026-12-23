@@ -14,8 +14,12 @@ tags:
   - "causal graph"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/causaldynamics_a_large-scale_benchmark_for_structural_discovery_of_dynamical_cau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CausalDynamics: A Large-Scale Benchmark for Structural Discovery of Dynamical Causal Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/causaldynamics_a_large-scale_benchmark_for_structural_discovery_of_dynamical_cau/](https://papernotes.org/NeurIPS2025/time_series/causaldynamics_a_large-scale_benchmark_for_structural_discovery_of_dynamical_cau/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16620](https://arxiv.org/abs/2505.16620)  
 **代码**: [kausable/CausalDynamics](https://github.com/kausable/CausalDynamics)  

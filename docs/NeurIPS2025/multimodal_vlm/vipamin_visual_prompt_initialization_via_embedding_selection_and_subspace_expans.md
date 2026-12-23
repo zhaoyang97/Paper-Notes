@@ -13,8 +13,12 @@ tags:
   - "子空间扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/vipamin_visual_prompt_initialization_via_embedding_selection_and_subspace_expans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIPAMIN: Visual Prompt Initialization via Embedding Selection and Subspace Expansion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/vipamin_visual_prompt_initialization_via_embedding_selection_and_subspace_expans/](https://papernotes.org/NeurIPS2025/multimodal_vlm/vipamin_visual_prompt_initialization_via_embedding_selection_and_subspace_expans/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16446](https://arxiv.org/abs/2510.16446)  
 **作者**: Jaekyun Park, Hye Won Chung (KAIST)  

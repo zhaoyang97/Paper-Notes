@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/memory_matters_boosting_training-free_zero-shot_temporal_action_localization_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory Matters: Boosting Training-Free Zero-Shot Temporal Action Localization with a Learnable Lookup Table
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/memory_matters_boosting_training-free_zero-shot_temporal_action_localization_wit/](https://papernotes.org/CVPR2026/video_understanding/memory_matters_boosting_training-free_zero-shot_temporal_action_localization_wit/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Memory_Matters_Boosting_Training-Free_Zero-Shot_Temporal_Action_Localization_with_a_CVPR_2026_paper.html)  
 **领域**: 视频理解  

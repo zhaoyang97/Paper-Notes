@@ -13,8 +13,12 @@ tags:
   - "临床事件预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/learning_continuous_patient_trajectories_from_electronic_health_records/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Continuous Patient Trajectories from Electronic Health Records
 
+**网页版**: [https://papernotes.org/ICLR2027/time_series/learning_continuous_patient_trajectories_from_electronic_health_records/](https://papernotes.org/ICLR2027/time_series/learning_continuous_patient_trajectories_from_electronic_health_records/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36144](https://arxiv.org/abs/2609.36144)  
 **OpenReview**: [https://openreview.net/forum?id=DEnQPWXtmd](https://openreview.net/forum?id=DEnQPWXtmd)  

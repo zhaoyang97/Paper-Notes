@@ -13,8 +13,12 @@ tags:
   - "SWE-bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/boostapr_boosting_automated_program_repair_via_execution-grounded_reinforcement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoostAPR: Boosting Automated Program Repair via Execution-Grounded Reinforcement Learning with Dual Reward Models
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/boostapr_boosting_automated_program_repair_via_execution-grounded_reinforcement_/](https://papernotes.org/ICML2026/code_intelligence/boostapr_boosting_automated_program_repair_via_execution-grounded_reinforcement_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09134](https://arxiv.org/abs/2605.09134)  
 **代码**: https://github.com/yuanhao2023/BoostAPR  

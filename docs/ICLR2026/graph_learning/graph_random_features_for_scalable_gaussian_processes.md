@@ -15,8 +15,12 @@ tags:
   - "可扩展推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/graph_random_features_for_scalable_gaussian_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Random Features for Scalable Gaussian Processes
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/graph_random_features_for_scalable_gaussian_processes/](https://papernotes.org/ICLR2026/graph_learning/graph_random_features_for_scalable_gaussian_processes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=89SQfLguNn](https://openreview.net/forum?id=89SQfLguNn)  
 **代码**: [https://github.com/MatthewZhang473/Graph-Random-Features-for-Scalable-Gaussian-Processes](https://github.com/MatthewZhang473/Graph-Random-Features-for-Scalable-Gaussian-Processes)  

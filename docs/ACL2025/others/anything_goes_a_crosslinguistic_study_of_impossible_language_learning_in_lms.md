@@ -12,8 +12,12 @@ tags:
   - "Greenberg Universal 20"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/anything_goes_a_crosslinguistic_study_of_impossible_language_learning_in_lms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anything Goes? A Crosslinguistic Study of (Im)possible Language Learning in LMs
 
+**网页版**: [https://papernotes.org/ACL2025/others/anything_goes_a_crosslinguistic_study_of_impossible_language_learning_in_lms/](https://papernotes.org/ACL2025/others/anything_goes_a_crosslinguistic_study_of_impossible_language_learning_in_lms/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.18795](https://arxiv.org/abs/2502.18795)  
 **代码**: [GitHub](https://github.com/picol-georgetown/multilingual-LM)  

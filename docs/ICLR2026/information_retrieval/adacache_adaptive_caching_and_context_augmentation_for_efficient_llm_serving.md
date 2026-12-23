@@ -13,8 +13,12 @@ tags:
   - "TTFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/adacache_adaptive_caching_and_context_augmentation_for_efficient_llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaCache: Adaptive Caching and Context Augmentation for Efficient LLM Serving
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/adacache_adaptive_caching_and_context_augmentation_for_efficient_llm_serving/](https://papernotes.org/ICLR2026/information_retrieval/adacache_adaptive_caching_and_context_augmentation_for_efficient_llm_serving/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Bmvx8ybDzo](https://openreview.net/forum?id=Bmvx8ybDzo)  
 **代码**: 待确认  

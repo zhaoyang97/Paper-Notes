@@ -13,8 +13,12 @@ tags:
   - "多样性反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoeGlass: Simple In-Context Learning Is Enough for Red Teaming Audio Deepfake Detectors
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/](https://papernotes.org/ICML2026/llm_safety/foeglass_simple_in-context_learning_is_enough_for_red_teaming_audio_deepfake_det/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.05101](https://arxiv.org/abs/2606.05101)  
 **代码**: 待确认  

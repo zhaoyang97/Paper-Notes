@@ -13,8 +13,12 @@ tags:
   - "证据图错误分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/minerva-cultural_a_benchmark_for_cultural_and_multilingual_long_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MINERVA-Cultural: A Benchmark for Cultural and Multilingual Long Video Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/minerva-cultural_a_benchmark_for_cultural_and_multilingual_long_video_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/minerva-cultural_a_benchmark_for_cultural_and_multilingual_long_video_reasoning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.10649](https://arxiv.org/abs/2601.10649)  
 **代码**: 即将公开  

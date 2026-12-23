@@ -13,8 +13,12 @@ tags:
   - "行列式点过程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/mitigating_the_distribution_shift_of_diffusion-based_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating The Distribution Shift of Diffusion-based Dataset Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/mitigating_the_distribution_shift_of_diffusion-based_dataset_distillation/](https://papernotes.org/CVPR2026/model_compression/mitigating_the_distribution_shift_of_diffusion-based_dataset_distillation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Mitigating_The_Distribution_Shift_of_Diffusion-based_Dataset_Distillation_CVPR_2026_paper.html)  
 **代码**: 未公布  

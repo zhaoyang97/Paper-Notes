@@ -15,8 +15,12 @@ tags:
   - "canary"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Membership: Limitations of Add/Remove Adjacency in Differential Privacy
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/](https://papernotes.org/ICLR2026/llm_safety/beyond_membership_limitations_of_addremove_adjacency_in_differential_privacy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=C4jAhm8L1V](https://openreview.net/forum?id=C4jAhm8L1V)  
 **代码**: 随论文补充材料提供（prv-accountant for substitute adjacency）  

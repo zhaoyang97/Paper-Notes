@@ -13,8 +13,12 @@ tags:
   - "multi-task"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QUAR-VLA: Vision-Language-Action Model for Quadruped Robots
 
+**网页版**: [https://papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/](https://papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.14457](https://arxiv.org/abs/2312.14457)  
 **代码**: 未公开  

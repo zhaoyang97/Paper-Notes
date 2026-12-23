@@ -13,8 +13,12 @@ tags:
   - "测试时优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/boosting_reasoning_in_large_multimodal_models_via_activation_replay/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Reasoning in Large Multimodal Models via Activation Replay
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/boosting_reasoning_in_large_multimodal_models_via_activation_replay/](https://papernotes.org/CVPR2026/vlm_reasoning/boosting_reasoning_in_large_multimodal_models_via_activation_replay/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.19972](https://arxiv.org/abs/2511.19972)  
 **代码**: https://github.com/latentcraft/replay.git  

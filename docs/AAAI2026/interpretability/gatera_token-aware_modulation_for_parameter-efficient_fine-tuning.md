@@ -13,8 +13,12 @@ tags:
   - "梯度调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/gatera_token-aware_modulation_for_parameter-efficient_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GateRA: Token-Aware Modulation for Parameter-Efficient Fine-Tuning
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/gatera_token-aware_modulation_for_parameter-efficient_fine-tuning/](https://papernotes.org/AAAI2026/interpretability/gatera_token-aware_modulation_for_parameter-efficient_fine-tuning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.17582](https://arxiv.org/abs/2511.17582)  
 **代码**: 待确认  

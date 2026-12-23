@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/trajectory_bellman_residual_minimization_a_simple_value-based_method_for_llm_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trajectory Bellman Residual Minimization: A Simple Value-Based Method for LLM Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/trajectory_bellman_residual_minimization_a_simple_value-based_method_for_llm_rea/](https://papernotes.org/NeurIPS2025/llm_reasoning/trajectory_bellman_residual_minimization_a_simple_value-based_method_for_llm_rea/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15311](https://arxiv.org/abs/2505.15311)  
 **代码**: 待公开  

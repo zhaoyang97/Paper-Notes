@@ -13,8 +13,12 @@ tags:
   - "Jailbreak Defense"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/latentguard_controllable_latent_steering_for_robust_refusal_of_attacks_and_relia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LatentGuard: Controllable Latent Steering for Robust Refusal of Attacks and Reliable Response Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/latentguard_controllable_latent_steering_for_robust_refusal_of_attacks_and_relia/](https://papernotes.org/NeurIPS2025/llm_nlp/latentguard_controllable_latent_steering_for_robust_refusal_of_attacks_and_relia/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2509.19839](https://arxiv.org/abs/2509.19839)  
 **代码**: 未公开  

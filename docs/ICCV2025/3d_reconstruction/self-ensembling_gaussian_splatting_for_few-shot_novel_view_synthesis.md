@@ -7,7 +7,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/self-ensembling_gaussian_splatting_for_few-shot_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Ensembling Gaussian Splatting for Few-Shot Novel View Synthesis
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/self-ensembling_gaussian_splatting_for_few-shot_novel_view_synthesis/](https://papernotes.org/ICCV2025/3d_reconstruction/self-ensembling_gaussian_splatting_for_few-shot_novel_view_synthesis/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

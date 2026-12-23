@@ -13,8 +13,12 @@ tags:
   - "非线性系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/uncle_towards_scalable_dynamic_causal_discovery_in_non-linear_temporal_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnCLe: Towards Scalable Dynamic Causal Discovery in Non-Linear Temporal Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/uncle_towards_scalable_dynamic_causal_discovery_in_non-linear_temporal_systems/](https://papernotes.org/NeurIPS2025/human_understanding/uncle_towards_scalable_dynamic_causal_discovery_in_non-linear_temporal_systems/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03168](https://arxiv.org/abs/2511.03168)  
 **代码**: [GitHub](https://github.com/etigerstudio/uncle-causal-discovery)  

@@ -16,8 +16,12 @@ tags:
   - "scaling law"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/intrinsic_entropy_of_context_length_scaling_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsic Entropy of Context Length Scaling in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/intrinsic_entropy_of_context_length_scaling_in_llms/](https://papernotes.org/ICLR2026/learning_theory/intrinsic_entropy_of_context_length_scaling_in_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vnipyA8c9V](https://openreview.net/forum?id=vnipyA8c9V)  
 **代码**: [https://github.com/JingzheShi/NLPCtlScalingAndBounds](https://github.com/JingzheShi/NLPCtlScalingAndBounds)  

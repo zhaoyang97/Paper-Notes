@@ -13,8 +13,12 @@ tags:
   - "多轮交互任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Planning without Search: Refining Frontier LLMs with Offline Goal-Conditioned RL
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/](https://papernotes.org/NeurIPS2025/llm_nlp/planning_without_search_refining_frontier_llms_with_offline_goal-conditioned_rl/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18098](https://arxiv.org/abs/2505.18098)  
 **代码**: [项目页面](https://jxihong.github.io/pnlc_website/)  

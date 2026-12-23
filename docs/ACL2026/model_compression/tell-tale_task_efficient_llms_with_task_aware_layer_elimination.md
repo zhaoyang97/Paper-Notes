@@ -13,8 +13,12 @@ tags:
   - "无需重训"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/tell-tale_task_efficient_llms_with_task_aware_layer_elimination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TELL-TALE: Task Efficient LLMs with Task Aware Layer Elimination
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/tell-tale_task_efficient_llms_with_task_aware_layer_elimination/](https://papernotes.org/ACL2026/model_compression/tell-tale_task_efficient_llms_with_task_aware_layer_elimination/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.22767](https://arxiv.org/abs/2510.22767)  
 **代码**: https://github.com/omyokun/tale/  

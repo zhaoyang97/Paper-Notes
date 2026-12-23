@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/hierarchical_balance_packing_towards_efficient_supervised_fine-tuning_for_long-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Balance Packing: Towards Efficient Supervised Fine-tuning for Long-Context LLM
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/hierarchical_balance_packing_towards_efficient_supervised_fine-tuning_for_long-c/](https://papernotes.org/NeurIPS2025/llm_efficiency/hierarchical_balance_packing_towards_efficient_supervised_fine-tuning_for_long-c/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.07680](https://arxiv.org/abs/2503.07680)  
 **代码**: [https://github.com/ModelTC/HBP](https://github.com/ModelTC/HBP)  

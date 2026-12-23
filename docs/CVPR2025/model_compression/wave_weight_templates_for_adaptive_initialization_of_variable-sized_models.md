@@ -13,8 +13,12 @@ tags:
   - "变尺寸模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/wave_weight_templates_for_adaptive_initialization_of_variable-sized_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WAVE: Weight Templates for Adaptive Initialization of Variable-sized Models
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/wave_weight_templates_for_adaptive_initialization_of_variable-sized_models/](https://papernotes.org/CVPR2025/model_compression/wave_weight_templates_for_adaptive_initialization_of_variable-sized_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.17503](https://arxiv.org/abs/2406.17503)  
 **代码**: [GitHub](https://github.com/fu-feng/WAVE)  

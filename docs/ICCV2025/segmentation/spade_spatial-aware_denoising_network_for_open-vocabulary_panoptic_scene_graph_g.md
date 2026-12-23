@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/spade_spatial-aware_denoising_network_for_open-vocabulary_panoptic_scene_graph_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPADE: Spatial-Aware Denoising Network for Open-vocabulary Panoptic Scene Graph Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/spade_spatial-aware_denoising_network_for_open-vocabulary_panoptic_scene_graph_g/](https://papernotes.org/ICCV2025/segmentation/spade_spatial-aware_denoising_network_for_open-vocabulary_panoptic_scene_graph_g/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.05798](https://arxiv.org/abs/2507.05798)  
 **代码**: 无（项目页面提及）  

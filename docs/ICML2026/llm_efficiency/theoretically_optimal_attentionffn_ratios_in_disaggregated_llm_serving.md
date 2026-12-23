@@ -13,8 +13,12 @@ tags:
   - "roofline 模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/theoretically_optimal_attentionffn_ratios_in_disaggregated_llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretically Optimal Attention/FFN Ratios in Disaggregated LLM Serving
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/theoretically_optimal_attentionffn_ratios_in_disaggregated_llm_serving/](https://papernotes.org/ICML2026/llm_efficiency/theoretically_optimal_attentionffn_ratios_in_disaggregated_llm_serving/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21351](https://arxiv.org/abs/2601.21351)  
 **代码**: 有 ([anonymous.4open.science/r/AF-release-1C11](https://anonymous.4open.science/r/AF-release-1C11))  

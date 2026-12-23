@@ -13,8 +13,12 @@ tags:
   - "渐进训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/chain_of_reasoning_unified_math/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Reasoning: Towards Unified Mathematical Reasoning in Large Language Models via a Multi-Paradigm Perspective
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/chain_of_reasoning_unified_math/](https://papernotes.org/ACL2025/llm_reasoning/chain_of_reasoning_unified_math/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.11110](https://arxiv.org/abs/2501.11110)  
 **代码**: [https://github.com/microsoft/CoR](https://github.com/microsoft/CoR)  

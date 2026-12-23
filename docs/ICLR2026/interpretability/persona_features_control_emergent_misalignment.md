@@ -13,8 +13,12 @@ tags:
   - "对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/persona_features_control_emergent_misalignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persona Features Control Emergent Misalignment
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/persona_features_control_emergent_misalignment/](https://papernotes.org/ICLR2026/interpretability/persona_features_control_emergent_misalignment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yjrVOxjkDR](https://openreview.net/forum?id=yjrVOxjkDR)  
 **代码**: 无  

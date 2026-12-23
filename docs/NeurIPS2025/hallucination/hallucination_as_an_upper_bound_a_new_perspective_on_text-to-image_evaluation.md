@@ -13,8 +13,12 @@ tags:
   - "分类学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/hallucination_as_an_upper_bound_a_new_perspective_on_text-to-image_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucination as an Upper Bound: A New Perspective on Text-to-Image Evaluation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/hallucination_as_an_upper_bound_a_new_perspective_on_text-to-image_evaluation/](https://papernotes.org/NeurIPS2025/hallucination/hallucination_as_an_upper_bound_a_new_perspective_on_text-to-image_evaluation/)  
 **会议**: NeurIPS 2025 (Workshop: Generative and Protective AI for Content Creation)  
 **arXiv**: [2509.21257](https://arxiv.org/abs/2509.21257)  
 **代码**: 无  

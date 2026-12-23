@@ -13,8 +13,12 @@ tags:
   - "LLM safety"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/red-teaming_llm_multi-agent_systems_via_communication_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Red-Teaming LLM Multi-Agent Systems via Communication Attacks
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/red-teaming_llm_multi-agent_systems_via_communication_attacks/](https://papernotes.org/ACL2025/llm_nlp/red-teaming_llm_multi-agent_systems_via_communication_attacks/)  
 **会议**: ACL2025  
 **arXiv**: [2502.14847](https://arxiv.org/abs/2502.14847)  
 **代码**: 待发布  

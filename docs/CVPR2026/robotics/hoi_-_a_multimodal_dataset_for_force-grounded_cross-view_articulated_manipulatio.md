@@ -13,8 +13,12 @@ tags:
   - "触觉感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/hoi_-_a_multimodal_dataset_for_force-grounded_cross-view_articulated_manipulatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hoi! - A Multimodal Dataset for Force-Grounded, Cross-View Articulated Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/hoi_-_a_multimodal_dataset_for_force-grounded_cross-view_articulated_manipulatio/](https://papernotes.org/CVPR2026/robotics/hoi_-_a_multimodal_dataset_for_force-grounded_cross-view_articulated_manipulatio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Engelbracht_Hoi_-_A_Multimodal_Dataset_for_Force-Grounded_Cross-View_Articulated_Manipulation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://hoi-dataset.ethz.ch （夹爪设计开源）  

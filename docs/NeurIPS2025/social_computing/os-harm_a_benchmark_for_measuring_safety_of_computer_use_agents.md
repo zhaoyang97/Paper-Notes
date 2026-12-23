@@ -13,8 +13,12 @@ tags:
   - "Agent Safety"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/os-harm_a_benchmark_for_measuring_safety_of_computer_use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/os-harm_a_benchmark_for_measuring_safety_of_computer_use_agents/](https://papernotes.org/NeurIPS2025/social_computing/os-harm_a_benchmark_for_measuring_safety_of_computer_use_agents/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.14866](https://arxiv.org/abs/2506.14866)  
 **代码**: [GitHub](https://github.com/tml-epfl/os-harm)  

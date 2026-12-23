@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/rolling_forcing_autoregressive_long_video_diffusion_in_real_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rolling Forcing: Autoregressive Long Video Diffusion in Real Time
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/rolling_forcing_autoregressive_long_video_diffusion_in_real_time/](https://papernotes.org/ICLR2026/video_generation/rolling_forcing_autoregressive_long_video_diffusion_in_real_time/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IAyzXjbfwo](https://openreview.net/forum?id=IAyzXjbfwo)  
 **代码**: 待确认  

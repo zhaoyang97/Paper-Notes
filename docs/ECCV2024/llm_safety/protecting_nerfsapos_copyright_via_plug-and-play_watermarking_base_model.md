@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protecting NeRFs' Copyright via Plug-And-Play Watermarking Base Model
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/](https://papernotes.org/ECCV2024/llm_safety/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.07735](https://arxiv.org/abs/2407.07735)  
 **代码**: [https://qsong2001.github.io/NeRFProtector](https://qsong2001.github.io/NeRFProtector)  

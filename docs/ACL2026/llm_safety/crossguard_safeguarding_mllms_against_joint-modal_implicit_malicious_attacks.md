@@ -14,8 +14,12 @@ tags:
   - "ImpForge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/crossguard_safeguarding_mllms_against_joint-modal_implicit_malicious_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossGuard: Safeguarding MLLMs against Joint-Modal Implicit Malicious Attacks
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/crossguard_safeguarding_mllms_against_joint-modal_implicit_malicious_attacks/](https://papernotes.org/ACL2026/llm_safety/crossguard_safeguarding_mllms_against_joint-modal_implicit_malicious_attacks/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.17687](https://arxiv.org/abs/2510.17687)  
 **代码**: [github.com/ZhangXu0963/CrossGuard](https://github.com/ZhangXu0963/CrossGuard)  

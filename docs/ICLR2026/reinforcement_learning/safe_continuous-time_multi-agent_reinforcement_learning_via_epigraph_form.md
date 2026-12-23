@@ -13,8 +13,12 @@ tags:
   - "Epigraph重构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/safe_continuous-time_multi-agent_reinforcement_learning_via_epigraph_form/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe Continuous-time Multi-Agent Reinforcement Learning via Epigraph Form
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/safe_continuous-time_multi-agent_reinforcement_learning_via_epigraph_form/](https://papernotes.org/ICLR2026/reinforcement_learning/safe_continuous-time_multi-agent_reinforcement_learning_via_epigraph_form/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.17078](https://arxiv.org/abs/2602.17078)  
 **代码**: [GitHub链接](https://github.com/xuefeng-wang/EPI)  

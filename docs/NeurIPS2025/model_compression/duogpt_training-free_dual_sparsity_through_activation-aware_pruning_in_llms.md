@@ -13,8 +13,12 @@ tags:
   - "LLM加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/duogpt_training-free_dual_sparsity_through_activation-aware_pruning_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuoGPT: Training-free Dual Sparsity through Activation-aware Pruning in LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/duogpt_training-free_dual_sparsity_through_activation-aware_pruning_in_llms/](https://papernotes.org/NeurIPS2025/model_compression/duogpt_training-free_dual_sparsity_through_activation-aware_pruning_in_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.20194](https://arxiv.org/abs/2506.20194)  
 **代码**: [GitHub](https://github.com/)（论文中提及）  

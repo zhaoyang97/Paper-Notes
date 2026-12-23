@@ -12,8 +12,12 @@ tags:
   - "随机森林"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/statistical_inference_for_gradient_boosting_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical Inference for Gradient Boosting Regression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/statistical_inference_for_gradient_boosting_regression/](https://papernotes.org/NeurIPS2025/others/statistical_inference_for_gradient_boosting_regression/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23127](https://arxiv.org/abs/2509.23127)  
 **代码**: 无  

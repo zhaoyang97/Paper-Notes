@@ -13,8 +13,12 @@ tags:
   - "ImageNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/next_visual_granularity_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Next Visual Granularity Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/next_visual_granularity_generation/](https://papernotes.org/ICLR2026/image_generation/next_visual_granularity_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.12811](https://arxiv.org/abs/2508.12811)  
 **代码**: [项目页面](https://yikai-wang.github.io/nvg)  

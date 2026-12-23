@@ -13,8 +13,12 @@ tags:
   - "Top-k 选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Missing Mass for Differentially Private Domain Discovery
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/](https://papernotes.org/ICLR2026/llm_safety/differentially_private_domain_discovery/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yBpzF8hp3J](https://openreview.net/forum?id=yBpzF8hp3J)  
 **代码**: 见论文 Supplement（数据处理与实验代码）  

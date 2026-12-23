@@ -13,8 +13,12 @@ tags:
   - "MAR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/fasthybrid_accelerating_hybrid_autoregressive_image_generation_with_lookahead_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastHybrid: Accelerating Hybrid Autoregressive Image Generation with Lookahead and Guided Decoding
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/fasthybrid_accelerating_hybrid_autoregressive_image_generation_with_lookahead_an/](https://papernotes.org/CVPR2026/image_generation/fasthybrid_accelerating_hybrid_autoregressive_image_generation_with_lookahead_an/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_FastHybrid_Accelerating_Hybrid_Autoregressive_Image_Generation_with_Lookahead_and_Guided_CVPR_2026_paper.html)  
 **代码**: 无  

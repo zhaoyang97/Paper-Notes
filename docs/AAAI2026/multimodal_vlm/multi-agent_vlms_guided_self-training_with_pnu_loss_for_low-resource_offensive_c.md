@@ -13,8 +13,12 @@ tags:
   - "攻击性内容检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/multi-agent_vlms_guided_self-training_with_pnu_loss_for_low-resource_offensive_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent VLMs Guided Self-Training with PNU Loss for Low-Resource Offensive Content Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/multi-agent_vlms_guided_self-training_with_pnu_loss_for_low-resource_offensive_c/](https://papernotes.org/AAAI2026/multimodal_vlm/multi-agent_vlms_guided_self-training_with_pnu_loss_for_low-resource_offensive_c/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13759](https://arxiv.org/abs/2511.13759)  
 **代码**: [github](https://github.com/Social-AI-Studio/MA-VLM.git)  

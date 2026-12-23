@@ -13,8 +13,12 @@ tags:
   - "存储效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/prism_video_dataset_condensation_with_progressive_refinement_and_insertion_for_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Video Dataset Condensation with Progressive Refinement and Insertion for Sparse Motion
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/prism_video_dataset_condensation_with_progressive_refinement_and_insertion_for_s/](https://papernotes.org/CVPR2026/model_compression/prism_video_dataset_condensation_with_progressive_refinement_and_insertion_for_s/)  
 **会议**: CVPR 2026  
 **arXiv**: [2505.22564](https://arxiv.org/abs/2505.22564)  
 **代码**: 无（未提及公开代码）  

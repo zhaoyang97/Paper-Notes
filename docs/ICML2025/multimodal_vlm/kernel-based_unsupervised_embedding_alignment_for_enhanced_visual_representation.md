@@ -14,8 +14,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/kernel-based_unsupervised_embedding_alignment_for_enhanced_visual_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kernel-based Unsupervised Embedding Alignment for Enhanced Visual Representation in Vision-language Models
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/kernel-based_unsupervised_embedding_alignment_for_enhanced_visual_representation/](https://papernotes.org/ICML2025/multimodal_vlm/kernel-based_unsupervised_embedding_alignment_for_enhanced_visual_representation/)  
 **会议**: ICML2025  
 **arXiv**: [2506.02557](https://arxiv.org/abs/2506.02557)  
 **代码**: [peterant330/KUEA](https://github.com/peterant330/KUEA)  

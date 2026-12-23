@@ -13,8 +13,12 @@ tags:
   - "代码基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/programbench_can_language_models_rebuild_programs_from_scratch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProgramBench: Can Language Models Rebuild Programs From Scratch?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/programbench_can_language_models_rebuild_programs_from_scratch/](https://papernotes.org/NeurIPS2026/llm_nlp/programbench_can_language_models_rebuild_programs_from_scratch/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.03546](https://arxiv.org/abs/2605.03546)  
 **OpenReview**: [https://openreview.net/forum?id=liufgqTAEe](https://openreview.net/forum?id=liufgqTAEe)  

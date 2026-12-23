@@ -14,8 +14,12 @@ tags:
   - "focal loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/φ-dpo_fairness_direct_preference_optimization_approach_to_continual_learning_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\varphi$-DPO: Fairness Direct Preference Optimization Approach to Continual Learning in Large Multimodal Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/φ-dpo_fairness_direct_preference_optimization_approach_to_continual_learning_in_/](https://papernotes.org/CVPR2026/llm_safety/φ-dpo_fairness_direct_preference_optimization_approach_to_continual_learning_in_/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.22601](https://arxiv.org/abs/2602.22601)  
 **代码**: 待确认  

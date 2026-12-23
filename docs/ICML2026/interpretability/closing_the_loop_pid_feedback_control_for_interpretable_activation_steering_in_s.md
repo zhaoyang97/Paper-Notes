@@ -13,8 +13,12 @@ tags:
   - "符号音乐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/closing_the_loop_pid_feedback_control_for_interpretable_activation_steering_in_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closing the Loop: PID Feedback Control for Interpretable Activation Steering in Symbolic Music Generation
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/closing_the_loop_pid_feedback_control_for_interpretable_activation_steering_in_s/](https://papernotes.org/ICML2026/interpretability/closing_the_loop_pid_feedback_control_for_interpretable_activation_steering_in_s/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.18790](https://arxiv.org/abs/2606.18790)  
 **代码**: https://giannisprokopiouorfium.github.io/music-transformer-sae/pid  

@@ -13,8 +13,12 @@ tags:
   - "扩散采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/guidance_matters_rethinking_the_evaluation_pitfall_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guidance Matters: Rethinking the Evaluation Pitfall for Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/guidance_matters_rethinking_the_evaluation_pitfall_for_text-to-image_generation/](https://papernotes.org/ICLR2026/image_generation/guidance_matters_rethinking_the_evaluation_pitfall_for_text-to-image_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T9xcbgFD3k](https://openreview.net/forum?id=T9xcbgFD3k)  
 **代码**: [https://github.com/Maxwells-Demons/Guidance-Matters](https://github.com/Maxwells-Demons/Guidance-Matters)  

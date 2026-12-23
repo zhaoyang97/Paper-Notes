@@ -13,8 +13,12 @@ tags:
   - "智能眼镜功耗"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/skillsight_efficient_first-person_skill_assessment_with_gaze/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillSight: Efficient First-Person Skill Assessment with Gaze
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/skillsight_efficient_first-person_skill_assessment_with_gaze/](https://papernotes.org/CVPR2026/video_understanding/skillsight_efficient_first-person_skill_assessment_with_gaze/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkillSight_Efficient_First-Person_Skill_Assessment_with_Gaze_CVPR_2026_paper.html)  
 **代码**: 无  

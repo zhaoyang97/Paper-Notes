@@ -14,8 +14,12 @@ tags:
   - "计算图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/re-imagine_symbolic_benchmark_synthesis_for_reasoning_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RE-IMAGINE: Symbolic Benchmark Synthesis for Reasoning Evaluation
 
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/re-imagine_symbolic_benchmark_synthesis_for_reasoning_evaluation/](https://papernotes.org/ICML2025/causal_inference/re-imagine_symbolic_benchmark_synthesis_for_reasoning_evaluation/)  
 **会议**: ICML 2025 (Poster)
 
 **arXiv**: [2506.15455](https://arxiv.org/abs/2506.15455)

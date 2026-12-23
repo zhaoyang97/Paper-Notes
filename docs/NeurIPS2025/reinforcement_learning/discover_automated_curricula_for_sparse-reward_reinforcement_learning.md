@@ -14,8 +14,12 @@ tags:
   - "goal-conditioned RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/discover_automated_curricula_for_sparse-reward_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISCOVER: Automated Curricula for Sparse-Reward Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/discover_automated_curricula_for_sparse-reward_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/discover_automated_curricula_for_sparse-reward_reinforcement_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19850](https://arxiv.org/abs/2505.19850)  
 **代码**: [已开源](https://github.com/LeanderDiazBone/discover)  

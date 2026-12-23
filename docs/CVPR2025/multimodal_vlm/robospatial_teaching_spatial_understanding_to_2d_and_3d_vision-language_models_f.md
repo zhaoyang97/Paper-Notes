@@ -13,8 +13,12 @@ tags:
   - "参考坐标系"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/robospatial_teaching_spatial_understanding_to_2d_and_3d_vision-language_models_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboSpatial: Teaching Spatial Understanding to 2D and 3D Vision-Language Models for Robotics
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/robospatial_teaching_spatial_understanding_to_2d_and_3d_vision-language_models_f/](https://papernotes.org/CVPR2025/multimodal_vlm/robospatial_teaching_spatial_understanding_to_2d_and_3d_vision-language_models_f/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16537](https://arxiv.org/abs/2411.16537)  
 **代码**: [https://github.com/chanh-ee/RoboSpatial](https://github.com/chanh-ee/RoboSpatial)  

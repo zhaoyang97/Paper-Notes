@@ -13,8 +13,12 @@ tags:
   - "关键帧管理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODGS-SLAM: Omnidirectional Gaussian Splatting SLAM
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/](https://papernotes.org/CVPR2026/localization_slam/odgs-slam_omnidirectional_gaussian_splatting_slam/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Spiss_ODGS-SLAM_Omnidirectional_Gaussian_Splatting_SLAM_CVPR_2026_paper.html)  
 **代码**: 待确认（作者称源码与数据集将开放，需联系作者获取链接）  

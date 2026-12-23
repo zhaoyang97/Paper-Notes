@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/sgs-slam_semantic_gaussian_splatting_for_neural_dense_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGS-SLAM: Semantic Gaussian Splatting for Neural Dense SLAM
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/sgs-slam_semantic_gaussian_splatting_for_neural_dense_slam/](https://papernotes.org/ECCV2024/localization_slam/sgs-slam_semantic_gaussian_splatting_for_neural_dense_slam/)  
 **会议**: ECCV 2024  
 **arXiv**: [2402.03246](https://arxiv.org/abs/2402.03246)  
 **代码**: [GitHub](https://github.com/ShuhongLL/SGS-SLAM)  

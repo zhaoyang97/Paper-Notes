@@ -13,8 +13,12 @@ tags:
   - "自稳定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/flatland_the_adventures_of_gradient_descent_with_large_step_sizes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flatland: The Adventures of Gradient Descent with Large Step Sizes
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/flatland_the_adventures_of_gradient_descent_with_large_step_sizes/](https://papernotes.org/ICML2026/optimization/flatland_the_adventures_of_gradient_descent_with_large_step_sizes/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.06722](https://arxiv.org/abs/2606.06722)  
 **代码**: 待确认  

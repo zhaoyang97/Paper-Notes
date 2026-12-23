@@ -13,8 +13,12 @@ tags:
   - "解码加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/typhoonmla_a_mixed_naive-absorb_mla_kernel_for_shared_prefix/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TyphoonMLA: A Mixed Naive-Absorb MLA Kernel For Shared Prefix
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/typhoonmla_a_mixed_naive-absorb_mla_kernel_for_shared_prefix/](https://papernotes.org/ICLR2026/llm_efficiency/typhoonmla_a_mixed_naive-absorb_mla_kernel_for_shared_prefix/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZfCCwJ4Wcs](https://openreview.net/forum?id=ZfCCwJ4Wcs)  
 **代码**: https://github.com/huawei-csl/TyphoonMLA-community  

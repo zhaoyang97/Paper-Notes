@@ -13,8 +13,12 @@ tags:
   - "体素化存储"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/stac_plug-and-play_spatio-temporal_aware_cache_compression_for_streaming_3d_reco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAC: Plug-and-Play Spatio-Temporal Aware Cache Compression for Streaming 3D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/stac_plug-and-play_spatio-temporal_aware_cache_compression_for_streaming_3d_reco/](https://papernotes.org/CVPR2026/3d_reconstruction/stac_plug-and-play_spatio-temporal_aware_cache_compression_for_streaming_3d_reco/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.20284](https://arxiv.org/abs/2603.20284)  
 **代码**: [https://stac-3r.github.io/](https://stac-3r.github.io/) (项目主页)  

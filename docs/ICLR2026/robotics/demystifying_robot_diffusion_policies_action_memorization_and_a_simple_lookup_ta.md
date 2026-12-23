@@ -13,8 +13,12 @@ tags:
   - "OOD检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/demystifying_robot_diffusion_policies_action_memorization_and_a_simple_lookup_ta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying Robot Diffusion Policies: Action Memorization and a Simple Lookup Table Alternative
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/demystifying_robot_diffusion_policies_action_memorization_and_a_simple_lookup_ta/](https://papernotes.org/ICLR2026/robotics/demystifying_robot_diffusion_policies_action_memorization_and_a_simple_lookup_ta/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PL0tJOfm7I](https://openreview.net/forum?id=PL0tJOfm7I)  
 **代码**: https://stanfordmsl.github.io/alt/  

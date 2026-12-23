@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/output_supervision_can_obfuscate_the_chain_of_thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Output Supervision Can Obfuscate the Chain of Thought
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/output_supervision_can_obfuscate_the_chain_of_thought/](https://papernotes.org/ICLR2026/llm_safety/output_supervision_can_obfuscate_the_chain_of_thought/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JTX0iqxBjk](https://openreview.net/forum?id=JTX0iqxBjk)  
 **代码**: 有（论文中提供仓库链接）  

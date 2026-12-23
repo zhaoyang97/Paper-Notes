@@ -13,8 +13,12 @@ tags:
   - "排序任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/will_multimodal_models_be_dazzled_by_multi-image_visual_puzzles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Will Multimodal Models Be Dazzled by Multi-Image Visual Puzzles?
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/will_multimodal_models_be_dazzled_by_multi-image_visual_puzzles/](https://papernotes.org/CVPR2026/multimodal_vlm/will_multimodal_models_be_dazzled_by_multi-image_visual_puzzles/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Will_Multimodal_Models_Be_Dazzled_by_Multi-Image_Visual_Puzzles_CVPR_2026_paper.html)  
 **代码**: https://huggingface.co/datasets/queyuecanyang/MIRACLE （数据集）  

@@ -12,8 +12,12 @@ tags:
   - "跨架构攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/boosting_adversarial_transferability_via_ensemble_non-attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Adversarial Transferability via Ensemble Non-Attention
 
+**网页版**: [https://papernotes.org/AAAI2026/others/boosting_adversarial_transferability_via_ensemble_non-attention/](https://papernotes.org/AAAI2026/others/boosting_adversarial_transferability_via_ensemble_non-attention/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08937](https://arxiv.org/abs/2511.08937)  
 **代码**: 无  

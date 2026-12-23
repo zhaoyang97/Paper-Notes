@@ -13,8 +13,12 @@ tags:
   - "推理时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/calibration-aware_policy_optimization_for_reasoning_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibration-Aware Policy Optimization for Reasoning LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/calibration-aware_policy_optimization_for_reasoning_llms/](https://papernotes.org/ACL2026/llm_reasoning/calibration-aware_policy_optimization_for_reasoning_llms/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.12632](https://arxiv.org/abs/2604.12632)  
 **代码**: 待确认  

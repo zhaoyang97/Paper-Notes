@@ -13,8 +13,12 @@ tags:
   - "UCB"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The (Marginal) Value of a Search Ad: An Online Causal Framework for Repeated Second-price Auctions
 
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second/](https://papernotes.org/ICML2026/causal_inference/the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01756](https://arxiv.org/abs/2605.01756)  
 **代码**: 无  

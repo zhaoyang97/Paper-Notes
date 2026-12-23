@@ -13,8 +13,12 @@ tags:
   - "训练稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/adaptive_preconditioners_trigger_loss_spikes_in_adam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Preconditioners Trigger Loss Spikes in Adam
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/adaptive_preconditioners_trigger_loss_spikes_in_adam/](https://papernotes.org/ICML2026/optimization/adaptive_preconditioners_trigger_loss_spikes_in_adam/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.04805](https://arxiv.org/abs/2506.04805)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "有效样本量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/correcting_prompt_dependence_in_llm_benchmarks_a_bayesian_hierarchical_model_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correcting Prompt Dependence in LLM Benchmarks: A Bayesian Hierarchical Model with Embedding-Space Clustering
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/correcting_prompt_dependence_in_llm_benchmarks_a_bayesian_hierarchical_model_wit/](https://papernotes.org/ICML2026/llm_evaluation/correcting_prompt_dependence_in_llm_benchmarks_a_bayesian_hierarchical_model_wit/)  
 **会议**: ICML2026  
 **arXiv**: [2510.05709](https://arxiv.org/abs/2510.05709)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "zero-shot conversion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/monarchattention_zero-shot_conversion_to_fast_hardware-aware_structured_attentio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MonarchAttention: Zero-Shot Conversion to Fast, Hardware-Aware Structured Attention
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/monarchattention_zero-shot_conversion_to_fast_hardware-aware_structured_attentio/](https://papernotes.org/NeurIPS2025/llm_nlp/monarchattention_zero-shot_conversion_to_fast_hardware-aware_structured_attentio/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.18698](https://arxiv.org/abs/2505.18698)  
 **代码**: [GitHub](https://github.com/cjyaras/monarch-attention)  

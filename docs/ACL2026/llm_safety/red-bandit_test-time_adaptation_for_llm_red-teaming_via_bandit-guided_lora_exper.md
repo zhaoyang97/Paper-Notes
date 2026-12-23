@@ -13,8 +13,12 @@ tags:
   - "安全评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/red-bandit_test-time_adaptation_for_llm_red-teaming_via_bandit-guided_lora_exper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Red-Bandit: Test-Time Adaptation for LLM Red-Teaming via Bandit-Guided LoRA Experts
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/red-bandit_test-time_adaptation_for_llm_red-teaming_via_bandit-guided_lora_exper/](https://papernotes.org/ACL2026/llm_safety/red-bandit_test-time_adaptation_for_llm_red-teaming_via_bandit-guided_lora_exper/)  
 **会议**: ACL2026  
 **arXiv**: [2510.07239](https://arxiv.org/abs/2510.07239)  
 **代码**: 未在缓存中提供  

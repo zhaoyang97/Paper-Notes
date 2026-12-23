@@ -15,8 +15,12 @@ tags:
   - "mechanistic interpretability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/discovering_transformer_circuits_via_a_hybrid_attribution_and_pruning_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Transformer Circuits via a Hybrid Attribution and Pruning Framework
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/discovering_transformer_circuits_via_a_hybrid_attribution_and_pruning_framework/](https://papernotes.org/NeurIPS2025/interpretability/discovering_transformer_circuits_via_a_hybrid_attribution_and_pruning_framework/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.03282](https://arxiv.org/abs/2510.03282)  
 **代码**: [GitHub](https://anonymous.4open.science/r/HAP-circuit-discovery)  

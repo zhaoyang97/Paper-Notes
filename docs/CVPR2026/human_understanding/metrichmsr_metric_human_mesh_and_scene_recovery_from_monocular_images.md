@@ -13,8 +13,12 @@ tags:
   - "相机射线图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/metrichmsr_metric_human_mesh_and_scene_recovery_from_monocular_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetricHMSR: Metric Human Mesh and Scene Recovery from Monocular Images
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/metrichmsr_metric_human_mesh_and_scene_recovery_from_monocular_images/](https://papernotes.org/CVPR2026/human_understanding/metrichmsr_metric_human_mesh_and_scene_recovery_from_monocular_images/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_MetricHMSR_Metric_Human_Mesh_and_Scene_Recovery_from_Monocular_Images_CVPR_2026_paper.html)  
 **代码**: [项目页](https://Metaverse-AI-Lab-THU.github.com/MetricHMSR)（论文给出，⚠️ 链接以原文为准）  

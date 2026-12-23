@@ -13,8 +13,12 @@ tags:
   - "Token级搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/denas-vit_data_efficient_nas-optimized_vision_transformer_for_ultrasound_image_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeNAS-ViT: Data Efficient NAS-Optimized Vision Transformer for Ultrasound Image Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/denas-vit_data_efficient_nas-optimized_vision_transformer_for_ultrasound_image_s/](https://papernotes.org/AAAI2026/medical_imaging/denas-vit_data_efficient_nas-optimized_vision_transformer_for_ultrasound_image_s/)  
 **会议**: AAAI 2026  
 **arXiv**: [2407.04203](https://arxiv.org/abs/2407.04203)  
 **代码**: 无  

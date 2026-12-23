@@ -13,8 +13,12 @@ tags:
   - "开放集检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive 3D Object Detection with Prompts
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/](https://papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 自动驾驶  

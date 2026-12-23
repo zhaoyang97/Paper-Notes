@@ -13,8 +13,12 @@ tags:
   - "生物标记物发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/infosem_a_deep_generative_model_with_informative_priors_for_gene_regulatory_netw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoSEM: A Deep Generative Model with Informative Priors for Gene Regulatory Network Inference
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/infosem_a_deep_generative_model_with_informative_priors_for_gene_regulatory_netw/](https://papernotes.org/ICML2025/image_generation/infosem_a_deep_generative_model_with_informative_priors_for_gene_regulatory_netw/)  
 **会议**: ICML2025  
 **arXiv**: [2503.04483](https://arxiv.org/abs/2503.04483)  
 **领域**: 图像生成  

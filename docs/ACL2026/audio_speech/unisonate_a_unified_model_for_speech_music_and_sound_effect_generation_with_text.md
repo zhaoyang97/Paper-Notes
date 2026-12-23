@@ -13,8 +13,12 @@ tags:
   - "MM-DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/unisonate_a_unified_model_for_speech_music_and_sound_effect_generation_with_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSonate: A Unified Model for Speech, Music, and Sound Effect Generation with Text Instructions
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/unisonate_a_unified_model_for_speech_music_and_sound_effect_generation_with_text/](https://papernotes.org/ACL2026/audio_speech/unisonate_a_unified_model_for_speech_music_and_sound_effect_generation_with_text/)  
 **会议**: ACL2026 Oral  
 **arXiv**: [2604.22209](https://arxiv.org/abs/2604.22209)  
 **代码**: 无公开代码；Demo: https://qiangchunyu.github.io/UniSonate/  

@@ -15,8 +15,12 @@ tags:
   - "原型引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/federated_active_learning_extreme_noniid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated Active Learning Under Extreme Non-IID and Global Class Imbalance
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/federated_active_learning_extreme_noniid/](https://papernotes.org/CVPR2026/llm_safety/federated_active_learning_extreme_noniid/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.10341](https://arxiv.org/abs/2603.10341)  
 **代码**: [GitHub](https://github.com/chenchenzong/FairFAL)  

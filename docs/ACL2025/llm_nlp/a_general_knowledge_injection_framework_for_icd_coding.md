@@ -13,8 +13,12 @@ tags:
   - "医疗文本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_general_knowledge_injection_framework_for_icd_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A General Knowledge Injection Framework for ICD Coding
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_general_knowledge_injection_framework_for_icd_coding/](https://papernotes.org/ACL2025/llm_nlp/a_general_knowledge_injection_framework_for_icd_coding/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.18708](https://arxiv.org/abs/2505.18708)  
 **代码**: [GitHub](https://github.com/xuzhang0112/GKI-ICD)  

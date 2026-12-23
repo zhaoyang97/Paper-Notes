@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/language_on_demand_knowledge_at_core_composing_llms_with_encoder-decoder_transla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language on Demand, Knowledge at Core: Composing LLMs with Encoder-Decoder Translation Models for Extensible Multilinguality
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/language_on_demand_knowledge_at_core_composing_llms_with_encoder-decoder_transla/](https://papernotes.org/ACL2026/multilingual_mt/language_on_demand_knowledge_at_core_composing_llms_with_encoder-decoder_transla/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.17512](https://arxiv.org/abs/2603.17512)  
 **代码**: [GitHub](https://github.com/ictnlp/XBridge)  

@@ -13,8 +13,12 @@ tags:
   - "单特征激活引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/](https://papernotes.org/ICLR2027/interpretability/d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39625](https://arxiv.org/abs/2609.39625)  
 **OpenReview**: [https://openreview.net/forum?id=GXJlfZBXPl](https://openreview.net/forum?id=GXJlfZBXPl)  

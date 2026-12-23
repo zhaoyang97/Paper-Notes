@@ -13,8 +13,12 @@ tags:
   - "伪标签净化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/ttl_test-time_textual_learning_for_ood_detection_with_pretrained_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTL: Test-time Textual Learning for OOD Detection with Pretrained Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/ttl_test-time_textual_learning_for_ood_detection_with_pretrained_vision-language/](https://papernotes.org/CVPR2026/multimodal_vlm/ttl_test-time_textual_learning_for_ood_detection_with_pretrained_vision-language/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.15756](https://arxiv.org/abs/2604.15756)  
 **代码**: https://github.com/figec/TTL (有)  

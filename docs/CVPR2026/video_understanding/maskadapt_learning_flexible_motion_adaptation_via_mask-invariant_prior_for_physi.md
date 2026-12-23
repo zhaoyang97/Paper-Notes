@@ -13,8 +13,12 @@ tags:
   - "人形控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/maskadapt_learning_flexible_motion_adaptation_via_mask-invariant_prior_for_physi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskAdapt: Learning Flexible Motion Adaptation via Mask-Invariant Prior for Physics-Based Characters
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/maskadapt_learning_flexible_motion_adaptation_via_mask-invariant_prior_for_physi/](https://papernotes.org/CVPR2026/video_understanding/maskadapt_learning_flexible_motion_adaptation_via_mask-invariant_prior_for_physi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.29272](https://arxiv.org/abs/2603.29272)  
 **代码**: 无  

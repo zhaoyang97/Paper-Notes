@@ -14,8 +14,12 @@ tags:
   - "扩散模型优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/enhancing_reward_models_for_high-quality_image_generation_beyond_text-image_alig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Reward Models for High-quality Image Generation: Beyond Text-Image Alignment
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/enhancing_reward_models_for_high-quality_image_generation_beyond_text-image_alig/](https://papernotes.org/ICCV2025/image_generation/enhancing_reward_models_for_high-quality_image_generation_beyond_text-image_alig/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.19002](https://arxiv.org/abs/2507.19002)  
 **代码**: [GitHub](https://github.com/BarretBa/ICTHP)  

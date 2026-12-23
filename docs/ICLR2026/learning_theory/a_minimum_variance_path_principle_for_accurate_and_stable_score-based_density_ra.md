@@ -14,8 +14,12 @@ tags:
   - "Kumaraswamy 混合模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_minimum_variance_path_principle_for_accurate_and_stable_score-based_density_ra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Minimum Variance Path Principle for Accurate and Stable Score-Based Density Ratio Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_minimum_variance_path_principle_for_accurate_and_stable_score-based_density_ra/](https://papernotes.org/ICLR2026/learning_theory/a_minimum_variance_path_principle_for_accurate_and_stable_score-based_density_ra/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vf16PZJWD1](https://openreview.net/forum?id=vf16PZJWD1)  
 **代码**: 待确认（论文称已开源 "code for MVP"）  

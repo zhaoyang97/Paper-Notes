@@ -11,8 +11,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/mindvote_when_ai_meets_the_wild_west_of_social_media_opinion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindVote: When AI Meets the Wild West of Social Media Opinion
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/mindvote_when_ai_meets_the_wild_west_of_social_media_opinion/](https://papernotes.org/AAAI2026/llm_evaluation/mindvote_when_ai_meets_the_wild_west_of_social_media_opinion/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2505.14422](https://arxiv.org/abs/2505.14422)  
 **代码**: 有  

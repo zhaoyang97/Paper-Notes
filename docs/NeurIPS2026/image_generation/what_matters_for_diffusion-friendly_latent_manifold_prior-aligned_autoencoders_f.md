@@ -12,8 +12,12 @@ tags:
   - "视觉基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/what_matters_for_diffusion-friendly_latent_manifold_prior-aligned_autoencoders_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Matters for Diffusion-Friendly Latent Manifold? Prior-Aligned Autoencoders for Latent Diffusion
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/what_matters_for_diffusion-friendly_latent_manifold_prior-aligned_autoencoders_f/](https://papernotes.org/NeurIPS2026/image_generation/what_matters_for_diffusion-friendly_latent_manifold_prior-aligned_autoencoders_f/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07915](https://arxiv.org/abs/2605.07915)  
 **论文**: [https://arxiv.org/abs/2605.07915](https://arxiv.org/abs/2605.07915)  

@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_efficiency/growing_a_twig_to_accelerate_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Growing a Twig to Accelerate Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_efficiency/growing_a_twig_to_accelerate_large_vision-language_models/](https://papernotes.org/ICCV2025/vlm_efficiency/growing_a_twig_to_accelerate_large_vision-language_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14075](https://arxiv.org/abs/2503.14075)  
 **代码**: [github.com/MILVLG/twigvlm](https://github.com/MILVLG/twigvlm)  

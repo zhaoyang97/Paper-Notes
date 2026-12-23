@@ -13,8 +13,12 @@ tags:
   - "长上下文检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/q-delta_beyond_key-value_associative_state_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-Delta: Beyond Key–Value Associative State Evolution
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/q-delta_beyond_key-value_associative_state_evolution/](https://papernotes.org/ICML2026/llm_efficiency/q-delta_beyond_key-value_associative_state_evolution/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08804](https://arxiv.org/abs/2606.08804)  
 **代码**: https://github.com/psmiz/Q-Delta  

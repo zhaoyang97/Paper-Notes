@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/towards_a_foundation_model_for_crowdsourced_label_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Foundation Model for Crowdsourced Label Aggregation
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/towards_a_foundation_model_for_crowdsourced_label_aggregation/](https://papernotes.org/ICLR2026/graph_learning/towards_a_foundation_model_for_crowdsourced_label_aggregation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FF9QVQduAu](https://openreview.net/forum?id=FF9QVQduAu)  
 **代码**: https://github.com/liiuhaao/CrowdFM (有)  

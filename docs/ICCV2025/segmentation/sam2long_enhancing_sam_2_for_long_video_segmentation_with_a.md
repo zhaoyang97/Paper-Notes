@@ -14,8 +14,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/sam2long_enhancing_sam_2_for_long_video_segmentation_with_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM2Long: Enhancing SAM 2 for Long Video Segmentation with a Training-Free Memory Tree
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/sam2long_enhancing_sam_2_for_long_video_segmentation_with_a/](https://papernotes.org/ICCV2025/segmentation/sam2long_enhancing_sam_2_for_long_video_segmentation_with_a/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.16268](https://arxiv.org/abs/2410.16268)  
 **代码**: [https://github.com/Mark12Ding/SAM2Long](https://github.com/Mark12Ding/SAM2Long)  

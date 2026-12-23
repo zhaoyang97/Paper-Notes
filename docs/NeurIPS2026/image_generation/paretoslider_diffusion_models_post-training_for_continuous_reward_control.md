@@ -14,8 +14,12 @@ tags:
   - "连续偏好控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParetoSlider: Diffusion Models Post-Training for Continuous Reward Control
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/](https://papernotes.org/NeurIPS2026/image_generation/paretoslider_diffusion_models_post-training_for_continuous_reward_control/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.20816](https://arxiv.org/abs/2604.20816)  
 **论文**: [https://arxiv.org/abs/2604.20816](https://arxiv.org/abs/2604.20816)  

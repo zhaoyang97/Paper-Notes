@@ -13,8 +13,12 @@ tags:
   - "门控融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/omoblur_an_object_motion_blur_dataset_and_benchmark_for_real-world_local_motion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMoBlur: An Object Motion Blur Dataset and Benchmark for Real-World Local Motion Deblurring
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/omoblur_an_object_motion_blur_dataset_and_benchmark_for_real-world_local_motion_/](https://papernotes.org/CVPR2026/image_restoration/omoblur_an_object_motion_blur_dataset_and_benchmark_for_real-world_local_motion_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_OMoBlur_An_Object_Motion_Blur_Dataset_and_Benchmark_for_Real-World_CVPR_2026_paper.html)  
 **代码**: https://yudingchuan.github.io/OMoBlur_homepage/ (有)  

@@ -14,8 +14,12 @@ tags:
   - "single-sequence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/flexribbon_joint_sequence_and_structure_pretraining_for_protein_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexRibbon: Joint Sequence and Structure Pretraining for Protein Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/flexribbon_joint_sequence_and_structure_pretraining_for_protein_modeling/](https://papernotes.org/ICLR2026/computational_biology/flexribbon_joint_sequence_and_structure_pretraining_for_protein_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=B8BXHrshMi](https://openreview.net/forum?id=B8BXHrshMi)  
 **代码**: [https://github.com/bjzgcai/FlexRibbon](https://github.com/bjzgcai/FlexRibbon)  

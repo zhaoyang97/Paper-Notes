@@ -14,8 +14,12 @@ tags:
   - "泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/bi-lora_efficient_sharpness-aware_minimization_for_fine-tuning_large-scale_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-LoRA: Efficient Sharpness-Aware Minimization for Fine-Tuning Large-Scale Models
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/bi-lora_efficient_sharpness-aware_minimization_for_fine-tuning_large-scale_model/](https://papernotes.org/ICLR2026/optimization/bi-lora_efficient_sharpness-aware_minimization_for_fine-tuning_large-scale_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zoYPlgX1bH](https://openreview.net/forum?id=zoYPlgX1bH)  
 **代码**: [https://github.com/CrazyElements/Bi-LoRA](https://github.com/CrazyElements/Bi-LoRA)  

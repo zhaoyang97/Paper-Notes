@@ -13,8 +13,12 @@ tags:
   - "CFG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/massive_activations_are_the_key_to_local_detail_synthesis_in_diffusion_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Massive Activations are the Key to Local Detail Synthesis in Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/massive_activations_are_the_key_to_local_detail_synthesis_in_diffusion_transform/](https://papernotes.org/ICLR2026/image_generation/massive_activations_are_the_key_to_local_detail_synthesis_in_diffusion_transform/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tOOAWDRjrb](https://openreview.net/forum?id=tOOAWDRjrb)  
 **代码**: [项目主页](https://ganchaofan0000.github.io/DG)  

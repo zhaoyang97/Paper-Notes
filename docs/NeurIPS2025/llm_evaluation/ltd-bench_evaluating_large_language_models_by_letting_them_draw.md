@@ -13,8 +13,12 @@ tags:
   - "绘图能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/ltd-bench_evaluating_large_language_models_by_letting_them_draw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LTD-Bench: Evaluating Large Language Models by Letting Them Draw
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/ltd-bench_evaluating_large_language_models_by_letting_them_draw/](https://papernotes.org/NeurIPS2025/llm_evaluation/ltd-bench_evaluating_large_language_models_by_letting_them_draw/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02347](https://arxiv.org/abs/2511.02347)  
 **代码**: [walktaster/LTD-Bench](https://github.com/walktaster/LTD-Bench)  

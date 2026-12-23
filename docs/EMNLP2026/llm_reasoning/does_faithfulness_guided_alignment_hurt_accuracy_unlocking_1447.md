@@ -13,8 +13,12 @@ tags:
   - "过程监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/does_faithfulness_guided_alignment_hurt_accuracy_unlocking_1447/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Faithfulness-Guided Alignment Hurt Accuracy? Unlocking Accurate and Faithful Post-Retrieval Reasoning
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/does_faithfulness_guided_alignment_hurt_accuracy_unlocking_1447/](https://papernotes.org/EMNLP2026/llm_reasoning/does_faithfulness_guided_alignment_hurt_accuracy_unlocking_1447/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1447/)  
 **代码**: [https://github.com/Ameame1/CRAFT](https://github.com/Ameame1/CRAFT)  

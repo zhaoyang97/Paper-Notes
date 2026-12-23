@@ -13,8 +13,12 @@ tags:
   - "时序预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/multi-scale_hypergraph_meets_llms_aligning_large_language_models_for_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Scale Hypergraph Meets LLMs: Aligning Large Language Models for Time Series Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/multi-scale_hypergraph_meets_llms_aligning_large_language_models_for_time_series/](https://papernotes.org/ICLR2026/time_series/multi-scale_hypergraph_meets_llms_aligning_large_language_models_for_time_series/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SbBX2dCw3y](https://openreview.net/forum?id=SbBX2dCw3y)  
 **代码**: 待确认  

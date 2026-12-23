@@ -13,8 +13,12 @@ tags:
   - "可解释性取证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BusterX: MLLM-Powered AI-Generated Video Forgery Detection and Explanation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/](https://papernotes.org/NeurIPS2026/aigc_detection/busterx_mllm-powered_ai-generated_video_forgery_detection_and_explanation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.12620](https://arxiv.org/abs/2505.12620)  
 **代码**: [https://github.com/l8cv/BusterX](https://github.com/l8cv/BusterX)  

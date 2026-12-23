@@ -15,8 +15,12 @@ tags:
   - "涌现现象"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/trained_on_tokens_calibrated_on_concepts_the_emergence_of_semantic_calibration_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trained on Tokens, Calibrated on Concepts: The Emergence of Semantic Calibration in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/trained_on_tokens_calibrated_on_concepts_the_emergence_of_semantic_calibration_i/](https://papernotes.org/ICLR2026/learning_theory/trained_on_tokens_calibrated_on_concepts_the_emergence_of_semantic_calibration_i/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0sCyk9Tr5J](https://openreview.net/forum?id=0sCyk9Tr5J)  
 **代码**: 无  

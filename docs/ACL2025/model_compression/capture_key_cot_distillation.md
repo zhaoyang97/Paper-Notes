@@ -13,8 +13,12 @@ tags:
   - "小模型推理增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/capture_key_cot_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capture the Key in Reasoning to Enhance CoT Distillation Generalization
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/capture_key_cot_distillation/](https://papernotes.org/ACL2025/model_compression/capture_key_cot_distillation/)  
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2405.19737](https://arxiv.org/abs/2405.19737)  
 **代码**: 无（论文称未来会开源）  

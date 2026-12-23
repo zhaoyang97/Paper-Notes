@@ -14,8 +14,12 @@ tags:
   - "密集奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/imagedoctor_diagnosing_text-to-image_generation_via_grounded_image_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImageDoctor: Diagnosing Text-to-Image Generation via Grounded Image Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/imagedoctor_diagnosing_text-to-image_generation_via_grounded_image_reasoning/](https://papernotes.org/ICLR2026/image_generation/imagedoctor_diagnosing_text-to-image_generation_via_grounded_image_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=04HwYGgp2w](https://openreview.net/forum?id=04HwYGgp2w)  
 **项目主页**: [https://image-doctor.github.io/](https://image-doctor.github.io/)  

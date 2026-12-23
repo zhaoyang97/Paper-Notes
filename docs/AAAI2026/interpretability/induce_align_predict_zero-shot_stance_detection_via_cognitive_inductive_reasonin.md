@@ -13,8 +13,12 @@ tags:
   - "low-resource"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/induce_align_predict_zero-shot_stance_detection_via_cognitive_inductive_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Induce, Align, Predict: Zero-Shot Stance Detection via Cognitive Inductive Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/induce_align_predict_zero-shot_stance_detection_via_cognitive_inductive_reasonin/](https://papernotes.org/AAAI2026/interpretability/induce_align_predict_zero-shot_stance_detection_via_cognitive_inductive_reasonin/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.13470](https://arxiv.org/abs/2506.13470)  
 **代码**: 无  

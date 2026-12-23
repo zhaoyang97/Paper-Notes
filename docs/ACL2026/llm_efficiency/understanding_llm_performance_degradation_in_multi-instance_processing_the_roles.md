@@ -13,8 +13,12 @@ tags:
   - "实例数量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/understanding_llm_performance_degradation_in_multi-instance_processing_the_roles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding LLM Performance Degradation in Multi-Instance Processing: The Roles of Instance Count and Context Length
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/understanding_llm_performance_degradation_in_multi-instance_processing_the_roles/](https://papernotes.org/ACL2026/llm_efficiency/understanding_llm_performance_degradation_in_multi-instance_processing_the_roles/)  
 **会议**: ACL2026  
 **arXiv**: [2603.22608](https://arxiv.org/abs/2603.22608)  
 **代码**: https://github.com/jingxuanchen916/multi-instance-processing  

@@ -13,8 +13,12 @@ tags:
   - "评估指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/team_ack_at_semeval-2025_task_2_beyond_word-for-word_machine_translation_for_eng/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Team ACK at SemEval-2025 Task 2: Beyond Word-for-Word Machine Translation for English-Korean Pairs
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/team_ack_at_semeval-2025_task_2_beyond_word-for-word_machine_translation_for_eng/](https://papernotes.org/ACL2025/multilingual_mt/team_ack_at_semeval-2025_task_2_beyond_word-for-word_machine_translation_for_eng/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.20451](https://arxiv.org/abs/2504.20451)  
 **代码**: 无  

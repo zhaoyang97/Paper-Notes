@@ -13,8 +13,12 @@ tags:
   - "免训练剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/cigma_causal_information-gain_mechanistic_attribution_of_attention_heads_in_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CIGMA: Causal Information-Gain Mechanistic Attribution of Attention Heads in Vision Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/cigma_causal_information-gain_mechanistic_attribution_of_attention_heads_in_visi/](https://papernotes.org/CVPR2026/interpretability/cigma_causal_information-gain_mechanistic_attribution_of_attention_heads_in_visi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Maliha_CIGMA_Causal_Information-Gain_Mechanistic_Attribution_of_Attention_Heads_in_Vision_CVPR_2026_paper.html)  
 **代码**: https://github.com/MaishaMaliha1/CIGMA.git  

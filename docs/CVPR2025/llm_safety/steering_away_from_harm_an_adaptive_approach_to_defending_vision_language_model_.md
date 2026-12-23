@@ -13,8 +13,12 @@ tags:
   - "推理时安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/steering_away_from_harm_an_adaptive_approach_to_defending_vision_language_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Away from Harm: An Adaptive Approach to Defending Vision Language Model Against Jailbreaks
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/steering_away_from_harm_an_adaptive_approach_to_defending_vision_language_model_/](https://papernotes.org/CVPR2025/llm_safety/steering_away_from_harm_an_adaptive_approach_to_defending_vision_language_model_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16721](https://arxiv.org/abs/2411.16721)  
 **代码**: [https://github.com/ASTRAL-Group/ASTRA](https://github.com/ASTRAL-Group/ASTRA)  

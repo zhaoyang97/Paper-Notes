@@ -13,8 +13,12 @@ tags:
   - "个性化对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/trip_benchmarking_agents_in_personalized_interactive_travel_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trip+: Benchmarking Agents in Personalized Interactive Travel Planning
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/trip_benchmarking_agents_in_personalized_interactive_travel_planning/](https://papernotes.org/EMNLP2026/llm_reasoning/trip_benchmarking_agents_in_personalized_interactive_travel_planning/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1384/)  
 **代码**: [https://github.com/junle-chen/trip-plus](https://github.com/junle-chen/trip-plus)  

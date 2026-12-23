@@ -13,8 +13,12 @@ tags:
   - "Pontryagin最大值原理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_differential_and_pointwise_control_approach_to_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Differential and Pointwise Control Approach to Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/a_differential_and_pointwise_control_approach_to_reinforceme/](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_differential_and_pointwise_control_approach_to_reinforceme/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2404.15617](https://arxiv.org/abs/2404.15617)  
 **代码**: [https://github.com/mpnguyen2/dfPO](https://github.com/mpnguyen2/dfPO)  

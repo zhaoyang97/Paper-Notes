@@ -13,8 +13,12 @@ tags:
   - "orthogonal subspace"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/devfd_developmental_face_forgery_detection_by_learning_shared_and_orthogonal_lor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DevFD: Developmental Face Forgery Detection by Learning Shared and Orthogonal LoRA Subspaces
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/devfd_developmental_face_forgery_detection_by_learning_shared_and_orthogonal_lor/](https://papernotes.org/NeurIPS2025/human_understanding/devfd_developmental_face_forgery_detection_by_learning_shared_and_orthogonal_lor/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2509.19230](https://arxiv.org/abs/2509.19230)  
 **代码**: 待确认  

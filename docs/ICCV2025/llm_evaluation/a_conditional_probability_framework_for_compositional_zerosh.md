@@ -13,8 +13,12 @@ tags:
   - "文本增强特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/a_conditional_probability_framework_for_compositional_zerosh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Conditional Probability Framework for Compositional Zero-shot Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/a_conditional_probability_framework_for_compositional_zerosh/](https://papernotes.org/ICCV2025/llm_evaluation/a_conditional_probability_framework_for_compositional_zerosh/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.17377](https://arxiv.org/abs/2507.17377)  
 **代码**: [GitHub](https://github.com/Pieux0/CPF) (已开源)  

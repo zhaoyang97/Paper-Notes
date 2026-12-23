@@ -13,8 +13,12 @@ tags:
   - "interpretability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multilingual_mt/multilingual_routing_in_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multilingual Routing in Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ICLR2026/multilingual_mt/multilingual_routing_in_mixture-of-experts/](https://papernotes.org/ICLR2026/multilingual_mt/multilingual_routing_in_mixture-of-experts/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.04694](https://arxiv.org/abs/2510.04694)  
 **作者**: Lucas Bandarkar, Chenyuan Yang, Mohsen Fayyaz, Junlin Hu, Nanyun Peng (UCLA, Fudan University)  

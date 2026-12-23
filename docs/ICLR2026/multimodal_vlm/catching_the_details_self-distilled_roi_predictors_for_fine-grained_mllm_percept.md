@@ -13,8 +13,12 @@ tags:
   - "高分辨率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/catching_the_details_self-distilled_roi_predictors_for_fine-grained_mllm_percept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Catching the Details: Self-Distilled RoI Predictors for Fine-Grained MLLM Perception
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/catching_the_details_self-distilled_roi_predictors_for_fine-grained_mllm_percept/](https://papernotes.org/ICLR2026/multimodal_vlm/catching_the_details_self-distilled_roi_predictors_for_fine-grained_mllm_percept/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Cox6AaRyan](https://openreview.net/forum?id=Cox6AaRyan)  
 **代码**: https://github.com/YuHengsss/SD-RPN  

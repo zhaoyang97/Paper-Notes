@@ -13,8 +13,12 @@ tags:
   - "谱归一化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/transformed_latent_variable_multi-output_gaussian_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformed Latent Variable Multi-Output Gaussian Processes
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/transformed_latent_variable_multi-output_gaussian_processes/](https://papernotes.org/ICML2026/computational_biology/transformed_latent_variable_multi-output_gaussian_processes/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05133](https://arxiv.org/abs/2605.05133)  
 **代码**: 论文未在正文给出明确仓库地址  

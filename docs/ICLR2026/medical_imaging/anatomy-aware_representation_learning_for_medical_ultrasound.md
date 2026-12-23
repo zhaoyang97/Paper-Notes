@@ -13,8 +13,12 @@ tags:
   - "散斑保留"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/anatomy-aware_representation_learning_for_medical_ultrasound/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anatomy-aware Representation Learning for Medical Ultrasound
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/anatomy-aware_representation_learning_for_medical_ultrasound/](https://papernotes.org/ICLR2026/medical_imaging/anatomy-aware_representation_learning_for_medical_ultrasound/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5ThIWuDkEf](https://openreview.net/forum?id=5ThIWuDkEf)  
 **代码**: 待确认  

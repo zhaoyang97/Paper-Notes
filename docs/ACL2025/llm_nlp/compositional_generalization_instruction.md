@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/compositional_generalization_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Compositional Generalization Capability of Large Language Models Considering Instruction Following Ability
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/compositional_generalization_instruction/](https://papernotes.org/ACL2025/llm_nlp/compositional_generalization_instruction/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.15629](https://arxiv.org/abs/2506.15629)  
 **代码**: 无  

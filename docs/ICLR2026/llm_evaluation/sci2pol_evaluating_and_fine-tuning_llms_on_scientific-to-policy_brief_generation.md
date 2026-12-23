@@ -13,8 +13,12 @@ tags:
   - "监督微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/sci2pol_evaluating_and_fine-tuning_llms_on_scientific-to-policy_brief_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sci2Pol：评测与微调 LLM 的「科学→政策简报」生成能力
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/sci2pol_evaluating_and_fine-tuning_llms_on_scientific-to-policy_brief_generation/](https://papernotes.org/ICLR2026/llm_evaluation/sci2pol_evaluating_and_fine-tuning_llms_on_scientific-to-policy_brief_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S6gJESWNSX](https://openreview.net/forum?id=S6gJESWNSX)  
 **代码**: https://github.com/WeiminWu2000/Sci2Pol  

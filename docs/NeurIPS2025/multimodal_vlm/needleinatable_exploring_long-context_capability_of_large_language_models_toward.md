@@ -13,8 +13,12 @@ tags:
   - "数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/needleinatable_exploring_long-context_capability_of_large_language_models_toward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeedleInATable: Exploring Long-Context Capability of Large Language Models towards Long-Structured Tables
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/needleinatable_exploring_long-context_capability_of_large_language_models_toward/](https://papernotes.org/NeurIPS2025/multimodal_vlm/needleinatable_exploring_long-context_capability_of_large_language_models_toward/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.06560](https://arxiv.org/abs/2504.06560)  
 **代码**: [GitHub](https://github.com/wlr737/NeedleInATable)  

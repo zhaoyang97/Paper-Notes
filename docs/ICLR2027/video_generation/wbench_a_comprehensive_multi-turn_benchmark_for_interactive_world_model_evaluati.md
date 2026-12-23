@@ -13,8 +13,12 @@ tags:
   - "物理合理性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WBench: A Comprehensive Multi-turn Benchmark for Interactive World Model Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati/](https://papernotes.org/ICLR2027/video_generation/wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.25874](https://arxiv.org/abs/2605.25874)  
 **OpenReview**: [https://openreview.net/forum?id=PQdqz0vaG5](https://openreview.net/forum?id=PQdqz0vaG5)  

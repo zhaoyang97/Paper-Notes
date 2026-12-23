@@ -12,8 +12,12 @@ tags:
   - "表面法线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/domain_reduction_strategy_for_non-line-of-sight_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain Reduction Strategy for Non-Line-of-Sight Imaging
 
+**网页版**: [https://papernotes.org/ECCV2024/others/domain_reduction_strategy_for_non-line-of-sight_imaging/](https://papernotes.org/ECCV2024/others/domain_reduction_strategy_for_non-line-of-sight_imaging/)  
 **会议**: ECCV 2024  
 **arXiv**: [2308.10269](https://arxiv.org/abs/2308.10269)  
 **代码**: [GitHub](https://github.com/hyunbo9/domain-reduction-strategy)  

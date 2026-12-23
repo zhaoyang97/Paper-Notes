@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/can_ai-generated_persuasion_be_detected_persuaficial_benchmark_and_ai_vs_human_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can AI-Generated Persuasion Be Detected? Persuaficial Benchmark and AI vs. Human Linguistic Differences
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/can_ai-generated_persuasion_be_detected_persuaficial_benchmark_and_ai_vs_human_l/](https://papernotes.org/ACL2026/aigc_detection/can_ai-generated_persuasion_be_detected_persuaficial_benchmark_and_ai_vs_human_l/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.04925](https://arxiv.org/abs/2601.04925)  
 **代码**: [https://github.com/ArkadiusDS/Persuaficial](https://github.com/ArkadiusDS/Persuaficial)  

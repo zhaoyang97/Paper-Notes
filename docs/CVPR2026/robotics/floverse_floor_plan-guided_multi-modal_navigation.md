@@ -13,8 +13,12 @@ tags:
   - "轨迹细化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/floverse_floor_plan-guided_multi-modal_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FloVerse: Floor Plan-Guided Multi-Modal Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/floverse_floor_plan-guided_multi-modal_navigation/](https://papernotes.org/CVPR2026/robotics/floverse_floor_plan-guided_multi-modal_navigation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_FloVerse_Floor_Plan-Guided_Multi-Modal_Navigation_CVPR_2026_paper.html)  
 **代码**: https://wikiahuang.github.io/floverse/ (项目页)  

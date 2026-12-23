@@ -14,8 +14,12 @@ tags:
   - "单步推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/face2scene_using_facial_degradation_as_an_oracle_for_diffusion-based_scene_resto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Face2Scene: Using Facial Degradation as an Oracle for Diffusion-Based Scene Restoration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/face2scene_using_facial_degradation_as_an_oracle_for_diffusion-based_scene_resto/](https://papernotes.org/CVPR2026/image_generation/face2scene_using_facial_degradation_as_an_oracle_for_diffusion-based_scene_resto/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.16570](https://arxiv.org/abs/2603.16570)  
 **代码**: [项目主页](https://amirhossein-kz.github.io/face2scene/)  

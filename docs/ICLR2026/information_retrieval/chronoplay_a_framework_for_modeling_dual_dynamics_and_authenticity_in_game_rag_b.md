@@ -13,8 +13,12 @@ tags:
   - "自动合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/chronoplay_a_framework_for_modeling_dual_dynamics_and_authenticity_in_game_rag_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChronoPlay: A Framework for Modeling Dual Dynamics and Authenticity in Game RAG Benchmarks
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/chronoplay_a_framework_for_modeling_dual_dynamics_and_authenticity_in_game_rag_b/](https://papernotes.org/ICLR2026/information_retrieval/chronoplay_a_framework_for_modeling_dual_dynamics_and_authenticity_in_game_rag_b/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NLFxQedK9y](https://openreview.net/forum?id=NLFxQedK9y)
 **代码**: https://github.com/hly1998/ChronoPlay  

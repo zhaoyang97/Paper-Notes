@@ -13,8 +13,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/open-vocabulary_octree-graph_for_3d_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-Vocabulary Octree-Graph for 3D Scene Understanding
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/open-vocabulary_octree-graph_for_3d_scene_understanding/](https://papernotes.org/ICCV2025/3d_understanding/open-vocabulary_octree-graph_for_3d_scene_understanding/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.16253](https://arxiv.org/abs/2411.16253)  
 **代码**: [GitHub](https://github.com/wangzg1/Octree-Graph)  

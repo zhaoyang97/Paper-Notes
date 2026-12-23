@@ -13,8 +13,12 @@ tags:
   - "时空推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/beyond_single-view_sufficiency_cvbench_for_cross-view_human_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Single-View Sufficiency: CVBench for Cross-View Human Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/beyond_single-view_sufficiency_cvbench_for_cross-view_human_understanding/](https://papernotes.org/CVPR2026/human_understanding/beyond_single-view_sufficiency_cvbench_for_cross-view_human_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Beyond_Single-View_Sufficiency_CVBench_for_Cross-View_Human_Understanding_CVPR_2026_paper.html)  
 **代码**: 待确认  

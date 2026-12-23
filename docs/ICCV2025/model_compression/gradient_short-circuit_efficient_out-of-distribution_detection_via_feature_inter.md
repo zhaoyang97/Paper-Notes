@@ -13,8 +13,12 @@ tags:
   - "一阶近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/gradient_short-circuit_efficient_out-of-distribution_detection_via_feature_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Short-Circuit: Efficient Out-of-Distribution Detection via Feature Intervention
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/gradient_short-circuit_efficient_out-of-distribution_detection_via_feature_inter/](https://papernotes.org/ICCV2025/model_compression/gradient_short-circuit_efficient_out-of-distribution_detection_via_feature_inter/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.01417](https://arxiv.org/abs/2507.01417)  
 **代码**: 无  

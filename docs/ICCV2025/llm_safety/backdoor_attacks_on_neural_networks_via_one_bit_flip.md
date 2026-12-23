@@ -13,8 +13,12 @@ tags:
   - "one-bit flip"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/backdoor_attacks_on_neural_networks_via_one_bit_flip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Backdoor Attacks on Neural Networks via One-Bit Flip
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/backdoor_attacks_on_neural_networks_via_one_bit_flip/](https://papernotes.org/ICCV2025/llm_safety/backdoor_attacks_on_neural_networks_via_one_bit_flip/)  
 **会议**: ICCV 2025  
 **代码**: 无  
 **领域**: 安全  

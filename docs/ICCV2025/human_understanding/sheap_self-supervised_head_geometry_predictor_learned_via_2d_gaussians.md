@@ -14,8 +14,12 @@ tags:
   - "rigged avatar"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/sheap_self-supervised_head_geometry_predictor_learned_via_2d_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHeaP: Self-Supervised Head Geometry Predictor Learned via 2D Gaussians
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/sheap_self-supervised_head_geometry_predictor_learned_via_2d_gaussians/](https://papernotes.org/ICCV2025/human_understanding/sheap_self-supervised_head_geometry_predictor_learned_via_2d_gaussians/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.12292](https://arxiv.org/abs/2504.12292)  
 **机构**: Woven by Toyota, Toyota Motor Europe, TU Munich, Kyoto University

@@ -13,8 +13,12 @@ tags:
   - "Rubric奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/curing_miracle_steps_in_llm_mathematical_reasoning_with_rubric_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curing "Miracle Steps" in LLM Mathematical Reasoning with Rubric Rewards
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/curing_miracle_steps_in_llm_mathematical_reasoning_with_rubric_rewards/](https://papernotes.org/ACL2026/interpretability/curing_miracle_steps_in_llm_mathematical_reasoning_with_rubric_rewards/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.07774](https://arxiv.org/abs/2510.07774)  
 **代码**: [https://github.com/YouliangYuan/rrm-cure-miracle-steps](https://github.com/YouliangYuan/rrm-cure-miracle-steps)  

@@ -7,7 +7,12 @@ tags:
   - "社会计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/dont_let_it_fade_preserving_edits_in_diffusion_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Let It Fade: Preserving Edits in Diffusion Language Models via Token Timestep Allocation
+
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/dont_let_it_fade_preserving_edits_in_diffusion_language_mode/](https://papernotes.org/NeurIPS2025/social_computing/dont_let_it_fade_preserving_edits_in_diffusion_language_mode/)  
 
 ## 基本信息
 - **arXiv**: 2510.26200

@@ -12,8 +12,12 @@ tags:
   - "实时视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/streaming_autoregressive_video_generation_via_diagonal_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streaming Autoregressive Video Generation via Diagonal Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/streaming_autoregressive_video_generation_via_diagonal_distillation/](https://papernotes.org/ICLR2026/video_generation/streaming_autoregressive_video_generation_via_diagonal_distillation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.09488](https://arxiv.org/abs/2603.09488)  
 **代码**: [项目页面](https://SphereLab.ai/diagdistill)  

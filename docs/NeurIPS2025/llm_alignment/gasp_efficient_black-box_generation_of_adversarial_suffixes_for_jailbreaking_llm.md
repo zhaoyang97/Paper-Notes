@@ -13,8 +13,12 @@ tags:
   - "红队测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/gasp_efficient_black-box_generation_of_adversarial_suffixes_for_jailbreaking_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GASP: Efficient Black-Box Generation of Adversarial Suffixes for Jailbreaking LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/gasp_efficient_black-box_generation_of_adversarial_suffixes_for_jailbreaking_llm/](https://papernotes.org/NeurIPS2025/llm_alignment/gasp_efficient_black-box_generation_of_adversarial_suffixes_for_jailbreaking_llm/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.14133](https://arxiv.org/abs/2411.14133)  
 **代码**: [https://github.com/TrustMLRG/GASP](https://github.com/TrustMLRG/GASP)  

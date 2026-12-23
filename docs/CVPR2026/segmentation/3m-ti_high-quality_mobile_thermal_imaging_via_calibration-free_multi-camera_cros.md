@@ -13,8 +13,12 @@ tags:
   - "移动端热成像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/3m-ti_high-quality_mobile_thermal_imaging_via_calibration-free_multi-camera_cros/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3M-TI: High-Quality Mobile Thermal Imaging via Calibration-free Multi-Camera Cross-Modal Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/3m-ti_high-quality_mobile_thermal_imaging_via_calibration-free_multi-camera_cros/](https://papernotes.org/CVPR2026/segmentation/3m-ti_high-quality_mobile_thermal_imaging_via_calibration-free_multi-camera_cros/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.19117](https://arxiv.org/abs/2511.19117)  
 **代码**: [GitHub](https://github.com/work-submit/3MTI)  

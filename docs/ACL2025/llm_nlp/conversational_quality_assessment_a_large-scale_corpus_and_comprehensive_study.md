@@ -13,8 +13,12 @@ tags:
   - "人工标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/conversational_quality_assessment_a_large-scale_corpus_and_comprehensive_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conversational Quality Assessment: A Large-Scale Corpus and Comprehensive Study
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/conversational_quality_assessment_a_large-scale_corpus_and_comprehensive_study/](https://papernotes.org/ACL2025/llm_nlp/conversational_quality_assessment_a_large-scale_corpus_and_comprehensive_study/)  
 **会议**: ACL 2025  
 **领域**: NLP理解  
 **关键词**: 对话质量评估、大规模语料库、多维度评估、对话系统评估、人工标注

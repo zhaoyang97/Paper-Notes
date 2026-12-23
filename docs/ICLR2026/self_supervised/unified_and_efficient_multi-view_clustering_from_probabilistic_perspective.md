@@ -13,8 +13,12 @@ tags:
   - "无监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/unified_and_efficient_multi-view_clustering_from_probabilistic_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified and Efficient Multi-view Clustering from Probabilistic Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/unified_and_efficient_multi-view_clustering_from_probabilistic_perspective/](https://papernotes.org/ICLR2026/self_supervised/unified_and_efficient_multi-view_clustering_from_probabilistic_perspective/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KAGR7Mqu4h](https://openreview.net/forum?id=KAGR7Mqu4h)  
 **代码**: 未提供  

@@ -13,8 +13,12 @@ tags:
   - "布朗运动熵正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/policyflow_policy_optimization_with_continuous_normalizing_flow_in_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolicyFlow: Policy Optimization with Continuous Normalizing Flow in Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/policyflow_policy_optimization_with_continuous_normalizing_flow_in_reinforcement/](https://papernotes.org/ICLR2026/reinforcement_learning/policyflow_policy_optimization_with_continuous_normalizing_flow_in_reinforcement/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01156](https://arxiv.org/abs/2602.01156)  
 **代码**: [项目页面](https://policyflow2026.github.io/)  

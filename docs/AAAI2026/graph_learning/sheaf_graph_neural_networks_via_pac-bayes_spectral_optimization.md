@@ -14,8 +14,12 @@ tags:
   - "半监督节点分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/sheaf_graph_neural_networks_via_pac-bayes_spectral_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sheaf Graph Neural Networks via PAC-Bayes Spectral Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/sheaf_graph_neural_networks_via_pac-bayes_spectral_optimization/](https://papernotes.org/AAAI2026/graph_learning/sheaf_graph_neural_networks_via_pac-bayes_spectral_optimization/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.00357](https://arxiv.org/abs/2508.00357)  
 **代码**: [GitHub](https://github.com/ChoiYoonHyuk/SGPC)  

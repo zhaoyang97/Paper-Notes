@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/tco_learning_3d_reconstruction_with_priors_in_test_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning 3D Reconstruction with Priors in Test Time
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/tco_learning_3d_reconstruction_with_priors_in_test_time/](https://papernotes.org/CVPR2026/3d_reconstruction/tco_learning_3d_reconstruction_with_priors_in_test_time/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03878](https://arxiv.org/abs/2604.03878)  
 **代码**: [https://github.com/cvlab-stonybrook/TCO](https://github.com/cvlab-stonybrook/TCO)  

@@ -13,8 +13,12 @@ tags:
   - "标签偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/cooperative_pseudo_labeling_for_unsupervised_federated_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cooperative Pseudo Labeling for Unsupervised Federated Classification
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/cooperative_pseudo_labeling_for_unsupervised_federated_classification/](https://papernotes.org/ICCV2025/llm_safety/cooperative_pseudo_labeling_for_unsupervised_federated_classification/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.10100](https://arxiv.org/abs/2510.10100)  
 **代码**: [https://github.com/krumpguo/FedCoPL](https://github.com/krumpguo/FedCoPL)  

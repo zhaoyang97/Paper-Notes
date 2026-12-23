@@ -13,8 +13,12 @@ tags:
   - "Likelihood-based Scoring"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/almieyar-oryx-bloombench_a_bilingual_multimodal_benchmark_for_cognitively_inform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Almieyar-Oryx-BloomBench: A Bilingual Multimodal Benchmark for Cognitively Informed Evaluation of Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/almieyar-oryx-bloombench_a_bilingual_multimodal_benchmark_for_cognitively_inform/](https://papernotes.org/ACL2026/multimodal_vlm/almieyar-oryx-bloombench_a_bilingual_multimodal_benchmark_for_cognitively_inform/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2606.05531](https://arxiv.org/abs/2606.05531)  
 **代码**: https://github.com/qcri/Almieyar-Oryx-BloomBench  

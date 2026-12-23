@@ -13,8 +13,12 @@ tags:
   - "区域感知加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaDiffSR: Adaptive Region-Aware Dynamic Acceleration Diffusion Model for Real-World Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/](https://papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/)  
 **会议**: ECCV 2024  
 **arXiv**: [2410.17752](https://arxiv.org/abs/2410.17752)  
 **代码**: 无  

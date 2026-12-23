@@ -14,8 +14,12 @@ tags:
   - "贝叶斯最优预测子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/continuum_transformers_perform_in-context_learning_by_operator_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuum Transformers Perform In-Context Learning by Operator Gradient Descent
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/continuum_transformers_perform_in-context_learning_by_operator_gradient_descent/](https://papernotes.org/ICLR2026/learning_theory/continuum_transformers_perform_in-context_learning_by_operator_gradient_descent/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=X63V2CWjj3](https://openreview.net/forum?id=X63V2CWjj3)  
 **代码**: https://github.com/yashpatel5400/opicl  

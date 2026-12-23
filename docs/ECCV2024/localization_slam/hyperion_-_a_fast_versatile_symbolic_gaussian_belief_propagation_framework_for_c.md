@@ -13,8 +13,12 @@ tags:
   - "符号计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/hyperion_-_a_fast_versatile_symbolic_gaussian_belief_propagation_framework_for_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperion: A Fast, Versatile Symbolic Gaussian Belief Propagation Framework for Continuous-Time SLAM
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/hyperion_-_a_fast_versatile_symbolic_gaussian_belief_propagation_framework_for_c/](https://papernotes.org/ECCV2024/localization_slam/hyperion_-_a_fast_versatile_symbolic_gaussian_belief_propagation_framework_for_c/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.07074](https://arxiv.org/abs/2407.07074)  
 **代码**: [https://github.com/VIS4ROB-lab/hyperion](https://github.com/VIS4ROB-lab/hyperion)  

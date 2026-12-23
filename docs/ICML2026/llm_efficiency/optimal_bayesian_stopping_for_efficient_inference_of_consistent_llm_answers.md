@@ -13,8 +13,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/optimal_bayesian_stopping_for_efficient_inference_of_consistent_llm_answers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Bayesian Stopping for Efficient Inference of Consistent LLM Answers
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/optimal_bayesian_stopping_for_efficient_inference_of_consistent_llm_answers/](https://papernotes.org/ICML2026/llm_efficiency/optimal_bayesian_stopping_for_efficient_inference_of_consistent_llm_answers/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.05395](https://arxiv.org/abs/2602.05395)  
 **代码**: https://github.com/jh9959-afk/Paper (有)  

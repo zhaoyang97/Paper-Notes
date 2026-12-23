@@ -13,8 +13,12 @@ tags:
   - "functional connectivity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/geodynamics_a_geometric_state-space_neural_network_for_understanding_brain_dynam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoDynamics: A Geometric State-Space Neural Network for Understanding Brain Dynamics on Riemannian Manifolds
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/geodynamics_a_geometric_state-space_neural_network_for_understanding_brain_dynam/](https://papernotes.org/NeurIPS2025/medical_imaging/geodynamics_a_geometric_state-space_neural_network_for_understanding_brain_dynam/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.13570](https://arxiv.org/abs/2601.13570)  
 **代码**: 无  

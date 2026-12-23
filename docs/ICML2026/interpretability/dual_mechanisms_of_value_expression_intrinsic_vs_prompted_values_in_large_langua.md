@@ -13,8 +13,12 @@ tags:
   - "指令服从"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/dual_mechanisms_of_value_expression_intrinsic_vs_prompted_values_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Mechanisms of Value Expression: Intrinsic vs. Prompted Values in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/dual_mechanisms_of_value_expression_intrinsic_vs_prompted_values_in_large_langua/](https://papernotes.org/ICML2026/interpretability/dual_mechanisms_of_value_expression_intrinsic_vs_prompted_values_in_large_langua/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.24319](https://arxiv.org/abs/2509.24319)  
 **代码**: https://github.com/holi-lab/ValueMechanism (有)  

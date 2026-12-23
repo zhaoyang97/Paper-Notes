@@ -13,8 +13,12 @@ tags:
   - "SciBERT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/the_nature_of_nlp_analyzing_contributions_in_nlp_papers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Nature of NLP: Analyzing Contributions in NLP Papers
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/the_nature_of_nlp_analyzing_contributions_in_nlp_papers/](https://papernotes.org/ACL2025/llm_nlp/the_nature_of_nlp_analyzing_contributions_in_nlp_papers/)  
 **会议**: ACL2025  
 **arXiv**: [2409.19505](https://arxiv.org/abs/2409.19505)  
 **代码**: [UKPLab/acl25-nlp-contributions](https://github.com/UKPLab/acl25-nlp-contributions)  

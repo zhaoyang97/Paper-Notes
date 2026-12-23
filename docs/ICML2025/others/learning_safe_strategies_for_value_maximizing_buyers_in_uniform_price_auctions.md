@@ -13,8 +13,12 @@ tags:
   - "遗憾界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/learning_safe_strategies_for_value_maximizing_buyers_in_uniform_price_auctions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Safe Strategies for Value Maximizing Buyers in Uniform Price Auctions
 
+**网页版**: [https://papernotes.org/ICML2025/others/learning_safe_strategies_for_value_maximizing_buyers_in_uniform_price_auctions/](https://papernotes.org/ICML2025/others/learning_safe_strategies_for_value_maximizing_buyers_in_uniform_price_auctions/)  
 **会议**: ICML2025  
 **arXiv**: [2406.03674](https://arxiv.org/abs/2406.03674)  
 **代码**: 无  

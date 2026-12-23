@@ -13,8 +13,12 @@ tags:
   - "近分布OOD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/immuno-vlm_immunizing_large_vision-language_models_via_generative_semantic_antib/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Immuno-VLM: Immunizing Large Vision-Language Models via Generative Semantic Antibodies for Open-World Trustworthiness
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/immuno-vlm_immunizing_large_vision-language_models_via_generative_semantic_antib/](https://papernotes.org/ICML2026/multimodal_vlm/immuno-vlm_immunizing_large_vision-language_models_via_generative_semantic_antib/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30745](https://arxiv.org/abs/2605.30745)  
 **代码**: 论文未给出公开仓库  

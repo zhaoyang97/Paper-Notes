@@ -13,8 +13,12 @@ tags:
   - "Chain of Grounding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/t-rex_task-adaptive_spatial_representation_extraction_for_robotic_manipulation_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-Rex: Task-Adaptive Spatial Representation Extraction for Robotic Manipulation with VLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/t-rex_task-adaptive_spatial_representation_extraction_for_robotic_manipulation_w/](https://papernotes.org/NeurIPS2025/multimodal_vlm/t-rex_task-adaptive_spatial_representation_extraction_for_robotic_manipulation_w/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.19498](https://arxiv.org/abs/2506.19498)  
 **代码**: [https://github.com/](https://github.com/) (未提供)  

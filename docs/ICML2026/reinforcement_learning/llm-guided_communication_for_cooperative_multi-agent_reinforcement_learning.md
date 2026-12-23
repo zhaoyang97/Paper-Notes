@@ -13,8 +13,12 @@ tags:
   - "QMIX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/llm-guided_communication_for_cooperative_multi-agent_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Guided Communication for Cooperative Multi-Agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/llm-guided_communication_for_cooperative_multi-agent_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/llm-guided_communication_for_cooperative_multi-agent_reinforcement_learning/)  
 **会议**: ICML2026  
 **arXiv**: [2605.18077](https://arxiv.org/abs/2605.18077)  
 **代码**: https://saaangjun.github.io/LMAC/  

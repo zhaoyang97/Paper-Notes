@@ -15,8 +15,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/graphgpt-o_synergistic_multimodal_comprehension_and_generation_on_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphGPT-o: Synergistic Multimodal Comprehension and Generation on Graphs
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/graphgpt-o_synergistic_multimodal_comprehension_and_generation_on_graphs/](https://papernotes.org/CVPR2025/image_generation/graphgpt-o_synergistic_multimodal_comprehension_and_generation_on_graphs/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.11925](https://arxiv.org/abs/2502.11925)  
 **代码**: 待开源  

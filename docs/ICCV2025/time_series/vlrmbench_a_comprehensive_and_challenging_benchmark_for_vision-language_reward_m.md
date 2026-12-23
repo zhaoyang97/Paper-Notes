@@ -13,8 +13,12 @@ tags:
   - "多模态评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/time_series/vlrmbench_a_comprehensive_and_challenging_benchmark_for_vision-language_reward_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLRMBench: A Comprehensive and Challenging Benchmark for Vision-Language Reward Models
 
+**网页版**: [https://papernotes.org/ICCV2025/time_series/vlrmbench_a_comprehensive_and_challenging_benchmark_for_vision-language_reward_m/](https://papernotes.org/ICCV2025/time_series/vlrmbench_a_comprehensive_and_challenging_benchmark_for_vision-language_reward_m/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07478](https://arxiv.org/abs/2503.07478)  
 **代码**: [https://github.com/JCruan519/VLRMBench](https://github.com/JCruan519/VLRMBench)  

@@ -13,8 +13,12 @@ tags:
   - "失效模式分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_visual_corruptions_in_lvlms_a_shape-texture_perspective_on_model_fail/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Visual Corruptions in LVLMs: A Shape-Texture Perspective on Model Failures
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_visual_corruptions_in_lvlms_a_shape-texture_perspective_on_model_fail/](https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_visual_corruptions_in_lvlms_a_shape-texture_perspective_on_model_fail/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_Revisiting_Visual_Corruptions_in_LVLMs_A_Shape-Texture_Perspective_on_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/EdyQiu/ST-CD  

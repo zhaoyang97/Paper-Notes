@@ -13,8 +13,12 @@ tags:
   - "LLM代码能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/coco-bench_a_comprehensive_code_benchmark_for_multi-task_large_language_model_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCo-Bench: A Comprehensive Code Benchmark for Multi-task Large Language Model Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/coco-bench_a_comprehensive_code_benchmark_for_multi-task_large_language_model_ev/](https://papernotes.org/ACL2025/code_intelligence/coco-bench_a_comprehensive_code_benchmark_for_multi-task_large_language_model_ev/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.20673](https://arxiv.org/abs/2504.20673)  
 **代码**: 无  

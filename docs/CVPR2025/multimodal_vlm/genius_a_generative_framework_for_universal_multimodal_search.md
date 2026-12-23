@@ -13,8 +13,12 @@ tags:
   - "通用检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/genius_a_generative_framework_for_universal_multimodal_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GENIUS: A Generative Framework for Universal Multimodal Search
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/genius_a_generative_framework_for_universal_multimodal_search/](https://papernotes.org/CVPR2025/multimodal_vlm/genius_a_generative_framework_for_universal_multimodal_search/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19868](https://arxiv.org/abs/2503.19868)  
 **代码**: 无  

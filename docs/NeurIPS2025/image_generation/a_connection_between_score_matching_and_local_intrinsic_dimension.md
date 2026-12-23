@@ -13,8 +13,12 @@ tags:
   - "去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/a_connection_between_score_matching_and_local_intrinsic_dimension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Connection Between Score Matching and Local Intrinsic Dimension
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/a_connection_between_score_matching_and_local_intrinsic_dimension/](https://papernotes.org/NeurIPS2025/image_generation/a_connection_between_score_matching_and_local_intrinsic_dimension/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12975](https://arxiv.org/abs/2510.12975)  
 **代码**: 无  

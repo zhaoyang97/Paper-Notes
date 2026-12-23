@@ -13,8 +13,12 @@ tags:
   - "Agent 训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/webclipper_efficient_evolution_of_web_agents_with_graph-based_trajectory_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebClipper: Efficient Evolution of Web Agents with Graph-based Trajectory Pruning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/webclipper_efficient_evolution_of_web_agents_with_graph-based_trajectory_pruning/](https://papernotes.org/ACL2026/llm_agent/webclipper_efficient_evolution_of_web_agents_with_graph-based_trajectory_pruning/)  
 **会议**: ACL2026  
 **arXiv**: [2602.12852](https://arxiv.org/abs/2602.12852)  
 **代码**: https://github.com/AQ-MedAI/AntAFu-DeepResearch  

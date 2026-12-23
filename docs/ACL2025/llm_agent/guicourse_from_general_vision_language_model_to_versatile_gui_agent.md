@@ -13,8 +13,12 @@ tags:
   - "网页导航"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/guicourse_from_general_vision_language_model_to_versatile_gui_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUICourse: From General Vision Language Model to Versatile GUI Agent
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/guicourse_from_general_vision_language_model_to_versatile_gui_agent/](https://papernotes.org/ACL2025/llm_agent/guicourse_from_general_vision_language_model_to_versatile_gui_agent/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.11317](https://arxiv.org/abs/2406.11317)  
 **代码**: [https://github.com/RUCBM/GUICourse](https://github.com/RUCBM/GUICourse)  

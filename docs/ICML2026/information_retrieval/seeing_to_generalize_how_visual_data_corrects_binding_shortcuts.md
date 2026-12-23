@@ -13,8 +13,12 @@ tags:
   - "长上下文检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/seeing_to_generalize_how_visual_data_corrects_binding_shortcuts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing to Generalize: How Visual Data Corrects Binding Shortcuts
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/seeing_to_generalize_how_visual_data_corrects_binding_shortcuts/](https://papernotes.org/ICML2026/information_retrieval/seeing_to_generalize_how_visual_data_corrects_binding_shortcuts/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.15183](https://arxiv.org/abs/2602.15183)  
 **代码**: 无（论文未声明公开仓库）  

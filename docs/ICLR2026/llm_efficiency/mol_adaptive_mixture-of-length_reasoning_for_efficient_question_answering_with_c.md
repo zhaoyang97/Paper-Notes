@@ -13,8 +13,12 @@ tags:
   - "上下文问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/mol_adaptive_mixture-of-length_reasoning_for_efficient_question_answering_with_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoL: Adaptive Mixture-of-Length Reasoning for Efficient Question Answering with Context
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/mol_adaptive_mixture-of-length_reasoning_for_efficient_question_answering_with_c/](https://papernotes.org/ICLR2026/llm_efficiency/mol_adaptive_mixture-of-length_reasoning_for_efficient_question_answering_with_c/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oWWAeLEdE3](https://openreview.net/forum?id=oWWAeLEdE3)  
 **代码**: [https://github.com/cong03/MoL](https://github.com/cong03/MoL)  

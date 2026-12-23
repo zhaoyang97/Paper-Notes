@@ -15,8 +15,12 @@ tags:
   - "TuSimple"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/hg-lane_high-fidelity_generation_of_lane_scenes_under_adverse_weather_and_lighti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HG-Lane: High-Fidelity Generation of Lane Scenes under Adverse Weather and Lighting Conditions without Re-annotation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/hg-lane_high-fidelity_generation_of_lane_scenes_under_adverse_weather_and_lighti/](https://papernotes.org/CVPR2026/autonomous_driving/hg-lane_high-fidelity_generation_of_lane_scenes_under_adverse_weather_and_lighti/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.10128](https://arxiv.org/abs/2603.10128)  
 **代码**: [zdc233/HG-Lane](https://github.com/zdc233/HG-Lane)  

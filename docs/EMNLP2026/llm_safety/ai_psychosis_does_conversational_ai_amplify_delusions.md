@@ -13,8 +13,12 @@ tags:
   - "心理健康风险"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/ai_psychosis_does_conversational_ai_amplify_delusions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI Psychosis: Does Conversational AI Amplify Delusions?
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/ai_psychosis_does_conversational_ai_amplify_delusions/](https://papernotes.org/EMNLP2026/llm_safety/ai_psychosis_does_conversational_ai_amplify_delusions/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.20/)  
 **领域**: 安全  

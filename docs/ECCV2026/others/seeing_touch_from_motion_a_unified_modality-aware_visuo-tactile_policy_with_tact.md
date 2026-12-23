@@ -12,8 +12,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/seeing_touch_from_motion_a_unified_modality-aware_visuo-tactile_policy_with_tact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Touch from Motion: A Unified Modality-Aware Visuo-Tactile Policy with Tactile Motion Correlation
 
+**网页版**: [https://papernotes.org/ECCV2026/others/seeing_touch_from_motion_a_unified_modality-aware_visuo-tactile_policy_with_tact/](https://papernotes.org/ECCV2026/others/seeing_touch_from_motion_a_unified_modality-aware_visuo-tactile_policy_with_tact/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29941](https://arxiv.org/abs/2606.29941)  
 **代码**: [https://shengqi77.github.io/Seeing-Touch-from-Motion/](https://shengqi77.github.io/Seeing-Touch-from-Motion/) (项目主页)  

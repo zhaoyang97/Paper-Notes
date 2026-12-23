@@ -13,8 +13,12 @@ tags:
   - "工业+医学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/visualad_language-free_zero-shot_anomaly_detection_via_vision_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisualAD: Language-Free Zero-Shot Anomaly Detection via Vision Transformer
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/visualad_language-free_zero-shot_anomaly_detection_via_vision_transformer/](https://papernotes.org/CVPR2026/object_detection/visualad_language-free_zero-shot_anomaly_detection_via_vision_transformer/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.07952](https://arxiv.org/abs/2603.07952)  
 **arXiv**: [2603.07952](https://arxiv.org/abs/2603.07952)  

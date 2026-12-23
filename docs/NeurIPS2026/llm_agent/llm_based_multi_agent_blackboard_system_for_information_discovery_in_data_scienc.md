@@ -13,8 +13,12 @@ tags:
   - "自主响应机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/llm_based_multi_agent_blackboard_system_for_information_discovery_in_data_scienc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-based Multi-Agent Blackboard System for Information Discovery in Data Science
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/llm_based_multi_agent_blackboard_system_for_information_discovery_in_data_scienc/](https://papernotes.org/NeurIPS2026/llm_agent/llm_based_multi_agent_blackboard_system_for_information_discovery_in_data_scienc/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.01285](https://arxiv.org/abs/2510.01285)  
 **领域**: 大模型智能体  

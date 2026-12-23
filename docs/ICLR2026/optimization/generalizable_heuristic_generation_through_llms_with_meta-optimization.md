@@ -15,8 +15,12 @@ tags:
   - "跨规模泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/generalizable_heuristic_generation_through_llms_with_meta-optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Heuristic Generation Through LLMs with Meta-Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/generalizable_heuristic_generation_through_llms_with_meta-optimization/](https://papernotes.org/ICLR2026/optimization/generalizable_heuristic_generation_through_llms_with_meta-optimization/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/yiding-s/MoH](https://github.com/yiding-s/MoH)  
 **领域**: optimization  

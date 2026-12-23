@@ -13,8 +13,12 @@ tags:
   - "迭代微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/self-error-instruct_generalizing_from_errors_for_llms_mathematical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Error-Instruct: Generalizing from Errors for LLMs Mathematical Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/self-error-instruct_generalizing_from_errors_for_llms_mathematical_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/self-error-instruct_generalizing_from_errors_for_llms_mathematical_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.22591](https://arxiv.org/abs/2505.22591)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "伪标签一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/consistent_supervised-unsupervised_alignment_for_generalized_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Supervised-Unsupervised Alignment for Generalized Category Discovery
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/consistent_supervised-unsupervised_alignment_for_generalized_category_discovery/](https://papernotes.org/NeurIPS2025/self_supervised/consistent_supervised-unsupervised_alignment_for_generalized_category_discovery/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.04725](https://arxiv.org/abs/2507.04725)  
 **代码**: 无  

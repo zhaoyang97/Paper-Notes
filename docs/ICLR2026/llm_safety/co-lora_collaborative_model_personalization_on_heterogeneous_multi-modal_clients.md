@@ -13,8 +13,12 @@ tags:
   - "knowledge sharing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/co-lora_collaborative_model_personalization_on_heterogeneous_multi-modal_clients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-LoRA: Collaborative Model Personalization on Heterogeneous Multi-Modal Clients
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/co-lora_collaborative_model_personalization_on_heterogeneous_multi-modal_clients/](https://papernotes.org/ICLR2026/llm_safety/co-lora_collaborative_model_personalization_on_heterogeneous_multi-modal_clients/)  
 **会议**: ICLR2026  
 **arXiv**: [2506.11024](https://arxiv.org/abs/2506.11024)  
 **代码**: [https://github.com/snumprlab/fedmosaic](https://github.com/snumprlab/fedmosaic)  

@@ -13,8 +13,12 @@ tags:
   - "区域安全不平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/jailnewsbench_multi-lingual_and_regional_benchmark_for_fake_news_generation_unde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JailNewsBench: Multi-Lingual and Regional Benchmark for Fake News Generation under Jailbreak Attacks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/jailnewsbench_multi-lingual_and_regional_benchmark_for_fake_news_generation_unde/](https://papernotes.org/ICLR2026/llm_alignment/jailnewsbench_multi-lingual_and_regional_benchmark_for_fake_news_generation_unde/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01291](https://arxiv.org/abs/2603.01291)  
 **代码**: [https://github.com/kanekomasahiro/jail_news_bench](https://github.com/kanekomasahiro/jail_news_bench)  

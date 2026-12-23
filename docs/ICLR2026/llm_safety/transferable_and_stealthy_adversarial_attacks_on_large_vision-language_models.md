@@ -13,8 +13,12 @@ tags:
   - "渐进语义注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/transferable_and_stealthy_adversarial_attacks_on_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transferable and Stealthy Adversarial Attacks on Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/transferable_and_stealthy_adversarial_attacks_on_large_vision-language_models/](https://papernotes.org/ICLR2026/llm_safety/transferable_and_stealthy_adversarial_attacks_on_large_vision-language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=liQueBuFXi](https://openreview.net/forum?id=liQueBuFXi)  
 **代码**: 待发布  

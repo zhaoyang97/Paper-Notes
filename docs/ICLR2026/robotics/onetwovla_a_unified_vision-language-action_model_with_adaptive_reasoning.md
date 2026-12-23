@@ -13,8 +13,12 @@ tags:
   - "视觉 grounding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/onetwovla_a_unified_vision-language-action_model_with_adaptive_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneTwoVLA: A Unified Vision-Language-Action Model with Adaptive Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/onetwovla_a_unified_vision-language-action_model_with_adaptive_reasoning/](https://papernotes.org/ICLR2026/robotics/onetwovla_a_unified_vision-language-action_model_with_adaptive_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tWMfhoP3as](https://openreview.net/forum?id=tWMfhoP3as)  
 **代码**: 暂未公开  

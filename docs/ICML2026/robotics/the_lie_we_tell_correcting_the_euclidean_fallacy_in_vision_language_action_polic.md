@@ -13,8 +13,12 @@ tags:
   - "CALVIN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/the_lie_we_tell_correcting_the_euclidean_fallacy_in_vision_language_action_polic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Lie We Tell: Correcting the Euclidean Fallacy in Vision-Language-Action Policies via Score Matching on Tangent Space
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/the_lie_we_tell_correcting_the_euclidean_fallacy_in_vision_language_action_polic/](https://papernotes.org/ICML2026/robotics/the_lie_we_tell_correcting_the_euclidean_fallacy_in_vision_language_action_polic/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01847](https://arxiv.org/abs/2606.01847)  
 **代码**: 论文未声明（仅 NSTC/NVIDIA 致谢，未给仓库链接）  

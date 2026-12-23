@@ -13,8 +13,12 @@ tags:
   - "模拟vs用户研究"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/imperfectly_cooperative_human-ai_interactions_comparing_the_impacts_of_human_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Imperfectly Cooperative Human-AI Interactions: Comparing the Impacts of Human and AI Attributes in Simulated and User Studies
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/imperfectly_cooperative_human-ai_interactions_comparing_the_impacts_of_human_and/](https://papernotes.org/ACL2026/social_computing/imperfectly_cooperative_human-ai_interactions_comparing_the_impacts_of_human_and/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.15607](https://arxiv.org/abs/2604.15607)  
 **代码**: 无  

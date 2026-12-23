@@ -13,8 +13,12 @@ tags:
   - "低熵信息集中"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/a_parameter-efficient_and_fine-grained_prompt_learning_for_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Parameter-Efficient and Fine-Grained Prompt Learning for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/a_parameter-efficient_and_fine-grained_prompt_learning_for_vision-language_model/](https://papernotes.org/ACL2025/multimodal_vlm/a_parameter-efficient_and_fine-grained_prompt_learning_for_vision-language_model/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 多模态VLM / 参数高效微调  

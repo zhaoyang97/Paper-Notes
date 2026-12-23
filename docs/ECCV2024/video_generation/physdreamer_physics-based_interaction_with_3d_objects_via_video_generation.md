@@ -13,8 +13,12 @@ tags:
   - "交互动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/physdreamer_physics-based_interaction_with_3d_objects_via_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysDreamer: Physics-Based Interaction with 3D Objects via Video Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/physdreamer_physics-based_interaction_with_3d_objects_via_video_generation/](https://papernotes.org/ECCV2024/video_generation/physdreamer_physics-based_interaction_with_3d_objects_via_video_generation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.13026](https://arxiv.org/abs/2404.13026)  
 **代码**: [physdreamer.github.io](https://physdreamer.github.io/)  

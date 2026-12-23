@@ -13,8 +13,12 @@ tags:
   - "Post-hoc XAI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/joint_distributioninformed_shapley_values_for_sparse_counterfactual_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Distribution–Informed Shapley Values for Sparse Counterfactual Explanations
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/joint_distributioninformed_shapley_values_for_sparse_counterfactual_explanations/](https://papernotes.org/ICLR2026/interpretability/joint_distributioninformed_shapley_values_for_sparse_counterfactual_explanations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3vIe5pNiUN](https://openreview.net/forum?id=3vIe5pNiUN)  
 **代码**: [https://github.com/youlei202/XAI-COLA](https://github.com/youlei202/XAI-COLA)（PyPI: `xai-cola`）  

@@ -13,8 +13,12 @@ tags:
   - "over-refusal"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/poly-guard_massive_multi-domain_safety_policy-grounded_guardrail_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Poly-Guard: Massive Multi-Domain Safety Policy-Grounded Guardrail Dataset
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/poly-guard_massive_multi-domain_safety_policy-grounded_guardrail_dataset/](https://papernotes.org/NeurIPS2025/llm_safety/poly-guard_massive_multi-domain_safety_policy-grounded_guardrail_dataset/)  
 **会议**: NeurIPS 2025 (Dataset & Benchmark)  
 **arXiv**: [2506.19054](https://arxiv.org/abs/2506.19054)  
 **代码**: [github.com/AI-secure/PolyGuard](https://github.com/AI-secure/PolyGuard)  

@@ -14,8 +14,12 @@ tags:
   - "质量感知迭代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/eigen-agent_adaptive_multi-agent_scientific_reasoning_with_monitor-based_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eigen-Agent: Adaptive Multi-Agent Scientific Reasoning with Monitor-Based RAG
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/eigen-agent_adaptive_multi-agent_scientific_reasoning_with_monitor-based_rag/](https://papernotes.org/ICLR2026/information_retrieval/eigen-agent_adaptive_multi-agent_scientific_reasoning_with_monitor-based_rag/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bGtmGTbmaz](https://openreview.net/forum?id=bGtmGTbmaz)  
 **代码**: [https://github.com/tangxiangru/Eigen-1](https://github.com/tangxiangru/Eigen-1)  

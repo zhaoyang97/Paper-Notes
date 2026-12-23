@@ -13,8 +13,12 @@ tags:
   - "低秩表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Human Trajectory Prediction via Latent Corridors
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/](https://papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.06653](https://arxiv.org/abs/2312.06653)  
 **代码**: [https://neerja.me/atp_latent_corridors/](https://neerja.me/atp_latent_corridors/) (项目页)  

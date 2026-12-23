@@ -14,8 +14,12 @@ tags:
   - "contextual bandit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/glance_for_context_learning_when_to_leverage_llms_for_node-aware_gnn-llm_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Glance for Context: Learning When to Leverage LLMs for Node-Aware GNN-LLM Fusion
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/glance_for_context_learning_when_to_leverage_llms_for_node-aware_gnn-llm_fusion/](https://papernotes.org/ICLR2026/graph_learning/glance_for_context_learning_when_to_leverage_llms_for_node-aware_gnn-llm_fusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oODFyykHF5](https://openreview.net/forum?id=oODFyykHF5)  
 **代码**: 待确认  

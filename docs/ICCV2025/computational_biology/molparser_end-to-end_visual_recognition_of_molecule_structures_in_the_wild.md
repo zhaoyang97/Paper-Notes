@@ -7,7 +7,12 @@ tags:
   - "计算生物"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/computational_biology/molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MolParser: End-to-end Visual Recognition of Molecule Structures in the Wild
+
+**网页版**: [https://papernotes.org/ICCV2025/computational_biology/molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild/](https://papernotes.org/ICCV2025/computational_biology/molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild/)  
 
 ## 论文信息
 

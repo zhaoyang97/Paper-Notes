@@ -13,8 +13,12 @@ tags:
   - "代谢表型分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/glucofm_a_dual_stream_foundation_model_for_continuous_glucose_monitoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GlucoFM: A Dual-Stream Foundation Model for Continuous Glucose Monitoring
 
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/glucofm_a_dual_stream_foundation_model_for_continuous_glucose_monitoring/](https://papernotes.org/NeurIPS2026/time_series/glucofm_a_dual_stream_foundation_model_for_continuous_glucose_monitoring/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30865](https://arxiv.org/abs/2605.30865)  
 **领域**: 时间序列  

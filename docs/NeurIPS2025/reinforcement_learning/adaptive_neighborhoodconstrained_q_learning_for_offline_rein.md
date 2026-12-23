@@ -13,8 +13,12 @@ tags:
   - "bilevel optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/adaptive_neighborhoodconstrained_q_learning_for_offline_rein/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Neighborhood-Constrained Q Learning for Offline Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/adaptive_neighborhoodconstrained_q_learning_for_offline_rein/](https://papernotes.org/NeurIPS2025/reinforcement_learning/adaptive_neighborhoodconstrained_q_learning_for_offline_rein/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.02567](https://arxiv.org/abs/2511.02567)  
 **代码**: [https://github.com/thu-rllab/ANQ](https://github.com/thu-rllab/ANQ)  

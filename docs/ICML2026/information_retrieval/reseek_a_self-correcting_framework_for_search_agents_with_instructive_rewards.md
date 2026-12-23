@@ -13,8 +13,12 @@ tags:
   - "数据污染评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/reseek_a_self-correcting_framework_for_search_agents_with_instructive_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReSeek: A Self-Correcting Framework for Search Agents with Instructive Rewards
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/reseek_a_self-correcting_framework_for_search_agents_with_instructive_rewards/](https://papernotes.org/ICML2026/information_retrieval/reseek_a_self-correcting_framework_for_search_agents_with_instructive_rewards/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.00568](https://arxiv.org/abs/2510.00568)  
 **代码**: https://github.com/TencentBAC/ReSeek (有)  

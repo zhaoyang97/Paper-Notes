@@ -13,8 +13,12 @@ tags:
   - "图像真实感"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NormGuard: Reward-Preserving Norm Constraints in Flow-Matching Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear/](https://papernotes.org/ICLR2027/image_generation/normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.27771](https://arxiv.org/abs/2606.27771)  
 **OpenReview**: [https://openreview.net/forum?id=lrpwOygf1b](https://openreview.net/forum?id=lrpwOygf1b)  

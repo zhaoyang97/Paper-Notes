@@ -13,8 +13,12 @@ tags:
   - "自监督RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/skill_learning_via_policy_diversity_yields_identifiable_representations_for_rein/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skill Learning via Policy Diversity Yields Identifiable Representations for Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/skill_learning_via_policy_diversity_yields_identifiable_representations_for_rein/](https://papernotes.org/ICLR2026/reinforcement_learning/skill_learning_via_policy_diversity_yields_identifiable_representations_for_rein/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xsPWWSod4M](https://openreview.net/forum?id=xsPWWSod4M)  
 **代码**: https://github.com/bmucsanyi/identifiable-misl  

@@ -12,8 +12,12 @@ tags:
   - "模型编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/multiplicative_orthogonal_sequential_editing_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiplicative Orthogonal Sequential Editing for Language Models (MOSE)
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/multiplicative_orthogonal_sequential_editing_for_language_models/](https://papernotes.org/AAAI2026/llm_nlp/multiplicative_orthogonal_sequential_editing_for_language_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.07873](https://arxiv.org/abs/2601.07873)  
 **代码**: [https://github.com/famoustourist/MOSE](https://github.com/famoustourist/MOSE)  

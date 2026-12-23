@@ -13,8 +13,12 @@ tags:
   - "safety evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/counselbench_llm_mental_health_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CounselBench: A Large-Scale Expert Evaluation and Adversarial Benchmarking of LLMs in Mental Health QA
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/counselbench_llm_mental_health_qa/](https://papernotes.org/ICLR2026/medical_nlp/counselbench_llm_mental_health_qa/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2506.08584](https://arxiv.org/abs/2506.08584)  
 **代码**: [GitHub](https://github.com/llm-eval-mental-health/CounselBench)  

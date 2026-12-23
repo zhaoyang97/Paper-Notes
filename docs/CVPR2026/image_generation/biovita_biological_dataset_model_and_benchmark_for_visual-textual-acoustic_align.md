@@ -13,8 +13,12 @@ tags:
   - "多模态表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/biovita_biological_dataset_model_and_benchmark_for_visual-textual-acoustic_align/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioVITA: Biological Dataset, Model, and Benchmark for Visual-Textual-Acoustic Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/biovita_biological_dataset_model_and_benchmark_for_visual-textual-acoustic_align/](https://papernotes.org/CVPR2026/image_generation/biovita_biological_dataset_model_and_benchmark_for_visual-textual-acoustic_align/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.23883](https://arxiv.org/abs/2603.23883)  
 **代码**: [项目页面](https://dahlian00.github.io/BioVITA_Page/)  

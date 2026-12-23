@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/boosting_generative_image_modeling_via_joint_imagefeature_sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Generative Image Modeling via Joint Image-Feature Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/boosting_generative_image_modeling_via_joint_imagefeature_sy/](https://papernotes.org/NeurIPS2025/image_generation/boosting_generative_image_modeling_via_joint_imagefeature_sy/)  
 **会议**: NeurIPS 2025 **Spotlight**  
 **arXiv**: [2504.16064](https://arxiv.org/abs/2504.16064)  
 **代码**: [GitHub](https://representationdiffusion.github.io/)  

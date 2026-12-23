@@ -13,8 +13,12 @@ tags:
   - "注意力架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/towards_robust_zero-shot_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Zero-Shot Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/towards_robust_zero-shot_reinforcement_learning/](https://papernotes.org/NeurIPS2025/image_generation/towards_robust_zero-shot_reinforcement_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.15382](https://arxiv.org/abs/2510.15382)  
 **代码**: [GitHub](https://github.com/Whiterrrrr/BREEZE)  

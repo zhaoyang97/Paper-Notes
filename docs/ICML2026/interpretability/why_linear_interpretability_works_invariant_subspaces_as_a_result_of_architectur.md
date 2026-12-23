@@ -13,8 +13,12 @@ tags:
   - "unembedding 几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/why_linear_interpretability_works_invariant_subspaces_as_a_result_of_architectur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Linear Interpretability Works: Invariant Subspaces as a Result of Architectural Constraints
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/why_linear_interpretability_works_invariant_subspaces_as_a_result_of_architectur/](https://papernotes.org/ICML2026/interpretability/why_linear_interpretability_works_invariant_subspaces_as_a_result_of_architectur/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.09783](https://arxiv.org/abs/2602.09783)  
 **代码**: 暂未公开 (无)  

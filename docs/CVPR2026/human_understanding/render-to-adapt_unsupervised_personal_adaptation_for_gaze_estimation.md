@@ -13,8 +13,12 @@ tags:
   - "测试时适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/render-to-adapt_unsupervised_personal_adaptation_for_gaze_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Render-to-Adapt: Unsupervised Personal Adaptation for Gaze Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/render-to-adapt_unsupervised_personal_adaptation_for_gaze_estimation/](https://papernotes.org/CVPR2026/human_understanding/render-to-adapt_unsupervised_personal_adaptation_for_gaze_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ge_Render-to-Adapt_Unsupervised_Personal_Adaptation_for_Gaze_Estimation_CVPR_2026_paper.html)  
 **代码**: 未提及  

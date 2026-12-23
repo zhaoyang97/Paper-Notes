@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/references_improve_llm_alignment_in_non-verifiable_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # References Improve LLM Alignment in Non-Verifiable Domains
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/references_improve_llm_alignment_in_non-verifiable_domains/](https://papernotes.org/ICLR2026/reinforcement_learning/references_improve_llm_alignment_in_non-verifiable_domains/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.16802](https://arxiv.org/abs/2602.16802)
 

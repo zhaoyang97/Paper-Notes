@@ -13,8 +13,12 @@ tags:
   - "对抗攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/greater_adversarial_mgt_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iron Sharpens Iron: Defending Against Attacks in Machine-Generated Text Detection with Adversarial Training
 
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/greater_adversarial_mgt_detection/](https://papernotes.org/ACL2025/aigc_detection/greater_adversarial_mgt_detection/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12734](https://arxiv.org/abs/2502.12734)  
 **代码**: [GitHub](https://github.com/Liyuuuu111/GREATER)  

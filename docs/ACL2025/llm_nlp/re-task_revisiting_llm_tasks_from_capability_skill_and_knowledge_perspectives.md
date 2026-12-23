@@ -15,8 +15,12 @@ tags:
   - "领域任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/re-task_revisiting_llm_tasks_from_capability_skill_and_knowledge_perspectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-TASK: Revisiting LLM Tasks from Capability, Skill, and Knowledge Perspectives
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/re-task_revisiting_llm_tasks_from_capability_skill_and_knowledge_perspectives/](https://papernotes.org/ACL2025/llm_nlp/re-task_revisiting_llm_tasks_from_capability_skill_and_knowledge_perspectives/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.06904](https://arxiv.org/abs/2408.06904)  
 **作者**: Zhihu Wang (Huawei), Shiwan Zhao (Nankai Univ.), Yu Wang (Xi'an Jiaotong Univ.) 等

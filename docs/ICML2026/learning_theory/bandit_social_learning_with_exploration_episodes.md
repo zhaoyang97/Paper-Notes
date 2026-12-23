@@ -13,8 +13,12 @@ tags:
   - "贝叶斯遗憾"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/bandit_social_learning_with_exploration_episodes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bandit Social Learning with Exploration Episodes
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/bandit_social_learning_with_exploration_episodes/](https://papernotes.org/ICML2026/learning_theory/bandit_social_learning_with_exploration_episodes/)  
 **会议**: ICML2026  
 **arXiv**: [2602.05835](https://arxiv.org/abs/2602.05835)  
 **代码**: 无（纯理论）  

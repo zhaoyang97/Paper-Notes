@@ -13,8 +13,12 @@ tags:
   - "LLM微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/beyond_demographics_fine-tuning_large_language_models_to_predict_individuals_sub/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Demographics: Fine-tuning Large Language Models to Predict Individuals' Subjective Text Perceptions
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/beyond_demographics_fine-tuning_large_language_models_to_predict_individuals_sub/](https://papernotes.org/ACL2025/llm_nlp/beyond_demographics_fine-tuning_large_language_models_to_predict_individuals_sub/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.20897](https://arxiv.org/abs/2502.20897)  
 **代码**: [https://github.com/morlikowski/beyond-demographics](https://github.com/morlikowski/beyond-demographics)  

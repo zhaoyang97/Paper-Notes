@@ -13,8 +13,12 @@ tags:
   - "层次分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/barcodemamba_advancing_state-space_models_for_fungal_biodiversity_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BarcodeMamba+: Advancing State-Space Models for Fungal Biodiversity Research
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/barcodemamba_advancing_state-space_models_for_fungal_biodiversity_research/](https://papernotes.org/NeurIPS2025/computational_biology/barcodemamba_advancing_state-space_models_for_fungal_biodiversity_research/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.15931](https://arxiv.org/abs/2512.15931)  
 **代码**: [GitHub](https://github.com/bioscan-ml/BarcodeMamba)  

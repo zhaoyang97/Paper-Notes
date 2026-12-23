@@ -13,8 +13,12 @@ tags:
   - "人体交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/prompthmr_promptable_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptHMR: Promptable Human Mesh Recovery
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/prompthmr_promptable_human_mesh_recovery/](https://papernotes.org/CVPR2025/human_understanding/prompthmr_promptable_human_mesh_recovery/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.06397](https://arxiv.org/abs/2504.06397)  
 **代码**: [https://yufu-wang.github.io/phmr-page](https://yufu-wang.github.io/phmr-page)  

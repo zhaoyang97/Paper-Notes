@@ -12,8 +12,12 @@ tags:
   - "二阶近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/curvature_enhanced_data_augmentation_for_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curvature Enhanced Data Augmentation for Regression
 
+**网页版**: [https://papernotes.org/ICML2025/others/curvature_enhanced_data_augmentation_for_regression/](https://papernotes.org/ICML2025/others/curvature_enhanced_data_augmentation_for_regression/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.06853](https://arxiv.org/abs/2506.06853)  
 **代码**: [azencot-group/CEMS](https://github.com/azencot-group/CEMS)  

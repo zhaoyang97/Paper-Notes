@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/prmbench_a_fine-grained_and_challenging_benchmark_for_process-level_reward_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRMBench: A Fine-grained and Challenging Benchmark for Process-Level Reward Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/prmbench_a_fine-grained_and_challenging_benchmark_for_process-level_reward_model/](https://papernotes.org/ACL2025/llm_alignment/prmbench_a_fine-grained_and_challenging_benchmark_for_process-level_reward_model/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.03124](https://arxiv.org/abs/2501.03124)  
 **代码**: [PRMBench](https://github.com/PRMBench/PRMBench)  

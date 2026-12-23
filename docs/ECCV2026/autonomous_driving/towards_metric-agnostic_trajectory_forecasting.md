@@ -13,8 +13,12 @@ tags:
   - "概率训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/towards_metric-agnostic_trajectory_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Metric-Agnostic Trajectory Forecasting
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/towards_metric-agnostic_trajectory_forecasting/](https://papernotes.org/ECCV2026/autonomous_driving/towards_metric-agnostic_trajectory_forecasting/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.01133](https://arxiv.org/abs/2607.01133)  
 **代码**: [https://vision.rwth-aachen.de/TraDiE-policies](https://vision.rwth-aachen.de/TraDiE-policies)  

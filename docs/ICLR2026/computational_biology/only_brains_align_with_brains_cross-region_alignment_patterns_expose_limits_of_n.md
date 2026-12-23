@@ -13,8 +13,12 @@ tags:
   - "判别力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/only_brains_align_with_brains_cross-region_alignment_patterns_expose_limits_of_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Only Brains Align with Brains: Cross-Region Alignment Patterns Expose Limits of Normative Models
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/only_brains_align_with_brains_cross-region_alignment_patterns_expose_limits_of_n/](https://papernotes.org/ICLR2026/computational_biology/only_brains_align_with_brains_cross-region_alignment_patterns_expose_limits_of_n/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cMGJcHHI7d](https://openreview.net/forum?id=cMGJcHHI7d)  
 **代码**: https://github.com/bethgelab/alignment-pattern-analysis  

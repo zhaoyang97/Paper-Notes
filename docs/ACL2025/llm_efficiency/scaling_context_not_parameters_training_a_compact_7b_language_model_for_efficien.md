@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/scaling_context_not_parameters_training_a_compact_7b_language_model_for_efficien/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Context, Not Parameters: Training a Compact 7B Language Model for Efficient Long-Context Processing
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/scaling_context_not_parameters_training_a_compact_7b_language_model_for_efficien/](https://papernotes.org/ACL2025/llm_efficiency/scaling_context_not_parameters_training_a_compact_7b_language_model_for_efficien/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.08651](https://arxiv.org/abs/2505.08651)  
 **代码**: [有 (HuggingFace)](https://huggingface.co/aws-prototyping/MegaBeam-Mistral-7B-512k)  

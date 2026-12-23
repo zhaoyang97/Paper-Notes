@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/pet-dino_unifying_visual_cues_into_grounding_dino_with_prompt-enriched_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PET-DINO: Unifying Visual Cues into Grounding DINO with Prompt-Enriched Training
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/pet-dino_unifying_visual_cues_into_grounding_dino_with_prompt-enriched_training/](https://papernotes.org/CVPR2026/object_detection/pet-dino_unifying_visual_cues_into_grounding_dino_with_prompt-enriched_training/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.00503](https://arxiv.org/abs/2604.00503)  
 **代码**: [https://fuweifuvtoo.github.io/pet-dino](https://fuweifuvtoo.github.io/pet-dino)  

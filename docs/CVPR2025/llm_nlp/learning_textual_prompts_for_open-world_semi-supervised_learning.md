@@ -13,8 +13,12 @@ tags:
   - "噪声抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/learning_textual_prompts_for_open-world_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Textual Prompts for Open-World Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/learning_textual_prompts_for_open-world_semi-supervised_learning/](https://papernotes.org/CVPR2025/llm_nlp/learning_textual_prompts_for_open-world_semi-supervised_learning/)  
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: LLM/NLP  

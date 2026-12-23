@@ -13,8 +13,12 @@ tags:
   - "智能体基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentStream: How Well Do Self-Evolving LLM Agents Perform Under Streaming Tasks?
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/](https://papernotes.org/ICLR2027/llm_agent/agentstream_how_well_do_self-evolving_llm_agents_perform_under_streaming_tasks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.00155](https://arxiv.org/abs/2608.00155)  
 **OpenReview**: [https://openreview.net/forum?id=GGUmZybpbd](https://openreview.net/forum?id=GGUmZybpbd)  

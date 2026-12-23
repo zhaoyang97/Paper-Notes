@@ -13,8 +13,12 @@ tags:
   - "动作分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/dismo_disentangled_motion_representations_for_openworld_moti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisMo: Disentangled Motion Representations for Open-World Motion Transfer
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/dismo_disentangled_motion_representations_for_openworld_moti/](https://papernotes.org/NeurIPS2025/video_generation/dismo_disentangled_motion_representations_for_openworld_moti/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.23428](https://arxiv.org/abs/2511.23428)  
 **代码**: [https://compvis.github.io/DisMo](https://compvis.github.io/DisMo) (项目页)  

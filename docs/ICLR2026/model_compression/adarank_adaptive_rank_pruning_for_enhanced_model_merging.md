@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/adarank_adaptive_rank_pruning_for_enhanced_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaRank: Adaptive Rank Pruning for Enhanced Model Merging
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/adarank_adaptive_rank_pruning_for_enhanced_model_merging/](https://papernotes.org/ICLR2026/model_compression/adarank_adaptive_rank_pruning_for_enhanced_model_merging/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.22178](https://arxiv.org/abs/2503.22178)  
 **代码**: 待确认  

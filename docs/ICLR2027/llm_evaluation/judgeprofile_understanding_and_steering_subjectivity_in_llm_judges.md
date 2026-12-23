@@ -13,8 +13,12 @@ tags:
   - "裁判对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/judgeprofile_understanding_and_steering_subjectivity_in_llm_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JudgeProfile: Understanding and Steering Subjectivity in LLM Judges
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/judgeprofile_understanding_and_steering_subjectivity_in_llm_judges/](https://papernotes.org/ICLR2027/llm_evaluation/judgeprofile_understanding_and_steering_subjectivity_in_llm_judges/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36705](https://arxiv.org/abs/2609.36705)  
 **OpenReview**: [https://openreview.net/forum?id=AeTWiBS8XU](https://openreview.net/forum?id=AeTWiBS8XU)  

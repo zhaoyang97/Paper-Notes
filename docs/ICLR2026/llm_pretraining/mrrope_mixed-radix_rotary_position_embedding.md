@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/mrrope_mixed-radix_rotary_position_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MrRoPE: Mixed-radix Rotary Position Embedding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/mrrope_mixed-radix_rotary_position_embedding/](https://papernotes.org/ICLR2026/llm_pretraining/mrrope_mixed-radix_rotary_position_embedding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1J63FJYJKg](https://openreview.net/forum?id=1J63FJYJKg)  
 **代码**: 待确认  

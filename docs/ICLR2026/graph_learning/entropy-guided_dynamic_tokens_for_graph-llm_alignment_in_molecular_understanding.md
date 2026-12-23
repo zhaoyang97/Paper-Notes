@@ -13,8 +13,12 @@ tags:
   - "熵引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy-Guided Dynamic Tokens for Graph-LLM Alignment in Molecular Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding/](https://papernotes.org/ICLR2026/graph_learning/entropy-guided_dynamic_tokens_for_graph-llm_alignment_in_molecular_understanding/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.02742](https://arxiv.org/abs/2602.02742)  
 **代码**: 无  

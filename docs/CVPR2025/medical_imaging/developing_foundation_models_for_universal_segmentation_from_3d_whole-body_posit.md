@@ -13,8 +13,12 @@ tags:
   - "3D 医学影像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/developing_foundation_models_for_universal_segmentation_from_3d_whole-body_posit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Developing Foundation Models for Universal Segmentation from 3D Whole-Body Positron Emission Tomography
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/developing_foundation_models_for_universal_segmentation_from_3d_whole-body_posit/](https://papernotes.org/CVPR2025/medical_imaging/developing_foundation_models_for_universal_segmentation_from_3d_whole-body_posit/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.11627](https://arxiv.org/abs/2603.11627)  
 **代码**: 待确认  

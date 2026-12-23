@@ -14,8 +14,12 @@ tags:
   - "重定位最小化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/robust_out-of-order_retrieval_for_grid-based_storage_at_maximum_capacity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Out-of-Order Retrieval for Grid-Based Storage at Maximum Capacity
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/robust_out-of-order_retrieval_for_grid-based_storage_at_maximum_capacity/](https://papernotes.org/AAAI2026/robotics/robust_out-of-order_retrieval_for_grid-based_storage_at_maximum_capacity/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.19144](https://arxiv.org/abs/2601.19144)  
 **代码**: 无  

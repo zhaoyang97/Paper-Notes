@@ -15,8 +15,12 @@ tags:
   - "dose-response"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/salient_frequency-aware_paired_diffusion_for_controllable_long-tail_ct_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SALIENT: Frequency-Aware Paired Diffusion for Controllable Long-Tail CT Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/salient_frequency-aware_paired_diffusion_for_controllable_long-tail_ct_detection/](https://papernotes.org/CVPR2025/medical_imaging/salient_frequency-aware_paired_diffusion_for_controllable_long-tail_ct_detection/)  
 **会议**: CVPR2025  
 **arXiv**: [2602.23447](https://arxiv.org/abs/2602.23447)  
 **代码**: 计划公开（非商业学术研究许可）  

@@ -13,8 +13,12 @@ tags:
   - "认知不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/evidential_neural_radiance_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evidential Neural Radiance Fields
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/evidential_neural_radiance_fields/](https://papernotes.org/CVPR2026/3d_reconstruction/evidential_neural_radiance_fields/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duan_Evidential_Neural_Radiance_Fields_CVPR_2026_paper.html)  
 **代码**: https://github.com/KerryDRX/EvidentialNeRF  

@@ -13,8 +13,12 @@ tags:
   - "BOP benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlignPose: Generalizable 6D Pose Estimation via Multi-view Feature-metric Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/](https://papernotes.org/CVPR2026/localization_slam/alignpose_generalizable_6d_pose_estimation_via_multi-view_feature-metric_alignme/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.20538](https://arxiv.org/abs/2512.20538)  
 **代码**: https://mikestikova.github.io/alignpose/ (项目主页)  

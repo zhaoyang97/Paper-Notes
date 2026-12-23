@@ -14,8 +14,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/jqbench_a_benchmark_for_reading_and_editing_json_from_natural_language_andor_exa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JQBench: 一个从自然语言和/或示例读写 JSON 的基准
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/jqbench_a_benchmark_for_reading_and_editing_json_from_natural_language_andor_exa/](https://papernotes.org/ICLR2026/llm_evaluation/jqbench_a_benchmark_for_reading_and_editing_json_from_natural_language_andor_exa/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VStKtgGXUc](https://openreview.net/forum?id=VStKtgGXUc)  
 **代码**: [https://github.com/PidgeyUsedGust/jqBench](https://github.com/PidgeyUsedGust/jqBench)  

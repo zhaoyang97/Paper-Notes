@@ -13,8 +13,12 @@ tags:
   - "相似度矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/sattc_structure-aware_label-free_test-time_calibration_for_cross-subject_eeg-to-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SATTC: Structure-Aware Label-Free Test-Time Calibration for Cross-Subject EEG-to-Image Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/time_series/sattc_structure-aware_label-free_test-time_calibration_for_cross-subject_eeg-to-/](https://papernotes.org/CVPR2026/time_series/sattc_structure-aware_label-free_test-time_calibration_for_cross-subject_eeg-to-/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.20738](https://arxiv.org/abs/2603.20738)  
 **代码**: [https://github.com/QunjieHuang/SATTC-CVPR2026](https://github.com/QunjieHuang/SATTC-CVPR2026)  

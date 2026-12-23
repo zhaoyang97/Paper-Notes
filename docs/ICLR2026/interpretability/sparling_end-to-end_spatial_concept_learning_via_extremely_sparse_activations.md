@@ -13,8 +13,12 @@ tags:
   - "概念瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/sparling_end-to-end_spatial_concept_learning_via_extremely_sparse_activations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparling: End-to-End Spatial Concept Learning via Extremely Sparse Activations
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/sparling_end-to-end_spatial_concept_learning_via_extremely_sparse_activations/](https://papernotes.org/ICLR2026/interpretability/sparling_end-to-end_spatial_concept_learning_via_extremely_sparse_activations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yfBs0GQxx9](https://openreview.net/forum?id=yfBs0GQxx9)  
 **代码**: `sparling` PyPI 包（论文提及，仓库待确认）  

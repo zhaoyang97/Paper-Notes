@@ -13,8 +13,12 @@ tags:
   - "差分隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/on_the_exponential_convergence_for_offline_rlhf_with_pairwise_comparisons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Exponential Convergence for Offline RLHF with Pairwise Comparisons
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/on_the_exponential_convergence_for_offline_rlhf_with_pairwise_comparisons/](https://papernotes.org/AAAI2026/llm_alignment/on_the_exponential_convergence_for_offline_rlhf_with_pairwise_comparisons/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2406.12205](https://arxiv.org/abs/2406.12205)  
 **代码**: 无  

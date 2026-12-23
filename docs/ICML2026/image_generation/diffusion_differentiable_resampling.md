@@ -13,8 +13,12 @@ tags:
   - "状态空间模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/diffusion_differentiable_resampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Differentiable Resampling
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/diffusion_differentiable_resampling/](https://papernotes.org/ICML2026/image_generation/diffusion_differentiable_resampling/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.10401](https://arxiv.org/abs/2512.10401)  
 **代码**: https://github.com/zgbkdlm/diffres (有)  

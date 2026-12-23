@@ -14,8 +14,12 @@ tags:
   - "损失景观平坦性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/fedswa_improving_generalization_in_federated_learning_with_highly_heterogeneous_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedSWA: Improving Generalization in Federated Learning with Highly Heterogeneous Data via Momentum-Based Stochastic Controlled Weight Averaging
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/fedswa_improving_generalization_in_federated_learning_with_highly_heterogeneous_/](https://papernotes.org/ICML2025/optimization/fedswa_improving_generalization_in_federated_learning_with_highly_heterogeneous_/)  
 **会议**: ICML2025  
 **arXiv**: [2507.20016](https://arxiv.org/abs/2507.20016)  
 **代码**: [junkangLiu0/FedSWA](https://github.com/junkangLiu0/FedSWA)  

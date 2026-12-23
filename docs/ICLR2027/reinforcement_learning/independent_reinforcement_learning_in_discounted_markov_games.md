@@ -13,8 +13,12 @@ tags:
   - "计算复杂性下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Independent Reinforcement Learning in Discounted Markov Games
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/](https://papernotes.org/ICLR2027/reinforcement_learning/independent_reinforcement_learning_in_discounted_markov_games/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.00504](https://arxiv.org/abs/2609.00504)  
 **OpenReview**: [https://openreview.net/forum?id=vgtizm0RIC](https://openreview.net/forum?id=vgtizm0RIC)  

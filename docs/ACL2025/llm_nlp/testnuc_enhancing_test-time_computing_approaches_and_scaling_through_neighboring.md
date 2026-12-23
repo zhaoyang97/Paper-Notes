@@ -13,8 +13,12 @@ tags:
   - "LLM推理增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/testnuc_enhancing_test-time_computing_approaches_and_scaling_through_neighboring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TestNUC: Enhancing Test-Time Computing Approaches and Scaling through Neighboring Unlabeled Data Consistency
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/testnuc_enhancing_test-time_computing_approaches_and_scaling_through_neighboring/](https://papernotes.org/ACL2025/llm_nlp/testnuc_enhancing_test-time_computing_approaches_and_scaling_through_neighboring/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.19163](https://arxiv.org/abs/2502.19163)  
 **代码**: 有 ([https://github.com/HenryPengZou/TestNUC](https://github.com/HenryPengZou/TestNUC))  

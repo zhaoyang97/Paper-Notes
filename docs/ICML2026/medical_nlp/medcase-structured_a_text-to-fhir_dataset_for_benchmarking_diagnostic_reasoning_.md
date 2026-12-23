@@ -13,8 +13,12 @@ tags:
   - "诊断推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_nlp/medcase-structured_a_text-to-fhir_dataset_for_benchmarking_diagnostic_reasoning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedCase-Structured: A Text-to-FHIR Dataset for Benchmarking Diagnostic Reasoning in Clinically Realistic EHR Settings
 
+**网页版**: [https://papernotes.org/ICML2026/medical_nlp/medcase-structured_a_text-to-fhir_dataset_for_benchmarking_diagnostic_reasoning_/](https://papernotes.org/ICML2026/medical_nlp/medcase-structured_a_text-to-fhir_dataset_for_benchmarking_diagnostic_reasoning_/)  
 **会议**: ICML2026  
 **arXiv**: [2605.30295](https://arxiv.org/abs/2605.30295)  
 **代码**: https://github.com/SystemInternal/MedCase-Structured (有)  

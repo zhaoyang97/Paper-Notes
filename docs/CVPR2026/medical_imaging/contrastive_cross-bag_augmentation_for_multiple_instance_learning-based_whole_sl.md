@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/contrastive_cross-bag_augmentation_for_multiple_instance_learning-based_whole_sl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Cross-Bag Augmentation for Multiple Instance Learning-based Whole Slide Image Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/contrastive_cross-bag_augmentation_for_multiple_instance_learning-based_whole_sl/](https://papernotes.org/CVPR2026/medical_imaging/contrastive_cross-bag_augmentation_for_multiple_instance_learning-based_whole_sl/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Contrastive_Cross-Bag_Augmentation_for_Multiple_Instance_Learning-based_Whole_Slide_Image_CVPR_2026_paper.html)  
 **代码**: https://github.com/weiaicunzai/mixup （论文标注，⚠️ 仓库名与方法名不符，以原文为准）  

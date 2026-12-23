@@ -13,8 +13,12 @@ tags:
   - "推理时方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/infinity-rope_action-controllable_infinite_video_generation_emerges_from_autoreg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Infinity-RoPE: Action-Controllable Infinite Video Generation Emerges From Autoregressive Self-Rollout
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/infinity-rope_action-controllable_infinite_video_generation_emerges_from_autoreg/](https://papernotes.org/CVPR2026/video_generation/infinity-rope_action-controllable_infinite_video_generation_emerges_from_autoreg/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.20649](https://arxiv.org/abs/2511.20649)  
 **代码**: [Project Page](https://infinity-rope.github.io)  

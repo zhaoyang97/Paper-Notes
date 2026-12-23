@@ -13,8 +13,12 @@ tags:
   - "心智理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/vlm_reasoning/overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overcoming Multi-step Complexity in Multimodal Theory-of-Mind Reasoning: A Scalable Bayesian Planner
 
+**网页版**: [https://papernotes.org/ICML2025/vlm_reasoning/overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab/](https://papernotes.org/ICML2025/vlm_reasoning/overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab/)  
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2506.01301](https://arxiv.org/abs/2506.01301)  
 **作者**: Chunhui Zhang, Zhongyu Ouyang, Kwonjoon Lee, Nakul Agarwal, Sean Dae Houlihan, Soroush Vosoughi, Shao-Yuan Lo

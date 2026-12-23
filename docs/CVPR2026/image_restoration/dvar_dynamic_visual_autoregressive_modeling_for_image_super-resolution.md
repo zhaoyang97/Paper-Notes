@@ -13,8 +13,12 @@ tags:
   - "曝光偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/dvar_dynamic_visual_autoregressive_modeling_for_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DVAR: Dynamic Visual Autoregressive Modeling for Image Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/dvar_dynamic_visual_autoregressive_modeling_for_image_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/dvar_dynamic_visual_autoregressive_modeling_for_image_super-resolution/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_DVAR_Dynamic_Visual_Autoregressive_Modeling_for_Image_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://github.com/YuZheng9/DVAR  

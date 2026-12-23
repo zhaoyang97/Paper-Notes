@@ -15,8 +15,12 @@ tags:
   - "骨架动作识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/subspace_kernel_learning_on_tensor_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subspace Kernel Learning on Tensor Sequences
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/subspace_kernel_learning_on_tensor_sequences/](https://papernotes.org/ICLR2026/learning_theory/subspace_kernel_learning_on_tensor_sequences/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kv22NbU2T2](https://openreview.net/forum?id=kv22NbU2T2)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "industry deployment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/transforming_podcast_preview_generation_from_expert_models_to_llm-based_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transforming Podcast Preview Generation: From Expert Models to LLM-Based Systems
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/transforming_podcast_preview_generation_from_expert_models_to_llm-based_systems/](https://papernotes.org/ACL2025/llm_nlp/transforming_podcast_preview_generation_from_expert_models_to_llm-based_systems/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23908](https://arxiv.org/abs/2505.23908)  
 **代码**: 无  

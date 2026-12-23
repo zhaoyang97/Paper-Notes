@@ -13,8 +13,12 @@ tags:
   - "sketching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/on_differential_privacy_for_adaptively_solving_search_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Differential Privacy for Adaptively Solving Search Problems via Sketching
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/on_differential_privacy_for_adaptively_solving_search_problems/](https://papernotes.org/ICML2025/llm_safety/on_differential_privacy_for_adaptively_solving_search_problems/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.05503](https://arxiv.org/abs/2506.05503)  
 **代码**: 无  

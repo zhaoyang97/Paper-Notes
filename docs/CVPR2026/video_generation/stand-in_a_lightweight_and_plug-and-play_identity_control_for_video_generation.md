@@ -12,8 +12,12 @@ tags:
   - "条件位置映射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/stand-in_a_lightweight_and_plug-and-play_identity_control_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stand-In: A Lightweight and Plug-and-Play Identity Control for Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/stand-in_a_lightweight_and_plug-and-play_identity_control_for_video_generation/](https://papernotes.org/CVPR2026/video_generation/stand-in_a_lightweight_and_plug-and-play_identity_control_for_video_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Stand-In_A_Lightweight_and_Plug-and-Play_Identity_Control_for_Video_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/WeChatCV/Stand-In  

@@ -7,8 +7,12 @@ tags:
   - "多智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/voting_or_consensus_decision-making_in_multi-agent_debate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Voting or Consensus? Decision-Making in Multi-Agent Debate
 
+- **网页版**: [https://papernotes.org/ACL2025/llm_agent/voting_or_consensus_decision-making_in_multi-agent_debate/](https://papernotes.org/ACL2025/llm_agent/voting_or_consensus_decision-making_in_multi-agent_debate/)
 - **会议**: ACL 2025
 - **arXiv**: [2502.19130](https://arxiv.org/abs/2502.19130)
 - **代码**: [GitHub](https://github.com/lkaesberg/decision-protocols)

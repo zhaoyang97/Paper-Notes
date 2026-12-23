@@ -13,8 +13,12 @@ tags:
   - "智能体模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/unim_a_unified_any-to-any_interleaved_multimodal_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/unim_a_unified_any-to-any_interleaved_multimodal_benchmark/](https://papernotes.org/CVPR2026/audio_speech/unim_a_unified_any-to-any_interleaved_multimodal_benchmark/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.05075](https://arxiv.org/abs/2603.05075)  
 **代码**: 有（[项目页](https://any2any-mllm.github.io/unim)）  

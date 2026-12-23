@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/infp_audio-driven_interactive_head_generation_in_dyadic_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INFP: Audio-Driven Interactive Head Generation in Dyadic Conversations
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/infp_audio-driven_interactive_head_generation_in_dyadic_conversations/](https://papernotes.org/CVPR2025/image_restoration/infp_audio-driven_interactive_head_generation_in_dyadic_conversations/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04037](https://arxiv.org/abs/2412.04037)  
 **代码**: [https://grisoon.github.io/INFP/](https://grisoon.github.io/INFP/) (项目页)  

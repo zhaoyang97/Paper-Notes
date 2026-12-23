@@ -13,8 +13,12 @@ tags:
   - "指数族"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/learning_mixtures_of_experts_with_em_a_mirror_descent_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Mixtures of Experts with EM: A Mirror Descent Perspective
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/learning_mixtures_of_experts_with_em_a_mirror_descent_perspective/](https://papernotes.org/ICML2025/optimization/learning_mixtures_of_experts_with_em_a_mirror_descent_perspective/)  
 **会议**: ICML 2025  
 **arXiv**: [2411.06056](https://arxiv.org/abs/2411.06056)  
 **代码**: 无  

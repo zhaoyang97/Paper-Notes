@@ -13,8 +13,12 @@ tags:
   - "跨数据集泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/score_scene_context_matters_in_openvocabulary_remote_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCORE: Scene Context Matters in Open-Vocabulary Remote Sensing Instance Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/score_scene_context_matters_in_openvocabulary_remote_sensing/](https://papernotes.org/ICCV2025/segmentation/score_scene_context_matters_in_openvocabulary_remote_sensing/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.12857](https://arxiv.org/abs/2507.12857)  
 **代码**: [https://github.com/HuangShiqi128/SCORE](https://github.com/HuangShiqi128/SCORE)  

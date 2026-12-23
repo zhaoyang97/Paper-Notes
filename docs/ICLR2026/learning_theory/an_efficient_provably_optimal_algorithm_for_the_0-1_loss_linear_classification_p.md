@@ -12,8 +12,12 @@ tags:
   - "组合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Efficient, Provably Optimal Algorithm for the 0-1 Loss Linear Classification Problem
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p/](https://papernotes.org/ICLR2026/learning_theory/an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p/)  
 **会议**: ICLR 2026  
 **arXiv**: [2306.12344](https://arxiv.org/abs/2306.12344)  
 **代码**: 无（基于 PyTorch 实现）  

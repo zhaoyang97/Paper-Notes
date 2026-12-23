@@ -13,8 +13,12 @@ tags:
   - "频谱建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/riesz_neural_operator_for_solving_partial_differential_equations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riesz Neural Operator for Solving Partial Differential Equations
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/riesz_neural_operator_for_solving_partial_differential_equations/](https://papernotes.org/ICLR2026/physics/riesz_neural_operator_for_solving_partial_differential_equations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vjw7q1quNt](https://openreview.net/forum?id=Vjw7q1quNt)  
 **代码**: 未公开  

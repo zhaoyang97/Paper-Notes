@@ -13,8 +13,12 @@ tags:
   - "软体仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mani-GS: Gaussian Splatting Manipulation with Triangular Mesh
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/](https://papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.17811](https://arxiv.org/abs/2405.17811)  
 **代码**: 暂未公开（参见项目页面）  

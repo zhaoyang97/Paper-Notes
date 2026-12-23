@@ -13,8 +13,12 @@ tags:
   - "resampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/climb_class-imbalanced_learning_benchmark_on_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIMB: Class-Imbalanced Learning Benchmark on Tabular Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/climb_class-imbalanced_learning_benchmark_on_tabular_data/](https://papernotes.org/NeurIPS2025/llm_pretraining/climb_class-imbalanced_learning_benchmark_on_tabular_data/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17451](https://arxiv.org/abs/2505.17451)  
 **代码**: [ZhiningLiu1998/imbalanced-ensemble](https://github.com/ZhiningLiu1998/imbalanced-ensemble)  

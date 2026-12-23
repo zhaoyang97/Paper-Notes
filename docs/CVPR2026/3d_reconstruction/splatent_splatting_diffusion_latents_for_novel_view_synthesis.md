@@ -13,8 +13,12 @@ tags:
   - "VAE隐空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/splatent_splatting_diffusion_latents_for_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splatent: Splatting Diffusion Latents for Novel View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/splatent_splatting_diffusion_latents_for_novel_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/splatent_splatting_diffusion_latents_for_novel_view_synthesis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.09923](https://arxiv.org/abs/2512.09923)  
 **代码**: https://orhir.github.io/Splatent (项目页)  

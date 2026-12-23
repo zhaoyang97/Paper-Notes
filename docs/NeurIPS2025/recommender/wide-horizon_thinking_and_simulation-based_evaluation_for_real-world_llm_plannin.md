@@ -13,8 +13,12 @@ tags:
   - "multifaceted constraints"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/wide-horizon_thinking_and_simulation-based_evaluation_for_real-world_llm_plannin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wide-Horizon Thinking and Simulation-Based Evaluation for Real-World LLM Planning with Multifaceted Constraints
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/wide-horizon_thinking_and_simulation-based_evaluation_for_real-world_llm_plannin/](https://papernotes.org/NeurIPS2025/recommender/wide-horizon_thinking_and_simulation-based_evaluation_for_real-world_llm_plannin/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.12421](https://arxiv.org/abs/2506.12421)  
 **代码**: 无  

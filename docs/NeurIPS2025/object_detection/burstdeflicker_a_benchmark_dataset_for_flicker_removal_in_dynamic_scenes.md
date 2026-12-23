@@ -13,8 +13,12 @@ tags:
   - "Retinex"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/burstdeflicker_a_benchmark_dataset_for_flicker_removal_in_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BurstDeflicker: A Benchmark Dataset for Flicker Removal in Dynamic Scenes
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/burstdeflicker_a_benchmark_dataset_for_flicker_removal_in_dynamic_scenes/](https://papernotes.org/NeurIPS2025/object_detection/burstdeflicker_a_benchmark_dataset_for_flicker_removal_in_dynamic_scenes/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09996](https://arxiv.org/abs/2510.09996)  
 **代码**: [qulishen/BurstDeflicker](https://github.com/qulishen/BurstDeflicker)  

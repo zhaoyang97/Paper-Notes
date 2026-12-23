@@ -13,8 +13,12 @@ tags:
   - "小模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/smaller_models_smarter_rewards_a_two-sided_approach_to_process_and_outcome_rewar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smaller Models, Smarter Rewards: A Two-Sided Approach to Process and Outcome Rewards
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/smaller_models_smarter_rewards_a_two-sided_approach_to_process_and_outcome_rewar/](https://papernotes.org/NeurIPS2025/llm_reasoning/smaller_models_smarter_rewards_a_two-sided_approach_to_process_and_outcome_rewar/)  
 **会议**: NeurIPS 2025 (Workshop: Foundations of Reasoning in Language Models)  
 **arXiv**: [2510.23083](https://arxiv.org/abs/2510.23083)  
 **代码**: 无  

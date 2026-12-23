@@ -13,8 +13,12 @@ tags:
   - "domain pretraining"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/evaluating_customized_vs_generalist_transformer-based_models_for_legal_contract_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Customized vs. Generalist Transformer-based Models for Legal Contract Classification
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/evaluating_customized_vs_generalist_transformer-based_models_for_legal_contract_/](https://papernotes.org/ACL2026/llm_nlp/evaluating_customized_vs_generalist_transformer-based_models_for_legal_contract_/)  
 **会议**: ACL2026  
 **arXiv**: [2508.07849](https://arxiv.org/abs/2508.07849)  
 **代码**: 未在缓存中看到公开代码链接  

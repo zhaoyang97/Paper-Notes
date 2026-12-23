@@ -14,8 +14,12 @@ tags:
   - "分布式优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/muonbp_faster_muon_via_block-periodic_orthogonalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuonBP: Faster Muon via Block-Periodic Orthogonalization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/muonbp_faster_muon_via_block-periodic_orthogonalization/](https://papernotes.org/ICLR2026/optimization/muonbp_faster_muon_via_block-periodic_orthogonalization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mHouLSUQP5](https://openreview.net/forum?id=mHouLSUQP5)  
 **代码**: 待确认  

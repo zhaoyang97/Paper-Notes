@@ -13,8 +13,12 @@ tags:
   - "内在奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/autonomous_driving/r3dm_enabling_role_discovery_and_diversity_through_dynamics_models_in_multi-agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R3DM: Enabling Role Discovery and Diversity Through Dynamics Models in Multi-agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2025/autonomous_driving/r3dm_enabling_role_discovery_and_diversity_through_dynamics_models_in_multi-agen/](https://papernotes.org/ICML2025/autonomous_driving/r3dm_enabling_role_discovery_and_diversity_through_dynamics_models_in_multi-agen/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.24265](https://arxiv.org/abs/2505.24265)  
 **代码**: [有](https://github.com/UTAustin-SwarmLab/R3DM)  

@@ -14,8 +14,12 @@ tags:
   - "训练长度下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/quantitative_bounds_for_length_generalization_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantitative Bounds for Length Generalization in Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/quantitative_bounds_for_length_generalization_in_transformers/](https://papernotes.org/ICLR2026/learning_theory/quantitative_bounds_for_length_generalization_in_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TLSUIyBIfs](https://openreview.net/forum?id=TLSUIyBIfs)  
 **代码**: 待确认  

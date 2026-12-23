@@ -13,8 +13,12 @@ tags:
   - "prior learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/amortising_inference_and_meta-learning_priors_in_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Amortising Inference and Meta-Learning Priors in Neural Networks (BNNP)
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/amortising_inference_and_meta-learning_priors_in_neural_networks/](https://papernotes.org/ICLR2026/image_generation/amortising_inference_and_meta-learning_priors_in_neural_networks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.08782](https://arxiv.org/abs/2602.08782)  
 **代码**: 有  

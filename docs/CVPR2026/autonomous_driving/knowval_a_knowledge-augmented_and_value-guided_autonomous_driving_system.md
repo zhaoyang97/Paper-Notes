@@ -15,8 +15,12 @@ tags:
   - "retrieval-augmented planning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/knowval_a_knowledge-augmented_and_value-guided_autonomous_driving_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KnowVal: A Knowledge-Augmented and Value-Guided Autonomous Driving System
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/knowval_a_knowledge-augmented_and_value-guided_autonomous_driving_system/](https://papernotes.org/CVPR2026/autonomous_driving/knowval_a_knowledge-augmented_and_value-guided_autonomous_driving_system/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.20299](https://arxiv.org/abs/2512.20299)  
 **代码**: 待确认  

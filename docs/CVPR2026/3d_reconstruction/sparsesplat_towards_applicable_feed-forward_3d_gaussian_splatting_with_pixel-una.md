@@ -13,8 +13,12 @@ tags:
   - "点云网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sparsesplat_towards_applicable_feed-forward_3d_gaussian_splatting_with_pixel-una/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseSplat: Towards Applicable Feed-Forward 3D Gaussian Splatting with Pixel-Unaligned Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sparsesplat_towards_applicable_feed-forward_3d_gaussian_splatting_with_pixel-una/](https://papernotes.org/CVPR2026/3d_reconstruction/sparsesplat_towards_applicable_feed-forward_3d_gaussian_splatting_with_pixel-una/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SparseSplat_Towards_Applicable_Feed-Forward_3D_Gaussian_Splatting_with_Pixel-Unaligned_Prediction_CVPR_2026_paper.html)  
 **代码**: [项目页](https://victkk.github.io/SparseSplat-page/)（暂未见公开 GitHub）  

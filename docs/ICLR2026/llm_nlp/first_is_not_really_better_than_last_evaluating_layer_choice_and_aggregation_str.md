@@ -13,8 +13,12 @@ tags:
   - "Training Data Quality"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/first_is_not_really_better_than_last_evaluating_layer_choice_and_aggregation_str/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # First is Not Really Better Than Last: Evaluating Layer Choice and Aggregation Strategies in Language Model Data Influence Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/first_is_not_really_better_than_last_evaluating_layer_choice_and_aggregation_str/](https://papernotes.org/ICLR2026/llm_nlp/first_is_not_really_better_than_last_evaluating_layer_choice_and_aggregation_str/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.04715](https://arxiv.org/abs/2511.04715)  
 **代码**: 有  

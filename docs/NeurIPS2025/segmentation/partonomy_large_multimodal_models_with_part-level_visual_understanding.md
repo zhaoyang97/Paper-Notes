@@ -14,8 +14,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/partonomy_large_multimodal_models_with_part-level_visual_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARTONOMY: Large Multimodal Models with Part-Level Visual Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/partonomy_large_multimodal_models_with_part-level_visual_understanding/](https://papernotes.org/NeurIPS2025/segmentation/partonomy_large_multimodal_models_with_part-level_visual_understanding/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.20759](https://arxiv.org/abs/2505.20759)  
 **代码**: [GitHub](https://github.com/AnselBlume/partonomy)  

@@ -14,8 +14,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/graph-based_nearest_neighbors_with_dynamic_updates_via_random_walks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-based Nearest Neighbors with Dynamic Updates via Random Walks
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/graph-based_nearest_neighbors_with_dynamic_updates_via_random_walks/](https://papernotes.org/ICLR2026/information_retrieval/graph-based_nearest_neighbors_with_dynamic_updates_via_random_walks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l97Kacqdfk](https://openreview.net/forum?id=l97Kacqdfk)  
 **代码**: 待确认  

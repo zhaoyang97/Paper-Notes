@@ -13,8 +13,12 @@ tags:
   - "零阶轨迹优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/redvla_physical_red_teaming_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RedVLA: Physical Red Teaming for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/redvla_physical_red_teaming_for_vision-language-action_models/](https://papernotes.org/NeurIPS2026/robotics/redvla_physical_red_teaming_for_vision-language-action_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.22591](https://arxiv.org/abs/2604.22591)  
 **OpenReview**: [https://openreview.net/forum?id=2Hz2AoQMFP](https://openreview.net/forum?id=2Hz2AoQMFP)  

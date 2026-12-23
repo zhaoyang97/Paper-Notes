@@ -13,8 +13,12 @@ tags:
   - "去中心化训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/asyncmesh_fully_asynchronous_optimization_for_data_and_pipeline_parallelism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AsyncMesh: Fully Asynchronous Optimization for Data and Pipeline Parallelism
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/asyncmesh_fully_asynchronous_optimization_for_data_and_pipeline_parallelism/](https://papernotes.org/NeurIPS2026/optimization/asyncmesh_fully_asynchronous_optimization_for_data_and_pipeline_parallelism/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.22442](https://arxiv.org/abs/2601.22442)  
 **代码**: [https://github.com/PluralisResearch/AsyncMesh](https://github.com/PluralisResearch/AsyncMesh)  

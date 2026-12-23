@@ -13,8 +13,12 @@ tags:
   - "U 型曲线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/scalelong_a_multi-timescale_benchmark_for_long_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleLong: A Multi-Timescale Benchmark for Long Video Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/scalelong_a_multi-timescale_benchmark_for_long_video_understanding/](https://papernotes.org/ICLR2026/video_understanding/scalelong_a_multi-timescale_benchmark_for_long_video_understanding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=95sD6KKq51](https://openreview.net/forum?id=95sD6KKq51)  
 **代码**: https://github.com/multimodal-art-projection/ScaleLong  

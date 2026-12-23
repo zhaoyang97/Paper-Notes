@@ -13,8 +13,12 @@ tags:
   - "状态追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/kalman_linear_attention_parallel_bayesian_filtering_for_efficient_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kalman Linear Attention: Parallel Bayesian Filtering For Efficient Language Modelling and State Tracking
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/kalman_linear_attention_parallel_bayesian_filtering_for_efficient_language_model/](https://papernotes.org/ICML2026/llm_efficiency/kalman_linear_attention_parallel_bayesian_filtering_for_efficient_language_model/)  
 **会议**: ICML2026  
 **arXiv**: [2602.10743](https://arxiv.org/abs/2602.10743)  
 **代码**: https://github.com/vaisakh-shaj/kalman-linear-attention  

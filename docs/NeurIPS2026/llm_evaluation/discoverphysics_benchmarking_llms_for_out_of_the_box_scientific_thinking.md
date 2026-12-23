@@ -13,8 +13,12 @@ tags:
   - "双重评估框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/](https://papernotes.org/NeurIPS2026/llm_evaluation/discoverphysics_benchmarking_llms_for_out_of_the_box_scientific_thinking/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26087](https://arxiv.org/abs/2605.26087)  
 **代码**: [https://github.com/polymathic-ai/DiscoverPhysics](https://github.com/polymathic-ai/DiscoverPhysics)  

@@ -13,8 +13,12 @@ tags:
   - "训练-free推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/threading_keyframe_with_narratives_mllms_as_strong_long_video_comprehenders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Threading Keyframe with Narratives: MLLMs as Strong Long Video Comprehenders
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/threading_keyframe_with_narratives_mllms_as_strong_long_video_comprehenders/](https://papernotes.org/ICLR2026/multimodal_vlm/threading_keyframe_with_narratives_mllms_as_strong_long_video_comprehenders/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kyLS9EhPhY](https://openreview.net/forum?id=kyLS9EhPhY)  
 **代码**: https://github.com/bofang98/Nar-KFC  

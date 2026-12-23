@@ -13,8 +13,12 @@ tags:
   - "自蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dit-ic_aligned_diffusion_transformer_for_efficient_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiT-IC: Aligned Diffusion Transformer for Efficient Image Compression
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dit-ic_aligned_diffusion_transformer_for_efficient_image_compression/](https://papernotes.org/CVPR2025/image_generation/dit-ic_aligned_diffusion_transformer_for_efficient_image_compression/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13162](https://arxiv.org/abs/2603.13162)  
 **代码**: [https://njuvision.github.io/DiT-IC/](https://njuvision.github.io/DiT-IC/)  

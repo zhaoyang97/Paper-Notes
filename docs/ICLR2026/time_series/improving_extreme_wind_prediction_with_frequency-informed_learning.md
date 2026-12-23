@@ -14,8 +14,12 @@ tags:
   - "ERA5"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/improving_extreme_wind_prediction_with_frequency-informed_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Extreme Wind Prediction with Frequency-Informed Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/improving_extreme_wind_prediction_with_frequency-informed_learning/](https://papernotes.org/ICLR2026/time_series/improving_extreme_wind_prediction_with_frequency-informed_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IJAPVmxQYU](https://openreview.net/forum?id=IJAPVmxQYU)  
 **代码**: 待确认  

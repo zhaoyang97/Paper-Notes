@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/spinebench_a_clinically_salient_level-aware_benchmark_powered_by_the_spinemed-45/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpineBench: 一个临床显著、椎体节段感知的脊柱诊疗评测基准与 SpineMed-450k 语料库
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/spinebench_a_clinically_salient_level-aware_benchmark_powered_by_the_spinemed-45/](https://papernotes.org/ICLR2026/medical_imaging/spinebench_a_clinically_salient_level-aware_benchmark_powered_by_the_spinemed-45/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sHeQG5aav8](https://openreview.net/forum?id=sHeQG5aav8)  
 **代码**: 无  

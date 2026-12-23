@@ -13,8 +13,12 @@ tags:
   - "局部纠错"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/tlpo_token-level_policy_optimization_for_mitigating_language_confusion_in_large_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TLPO: Token-Level Policy Optimization for Mitigating Language Confusion in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/tlpo_token-level_policy_optimization_for_mitigating_language_confusion_in_large_/](https://papernotes.org/ACL2026/multilingual_mt/tlpo_token-level_policy_optimization_for_mitigating_language_confusion_in_large_/)  
 **会议**: ACL2026  
 **arXiv**: [2604.26553](https://arxiv.org/abs/2604.26553)  
 **代码**: https://github.com/samsungsds-research-papers/TLPO  

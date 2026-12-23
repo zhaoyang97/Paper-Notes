@@ -13,8 +13,12 @@ tags:
   - "表格数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/autoencoding_random_forests/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoencoding Random Forests
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/autoencoding_random_forests/](https://papernotes.org/NeurIPS2025/computational_biology/autoencoding_random_forests/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21441](https://arxiv.org/abs/2505.21441)  
 **代码**: [https://github.com/bips-hb/RFAE](https://github.com/bips-hb/RFAE)  

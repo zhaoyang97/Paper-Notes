@@ -13,8 +13,12 @@ tags:
   - "动态Token路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/turbovggt_fast_visual_geometry_reconstruction_with_adaptive_alternating_attentio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TurboVGGT: Fast Visual Geometry Reconstruction with Adaptive Alternating Attention
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/turbovggt_fast_visual_geometry_reconstruction_with_adaptive_alternating_attentio/](https://papernotes.org/NeurIPS2026/3d_reconstruction/turbovggt_fast_visual_geometry_reconstruction_with_adaptive_alternating_attentio/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14315](https://arxiv.org/abs/2605.14315)  
 **OpenReview**: [https://openreview.net/forum?id=WY14vlL5DB](https://openreview.net/forum?id=WY14vlL5DB)  

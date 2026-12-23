@@ -13,8 +13,12 @@ tags:
   - "Camera Viewpoint Robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/3dsrbench_a_comprehensive_3d_spatial_reasoning_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DSRBench: A Comprehensive 3D Spatial Reasoning Benchmark
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/3dsrbench_a_comprehensive_3d_spatial_reasoning_benchmark/](https://papernotes.org/ICCV2025/llm_evaluation/3dsrbench_a_comprehensive_3d_spatial_reasoning_benchmark/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.07825](https://arxiv.org/abs/2412.07825)  
 **代码**: [项目主页](https://3dsrbench.github.io/)  

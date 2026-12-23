@@ -13,8 +13,12 @@ tags:
   - "软件工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/swe-rebench_an_automated_pipeline_for_task_collection_and_decontaminated_evaluat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/swe-rebench_an_automated_pipeline_for_task_collection_and_decontaminated_evaluat/](https://papernotes.org/NeurIPS2025/code_intelligence/swe-rebench_an_automated_pipeline_for_task_collection_and_decontaminated_evaluat/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20411](https://arxiv.org/abs/2505.20411)  
 **代码**: [https://huggingface.co/datasets/nebius/SWE-rebench](https://huggingface.co/datasets/nebius/SWE-rebench)  

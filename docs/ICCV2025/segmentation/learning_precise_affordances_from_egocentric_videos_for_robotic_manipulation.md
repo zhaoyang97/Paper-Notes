@@ -13,8 +13,12 @@ tags:
   - "Tool Grasping"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/learning_precise_affordances_from_egocentric_videos_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Precise Affordances from Egocentric Videos for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/learning_precise_affordances_from_egocentric_videos_for_robotic_manipulation/](https://papernotes.org/ICCV2025/segmentation/learning_precise_affordances_from_egocentric_videos_for_robotic_manipulation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2408.10123](https://arxiv.org/abs/2408.10123)  
 **代码**: [https://reagan1311.github.io/affgrasp](https://reagan1311.github.io/affgrasp)  

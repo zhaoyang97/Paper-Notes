@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/unleashing_perception-time_scaling_to_multimodal_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Perception-Time Scaling to Multimodal Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/unleashing_perception-time_scaling_to_multimodal_reasoning_models/](https://papernotes.org/ICLR2026/vlm_reasoning/unleashing_perception-time_scaling_to_multimodal_reasoning_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WGIcXH9rk9](https://openreview.net/forum?id=WGIcXH9rk9)  
 **代码**: https://github.com/RUCAIBox/PTS  

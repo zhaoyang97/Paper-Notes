@@ -12,8 +12,12 @@ tags:
   - "deployment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/coa_towards_real_image_dehazing_via_compression-and-adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoA: Towards Real Image Dehazing via Compression-and-Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/coa_towards_real_image_dehazing_via_compression-and-adaptation/](https://papernotes.org/CVPR2025/model_compression/coa_towards_real_image_dehazing_via_compression-and-adaptation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.05590](https://arxiv.org/abs/2504.05590)  
 **代码**: 无  

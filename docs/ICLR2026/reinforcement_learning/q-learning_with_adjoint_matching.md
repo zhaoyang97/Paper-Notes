@@ -13,8 +13,12 @@ tags:
   - "TD学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_adjoint_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-Learning with Adjoint Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_adjoint_matching/](https://papernotes.org/ICLR2026/reinforcement_learning/q-learning_with_adjoint_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vd4eNAdtO6](https://openreview.net/forum?id=vd4eNAdtO6)  
 **代码**: https://github.com/ColinQiyangLi/qam  

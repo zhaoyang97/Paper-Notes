@@ -13,8 +13,12 @@ tags:
   - "通道量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/ssdi8_accurate_and_efficient_8-bit_quantization_for_state_space_duality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSDi8: Accurate and Efficient 8-bit Quantization for State Space Duality
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/ssdi8_accurate_and_efficient_8-bit_quantization_for_state_space_duality/](https://papernotes.org/ICLR2026/model_compression/ssdi8_accurate_and_efficient_8-bit_quantization_for_state_space_duality/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pjMDZJd4rT](https://openreview.net/forum?id=pjMDZJd4rT)  
 **代码**: https://github.com/cau-hai-lab/SSDi8 (有)  

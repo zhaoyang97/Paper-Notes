@@ -13,8 +13,12 @@ tags:
   - "度量尺度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any4D: Unified Feed-Forward Metric 4D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/any4d_unified_feed-forward_metric_4d_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Karhade_Any4D_Unified_Feed-Forward_Metric_4D_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://any-4d.github.io （项目页，开源承诺中）  

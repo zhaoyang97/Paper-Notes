@@ -13,8 +13,12 @@ tags:
   - "嵌入控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/learning_reconfigurable_representations_for_multimodal_federated_learning_with_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Reconfigurable Representations for Multimodal Federated Learning with Missing Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/learning_reconfigurable_representations_for_multimodal_federated_learning_with_m/](https://papernotes.org/NeurIPS2025/optimization/learning_reconfigurable_representations_for_multimodal_federated_learning_with_m/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22880](https://arxiv.org/abs/2510.22880)  
 **代码**: [GitHub](https://github.com/nmduonggg/PEPSY)  

@@ -13,8 +13,12 @@ tags:
   - "示例选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/towards_predicting_any_human_trajectory_in_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Predicting Any Human Trajectory in Context
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/towards_predicting_any_human_trajectory_in_context/](https://papernotes.org/NeurIPS2025/autonomous_driving/towards_predicting_any_human_trajectory_in_context/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.00871](https://arxiv.org/abs/2506.00871)  
 **代码**: 有（Project Page）  

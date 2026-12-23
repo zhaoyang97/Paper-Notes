@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/isplat_iterative_learning_for_fine-grained_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iSplat: Iterative Learning for Fine-Grained Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/isplat_iterative_learning_for_fine-grained_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/isplat_iterative_learning_for_fine-grained_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_iSplat_Iterative_Learning_for_Fine-Grained_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: https://github.com/haifengwu205/iSplat  

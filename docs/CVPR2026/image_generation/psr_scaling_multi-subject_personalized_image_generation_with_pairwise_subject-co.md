@@ -13,8 +13,12 @@ tags:
   - "位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/psr_scaling_multi-subject_personalized_image_generation_with_pairwise_subject-co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSR: Scaling Multi-Subject Personalized Image Generation with Pairwise Subject-Consistency Rewards
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/psr_scaling_multi-subject_personalized_image_generation_with_pairwise_subject-co/](https://papernotes.org/CVPR2026/image_generation/psr_scaling_multi-subject_personalized_image_generation_with_pairwise_subject-co/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.01236](https://arxiv.org/abs/2512.01236)  
 **代码**: [https://github.com/wang-shulei/PSR](https://github.com/wang-shulei/PSR)  

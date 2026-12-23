@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/beziergs_dynamic_urban_scene_reconstruction_with_bezier_curve_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BezierGS: Dynamic Urban Scene Reconstruction with Bézier Curve Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/beziergs_dynamic_urban_scene_reconstruction_with_bezier_curve_gaussian_splatting/](https://papernotes.org/ICCV2025/3d_reconstruction/beziergs_dynamic_urban_scene_reconstruction_with_bezier_curve_gaussian_splatting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.22099](https://arxiv.org/abs/2506.22099)  
 **代码**: [github.com/fudan-zvg/BezierGS](https://github.com/fudan-zvg/BezierGS)  

@@ -14,8 +14,12 @@ tags:
   - "深度计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/attention_sinks_and_compression_valleys_in_llms_are_two_sides_of_the_same_coin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Sinks and Compression Valleys in LLMs are Two Sides of the Same Coin
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/attention_sinks_and_compression_valleys_in_llms_are_two_sides_of_the_same_coin/](https://papernotes.org/ICLR2026/interpretability/attention_sinks_and_compression_valleys_in_llms_are_two_sides_of_the_same_coin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c5TFhCJ6fs](https://openreview.net/forum?id=c5TFhCJ6fs)  
 **代码**: 待确认  

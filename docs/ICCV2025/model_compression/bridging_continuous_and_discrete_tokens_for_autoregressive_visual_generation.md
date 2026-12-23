@@ -13,8 +13,12 @@ tags:
   - "维度自回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/bridging_continuous_and_discrete_tokens_for_autoregressive_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Continuous and Discrete Tokens for Autoregressive Visual Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/bridging_continuous_and_discrete_tokens_for_autoregressive_visual_generation/](https://papernotes.org/ICCV2025/model_compression/bridging_continuous_and_discrete_tokens_for_autoregressive_visual_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.16430](https://arxiv.org/abs/2503.16430)  
 **代码**: [https://yuqingwang1029.github.io/TokenBridge](https://yuqingwang1029.github.io/TokenBridge)  

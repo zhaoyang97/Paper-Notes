@@ -13,8 +13,12 @@ tags:
   - "唇音同步"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S³D-NeRF: Single-Shot Speech-Driven Neural Radiance Field for High Fidelity Talking Head Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/](https://papernotes.org/ECCV2024/human_understanding/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.09347](https://arxiv.org/abs/2408.09347)  
 **代码**: 无  

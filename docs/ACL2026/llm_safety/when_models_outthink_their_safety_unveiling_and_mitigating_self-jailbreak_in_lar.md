@@ -13,8 +13,12 @@ tags:
   - "选择性监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/when_models_outthink_their_safety_unveiling_and_mitigating_self-jailbreak_in_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Models Outthink Their Safety: Unveiling and Mitigating Self-Jailbreak in Large Reasoning Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/when_models_outthink_their_safety_unveiling_and_mitigating_self-jailbreak_in_lar/](https://papernotes.org/ACL2026/llm_safety/when_models_outthink_their_safety_unveiling_and_mitigating_self-jailbreak_in_lar/)  
 **会议**: ACL2026  
 **arXiv**: [2510.21285](https://arxiv.org/abs/2510.21285)  
 **代码**: https://github.com/icip-cas/COG  

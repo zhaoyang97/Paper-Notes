@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/generalized_contrastive_learning_for_universal_multimodal_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Contrastive Learning for Universal Multimodal Retrieval
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/generalized_contrastive_learning_for_universal_multimodal_re/](https://papernotes.org/NeurIPS2025/multimodal_vlm/generalized_contrastive_learning_for_universal_multimodal_re/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25638](https://arxiv.org/abs/2509.25638)  
 **代码**: 未提及  

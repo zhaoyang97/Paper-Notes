@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/explanation-preserving_augmentation_for_semi-supervised_graph_representation_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explanation-Preserving Augmentation for Semi-Supervised Graph Representation Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/explanation-preserving_augmentation_for_semi-supervised_graph_representation_lea/](https://papernotes.org/AAAI2026/self_supervised/explanation-preserving_augmentation_for_semi-supervised_graph_representation_lea/)  
 **会议**: AAAI 2026  
 **arXiv**: [2410.12657](https://arxiv.org/abs/2410.12657)  
 **代码**: [https://github.com/realMoana/EPA-GRL](https://github.com/realMoana/EPA-GRL)  

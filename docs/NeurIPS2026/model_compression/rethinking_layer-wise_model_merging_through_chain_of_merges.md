@@ -13,8 +13,12 @@ tags:
   - "任务重要性加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/rethinking_layer-wise_model_merging_through_chain_of_merges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Layer-wise Model Merging through Chain of Merges
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/rethinking_layer-wise_model_merging_through_chain_of_merges/](https://papernotes.org/NeurIPS2026/model_compression/rethinking_layer-wise_model_merging_through_chain_of_merges/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2508.21421](https://arxiv.org/abs/2508.21421)  
 **领域**: 模型压缩 / Model Compression  

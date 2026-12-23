@@ -13,8 +13,12 @@ tags:
   - "涌现行为"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/semantic_glitch_agency_and_artistry_in_an_autonomous_pixel_cloud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Glitch: Agency and Artistry in an Autonomous Pixel Cloud
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/semantic_glitch_agency_and_artistry_in_an_autonomous_pixel_cloud/](https://papernotes.org/NeurIPS2025/autonomous_driving/semantic_glitch_agency_and_artistry_in_an_autonomous_pixel_cloud/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.16048](https://arxiv.org/abs/2511.16048)  
 **代码**: 无  

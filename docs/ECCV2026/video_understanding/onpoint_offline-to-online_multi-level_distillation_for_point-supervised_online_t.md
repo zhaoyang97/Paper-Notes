@@ -13,8 +13,12 @@ tags:
   - "滑动窗口检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/onpoint_offline-to-online_multi-level_distillation_for_point-supervised_online_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OnPoint: Offline-to-Online Multi-Level Distillation for Point-Supervised Online Temporal Action Localization
 
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/onpoint_offline-to-online_multi-level_distillation_for_point-supervised_online_t/](https://papernotes.org/ECCV2026/video_understanding/onpoint_offline-to-online_multi-level_distillation_for_point-supervised_online_t/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00289](https://arxiv.org/abs/2607.00289)  
 **代码**: 无（受 NDA 限制未开源，但提供了详细实现描述和 pseudocode）  

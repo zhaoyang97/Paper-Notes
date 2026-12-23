@@ -13,8 +13,12 @@ tags:
   - "Token 级信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/pretrain_value_not_reward_decoupled_value_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pretrain Value, Not Reward: Decoupled Value Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/pretrain_value_not_reward_decoupled_value_policy_optimization/](https://papernotes.org/ICLR2026/llm_alignment/pretrain_value_not_reward_decoupled_value_policy_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qirGds1BmK](https://openreview.net/forum?id=qirGds1BmK)  
 **代码**: https://github.com/microsoft/DKI_LLM/tree/main/dvpo  

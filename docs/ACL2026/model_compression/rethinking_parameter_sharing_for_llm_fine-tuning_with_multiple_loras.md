@@ -13,8 +13,12 @@ tags:
   - "通信压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/rethinking_parameter_sharing_for_llm_fine-tuning_with_multiple_loras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Parameter Sharing for LLM Fine-Tuning with Multiple LoRAs
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/rethinking_parameter_sharing_for_llm_fine-tuning_with_multiple_loras/](https://papernotes.org/ACL2026/model_compression/rethinking_parameter_sharing_for_llm_fine-tuning_with_multiple_loras/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2509.25414](https://arxiv.org/abs/2509.25414)  
 **代码**: https://github.com/OptMN-Lab/ALoRA  

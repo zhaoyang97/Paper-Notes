@@ -13,8 +13,12 @@ tags:
   - "扩散模型推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/vfscale_intrinsic_reasoning_through_verifier-free_test-time_scalable_diffusion_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VFScale: Intrinsic Reasoning through Verifier-Free Test-time Scalable Diffusion Model
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/vfscale_intrinsic_reasoning_through_verifier-free_test-time_scalable_diffusion_m/](https://papernotes.org/ICLR2026/image_generation/vfscale_intrinsic_reasoning_through_verifier-free_test-time_scalable_diffusion_m/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.01989](https://arxiv.org/abs/2502.01989)  
 **代码**: [https://github.com/AI4Science-WestlakeU/VFScale](https://github.com/AI4Science-WestlakeU/VFScale)  

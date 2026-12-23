@@ -13,8 +13,12 @@ tags:
   - "chain-of-memory"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/panda_towards_generalist_video_anomaly_detection_via_agentic_ai_engineer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PANDA: Towards Generalist Video Anomaly Detection via Agentic AI Engineer
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/panda_towards_generalist_video_anomaly_detection_via_agentic_ai_engineer/](https://papernotes.org/NeurIPS2025/video_understanding/panda_towards_generalist_video_anomaly_detection_via_agentic_ai_engineer/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2509.26386](https://arxiv.org/abs/2509.26386)  
 **代码**: [GitHub](https://github.com/showlab/PANDA)  

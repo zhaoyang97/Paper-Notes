@@ -13,8 +13,12 @@ tags:
   - "少步生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/adaptive_video_distillation_mitigating_oversaturation_and_temporal_collapse_in_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Video Distillation: Mitigating Oversaturation and Temporal Collapse in Few-Step Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/adaptive_video_distillation_mitigating_oversaturation_and_temporal_collapse_in_f/](https://papernotes.org/CVPR2026/model_compression/adaptive_video_distillation_mitigating_oversaturation_and_temporal_collapse_in_f/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/You_Adaptive_Video_Distillation_Mitigating_Oversaturation_and_Temporal_Collapse_in_Few-Step_CVPR_2026_paper.html)  
 **代码**: https://github.com/yuyangyou/Adaptive-Video-Distillation  

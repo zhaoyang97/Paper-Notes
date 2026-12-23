@@ -14,8 +14,12 @@ tags:
   - "时序注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/eden_enhanced_diffusion_for_high-quality_large-motion_video_frame_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDEN: Enhanced Diffusion for High-quality Large-motion Video Frame Interpolation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/eden_enhanced_diffusion_for_high-quality_large-motion_video_frame_interpolation/](https://papernotes.org/CVPR2025/image_generation/eden_enhanced_diffusion_for_high-quality_large-motion_video_frame_interpolation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15831](https://arxiv.org/abs/2503.15831)  
 **代码**: [https://github.com/bbldCVer/EDEN](https://github.com/bbldCVer/EDEN)  

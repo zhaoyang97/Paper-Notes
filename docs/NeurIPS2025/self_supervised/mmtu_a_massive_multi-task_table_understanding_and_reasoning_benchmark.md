@@ -13,8 +13,12 @@ tags:
   - "结构化数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/mmtu_a_massive_multi-task_table_understanding_and_reasoning_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMTU: A Massive Multi-Task Table Understanding and Reasoning Benchmark
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/mmtu_a_massive_multi-task_table_understanding_and_reasoning_benchmark/](https://papernotes.org/NeurIPS2025/self_supervised/mmtu_a_massive_multi-task_table_understanding_and_reasoning_benchmark/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05587](https://arxiv.org/abs/2506.05587)  
 **代码**: [有](https://github.com/MMTU-Benchmark/MMTU)  

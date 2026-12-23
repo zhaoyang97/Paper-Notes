@@ -13,8 +13,12 @@ tags:
   - "一步编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/dragging_with_geometry_from_pixels_to_geometry-guided_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dragging with Geometry: From Pixels to Geometry-Guided Image Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/dragging_with_geometry_from_pixels_to_geometry-guided_image_editing/](https://papernotes.org/ICLR2026/image_generation/dragging_with_geometry_from_pixels_to_geometry-guided_image_editing/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MBiMt3wp8M](https://openreview.net/forum?id=MBiMt3wp8M)  
 **代码**: https://github.com/xinyu-pu/GeoDrag  

@@ -13,8 +13,12 @@ tags:
   - "脑机接口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/learning_time-scale_invariant_population-level_neural_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Time-Scale Invariant Population-Level Neural Representations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/learning_time-scale_invariant_population-level_neural_representations/](https://papernotes.org/NeurIPS2025/time_series/learning_time-scale_invariant_population-level_neural_representations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.13022](https://arxiv.org/abs/2511.13022)  
 **代码**: 无  

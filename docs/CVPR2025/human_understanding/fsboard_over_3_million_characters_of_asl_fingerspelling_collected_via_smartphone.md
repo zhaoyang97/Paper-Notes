@@ -13,8 +13,12 @@ tags:
   - "聋人社区"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/fsboard_over_3_million_characters_of_asl_fingerspelling_collected_via_smartphone/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSboard: Over 3 Million Characters of ASL Fingerspelling Collected via Smartphones
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/fsboard_over_3_million_characters_of_asl_fingerspelling_collected_via_smartphone/](https://papernotes.org/CVPR2025/human_understanding/fsboard_over_3_million_characters_of_asl_fingerspelling_collected_via_smartphone/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.15806](https://arxiv.org/abs/2407.15806)  
 **代码**: 数据集公开发布（CC BY 4.0）  

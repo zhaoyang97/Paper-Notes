@@ -13,8 +13,12 @@ tags:
   - "tensor core"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/lizard_an_efficient_linearization_framework_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lizard: An Efficient Linearization Framework for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/lizard_an_efficient_linearization_framework_for_large_language_models/](https://papernotes.org/ACL2026/llm_efficiency/lizard_an_efficient_linearization_framework_for_large_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2507.09025](https://arxiv.org/abs/2507.09025)  
 **代码**: 待确认（Adobe Research × University of Oregon）  

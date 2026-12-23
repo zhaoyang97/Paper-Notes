@@ -13,8 +13,12 @@ tags:
   - "贝叶斯实验设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/activecq_active_estimation_of_causal_quantities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActiveCQ: Active Estimation of Causal Quantities
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/activecq_active_estimation_of_causal_quantities/](https://papernotes.org/ICLR2026/causal_inference/activecq_active_estimation_of_causal_quantities/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CWpQsAubxy](https://openreview.net/forum?id=CWpQsAubxy)  
 **代码**: 待确认  

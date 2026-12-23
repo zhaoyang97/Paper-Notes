@@ -13,8 +13,12 @@ tags:
   - "凸优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private Mixing of Public Datasets Improves Private Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/](https://papernotes.org/ICLR2027/llm_safety/differentially_private_mixing_of_public_datasets_improves_private_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.06636](https://arxiv.org/abs/2610.06636)  
 **OpenReview**: [https://openreview.net/forum?id=7CCTaMlmaj](https://openreview.net/forum?id=7CCTaMlmaj)  

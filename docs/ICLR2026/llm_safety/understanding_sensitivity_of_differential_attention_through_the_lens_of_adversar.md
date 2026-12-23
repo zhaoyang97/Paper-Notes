@@ -12,8 +12,12 @@ tags:
   - "Lipschitz常数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/understanding_sensitivity_of_differential_attention_through_the_lens_of_adversar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Sensitivity of Differential Attention through the Lens of Adversarial Robustness
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/understanding_sensitivity_of_differential_attention_through_the_lens_of_adversar/](https://papernotes.org/ICLR2026/llm_safety/understanding_sensitivity_of_differential_attention_through_the_lens_of_adversar/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00517](https://arxiv.org/abs/2510.00517)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/feedforward_few-shot_species_range_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feedforward Few-shot Species Range Estimation
 
+**网页版**: [https://papernotes.org/ICML2025/others/feedforward_few-shot_species_range_estimation/](https://papernotes.org/ICML2025/others/feedforward_few-shot_species_range_estimation/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.14977](https://arxiv.org/abs/2502.14977)  
 **代码**: [GitHub](https://github.com/Chris-lange/fs-sinr)  

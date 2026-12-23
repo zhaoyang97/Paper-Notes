@@ -13,8 +13,12 @@ tags:
   - "PEFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/restoring_pruned_large_language_models_via_lost_component_compensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Restoring Pruned Large Language Models via Lost Component Compensation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/restoring_pruned_large_language_models_via_lost_component_compensation/](https://papernotes.org/NeurIPS2025/model_compression/restoring_pruned_large_language_models_via_lost_component_compensation/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.21834](https://arxiv.org/abs/2510.21834)  
 **代码**: [GitHub](https://github.com/zijian678/restorelcc/)  

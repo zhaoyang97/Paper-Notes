@@ -13,8 +13,12 @@ tags:
   - "动态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/task-aware_structured_memory_for_dynamic_multi-modal_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Aware Structured Memory for Dynamic Multi-modal In-Context Learning
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/task-aware_structured_memory_for_dynamic_multi-modal_in-context_learning/](https://papernotes.org/ICML2026/multimodal_vlm/task-aware_structured_memory_for_dynamic_multi-modal_in-context_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.11853](https://arxiv.org/abs/2606.11853)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "无阈值检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/escaping_the_homophily_trap_a_threshold-free_graph_outlier_detection_framework_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Escaping the Homophily Trap: A Threshold-free Graph Outlier Detection Framework via Clustering-guided Edge Reweighting
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/escaping_the_homophily_trap_a_threshold-free_graph_outlier_detection_framework_v/](https://papernotes.org/ICLR2026/graph_learning/escaping_the_homophily_trap_a_threshold-free_graph_outlier_detection_framework_v/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z8f0whjttd](https://openreview.net/forum?id=Z8f0whjttd)  
 **代码**: 暂未开源  

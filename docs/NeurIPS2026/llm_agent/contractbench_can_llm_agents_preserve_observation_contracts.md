@@ -13,8 +13,12 @@ tags:
   - "程序化评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ContractBench: Can LLM Agents Preserve Observation Contracts?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/](https://papernotes.org/NeurIPS2026/llm_agent/contractbench_can_llm_agents_preserve_observation_contracts/)  
 **会议**: NeurIPS 2026 Evaluations & Datasets  
 **arXiv**: [2605.17281](https://arxiv.org/abs/2605.17281)  
 **领域**: LLM Agent  

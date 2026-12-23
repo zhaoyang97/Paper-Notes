@@ -13,8 +13,12 @@ tags:
   - "临床对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/semi-supervised_diseased_detection_from_speech_dialogues_with_multi-level_data_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-Supervised Diseased Detection from Speech Dialogues with Multi-Level Data Modeling
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/semi-supervised_diseased_detection_from_speech_dialogues_with_multi-level_data_m/](https://papernotes.org/ACL2026/audio_speech/semi-supervised_diseased_detection_from_speech_dialogues_with_multi-level_data_m/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.04744](https://arxiv.org/abs/2601.04744)  
 **代码**: [GitHub](https://github.com/fispresent/semi_pathological)  

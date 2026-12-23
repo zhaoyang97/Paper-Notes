@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/efficient_training_for_human_video_generation_with_entropy-guided_prioritized_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Training for Human Video Generation with Entropy-Guided Prioritized Progressive Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/efficient_training_for_human_video_generation_with_entropy-guided_prioritized_pr/](https://papernotes.org/CVPR2026/video_generation/efficient_training_for_human_video_generation_with_entropy-guided_prioritized_pr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Efficient_Training_for_Human_Video_Generation_with_Entropy-Guided_Prioritized_Progressive_CVPR_2026_paper.html)  
 **代码**: https://github.com/changlin31/Ent-Prog  

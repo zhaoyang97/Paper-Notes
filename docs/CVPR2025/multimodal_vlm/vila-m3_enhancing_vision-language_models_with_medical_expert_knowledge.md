@@ -13,8 +13,12 @@ tags:
   - "领域知识融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/vila-m3_enhancing_vision-language_models_with_medical_expert_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VILA-M3: Enhancing Vision-Language Models with Medical Expert Knowledge
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/vila-m3_enhancing_vision-language_models_with_medical_expert_knowledge/](https://papernotes.org/CVPR2025/multimodal_vlm/vila-m3_enhancing_vision-language_models_with_medical_expert_knowledge/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.12915](https://arxiv.org/abs/2411.12915)  
 **代码**: [https://github.com/Project-MONAI/VLM](https://github.com/Project-MONAI/VLM)  

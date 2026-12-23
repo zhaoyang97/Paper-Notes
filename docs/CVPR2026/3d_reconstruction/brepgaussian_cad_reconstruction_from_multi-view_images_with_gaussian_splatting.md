@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BRepGaussian: CAD Reconstruction from Multi-View Images with Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21105](https://arxiv.org/abs/2602.21105)  
 **代码**: 即将开源 (待接收后发布)  

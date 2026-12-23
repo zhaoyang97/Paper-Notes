@@ -13,8 +13,12 @@ tags:
   - "思维链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/reasoning_fails_where_step_flow_breaks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Fails Where Step Flow Breaks
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/reasoning_fails_where_step_flow_breaks/](https://papernotes.org/ACL2026/llm_reasoning/reasoning_fails_where_step_flow_breaks/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.06695](https://arxiv.org/abs/2604.06695)  
 **代码**: [GitHub](https://github.com/XiaoyuXu-Vincent/step-saliency)  

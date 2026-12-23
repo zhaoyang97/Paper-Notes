@@ -13,8 +13,12 @@ tags:
   - "domain gap"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/revisiting_continuity_of_image_tokens_for_cross-domain_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Continuity of Image Tokens for Cross-Domain Few-Shot Learning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/revisiting_continuity_of_image_tokens_for_cross-domain_few-shot_learning/](https://papernotes.org/ICML2025/llm_pretraining/revisiting_continuity_of_image_tokens_for_cross-domain_few-shot_learning/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2506.03110](https://arxiv.org/abs/2506.03110)  
 **代码**: [github.com/shuaiyi308/ReCIT](https://github.com/shuaiyi308/ReCIT)  

@@ -14,8 +14,12 @@ tags:
   - "语言对比引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phrase-Localized Language-Contrastive Guidance: Training-Free Localized Accent Control for Code-Switching Text-to-Speech
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/](https://papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1325/)  
 **代码**: [https://github.com/saga1214/PhraseLocalizedLCG](https://github.com/saga1214/PhraseLocalizedLCG)  

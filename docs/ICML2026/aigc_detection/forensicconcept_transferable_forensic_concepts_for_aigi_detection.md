@@ -13,8 +13,12 @@ tags:
   - "CKNNA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/forensicconcept_transferable_forensic_concepts_for_aigi_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForensicConcept: Transferable Forensic Concepts for AIGI Detection
 
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/forensicconcept_transferable_forensic_concepts_for_aigi_detection/](https://papernotes.org/ICML2026/aigc_detection/forensicconcept_transferable_forensic_concepts_for_aigi_detection/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.07034](https://arxiv.org/abs/2606.07034)  
 **代码**: https://github.com/EthanAdamm/FORENSICCONCEPT  

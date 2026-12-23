@@ -13,8 +13,12 @@ tags:
   - "时间对齐分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/stare_step-wise_temporal_alignment_and_red-teaming_engine_for_multi-modal_toxici/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STARE: Step-wise Temporal Alignment and Red-teaming Engine for Multi-modal Toxicity Attack
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/stare_step-wise_temporal_alignment_and_red-teaming_engine_for_multi-modal_toxici/](https://papernotes.org/ICML2026/image_generation/stare_step-wise_temporal_alignment_and_red-teaming_engine_for_multi-modal_toxici/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00699](https://arxiv.org/abs/2605.00699)  
 **代码**: https://github.com/henrymao2004/STARE.git (有)  

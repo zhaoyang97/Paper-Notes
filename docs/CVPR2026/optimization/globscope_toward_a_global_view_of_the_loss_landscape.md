@@ -13,8 +13,12 @@ tags:
   - "mode connectivity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/globscope_toward_a_global_view_of_the_loss_landscape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Globscope: Toward a Global View of the Loss Landscape
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/globscope_toward_a_global_view_of_the_loss_landscape/](https://papernotes.org/CVPR2026/optimization/globscope_toward_a_global_view_of_the_loss_landscape/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mustaq_Globscope_Toward_a_Global_View_of_the_Loss_Landscape_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  

@@ -13,8 +13,12 @@ tags:
   - "测试时精修"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/layered_motion_fusion_lifting_motion_segmentation_to_3d_in_egocentric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layered Motion Fusion: Lifting Motion Segmentation to 3D in Egocentric Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/layered_motion_fusion_lifting_motion_segmentation_to_3d_in_egocentric_videos/](https://papernotes.org/CVPR2025/3d_understanding/layered_motion_fusion_lifting_motion_segmentation_to_3d_in_egocentric_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.05546](https://arxiv.org/abs/2506.05546)  
 **代码**: 无  

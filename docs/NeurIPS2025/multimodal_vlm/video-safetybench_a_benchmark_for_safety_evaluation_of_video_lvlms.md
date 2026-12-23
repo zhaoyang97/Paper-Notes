@@ -13,8 +13,12 @@ tags:
   - "RJScore"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/video-safetybench_a_benchmark_for_safety_evaluation_of_video_lvlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-SafetyBench: A Benchmark for Safety Evaluation of Video LVLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/video-safetybench_a_benchmark_for_safety_evaluation_of_video_lvlms/](https://papernotes.org/NeurIPS2025/multimodal_vlm/video-safetybench_a_benchmark_for_safety_evaluation_of_video_lvlms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11842](https://arxiv.org/abs/2505.11842)  
 **代码**: [https://liuxuannan.github.io/Video-SafetyBench.github.io/](https://liuxuannan.github.io/Video-SafetyBench.github.io/)  

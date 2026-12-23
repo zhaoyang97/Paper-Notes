@@ -13,8 +13,12 @@ tags:
   - "multi-armed bandit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/improving_planning_and_mbrl_with_temporally-extended_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Planning and MBRL with Temporally-Extended Actions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/improving_planning_and_mbrl_with_temporally-extended_actions/](https://papernotes.org/NeurIPS2025/reinforcement_learning/improving_planning_and_mbrl_with_temporally-extended_actions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15754](https://arxiv.org/abs/2505.15754)  
 **代码**: 无  

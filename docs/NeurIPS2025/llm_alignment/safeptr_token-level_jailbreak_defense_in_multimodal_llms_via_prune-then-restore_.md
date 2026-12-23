@@ -13,8 +13,12 @@ tags:
   - "training-free defense"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/safeptr_token-level_jailbreak_defense_in_multimodal_llms_via_prune-then-restore_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafePTR: Token-Level Jailbreak Defense in Multimodal LLMs via Prune-then-Restore Mechanism
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/safeptr_token-level_jailbreak_defense_in_multimodal_llms_via_prune-then-restore_/](https://papernotes.org/NeurIPS2025/llm_alignment/safeptr_token-level_jailbreak_defense_in_multimodal_llms_via_prune-then-restore_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.01513](https://arxiv.org/abs/2507.01513)  
 **代码**: [GitHub](https://github.com/BT-C/SafePTR)  

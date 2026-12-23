@@ -12,8 +12,12 @@ tags:
   - "事件预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/addressing_mark_imbalance_in_integrationfree_neural_marked_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Addressing Mark Imbalance in Integration-free Neural Marked Temporal Point Processes
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/addressing_mark_imbalance_in_integrationfree_neural_marked_t/](https://papernotes.org/NeurIPS2025/others/addressing_mark_imbalance_in_integrationfree_neural_marked_t/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20414](https://arxiv.org/abs/2510.20414)  
 **代码**: [GitHub](https://github.com/undes1red/IFNMTPP)  

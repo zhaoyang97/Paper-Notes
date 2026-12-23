@@ -14,8 +14,12 @@ tags:
   - "文化 VQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/indicvisionbench_benchmarking_cultural_and_multilingual_understanding_in_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IndicVisionBench: Benchmarking Cultural and Multilingual Understanding in VLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/indicvisionbench_benchmarking_cultural_and_multilingual_understanding_in_vlms/](https://papernotes.org/ICLR2026/multimodal_vlm/indicvisionbench_benchmarking_cultural_and_multilingual_understanding_in_vlms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LmJoLn04iL](https://openreview.net/forum?id=LmJoLn04iL)  
 **代码/数据**: [https://huggingface.co/datasets/krutrim-ai-labs/IndicVisionBench](https://huggingface.co/datasets/krutrim-ai-labs/IndicVisionBench)  

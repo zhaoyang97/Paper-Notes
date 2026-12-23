@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/progressive_mask_distillation_for_self-supervised_video_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Mask Distillation for Self-supervised Video Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/progressive_mask_distillation_for_self-supervised_video_representation/](https://papernotes.org/CVPR2026/self_supervised/progressive_mask_distillation_for_self-supervised_video_representation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Progressive_Mask_Distillation_for_Self-supervised_Video_Representation_CVPR_2026_paper.html)  
 **代码**: 待确认  

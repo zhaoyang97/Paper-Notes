@@ -13,8 +13,12 @@ tags:
   - "鲁棒优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/optimal_robust_subsidy_policies_for_irrational_agent_in_principal-agent_mdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Robust Subsidy Policies for Irrational Agent in Principal-Agent MDPs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/optimal_robust_subsidy_policies_for_irrational_agent_in_principal-agent_mdps/](https://papernotes.org/ICLR2026/reinforcement_learning/optimal_robust_subsidy_policies_for_irrational_agent_in_principal-agent_mdps/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZO6Iwd3BZ7](https://openreview.net/forum?id=ZO6Iwd3BZ7)  
 **代码**: 待确认（理论论文，无开源代码）  

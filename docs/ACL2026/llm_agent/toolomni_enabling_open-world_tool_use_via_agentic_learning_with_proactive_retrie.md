@@ -13,8 +13,12 @@ tags:
   - "端到端"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/toolomni_enabling_open-world_tool_use_via_agentic_learning_with_proactive_retrie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolOmni: Enabling Open-World Tool Use via Agentic Learning with Proactive Retrieval and Grounded Execution
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/toolomni_enabling_open-world_tool_use_via_agentic_learning_with_proactive_retrie/](https://papernotes.org/ACL2026/llm_agent/toolomni_enabling_open-world_tool_use_via_agentic_learning_with_proactive_retrie/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.13787](https://arxiv.org/abs/2604.13787)  
 **代码**: [GitHub](https://github.com/Huangsz2021/ToolOmni)  

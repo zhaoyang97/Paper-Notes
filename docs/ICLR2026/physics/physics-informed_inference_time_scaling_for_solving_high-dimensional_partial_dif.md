@@ -13,8 +13,12 @@ tags:
   - "PINN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/physics-informed_inference_time_scaling_for_solving_high-dimensional_partial_dif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Informed Inference Time Scaling for Solving High-Dimensional Partial Differential Equations via Defect Correction
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/physics-informed_inference_time_scaling_for_solving_high-dimensional_partial_dif/](https://papernotes.org/ICLR2026/physics/physics-informed_inference_time_scaling_for_solving_high-dimensional_partial_dif/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d2pUyiXwcm](https://openreview.net/forum?id=d2pUyiXwcm)  
 **代码**: 无  

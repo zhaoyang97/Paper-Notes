@@ -14,8 +14,12 @@ tags:
   - "时序距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/inter-agent_relative_representations_for_multi-agent_option_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inter-Agent Relative Representations for Multi-Agent Option Discovery
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/inter-agent_relative_representations_for_multi-agent_option_discovery/](https://papernotes.org/ICLR2026/reinforcement_learning/inter-agent_relative_representations_for_multi-agent_option_discovery/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Fte7TOqnQp](https://openreview.net/forum?id=Fte7TOqnQp)  
 **代码**: 待确认  

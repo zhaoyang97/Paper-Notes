@@ -13,8 +13,12 @@ tags:
   - "AGI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/position_multimodal_large_language_models_can_significantly_advance_scientific_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Multimodal Large Language Models Can Significantly Advance Scientific Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/position_multimodal_large_language_models_can_significantly_advance_scientific_r/](https://papernotes.org/ACL2026/vlm_reasoning/position_multimodal_large_language_models_can_significantly_advance_scientific_r/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2502.02871](https://arxiv.org/abs/2502.02871)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "视觉生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/vipo_visual_preference_optimization_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViPO: Visual Preference Optimization at Scale
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/vipo_visual_preference_optimization_at_scale/](https://papernotes.org/ICLR2026/image_generation/vipo_visual_preference_optimization_at_scale/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x5zP3k64Nl](https://openreview.net/forum?id=x5zP3k64Nl)  
 **代码**: https://github.com/liming-ai/ViPO (有)  

@@ -13,8 +13,12 @@ tags:
   - "隐式时空特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coarse-to-Real: Generative Rendering for Populated Dynamic Scenes
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/](https://papernotes.org/NeurIPS2026/video_generation/coarse_to_real_generative_rendering_for_populated_dynamic_scenes/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.22301](https://arxiv.org/abs/2601.22301)  
 **代码**: [https://github.com/xxx](https://github.com/xxx)  

@@ -13,8 +13,12 @@ tags:
   - "编码器-解码器解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/decoupled_meanflow_turning_flow_models_into_flow_maps_for_accelerated_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled MeanFlow: Turning Flow Models into Flow Maps for Accelerated Sampling
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/decoupled_meanflow_turning_flow_models_into_flow_maps_for_accelerated_sampling/](https://papernotes.org/ICLR2026/image_generation/decoupled_meanflow_turning_flow_models_into_flow_maps_for_accelerated_sampling/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=P4VsQexEPe](https://openreview.net/forum?id=P4VsQexEPe)  
 **代码**: https://github.com/kyungmnlee/dmf  

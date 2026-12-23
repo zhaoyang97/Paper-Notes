@@ -13,8 +13,12 @@ tags:
   - "Core Space"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/accurate_and_efficient_low-rank_model_merging_in_core_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accurate and Efficient Low-Rank Model Merging in Core Space
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/accurate_and_efficient_low-rank_model_merging_in_core_space/](https://papernotes.org/NeurIPS2025/model_compression/accurate_and_efficient_low-rank_model_merging_in_core_space/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17786](https://arxiv.org/abs/2509.17786)  
 **代码**: [GitHub](https://github.com/apanariello4/core-space-merging)  

@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/prompt-level_distillation_a_non-parametric_alternative_to_model_fine-tuning_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-Level Distillation: A Non-Parametric Alternative to Model Fine-Tuning for Efficient Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/prompt-level_distillation_a_non-parametric_alternative_to_model_fine-tuning_for_/](https://papernotes.org/ACL2026/social_computing/prompt-level_distillation_a_non-parametric_alternative_to_model_fine-tuning_for_/)  
 **会议**: ACL2026  
 **arXiv**: [2602.21103](https://arxiv.org/abs/2602.21103)  
 **代码**: 未公开  

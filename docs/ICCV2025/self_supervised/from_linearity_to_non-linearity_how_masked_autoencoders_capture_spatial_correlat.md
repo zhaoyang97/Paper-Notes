@@ -13,8 +13,12 @@ tags:
   - "ViT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/from_linearity_to_non-linearity_how_masked_autoencoders_capture_spatial_correlat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Linearity to Non-Linearity: How Masked Autoencoders Capture Spatial Correlations
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/from_linearity_to_non-linearity_how_masked_autoencoders_capture_spatial_correlat/](https://papernotes.org/ICCV2025/self_supervised/from_linearity_to_non-linearity_how_masked_autoencoders_capture_spatial_correlat/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.15404](https://arxiv.org/abs/2508.15404)  
 **代码**: 无  

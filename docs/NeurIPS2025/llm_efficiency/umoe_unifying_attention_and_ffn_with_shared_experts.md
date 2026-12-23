@@ -13,8 +13,12 @@ tags:
   - "参数效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/umoe_unifying_attention_and_ffn_with_shared_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UMoE: Unifying Attention and FFN with Shared Experts
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/umoe_unifying_attention_and_ffn_with_shared_experts/](https://papernotes.org/NeurIPS2025/llm_efficiency/umoe_unifying_attention_and_ffn_with_shared_experts/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.07260](https://arxiv.org/abs/2505.07260)  
 **代码**: [github.com/ysngki/UMoE](https://github.com/ysngki/UMoE)  

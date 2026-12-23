@@ -13,8 +13,12 @@ tags:
   - "组合式安全风险"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/safegrpo_self-rewarded_multimodal_safety_alignment_via_rule-governed_policy_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeGRPO: Self-Rewarded Multimodal Safety Alignment via Rule-Governed Policy Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/safegrpo_self-rewarded_multimodal_safety_alignment_via_rule-governed_policy_opti/](https://papernotes.org/CVPR2026/llm_alignment/safegrpo_self-rewarded_multimodal_safety_alignment_via_rule-governed_policy_opti/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rong_SafeGRPO_Self-Rewarded_Multimodal_Safety_Alignment_via_Rule-Governed_Policy_Optimization_CVPR_2026_paper.html)  
 **代码**: https://github.com/XuankunRong/SafeGRPO  

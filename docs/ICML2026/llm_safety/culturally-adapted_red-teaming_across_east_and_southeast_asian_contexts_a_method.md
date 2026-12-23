@@ -13,8 +13,12 @@ tags:
   - "直接翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Culturally-Adapted Red-Teaming Across East and Southeast Asian Contexts: A Methodological and Comparative Analysis
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/](https://papernotes.org/ICML2026/llm_safety/culturally-adapted_red-teaming_across_east_and_southeast_asian_contexts_a_method/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.09178](https://arxiv.org/abs/2606.09178)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "概率转移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Codified Finite-state Machines for Role-playing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/](https://papernotes.org/ICLR2026/llm_agent/codified_finite-state_machines_for_role-playing/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xSuDJTQ3Ew](https://openreview.net/forum?id=xSuDJTQ3Ew)  
 **代码**: https://github.com/KomeijiForce/Codified_Finite_State_Machine （有）  

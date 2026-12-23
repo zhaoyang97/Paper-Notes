@@ -13,8 +13,12 @@ tags:
   - "对比语义增益"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/mori_learning_motivation-grounded_reasoning_for_scientific_ideation_in_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRI: Learning Motivation-Grounded Reasoning for Scientific Ideation in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/mori_learning_motivation-grounded_reasoning_for_scientific_ideation_in_large_lan/](https://papernotes.org/ACL2026/llm_nlp/mori_learning_motivation-grounded_reasoning_for_scientific_ideation_in_large_lan/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.19044](https://arxiv.org/abs/2603.19044)  
 **代码**: 见论文 GitHub（论文内提到 "The code is available on GitHub"，未给具体地址）  

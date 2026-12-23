@@ -13,8 +13,12 @@ tags:
   - "紧凑表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/steepest_descent_density_control_for_compact_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steepest Descent Density Control for Compact 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/steepest_descent_density_control_for_compact_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/steepest_descent_density_control_for_compact_3d_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.05587](https://arxiv.org/abs/2505.05587)  
 **代码**: [https://vita-group.github.io/SteepGS](https://vita-group.github.io/SteepGS)  

@@ -16,8 +16,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/luminet_latent_intrinsics_meets_diffusion_models_for_indoor_scene_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LumiNet: Latent Intrinsics Meets Diffusion Models for Indoor Scene Relighting
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/luminet_latent_intrinsics_meets_diffusion_models_for_indoor_scene_relighting/](https://papernotes.org/CVPR2025/image_generation/luminet_latent_intrinsics_meets_diffusion_models_for_indoor_scene_relighting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00177](https://arxiv.org/abs/2412.00177)  
 **代码**: [https://luminet-relight.github.io](https://luminet-relight.github.io)  

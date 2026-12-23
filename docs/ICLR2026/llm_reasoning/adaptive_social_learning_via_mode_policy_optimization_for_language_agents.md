@@ -13,8 +13,12 @@ tags:
   - "token efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/adaptive_social_learning_via_mode_policy_optimization_for_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Social Learning via Mode Policy Optimization for Language Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/adaptive_social_learning_via_mode_policy_optimization_for_language_agents/](https://papernotes.org/ICLR2026/llm_reasoning/adaptive_social_learning_via_mode_policy_optimization_for_language_agents/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.02156](https://arxiv.org/abs/2505.02156)  
 **代码**: [https://github.com/MozerWang/AMPO](https://github.com/MozerWang/AMPO)  

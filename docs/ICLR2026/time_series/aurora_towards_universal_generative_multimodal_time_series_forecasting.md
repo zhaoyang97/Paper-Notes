@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/aurora_towards_universal_generative_multimodal_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aurora: Towards Universal Generative Multimodal Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/aurora_towards_universal_generative_multimodal_time_series_forecasting/](https://papernotes.org/ICLR2026/time_series/aurora_towards_universal_generative_multimodal_time_series_forecasting/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VVJ6Ck9JBl](https://openreview.net/forum?id=VVJ6Ck9JBl)  
 **代码**: https://github.com/decisionintelligence/Aurora ；权重 https://huggingface.co/DecisionIntelligence/Aurora  

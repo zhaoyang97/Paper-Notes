@@ -13,8 +13,12 @@ tags:
   - "VLM零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/scope_semantic_coreset_with_orthogonal_projection_embeddings_for_federated_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCOPE: Semantic Coreset with Orthogonal Projection Embeddings for Federated Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/optimization/scope_semantic_coreset_with_orthogonal_projection_embeddings_for_federated_learn/](https://papernotes.org/CVPR2025/optimization/scope_semantic_coreset_with_orthogonal_projection_embeddings_for_federated_learn/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12976](https://arxiv.org/abs/2603.12976)  
 **代码**: 待确认  

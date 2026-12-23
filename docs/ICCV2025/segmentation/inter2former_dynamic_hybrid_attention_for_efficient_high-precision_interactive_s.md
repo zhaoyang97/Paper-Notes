@@ -13,8 +13,12 @@ tags:
   - "动态计算分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/inter2former_dynamic_hybrid_attention_for_efficient_high-precision_interactive_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inter2Former: Dynamic Hybrid Attention for Efficient High-Precision Interactive Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/inter2former_dynamic_hybrid_attention_for_efficient_high-precision_interactive_s/](https://papernotes.org/ICCV2025/segmentation/inter2former_dynamic_hybrid_attention_for_efficient_high-precision_interactive_s/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.09612](https://arxiv.org/abs/2507.09612)  
 **代码**: [Inter2Former](https://github.com/YouHuang67/inter2former)  

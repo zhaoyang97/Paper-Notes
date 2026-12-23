@@ -13,8 +13,12 @@ tags:
   - "噪声注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/winq_accelerating_quantization-aware_training_of_language_models_around_saddle_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WinQ: Accelerating Quantization-Aware Training of Language Models Around Saddle Points
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/winq_accelerating_quantization-aware_training_of_language_models_around_saddle_p/](https://papernotes.org/ICML2026/model_compression/winq_accelerating_quantization-aware_training_of_language_models_around_saddle_p/)  
 **会议**: ICML2026  
 **arXiv**: [2605.17471](https://arxiv.org/abs/2605.17471)  
 **代码**: https://github.com/facebookresearch/WinQ  

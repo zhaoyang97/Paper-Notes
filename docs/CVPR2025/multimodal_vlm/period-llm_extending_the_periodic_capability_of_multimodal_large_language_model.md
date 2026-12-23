@@ -13,8 +13,12 @@ tags:
   - "重复计数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/period-llm_extending_the_periodic_capability_of_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Period-LLM: Extending the Periodic Capability of Multimodal Large Language Model
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/period-llm_extending_the_periodic_capability_of_multimodal_large_language_model/](https://papernotes.org/CVPR2025/multimodal_vlm/period-llm_extending_the_periodic_capability_of_multimodal_large_language_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.24476](https://arxiv.org/abs/2505.24476)  
 **代码**: [https://github.com/keke-nice/Period-LLM](https://github.com/keke-nice/Period-LLM)  

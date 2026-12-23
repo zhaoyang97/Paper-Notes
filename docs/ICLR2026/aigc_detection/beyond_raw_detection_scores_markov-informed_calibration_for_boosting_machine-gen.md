@@ -13,8 +13,12 @@ tags:
   - "度量法检测器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/beyond_raw_detection_scores_markov-informed_calibration_for_boosting_machine-gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Raw Detection Scores: Markov-Informed Calibration for Boosting Machine-Generated Text Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/beyond_raw_detection_scores_markov-informed_calibration_for_boosting_machine-gen/](https://papernotes.org/ICLR2026/aigc_detection/beyond_raw_detection_scores_markov-informed_calibration_for_boosting_machine-gen/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Lzwkeg2o2z](https://openreview.net/forum?id=Lzwkeg2o2z)  
 **代码**: https://github.com/tmlr-group/MRF_Calibration  

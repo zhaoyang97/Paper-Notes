@@ -14,8 +14,12 @@ tags:
   - "ProteinGym"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_diffusion_model_to_shrink_proteins_while_maintaining_their_function/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Diffusion Model to Shrink Proteins While Maintaining Their Function
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_diffusion_model_to_shrink_proteins_while_maintaining_their_function/](https://papernotes.org/ICLR2026/computational_biology/a_diffusion_model_to_shrink_proteins_while_maintaining_their_function/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=quxeCxJwKm](https://openreview.net/forum?id=quxeCxJwKm)  
 **代码**: 待确认  

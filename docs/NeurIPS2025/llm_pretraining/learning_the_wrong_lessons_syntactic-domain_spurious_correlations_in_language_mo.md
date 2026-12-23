@@ -14,8 +14,12 @@ tags:
   - "领域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/learning_the_wrong_lessons_syntactic-domain_spurious_correlations_in_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning the Wrong Lessons: Syntactic-Domain Spurious Correlations in Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/learning_the_wrong_lessons_syntactic-domain_spurious_correlations_in_language_mo/](https://papernotes.org/NeurIPS2025/llm_pretraining/learning_the_wrong_lessons_syntactic-domain_spurious_correlations_in_language_mo/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.21155](https://arxiv.org/abs/2509.21155)  
 **代码**: 待确认  

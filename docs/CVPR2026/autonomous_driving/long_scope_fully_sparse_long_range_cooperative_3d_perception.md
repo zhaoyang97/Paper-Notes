@@ -13,8 +13,12 @@ tags:
   - "V2X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/long_scope_fully_sparse_long_range_cooperative_3d_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-SCOPE: Fully Sparse Long-Range Cooperative 3D Perception
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/long_scope_fully_sparse_long_range_cooperative_3d_perception/](https://papernotes.org/CVPR2026/autonomous_driving/long_scope_fully_sparse_long_range_cooperative_3d_perception/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.09206](https://arxiv.org/abs/2604.09206)  
 **代码**: 无  

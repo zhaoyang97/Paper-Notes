@@ -13,8 +13,12 @@ tags:
   - "多数投票"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mad-logic_multi-agent_debate_enhances_symbolic_translation_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAD-Logic: Multi-Agent Debate Enhances Symbolic Translation and Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mad-logic_multi-agent_debate_enhances_symbolic_translation_and_reasoning/](https://papernotes.org/ICLR2026/llm_agent/mad-logic_multi-agent_debate_enhances_symbolic_translation_and_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rdE9qxGfIv](https://openreview.net/forum?id=rdE9qxGfIv)  
 **代码**: [https://github.com/yhc-666/MAD-Logic](https://github.com/yhc-666/MAD-Logic)  

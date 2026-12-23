@@ -13,8 +13,12 @@ tags:
   - "字体排印"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vecglypher_unified_vector_glyph_generation_with_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VecGlypher: Unified Vector Glyph Generation with Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vecglypher_unified_vector_glyph_generation_with_language_models/](https://papernotes.org/CVPR2026/image_generation/vecglypher_unified_vector_glyph_generation_with_language_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21461](https://arxiv.org/abs/2602.21461)  
 **代码**: [https://xk-huang.github.io/VecGlypher](https://xk-huang.github.io/VecGlypher)  

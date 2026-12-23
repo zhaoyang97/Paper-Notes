@@ -13,8 +13,12 @@ tags:
   - "层级特征融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/binwang2hfnet_geogran-aware_hierarchical_feature_fusion_network_for_salient_obje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G2HFNet: GeoGran-Aware Hierarchical Feature Fusion Network for Salient Object Detection in Optical Remote Sensing Images
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/binwang2hfnet_geogran-aware_hierarchical_feature_fusion_network_for_salient_obje/](https://papernotes.org/CVPR2025/segmentation/binwang2hfnet_geogran-aware_hierarchical_feature_fusion_network_for_salient_obje/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12680](https://arxiv.org/abs/2603.12680)  
 **代码**: 待确认  

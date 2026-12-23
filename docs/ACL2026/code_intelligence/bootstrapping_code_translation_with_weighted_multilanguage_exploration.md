@@ -13,8 +13,12 @@ tags:
   - "多语言优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/bootstrapping_code_translation_with_weighted_multilanguage_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrapping Code Translation with Weighted Multilanguage Exploration
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/bootstrapping_code_translation_with_weighted_multilanguage_exploration/](https://papernotes.org/ACL2026/code_intelligence/bootstrapping_code_translation_with_weighted_multilanguage_exploration/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.03512](https://arxiv.org/abs/2601.03512)  
 **代码**: [https://github.com/nju-websoft/BootTrans/](https://github.com/nju-websoft/BootTrans/)  

@@ -13,8 +13,12 @@ tags:
   - "条件控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/unified_in-context_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified In-Context Video Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/unified_in-context_video_editing/](https://papernotes.org/ICLR2026/video_generation/unified_in-context_video_editing/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Vb4nE3WWf5](https://openreview.net/forum?id=Vb4nE3WWf5)  
 **论文**: [OpenReview](https://openreview.net/forum?id=Vb4nE3WWf5)  

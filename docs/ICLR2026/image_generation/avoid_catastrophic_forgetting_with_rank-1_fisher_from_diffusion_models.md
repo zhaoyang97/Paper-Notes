@@ -13,8 +13,12 @@ tags:
   - "类增量生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/avoid_catastrophic_forgetting_with_rank-1_fisher_from_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Avoid Catastrophic Forgetting with Rank-1 Fisher from Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/avoid_catastrophic_forgetting_with_rank-1_fisher_from_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/avoid_catastrophic_forgetting_with_rank-1_fisher_from_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zCZcbRsc4g](https://openreview.net/forum?id=zCZcbRsc4g)  
 **代码**: https://github.com/Teachable-AI-Lab/iclr2026-rank1-fisher  

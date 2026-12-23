@@ -13,8 +13,12 @@ tags:
   - "无训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/seacache_spectral-evolution-aware_cache_for_accelerating_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeaCache: Spectral-Evolution-Aware Cache for Accelerating Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/seacache_spectral-evolution-aware_cache_for_accelerating_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/seacache_spectral-evolution-aware_cache_for_accelerating_diffusion_models/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.18993](https://arxiv.org/abs/2602.18993)  
 **代码**: [jiwoogit/SeaCache](https://github.com/jiwoogit/SeaCache)  

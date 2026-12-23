@@ -13,8 +13,12 @@ tags:
   - "Schema剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCTS-SQL: Light-Weight LLMs can Master the Text-to-SQL through Monte Carlo Tree Search
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s/](https://papernotes.org/AAAI2026/llm_evaluation/mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s/)  
 **会议**: AAAI 2026  
 **arXiv**: [2501.16607](https://arxiv.org/abs/2501.16607)  
 **代码**: 有  

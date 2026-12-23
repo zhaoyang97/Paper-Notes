@@ -13,8 +13,12 @@ tags:
   - "SE(3)等变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/apo2mol_3d_molecule_generation_via_dynamic_pocket-aware_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Apo2Mol: 3D Molecule Generation via Dynamic Pocket-Aware Diffusion Models
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/apo2mol_3d_molecule_generation_via_dynamic_pocket-aware_diff/](https://papernotes.org/AAAI2026/computational_biology/apo2mol_3d_molecule_generation_via_dynamic_pocket-aware_diff/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14559v1](https://arxiv.org/abs/2511.14559v1)  
 **代码**: [https://github.com/AIDD-LiLab/Apo2Mol](https://github.com/AIDD-LiLab/Apo2Mol)  

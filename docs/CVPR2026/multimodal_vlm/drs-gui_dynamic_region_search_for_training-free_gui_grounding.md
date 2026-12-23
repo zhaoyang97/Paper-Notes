@@ -13,8 +13,12 @@ tags:
   - "视觉搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/drs-gui_dynamic_region_search_for_training-free_gui_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRS-GUI: Dynamic Region Search for Training-Free GUI Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/drs-gui_dynamic_region_search_for_training-free_gui_grounding/](https://papernotes.org/CVPR2026/multimodal_vlm/drs-gui_dynamic_region_search_for_training-free_gui_grounding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DRS-GUI_Dynamic_Region_Search_for_Training-Free_GUI_Grounding_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "预填充加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/block_sparse_flash_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Block Sparse Flash Attention
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/block_sparse_flash_attention/](https://papernotes.org/NeurIPS2026/llm_efficiency/block_sparse_flash_attention/)  
 **会议**: NeurIPS2026  
 **arXiv**: [2512.07011](https://arxiv.org/abs/2512.07011)  
 **代码**: [https://github.com/Danielohayon/Block-Sparse-Flash-Attention](https://github.com/Danielohayon/Block-Sparse-Flash-Attention)  

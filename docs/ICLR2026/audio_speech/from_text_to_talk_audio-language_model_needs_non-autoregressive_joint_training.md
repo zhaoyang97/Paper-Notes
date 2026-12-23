@@ -13,8 +13,12 @@ tags:
   - "联合训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/from_text_to_talk_audio-language_model_needs_non-autoregressive_joint_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Text to Talk: Audio-Language Model Needs Non-Autoregressive Joint Training
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/from_text_to_talk_audio-language_model_needs_non-autoregressive_joint_training/](https://papernotes.org/ICLR2026/audio_speech/from_text_to_talk_audio-language_model_needs_non-autoregressive_joint_training/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e3XLWHFrnr](https://openreview.net/forum?id=e3XLWHFrnr)  
 **代码**: [https://github.com/ai4ed/TtT](https://github.com/ai4ed/TtT)  

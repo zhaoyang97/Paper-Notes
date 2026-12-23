@@ -13,8 +13,12 @@ tags:
   - "自动绑定骨骼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/animimic_imitating_3d_animation_from_video_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AniMimic: Imitating 3D Animation from Video Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/animimic_imitating_3d_animation_from_video_priors/](https://papernotes.org/CVPR2026/3d_generation/animimic_imitating_3d_animation_from_video_priors/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_AniMimic_Imitating_3D_Animation_from_Video_Priors_CVPR_2026_paper.html)  
 **代码**: [项目页](https://xpandora.github.io/AnimaMimic/)（无开源代码）  

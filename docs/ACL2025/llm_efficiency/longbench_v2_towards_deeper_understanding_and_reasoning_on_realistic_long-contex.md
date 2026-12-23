@@ -13,8 +13,12 @@ tags:
   - "推理时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/longbench_v2_towards_deeper_understanding_and_reasoning_on_realistic_long-contex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/longbench_v2_towards_deeper_understanding_and_reasoning_on_realistic_long-contex/](https://papernotes.org/ACL2025/llm_efficiency/longbench_v2_towards_deeper_understanding_and_reasoning_on_realistic_long-contex/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.15204](https://arxiv.org/abs/2412.15204)  
 **代码**: [GitHub](https://github.com/THUDM/LongBench)  

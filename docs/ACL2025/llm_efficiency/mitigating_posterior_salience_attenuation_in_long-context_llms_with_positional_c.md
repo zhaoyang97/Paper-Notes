@@ -14,8 +14,12 @@ tags:
   - "无需训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/mitigating_posterior_salience_attenuation_in_long-context_llms_with_positional_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Posterior Salience Attenuation in Long-Context LLMs with Positional Contrastive Decoding
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/mitigating_posterior_salience_attenuation_in_long-context_llms_with_positional_c/](https://papernotes.org/ACL2025/llm_efficiency/mitigating_posterior_salience_attenuation_in_long-context_llms_with_positional_c/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.08371](https://arxiv.org/abs/2506.08371)  
 **代码**: 未提供  

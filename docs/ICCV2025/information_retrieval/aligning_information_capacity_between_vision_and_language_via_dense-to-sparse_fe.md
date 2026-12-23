@@ -13,8 +13,12 @@ tags:
   - "跨模态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/information_retrieval/aligning_information_capacity_between_vision_and_language_via_dense-to-sparse_fe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Information Capacity Between Vision and Language via Dense-to-Sparse Feature Distillation
 
+**网页版**: [https://papernotes.org/ICCV2025/information_retrieval/aligning_information_capacity_between_vision_and_language_via_dense-to-sparse_fe/](https://papernotes.org/ICCV2025/information_retrieval/aligning_information_capacity_between_vision_and_language_via_dense-to-sparse_fe/)  
 **会议**: ICCV 2025  
 **代码**: [https://d2s-vse.github.io](https://d2s-vse.github.io)  
 **领域**: 信息检索  

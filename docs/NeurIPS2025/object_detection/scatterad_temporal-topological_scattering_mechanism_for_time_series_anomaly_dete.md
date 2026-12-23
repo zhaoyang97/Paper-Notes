@@ -14,8 +14,12 @@ tags:
   - "超球面"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/scatterad_temporal-topological_scattering_mechanism_for_time_series_anomaly_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScatterAD: Temporal-Topological Scattering Mechanism for Time Series Anomaly Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/scatterad_temporal-topological_scattering_mechanism_for_time_series_anomaly_dete/](https://papernotes.org/NeurIPS2025/object_detection/scatterad_temporal-topological_scattering_mechanism_for_time_series_anomaly_dete/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.24414](https://arxiv.org/abs/2509.24414)  
 **代码**: [GitHub](https://github.com/jk-sounds/ScatterAD)  

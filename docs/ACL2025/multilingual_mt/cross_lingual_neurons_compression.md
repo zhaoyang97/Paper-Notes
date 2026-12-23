@@ -13,8 +13,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/cross_lingual_neurons_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Lingual Generalization and Compression: From Language-Specific to Shared Neurons
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/cross_lingual_neurons_compression/](https://papernotes.org/ACL2025/multilingual_mt/cross_lingual_neurons_compression/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01629](https://arxiv.org/abs/2506.01629)  
 **代码**: [https://github.com/Heidelberg-NLP/cross-lingual-generalization](https://github.com/Heidelberg-NLP/cross-lingual-generalization)  

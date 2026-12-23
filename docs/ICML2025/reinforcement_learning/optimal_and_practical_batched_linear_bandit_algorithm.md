@@ -13,8 +13,12 @@ tags:
   - "有限自适应性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/optimal_and_practical_batched_linear_bandit_algorithm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal and Practical Batched Linear Bandit Algorithm
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/optimal_and_practical_batched_linear_bandit_algorithm/](https://papernotes.org/ICML2025/reinforcement_learning/optimal_and_practical_batched_linear_bandit_algorithm/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.08438](https://arxiv.org/abs/2507.08438)  
 **代码**: 待确认  

@@ -14,8 +14,12 @@ tags:
   - "情境问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/g3d-lf_generalizable_3d-language_feature_fields_for_embodied_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # g3D-LF: Generalizable 3D-Language Feature Fields for Embodied Tasks
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/g3d-lf_generalizable_3d-language_feature_fields_for_embodied_tasks/](https://papernotes.org/CVPR2025/robotics/g3d-lf_generalizable_3d-language_feature_fields_for_embodied_tasks/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17030](https://arxiv.org/abs/2411.17030)  
 **代码**: [MrZihan/g3D-LF](https://github.com/MrZihan/g3D-LF)  

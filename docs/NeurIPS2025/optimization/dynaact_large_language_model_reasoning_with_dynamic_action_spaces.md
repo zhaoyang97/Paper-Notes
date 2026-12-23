@@ -13,8 +13,12 @@ tags:
   - "子集选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/dynaact_large_language_model_reasoning_with_dynamic_action_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynaAct: Large Language Model Reasoning with Dynamic Action Spaces
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/dynaact_large_language_model_reasoning_with_dynamic_action_spaces/](https://papernotes.org/NeurIPS2025/optimization/dynaact_large_language_model_reasoning_with_dynamic_action_spaces/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08043](https://arxiv.org/abs/2511.08043)  
 **代码**: [https://github.com/zhaoxlpku/DynaAct](https://github.com/zhaoxlpku/DynaAct)  

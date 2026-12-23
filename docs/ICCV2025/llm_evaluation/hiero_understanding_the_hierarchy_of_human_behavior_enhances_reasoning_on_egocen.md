@@ -13,8 +13,12 @@ tags:
   - "零样本推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiERO: Understanding the Hierarchy of Human Behavior Enhances Reasoning on Egocentric Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen/](https://papernotes.org/ICCV2025/llm_evaluation/hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.12911](https://arxiv.org/abs/2505.12911)  
 **代码**: [github.com/sapeirone/HiERO](https://github.com/sapeirone/HiERO)  

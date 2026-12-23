@@ -13,8 +13,12 @@ tags:
   - "长视频高分辨率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/autogaze_attend_before_attention_efficient_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attend Before Attention: Efficient and Scalable Video Understanding via Autoregressive Gazing
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/autogaze_attend_before_attention_efficient_video/](https://papernotes.org/CVPR2026/video_understanding/autogaze_attend_before_attention_efficient_video/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12254](https://arxiv.org/abs/2603.12254)  
 **代码**: [https://autogaze.github.io/](https://autogaze.github.io/)  

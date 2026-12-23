@@ -13,8 +13,12 @@ tags:
   - "代理奖励模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/dynamic_generation_of_multi-llm_agents_communication_topologies_with_graph_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Generation of Multi-LLM Agents Communication Topologies with Graph Diffusion Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/dynamic_generation_of_multi-llm_agents_communication_topologies_with_graph_diffu/](https://papernotes.org/ACL2026/llm_agent/dynamic_generation_of_multi-llm_agents_communication_topologies_with_graph_diffu/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.07799](https://arxiv.org/abs/2510.07799)  
 **代码**: 缓存未提供具体 URL（正文仅写明 code is available）  

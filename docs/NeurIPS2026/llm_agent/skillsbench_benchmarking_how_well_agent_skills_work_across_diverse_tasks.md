@@ -13,8 +13,12 @@ tags:
   - "BenchFlow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/](https://papernotes.org/NeurIPS2026/llm_agent/skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.12670](https://arxiv.org/abs/2602.12670)  
 **OpenReview**: [https://openreview.net/forum?id=Utmr8dZbrt](https://openreview.net/forum?id=Utmr8dZbrt)  

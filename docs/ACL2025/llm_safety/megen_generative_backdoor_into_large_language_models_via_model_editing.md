@@ -12,8 +12,12 @@ tags:
   - "触发器隐蔽性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/megen_generative_backdoor_into_large_language_models_via_model_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEGen: Generative Backdoor into Large Language Models via Model Editing
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/megen_generative_backdoor_into_large_language_models_via_model_editing/](https://papernotes.org/ACL2025/llm_safety/megen_generative_backdoor_into_large_language_models_via_model_editing/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.10722](https://arxiv.org/abs/2408.10722)  
 **代码**: [GitHub](https://github.com/MonoQ-hub/MEGen)  

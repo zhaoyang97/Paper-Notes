@@ -13,8 +13,12 @@ tags:
   - "工具使用Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/mtrouter_cost-aware_multi-turn_llm_routing_with_history-model_joint_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTRouter: Cost-Aware Multi-Turn LLM Routing with History-Model Joint Embeddings
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/mtrouter_cost-aware_multi-turn_llm_routing_with_history-model_joint_embeddings/](https://papernotes.org/ACL2026/llm_efficiency/mtrouter_cost-aware_multi-turn_llm_routing_with_history-model_joint_embeddings/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.23530](https://arxiv.org/abs/2604.23530)  
 **代码**: https://github.com/ZhangYiqun018/MTRouter  

@@ -14,8 +14,12 @@ tags:
   - "GPU acceleration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/nyxus_a_next_generation_image_feature_extraction_library_for_the_big_data_and_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nyxus: A Next Generation Image Feature Extraction Library for the Big Data and AI Era
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/nyxus_a_next_generation_image_feature_extraction_library_for_the_big_data_and_ai/](https://papernotes.org/CVPR2025/medical_imaging/nyxus_a_next_generation_image_feature_extraction_library_for_the_big_data_and_ai/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12016](https://arxiv.org/abs/2603.12016)  
 **代码**: [GitHub (MIT)](https://github.com/PolusAI/nyxus)  

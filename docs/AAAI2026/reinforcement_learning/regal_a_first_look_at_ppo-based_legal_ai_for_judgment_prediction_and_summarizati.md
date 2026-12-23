@@ -13,8 +13,12 @@ tags:
   - "法律文档摘要"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/regal_a_first_look_at_ppo-based_legal_ai_for_judgment_prediction_and_summarizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReGal: A First Look at PPO-based Legal AI for Judgment Prediction and Summarization in India
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/regal_a_first_look_at_ppo-based_legal_ai_for_judgment_prediction_and_summarizati/](https://papernotes.org/AAAI2026/reinforcement_learning/regal_a_first_look_at_ppo-based_legal_ai_for_judgment_prediction_and_summarizati/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.18014](https://arxiv.org/abs/2512.18014)  
 **代码**: [github.com/ShubhamKumarNigam/ReGal](https://github.com/ShubhamKumarNigam/ReGal)  

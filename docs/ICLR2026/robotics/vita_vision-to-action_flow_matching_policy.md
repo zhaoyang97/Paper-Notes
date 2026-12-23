@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vita_vision-to-action_flow_matching_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VITA: Vision-to-Action Flow Matching Policy
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vita_vision-to-action_flow_matching_policy/](https://papernotes.org/ICLR2026/robotics/vita_vision-to-action_flow_matching_policy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BTe5VLBjPg](https://openreview.net/forum?id=BTe5VLBjPg)  
 **代码**: 项目页 VITA（论文标注，未给出仓库链接）  

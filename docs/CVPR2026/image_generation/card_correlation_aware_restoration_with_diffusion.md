@@ -13,8 +13,12 @@ tags:
   - "协方差估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/card_correlation_aware_restoration_with_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARD: Correlation Aware Restoration with Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/card_correlation_aware_restoration_with_diffusion/](https://papernotes.org/CVPR2026/image_generation/card_correlation_aware_restoration_with_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nezakati_CARD_Correlation_Aware_Restoration_with_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开提供，基于公开 DDRM 代码库改造）  

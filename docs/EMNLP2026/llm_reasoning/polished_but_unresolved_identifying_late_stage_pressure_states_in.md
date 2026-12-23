@@ -13,8 +13,12 @@ tags:
   - "压迫缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polished but Unresolved: Identifying Late-Stage Pressure States in Long-Horizon Tool-Use Agents
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/](https://papernotes.org/EMNLP2026/llm_reasoning/polished_but_unresolved_identifying_late_stage_pressure_states_in/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1143/)  
 **领域**: LLM推理  

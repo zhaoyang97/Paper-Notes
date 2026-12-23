@@ -13,8 +13,12 @@ tags:
   - "长视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/ppllava_varied_video_sequence_understanding_with_prompt_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PPLLaVA: Varied Video Sequence Understanding With Prompt Guidance
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/ppllava_varied_video_sequence_understanding_with_prompt_guidance/](https://papernotes.org/ICLR2026/video_understanding/ppllava_varied_video_sequence_understanding_with_prompt_guidance/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LOLhTA51tr](https://openreview.net/forum?id=LOLhTA51tr)  
 **代码**: 待确认  

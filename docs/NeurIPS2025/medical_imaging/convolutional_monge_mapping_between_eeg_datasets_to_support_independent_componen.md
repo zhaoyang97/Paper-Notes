@@ -13,8 +13,12 @@ tags:
   - "独立成分分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/convolutional_monge_mapping_between_eeg_datasets_to_support_independent_componen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convolutional Monge Mapping between EEG Datasets to Support Independent Component Labeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/convolutional_monge_mapping_between_eeg_datasets_to_support_independent_componen/](https://papernotes.org/NeurIPS2025/medical_imaging/convolutional_monge_mapping_between_eeg_datasets_to_support_independent_componen/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.01721](https://arxiv.org/abs/2509.01721)  
 **代码**: [https://github.com/cniel-ud/ICWaves](https://github.com/cniel-ud/ICWaves)  

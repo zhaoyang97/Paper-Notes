@@ -13,8 +13,12 @@ tags:
   - "上下文效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/when_cloud_agents_meet_device_agents_lessons_from_hybrid_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Cloud Agents Meet Device Agents: Lessons from Hybrid Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/when_cloud_agents_meet_device_agents_lessons_from_hybrid_multi-agent_systems/](https://papernotes.org/ICML2026/llm_agent/when_cloud_agents_meet_device_agents_lessons_from_hybrid_multi-agent_systems/)  
 **会议**: ICML2026  
 **arXiv**: [2605.30102](https://arxiv.org/abs/2605.30102)  
 **代码**: 无  

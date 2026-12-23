@@ -13,8 +13,12 @@ tags:
   - "抽象解释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verifying Neural Network Robustness with Dual Perturbations
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/](https://papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duong_Verifying_Neural_Network_Robustness_with_Dual_Perturbations_CVPR_2026_paper.html)  
 **代码**: https://github.com/dynaroars/VeriDou  

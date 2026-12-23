@@ -13,8 +13,12 @@ tags:
   - "SANA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/gated_condition_injection_without_multimodal_attention_towards_controllable_line/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gated Condition Injection without Multimodal Attention: Towards Controllable Linear-Attention Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/gated_condition_injection_without_multimodal_attention_towards_controllable_line/](https://papernotes.org/CVPR2026/image_generation/gated_condition_injection_without_multimodal_attention_towards_controllable_line/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Gated_Condition_Injection_without_Multimodal_Attention_Towards_Controllable_Linear-Attention_Transformers_CVPR_2026_paper.html)  
 **代码**: 无  

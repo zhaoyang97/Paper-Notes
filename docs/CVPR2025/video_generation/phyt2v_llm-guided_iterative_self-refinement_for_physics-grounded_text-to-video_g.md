@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/phyt2v_llm-guided_iterative_self-refinement_for_physics-grounded_text-to-video_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyT2V: LLM-Guided Iterative Self-Refinement for Physics-Grounded Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/phyt2v_llm-guided_iterative_self-refinement_for_physics-grounded_text-to-video_g/](https://papernotes.org/CVPR2025/video_generation/phyt2v_llm-guided_iterative_self-refinement_for_physics-grounded_text-to-video_g/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00596](https://arxiv.org/abs/2412.00596)  
 **代码**: 无  

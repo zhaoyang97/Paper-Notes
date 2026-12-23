@@ -13,8 +13,12 @@ tags:
   - "无训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/training-free_llm_merging_for_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-free LLM Merging for Multi-task Learning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/training-free_llm_merging_for_multi-task_learning/](https://papernotes.org/ACL2025/llm_nlp/training-free_llm_merging_for_multi-task_learning/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.12379](https://arxiv.org/abs/2506.12379)  
 **代码**: [GitHub](https://github.com/Applied-Machine-Learning-Lab/Hi-Merging)  

@@ -13,8 +13,12 @@ tags:
   - "语义增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/towards_highly_transferable_vision-language_attack_via_semantic-augmented_dynami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Highly Transferable Vision-Language Attack via Semantic-Augmented Dynamic Contrastive Interaction
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/towards_highly_transferable_vision-language_attack_via_semantic-augmented_dynami/](https://papernotes.org/CVPR2026/llm_safety/towards_highly_transferable_vision-language_attack_via_semantic-augmented_dynami/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.04839](https://arxiv.org/abs/2603.04839)  
 **代码**: [GitHub](https://github.com/LiYuanBoJNU/SADCA)  

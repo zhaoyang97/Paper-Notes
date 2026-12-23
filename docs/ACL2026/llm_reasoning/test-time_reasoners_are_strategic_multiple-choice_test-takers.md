@@ -13,8 +13,12 @@ tags:
   - "推理轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Reasoners Are Strategic Multiple-Choice Test-Takers
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/](https://papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/)  
 **会议**: ACL2026  
 **arXiv**: [2510.07761](https://arxiv.org/abs/2510.07761)  
 **代码**: https://github.com/nbalepur/mcqa-shortcuts  

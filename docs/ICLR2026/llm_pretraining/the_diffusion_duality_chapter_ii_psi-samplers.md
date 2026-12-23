@@ -13,8 +13,12 @@ tags:
   - "语言建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/the_diffusion_duality_chapter_ii_psi-samplers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Diffusion Duality, Chapter II: Ψ-Samplers
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/the_diffusion_duality_chapter_ii_psi-samplers/](https://papernotes.org/ICLR2026/llm_pretraining/the_diffusion_duality_chapter_ii_psi-samplers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RSIoYWIzaP](https://openreview.net/forum?id=RSIoYWIzaP)  
 **代码**: https://s-sahoo.com/duo-ch2 (有)  

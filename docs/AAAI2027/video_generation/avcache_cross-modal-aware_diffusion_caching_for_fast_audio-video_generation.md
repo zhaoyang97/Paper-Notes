@@ -13,8 +13,12 @@ tags:
   - "词元选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation
 
+**网页版**: [https://papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/](https://papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/)  
 **会议**: AAAI2027（仅作者声明录用，未经官方名单核验）  
 **arXiv**: [2612.11383](https://arxiv.org/abs/2612.11383)  
 **领域**: 视频生成  

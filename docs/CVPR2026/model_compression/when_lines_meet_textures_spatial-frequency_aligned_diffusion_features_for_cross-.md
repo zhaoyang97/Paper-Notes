@@ -13,8 +13,12 @@ tags:
   - "关键点匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/when_lines_meet_textures_spatial-frequency_aligned_diffusion_features_for_cross-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Lines Meet Textures: Spatial-Frequency Aligned Diffusion Features for Cross-Sparsity Correspondence
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/when_lines_meet_textures_spatial-frequency_aligned_diffusion_features_for_cross-/](https://papernotes.org/CVPR2026/model_compression/when_lines_meet_textures_spatial-frequency_aligned_diffusion_features_for_cross-/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_When_Lines_Meet_Textures_Spatial-Frequency_Aligned_Diffusion_Features_for_Cross-Sparsity_CVPR_2026_paper.html)  
 **代码**: https://github.com/Mofr77/SFA-DIFT  

@@ -13,8 +13,12 @@ tags:
   - "用户中心评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/theory_of_mind_for_explainable_human-robot_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theory of Mind for Explainable Human-Robot Interaction
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/theory_of_mind_for_explainable_human-robot_interaction/](https://papernotes.org/AAAI2026/robotics/theory_of_mind_for_explainable_human-robot_interaction/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.23482](https://arxiv.org/abs/2512.23482)  
 **代码**: 无  

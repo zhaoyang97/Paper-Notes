@@ -13,8 +13,12 @@ tags:
   - "CoT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_reasoning/corvid_improving_multimodal_large_language_models_towards_chain-of-thought_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoRVid: Improving Multimodal Large Language Models Towards Chain-of-Thought Reasoning
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_reasoning/corvid_improving_multimodal_large_language_models_towards_chain-of-thought_reaso/](https://papernotes.org/ICCV2025/llm_reasoning/corvid_improving_multimodal_large_language_models_towards_chain-of-thought_reaso/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.07424](https://arxiv.org/abs/2507.07424)  
 **代码**: [项目主页](https://mm-vl.github.io/corvid)  

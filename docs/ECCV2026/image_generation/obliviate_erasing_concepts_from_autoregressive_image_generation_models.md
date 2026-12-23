@@ -13,8 +13,12 @@ tags:
   - "教师引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/obliviate_erasing_concepts_from_autoregressive_image_generation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Obliviate: Erasing Concepts from Autoregressive Image Generation Models
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/obliviate_erasing_concepts_from_autoregressive_image_generation_models/](https://papernotes.org/ECCV2026/image_generation/obliviate_erasing_concepts_from_autoregressive_image_generation_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28643](https://arxiv.org/abs/2606.28643)  
 **代码**: 无（论文提及附录，未给出仓库链接）  

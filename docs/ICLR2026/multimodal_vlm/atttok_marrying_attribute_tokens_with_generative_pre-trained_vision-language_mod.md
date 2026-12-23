@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/atttok_marrying_attribute_tokens_with_generative_pre-trained_vision-language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AttTok: Marrying Attribute Tokens with Generative Pre-trained Vision-Language Models towards Medical Image Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/atttok_marrying_attribute_tokens_with_generative_pre-trained_vision-language_mod/](https://papernotes.org/ICLR2026/multimodal_vlm/atttok_marrying_attribute_tokens_with_generative_pre-trained_vision-language_mod/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UjSoF5CM09](https://openreview.net/forum?id=UjSoF5CM09)  
 **代码**: 待确认  

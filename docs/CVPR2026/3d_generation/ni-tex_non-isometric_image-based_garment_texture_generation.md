@@ -13,8 +13,12 @@ tags:
   - "跨拓扑增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/ni-tex_non-isometric_image-based_garment_texture_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NI-Tex: Non-isometric Image-based Garment Texture Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/ni-tex_non-isometric_image-based_garment_texture_generation/](https://papernotes.org/CVPR2026/3d_generation/ni-tex_non-isometric_image-based_garment_texture_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.18765](https://arxiv.org/abs/2511.18765)  
 **代码**: [有](https://github.com/SII-Hui/NI-Tex)  

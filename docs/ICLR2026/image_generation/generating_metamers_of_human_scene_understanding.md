@@ -14,8 +14,12 @@ tags:
   - "行为实验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generating_metamers_of_human_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Metamers of Human Scene Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generating_metamers_of_human_scene_understanding/](https://papernotes.org/ICLR2026/image_generation/generating_metamers_of_human_scene_understanding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cSDXx8V6K9](https://openreview.net/forum?id=cSDXx8V6K9)  
 **代码**: [https://rainarit.github.io/metamergen/](https://rainarit.github.io/metamergen/)  

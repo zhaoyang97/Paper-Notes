@@ -13,8 +13,12 @@ tags:
   - "RSSM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/navmorph_a_self-evolving_world_model_for_vision-and-language_navigation_in_conti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NavMorph: A Self-Evolving World Model for Vision-and-Language Navigation in Continuous Environments
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/navmorph_a_self-evolving_world_model_for_vision-and-language_navigation_in_conti/](https://papernotes.org/ICCV2025/robotics/navmorph_a_self-evolving_world_model_for_vision-and-language_navigation_in_conti/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23468](https://arxiv.org/abs/2506.23468)  
 **代码**: [https://github.com/Feliciaxyao/NavMorph](https://github.com/Feliciaxyao/NavMorph)  

@@ -13,8 +13,12 @@ tags:
   - "推理能力边界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_with_verifiable_rewards_implicitly_incentivizes_correct_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning with Verifiable Rewards Implicitly Incentivizes Correct Reasoning in Base LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_with_verifiable_rewards_implicitly_incentivizes_correct_r/](https://papernotes.org/ICLR2026/reinforcement_learning/reinforcement_learning_with_verifiable_rewards_implicitly_incentivizes_correct_r/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jGbRWwIidy](https://openreview.net/forum?id=jGbRWwIidy)  
 **代码**: 验证数据公开于 [HuggingFace: AIME24-25_CoT_Verification](https://huggingface.co/datasets/XumengWen/AIME24-25_CoT_Verification)  

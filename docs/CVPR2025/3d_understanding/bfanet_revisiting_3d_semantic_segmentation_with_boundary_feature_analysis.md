@@ -13,8 +13,12 @@ tags:
   - "分割误差分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BFANet: Revisiting 3D Semantic Segmentation with Boundary Feature Analysis
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/](https://papernotes.org/CVPR2025/3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12539](https://arxiv.org/abs/2503.12539)  
 **代码**: [https://github.com/weiguangzhao/BFANet](https://github.com/weiguangzhao/BFANet)  

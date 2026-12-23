@@ -14,8 +14,12 @@ tags:
   - "内存高效训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/optimization/memory-efficient_4-bit_preconditioned_stochastic_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Efficient 4-bit Preconditioned Stochastic Optimization
 
+**网页版**: [https://papernotes.org/ICCV2025/optimization/memory-efficient_4-bit_preconditioned_stochastic_optimization/](https://papernotes.org/ICCV2025/optimization/memory-efficient_4-bit_preconditioned_stochastic_optimization/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.10663](https://arxiv.org/abs/2412.10663)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "跨模态注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/multi-modality_image_fusion_under_adverse_weather_mask-guided_feature_restoratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-modality Image Fusion under Adverse Weather: Mask-Guided Feature Restoration and Interaction
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/multi-modality_image_fusion_under_adverse_weather_mask-guided_feature_restoratio/](https://papernotes.org/ECCV2026/multimodal_vlm/multi-modality_image_fusion_under_adverse_weather_mask-guided_feature_restoratio/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.26812](https://arxiv.org/abs/2606.26812)  
 **代码**: [https://github.com/ixilai/AMG-Fuse](https://github.com/ixilai/AMG-Fuse) (有)  

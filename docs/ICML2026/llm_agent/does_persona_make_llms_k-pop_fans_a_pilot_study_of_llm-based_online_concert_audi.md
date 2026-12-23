@@ -13,8 +13,12 @@ tags:
   - "集体体验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/does_persona_make_llms_k-pop_fans_a_pilot_study_of_llm-based_online_concert_audi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Persona Make LLMs K-pop Fans? A Pilot Study of LLM-Based Online Concert Audience Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/does_persona_make_llms_k-pop_fans_a_pilot_study_of_llm-based_online_concert_audi/](https://papernotes.org/ICML2026/llm_agent/does_persona_make_llms_k-pop_fans_a_pilot_study_of_llm-based_online_concert_audi/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07837](https://arxiv.org/abs/2606.07837)  
 **代码**: 待确认  

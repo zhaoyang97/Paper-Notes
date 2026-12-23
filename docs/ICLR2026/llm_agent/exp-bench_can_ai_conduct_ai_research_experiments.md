@@ -13,8 +13,12 @@ tags:
   - "可执行性验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/exp-bench_can_ai_conduct_ai_research_experiments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EXP-Bench: Can AI Conduct AI Research Experiments?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/exp-bench_can_ai_conduct_ai_research_experiments/](https://papernotes.org/ICLR2026/llm_agent/exp-bench_can_ai_conduct_ai_research_experiments/)  
 **会议**: ICLR 2026  
 **代码**: [Just-Curieous/Curie/benchmark/exp_bench](https://github.com/Just-Curieous/Curie/tree/main/benchmark/exp_bench)  
 **领域**: LLM Agent / AI 科研自动化 / Benchmark  

@@ -13,8 +13,12 @@ tags:
   - "zero-shot detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mosaic_multiple_observers_spotting_ai_content/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOSAIC: Multiple Observers Spotting AI Content
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mosaic_multiple_observers_spotting_ai_content/](https://papernotes.org/ACL2025/llm_nlp/mosaic_multiple_observers_spotting_ai_content/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2409.07615](https://arxiv.org/abs/2409.07615)  
 **代码**: [GitHub](https://github.com/BaggerOfWords/MOSAIC)  

@@ -13,8 +13,12 @@ tags:
   - "重激活现象"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/reactivation_empirical_ntk_dynamics_under_task_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reactivation: Empirical NTK Dynamics Under Task Shifts
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/reactivation_empirical_ntk_dynamics_under_task_shifts/](https://papernotes.org/ICML2025/interpretability/reactivation_empirical_ntk_dynamics_under_task_shifts/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.16039](https://arxiv.org/abs/2507.16039)  
 **代码**: 无  

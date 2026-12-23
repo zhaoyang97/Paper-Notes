@@ -13,8 +13,12 @@ tags:
   - "分层分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/deep_residual_injection_for_full-spectrum_forensic_signal_perception_in_multimod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Residual Injection for Full-Spectrum Forensic Signal Perception in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/deep_residual_injection_for_full-spectrum_forensic_signal_perception_in_multimod/](https://papernotes.org/ICML2026/aigc_detection/deep_residual_injection_for_full-spectrum_forensic_signal_perception_in_multimod/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.15880](https://arxiv.org/abs/2606.15880)  
 **代码**: https://github.com/KQL11/Deep-VRM  

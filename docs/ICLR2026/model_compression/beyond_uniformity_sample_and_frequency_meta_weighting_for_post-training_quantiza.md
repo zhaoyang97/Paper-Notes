@@ -13,8 +13,12 @@ tags:
   - "元学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/beyond_uniformity_sample_and_frequency_meta_weighting_for_post-training_quantiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Uniformity: Sample and Frequency Meta Weighting for Post-Training Quantization of Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/beyond_uniformity_sample_and_frequency_meta_weighting_for_post-training_quantiza/](https://papernotes.org/ICLR2026/model_compression/beyond_uniformity_sample_and_frequency_meta_weighting_for_post-training_quantiza/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FDdOD3qwS7](https://openreview.net/forum?id=FDdOD3qwS7)  
 **代码**: 未公开  

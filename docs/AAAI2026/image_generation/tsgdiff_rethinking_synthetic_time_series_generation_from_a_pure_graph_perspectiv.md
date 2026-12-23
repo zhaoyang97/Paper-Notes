@@ -13,8 +13,12 @@ tags:
   - "拓扑结构忠实度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/tsgdiff_rethinking_synthetic_time_series_generation_from_a_pure_graph_perspectiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TSGDiff: Rethinking Synthetic Time Series Generation from a Pure Graph Perspective
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/tsgdiff_rethinking_synthetic_time_series_generation_from_a_pure_graph_perspectiv/](https://papernotes.org/AAAI2026/image_generation/tsgdiff_rethinking_synthetic_time_series_generation_from_a_pure_graph_perspectiv/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12174](https://arxiv.org/abs/2511.12174)  
 **代码**: [TSGDiff](https://github.com/jvaeylee/TSGDiff)  

@@ -13,8 +13,12 @@ tags:
   - "SFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/reasoning_structure_matters_for_safety_alignment_of_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Structure Matters for Safety Alignment of Reasoning Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/reasoning_structure_matters_for_safety_alignment_of_reasoning_models/](https://papernotes.org/ACL2026/llm_safety/reasoning_structure_matters_for_safety_alignment_of_reasoning_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18946](https://arxiv.org/abs/2604.18946)  
 **代码**: https://github.com/yeonjun-in/R1-Alt  

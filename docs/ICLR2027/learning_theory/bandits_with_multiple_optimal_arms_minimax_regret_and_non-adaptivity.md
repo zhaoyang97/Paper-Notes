@@ -13,8 +13,12 @@ tags:
   - "乘性测度变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bandits with Multiple Optimal Arms: Minimax Regret and Non-Adaptivity
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity/](https://papernotes.org/ICLR2027/learning_theory/bandits_with_multiple_optimal_arms_minimax_regret_and_non-adaptivity/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38659](https://arxiv.org/abs/2609.38659)  
 **OpenReview**: [https://openreview.net/forum?id=ImZpSvoiEO](https://openreview.net/forum?id=ImZpSvoiEO)  

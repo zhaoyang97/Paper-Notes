@@ -13,8 +13,12 @@ tags:
   - "光线追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/radiogs_radiometric_gaussian_surfels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RadioGS: Radiometrically Consistent Gaussian Surfels for Inverse Rendering
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/radiogs_radiometric_gaussian_surfels/](https://papernotes.org/ICLR2026/3d_reconstruction/radiogs_radiometric_gaussian_surfels/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2603.01491](https://arxiv.org/abs/2603.01491)  
 **代码**: [https://qbhan.github.io/radiogs-page/](https://qbhan.github.io/radiogs-page/)  

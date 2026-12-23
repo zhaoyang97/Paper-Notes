@@ -13,8 +13,12 @@ tags:
   - "潜博弈综合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/dianoia_diagnostic_decomposition_and_joint_optimization_for_1446/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIANOIA: Diagnostic Decomposition and Joint Optimization for Multi-Agent Reasoning
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/dianoia_diagnostic_decomposition_and_joint_optimization_for_1446/](https://papernotes.org/EMNLP2026/llm_reasoning/dianoia_diagnostic_decomposition_and_joint_optimization_for_1446/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1446/)  
 **代码**: [https://github.com/sachiel321/DIANOIA4MALLM](https://github.com/sachiel321/DIANOIA4MALLM)  

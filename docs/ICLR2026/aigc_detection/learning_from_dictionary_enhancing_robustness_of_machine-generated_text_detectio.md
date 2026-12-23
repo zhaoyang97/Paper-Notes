@@ -13,8 +13,12 @@ tags:
   - "语言无关特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/learning_from_dictionary_enhancing_robustness_of_machine-generated_text_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning From Dictionary: Enhancing Robustness of Machine-Generated Text Detection in Zero-Shot Language via Adversarial Training
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/learning_from_dictionary_enhancing_robustness_of_machine-generated_text_detectio/](https://papernotes.org/ICLR2026/aigc_detection/learning_from_dictionary_enhancing_robustness_of_machine-generated_text_detectio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bTcFHJo1Zk](https://openreview.net/forum?id=bTcFHJo1Zk)  
 **代码**: https://github.com/Liyuuuu111/MGT-Eval (有)  

@@ -13,8 +13,12 @@ tags:
   - "最优策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/convergence_theorems_for_entropy-regularized_and_distributional_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergence Theorems for Entropy-Regularized and Distributional Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/convergence_theorems_for_entropy-regularized_and_distributional_reinforcement_le/](https://papernotes.org/NeurIPS2025/reinforcement_learning/convergence_theorems_for_entropy-regularized_and_distributional_reinforcement_le/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08526](https://arxiv.org/abs/2510.08526)  
 **代码**: 无  

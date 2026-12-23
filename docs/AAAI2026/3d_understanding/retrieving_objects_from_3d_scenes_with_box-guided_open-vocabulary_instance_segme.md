@@ -13,8 +13,12 @@ tags:
   - "2D-to-3D提升"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieving Objects from 3D Scenes with Box-Guided Open-Vocabulary Instance Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/](https://papernotes.org/AAAI2026/3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.19088](https://arxiv.org/abs/2512.19088)  
 **代码**: [https://github.com/ndkhanh360/BoxOVIS](https://github.com/ndkhanh360/BoxOVIS)  

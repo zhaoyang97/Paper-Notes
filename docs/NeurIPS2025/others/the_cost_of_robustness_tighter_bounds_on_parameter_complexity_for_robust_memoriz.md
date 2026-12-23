@@ -12,8 +12,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/the_cost_of_robustness_tighter_bounds_on_parameter_complexity_for_robust_memoriz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Cost of Robustness: Tighter Bounds on Parameter Complexity for Robust Memorization in ReLU Nets
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/the_cost_of_robustness_tighter_bounds_on_parameter_complexity_for_robust_memoriz/](https://papernotes.org/NeurIPS2025/others/the_cost_of_robustness_tighter_bounds_on_parameter_complexity_for_robust_memoriz/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24643](https://arxiv.org/abs/2510.24643)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "FlowEdit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/uniedit-i_training-free_image_editing_for_unified_vlm_via_iterative_understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniEdit-I: Training-free Image Editing for Unified VLM via Iterative Understanding, Editing and Verifying
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/uniedit-i_training-free_image_editing_for_unified_vlm_via_iterative_understandin/](https://papernotes.org/CVPR2026/image_generation/uniedit-i_training-free_image_editing_for_unified_vlm_via_iterative_understandin/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_UniEdit-I_Training-free_Image_Editing_for_Unified_VLM_via_Iterative_Understanding_CVPR_2026_paper.html)  
 **领域**: 图像生成 / 图像编辑  

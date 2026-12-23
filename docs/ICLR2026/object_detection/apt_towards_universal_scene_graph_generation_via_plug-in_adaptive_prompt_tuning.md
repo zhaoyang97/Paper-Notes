@@ -13,8 +13,12 @@ tags:
   - "插件模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/apt_towards_universal_scene_graph_generation_via_plug-in_adaptive_prompt_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APT: Towards Universal Scene Graph Generation via Plug-in Adaptive Prompt Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/apt_towards_universal_scene_graph_generation_via_plug-in_adaptive_prompt_tuning/](https://papernotes.org/ICLR2026/object_detection/apt_towards_universal_scene_graph_generation_via_plug-in_adaptive_prompt_tuning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IZWJhdK2o7](https://openreview.net/forum?id=IZWJhdK2o7)  
 **代码**: [https://github.com/CGCL-codes/APT](https://github.com/CGCL-codes/APT)  

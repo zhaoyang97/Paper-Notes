@@ -13,8 +13,12 @@ tags:
   - "推理大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/qurl_low-precision_reinforcement_learning_for_efficient_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuRL: Low-Precision Reinforcement Learning for Efficient Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/qurl_low-precision_reinforcement_learning_for_efficient_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/qurl_low-precision_reinforcement_learning_for_efficient_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eG0bpCwdKn](https://openreview.net/forum?id=eG0bpCwdKn)  
 **代码**: 待确认  

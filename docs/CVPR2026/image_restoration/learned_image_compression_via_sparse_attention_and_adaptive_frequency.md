@@ -13,8 +13,12 @@ tags:
   - "率失真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/learned_image_compression_via_sparse_attention_and_adaptive_frequency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learned Image Compression via Sparse Attention and Adaptive Frequency
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/learned_image_compression_via_sparse_attention_and_adaptive_frequency/](https://papernotes.org/CVPR2026/image_restoration/learned_image_compression_via_sparse_attention_and_adaptive_frequency/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Learned_Image_Compression_via_Sparse_Attention_and_Adaptive_Frequency_CVPR_2026_paper.html)  
 **代码**: https://github.com/（论文称已开源 "SAAF"，具体地址 ⚠️ 以原文为准）  

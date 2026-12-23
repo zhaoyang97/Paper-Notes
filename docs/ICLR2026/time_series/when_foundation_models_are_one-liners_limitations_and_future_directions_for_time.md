@@ -13,8 +13,12 @@ tags:
   - "基线诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/when_foundation_models_are_one-liners_limitations_and_future_directions_for_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Foundation Models Are One-Liners: Limitations and Future Directions for Time Series Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/when_foundation_models_are_one-liners_limitations_and_future_directions_for_time/](https://papernotes.org/ICLR2026/time_series/when_foundation_models_are_one-liners_limitations_and_future_directions_for_time/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H27kvyG4qf](https://openreview.net/forum?id=H27kvyG4qf)  
 **领域**: 时序异常检测  

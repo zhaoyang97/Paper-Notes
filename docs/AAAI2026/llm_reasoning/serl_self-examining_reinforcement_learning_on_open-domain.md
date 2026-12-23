@@ -13,8 +13,12 @@ tags:
   - "无外部奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/serl_self-examining_reinforcement_learning_on_open-domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SERL: Self-Examining Reinforcement Learning on Open-Domain
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/serl_self-examining_reinforcement_learning_on_open-domain/](https://papernotes.org/AAAI2026/llm_reasoning/serl_self-examining_reinforcement_learning_on_open-domain/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07922](https://arxiv.org/abs/2511.07922)  
 **代码**: [GitHub](https://github.com/AlwaysOu/SERL)  

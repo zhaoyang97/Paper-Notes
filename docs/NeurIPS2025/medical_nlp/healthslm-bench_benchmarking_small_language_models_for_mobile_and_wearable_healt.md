@@ -13,8 +13,12 @@ tags:
   - "端侧部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/healthslm-bench_benchmarking_small_language_models_for_mobile_and_wearable_healt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HealthSLM-Bench: Benchmarking Small Language Models for Mobile and Wearable Healthcare Monitoring
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/healthslm-bench_benchmarking_small_language_models_for_mobile_and_wearable_healt/](https://papernotes.org/NeurIPS2025/medical_nlp/healthslm-bench_benchmarking_small_language_models_for_mobile_and_wearable_healt/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.07260](https://arxiv.org/abs/2509.07260)  
 **代码**: 无  

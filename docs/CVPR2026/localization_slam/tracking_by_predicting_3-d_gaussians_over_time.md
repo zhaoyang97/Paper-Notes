@@ -13,8 +13,12 @@ tags:
   - "时序对应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/tracking_by_predicting_3-d_gaussians_over_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracking by Predicting 3-D Gaussians Over Time
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/tracking_by_predicting_3-d_gaussians_over_time/](https://papernotes.org/CVPR2026/localization_slam/tracking_by_predicting_3-d_gaussians_over_time/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Baranwal_Tracking_by_Predicting_3-D_Gaussians_Over_Time_CVPR_2026_paper.html)  
 **代码**: https://github.com/tekotan/video-gmae （项目页 https://videogmae.org/）  

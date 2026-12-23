@@ -8,8 +8,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/wanda_pruning_large_language_models_via_regional_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wanda++: Pruning Large Language Models via Regional Gradients
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/wanda_pruning_large_language_models_via_regional_gradients/](https://papernotes.org/ACL2025/model_compression/wanda_pruning_large_language_models_via_regional_gradients/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04992](https://arxiv.org/abs/2503.04992)  
 **代码**: 无  

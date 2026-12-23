@@ -13,8 +13,12 @@ tags:
   - "文本溯源"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/swan_semantic_watermarking_with_abstract_meaning_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWAN: Semantic Watermarking with Abstract Meaning Representation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/swan_semantic_watermarking_with_abstract_meaning_representation/](https://papernotes.org/ACL2026/llm_safety/swan_semantic_watermarking_with_abstract_meaning_representation/)  
 **会议**: ACL2026  
 **arXiv**: [2605.04305](https://arxiv.org/abs/2605.04305)  
 **代码**: 无  

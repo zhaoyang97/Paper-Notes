@@ -13,8 +13,12 @@ tags:
   - "在线经验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/self-improving_loops_for_visual_robotic_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Improving Loops for Visual Robotic Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/self-improving_loops_for_visual_robotic_planning/](https://papernotes.org/ICLR2026/image_generation/self-improving_loops_for_visual_robotic_planning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.06658](https://arxiv.org/abs/2506.06658)  
 **代码**: [https://diffusion-supervision.github.io/silvr/](https://diffusion-supervision.github.io/silvr/)  

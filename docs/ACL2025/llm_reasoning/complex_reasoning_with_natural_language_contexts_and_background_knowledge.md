@@ -13,8 +13,12 @@ tags:
   - "常识推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/complex_reasoning_with_natural_language_contexts_and_background_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complex Reasoning with Natural Language Contexts and Background Knowledge
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/complex_reasoning_with_natural_language_contexts_and_background_knowledge/](https://papernotes.org/ACL2025/llm_reasoning/complex_reasoning_with_natural_language_contexts_and_background_knowledge/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM推理  

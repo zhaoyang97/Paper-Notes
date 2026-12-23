@@ -13,8 +13,12 @@ tags:
   - "值函数学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/relative_entropy_pathwise_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relative Entropy Pathwise Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/relative_entropy_pathwise_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/relative_entropy_pathwise_policy_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4vmm8mlHkS](https://openreview.net/forum?id=4vmm8mlHkS)  
 **代码**: https://github.com/reppo-rl  

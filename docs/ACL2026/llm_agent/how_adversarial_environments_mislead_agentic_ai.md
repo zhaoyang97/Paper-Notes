@@ -13,8 +13,12 @@ tags:
   - "Agent鲁棒性分裂"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Adversarial Environments Mislead Agentic AI
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai/](https://papernotes.org/ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18874](https://arxiv.org/abs/2604.18874)  
 **代码**: [GitHub](https://github.com/zhonghaozhan/Potemkin)  

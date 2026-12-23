@@ -13,8 +13,12 @@ tags:
   - "共享特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/bridging_the_performance-gap_between_target-free_and_target-based_reinforcement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Performance-Gap Between Target-Free and Target-Based Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/bridging_the_performance-gap_between_target-free_and_target-based_reinforcement_/](https://papernotes.org/ICLR2026/reinforcement_learning/bridging_the_performance-gap_between_target-free_and_target-based_reinforcement_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ltcxS7JE0c](https://openreview.net/forum?id=ltcxS7JE0c)  
 **代码**: [https://github.com/theovincent/iS-DQN](https://github.com/theovincent/iS-DQN)  

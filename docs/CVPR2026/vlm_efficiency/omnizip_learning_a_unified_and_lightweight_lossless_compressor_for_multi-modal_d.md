@@ -13,8 +13,12 @@ tags:
   - "轻量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/omnizip_learning_a_unified_and_lightweight_lossless_compressor_for_multi-modal_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniZip: Learning a Unified and Lightweight Lossless Compressor for Multi-Modal Data
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/omnizip_learning_a_unified_and_lightweight_lossless_compressor_for_multi-modal_d/](https://papernotes.org/CVPR2026/vlm_efficiency/omnizip_learning_a_unified_and_lightweight_lossless_compressor_for_multi-modal_d/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_OmniZip_Learning_a_Unified_and_Lightweight_Lossless_Compressor_for_Multi-Modal_CVPR_2026_paper.html)  
 **代码**: https://github.com/adminasmi/OmniZip-CVPR2026  

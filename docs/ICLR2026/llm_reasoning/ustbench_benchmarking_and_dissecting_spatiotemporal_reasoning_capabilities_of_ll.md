@@ -13,8 +13,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/ustbench_benchmarking_and_dissecting_spatiotemporal_reasoning_capabilities_of_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # USTBench: Benchmarking and Dissecting Spatiotemporal Reasoning Capabilities of LLMs as Urban Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/ustbench_benchmarking_and_dissecting_spatiotemporal_reasoning_capabilities_of_ll/](https://papernotes.org/ICLR2026/llm_reasoning/ustbench_benchmarking_and_dissecting_spatiotemporal_reasoning_capabilities_of_ll/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ETzBStUFJy](https://openreview.net/forum?id=ETzBStUFJy)  
 **代码**: https://github.com/usail-hkust/USTBench  

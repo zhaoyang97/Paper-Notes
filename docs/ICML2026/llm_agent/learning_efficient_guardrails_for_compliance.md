@@ -13,8 +13,12 @@ tags:
   - "Prefix 检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/learning_efficient_guardrails_for_compliance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Efficient Guardrails for Compliance
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/learning_efficient_guardrails_for_compliance/](https://papernotes.org/ICML2026/llm_agent/learning_efficient_guardrails_for_compliance/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.03485](https://arxiv.org/abs/2510.03485)  
 **代码**: 项目主页 learning-efficient-guardrails-for-compliance（论文给出 project page 链接）  

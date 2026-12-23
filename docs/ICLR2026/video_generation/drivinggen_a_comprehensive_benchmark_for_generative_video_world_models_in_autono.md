@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DrivingGen: A Comprehensive Benchmark for Generative Video World Models in Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono/](https://papernotes.org/ICLR2026/video_generation/drivinggen_a_comprehensive_benchmark_for_generative_video_world_models_in_autono/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.01528](https://arxiv.org/abs/2601.01528)  
 **代码**: [https://drivinggen-bench.github.io/](https://drivinggen-bench.github.io/)  

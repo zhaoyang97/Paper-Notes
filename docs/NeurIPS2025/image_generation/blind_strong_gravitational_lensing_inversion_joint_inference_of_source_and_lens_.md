@@ -13,8 +13,12 @@ tags:
   - "暗物质"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/blind_strong_gravitational_lensing_inversion_joint_inference_of_source_and_lens_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blind Strong Gravitational Lensing Inversion: Joint Inference of Source and Lens Mass with Score-Based Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/blind_strong_gravitational_lensing_inversion_joint_inference_of_source_and_lens_/](https://papernotes.org/NeurIPS2025/image_generation/blind_strong_gravitational_lensing_inversion_joint_inference_of_source_and_lens_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04792](https://arxiv.org/abs/2511.04792)  
 **代码**: 有  

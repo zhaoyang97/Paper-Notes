@@ -13,8 +13,12 @@ tags:
   - "排列学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/manual-pa_learning_3d_part_assembly_from_instruction_diagrams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manual-PA: Learning 3D Part Assembly from Instruction Diagrams
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/manual-pa_learning_3d_part_assembly_from_instruction_diagrams/](https://papernotes.org/ICCV2025/self_supervised/manual-pa_learning_3d_part_assembly_from_instruction_diagrams/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.18011](https://arxiv.org/abs/2411.18011)  
 **代码**: 无  

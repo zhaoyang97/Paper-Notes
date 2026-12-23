@@ -13,8 +13,12 @@ tags:
   - "评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/can_llms_compress_and_decompress_evaluating_code_understanding_and_execution_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Compress (and Decompress)? Evaluating Code Understanding and Execution via Invertibility
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/can_llms_compress_and_decompress_evaluating_code_understanding_and_execution_via/](https://papernotes.org/ACL2026/code_intelligence/can_llms_compress_and_decompress_evaluating_code_understanding_and_execution_via/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.13398](https://arxiv.org/abs/2601.13398)  
 **代码**: https://github.com/Nickil21/round-trip-code-compression  

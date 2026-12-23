@@ -13,8 +13,12 @@ tags:
   - "PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/parameter-efficient_reinforcement_learning_using_prefix_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-Efficient Reinforcement Learning using Prefix Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/parameter-efficient_reinforcement_learning_using_prefix_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/parameter-efficient_reinforcement_learning_using_prefix_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SLhLUdlaqc](https://openreview.net/forum?id=SLhLUdlaqc)  
 **代码**: https://github.com/ItamarRocha/Prefix-RL  

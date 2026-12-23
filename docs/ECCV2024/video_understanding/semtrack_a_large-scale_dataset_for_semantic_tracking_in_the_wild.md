@@ -13,8 +13,12 @@ tags:
   - "语义轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemTrack: A Large-Scale Dataset for Semantic Tracking in the Wild
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/](https://papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/sutdcv/SemTrack](https://github.com/sutdcv/SemTrack)  
 **领域**: 视频理解  

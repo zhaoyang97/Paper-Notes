@@ -14,8 +14,12 @@ tags:
   - "Prediction-Powered Inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/noisy_but_valid_robust_statistical_evaluation_of_llms_with_imperfect_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/noisy_but_valid_robust_statistical_evaluation_of_llms_with_imperfect_judges/](https://papernotes.org/ICLR2026/llm_evaluation/noisy_but_valid_robust_statistical_evaluation_of_llms_with_imperfect_judges/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hEhxreaLdU](https://openreview.net/forum?id=hEhxreaLdU)  
 **代码**: 待确认  

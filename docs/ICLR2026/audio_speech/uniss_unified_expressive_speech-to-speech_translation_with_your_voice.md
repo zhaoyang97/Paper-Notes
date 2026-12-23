@@ -13,8 +13,12 @@ tags:
   - "S2ST 数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/uniss_unified_expressive_speech-to-speech_translation_with_your_voice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSS: Unified Expressive Speech-to-Speech Translation with Your Voice
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/uniss_unified_expressive_speech-to-speech_translation_with_your_voice/](https://papernotes.org/ICLR2026/audio_speech/uniss_unified_expressive_speech-to-speech_translation_with_your_voice/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5o0ZvYzh6B](https://openreview.net/forum?id=5o0ZvYzh6B)  
 **代码**: 无（仅有 Demo 页 https://cmots.github.io/uniss-demo/）  

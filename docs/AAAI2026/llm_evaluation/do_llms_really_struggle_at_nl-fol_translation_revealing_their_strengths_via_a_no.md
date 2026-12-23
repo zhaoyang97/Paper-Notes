@@ -14,8 +14,12 @@ tags:
   - "语义理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLMs Really Struggle at NL-FOL Translation? Revealing Their Strengths via a Novel Benchmarking Strategy
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no/](https://papernotes.org/AAAI2026/llm_evaluation/do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11816](https://arxiv.org/abs/2511.11816)  
 **代码**: [dslab-uniud/NL-FOL-LT](https://github.com/dslab-uniud/NL-FOL-LT)  

@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/learning_to_diversify_and_focus_a_reinforcement_framework_for_open-vocabulary_ho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Diversify and Focus: A Reinforcement Framework for Open-Vocabulary HOI Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/learning_to_diversify_and_focus_a_reinforcement_framework_for_open-vocabulary_ho/](https://papernotes.org/CVPR2026/human_understanding/learning_to_diversify_and_focus_a_reinforcement_framework_for_open-vocabulary_ho/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Learning_to_Diversify_and_Focus_A_Reinforcement_Framework_for_Open-Vocabulary_CVPR_2026_paper.html)  
 **代码**: 待确认  

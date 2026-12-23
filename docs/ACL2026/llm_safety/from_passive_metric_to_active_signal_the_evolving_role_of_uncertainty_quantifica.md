@@ -13,8 +13,12 @@ tags:
   - "奖励建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/from_passive_metric_to_active_signal_the_evolving_role_of_uncertainty_quantifica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Passive Metric to Active Signal: The Evolving Role of Uncertainty Quantification in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/from_passive_metric_to_active_signal_the_evolving_role_of_uncertainty_quantifica/](https://papernotes.org/ACL2026/llm_safety/from_passive_metric_to_active_signal_the_evolving_role_of_uncertainty_quantifica/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.15690](https://arxiv.org/abs/2601.15690)  
 **代码**: 无  

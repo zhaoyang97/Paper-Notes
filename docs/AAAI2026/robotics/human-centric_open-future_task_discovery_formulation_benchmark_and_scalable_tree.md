@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/human-centric_open-future_task_discovery_formulation_benchmark_and_scalable_tree/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human-Centric Open-Future Task Discovery: Formulation, Benchmark, and Scalable Tree-Based Search
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/human-centric_open-future_task_discovery_formulation_benchmark_and_scalable_tree/](https://papernotes.org/AAAI2026/robotics/human-centric_open-future_task_discovery_formulation_benchmark_and_scalable_tree/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18929](https://arxiv.org/abs/2511.18929)  
 **代码**: 无  

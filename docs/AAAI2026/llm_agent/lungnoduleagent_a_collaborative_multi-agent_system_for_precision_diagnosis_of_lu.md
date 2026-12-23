@@ -13,8 +13,12 @@ tags:
   - "恶性分级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LungNoduleAgent: A Collaborative Multi-Agent System for Precision Diagnosis of Lung Nodules
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/](https://papernotes.org/AAAI2026/llm_agent/lungnoduleagent_a_collaborative_multi-agent_system_for_precision_diagnosis_of_lu/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.21042](https://arxiv.org/abs/2511.21042)  
 **代码**: [GitHub](https://github.com/ImYangC7/LungNoduleAgent)  

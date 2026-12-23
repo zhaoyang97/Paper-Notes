@@ -14,8 +14,12 @@ tags:
   - "单位置回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical Advantage of Softmax Attention: Insights from Single-Location Regression
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/](https://papernotes.org/ICLR2026/llm_nlp/statistical_advantage_of_softmax_attention_insights_from_single-location_regress/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.21936](https://arxiv.org/abs/2509.21936)  
 **代码**: 已提供（论文附带复现代码）  

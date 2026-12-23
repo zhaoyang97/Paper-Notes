@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matrix3D: Large Photogrammetry Model All-in-One
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/](https://papernotes.org/CVPR2025/localization_slam/matrix3d_large_photogrammetry_model_all-in-one/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.07685](https://arxiv.org/abs/2502.07685)  
 **代码**: [https://nju-3dv.github.io/projects/matrix3d](https://nju-3dv.github.io/projects/matrix3d) (项目页)  

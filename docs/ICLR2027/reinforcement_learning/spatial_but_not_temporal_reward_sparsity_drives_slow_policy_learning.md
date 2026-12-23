@@ -13,8 +13,12 @@ tags:
   - "强化学习理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial But Not Temporal Reward Sparsity Drives Slow Policy Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.37882](https://arxiv.org/abs/2611.37882)  
 **OpenReview**: [https://openreview.net/forum?id=KuFXfejndl](https://openreview.net/forum?id=KuFXfejndl)  

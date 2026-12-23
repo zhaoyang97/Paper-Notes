@@ -13,8 +13,12 @@ tags:
   - "零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/color_alignment_in_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Color Alignment in Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/color_alignment_in_diffusion/](https://papernotes.org/CVPR2025/image_generation/color_alignment_in_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.06746](https://arxiv.org/abs/2503.06746)  
 **代码**: 无（未提及）  

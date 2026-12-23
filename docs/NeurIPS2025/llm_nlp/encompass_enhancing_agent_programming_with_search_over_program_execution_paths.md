@@ -13,8 +13,12 @@ tags:
   - "程序执行路径"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/encompass_enhancing_agent_programming_with_search_over_program_execution_paths/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EnCompass: Enhancing Agent Programming with Search Over Program Execution Paths
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/encompass_enhancing_agent_programming_with_search_over_program_execution_paths/](https://papernotes.org/NeurIPS2025/llm_nlp/encompass_enhancing_agent_programming_with_search_over_program_execution_paths/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.03571](https://arxiv.org/abs/2512.03571)  
 **代码**: 待确认  

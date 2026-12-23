@@ -13,8 +13,12 @@ tags:
   - "交叉注意力定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/vsc_visual_search_compositional_text-to-image_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VSC: Visual Search Compositional Text-to-Image Diffusion Model
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/vsc_visual_search_compositional_text-to-image_diffusion_model/](https://papernotes.org/ICCV2025/image_generation/vsc_visual_search_compositional_text-to-image_diffusion_model/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.01104](https://arxiv.org/abs/2505.01104)  
 **代码**: 未公开  

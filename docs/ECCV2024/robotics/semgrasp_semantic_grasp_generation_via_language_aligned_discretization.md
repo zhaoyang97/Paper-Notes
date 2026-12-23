@@ -13,8 +13,12 @@ tags:
   - "抓取表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/semgrasp_semantic_grasp_generation_via_language_aligned_discretization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemGrasp: Semantic Grasp Generation via Language Aligned Discretization
 
+**网页版**: [https://papernotes.org/ECCV2024/robotics/semgrasp_semantic_grasp_generation_via_language_aligned_discretization/](https://papernotes.org/ECCV2024/robotics/semgrasp_semantic_grasp_generation_via_language_aligned_discretization/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.03590](https://arxiv.org/abs/2404.03590)  
 **代码**: [https://kailinli.github.io/SemGrasp](https://kailinli.github.io/SemGrasp)  

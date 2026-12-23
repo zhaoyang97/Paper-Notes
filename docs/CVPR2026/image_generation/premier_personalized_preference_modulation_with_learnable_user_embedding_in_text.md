@@ -13,8 +13,12 @@ tags:
   - "离散损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/premier_personalized_preference_modulation_with_learnable_user_embedding_in_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Premier: Personalized Preference Modulation with Learnable User Embedding in Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/premier_personalized_preference_modulation_with_learnable_user_embedding_in_text/](https://papernotes.org/CVPR2026/image_generation/premier_personalized_preference_modulation_with_learnable_user_embedding_in_text/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Premier_Personalized_Preference_Modulation_with_Learnable_User_Embedding_in_Text-to-Image_CVPR_2026_paper.html)  
 **代码**: 待确认  

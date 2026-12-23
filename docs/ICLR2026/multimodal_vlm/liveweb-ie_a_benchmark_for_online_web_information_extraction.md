@@ -13,8 +13,12 @@ tags:
   - "多模态Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/liveweb-ie_a_benchmark_for_online_web_information_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveWeb-IE: A Benchmark For Online Web Information Extraction
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/liveweb-ie_a_benchmark_for_online_web_information_extraction/](https://papernotes.org/ICLR2026/multimodal_vlm/liveweb-ie_a_benchmark_for_online_web_information_extraction/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.13773](https://arxiv.org/abs/2603.13773)  
 **代码**: [GitHub](https://github.com/sbY99/LiveWeb-IE)  

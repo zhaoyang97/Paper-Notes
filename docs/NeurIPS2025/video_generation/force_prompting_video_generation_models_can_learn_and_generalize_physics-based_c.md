@@ -13,8 +13,12 @@ tags:
   - "CogVideoX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Force Prompting: Video Generation Models Can Learn and Generalize Physics-based Control Signals
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c/](https://papernotes.org/NeurIPS2025/video_generation/force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19386](https://arxiv.org/abs/2505.19386)  
 **代码**: [force-prompting.github.io](https://force-prompting.github.io/)（数据集+代码+模型权重全开源）  

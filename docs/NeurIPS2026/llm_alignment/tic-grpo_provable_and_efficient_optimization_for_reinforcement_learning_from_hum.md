@@ -13,8 +13,12 @@ tags:
   - "大模型对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIC-GRPO: Provable and Efficient Optimization for Reinforcement Learning from Human Feedback
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/](https://papernotes.org/NeurIPS2026/llm_alignment/tic-grpo_provable_and_efficient_optimization_for_reinforcement_learning_from_hum/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2508.02833](https://arxiv.org/abs/2508.02833)  
 **领域**: 大模型对齐  

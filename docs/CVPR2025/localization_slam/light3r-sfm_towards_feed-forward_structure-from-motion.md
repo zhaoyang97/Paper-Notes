@@ -13,8 +13,12 @@ tags:
   - "点图回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/light3r-sfm_towards_feed-forward_structure-from-motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Light3R-SfM: Towards Feed-forward Structure-from-Motion
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/light3r-sfm_towards_feed-forward_structure-from-motion/](https://papernotes.org/CVPR2025/localization_slam/light3r-sfm_towards_feed-forward_structure-from-motion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.14914](https://arxiv.org/abs/2501.14914)  
 **代码**: 无  

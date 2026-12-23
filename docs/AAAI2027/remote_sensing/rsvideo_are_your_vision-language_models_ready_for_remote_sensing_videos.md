@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/remote_sensing/rsvideo_are_your_vision-language_models_ready_for_remote_sensing_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?
 
+**网页版**: [https://papernotes.org/AAAI2027/remote_sensing/rsvideo_are_your_vision-language_models_ready_for_remote_sensing_videos/](https://papernotes.org/AAAI2027/remote_sensing/rsvideo_are_your_vision-language_models_ready_for_remote_sensing_videos/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2608.02039](https://arxiv.org/abs/2608.02039)  
 **论文**: [项目页](https://HongjieZhou0329.github.io/RSVideo)  

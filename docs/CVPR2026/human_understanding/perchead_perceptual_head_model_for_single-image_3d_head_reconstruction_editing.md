@@ -13,8 +13,12 @@ tags:
   - "解耦式 3D 编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PercHead: Perceptual Head Model for Single-Image 3D Head Reconstruction & Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/](https://papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Oroz_PercHead_Perceptual_Head_Model_for_Single-Image_3D_Head_Reconstruction__CVPR_2026_paper.html)  
 **代码**: https://antoniooroz.github.io/PercHead/ （项目页，含训练/推理代码与交互式 GUI）  

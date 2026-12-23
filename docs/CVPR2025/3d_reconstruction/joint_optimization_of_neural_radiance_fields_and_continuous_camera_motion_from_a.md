@@ -14,8 +14,12 @@ tags:
   - "prior-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Optimization of Neural Radiance Fields and Continuous Camera Motion from a Monocular Video
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/](https://papernotes.org/CVPR2025/3d_reconstruction/joint_optimization_of_neural_radiance_fields_and_continuous_camera_motion_from_a/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.19819](https://arxiv.org/abs/2504.19819)  
 **代码**: [HoangChuongNguyen/cope-nerf](https://github.com/HoangChuongNguyen/cope-nerf)  

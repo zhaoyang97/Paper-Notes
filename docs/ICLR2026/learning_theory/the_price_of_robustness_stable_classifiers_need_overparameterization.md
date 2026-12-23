@@ -15,8 +15,12 @@ tags:
   - "margin"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_price_of_robustness_stable_classifiers_need_overparameterization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Price of Robustness: Stable Classifiers Need Overparameterization
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_price_of_robustness_stable_classifiers_need_overparameterization/](https://papernotes.org/ICLR2026/learning_theory/the_price_of_robustness_stable_classifiers_need_overparameterization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.02806](https://arxiv.org/abs/2603.02806)  
 **代码**: 无  

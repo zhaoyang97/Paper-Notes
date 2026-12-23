@@ -13,8 +13,12 @@ tags:
   - "数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/cinetrans_learning_to_generate_videos_with_cinematic_transitions_via_masked_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CineTrans: Learning to Generate Videos with Cinematic Transitions via Masked Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/cinetrans_learning_to_generate_videos_with_cinematic_transitions_via_masked_diff/](https://papernotes.org/ICLR2026/image_generation/cinetrans_learning_to_generate_videos_with_cinematic_transitions_via_masked_diff/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=955hVLJdfP](https://openreview.net/forum?id=955hVLJdfP)  
 **代码**: [项目主页 uknowsth.github.io/CineTrans](https://uknowsth.github.io/CineTrans/)  

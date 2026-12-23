@@ -13,8 +13,12 @@ tags:
   - "开源 LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/team_anotheroption_at_semeval-2025_task_8_bridging_the_gap_between_open-source_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Team Anotheroption at SemEval-2025 Task 8: Bridging the Gap Between Open-Source and Proprietary LLMs in Table QA
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/team_anotheroption_at_semeval-2025_task_8_bridging_the_gap_between_open-source_a/](https://papernotes.org/ACL2025/llm_nlp/team_anotheroption_at_semeval-2025_task_8_bridging_the_gap_between_open-source_a/)  
 **会议**: ACL 2025 (SemEval Workshop)  
 **arXiv**: [2506.09657](https://arxiv.org/abs/2506.09657)  
 **代码**: [GitHub](https://github.com/Nickolas-option/QA_on_Tabular_Data_SemEval2025_Task8)  

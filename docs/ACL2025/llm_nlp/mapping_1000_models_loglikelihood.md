@@ -13,8 +13,12 @@ tags:
   - "benchmark prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mapping_1000_models_loglikelihood/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping 1,000+ Language Models via the Log-Likelihood Vector
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mapping_1000_models_loglikelihood/](https://papernotes.org/ACL2025/llm_nlp/mapping_1000_models_loglikelihood/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.16173](https://arxiv.org/abs/2502.16173)  
 **代码**: [https://github.com/shimo-lab/modelmap](https://github.com/shimo-lab/modelmap)  

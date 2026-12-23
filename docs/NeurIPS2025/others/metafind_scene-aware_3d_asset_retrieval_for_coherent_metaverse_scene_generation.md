@@ -12,8 +12,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/metafind_scene-aware_3d_asset_retrieval_for_coherent_metaverse_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaFind: Scene-Aware 3D Asset Retrieval for Coherent Metaverse Scene Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/metafind_scene-aware_3d_asset_retrieval_for_coherent_metaverse_scene_generation/](https://papernotes.org/NeurIPS2025/others/metafind_scene-aware_3d_asset_retrieval_for_coherent_metaverse_scene_generation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04057](https://arxiv.org/abs/2510.04057)  
 **代码**: 无  

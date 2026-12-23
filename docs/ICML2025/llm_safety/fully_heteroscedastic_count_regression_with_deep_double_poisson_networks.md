@@ -14,8 +14,12 @@ tags:
   - "分布外检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/fully_heteroscedastic_count_regression_with_deep_double_poisson_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fully Heteroscedastic Count Regression with Deep Double Poisson Networks
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/fully_heteroscedastic_count_regression_with_deep_double_poisson_networks/](https://papernotes.org/ICML2025/llm_safety/fully_heteroscedastic_count_regression_with_deep_double_poisson_networks/)  
 **会议**: ICML 2025  
 **arXiv**: [2406.09262](https://arxiv.org/abs/2406.09262)  
 **代码**: [GitHub](https://github.com/porterjenkins/deep-double-poisson)  

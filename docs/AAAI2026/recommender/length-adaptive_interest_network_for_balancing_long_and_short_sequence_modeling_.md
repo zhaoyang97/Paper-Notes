@@ -12,8 +12,12 @@ tags:
   - "长短序列建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/length-adaptive_interest_network_for_balancing_long_and_short_sequence_modeling_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Length-Adaptive Interest Network for Balancing Long and Short Sequence Modeling in CTR Prediction
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/length-adaptive_interest_network_for_balancing_long_and_short_sequence_modeling_/](https://papernotes.org/AAAI2026/recommender/length-adaptive_interest_network_for_balancing_long_and_short_sequence_modeling_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.19142](https://arxiv.org/abs/2601.19142)  
 **代码**: [FuxiCTR](https://github.com/reczoo/FuxiCTR)  

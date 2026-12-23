@@ -13,8 +13,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/spatialladder_progressive_training_for_spatial_reasoning_in_vision-language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialLadder：用渐进式训练为视觉-语言模型构建空间推理能力
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/spatialladder_progressive_training_for_spatial_reasoning_in_vision-language_mode/](https://papernotes.org/ICLR2026/vlm_reasoning/spatialladder_progressive_training_for_spatial_reasoning_in_vision-language_mode/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KtrFXlvgrK](https://openreview.net/forum?id=KtrFXlvgrK)  
 **代码**: https://github.com/ZJU-REAL/SpatialLadder  

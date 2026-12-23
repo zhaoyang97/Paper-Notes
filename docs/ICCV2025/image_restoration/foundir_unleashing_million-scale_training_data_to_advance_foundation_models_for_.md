@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/foundir_unleashing_million-scale_training_data_to_advance_foundation_models_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoundIR: Unleashing Million-scale Training Data to Advance Foundation Models for Image Restoration
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/foundir_unleashing_million-scale_training_data_to_advance_foundation_models_for_/](https://papernotes.org/ICCV2025/image_restoration/foundir_unleashing_million-scale_training_data_to_advance_foundation_models_for_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.01427](https://arxiv.org/abs/2412.01427)  
 **代码**: [项目页](https://www.foundir.net)  

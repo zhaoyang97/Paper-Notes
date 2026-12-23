@@ -13,8 +13,12 @@ tags:
   - "ASR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/confident_and_adaptive_generative_speech_recognition_via_risk_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confident and Adaptive Generative Speech Recognition via Risk Control
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/confident_and_adaptive_generative_speech_recognition_via_risk_control/](https://papernotes.org/ICLR2026/audio_speech/confident_and_adaptive_generative_speech_recognition_via_risk_control/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ck5T7QeiDh](https://openreview.net/forum?id=ck5T7QeiDh)  
 **代码**: https://github.com/amitdamritau/adaptive-ger  

@@ -13,8 +13,12 @@ tags:
   - "强化学习（GRPO）"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/controllable_logical_hypothesis_generation_for_abductive_reasoning_in_knowledge_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Logical Hypothesis Generation for Abductive Reasoning in Knowledge Graphs
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/controllable_logical_hypothesis_generation_for_abductive_reasoning_in_knowledge_/](https://papernotes.org/ICLR2026/graph_learning/controllable_logical_hypothesis_generation_for_abductive_reasoning_in_knowledge_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oTgJg0M9kY](https://openreview.net/forum?id=oTgJg0M9kY)  
 **代码**: https://github.com/HKUST-KnowComp/CtrlHGen  

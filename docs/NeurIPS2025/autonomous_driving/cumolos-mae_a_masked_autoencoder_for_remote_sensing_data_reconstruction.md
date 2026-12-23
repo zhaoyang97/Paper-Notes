@@ -13,8 +13,12 @@ tags:
   - "Monte Carlo 集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/cumolos-mae_a_masked_autoencoder_for_remote_sensing_data_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CuMoLoS-MAE: A Masked Autoencoder for Remote Sensing Data Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/cumolos-mae_a_masked_autoencoder_for_remote_sensing_data_reconstruction/](https://papernotes.org/NeurIPS2025/autonomous_driving/cumolos-mae_a_masked_autoencoder_for_remote_sensing_data_reconstruction/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2508.14957](https://arxiv.org/abs/2508.14957)  
 **代码**: 待确认  

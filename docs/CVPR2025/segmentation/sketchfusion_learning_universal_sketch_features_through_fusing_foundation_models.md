@@ -13,8 +13,12 @@ tags:
   - "频域分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/sketchfusion_learning_universal_sketch_features_through_fusing_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchFusion: Learning Universal Sketch Features through Fusing Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/sketchfusion_learning_universal_sketch_features_through_fusing_foundation_models/](https://papernotes.org/CVPR2025/segmentation/sketchfusion_learning_universal_sketch_features_through_fusing_foundation_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14129](https://arxiv.org/abs/2503.14129)  
 **代码**: 无（项目页面待发布）  

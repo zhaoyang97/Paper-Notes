@@ -13,8 +13,12 @@ tags:
   - "梯度均衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H²A²: Homogeneity-Aware and Heterogeneity-Aware Feature Perception for Unified Indoor 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/](https://papernotes.org/CVPR2026/3d_understanding/h2a2_homogeneity-aware_and_heterogeneity-aware_feature_perception_for_unified_in/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_H2A2_Homogeneity-Aware_and_Heterogeneity-Aware_Feature_Perception_for_Unified_Indoor_3D_CVPR_2026_paper.html)  
 **代码**: 无  

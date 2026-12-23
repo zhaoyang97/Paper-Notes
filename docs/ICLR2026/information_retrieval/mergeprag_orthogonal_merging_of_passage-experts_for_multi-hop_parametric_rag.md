@@ -14,8 +14,12 @@ tags:
   - "知识注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/mergeprag_orthogonal_merging_of_passage-experts_for_multi-hop_parametric_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MergePRAG: Orthogonal Merging of Passage-experts for Multi-hop Parametric RAG
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/mergeprag_orthogonal_merging_of_passage-experts_for_multi-hop_parametric_rag/](https://papernotes.org/ICLR2026/information_retrieval/mergeprag_orthogonal_merging_of_passage-experts_for_multi-hop_parametric_rag/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FSL1J2gmJV](https://openreview.net/forum?id=FSL1J2gmJV)  
 **代码**: [https://github.com/Liu-Xuebing/MhQA_hypernetwork](https://github.com/Liu-Xuebing/MhQA_hypernetwork)  

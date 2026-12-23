@@ -13,8 +13,12 @@ tags:
   - "Decision Boundary"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/few-shot_knowledge_distillation_of_llms_with_counterfactual_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Knowledge Distillation of LLMs With Counterfactual Explanations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/few-shot_knowledge_distillation_of_llms_with_counterfactual_explanations/](https://papernotes.org/NeurIPS2025/model_compression/few-shot_knowledge_distillation_of_llms_with_counterfactual_explanations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21631](https://arxiv.org/abs/2510.21631)  
 **代码**: [FaisalHamman/CoD](https://github.com/FaisalHamman/CoD)  

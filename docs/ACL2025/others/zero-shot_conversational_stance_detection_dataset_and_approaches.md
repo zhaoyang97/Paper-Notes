@@ -12,8 +12,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/zero-shot_conversational_stance_detection_dataset_and_approaches/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Conversational Stance Detection: Dataset and Approaches
 
+**网页版**: [https://papernotes.org/ACL2025/others/zero-shot_conversational_stance_detection_dataset_and_approaches/](https://papernotes.org/ACL2025/others/zero-shot_conversational_stance_detection_dataset_and_approaches/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.17693](https://arxiv.org/abs/2506.17693)  
 **代码**: [GitHub](https://github.com/whu-yzding/ZS-CSD)  

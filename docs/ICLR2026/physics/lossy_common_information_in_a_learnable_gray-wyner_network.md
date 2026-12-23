@@ -13,8 +13,12 @@ tags:
   - "可学习熵模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lossy Common Information in a Learnable Gray-Wyner Network
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/](https://papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v05SW2X3IC](https://openreview.net/forum?id=v05SW2X3IC)  
 **代码**: [github.com/adeandrade/research](https://github.com/adeandrade/research)  

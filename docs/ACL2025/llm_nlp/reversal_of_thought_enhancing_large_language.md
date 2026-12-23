@@ -13,8 +13,12 @@ tags:
   - "knowledge boundary"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/reversal_of_thought_enhancing_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reversal of Thought: Enhancing Large Language Models with Preference-Guided Reverse Reasoning Warm-up
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/reversal_of_thought_enhancing_large_language/](https://papernotes.org/ACL2025/llm_nlp/reversal_of_thought_enhancing_large_language/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.12323](https://arxiv.org/abs/2410.12323)  
 **代码**: 无  

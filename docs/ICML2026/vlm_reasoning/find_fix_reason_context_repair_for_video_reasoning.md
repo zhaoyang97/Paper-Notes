@@ -13,8 +13,12 @@ tags:
   - "时空依赖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/find_fix_reason_context_repair_for_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Find, Fix, Reason: Context Repair for Video Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/find_fix_reason_context_repair_for_video_reasoning/](https://papernotes.org/ICML2026/vlm_reasoning/find_fix_reason_context_repair_for_video_reasoning/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.16243](https://arxiv.org/abs/2604.16243)  
 **代码**: 有 (FFR, 匿名链接)  

@@ -13,8 +13,12 @@ tags:
   - "统计学习理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Price of Privacy for Language Identification and Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/](https://papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.07238](https://arxiv.org/abs/2604.07238)  
 **OpenReview**: [https://openreview.net/forum?id=tuVOBgviZm](https://openreview.net/forum?id=tuVOBgviZm)  

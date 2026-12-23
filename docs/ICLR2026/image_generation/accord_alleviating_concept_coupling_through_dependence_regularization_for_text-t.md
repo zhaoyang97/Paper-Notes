@@ -13,8 +13,12 @@ tags:
   - "即插即用损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/accord_alleviating_concept_coupling_through_dependence_regularization_for_text-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACCORD: Alleviating Concept Coupling through Dependence Regularization for Text-to-Image Diffusion Personalization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/accord_alleviating_concept_coupling_through_dependence_regularization_for_text-t/](https://papernotes.org/ICLR2026/image_generation/accord_alleviating_concept_coupling_through_dependence_regularization_for_text-t/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/antgroup/ACCORD](https://github.com/antgroup/ACCORD)  
 **领域**: 图像生成 / 扩散模型个性化  

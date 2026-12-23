@@ -12,8 +12,12 @@ tags:
   - "表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/toward_explainable_offline_rl_analyzing_representations_in_intrinsically_motivat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Intrinsic Motivation Shapes Learned Representations in Decision Transformers: A Cognitive Interpretability Analysis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/toward_explainable_offline_rl_analyzing_representations_in_intrinsically_motivat/](https://papernotes.org/NeurIPS2025/interpretability/toward_explainable_offline_rl_analyzing_representations_in_intrinsically_motivat/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.13958](https://arxiv.org/abs/2506.13958)  
 **代码**: 暂无  

@@ -13,8 +13,12 @@ tags:
   - "cultural competence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/research_borderlands_analysing_writing_across_research_cultures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Research Borderlands: Analysing Writing Across Research Cultures
 
+**网页版**: [https://papernotes.org/ACL2025/others/research_borderlands_analysing_writing_across_research_cultures/](https://papernotes.org/ACL2025/others/research_borderlands_analysing_writing_across_research_cultures/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00784](https://arxiv.org/abs/2506.00784)  
 **代码**: [shaily99/research_borderlands](https://github.com/shaily99/research_borderlands)  

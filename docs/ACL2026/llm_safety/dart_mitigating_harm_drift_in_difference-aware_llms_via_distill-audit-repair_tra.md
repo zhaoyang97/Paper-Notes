@@ -13,8 +13,12 @@ tags:
   - "过度拒绝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/dart_mitigating_harm_drift_in_difference-aware_llms_via_distill-audit-repair_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DART: Mitigating Harm Drift in Difference-Aware LLMs via Distill-Audit-Repair Training
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/dart_mitigating_harm_drift_in_difference-aware_llms_via_distill-audit-repair_tra/](https://papernotes.org/ACL2026/llm_safety/dart_mitigating_harm_drift_in_difference-aware_llms_via_distill-audit-repair_tra/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.16845](https://arxiv.org/abs/2604.16845)  
 **代码**: [GitHub](https://github.com/dart-framework)  

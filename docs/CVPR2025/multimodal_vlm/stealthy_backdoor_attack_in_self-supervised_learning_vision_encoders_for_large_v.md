@@ -13,8 +13,12 @@ tags:
   - "对抗扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/stealthy_backdoor_attack_in_self-supervised_learning_vision_encoders_for_large_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BadVision: Stealthy Backdoor Attack in Self-Supervised Learning Vision Encoders for Large Vision Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/stealthy_backdoor_attack_in_self-supervised_learning_vision_encoders_for_large_v/](https://papernotes.org/CVPR2025/multimodal_vlm/stealthy_backdoor_attack_in_self-supervised_learning_vision_encoders_for_large_v/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.18290](https://arxiv.org/abs/2502.18290)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "保守策略迭代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Credit Assignment with Resets in Language Model Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/](https://papernotes.org/NeurIPS2026/llm_reasoning/credit_assignment_with_resets_in_language_model_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.25507](https://arxiv.org/abs/2605.25507)  
 **领域**: Reasoning  

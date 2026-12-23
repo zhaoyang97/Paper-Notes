@@ -13,8 +13,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/beyond_top_activations_efficient_and_reliable_crowdsourced_evaluation_of_automat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Top Activations: Efficient and Reliable Crowdsourced Evaluation of Automated Interpretability
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/beyond_top_activations_efficient_and_reliable_crowdsourced_evaluation_of_automat/](https://papernotes.org/CVPR2026/interpretability/beyond_top_activations_efficient_and_reliable_crowdsourced_evaluation_of_automat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Oikarinen_Beyond_Top_Activations_Efficient_and_Reliable_Crowdsourced_Evaluation_of_Automated_CVPR_2026_paper.html)  
 **代码**: https://github.com/Trustworthy-MLLab/Efficient-Interpretability-Eval  

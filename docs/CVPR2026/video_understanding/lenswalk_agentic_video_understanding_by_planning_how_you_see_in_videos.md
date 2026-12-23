@@ -13,8 +13,12 @@ tags:
   - "工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/lenswalk_agentic_video_understanding_by_planning_how_you_see_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LensWalk: Agentic Video Understanding by Planning How You See in Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/lenswalk_agentic_video_understanding_by_planning_how_you_see_in_videos/](https://papernotes.org/CVPR2026/video_understanding/lenswalk_agentic_video_understanding_by_planning_how_you_see_in_videos/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24558](https://arxiv.org/abs/2603.24558)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "视觉-语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/irgpt_understanding_real-world_infrared_image_with_bi-cross-modal_curriculum_on_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IRGPT: Understanding Real-world Infrared Image with Bi-cross-modal Curriculum on Large-scale Benchmark
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/irgpt_understanding_real-world_infrared_image_with_bi-cross-modal_curriculum_on_/](https://papernotes.org/ICCV2025/image_generation/irgpt_understanding_real-world_infrared_image_with_bi-cross-modal_curriculum_on_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.14449](https://arxiv.org/abs/2507.14449)  
 **代码**: 数据集已开源  

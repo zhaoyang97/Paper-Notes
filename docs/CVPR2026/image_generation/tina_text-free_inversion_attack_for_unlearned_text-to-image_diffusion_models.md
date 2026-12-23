@@ -13,7 +13,12 @@ tags:
   - "Adversarial Attack"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TINA: Text-Free Inversion Attack for Unlearned Text-to-Image Diffusion Models
+
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/tina_text-free_inversion_attack_for_unlearned_text-to-image_diffusion_models/)  
 
 ## 基本信息
 

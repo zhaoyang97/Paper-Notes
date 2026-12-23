@@ -13,8 +13,12 @@ tags:
   - "鲁棒语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/clp_a_real-world_dataset_of_contaminated_lens_protectors_for_robust_semantic_seg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLP: A Real-World Dataset of Contaminated Lens Protectors for Robust Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/clp_a_real-world_dataset_of_contaminated_lens_protectors_for_robust_semantic_seg/](https://papernotes.org/CVPR2026/segmentation/clp_a_real-world_dataset_of_contaminated_lens_protectors_for_robust_semantic_seg/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_CLP_A_Real-World_Dataset_of_Contaminated_Lens_Protectors_for_Robust_CVPR_2026_paper.html)  
 **代码**: https://clp-dataset.github.io （项目页）  

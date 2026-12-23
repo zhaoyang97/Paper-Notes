@@ -13,8 +13,12 @@ tags:
   - "planning logic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/metro_towards_strategy_induction_from_expert_dialogue_transcripts_for_non-collab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metro: Towards Strategy Induction from Expert Dialogue Transcripts for Non-collaborative Dialogues
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/metro_towards_strategy_induction_from_expert_dialogue_transcripts_for_non-collab/](https://papernotes.org/ACL2026/llm_nlp/metro_towards_strategy_induction_from_expert_dialogue_transcripts_for_non-collab/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.11427](https://arxiv.org/abs/2604.11427)  
 **代码**: https://github.com/Humphrey-0125/METRO (有)  

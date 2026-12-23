@@ -13,8 +13,12 @@ tags:
   - "黎曼优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized-CVO: Fast and Correspondence-Free Local Point Cloud Registration with Second Order Riemannian Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/](https://papernotes.org/CVPR2026/localization_slam/generalized-cvo_fast_and_correspondence-free_local_point_cloud_registration_with/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Generalized-CVO_Fast_and_Correspondence-Free_Local_Point_Cloud_Registration_with_Second_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://sites.google.com/tri.global/gcvo）  

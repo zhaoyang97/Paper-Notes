@@ -12,8 +12,12 @@ tags:
   - "结构化推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/ams-io-bench_and_ams-io-agent_benchmarking_and_structured_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMS-IO-Bench and AMS-IO-Agent: Benchmarking and Structured Reasoning for Analog and Mixed-Signal Integrated Circuit Input/Output Design
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/ams-io-bench_and_ams-io-agent_benchmarking_and_structured_re/](https://papernotes.org/AAAI2026/llm_agent/ams-io-bench_and_ams-io-agent_benchmarking_and_structured_re/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.21613v1](https://arxiv.org/abs/2512.21613v1)  
 **代码**: [https://github.com/Arcadia-1/AMS-IO-Agent](https://github.com/Arcadia-1/AMS-IO-Agent) / [https://github.com/Arcadia-1/AMS-IO-Bench](https://github.com/Arcadia-1/AMS-IO-Bench)  

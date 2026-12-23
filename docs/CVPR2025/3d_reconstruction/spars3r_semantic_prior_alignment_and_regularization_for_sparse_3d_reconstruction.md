@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPARS3R: Semantic Prior Alignment and Regularization for Sparse 3D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/spars3r_semantic_prior_alignment_and_regularization_for_sparse_3d_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.12592](https://arxiv.org/abs/2411.12592)  
 **代码**: [github](https://github.com/snldmt/SPARS3R)  

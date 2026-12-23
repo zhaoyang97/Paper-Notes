@@ -12,8 +12,12 @@ tags:
   - "多智能体协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/comind_towards_community-driven_agents_for_machine_learning_engineering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMind: Towards Community-Driven Agents for Machine Learning Engineering
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/comind_towards_community-driven_agents_for_machine_learning_engineering/](https://papernotes.org/ICLR2026/llm_agent/comind_towards_community-driven_agents_for_machine_learning_engineering/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.20640](https://arxiv.org/abs/2506.20640)  
 **代码**: [https://github.com/comind-ml/CoMind](https://github.com/comind-ml/CoMind)  

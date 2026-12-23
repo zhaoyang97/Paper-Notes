@@ -13,8 +13,12 @@ tags:
   - "partial detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/from_judgment_to_interference_early_stopping_llm_harmful_outputs_via_streaming_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Judgment to Interference: Early Stopping LLM Harmful Outputs via Streaming Content Monitoring
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/from_judgment_to_interference_early_stopping_llm_harmful_outputs_via_streaming_c/](https://papernotes.org/NeurIPS2025/llm_alignment/from_judgment_to_interference_early_stopping_llm_harmful_outputs_via_streaming_c/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09996](https://arxiv.org/abs/2506.09996)  
 **代码**: [Project](https://liesy.github.io/SCM)  

@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_reasoning/osrcir_reflective_cot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reason-before-Retrieve: One-Stage Reflective Chain-of-Thoughts for Training-Free Zero-Shot Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_reasoning/osrcir_reflective_cot/](https://papernotes.org/CVPR2025/llm_reasoning/osrcir_reflective_cot/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.11077](https://arxiv.org/abs/2412.11077)  
 **代码**: [https://github.com/Pter61/osrcir2024/](https://github.com/Pter61/osrcir2024/)  

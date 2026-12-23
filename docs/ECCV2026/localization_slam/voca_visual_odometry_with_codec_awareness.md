@@ -13,8 +13,12 @@ tags:
   - "码流感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/voca_visual_odometry_with_codec_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VOCA: Visual Odometry with Codec Awareness
 
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/voca_visual_odometry_with_codec_awareness/](https://papernotes.org/ECCV2026/localization_slam/voca_visual_odometry_with_codec_awareness/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00189](https://arxiv.org/abs/2607.00189)  
 **代码**: 无（项目页面 [https://tum-vision.github.io/voca](https://tum-vision.github.io/voca)）  

@@ -13,8 +13,12 @@ tags:
   - "高阶推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/centaureval_benchmarking_human-in-the-loop_value_in_agentic_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CentaurEval: Benchmarking Human-in-the-Loop Value in Agentic Coding
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/centaureval_benchmarking_human-in-the-loop_value_in_agentic_coding/](https://papernotes.org/ICML2026/code_intelligence/centaureval_benchmarking_human-in-the-loop_value_in_agentic_coding/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.04111](https://arxiv.org/abs/2512.04111)  
 **代码**: 有 (开源评测工具包 + 450 任务数据集)  

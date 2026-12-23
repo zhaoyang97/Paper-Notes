@@ -13,8 +13,12 @@ tags:
   - "医学图像分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/vq-seg_vector-quantized_token_perturbation_for_semi-supervised_medical_image_seg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VQ-Seg: Vector-Quantized Token Perturbation for Semi-Supervised Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/vq-seg_vector-quantized_token_perturbation_for_semi-supervised_medical_image_seg/](https://papernotes.org/NeurIPS2025/medical_imaging/vq-seg_vector-quantized_token_perturbation_for_semi-supervised_medical_image_seg/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.10124](https://arxiv.org/abs/2601.10124)  
 **代码**: [GitHub](https://github.com/script-Yang/VQ-Seg)  

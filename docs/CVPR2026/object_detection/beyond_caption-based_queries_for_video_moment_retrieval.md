@@ -13,8 +13,12 @@ tags:
   - "查询欠规范化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/beyond_caption-based_queries_for_video_moment_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Caption-Based Queries for Video Moment Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/beyond_caption-based_queries_for_video_moment_retrieval/](https://papernotes.org/CVPR2026/object_detection/beyond_caption-based_queries_for_video_moment_retrieval/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02363](https://arxiv.org/abs/2603.02363)  
 **代码**: 有（项目主页提供代码、模型和数据）  

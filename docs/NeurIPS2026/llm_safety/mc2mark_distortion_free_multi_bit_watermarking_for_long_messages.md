@@ -13,8 +13,12 @@ tags:
   - "证据累积解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MC2Mark: Distortion-Free Multi-Bit Watermarking for Long Messages
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/](https://papernotes.org/NeurIPS2026/llm_safety/mc2mark_distortion_free_multi_bit_watermarking_for_long_messages/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.14030](https://arxiv.org/abs/2602.14030)  
 **代码**: [https://github.com/cedrus/MC2Mark](https://github.com/cedrus/MC2Mark)  

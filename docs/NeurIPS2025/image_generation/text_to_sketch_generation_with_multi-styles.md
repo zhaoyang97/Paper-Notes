@@ -13,8 +13,12 @@ tags:
   - "AdaIN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/text_to_sketch_generation_with_multi-styles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text to Sketch Generation with Multi-Styles
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/text_to_sketch_generation_with_multi-styles/](https://papernotes.org/NeurIPS2025/image_generation/text_to_sketch_generation_with_multi-styles/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04123](https://arxiv.org/abs/2511.04123)  
 **代码**: [GitHub](https://github.com/CMACH508/M3S)  

@@ -13,8 +13,12 @@ tags:
   - "先天性心脏病"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/auto-ta_towards_scalable_automated_thematic_analysis_ta_via_multi-agent_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-TA: Towards Scalable Automated Thematic Analysis (TA) via Multi-Agent Large Language Models with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/auto-ta_towards_scalable_automated_thematic_analysis_ta_via_multi-agent_large_la/](https://papernotes.org/ACL2025/llm_agent/auto-ta_towards_scalable_automated_thematic_analysis_ta_via_multi-agent_large_la/)  
 **会议**: ACL 2025 (SRW)  
 **arXiv**: [2506.23998](https://arxiv.org/abs/2506.23998)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "顶点剥离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/constant-factor_local_approximation_for_bipartite_densest_subgraph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constant-Factor Local Approximation for Bipartite Densest Subgraph
 
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/constant-factor_local_approximation_for_bipartite_densest_subgraph/](https://papernotes.org/ICLR2027/graph_learning/constant-factor_local_approximation_for_bipartite_densest_subgraph/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.24114](https://arxiv.org/abs/2610.24114)  
 **OpenReview**: [https://openreview.net/forum?id=hPahHuurCE](https://openreview.net/forum?id=hPahHuurCE)  

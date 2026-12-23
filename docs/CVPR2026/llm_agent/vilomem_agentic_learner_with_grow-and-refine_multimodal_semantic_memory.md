@@ -13,8 +13,12 @@ tags:
   - "终身学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/vilomem_agentic_learner_with_grow-and-refine_multimodal_semantic_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViLoMem: Agentic Learner with Grow-and-Refine Multimodal Semantic Memory
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/vilomem_agentic_learner_with_grow-and-refine_multimodal_semantic_memory/](https://papernotes.org/CVPR2026/llm_agent/vilomem_agentic_learner_with_grow-and-refine_multimodal_semantic_memory/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bo_ViLoMem_Agentic_Learner_with_Grow-and-Refine_Multimodal_Semantic_Memory_CVPR_2026_paper.html)  
 **代码**: 项目页 https://weihao-bo.github.io/ViLoMeo-page/ （未明确开源仓库）  

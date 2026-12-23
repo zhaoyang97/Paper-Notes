@@ -13,8 +13,12 @@ tags:
   - "无量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/continuous_visual_autoregressive_generation_via_score_maximization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Visual Autoregressive Generation via Score Maximization
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/continuous_visual_autoregressive_generation_via_score_maximization/](https://papernotes.org/ICML2025/image_generation/continuous_visual_autoregressive_generation_via_score_maximization/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.07812](https://arxiv.org/abs/2505.07812)  
 **代码**: [GitHub](https://github.com/shaochenze/EAR)  

@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dynamic_motion_blending_for_versatile_motion_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Motion Blending for Versatile Motion Editing (MotionReFit)
+
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dynamic_motion_blending_for_versatile_motion_editing/](https://papernotes.org/CVPR2025/image_generation/dynamic_motion_blending_for_versatile_motion_editing/)  
 
 ## 一句话总结
 

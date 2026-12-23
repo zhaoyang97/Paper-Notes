@@ -13,8 +13,12 @@ tags:
   - "场景更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/changes_in_real_time_online_scene_change_detection_with_multi-view_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Changes in Real Time: Online Scene Change Detection with Multi-View Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/changes_in_real_time_online_scene_change_detection_with_multi-view_fusion/](https://papernotes.org/CVPR2026/3d_understanding/changes_in_real_time_online_scene_change_detection_with_multi-view_fusion/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.12370](https://arxiv.org/abs/2511.12370)  
 **代码**: [https://chumsy0725.github.io/O-SCD/](https://chumsy0725.github.io/O-SCD/)  

@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/beyond_retraining_free_moe_compression_a_cost_normalized_1463/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Retraining-Free MoE Compression: A Cost-Normalized Study of Post-Compression Adjustment
 
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/beyond_retraining_free_moe_compression_a_cost_normalized_1463/](https://papernotes.org/EMNLP2026/model_compression/beyond_retraining_free_moe_compression_a_cost_normalized_1463/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1463/)  
 **代码**: [https://aidaslab.github.io/Post-Compression-Adjustment/](https://aidaslab.github.io/Post-Compression-Adjustment/)  

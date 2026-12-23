@@ -13,8 +13,12 @@ tags:
   - "GAN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/dual-expert_consistency_model_for_efficient_and_high-quality_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Expert Consistency Model for Efficient and High-Quality Video Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/dual-expert_consistency_model_for_efficient_and_high-quality_video_generation/](https://papernotes.org/ICCV2025/video_generation/dual-expert_consistency_model_for_efficient_and_high-quality_video_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.03123](https://arxiv.org/abs/2506.03123)  
 **代码**: [GitHub](https://github.com/Vchitect/DCM)  

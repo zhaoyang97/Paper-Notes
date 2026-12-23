@@ -13,8 +13,12 @@ tags:
   - "架构扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth-Recurrent Attention Mixtures: Giving Latent Reasoning the Attention it Deserves
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/](https://papernotes.org/NeurIPS2026/llm_reasoning/depth_recurrent_attention_mixtures_giving_latent_reasoning_the_attention_it_dese/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.21582](https://arxiv.org/abs/2601.21582)  
 **领域**: Reasoning  

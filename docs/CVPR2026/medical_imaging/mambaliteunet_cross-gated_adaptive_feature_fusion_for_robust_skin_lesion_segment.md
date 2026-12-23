@@ -13,8 +13,12 @@ tags:
   - "自适应特征融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/mambaliteunet_cross-gated_adaptive_feature_fusion_for_robust_skin_lesion_segment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaLiteUNet: Cross-Gated Adaptive Feature Fusion for Robust Skin Lesion Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/mambaliteunet_cross-gated_adaptive_feature_fusion_for_robust_skin_lesion_segment/](https://papernotes.org/CVPR2026/medical_imaging/mambaliteunet_cross-gated_adaptive_feature_fusion_for_robust_skin_lesion_segment/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.20286](https://arxiv.org/abs/2604.20286)  
 **代码**: https://github.com/maklachur/MambaLiteUNet (有)  

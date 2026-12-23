@@ -13,8 +13,12 @@ tags:
   - "硬负样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Fine-Grained Visual Discrepancies: Mitigating Multimodal Hallucinations via In-Context Visual Contrastive Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/hallucination/learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat/](https://papernotes.org/ICML2026/hallucination/learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31312](https://arxiv.org/abs/2605.31312)  
 **代码**: https://github.com/OPPO-Mente-Lab/IC-VCO (有)  

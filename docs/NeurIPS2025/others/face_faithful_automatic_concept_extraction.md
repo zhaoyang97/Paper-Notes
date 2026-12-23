@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/face_faithful_automatic_concept_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FACE: Faithful Automatic Concept Extraction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/face_faithful_automatic_concept_extraction/](https://papernotes.org/NeurIPS2025/others/face_faithful_automatic_concept_extraction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11675](https://arxiv.org/abs/2510.11675)  
 **代码**: [GitHub](https://github.com/dipkamal/FACE)  

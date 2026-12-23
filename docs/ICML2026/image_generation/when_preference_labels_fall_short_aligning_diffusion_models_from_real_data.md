@@ -12,8 +12,12 @@ tags:
   - "数据策展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/when_preference_labels_fall_short_aligning_diffusion_models_from_real_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Preference Labels Fall Short: Aligning Diffusion Models from Real Data
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/when_preference_labels_fall_short_aligning_diffusion_models_from_real_data/](https://papernotes.org/ICML2026/image_generation/when_preference_labels_fall_short_aligning_diffusion_models_from_real_data/)  
 **会议**: ICML2026  
 **arXiv**: [2605.19839](https://arxiv.org/abs/2605.19839)  
 **代码**: https://cwyxx.github.io/RealAlign  

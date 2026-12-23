@@ -13,8 +13,12 @@ tags:
   - "VLM效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/vlm-pruner_buffering_for_spatial_sparsity_in_an_efficient_vlm_centrifugal_token_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM-Pruner: Buffering for Spatial Sparsity in an Efficient VLM Centrifugal Token Pruning Paradigm
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/vlm-pruner_buffering_for_spatial_sparsity_in_an_efficient_vlm_centrifugal_token_/](https://papernotes.org/CVPR2026/vlm_efficiency/vlm-pruner_buffering_for_spatial_sparsity_in_an_efficient_vlm_centrifugal_token_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.02700](https://arxiv.org/abs/2512.02700)  
 **代码**: [https://github.com/Casey-bit/VLMPruner](https://github.com/Casey-bit/VLMPruner)  

@@ -13,8 +13,12 @@ tags:
   - "零样本视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/pyratok_language-aligned_pyramidal_tokenizer_for_video_understanding_and_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PyraTok: Language-Aligned Pyramidal Tokenizer for Video Understanding and Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/pyratok_language-aligned_pyramidal_tokenizer_for_video_understanding_and_generat/](https://papernotes.org/CVPR2026/video_understanding/pyratok_language-aligned_pyramidal_tokenizer_for_video_understanding_and_generat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Susladkar_PyraTok_Language-Aligned_Pyramidal_Tokenizer_for_Video_Understanding_and_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认（项目页 https://plan-lab.github.io/pyratok ）  

@@ -13,8 +13,12 @@ tags:
   - "Wasserstein正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diversegrpo_mitigating_mode_collapse_in_image_generation_via_diversity-aware_grp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiverseGRPO: Mitigating Mode Collapse in Image Generation via Diversity-Aware GRPO
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diversegrpo_mitigating_mode_collapse_in_image_generation_via_diversity-aware_grp/](https://papernotes.org/CVPR2026/image_generation/diversegrpo_mitigating_mode_collapse_in_image_generation_via_diversity-aware_grp/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_DiverseGRPO_Mitigating_Mode_Collapse_in_Image_Generation_via_Diversity-Aware_GRPO_CVPR_2026_paper.html)  
 **代码**: 论文仅给出 Project Page，未公开明确仓库链接（待确认）  

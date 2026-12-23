@@ -13,8 +13,12 @@ tags:
   - "人格检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/from_classification_to_ranking_enhancing_llm_reasoning_capabilities_for_mbti_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Classification to Ranking: Enhancing LLM Reasoning for MBTI Personality Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/from_classification_to_ranking_enhancing_llm_reasoning_capabilities_for_mbti_per/](https://papernotes.org/AAAI2026/llm_reasoning/from_classification_to_ranking_enhancing_llm_reasoning_capabilities_for_mbti_per/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.18582](https://arxiv.org/abs/2601.18582)  
 **代码**: 无  

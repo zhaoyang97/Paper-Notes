@@ -13,8 +13,12 @@ tags:
   - "边界感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/explainable_forensics_of_manipulated_segments_in_untrimmed_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explainable Forensics of Manipulated Segments in Untrimmed Long Videos
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/explainable_forensics_of_manipulated_segments_in_untrimmed_long_videos/](https://papernotes.org/ICML2026/video_generation/explainable_forensics_of_manipulated_segments_in_untrimmed_long_videos/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02402](https://arxiv.org/abs/2606.02402)  
 **代码**: 待确认  

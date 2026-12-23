@@ -13,8 +13,12 @@ tags:
   - "模仿学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/wavelet_policy_lifting_scheme_for_policy_learning_in_long-horizon_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wavelet Policy: Lifting Scheme for Policy Learning in Long-Horizon Tasks
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/wavelet_policy_lifting_scheme_for_policy_learning_in_long-horizon_tasks/](https://papernotes.org/ICCV2025/autonomous_driving/wavelet_policy_lifting_scheme_for_policy_learning_in_long-horizon_tasks/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04331](https://arxiv.org/abs/2507.04331)  
 **代码**: [https://hhuang-code.github.io/wavelet_policy/](https://hhuang-code.github.io/wavelet_policy/)  

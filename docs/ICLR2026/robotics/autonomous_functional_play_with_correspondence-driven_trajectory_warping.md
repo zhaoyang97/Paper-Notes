@@ -13,8 +13,12 @@ tags:
   - "VLM 引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/autonomous_functional_play_with_correspondence-driven_trajectory_warping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autonomous Functional Play with Correspondence-Driven Trajectory Warping
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/autonomous_functional_play_with_correspondence-driven_trajectory_warping/](https://papernotes.org/ICLR2026/robotics/autonomous_functional_play_with_correspondence-driven_trajectory_warping/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FqDmvMZish](https://openreview.net/forum?id=FqDmvMZish)  
 **代码**: 项目页 https://tether-research.github.io  

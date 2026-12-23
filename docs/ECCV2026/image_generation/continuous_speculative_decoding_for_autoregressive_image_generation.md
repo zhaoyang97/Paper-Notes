@@ -13,8 +13,12 @@ tags:
   - "连续分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/continuous_speculative_decoding_for_autoregressive_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Speculative Decoding for Autoregressive Image Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/continuous_speculative_decoding_for_autoregressive_image_generation/](https://papernotes.org/ECCV2026/image_generation/continuous_speculative_decoding_for_autoregressive_image_generation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2411.11925](https://arxiv.org/abs/2411.11925)  
 **代码**: 无  

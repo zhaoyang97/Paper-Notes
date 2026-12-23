@@ -13,8 +13,12 @@ tags:
   - "少数类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/improving_diffusion_models_for_class-imbalanced_training_data_via_capacity_manip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Diffusion Models for Class-imbalanced Training Data via Capacity Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/improving_diffusion_models_for_class-imbalanced_training_data_via_capacity_manip/](https://papernotes.org/ICLR2026/image_generation/improving_diffusion_models_for_class-imbalanced_training_data_via_capacity_manip/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Feng-Hong/ImbDiff-CM](https://github.com/Feng-Hong/ImbDiff-CM)  
 **领域**: 图像生成 / 扩散模型 / 长尾不均衡学习  

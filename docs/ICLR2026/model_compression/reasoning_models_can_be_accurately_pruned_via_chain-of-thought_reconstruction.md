@@ -13,8 +13,12 @@ tags:
   - "one-shot 剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/reasoning_models_can_be_accurately_pruned_via_chain-of-thought_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Models Can be Accurately Pruned Via Chain-of-Thought Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/reasoning_models_can_be_accurately_pruned_via_chain-of-thought_reconstruction/](https://papernotes.org/ICLR2026/model_compression/reasoning_models_can_be_accurately_pruned_via_chain-of-thought_reconstruction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tyGfwG6xTh](https://openreview.net/forum?id=tyGfwG6xTh)  
 **代码**: https://github.com/RyanLucas3/Reasoning-Aware-Compression  

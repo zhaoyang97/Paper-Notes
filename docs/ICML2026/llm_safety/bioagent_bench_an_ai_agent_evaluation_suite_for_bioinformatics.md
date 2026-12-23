@@ -12,8 +12,12 @@ tags:
   - "鲁棒性扰动测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/bioagent_bench_an_ai_agent_evaluation_suite_for_bioinformatics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioAgent Bench: An AI Agent Evaluation Suite for Bioinformatics
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/bioagent_bench_an_ai_agent_evaluation_suite_for_bioinformatics/](https://papernotes.org/ICML2026/llm_safety/bioagent_bench_an_ai_agent_evaluation_suite_for_bioinformatics/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21800](https://arxiv.org/abs/2601.21800)  
 **代码**: https://github.com/bioagent-bench/bioagent-bench  

@@ -12,8 +12,12 @@ tags:
   - "MCTS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/deadline-aware_energy-efficient_control_of_domestic_immersion_hot_water_heater/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deadline-Aware, Energy-Efficient Control of Domestic Immersion Hot Water Heaters
 
+**网页版**: [https://papernotes.org/AAAI2026/others/deadline-aware_energy-efficient_control_of_domestic_immersion_hot_water_heater/](https://papernotes.org/AAAI2026/others/deadline-aware_energy-efficient_control_of_domestic_immersion_hot_water_heater/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.18123](https://arxiv.org/abs/2601.18123)  
 **代码**: 无  

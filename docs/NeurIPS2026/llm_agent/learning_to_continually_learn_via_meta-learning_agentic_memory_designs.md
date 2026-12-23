@@ -13,8 +13,12 @@ tags:
   - "自动化架构设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Continually Learn via Meta-learning Agentic Memory Designs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/](https://papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.07755](https://arxiv.org/abs/2602.07755)  
 **代码**: [https://github.com/zksha/alma](https://github.com/zksha/alma)  

@@ -14,8 +14,12 @@ tags:
   - "编码变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/the_four_color_theorem_for_cell_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Four Color Theorem for Cell Instance Segmentation
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/the_four_color_theorem_for_cell_instance_segmentation/](https://papernotes.org/ICML2025/medical_imaging/the_four_color_theorem_for_cell_instance_segmentation/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.09724](https://arxiv.org/abs/2506.09724)  
 **代码**: [GitHub](https://github.com/zhangye-zoe/FCIS)  

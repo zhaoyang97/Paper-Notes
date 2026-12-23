@@ -13,8 +13,12 @@ tags:
   - "实时编解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/elic_efficient_lidar_geometry_compression_via_cross-bit-depth_feature_propagatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELiC: Efficient LiDAR Geometry Compression via Cross-Bit-depth Feature Propagation and Bag-of-Encoders
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/elic_efficient_lidar_geometry_compression_via_cross-bit-depth_feature_propagatio/](https://papernotes.org/CVPR2026/autonomous_driving/elic_efficient_lidar_geometry_compression_via_cross-bit-depth_feature_propagatio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.14070](https://arxiv.org/abs/2511.14070)  
 **代码**: https://github.com/moolgom/ELiCv1 (有)  

@@ -13,8 +13,12 @@ tags:
   - "激活度量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/activation_matters_test-time_activated_negative_labels_for_ood_detection_with_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Activation Matters: Test-time Activated Negative Labels for OOD Detection with Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/activation_matters_test-time_activated_negative_labels_for_ood_detection_with_vi/](https://papernotes.org/CVPR2026/multimodal_vlm/activation_matters_test-time_activated_negative_labels_for_ood_detection_with_vi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25250](https://arxiv.org/abs/2603.25250)  
 **代码**: [GitHub](https://github.com/YBZh/OpenOOD-VLM)  

@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/ccfqa_a_benchmark_for_cross-lingual_and_cross-modal_speech_and_text_factuality_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CCFQA: A Benchmark for Cross-Lingual and Cross-Modal Speech and Text Factuality Evaluation
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/ccfqa_a_benchmark_for_cross-lingual_and_cross-modal_speech_and_text_factuality_e/](https://papernotes.org/AAAI2026/audio_speech/ccfqa_a_benchmark_for_cross-lingual_and_cross-modal_speech_and_text_factuality_e/)  
 **会议**: AAAI2026  
 **arXiv**: [2508.07295](https://arxiv.org/abs/2508.07295)  
 **代码**: [yxduir/ccfqa](https://github.com/yxduir/ccfqa)  

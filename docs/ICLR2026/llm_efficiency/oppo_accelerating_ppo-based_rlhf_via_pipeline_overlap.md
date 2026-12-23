@@ -13,8 +13,12 @@ tags:
   - "训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/oppo_accelerating_ppo-based_rlhf_via_pipeline_overlap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OPPO: Accelerating PPO-based RLHF via Pipeline Overlap
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/oppo_accelerating_ppo-based_rlhf_via_pipeline_overlap/](https://papernotes.org/ICLR2026/llm_efficiency/oppo_accelerating_ppo-based_rlhf_via_pipeline_overlap/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=31Mr6wLBeF](https://openreview.net/forum?id=31Mr6wLBeF)  
 **代码**: 待确认  

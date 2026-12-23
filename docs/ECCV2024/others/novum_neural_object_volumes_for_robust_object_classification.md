@@ -13,8 +13,12 @@ tags:
   - "OOD泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NOVUM: Neural Object Volumes for Robust Object Classification
 
+**网页版**: [https://papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/](https://papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/)  
 **会议**: ECCV2024  
 **arXiv**: [2305.14668](https://arxiv.org/abs/2305.14668)  
 **代码**: [https://github.com/GenIntel/NOVUM](https://github.com/GenIntel/NOVUM)  

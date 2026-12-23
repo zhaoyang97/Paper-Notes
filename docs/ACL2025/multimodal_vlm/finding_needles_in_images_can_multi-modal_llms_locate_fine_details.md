@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/finding_needles_in_images_can_multi-modal_llms_locate_fine_details/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding Needles in Images: Can Multi-modal LLMs Locate Fine Details?
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/finding_needles_in_images_can_multi-modal_llms_locate_fine_details/](https://papernotes.org/ACL2025/multimodal_vlm/finding_needles_in_images_can_multi-modal_llms_locate_fine_details/)  
 **会议**: ACL 2025  
 **arXiv**: [2508.05053](https://arxiv.org/abs/2508.05053)  
 **代码**: 无  

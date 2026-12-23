@@ -13,8 +13,12 @@ tags:
   - "药物发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/sigmadock_untwisting_molecular_docking_with_fragment-based_se3_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SigmaDock: Untwisting Molecular Docking with Fragment-Based SE(3) Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/sigmadock_untwisting_molecular_docking_with_fragment-based_se3_diffusion/](https://papernotes.org/ICLR2026/computational_biology/sigmadock_untwisting_molecular_docking_with_fragment-based_se3_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vgm77U4ojX](https://openreview.net/forum?id=Vgm77U4ojX)  
 **领域**: 计算生物 / 扩散模型 / 分子对接  

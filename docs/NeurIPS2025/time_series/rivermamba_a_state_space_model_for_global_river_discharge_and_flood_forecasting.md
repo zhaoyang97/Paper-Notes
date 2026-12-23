@@ -14,8 +14,12 @@ tags:
   - "GloFAS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/rivermamba_a_state_space_model_for_global_river_discharge_and_flood_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RiverMamba: A State Space Model for Global River Discharge and Flood Forecasting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/rivermamba_a_state_space_model_for_global_river_discharge_and_flood_forecasting/](https://papernotes.org/NeurIPS2025/time_series/rivermamba_a_state_space_model_for_global_river_discharge_and_flood_forecasting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22535](https://arxiv.org/abs/2505.22535)  
 **代码**: [Project](https://hakamshams.github.io/RiverMamba)  

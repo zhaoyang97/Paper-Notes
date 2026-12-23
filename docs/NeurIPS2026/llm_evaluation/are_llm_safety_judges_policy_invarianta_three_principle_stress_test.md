@@ -13,8 +13,12 @@ tags:
   - "压力测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are LLM Safety Judges Policy-Invariant? A Three-Principle Stress-Test
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/](https://papernotes.org/NeurIPS2026/llm_evaluation/are_llm_safety_judges_policy_invarianta_three_principle_stress_test/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06161](https://arxiv.org/abs/2605.06161)  
 **代码**: [https://github.com/wengshihao/policy-invariance-judge](https://github.com/wengshihao/policy-invariance-judge)  

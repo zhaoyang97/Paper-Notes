@@ -13,8 +13,12 @@ tags:
   - "采样引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/syncphony_synchronized_audio-to-video_generation_with_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Syncphony: 用扩散 Transformer 实现音画同步的音频到视频生成
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/syncphony_synchronized_audio-to-video_generation_with_diffusion_transformers/](https://papernotes.org/ICLR2026/video_generation/syncphony_synchronized_audio-to-video_generation_with_diffusion_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sG8dGZMaub](https://openreview.net/forum?id=sG8dGZMaub)  
 **代码**: 项目页 https://jibin86.github.io/syncphony_project_page （承诺开源代码、模型与评测工具）  

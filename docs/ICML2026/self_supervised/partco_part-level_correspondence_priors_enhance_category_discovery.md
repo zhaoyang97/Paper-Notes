@@ -12,8 +12,12 @@ tags:
   - "部分级对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/partco_part-level_correspondence_priors_enhance_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PartCo: Part-Level Correspondence Priors Enhance Category Discovery
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/partco_part-level_correspondence_priors_enhance_category_discovery/](https://papernotes.org/ICML2026/self_supervised/partco_part-level_correspondence_priors_enhance_category_discovery/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.22769](https://arxiv.org/abs/2509.22769)  
 **代码**: 待确认  

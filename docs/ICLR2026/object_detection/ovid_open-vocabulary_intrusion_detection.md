@@ -13,8 +13,12 @@ tags:
   - "记忆门控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/ovid_open-vocabulary_intrusion_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OVID: Open-Vocabulary Intrusion Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/ovid_open-vocabulary_intrusion_detection/](https://papernotes.org/ICLR2026/object_detection/ovid_open-vocabulary_intrusion_detection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=msFFC14G9i](https://openreview.net/forum?id=msFFC14G9i)  
 **代码**: 待确认  

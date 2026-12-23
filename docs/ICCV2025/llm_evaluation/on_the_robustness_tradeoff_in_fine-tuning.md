@@ -13,8 +13,12 @@ tags:
   - "OOD鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/on_the_robustness_tradeoff_in_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Robustness Tradeoff in Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/on_the_robustness_tradeoff_in_fine-tuning/](https://papernotes.org/ICCV2025/llm_evaluation/on_the_robustness_tradeoff_in_fine-tuning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14836](https://arxiv.org/abs/2503.14836)  
 **代码**: [https://github.com/kyangl/robustness-finetuning](https://github.com/kyangl/robustness-finetuning)  

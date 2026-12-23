@@ -13,8 +13,12 @@ tags:
   - "感知结构化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/seeing_what_matters_visual_preference_policy_optimization_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing What Matters: Visual Preference Policy Optimization for Visual Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/seeing_what_matters_visual_preference_policy_optimization_for_visual_generation/](https://papernotes.org/CVPR2026/image_generation/seeing_what_matters_visual_preference_policy_optimization_for_visual_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Seeing_What_Matters_Visual_Preference_Policy_Optimization_for_Visual_Generation_CVPR_2026_paper.html)  
 **代码**: 无  

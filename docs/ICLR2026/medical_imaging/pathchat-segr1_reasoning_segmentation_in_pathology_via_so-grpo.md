@@ -13,8 +13,12 @@ tags:
   - "SEG token"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/pathchat-segr1_reasoning_segmentation_in_pathology_via_so-grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PathChat-SegR1: Reasoning Segmentation in Pathology via SO-GRPO
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/pathchat-segr1_reasoning_segmentation_in_pathology_via_so-grpo/](https://papernotes.org/ICLR2026/medical_imaging/pathchat-segr1_reasoning_segmentation_in_pathology_via_so-grpo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DQESI75YrD](https://openreview.net/forum?id=DQESI75YrD)  
 **代码**: https://github.com/yul945562-bit/Pathseg  

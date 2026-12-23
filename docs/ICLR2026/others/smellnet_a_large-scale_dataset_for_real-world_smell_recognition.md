@@ -12,8 +12,12 @@ tags:
   - "混合气味识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/smellnet_a_large-scale_dataset_for_real-world_smell_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SmellNet: A Large-scale Dataset for Real-world Smell Recognition
 
+**网页版**: [https://papernotes.org/ICLR2026/others/smellnet_a_large-scale_dataset_for_real-world_smell_recognition/](https://papernotes.org/ICLR2026/others/smellnet_a_large-scale_dataset_for_real-world_smell_recognition/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aUnheo6zFD](https://openreview.net/forum?id=aUnheo6zFD)  
 **代码**: https://github.com/MIT-MI/SmellNet  

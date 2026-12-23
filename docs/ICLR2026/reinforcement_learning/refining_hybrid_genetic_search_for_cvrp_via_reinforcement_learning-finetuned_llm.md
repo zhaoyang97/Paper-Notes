@@ -13,8 +13,12 @@ tags:
   - "课程奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/refining_hybrid_genetic_search_for_cvrp_via_reinforcement_learning-finetuned_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refining Hybrid Genetic Search for CVRP via Reinforcement Learning-Finetuned LLM
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/refining_hybrid_genetic_search_for_cvrp_via_reinforcement_learning-finetuned_llm/](https://papernotes.org/ICLR2026/reinforcement_learning/refining_hybrid_genetic_search_for_cvrp_via_reinforcement_learning-finetuned_llm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aITKXFeivk](https://openreview.net/forum?id=aITKXFeivk)  
 **代码**: 无  

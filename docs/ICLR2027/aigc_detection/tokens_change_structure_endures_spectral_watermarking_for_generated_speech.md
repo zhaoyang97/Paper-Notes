@@ -13,8 +13,12 @@ tags:
   - "重词元化鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tokens Change, Structure Endures: Spectral Watermarking for Generated Speech
 
+**网页版**: [https://papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/](https://papernotes.org/ICLR2027/aigc_detection/tokens_change_structure_endures_spectral_watermarking_for_generated_speech/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33774](https://arxiv.org/abs/2609.33774)  
 **OpenReview**: [https://openreview.net/forum?id=XhaJ9V3HhQ](https://openreview.net/forum?id=XhaJ9V3HhQ)  

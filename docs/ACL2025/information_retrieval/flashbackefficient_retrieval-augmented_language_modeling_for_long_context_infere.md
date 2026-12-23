@@ -13,8 +13,12 @@ tags:
   - "上下文模式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/flashbackefficient_retrieval-augmented_language_modeling_for_long_context_infere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashBack: Efficient Retrieval-Augmented Language Modeling for Fast Inference
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/flashbackefficient_retrieval-augmented_language_modeling_for_long_context_infere/](https://papernotes.org/ACL2025/information_retrieval/flashbackefficient_retrieval-augmented_language_modeling_for_long_context_infere/)  
 **会议**: ACL 2025  
 **arXiv**: [2405.04065](https://arxiv.org/abs/2405.04065)  
 **代码**: [https://github.com/BIT-NLP-GROUP/FlashBack](https://github.com/BIT-NLP-GROUP/FlashBack)  

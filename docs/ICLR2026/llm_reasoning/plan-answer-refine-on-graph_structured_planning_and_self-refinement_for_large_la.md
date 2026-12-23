@@ -13,8 +13,12 @@ tags:
   - "自精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/plan-answer-refine-on-graph_structured_planning_and_self-refinement_for_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plan-Answer-Refine-on-Graph: Structured Planning and Self-Refinement for Large Language Model Reasoning on Knowledge Graphs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/plan-answer-refine-on-graph_structured_planning_and_self-refinement_for_large_la/](https://papernotes.org/ICLR2026/llm_reasoning/plan-answer-refine-on-graph_structured_planning_and_self-refinement_for_large_la/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g6XnP7Sgui](https://openreview.net/forum?id=g6XnP7Sgui)  
 **代码**: https://github.com/shiyuxin2000/PARoG  

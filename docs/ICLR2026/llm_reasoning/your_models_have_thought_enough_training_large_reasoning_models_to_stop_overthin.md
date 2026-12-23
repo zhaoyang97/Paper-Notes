@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/your_models_have_thought_enough_training_large_reasoning_models_to_stop_overthin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Models Have Thought Enough: Training Large Reasoning Models to Stop Overthinking
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/your_models_have_thought_enough_training_large_reasoning_models_to_stop_overthin/](https://papernotes.org/ICLR2026/llm_reasoning/your_models_have_thought_enough_training_large_reasoning_models_to_stop_overthin/)  
 **会议**: ICLR 2026  
 **代码**: https://github.com/JinyiHan99/Just-Enough-Think/ (有)  
 **领域**: LLM推理  

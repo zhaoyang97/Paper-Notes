@@ -13,8 +13,12 @@ tags:
   - "CLIP语义一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/cwnet_causal_wavelet_network_for_low-light_image_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CWNet: Causal Wavelet Network for Low-Light Image Enhancement
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/cwnet_causal_wavelet_network_for_low-light_image_enhancement/](https://papernotes.org/ICCV2025/image_restoration/cwnet_causal_wavelet_network_for_low-light_image_enhancement/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.10689](https://arxiv.org/abs/2507.10689)  
 **代码**: CWNet（论文提及，具体链接未给出）  

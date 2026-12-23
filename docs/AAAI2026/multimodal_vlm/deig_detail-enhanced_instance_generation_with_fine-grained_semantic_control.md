@@ -13,8 +13,12 @@ tags:
   - "掩码注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/deig_detail-enhanced_instance_generation_with_fine-grained_semantic_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEIG: Detail-Enhanced Instance Generation with Fine-Grained Semantic Control
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/deig_detail-enhanced_instance_generation_with_fine-grained_semantic_control/](https://papernotes.org/AAAI2026/multimodal_vlm/deig_detail-enhanced_instance_generation_with_fine-grained_semantic_control/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.18282](https://arxiv.org/abs/2602.18282)  
 **代码**: [dushy5/DEIG](https://github.com/dushy5/DEIG)  

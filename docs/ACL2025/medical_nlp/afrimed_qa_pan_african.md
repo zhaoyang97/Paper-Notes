@@ -13,8 +13,12 @@ tags:
   - "pan-African"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/afrimed_qa_pan_african/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AfriMed-QA: A Pan-African, Multi-Specialty, Medical Question-Answering Benchmark Dataset
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/afrimed_qa_pan_african/](https://papernotes.org/ACL2025/medical_nlp/afrimed_qa_pan_african/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.15640](https://arxiv.org/abs/2411.15640)  
 **代码**: [HuggingFace Dataset](https://huggingface.co/datasets/intronhealth/afrimedqa_v2)  

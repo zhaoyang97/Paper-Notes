@@ -13,8 +13,12 @@ tags:
   - "双教师训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/brewing_stronger_features_dual-teacher_distillation_for_multispectral_earth_obse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brewing Stronger Features: Dual-Teacher Distillation for Multispectral Earth Observation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/brewing_stronger_features_dual-teacher_distillation_for_multispectral_earth_obse/](https://papernotes.org/CVPR2026/segmentation/brewing_stronger_features_dual-teacher_distillation_for_multispectral_earth_obse/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19863](https://arxiv.org/abs/2602.19863)  
 **代码**: [项目页](https://wolfilip.github.io/DEO/)  

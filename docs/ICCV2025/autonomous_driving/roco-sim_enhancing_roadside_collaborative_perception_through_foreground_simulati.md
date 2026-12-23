@@ -13,8 +13,12 @@ tags:
   - "多视图一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/roco-sim_enhancing_roadside_collaborative_perception_through_foreground_simulati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoCo-Sim: Enhancing Roadside Collaborative Perception through Foreground Simulation
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/roco-sim_enhancing_roadside_collaborative_perception_through_foreground_simulati/](https://papernotes.org/ICCV2025/autonomous_driving/roco-sim_enhancing_roadside_collaborative_perception_through_foreground_simulati/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.10410](https://arxiv.org/abs/2503.10410)  
 **代码**: [https://github.com/duyuwen-duen/RoCo-Sim](https://github.com/duyuwen-duen/RoCo-Sim)  

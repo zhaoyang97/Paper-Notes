@@ -13,8 +13,12 @@ tags:
   - "数学逻辑推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/towards_effective_in-context_cross-domain_knowledge_transfer_via_domain-invarian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Effective In-context Cross-domain Knowledge Transfer via Domain-invariant-neurons-based Retrieval
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/towards_effective_in-context_cross-domain_knowledge_transfer_via_domain-invarian/](https://papernotes.org/ACL2026/llm_reasoning/towards_effective_in-context_cross-domain_knowledge_transfer_via_domain-invarian/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05383](https://arxiv.org/abs/2604.05383)  
 **代码**: [GitHub](https://github.com/Leon221220/DIN-Retrieval)  

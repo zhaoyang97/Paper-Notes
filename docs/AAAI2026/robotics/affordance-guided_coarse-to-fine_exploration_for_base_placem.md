@@ -13,8 +13,12 @@ tags:
   - "粗到细优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/affordance-guided_coarse-to-fine_exploration_for_base_placem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Affordance-Guided Coarse-to-Fine Exploration for Base Placement in Open-Vocabulary Mobile Manipulation
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/affordance-guided_coarse-to-fine_exploration_for_base_placem/](https://papernotes.org/AAAI2026/robotics/affordance-guided_coarse-to-fine_exploration_for_base_placem/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06240](https://arxiv.org/abs/2511.06240)  
 **代码**: 无  

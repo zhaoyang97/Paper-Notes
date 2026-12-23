@@ -13,8 +13,12 @@ tags:
   - "温度平滑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/smoothing_the_score_function_to_enhance_generalization_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smoothing the Score Function to Enhance Generalization in Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/smoothing_the_score_function_to_enhance_generalization_in_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/smoothing_the_score_function_to_enhance_generalization_in_diffusion_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Smoothing_the_Score_Function_to_Enhance_Generalization_in_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/XinyuZhou2001/smoothing_the_score  

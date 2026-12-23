@@ -15,8 +15,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/from_token_to_rhythm_a_multi-scale_approach_for_ecg-language_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Token to Rhythm: A Multi-Scale Approach for ECG-Language Pretraining
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/from_token_to_rhythm_a_multi-scale_approach_for_ecg-language_pretraining/](https://papernotes.org/ICML2025/medical_imaging/from_token_to_rhythm_a_multi-scale_approach_for_ecg-language_pretraining/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.21803](https://arxiv.org/abs/2506.21803)  
 **代码**: [https://github.com/HKU-MedAI/MELP](https://github.com/HKU-MedAI/MELP)  

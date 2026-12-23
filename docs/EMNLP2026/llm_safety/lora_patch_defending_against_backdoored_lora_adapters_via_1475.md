@@ -13,8 +13,12 @@ tags:
   - "供应链安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRA-Patch: Defending Against Backdoored LoRA Adapters via Directional Steering
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/](https://papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1475/)  
 **代码**: [https://github.com/FOXVEDA/LoRA-Patch](https://github.com/FOXVEDA/LoRA-Patch)  

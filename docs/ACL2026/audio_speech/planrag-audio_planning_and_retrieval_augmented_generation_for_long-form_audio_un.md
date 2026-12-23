@@ -13,8 +13,12 @@ tags:
   - "多模态音频推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/planrag-audio_planning_and_retrieval_augmented_generation_for_long-form_audio_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlanRAG-Audio: Planning and Retrieval Augmented Generation for Long-form Audio Understanding
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/planrag-audio_planning_and_retrieval_augmented_generation_for_long-form_audio_un/](https://papernotes.org/ACL2026/audio_speech/planrag-audio_planning_and_retrieval_augmented_generation_for_long-form_audio_un/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.20414](https://arxiv.org/abs/2605.20414)  
 **代码**: 论文称数据和代码将在接收后公开  

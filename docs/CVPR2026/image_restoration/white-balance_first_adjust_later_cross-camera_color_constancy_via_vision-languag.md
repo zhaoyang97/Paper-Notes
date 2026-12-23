@@ -13,8 +13,12 @@ tags:
   - "迭代反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/white-balance_first_adjust_later_cross-camera_color_constancy_via_vision-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # White-Balance First, Adjust Later: Cross-Camera Color Constancy via Vision-Language Evaluation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/white-balance_first_adjust_later_cross-camera_color_constancy_via_vision-languag/](https://papernotes.org/CVPR2026/image_restoration/white-balance_first_adjust_later_cross-camera_color_constancy_via_vision-languag/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.19613](https://arxiv.org/abs/2605.19613)  
 **代码**: https://github.com/NothingIknow/VLM-CC （有）  

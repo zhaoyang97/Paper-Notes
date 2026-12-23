@@ -13,8 +13,12 @@ tags:
   - "硬负例区分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/omni-embed-audio_leveraging_multimodal_llms_for_robust_audio-text_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Embed-Audio: Leveraging Multimodal LLMs for Robust Audio-Text Retrieval
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/omni-embed-audio_leveraging_multimodal_llms_for_robust_audio-text_retrieval/](https://papernotes.org/ACL2026/audio_speech/omni-embed-audio_leveraging_multimodal_llms_for_robust_audio-text_retrieval/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18360](https://arxiv.org/abs/2604.18360)  
 **代码**: [Web Demo](https://omni-embed-audio.github.io)  

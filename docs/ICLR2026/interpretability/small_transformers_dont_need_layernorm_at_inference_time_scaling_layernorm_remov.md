@@ -13,8 +13,12 @@ tags:
   - "置信度神经元"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/small_transformers_dont_need_layernorm_at_inference_time_scaling_layernorm_remov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Transformers Don't Need LayerNorm at Inference Time: Scaling LayerNorm Removal to GPT-2 XL and Implications for Mechanistic Interpretability
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/small_transformers_dont_need_layernorm_at_inference_time_scaling_layernorm_remov/](https://papernotes.org/ICLR2026/interpretability/small_transformers_dont_need_layernorm_at_inference_time_scaling_layernorm_remov/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VPtHqcafIY](https://openreview.net/forum?id=VPtHqcafIY)  
 **代码**: 模型已发布在 Hugging Face（LN-free GPT-2 全家桶）  

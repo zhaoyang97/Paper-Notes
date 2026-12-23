@@ -13,8 +13,12 @@ tags:
   - "公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/bridging_the_language_gap_synthetic_voice_diversity_via_latent_mixup_for_equitab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Language Gap: Synthetic Voice Diversity via Latent Mixup for Equitable Speech Recognition
 
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/bridging_the_language_gap_synthetic_voice_diversity_via_latent_mixup_for_equitab/](https://papernotes.org/ICML2025/audio_speech/bridging_the_language_gap_synthetic_voice_diversity_via_latent_mixup_for_equitab/)  
 **会议**: ICML 2025  
 **arXiv**: [2511.20534](https://arxiv.org/abs/2511.20534)  
 **代码**: 无  

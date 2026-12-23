@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dpcache_denoising_path_planning_diffusion_accel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Denoising as Path Planning: Training-Free Acceleration of Diffusion Models with DPCache
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dpcache_denoising_path_planning_diffusion_accel/](https://papernotes.org/CVPR2026/image_generation/dpcache_denoising_path_planning_diffusion_accel/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22654](https://arxiv.org/abs/2602.22654)  
 **代码**: [https://github.com/argsss/DPCache](https://github.com/argsss/DPCache)  

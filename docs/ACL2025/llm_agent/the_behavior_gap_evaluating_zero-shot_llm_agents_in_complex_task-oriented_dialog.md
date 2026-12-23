@@ -13,8 +13,12 @@ tags:
   - "tool usage evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/the_behavior_gap_evaluating_zero-shot_llm_agents_in_complex_task-oriented_dialog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Behavior Gap: Evaluating Zero-shot LLM Agents in Complex Task-Oriented Dialogs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/the_behavior_gap_evaluating_zero-shot_llm_agents_in_complex_task-oriented_dialog/](https://papernotes.org/ACL2025/llm_agent/the_behavior_gap_evaluating_zero-shot_llm_agents_in_complex_task-oriented_dialog/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.12266](https://arxiv.org/abs/2506.12266)  
 **代码**: [GitHub](https://github.com/intuit-ai-research/behavior-gap)  

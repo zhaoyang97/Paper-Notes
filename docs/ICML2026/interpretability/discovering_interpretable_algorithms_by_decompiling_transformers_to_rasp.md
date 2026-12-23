@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/discovering_interpretable_algorithms_by_decompiling_transformers_to_rasp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Interpretable Algorithms by Decompiling Transformers to RASP
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/discovering_interpretable_algorithms_by_decompiling_transformers_to_rasp/](https://papernotes.org/ICML2026/interpretability/discovering_interpretable_algorithms_by_decompiling_transformers_to_rasp/)  
 **会议**: ICML2026  
 **arXiv**: [2602.08857](https://arxiv.org/abs/2602.08857)  
 **代码**: https://github.com/lacoco-lab/decompiling_transformers  

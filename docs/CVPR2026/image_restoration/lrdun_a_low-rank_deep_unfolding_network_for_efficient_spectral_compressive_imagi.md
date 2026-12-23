@@ -13,8 +13,12 @@ tags:
   - "近端梯度下降"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/lrdun_a_low-rank_deep_unfolding_network_for_efficient_spectral_compressive_imagi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LRDUN: A Low-Rank Deep Unfolding Network for Efficient Spectral Compressive Imaging
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/lrdun_a_low-rank_deep_unfolding_network_for_efficient_spectral_compressive_imagi/](https://papernotes.org/CVPR2026/image_restoration/lrdun_a_low-rank_deep_unfolding_network_for_efficient_spectral_compressive_imagi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_LRDUN_A_Low-Rank_Deep_Unfolding_Network_for_Efficient_Spectral_Compressive_CVPR_2026_paper.html)  
 **代码**: https://github.com/huang-he99/LRDUN  

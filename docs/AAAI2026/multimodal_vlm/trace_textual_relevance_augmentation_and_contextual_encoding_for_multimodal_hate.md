@@ -13,8 +13,12 @@ tags:
   - "caption生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/trace_textual_relevance_augmentation_and_contextual_encoding_for_multimodal_hate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAMU: Context Augmentation for Meme Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/trace_textual_relevance_augmentation_and_contextual_encoding_for_multimodal_hate/](https://papernotes.org/AAAI2026/multimodal_vlm/trace_textual_relevance_augmentation_and_contextual_encoding_for_multimodal_hate/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.17902](https://arxiv.org/abs/2504.17902)  
 **代码**: 将公开  

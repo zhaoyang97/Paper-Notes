@@ -13,8 +13,12 @@ tags:
   - "轨迹对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/recapa_hierarchical_predictive_correction_to_mitigate_cascading_failures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCAPA: Hierarchical Predictive Correction to Mitigate Cascading Failures
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/recapa_hierarchical_predictive_correction_to_mitigate_cascading_failures/](https://papernotes.org/ICLR2026/robotics/recapa_hierarchical_predictive_correction_to_mitigate_cascading_failures/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WC6MJ5r5Bj](https://openreview.net/forum?id=WC6MJ5r5Bj)  
 **代码**: 待确认（项目页 https://sunandreas0437-svg.github.io/recapa-project-page/）  

@@ -13,8 +13,12 @@ tags:
   - "LoRA微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dreamrelation_bridging_customization_and_relation_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamRelation: Bridging Customization and Relation Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dreamrelation_bridging_customization_and_relation_generation/](https://papernotes.org/CVPR2025/image_generation/dreamrelation_bridging_customization_and_relation_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.23280](https://arxiv.org/abs/2410.23280)  
 **代码**: [https://github.com/shi-qingyu/DreamRelation](https://github.com/shi-qingyu/DreamRelation)  

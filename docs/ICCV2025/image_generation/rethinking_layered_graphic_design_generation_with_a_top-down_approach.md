@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/rethinking_layered_graphic_design_generation_with_a_top-down_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Layered Graphic Design Generation with a Top-Down Approach
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/rethinking_layered_graphic_design_generation_with_a_top-down_approach/](https://papernotes.org/ICCV2025/image_generation/rethinking_layered_graphic_design_generation_with_a_top-down_approach/)  
 
 ## 元信息
 - **会议**: ICCV 2025

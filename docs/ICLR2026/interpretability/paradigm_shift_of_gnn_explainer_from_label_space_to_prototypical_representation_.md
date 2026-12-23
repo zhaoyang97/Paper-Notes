@@ -13,8 +13,12 @@ tags:
   - "Wasserstein 距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/paradigm_shift_of_gnn_explainer_from_label_space_to_prototypical_representation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Paradigm Shift of GNN Explainer from Label Space to Prototypical Representation Space
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/paradigm_shift_of_gnn_explainer_from_label_space_to_prototypical_representation_/](https://papernotes.org/ICLR2026/interpretability/paradigm_shift_of_gnn_explainer_from_label_space_to_prototypical_representation_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=X7eYISNf01](https://openreview.net/forum?id=X7eYISNf01)  
 **代码**: https://github.com/Esperanto-mega/IDEA  

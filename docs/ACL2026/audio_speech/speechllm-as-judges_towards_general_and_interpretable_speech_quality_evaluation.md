@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/speechllm-as-judges_towards_general_and_interpretable_speech_quality_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeechLLM-as-Judges: Towards General and Interpretable Speech Quality Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/speechllm-as-judges_towards_general_and_interpretable_speech_quality_evaluation/](https://papernotes.org/ACL2026/audio_speech/speechllm-as-judges_towards_general_and_interpretable_speech_quality_evaluation/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.14664](https://arxiv.org/abs/2510.14664)  
 **代码**: https://github.com/NKU-HLT/SpeechLLM-as-Judges  

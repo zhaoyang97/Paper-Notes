@@ -13,8 +13,12 @@ tags:
   - "Radiance Field"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/dynamic_novel_view_synthesis_in_high_dynamic_range/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Novel View Synthesis in High Dynamic Range
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/dynamic_novel_view_synthesis_in_high_dynamic_range/](https://papernotes.org/ICLR2026/3d_reconstruction/dynamic_novel_view_synthesis_in_high_dynamic_range/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.21853](https://arxiv.org/abs/2509.21853)  
 **代码**: [prinasi/HDR-4DGS](https://github.com/prinasi/HDR-4DGS)  

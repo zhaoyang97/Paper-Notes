@@ -15,8 +15,12 @@ tags:
   - "Boolean function analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/noise_stability_of_transformer_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noise Stability of Transformer Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/noise_stability_of_transformer_models/](https://papernotes.org/ICLR2026/interpretability/noise_stability_of_transformer_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.08287](https://arxiv.org/abs/2602.08287)  
 **代码**: 未公开  

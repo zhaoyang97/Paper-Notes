@@ -13,8 +13,12 @@ tags:
   - "潜在域自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/adaptive_conformal_prediction_via_mixture-of-experts_gating_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Conformal Prediction via Mixture-of-Experts Gating Similarity
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/adaptive_conformal_prediction_via_mixture-of-experts_gating_similarity/](https://papernotes.org/ICLR2026/learning_theory/adaptive_conformal_prediction_via_mixture-of-experts_gating_similarity/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vCmnu4q8C3](https://openreview.net/forum?id=vCmnu4q8C3)  
 **代码**: 待确认  

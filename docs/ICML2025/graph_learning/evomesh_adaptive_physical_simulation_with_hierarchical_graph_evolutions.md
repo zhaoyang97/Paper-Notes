@@ -13,8 +13,12 @@ tags:
   - "可微分节点选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/evomesh_adaptive_physical_simulation_with_hierarchical_graph_evolutions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoMesh: Adaptive Physical Simulation with Hierarchical Graph Evolutions
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/evomesh_adaptive_physical_simulation_with_hierarchical_graph_evolutions/](https://papernotes.org/ICML2025/graph_learning/evomesh_adaptive_physical_simulation_with_hierarchical_graph_evolutions/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.03779](https://arxiv.org/abs/2410.03779)  
 **代码**: [https://hbell99.github.io/evo-mesh/](https://hbell99.github.io/evo-mesh/)  

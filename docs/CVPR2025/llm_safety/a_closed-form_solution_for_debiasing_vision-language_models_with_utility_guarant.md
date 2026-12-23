@@ -13,8 +13,12 @@ tags:
   - "跨模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/a_closed-form_solution_for_debiasing_vision-language_models_with_utility_guarant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Closed-Form Solution for Debiasing Vision-Language Models with Utility Guarantees Across Modalities and Tasks
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/a_closed-form_solution_for_debiasing_vision-language_models_with_utility_guarant/](https://papernotes.org/CVPR2025/llm_safety/a_closed-form_solution_for_debiasing_vision-language_models_with_utility_guarant/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12998](https://arxiv.org/abs/2603.12998)  
 **代码**: [https://github.com/Supltz/Debias_VLM](https://github.com/Supltz/Debias_VLM)  

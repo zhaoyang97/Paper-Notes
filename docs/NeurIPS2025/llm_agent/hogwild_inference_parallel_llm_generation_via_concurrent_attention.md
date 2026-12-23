@@ -13,8 +13,12 @@ tags:
   - "LLM加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/hogwild_inference_parallel_llm_generation_via_concurrent_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hogwild! Inference: Parallel LLM Generation via Concurrent Attention
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/hogwild_inference_parallel_llm_generation_via_concurrent_attention/](https://papernotes.org/NeurIPS2025/llm_agent/hogwild_inference_parallel_llm_generation_via_concurrent_attention/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.06261](https://arxiv.org/abs/2504.06261)  
 **代码**: [https://github.com/eqimp/hogwild_llm](https://github.com/eqimp/hogwild_llm)  

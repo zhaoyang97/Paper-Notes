@@ -13,8 +13,12 @@ tags:
   - "零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/respiramfm_a_multimodal_foundation_model_with_contrastive_audio-language_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RespiraMFM: 用对比式音频-语言对齐做呼吸疾病识别的多模态基础模型
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/respiramfm_a_multimodal_foundation_model_with_contrastive_audio-language_alignme/](https://papernotes.org/ACL2026/audio_speech/respiramfm_a_multimodal_foundation_model_with_contrastive_audio-language_alignme/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.09966](https://arxiv.org/abs/2606.09966)  
 **代码**: 有（原文提供 Project Page + GitHub，缓存未给出确切 URL）  

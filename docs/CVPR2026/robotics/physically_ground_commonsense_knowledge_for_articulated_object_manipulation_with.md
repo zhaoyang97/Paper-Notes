@@ -13,8 +13,12 @@ tags:
   - "6-DoF 位姿估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/physically_ground_commonsense_knowledge_for_articulated_object_manipulation_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physically Ground Commonsense Knowledge for Articulated Object Manipulation with Analytic Concepts
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/physically_ground_commonsense_knowledge_for_articulated_object_manipulation_with/](https://papernotes.org/CVPR2026/robotics/physically_ground_commonsense_knowledge_for_articulated_object_manipulation_with/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Physically_Ground_Commonsense_Knowledge_for_Articulated_Object_Manipulation_with_Analytic_CVPR_2026_paper.html)  
 **代码**: 无  

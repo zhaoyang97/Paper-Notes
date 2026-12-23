@@ -13,8 +13,12 @@ tags:
   - "隐形八叉树"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry as Address: Routing Attention to Visual Memory for Long-Horizon Camera-Controlled Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c/](https://papernotes.org/ICLR2027/video_generation/geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34722](https://arxiv.org/abs/2609.34722)  
 **论文**: [Project Page](https://zju3dv.github.io/geometry-as-address/) / [OpenReview](https://openreview.net/forum?id=P2pKT1E7k5)  

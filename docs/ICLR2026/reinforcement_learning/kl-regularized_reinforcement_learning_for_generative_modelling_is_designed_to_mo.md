@@ -14,8 +14,12 @@ tags:
   - "奖励重标定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/kl-regularized_reinforcement_learning_for_generative_modelling_is_designed_to_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KL-Regularized Reinforcement Learning for Generative Modelling is Designed to Mode Collapse
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/kl-regularized_reinforcement_learning_for_generative_modelling_is_designed_to_mo/](https://papernotes.org/ICLR2026/reinforcement_learning/kl-regularized_reinforcement_learning_for_generative_modelling_is_designed_to_mo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=flBRtdIihA](https://openreview.net/forum?id=flBRtdIihA)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/spdmark_selective_parameter_displacement_for_robust_video_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPDMark: Selective Parameter Displacement for Robust Video Watermarking
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/spdmark_selective_parameter_displacement_for_robust_video_watermarking/](https://papernotes.org/CVPR2026/image_generation/spdmark_selective_parameter_displacement_for_robust_video_watermarking/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.12090](https://arxiv.org/abs/2512.12090)  
 **代码**: 有（论文中提及）  

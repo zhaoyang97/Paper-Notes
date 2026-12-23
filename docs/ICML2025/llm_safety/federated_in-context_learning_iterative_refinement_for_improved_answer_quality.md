@@ -13,8 +13,12 @@ tags:
   - "通信效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/federated_in-context_learning_iterative_refinement_for_improved_answer_quality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated In-Context Learning: Iterative Refinement for Improved Answer Quality
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/federated_in-context_learning_iterative_refinement_for_improved_answer_quality/](https://papernotes.org/ICML2025/llm_safety/federated_in-context_learning_iterative_refinement_for_improved_answer_quality/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.07440](https://arxiv.org/abs/2506.07440)  
 **代码**: 无  

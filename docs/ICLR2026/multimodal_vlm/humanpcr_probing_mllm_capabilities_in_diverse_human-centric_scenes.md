@@ -13,8 +13,12 @@ tags:
   - "多模态基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanPCR: Probing MLLM Capabilities in Diverse Human-Centric Scenes
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/](https://papernotes.org/ICLR2026/multimodal_vlm/humanpcr_probing_mllm_capabilities_in_diverse_human-centric_scenes/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I6LUSZMJLa](https://openreview.net/forum?id=I6LUSZMJLa)  
 **论文**: [OpenReview](https://openreview.net/forum?id=I6LUSZMJLa)  

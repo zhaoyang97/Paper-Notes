@@ -13,8 +13,12 @@ tags:
   - "全局收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/global_convergence_for_average_reward_constrained_mdps_with_primal-dual_actor_cr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Convergence for Average Reward Constrained MDPs with Primal-Dual Actor-Critic
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/global_convergence_for_average_reward_constrained_mdps_with_primal-dual_actor_cr/](https://papernotes.org/NeurIPS2025/reinforcement_learning/global_convergence_for_average_reward_constrained_mdps_with_primal-dual_actor_cr/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15138](https://arxiv.org/abs/2505.15138)  
 **代码**: 无  

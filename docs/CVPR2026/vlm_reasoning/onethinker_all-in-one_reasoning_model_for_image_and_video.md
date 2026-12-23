@@ -13,8 +13,12 @@ tags:
   - "图像视频统一"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/onethinker_all-in-one_reasoning_model_for_image_and_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneThinker: All-in-one Reasoning Model for Image and Video
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/onethinker_all-in-one_reasoning_model_for_image_and_video/](https://papernotes.org/CVPR2026/vlm_reasoning/onethinker_all-in-one_reasoning_model_for_image_and_video/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.03043](https://arxiv.org/abs/2512.03043)  
 **代码**: https://github.com/tulerfeng/OneThinker (有)  

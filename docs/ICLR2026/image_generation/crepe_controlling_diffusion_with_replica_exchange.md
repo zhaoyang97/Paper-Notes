@@ -14,8 +14,12 @@ tags:
   - "CFG debiasing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/crepe_controlling_diffusion_with_replica_exchange/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CREPE: Controlling Diffusion with Replica Exchange
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/crepe_controlling_diffusion_with_replica_exchange/](https://papernotes.org/ICLR2026/image_generation/crepe_controlling_diffusion_with_replica_exchange/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23265](https://arxiv.org/abs/2509.23265)  
 **代码**: 有（GitHub）  

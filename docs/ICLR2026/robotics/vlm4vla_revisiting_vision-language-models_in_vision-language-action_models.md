@@ -13,8 +13,12 @@ tags:
   - "实证研究"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vlm4vla_revisiting_vision-language-models_in_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM4VLA: Revisiting Vision-Language-Models in Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vlm4vla_revisiting_vision-language-models_in_vision-language-action_models/](https://papernotes.org/ICLR2026/robotics/vlm4vla_revisiting_vision-language-models_in_vision-language-action_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tc2UsBeODW](https://openreview.net/forum?id=tc2UsBeODW)  
 **项目页**: [https://cladernyjorn.github.io/VLM4VLA.github.io](https://cladernyjorn.github.io/VLM4VLA.github.io)  

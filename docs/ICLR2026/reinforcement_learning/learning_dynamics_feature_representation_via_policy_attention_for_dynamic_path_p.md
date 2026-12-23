@@ -14,8 +14,12 @@ tags:
   - "DQN/PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_dynamics_feature_representation_via_policy_attention_for_dynamic_path_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Dynamics Feature Representation via Policy Attention for Dynamic Path Planning in Urban Road Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_dynamics_feature_representation_via_policy_attention_for_dynamic_path_p/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_dynamics_feature_representation_via_policy_attention_for_dynamic_path_p/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1E4Bltg6Xb](https://openreview.net/forum?id=1E4Bltg6Xb)  
 **代码**: [https://anonymous.4open.science/r/UrbanDynamicPathPlanning-A59E](https://anonymous.4open.science/r/UrbanDynamicPathPlanning-A59E)  

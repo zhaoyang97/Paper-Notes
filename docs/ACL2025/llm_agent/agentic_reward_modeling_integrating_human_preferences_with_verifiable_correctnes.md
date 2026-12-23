@@ -13,8 +13,12 @@ tags:
   - "Agentic workflow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/agentic_reward_modeling_integrating_human_preferences_with_verifiable_correctnes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Reward Modeling: Integrating Human Preferences with Verifiable Correctness Signals for Reliable Reward Systems
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/agentic_reward_modeling_integrating_human_preferences_with_verifiable_correctnes/](https://papernotes.org/ACL2025/llm_agent/agentic_reward_modeling_integrating_human_preferences_with_verifiable_correctnes/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.19328](https://arxiv.org/abs/2502.19328)  
 **代码**: [https://github.com/THU-KEG/Agentic-Reward-Modeling](https://github.com/THU-KEG/Agentic-Reward-Modeling)  

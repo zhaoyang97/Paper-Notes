@@ -7,7 +7,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/classifying_unreliable_narrators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classifying Unreliable Narrators with Large Language Models
+
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/classifying_unreliable_narrators/](https://papernotes.org/ACL2025/llm_nlp/classifying_unreliable_narrators/)  
 
 | 信息 | 内容 |
 |------|------|

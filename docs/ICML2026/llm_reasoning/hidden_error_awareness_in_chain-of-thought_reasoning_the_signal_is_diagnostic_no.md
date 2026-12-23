@@ -13,8 +13,12 @@ tags:
   - "因果干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/hidden_error_awareness_in_chain-of-thought_reasoning_the_signal_is_diagnostic_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hidden Error Awareness in Chain-of-Thought Reasoning: The Signal Is Diagnostic, Not Causal
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/hidden_error_awareness_in_chain-of-thought_reasoning_the_signal_is_diagnostic_no/](https://papernotes.org/ICML2026/llm_reasoning/hidden_error_awareness_in_chain-of-thought_reasoning_the_signal_is_diagnostic_no/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09502](https://arxiv.org/abs/2605.09502)  
 **代码**: 论文附录给出关键代码片段  

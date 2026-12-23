@@ -14,8 +14,12 @@ tags:
   - "Quality-Yield Index"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/heurigym_an_agentic_benchmark_for_llm-crafted_heuristics_in_combinatorial_optimi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeuriGym: An Agentic Benchmark for LLM-Crafted Heuristics in Combinatorial Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/heurigym_an_agentic_benchmark_for_llm-crafted_heuristics_in_combinatorial_optimi/](https://papernotes.org/ICLR2026/optimization/heurigym_an_agentic_benchmark_for_llm-crafted_heuristics_in_combinatorial_optimi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HWxHUO15Yy](https://openreview.net/forum?id=HWxHUO15Yy)  
 **代码**: 开源 benchmark（链接见论文仓库）  

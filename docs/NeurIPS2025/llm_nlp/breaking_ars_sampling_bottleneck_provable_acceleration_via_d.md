@@ -13,8 +13,12 @@ tags:
   - "KL divergence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/breaking_ars_sampling_bottleneck_provable_acceleration_via_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking AR's Sampling Bottleneck: Provable Acceleration via Diffusion Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/breaking_ars_sampling_bottleneck_provable_acceleration_via_d/](https://papernotes.org/NeurIPS2025/llm_nlp/breaking_ars_sampling_bottleneck_provable_acceleration_via_d/)  
 **会议**: NeurIPS2025  
 **arXiv**: [2505.21400](https://arxiv.org/abs/2505.21400)  
 **代码**: 无  

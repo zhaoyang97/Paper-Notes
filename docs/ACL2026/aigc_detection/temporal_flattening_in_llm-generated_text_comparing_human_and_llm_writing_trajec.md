@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/temporal_flattening_in_llm-generated_text_comparing_human_and_llm_writing_trajec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Flattening in LLM-Generated Text: Comparing Human and LLM Writing Trajectories
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/temporal_flattening_in_llm-generated_text_comparing_human_and_llm_writing_trajec/](https://papernotes.org/ACL2026/aigc_detection/temporal_flattening_in_llm-generated_text_comparing_human_and_llm_writing_trajec/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12097](https://arxiv.org/abs/2604.12097)  
 **代码**: [GitHub](https://github.com/yjkim717/Cognitive-Emotional-Trajectories)  

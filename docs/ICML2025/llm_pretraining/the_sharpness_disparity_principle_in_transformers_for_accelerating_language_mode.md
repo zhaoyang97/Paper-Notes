@@ -13,8 +13,12 @@ tags:
   - "块级锐度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/the_sharpness_disparity_principle_in_transformers_for_accelerating_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Sharpness Disparity Principle in Transformers for Accelerating Language Model Pre-Training
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/the_sharpness_disparity_principle_in_transformers_for_accelerating_language_mode/](https://papernotes.org/ICML2025/llm_pretraining/the_sharpness_disparity_principle_in_transformers_for_accelerating_language_mode/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.19002](https://arxiv.org/abs/2502.19002)  
 **代码**: [GitHub](https://github.com/Wongboo/BlockwiseLearningRate)  

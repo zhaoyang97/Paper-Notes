@@ -13,8 +13,12 @@ tags:
   - "并行生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/image_generation/from_ar_to_diffusion_efficiently_adapting_large_language_models_with_strictly_ca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From AR to Diffusion: Efficiently Adapting Large Language Models with Strictly Causal and Elastic Horizons
 
+**网页版**: [https://papernotes.org/ACL2026/image_generation/from_ar_to_diffusion_efficiently_adapting_large_language_models_with_strictly_ca/](https://papernotes.org/ACL2026/image_generation/from_ar_to_diffusion_efficiently_adapting_large_language_models_with_strictly_ca/)  
 **会议**: ACL2026  
 **arXiv**: [2605.27387](https://arxiv.org/abs/2605.27387)  
 **代码**: https://huggingface.co/MYTH-Lab/FLUID  

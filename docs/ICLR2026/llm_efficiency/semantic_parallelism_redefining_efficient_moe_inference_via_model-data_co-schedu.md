@@ -13,8 +13,12 @@ tags:
   - "Token-Expert亲和性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/semantic_parallelism_redefining_efficient_moe_inference_via_model-data_co-schedu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Parallelism: Redefining Efficient MoE Inference via Model-Data Co-Scheduling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/semantic_parallelism_redefining_efficient_moe_inference_via_model-data_co-schedu/](https://papernotes.org/ICLR2026/llm_efficiency/semantic_parallelism_redefining_efficient_moe_inference_via_model-data_co-schedu/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.04398](https://arxiv.org/abs/2503.04398)  
 **代码**: 基于SGLang实现（约5000行Python + Triton内核）  

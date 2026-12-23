@@ -13,8 +13,12 @@ tags:
   - "LLM evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/lingoly-too_disentangling_reasoning_from_knowledge_with_templatised_orthographic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LingOly-TOO: Disentangling Reasoning from Knowledge with Templatised Orthographic Obfuscation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/lingoly-too_disentangling_reasoning_from_knowledge_with_templatised_orthographic/](https://papernotes.org/ICLR2026/llm_reasoning/lingoly-too_disentangling_reasoning_from_knowledge_with_templatised_orthographic/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.02972](https://arxiv.org/abs/2503.02972)  
 **代码**: [GitHub](https://github.com/jkhouja/LingOly-TOO)  

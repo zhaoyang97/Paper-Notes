@@ -13,8 +13,12 @@ tags:
   - "movie understanding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/contextual_ad_narration_with_interleaved_multimodal_sequence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual AD Narration with Interleaved Multimodal Sequence
 
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/contextual_ad_narration_with_interleaved_multimodal_sequence/](https://papernotes.org/CVPR2025/audio_speech/contextual_ad_narration_with_interleaved_multimodal_sequence/)  
 **会议**: CVPR 2025  
 **arXiv**: [2403.12922](https://arxiv.org/abs/2403.12922)  
 **代码**: [GitHub](https://github.com/ant-research/UniAD)  

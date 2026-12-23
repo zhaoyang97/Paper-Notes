@@ -13,8 +13,12 @@ tags:
   - "流式 tokenizer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/towards_true_speech-to-speech_models_without_text_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards True Speech-to-Speech Models Without Text Guidance
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/towards_true_speech-to-speech_models_without_text_guidance/](https://papernotes.org/ICLR2026/audio_speech/towards_true_speech-to-speech_models_without_text_guidance/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zjaV5zmlkl](https://openreview.net/forum?id=zjaV5zmlkl)  
 **代码**: 待开源（作者声明将释放 code 与 models）  

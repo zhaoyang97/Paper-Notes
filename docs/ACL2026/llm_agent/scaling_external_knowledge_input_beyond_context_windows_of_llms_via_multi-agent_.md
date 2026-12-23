@@ -13,8 +13,12 @@ tags:
   - "知识同步"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling External Knowledge Input Beyond Context Windows of LLMs via Multi-Agent Collaboration
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/](https://papernotes.org/ACL2026/llm_agent/scaling_external_knowledge_input_beyond_context_windows_of_llms_via_multi-agent_/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.21471](https://arxiv.org/abs/2505.21471)  
 **代码**: [GitHub](https://github.com/THUNLP-MT/ExtAgents)  

@@ -13,8 +13,12 @@ tags:
   - "单步扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/mixture_of_ranks_with_degradation-aware_routing_for_one-step_real-world_image_su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Ranks with Degradation-Aware Routing for One-Step Real-World Image Super-Resolution
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/mixture_of_ranks_with_degradation-aware_routing_for_one-step_real-world_image_su/](https://papernotes.org/AAAI2026/image_generation/mixture_of_ranks_with_degradation-aware_routing_for_one-step_real-world_image_su/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16024](https://arxiv.org/abs/2511.16024)  
 **代码**: 无  

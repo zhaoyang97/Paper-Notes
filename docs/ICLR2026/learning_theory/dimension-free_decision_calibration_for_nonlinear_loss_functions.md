@@ -13,8 +13,12 @@ tags:
   - "样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/dimension-free_decision_calibration_for_nonlinear_loss_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dimension-Free Decision Calibration for Nonlinear Loss Functions
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/dimension-free_decision_calibration_for_nonlinear_loss_functions/](https://papernotes.org/ICLR2026/learning_theory/dimension-free_decision_calibration_for_nonlinear_loss_functions/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vAU1fo1zRV](https://openreview.net/forum?id=vAU1fo1zRV)  
 **代码**: 待确认  

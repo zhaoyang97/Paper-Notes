@@ -13,8 +13,12 @@ tags:
   - "实例分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/animalclue_recognizing_animals_by_their_traces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnimalClue: Recognizing Animals by their Traces
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/animalclue_recognizing_animals_by_their_traces/](https://papernotes.org/ICCV2025/segmentation/animalclue_recognizing_animals_by_their_traces/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.20240](https://arxiv.org/abs/2507.20240)  
 **代码**: [https://dahlian00.github.io/AnimalCluePage/](https://dahlian00.github.io/AnimalCluePage/)  

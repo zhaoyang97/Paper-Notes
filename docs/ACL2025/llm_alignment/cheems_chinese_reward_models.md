@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/cheems_chinese_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cheems: A Practical Guidance for Building and Evaluating Chinese Reward Models from Scratch
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/cheems_chinese_reward_models/](https://papernotes.org/ACL2025/llm_alignment/cheems_chinese_reward_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.17173](https://arxiv.org/abs/2502.17173)  
 **代码**: [https://github.com/AlignRM/CheemsRM](https://github.com/AlignRM/CheemsRM)  

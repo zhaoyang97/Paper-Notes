@@ -15,8 +15,12 @@ tags:
   - "动态环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/prediction_with_expert_advice_under_local_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prediction with Expert Advice under Local Differential Privacy
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/prediction_with_expert_advice_under_local_differential_privacy/](https://papernotes.org/ICLR2026/learning_theory/prediction_with_expert_advice_under_local_differential_privacy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=B9H2705C7c](https://openreview.net/forum?id=B9H2705C7c)  
 **代码**: https://github.com/ben-jacobsen/dp-online-learning  

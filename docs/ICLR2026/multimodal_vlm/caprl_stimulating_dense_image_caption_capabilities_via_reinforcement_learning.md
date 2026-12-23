@@ -13,8 +13,12 @@ tags:
   - "多模态预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/caprl_stimulating_dense_image_caption_capabilities_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CapRL: Stimulating Dense Image Caption Capabilities via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/caprl_stimulating_dense_image_caption_capabilities_via_reinforcement_learning/](https://papernotes.org/ICLR2026/multimodal_vlm/caprl_stimulating_dense_image_caption_capabilities_via_reinforcement_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JLelnhqXaC](https://openreview.net/forum?id=JLelnhqXaC)  
 **代码**: https://github.com/xxx (作者提供 CapRL Github Repository，具体地址以 OpenReview 页面为准)  

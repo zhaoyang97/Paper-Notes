@@ -13,8 +13,12 @@ tags:
   - "对齐偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/justice_in_judgment_unveiling_hidden_bias_in_llm-assisted_peer_reviews/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Justice in Judgment: Unveiling (Hidden) Bias in LLM-assisted Peer Reviews
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/justice_in_judgment_unveiling_hidden_bias_in_llm-assisted_peer_reviews/](https://papernotes.org/ACL2026/social_computing/justice_in_judgment_unveiling_hidden_bias_in_llm-assisted_peer_reviews/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.13400](https://arxiv.org/abs/2509.13400)  
 **代码**: LLMReviewBias (开源仓库见文中链接)  

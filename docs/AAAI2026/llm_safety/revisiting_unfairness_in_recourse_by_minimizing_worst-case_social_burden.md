@@ -13,8 +13,12 @@ tags:
   - "counterfactual explanation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/revisiting_unfairness_in_recourse_by_minimizing_worst-case_social_burden/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting (Un)Fairness in Recourse by Minimizing Worst-Case Social Burden
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/revisiting_unfairness_in_recourse_by_minimizing_worst-case_social_burden/](https://papernotes.org/AAAI2026/llm_safety/revisiting_unfairness_in_recourse_by_minimizing_worst-case_social_burden/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.04128](https://arxiv.org/abs/2509.04128)  
 **代码**: [github](https://github.com/abarrainkua/MISOB)  

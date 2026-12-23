@@ -13,8 +13,12 @@ tags:
   - "强化学习帧选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/select_less_reason_more_prioritizing_evidence_purity_for_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Select Less, Reason More: Prioritizing Evidence Purity for Video Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/select_less_reason_more_prioritizing_evidence_purity_for_video_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/select_less_reason_more_prioritizing_evidence_purity_for_video_reasoning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Select_Less_Reason_More_Prioritizing_Evidence_Purity_for_Video_Reasoning_CVPR_2026_paper.html)  
 **代码**: 无  

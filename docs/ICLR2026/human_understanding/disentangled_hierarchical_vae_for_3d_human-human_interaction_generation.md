@@ -13,8 +13,12 @@ tags:
   - "物理合理性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/disentangled_hierarchical_vae_for_3d_human-human_interaction_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangled Hierarchical VAE for 3D Human-Human Interaction Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/disentangled_hierarchical_vae_for_3d_human-human_interaction_generation/](https://papernotes.org/ICLR2026/human_understanding/disentangled_hierarchical_vae_for_3d_human-human_interaction_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=53eIDko6N5](https://openreview.net/forum?id=53eIDko6N5)  
 **代码**: [https://github.com/ZenGengChin/dhvae-official](https://github.com/ZenGengChin/dhvae-official)  

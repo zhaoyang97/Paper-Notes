@@ -13,8 +13,12 @@ tags:
   - "概念解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/intrinsic_concept_extraction_based_on_compositional_interpretability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsic Concept Extraction Based on Compositional Interpretability
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/intrinsic_concept_extraction_based_on_compositional_interpretability/](https://papernotes.org/CVPR2026/image_generation/intrinsic_concept_extraction_based_on_compositional_interpretability/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.11795](https://arxiv.org/abs/2603.11795)  
 **代码**: 无  

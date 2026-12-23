@@ -13,8 +13,12 @@ tags:
   - "融合模块优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/physics/boosting_multimodal_learning_via_disentangled_gradient_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Multimodal Learning via Disentangled Gradient Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/physics/boosting_multimodal_learning_via_disentangled_gradient_learning/](https://papernotes.org/ICCV2025/physics/boosting_multimodal_learning_via_disentangled_gradient_learning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.10213](https://arxiv.org/abs/2507.10213)  
 **代码**: [https://github.com/shicaiwei123/ICCV2025-GDL](https://github.com/shicaiwei123/ICCV2025-GDL)  

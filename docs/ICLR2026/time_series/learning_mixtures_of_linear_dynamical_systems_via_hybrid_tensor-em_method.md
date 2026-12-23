@@ -13,8 +13,12 @@ tags:
   - "神经数据建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/learning_mixtures_of_linear_dynamical_systems_via_hybrid_tensor-em_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Mixtures of Linear Dynamical Systems via Hybrid Tensor-EM Method
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/learning_mixtures_of_linear_dynamical_systems_via_hybrid_tensor-em_method/](https://papernotes.org/ICLR2026/time_series/learning_mixtures_of_linear_dynamical_systems_via_hybrid_tensor-em_method/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1GkzDABbME](https://openreview.net/forum?id=1GkzDABbME)  
 **代码**: 待确认  

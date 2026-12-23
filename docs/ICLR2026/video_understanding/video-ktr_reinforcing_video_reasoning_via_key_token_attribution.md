@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/video-ktr_reinforcing_video_reasoning_via_key_token_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-KTR: Reinforcing Video Reasoning via Key Token Attribution
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/video-ktr_reinforcing_video_reasoning_via_key_token_attribution/](https://papernotes.org/ICLR2026/video_understanding/video-ktr_reinforcing_video_reasoning_via_key_token_attribution/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19686](https://arxiv.org/abs/2601.19686)  
 **领域**: 视频理解  

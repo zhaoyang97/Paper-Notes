@@ -13,8 +13,12 @@ tags:
   - "行动规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/pondering_the_way_spatial-perceiving_world_action_model_for_embodied_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pondering the Way: Spatial-perceiving World Action Model for Embodied Navigation
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/pondering_the_way_spatial-perceiving_world_action_model_for_embodied_navigation/](https://papernotes.org/ECCV2026/robotics/pondering_the_way_spatial-perceiving_world_action_model_for_embodied_navigation/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.29908](https://arxiv.org/abs/2606.29908)  
 **代码**: 待确认  

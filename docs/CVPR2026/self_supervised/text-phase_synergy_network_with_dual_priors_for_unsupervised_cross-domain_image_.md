@@ -13,8 +13,12 @@ tags:
   - "cross-domain alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/text-phase_synergy_network_with_dual_priors_for_unsupervised_cross-domain_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Phase Synergy Network with Dual Priors for Unsupervised Cross-Domain Image Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/text-phase_synergy_network_with_dual_priors_for_unsupervised_cross-domain_image_/](https://papernotes.org/CVPR2026/self_supervised/text-phase_synergy_network_with_dual_priors_for_unsupervised_cross-domain_image_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12711](https://arxiv.org/abs/2603.12711)  
 **代码**: 无  

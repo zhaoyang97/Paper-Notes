@@ -12,8 +12,12 @@ tags:
   - "低秩生成模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/feature_selection_for_latent_factor_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feature Selection for Latent Factor Models
 
+**网页版**: [https://papernotes.org/CVPR2025/others/feature_selection_for_latent_factor_models/](https://papernotes.org/CVPR2025/others/feature_selection_for_latent_factor_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.10128](https://arxiv.org/abs/2412.10128)  
 **代码**: 无  

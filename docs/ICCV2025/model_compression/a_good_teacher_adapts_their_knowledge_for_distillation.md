@@ -13,8 +13,12 @@ tags:
   - "分布对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/a_good_teacher_adapts_their_knowledge_for_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Good Teacher Adapts Their Knowledge for Distillation
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/a_good_teacher_adapts_their_knowledge_for_distillation/](https://papernotes.org/ICCV2025/model_compression/a_good_teacher_adapts_their_knowledge_for_distillation/)  
 **会议**: ICCV 2025  
 **CVF**: [论文PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Qian_A_Good_Teacher_Adapts_Their_Knowledge_for_Distillation_ICCV_2025_paper.pdf)  
 **代码**: 无公开代码  

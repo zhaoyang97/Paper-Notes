@@ -13,8 +13,12 @@ tags:
   - "VLM 预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/mod-adapter_tuning-free_and_versatile_multi-concept_personalization_via_modulati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mod-Adapter: Tuning-Free and Versatile Multi-concept Personalization via Modulation Adapter
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/mod-adapter_tuning-free_and_versatile_multi-concept_personalization_via_modulati/](https://papernotes.org/ICLR2026/image_generation/mod-adapter_tuning-free_and_versatile_multi-concept_personalization_via_modulati/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.18612](https://arxiv.org/abs/2505.18612)  
 **代码**: [项目页](https://weizhi-zhong.github.io/Mod-Adapter)  

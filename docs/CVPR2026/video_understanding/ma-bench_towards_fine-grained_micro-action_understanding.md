@@ -13,8 +13,12 @@ tags:
   - "视频问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/ma-bench_towards_fine-grained_micro-action_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MA-Bench: Towards Fine-grained Micro-Action Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/ma-bench_towards_fine-grained_micro-action_understanding/](https://papernotes.org/CVPR2026/video_understanding/ma-bench_towards_fine-grained_micro-action_understanding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26586](https://arxiv.org/abs/2603.26586)  
 **代码**: [https://MA-Bench.github.io](https://MA-Bench.github.io)  

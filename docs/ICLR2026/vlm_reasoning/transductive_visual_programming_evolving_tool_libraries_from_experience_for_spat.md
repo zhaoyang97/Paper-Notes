@@ -13,8 +13,12 @@ tags:
   - "双库系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/transductive_visual_programming_evolving_tool_libraries_from_experience_for_spat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transductive Visual Programming: Evolving Tool Libraries from Experience for Spatial Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/transductive_visual_programming_evolving_tool_libraries_from_experience_for_spat/](https://papernotes.org/ICLR2026/vlm_reasoning/transductive_visual_programming_evolving_tool_libraries_from_experience_for_spat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XCW1l9qcxy](https://openreview.net/forum?id=XCW1l9qcxy)  
 **代码**: https://transductive-visualprogram.github.io/  

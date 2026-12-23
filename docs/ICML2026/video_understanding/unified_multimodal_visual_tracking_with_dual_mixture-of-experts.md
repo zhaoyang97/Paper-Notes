@@ -13,8 +13,12 @@ tags:
   - "模态缺失鲁棒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/unified_multimodal_visual_tracking_with_dual_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Multimodal Visual Tracking with Dual Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/unified_multimodal_visual_tracking_with_dual_mixture-of-experts/](https://papernotes.org/ICML2026/video_understanding/unified_multimodal_visual_tracking_with_dual_mixture-of-experts/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.03716](https://arxiv.org/abs/2605.03716)  
 **代码**: 无  

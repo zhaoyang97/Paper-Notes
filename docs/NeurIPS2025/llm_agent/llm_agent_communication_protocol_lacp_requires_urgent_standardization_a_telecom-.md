@@ -13,8 +13,12 @@ tags:
   - "security-by-design"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/llm_agent_communication_protocol_lacp_requires_urgent_standardization_a_telecom-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Agent Communication Protocol (LACP) Requires Urgent Standardization: A Telecom-Inspired Protocol is Necessary
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/llm_agent_communication_protocol_lacp_requires_urgent_standardization_a_telecom-/](https://papernotes.org/NeurIPS2025/llm_agent/llm_agent_communication_protocol_lacp_requires_urgent_standardization_a_telecom-/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.13821](https://arxiv.org/abs/2510.13821)  
 **代码**: 待确认  

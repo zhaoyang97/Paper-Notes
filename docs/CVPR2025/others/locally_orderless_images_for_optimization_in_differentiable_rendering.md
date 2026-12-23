@@ -13,8 +13,12 @@ tags:
   - "scale space"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/locally_orderless_images_for_optimization_in_differentiable_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locally Orderless Images for Optimization in Differentiable Rendering
 
+**网页版**: [https://papernotes.org/CVPR2025/others/locally_orderless_images_for_optimization_in_differentiable_rendering/](https://papernotes.org/CVPR2025/others/locally_orderless_images_for_optimization_in_differentiable_rendering/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21931](https://arxiv.org/abs/2503.21931)  
 **代码**: 待确认  

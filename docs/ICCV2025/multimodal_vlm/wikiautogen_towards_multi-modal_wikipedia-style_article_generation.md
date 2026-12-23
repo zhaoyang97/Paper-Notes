@@ -13,8 +13,12 @@ tags:
   - "知识检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/wikiautogen_towards_multi-modal_wikipedia-style_article_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WikiAutoGen: Towards Multi-Modal Wikipedia-Style Article Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/wikiautogen_towards_multi-modal_wikipedia-style_article_generation/](https://papernotes.org/ICCV2025/multimodal_vlm/wikiautogen_towards_multi-modal_wikipedia-style_article_generation/)  
 **会议**: ICCV2025  
 **arXiv**: [2503.19065](https://arxiv.org/abs/2503.19065)  
 **代码**: [wikiautogen.github.io](https://wikiautogen.github.io/)  

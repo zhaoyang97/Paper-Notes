@@ -13,8 +13,12 @@ tags:
   - "exploration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/principal-agent_bandit_games_with_self-interested_and_exploratory_learning_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principal-Agent Bandit Games with Self-Interested and Exploratory Learning Agents
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/principal-agent_bandit_games_with_self-interested_and_exploratory_learning_agent/](https://papernotes.org/ICML2025/reinforcement_learning/principal-agent_bandit_games_with_self-interested_and_exploratory_learning_agent/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.16318](https://arxiv.org/abs/2412.16318)  
 **代码**: 无  

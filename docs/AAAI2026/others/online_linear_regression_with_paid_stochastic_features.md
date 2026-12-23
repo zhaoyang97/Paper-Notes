@@ -13,8 +13,12 @@ tags:
   - "矩阵鞅集中"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/online_linear_regression_with_paid_stochastic_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Linear Regression with Paid Stochastic Features
 
+**网页版**: [https://papernotes.org/AAAI2026/others/online_linear_regression_with_paid_stochastic_features/](https://papernotes.org/AAAI2026/others/online_linear_regression_with_paid_stochastic_features/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.08073](https://arxiv.org/abs/2511.08073)  
 **代码**: 无  

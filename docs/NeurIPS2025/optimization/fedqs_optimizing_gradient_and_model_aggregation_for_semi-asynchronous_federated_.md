@@ -13,8 +13,12 @@ tags:
   - "分治策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/fedqs_optimizing_gradient_and_model_aggregation_for_semi-asynchronous_federated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedQS: Optimizing Gradient and Model Aggregation for Semi-Asynchronous Federated Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/fedqs_optimizing_gradient_and_model_aggregation_for_semi-asynchronous_federated_/](https://papernotes.org/NeurIPS2025/optimization/fedqs_optimizing_gradient_and_model_aggregation_for_semi-asynchronous_federated_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07664](https://arxiv.org/abs/2510.07664)  
 **代码**: [GitHub](https://github.com/bkjod/FedQS_)  

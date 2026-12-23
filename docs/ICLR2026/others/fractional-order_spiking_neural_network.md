@@ -12,8 +12,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/fractional-order_spiking_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fractional-Order Spiking Neural Network
 
+**网页版**: [https://papernotes.org/ICLR2026/others/fractional-order_spiking_neural_network/](https://papernotes.org/ICLR2026/others/fractional-order_spiking_neural_network/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NJhBSLJ0nL](https://openreview.net/forum?id=NJhBSLJ0nL)  
 **代码**: [https://github.com/PhysAGI/spikeDE](https://github.com/PhysAGI/spikeDE)  

@@ -13,8 +13,12 @@ tags:
   - "多关键帧"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/nova_sparse_control_dense_synthesis_for_pair-free_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NOVA: Sparse Control, Dense Synthesis for Pair-Free Video Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/nova_sparse_control_dense_synthesis_for_pair-free_video_editing/](https://papernotes.org/CVPR2026/image_generation/nova_sparse_control_dense_synthesis_for_pair-free_video_editing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02802](https://arxiv.org/abs/2603.02802)  
 **代码**: [https://github.com/WeChatCV/NovaEdit](https://github.com/WeChatCV/NovaEdit)  

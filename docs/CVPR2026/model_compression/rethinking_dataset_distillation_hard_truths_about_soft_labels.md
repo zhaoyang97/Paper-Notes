@@ -13,8 +13,12 @@ tags:
   - "难度剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/rethinking_dataset_distillation_hard_truths_about_soft_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Dataset Distillation: Hard Truths about Soft Labels
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/rethinking_dataset_distillation_hard_truths_about_soft_labels/](https://papernotes.org/CVPR2026/model_compression/rethinking_dataset_distillation_hard_truths_about_soft_labels/)  
 **会议**: CVPR 2026 (Oral)  
 **arXiv**: [2604.18811](https://arxiv.org/abs/2604.18811)  
 **代码**: 无（截至笔记时未在摘要中给出）  

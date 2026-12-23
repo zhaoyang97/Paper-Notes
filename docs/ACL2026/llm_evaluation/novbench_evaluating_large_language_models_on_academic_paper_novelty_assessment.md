@@ -12,8 +12,12 @@ tags:
   - "语义评价指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/novbench_evaluating_large_language_models_on_academic_paper_novelty_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NovBench: Evaluating Large Language Models on Academic Paper Novelty Assessment
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/novbench_evaluating_large_language_models_on_academic_paper_novelty_assessment/](https://papernotes.org/ACL2026/llm_evaluation/novbench_evaluating_large_language_models_on_academic_paper_novelty_assessment/)  
 **会议**: ACL2026  
 **arXiv**: [2604.11543](https://arxiv.org/abs/2604.11543)  
 **代码**: https://github.com/njust-winchy/llm4novelty  

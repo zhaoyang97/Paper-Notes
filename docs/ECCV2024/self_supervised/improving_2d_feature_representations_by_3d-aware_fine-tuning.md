@@ -13,8 +13,12 @@ tags:
   - "多视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/improving_2d_feature_representations_by_3d-aware_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving 2D Feature Representations by 3D-Aware Fine-Tuning
 
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/improving_2d_feature_representations_by_3d-aware_fine-tuning/](https://papernotes.org/ECCV2024/self_supervised/improving_2d_feature_representations_by_3d-aware_fine-tuning/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.20229](https://arxiv.org/abs/2407.20229)  
 **代码**: [https://ywyue.github.io/FiT3D](https://ywyue.github.io/FiT3D) (有项目页)  

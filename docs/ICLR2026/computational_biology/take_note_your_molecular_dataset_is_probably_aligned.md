@@ -13,8 +13,12 @@ tags:
   - "SO(3)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/take_note_your_molecular_dataset_is_probably_aligned/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Take Note: Your Molecular Dataset Is Probably Aligned
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/take_note_your_molecular_dataset_is_probably_aligned/](https://papernotes.org/ICLR2026/computational_biology/take_note_your_molecular_dataset_is_probably_aligned/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zrCGvLOrTL](https://openreview.net/forum?id=zrCGvLOrTL)  
 **代码**: https://github.com/sciai-lab/are-my-molecules-aligned  

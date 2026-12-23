@@ -13,8 +13,12 @@ tags:
   - "ViT 特征注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/rethinking_prototype-based_similarity_learning_for_few-shot_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Prototype-based Similarity Learning for Few-Shot Object Detection
 
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/rethinking_prototype-based_similarity_learning_for_few-shot_object_detection/](https://papernotes.org/ECCV2026/object_detection/rethinking_prototype-based_similarity_learning_for_few-shot_object_detection/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.23069](https://arxiv.org/abs/2606.23069)  
 **代码**: [https://github.com/VisualScienceLab-KHU/ReSet](https://github.com/VisualScienceLab-KHU/ReSet) (有)  

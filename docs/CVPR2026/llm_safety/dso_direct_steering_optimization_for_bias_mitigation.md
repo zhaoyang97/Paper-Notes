@@ -13,8 +13,12 @@ tags:
   - "推理时可控性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSO: Direct Steering Optimization for Bias Mitigation
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/](https://papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Paes_DSO_Direct_Steering_Optimization_for_Bias_Mitigation_CVPR_2026_paper.html)  
 **代码**: 无（未发现公开仓库）  

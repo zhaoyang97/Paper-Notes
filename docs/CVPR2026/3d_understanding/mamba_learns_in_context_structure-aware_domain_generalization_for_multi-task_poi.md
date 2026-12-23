@@ -13,8 +13,12 @@ tags:
   - "结构感知序列化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mamba Learns in Context: Structure-Aware Domain Generalization for Multi-Task Point Cloud Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/](https://papernotes.org/CVPR2026/3d_understanding/mamba_learns_in_context_structure-aware_domain_generalization_for_multi-task_poi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.20739](https://arxiv.org/abs/2603.20739)  
 **代码**: [https://github.com/Jinec98/SADG](https://github.com/Jinec98/SADG)  

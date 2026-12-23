@@ -12,8 +12,12 @@ tags:
   - "知识融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Speech Instruction Data Potential with Query Rewriting
 
+**网页版**: [https://papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/](https://papernotes.org/ACL2025/others/unlocking_speech_instruction_data_potential_with_query_rewriting/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.08603](https://arxiv.org/abs/2507.08603)  
 **代码**: 未公开  

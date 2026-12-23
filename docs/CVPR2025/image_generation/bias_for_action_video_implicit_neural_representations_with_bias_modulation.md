@@ -13,8 +13,12 @@ tags:
   - "视频修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/bias_for_action_video_implicit_neural_representations_with_bias_modulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bias for Action: Video Implicit Neural Representations with Bias Modulation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/bias_for_action_video_implicit_neural_representations_with_bias_modulation/](https://papernotes.org/CVPR2025/image_generation/bias_for_action_video_implicit_neural_representations_with_bias_modulation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.09277](https://arxiv.org/abs/2501.09277)  
 **代码**: 无（未提及）  

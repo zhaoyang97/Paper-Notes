@@ -13,8 +13,12 @@ tags:
   - "WARMPOT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/theoretical_performance_guarantees_for_partial_domain_adaptation_via_partial_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretical Performance Guarantees for Partial Domain Adaptation via Partial Optimal Transport
 
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/theoretical_performance_guarantees_for_partial_domain_adaptation_via_partial_opt/](https://papernotes.org/ICML2025/learning_theory/theoretical_performance_guarantees_for_partial_domain_adaptation_via_partial_opt/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.02712](https://arxiv.org/abs/2506.02712)  
 **代码**: 无  

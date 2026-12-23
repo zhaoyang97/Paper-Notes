@@ -13,8 +13,12 @@ tags:
   - "参数选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/balancing_diversity_and_risk_in_llm_sampling_how_to_select_your_method_and_param/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing Diversity and Risk in LLM Sampling: How to Select Your Method and Parameter for Open-Ended Text Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/balancing_diversity_and_risk_in_llm_sampling_how_to_select_your_method_and_param/](https://papernotes.org/ACL2025/llm_nlp/balancing_diversity_and_risk_in_llm_sampling_how_to_select_your_method_and_param/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.13586](https://arxiv.org/abs/2408.13586)  
 **代码**: [https://github.com/ZhouYuxuanYX/Benchmarking-and-Guiding-Adaptive-Sampling-Decoding-for-LLMs](https://github.com/ZhouYuxuanYX/Benchmarking-and-Guiding-Adaptive-Sampling-Decoding-for-LLMs)  

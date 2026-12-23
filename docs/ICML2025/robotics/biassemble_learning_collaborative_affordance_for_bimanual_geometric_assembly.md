@@ -13,8 +13,12 @@ tags:
   - "长程规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/biassemble_learning_collaborative_affordance_for_bimanual_geometric_assembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiAssemble: Learning Collaborative Affordance for Bimanual Geometric Assembly
 
+**网页版**: [https://papernotes.org/ICML2025/robotics/biassemble_learning_collaborative_affordance_for_bimanual_geometric_assembly/](https://papernotes.org/ICML2025/robotics/biassemble_learning_collaborative_affordance_for_bimanual_geometric_assembly/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.06221](https://arxiv.org/abs/2506.06221)  
 **代码**: [https://sites.google.com/view/biassembly/](https://sites.google.com/view/biassembly/)  

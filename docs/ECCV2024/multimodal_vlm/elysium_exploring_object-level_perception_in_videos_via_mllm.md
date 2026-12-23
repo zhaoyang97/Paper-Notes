@@ -13,8 +13,12 @@ tags:
   - "大规模数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/elysium_exploring_object-level_perception_in_videos_via_mllm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elysium: Exploring Object-level Perception in Videos via MLLM
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/elysium_exploring_object-level_perception_in_videos_via_mllm/](https://papernotes.org/ECCV2024/multimodal_vlm/elysium_exploring_object-level_perception_in_videos_via_mllm/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.16558](https://arxiv.org/abs/2403.16558)  
 **代码**: [有 (GitHub)](https://github.com/Hon-Wong/Elysium)  

@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/beyond_fixed_training-free_variable-length_denoising_for_diffusion_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Fixed: Training-Free Variable-Length Denoising for Diffusion Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/beyond_fixed_training-free_variable-length_denoising_for_diffusion_large_languag/](https://papernotes.org/ICLR2026/llm_efficiency/beyond_fixed_training-free_variable-length_denoising_for_diffusion_large_languag/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Ic2A2gCseC](https://openreview.net/forum?id=Ic2A2gCseC)  
 **代码**: https://github.com/Li-Jinsong/DAEDAL  

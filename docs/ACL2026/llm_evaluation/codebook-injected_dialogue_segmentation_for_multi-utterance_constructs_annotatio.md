@@ -13,8 +13,12 @@ tags:
   - "教育对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Codebook-Injected Dialogue Segmentation for Multi-Utterance Constructs Annotation: LLM-Assisted and Gold-Label-Free Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/](https://papernotes.org/ACL2026/llm_evaluation/codebook-injected_dialogue_segmentation_for_multi-utterance_constructs_annotatio/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.12061](https://arxiv.org/abs/2601.12061)  
 **代码**: https://github.com/National-Tutoring-Observatory/codebook-injected-segmentation (有)  

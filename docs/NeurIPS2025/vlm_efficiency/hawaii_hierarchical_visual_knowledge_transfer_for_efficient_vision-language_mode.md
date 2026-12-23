@@ -13,8 +13,12 @@ tags:
   - "多教师蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_efficiency/hawaii_hierarchical_visual_knowledge_transfer_for_efficient_vision-language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAWAII: Hierarchical Visual Knowledge Transfer for Efficient VLM
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_efficiency/hawaii_hierarchical_visual_knowledge_transfer_for_efficient_vision-language_mode/](https://papernotes.org/NeurIPS2025/vlm_efficiency/hawaii_hierarchical_visual_knowledge_transfer_for_efficient_vision-language_mode/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.19072](https://arxiv.org/abs/2506.19072)  
 **代码**: [有](https://github.com/yimuwangcs/wise-hawaii)  

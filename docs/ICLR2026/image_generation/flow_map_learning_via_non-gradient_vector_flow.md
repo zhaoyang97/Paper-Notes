@@ -14,8 +14,12 @@ tags:
   - "JVP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flow_map_learning_via_non-gradient_vector_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Map Learning via Non-Gradient Vector Flow
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flow_map_learning_via_non-gradient_vector_flow/](https://papernotes.org/ICLR2026/image_generation/flow_map_learning_via_non-gradient_vector_flow/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=C1bkDPqvDW](https://openreview.net/forum?id=C1bkDPqvDW)  
 **代码**: 待确认  

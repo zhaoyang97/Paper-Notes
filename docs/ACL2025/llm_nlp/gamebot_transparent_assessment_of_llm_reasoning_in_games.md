@@ -13,8 +13,12 @@ tags:
   - "数据污染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/gamebot_transparent_assessment_of_llm_reasoning_in_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAMEBoT: Transparent Assessment of LLM Reasoning in Games
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/gamebot_transparent_assessment_of_llm_reasoning_in_games/](https://papernotes.org/ACL2025/llm_nlp/gamebot_transparent_assessment_of_llm_reasoning_in_games/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.13602](https://arxiv.org/abs/2412.13602)  
 **代码**: [https://github.com/Visual-AI/GAMEBoT](https://github.com/Visual-AI/GAMEBoT)  

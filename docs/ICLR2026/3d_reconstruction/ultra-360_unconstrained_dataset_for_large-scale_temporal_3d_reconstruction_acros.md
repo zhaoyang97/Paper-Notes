@@ -13,8 +13,12 @@ tags:
   - "相机标定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/ultra-360_unconstrained_dataset_for_large-scale_temporal_3d_reconstruction_acros/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ULTRA-360: Unconstrained Dataset for Large-scale Temporal 3D Reconstruction across Altitudes and Omnidirectional Views
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/ultra-360_unconstrained_dataset_for_large-scale_temporal_3d_reconstruction_acros/](https://papernotes.org/ICLR2026/3d_reconstruction/ultra-360_unconstrained_dataset_for_large-scale_temporal_3d_reconstruction_acros/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7W2w6pPvGA](https://openreview.net/forum?id=7W2w6pPvGA)  
 **代码**: 无  

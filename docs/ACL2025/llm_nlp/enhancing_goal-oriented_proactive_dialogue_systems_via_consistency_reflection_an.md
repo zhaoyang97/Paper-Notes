@@ -13,8 +13,12 @@ tags:
   - "模型无关框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/enhancing_goal-oriented_proactive_dialogue_systems_via_consistency_reflection_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Goal-oriented Proactive Dialogue Systems via Consistency Reflection and Correction
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/enhancing_goal-oriented_proactive_dialogue_systems_via_consistency_reflection_an/](https://papernotes.org/ACL2025/llm_nlp/enhancing_goal-oriented_proactive_dialogue_systems_via_consistency_reflection_an/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.13366](https://arxiv.org/abs/2506.13366)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "multilingual LM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/lost_in_multilinguality_dissecting_cross-lingual_factual_inconsistency_in_transf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Multilinguality: Dissecting Cross-lingual Factual Inconsistency in Transformer Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/lost_in_multilinguality_dissecting_cross-lingual_factual_inconsistency_in_transf/](https://papernotes.org/ACL2025/multilingual_mt/lost_in_multilinguality_dissecting_cross-lingual_factual_inconsistency_in_transf/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.04264](https://arxiv.org/abs/2504.04264)  
 **代码**: [https://github.com/boschresearch/KLAR-CLC](https://github.com/boschresearch/KLAR-CLC)  

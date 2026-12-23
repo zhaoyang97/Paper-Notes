@@ -12,8 +12,12 @@ tags:
   - "atomic evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/spotting_out-of-character_behavior_atomic-level_evaluation_of_persona_fidelity_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spotting Out-of-Character Behavior: Atomic-Level Evaluation of Persona Fidelity in Open-Ended Generation
 
+**网页版**: [https://papernotes.org/ACL2025/others/spotting_out-of-character_behavior_atomic-level_evaluation_of_persona_fidelity_i/](https://papernotes.org/ACL2025/others/spotting_out-of-character_behavior_atomic-level_evaluation_of_persona_fidelity_i/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.19352](https://arxiv.org/abs/2506.19352)  
 **代码**: 无  

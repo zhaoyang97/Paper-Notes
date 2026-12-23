@@ -12,8 +12,12 @@ tags:
   - "多模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/visionpulse_dynamic_visual_sparsity_for_efficient_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionPulse：多模态推理中的动态视觉稀疏化
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/visionpulse_dynamic_visual_sparsity_for_efficient_multimodal_reasoning/](https://papernotes.org/ICML2026/multimodal_vlm/visionpulse_dynamic_visual_sparsity_for_efficient_multimodal_reasoning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31457](https://arxiv.org/abs/2605.31457)  
 **代码**: 待确认  

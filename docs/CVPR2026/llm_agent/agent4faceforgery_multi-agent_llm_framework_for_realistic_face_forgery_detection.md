@@ -13,8 +13,12 @@ tags:
   - "社交模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/agent4faceforgery_multi-agent_llm_framework_for_realistic_face_forgery_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent4FaceForgery: Multi-Agent LLM Framework for Realistic Face Forgery Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/agent4faceforgery_multi-agent_llm_framework_for_realistic_face_forgery_detection/](https://papernotes.org/CVPR2026/llm_agent/agent4faceforgery_multi-agent_llm_framework_for_realistic_face_forgery_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_Agent4FaceForgery_Multi-Agent_LLM_Framework_for_Realistic_Face_Forgery_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/laiyingxin2/Agent4FaceForgery  

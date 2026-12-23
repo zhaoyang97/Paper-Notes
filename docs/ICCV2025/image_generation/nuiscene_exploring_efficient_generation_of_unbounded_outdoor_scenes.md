@@ -14,8 +14,12 @@ tags:
   - "3D生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/nuiscene_exploring_efficient_generation_of_unbounded_outdoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NuiScene: Exploring Efficient Generation of Unbounded Outdoor Scenes
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/nuiscene_exploring_efficient_generation_of_unbounded_outdoor_scenes/](https://papernotes.org/ICCV2025/image_generation/nuiscene_exploring_efficient_generation_of_unbounded_outdoor_scenes/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.16375](https://arxiv.org/abs/2503.16375)  
 **领域**: 3D生成·场景生成  

@@ -12,8 +12,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/magicdrive-v2_high-resolution_long_video_generation_for_autonomous_driving_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagicDrive-V2: High-Resolution Long Video Generation for Autonomous Driving with Adaptive Control
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/magicdrive-v2_high-resolution_long_video_generation_for_autonomous_driving_with_/](https://papernotes.org/ICCV2025/video_generation/magicdrive-v2_high-resolution_long_video_generation_for_autonomous_driving_with_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.13807](https://arxiv.org/abs/2411.13807)  
 **代码**: [https://flymin.github.io/magicdrive-v2/](https://flymin.github.io/magicdrive-v2/) (项目页面)  

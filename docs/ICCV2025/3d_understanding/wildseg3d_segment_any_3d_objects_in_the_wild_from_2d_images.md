@@ -13,8 +13,12 @@ tags:
   - "实时交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/wildseg3d_segment_any_3d_objects_in_the_wild_from_2d_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildSeg3D: Segment Any 3D Objects in the Wild from 2D Images
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/wildseg3d_segment_any_3d_objects_in_the_wild_from_2d_images/](https://papernotes.org/ICCV2025/3d_understanding/wildseg3d_segment_any_3d_objects_in_the_wild_from_2d_images/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.08407](https://arxiv.org/abs/2503.08407)  
 **代码**: 即将公开  

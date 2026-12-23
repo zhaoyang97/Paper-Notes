@@ -13,8 +13,12 @@ tags:
   - "语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/internal_causal_mechanisms_robustly_predict_language_model_out-of-distribution_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Internal Causal Mechanisms Robustly Predict Language Model Out-of-Distribution Behaviors
 
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/internal_causal_mechanisms_robustly_predict_language_model_out-of-distribution_b/](https://papernotes.org/ICML2025/causal_inference/internal_causal_mechanisms_robustly_predict_language_model_out-of-distribution_b/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.11770](https://arxiv.org/abs/2505.11770)  
 **代码**: [有](https://github.com/explanare/ood-prediction)  

@@ -13,8 +13,12 @@ tags:
   - "CPU友好"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/im-lut_interpolation_mixing_look-up_tables_for_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IM-LUT: Interpolation Mixing Look-Up Tables for Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/im-lut_interpolation_mixing_look-up_tables_for_image_super-resolution/](https://papernotes.org/ICCV2025/image_restoration/im-lut_interpolation_mixing_look-up_tables_for_image_super-resolution/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.09923](https://arxiv.org/abs/2507.09923)  
 **代码**: 无  

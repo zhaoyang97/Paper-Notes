@@ -7,7 +7,12 @@ tags:
   - "3D生成与编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/meshpad_interactive_sketch-conditioned_artist-reminiscent_mesh_generation_and_ed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshPad: Interactive Sketch-Conditioned Artist-Reminiscent Mesh Generation and Editing
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/meshpad_interactive_sketch-conditioned_artist-reminiscent_mesh_generation_and_ed/](https://papernotes.org/ICCV2025/3d_generation/meshpad_interactive_sketch-conditioned_artist-reminiscent_mesh_generation_and_ed/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

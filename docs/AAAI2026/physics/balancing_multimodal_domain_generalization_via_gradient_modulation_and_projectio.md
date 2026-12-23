@@ -12,8 +12,12 @@ tags:
   - "Optimization Imbalance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/balancing_multimodal_domain_generalization_via_gradient_modulation_and_projectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing Multimodal Domain Generalization via Gradient Modulation and Projection
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/balancing_multimodal_domain_generalization_via_gradient_modulation_and_projectio/](https://papernotes.org/AAAI2026/physics/balancing_multimodal_domain_generalization_via_gradient_modulation_and_projectio/)  
 **会议**: AAAI2026 Oral  
 **arXiv**: [2603.14175](https://arxiv.org/abs/2603.14175)  
 **代码**: 待确认  

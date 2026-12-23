@@ -15,8 +15,12 @@ tags:
   - "时间复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/birch_sgd_a_tree_graph_framework_for_local_and_asynchronous_sgd_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Birch SGD: A Tree Graph Framework for Local and Asynchronous SGD Methods
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/birch_sgd_a_tree_graph_framework_for_local_and_asynchronous_sgd_methods/](https://papernotes.org/ICLR2026/optimization/birch_sgd_a_tree_graph_framework_for_local_and_asynchronous_sgd_methods/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KBdVCipTBM](https://openreview.net/forum?id=KBdVCipTBM)  
 **代码**: 待确认  

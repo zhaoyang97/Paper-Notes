@@ -12,8 +12,12 @@ tags:
   - "LLM推理优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/3model_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3-Model Speculative Decoding (PyramidSD)
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/3model_speculative_decoding/](https://papernotes.org/NeurIPS2025/llm_efficiency/3model_speculative_decoding/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12966](https://arxiv.org/abs/2510.12966)  
 **代码**: 无  

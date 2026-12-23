@@ -13,8 +13,12 @@ tags:
   - "轻量去噪器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/genhancer_imperfect_generative_models_are_secretly_strong_vision-centric_enhance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenHancer: Imperfect Generative Models are Secretly Strong Vision-Centric Enhancers
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/genhancer_imperfect_generative_models_are_secretly_strong_vision-centric_enhance/](https://papernotes.org/ICCV2025/image_generation/genhancer_imperfect_generative_models_are_secretly_strong_vision-centric_enhance/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.19480](https://arxiv.org/abs/2503.19480)  
 **代码**: [github (mashijie1028/GenHancer)](https://mashijie1028.github.io/GenHancer)  

@@ -15,8 +15,12 @@ tags:
   - "Fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/passing_the_driving_knowledge_test/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Passing the Driving Knowledge Test
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/passing_the_driving_knowledge_test/](https://papernotes.org/ICCV2025/autonomous_driving/passing_the_driving_knowledge_test/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.21824](https://arxiv.org/abs/2508.21824)  
 **代码**: [driveqaiccv.github.io](https://driveqaiccv.github.io)  

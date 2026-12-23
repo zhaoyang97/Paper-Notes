@@ -13,8 +13,12 @@ tags:
   - "深度到通道变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseSSP: 3D Subcellular Structure Prediction from Sparse-View Transmitted Light Images
 
+**网页版**: [https://papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/](https://papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.02159](https://arxiv.org/abs/2407.02159)  
 **代码**: [https://github.com/JintuZheng/SparseSSP](https://github.com/JintuZheng/SparseSSP)  

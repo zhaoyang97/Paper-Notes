@@ -14,8 +14,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/scalable_vision_language_model_training_via_high_quality_data_curation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Vision Language Model Training via High Quality Data Curation
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/scalable_vision_language_model_training_via_high_quality_data_curation/](https://papernotes.org/ACL2025/multimodal_vlm/scalable_vision_language_model_training_via_high_quality_data_curation/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.05952](https://arxiv.org/abs/2501.05952)  
 **作者**: Hongyuan Dong*, Zijian Kang*, Weijie Yin*, Xiao Liang, Chao Feng, Jiao Ran (ByteDance Douyin)  

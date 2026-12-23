@@ -13,8 +13,12 @@ tags:
   - "无监督发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/sliderspace_decomposing_the_visual_capabilities_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SliderSpace: Decomposing the Visual Capabilities of Diffusion Models
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/sliderspace_decomposing_the_visual_capabilities_of_diffusion_models/](https://papernotes.org/ICCV2025/image_generation/sliderspace_decomposing_the_visual_capabilities_of_diffusion_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.01639](https://arxiv.org/abs/2502.01639)  
 **代码**: [https://github.com/rohitgandikota/sliderspace](https://github.com/rohitgandikota/sliderspace)  

@@ -13,8 +13,12 @@ tags:
   - "简单性偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/random_spiking_neural_networks_are_stable_and_spectrally_simple/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Spiking Neural Networks are Stable and Spectrally Simple
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/random_spiking_neural_networks_are_stable_and_spectrally_simple/](https://papernotes.org/ICLR2026/learning_theory/random_spiking_neural_networks_are_stable_and_spectrally_simple/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ochp5HHp46](https://openreview.net/forum?id=Ochp5HHp46)  
 **代码**: 待确认  

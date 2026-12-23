@@ -15,8 +15,12 @@ tags:
   - "反向扩散采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/complexity_analysis_of_normalizing_constant_estimation_from_jarzynski_equality_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complexity Analysis of Normalizing Constant Estimation: from Jarzynski Equality to Annealed Importance Sampling and Beyond
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/complexity_analysis_of_normalizing_constant_estimation_from_jarzynski_equality_t/](https://papernotes.org/ICLR2026/learning_theory/complexity_analysis_of_normalizing_constant_estimation_from_jarzynski_equality_t/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=96fJALwotm](https://openreview.net/forum?id=96fJALwotm)  
 **代码**: [https://github.com/AlexandreGUO2001/NormConstEst](https://github.com/AlexandreGUO2001/NormConstEst)  

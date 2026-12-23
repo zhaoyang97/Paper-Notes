@@ -13,8 +13,12 @@ tags:
   - "平衡正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/gem_geometric_entropy_mixing_for_optimal_llm_data_curation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEM: Geometric Entropy Mixing for Optimal LLM Data Curation
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/gem_geometric_entropy_mixing_for_optimal_llm_data_curation/](https://papernotes.org/ICML2026/interpretability/gem_geometric_entropy_mixing_for_optimal_llm_data_curation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26121](https://arxiv.org/abs/2605.26121)  
 **代码**: 待确认  

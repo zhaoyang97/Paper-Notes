@@ -13,8 +13,12 @@ tags:
   - "网格序列"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShapeGen4D: Towards High Quality 4D Shape Generation from Videos
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/](https://papernotes.org/ICLR2026/3d_reconstruction/shapegen4d_towards_high_quality_4d_shape_generation_from_videos/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r9AJisFLLo](https://openreview.net/forum?id=r9AJisFLLo)  
 **项目页**: [https://shapegen4d.github.io/](https://shapegen4d.github.io/)  

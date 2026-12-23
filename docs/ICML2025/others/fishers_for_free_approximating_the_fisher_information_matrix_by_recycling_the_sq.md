@@ -12,8 +12,12 @@ tags:
   - "Parameter Sensitivity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fishers for Free? Approximating the Fisher Information Matrix by Recycling the Squared Gradient Accumulator
 
+**网页版**: [https://papernotes.org/ICML2025/others/fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq/](https://papernotes.org/ICML2025/others/fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2507.18807](https://arxiv.org/abs/2507.18807)  
 **代码**: 有  

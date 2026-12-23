@@ -13,8 +13,12 @@ tags:
   - "文生图/文生视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/scale-wise_distillation_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scale-wise Distillation of Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/scale-wise_distillation_of_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/scale-wise_distillation_of_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z06LNjqU1g](https://openreview.net/forum?id=Z06LNjqU1g)  
 **论文**: [Project Page](https://yandex-research.github.io/swd)  

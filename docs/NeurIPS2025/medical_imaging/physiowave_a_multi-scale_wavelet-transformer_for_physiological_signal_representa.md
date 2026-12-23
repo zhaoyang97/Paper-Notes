@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/physiowave_a_multi-scale_wavelet-transformer_for_physiological_signal_representa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysioWave: A Multi-Scale Wavelet-Transformer for Physiological Signal Representation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/physiowave_a_multi-scale_wavelet-transformer_for_physiological_signal_representa/](https://papernotes.org/NeurIPS2025/medical_imaging/physiowave_a_multi-scale_wavelet-transformer_for_physiological_signal_representa/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10351](https://arxiv.org/abs/2506.10351)  
 **代码**: [有](https://github.com/ForeverBlue816/PhysioWave)  

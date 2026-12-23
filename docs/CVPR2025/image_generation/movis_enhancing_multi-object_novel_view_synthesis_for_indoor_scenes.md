@@ -13,8 +13,12 @@ tags:
   - "cross-view consistency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOVIS: Enhancing Multi-Object Novel View Synthesis for Indoor Scenes
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/](https://papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.11457](https://arxiv.org/abs/2412.11457)  
 **代码**: [项目页](https://jason-aplp.github.io/MOVIS/)  

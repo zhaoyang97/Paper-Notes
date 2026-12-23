@@ -13,8 +13,12 @@ tags:
   - "长horizon决策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/structural_information-based_hierarchical_diffusion_for_offline_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structural Information-based Hierarchical Diffusion for Offline Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/structural_information-based_hierarchical_diffusion_for_offline_reinforcement_le/](https://papernotes.org/NeurIPS2025/reinforcement_learning/structural_information-based_hierarchical_diffusion_for_offline_reinforcement_le/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.21942](https://arxiv.org/abs/2509.21942)  
 **代码**: [GitHub](https://github.com/SELGroup/SIHD.git)  

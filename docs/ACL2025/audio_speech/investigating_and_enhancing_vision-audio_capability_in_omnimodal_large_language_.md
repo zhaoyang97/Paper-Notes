@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/investigating_and_enhancing_vision-audio_capability_in_omnimodal_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating and Enhancing Vision-Audio Capability in Omnimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/investigating_and_enhancing_vision-audio_capability_in_omnimodal_large_language_/](https://papernotes.org/ACL2025/audio_speech/investigating_and_enhancing_vision-audio_capability_in_omnimodal_large_language_/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.00059](https://arxiv.org/abs/2503.00059)  
 **代码**: [https://github.com/isruihu/Self-KD](https://github.com/isruihu/Self-KD)  

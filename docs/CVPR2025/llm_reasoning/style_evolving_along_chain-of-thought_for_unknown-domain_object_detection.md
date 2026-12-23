@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_reasoning/style_evolving_along_chain-of-thought_for_unknown-domain_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Style Evolving along Chain-of-Thought for Unknown-Domain Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_reasoning/style_evolving_along_chain-of-thought_for_unknown-domain_object_detection/](https://papernotes.org/CVPR2025/llm_reasoning/style_evolving_along_chain-of-thought_for_unknown-domain_object_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.09968](https://arxiv.org/abs/2503.09968)  
 **代码**: [https://github.com/ZZ2490/SE-COT](https://github.com/ZZ2490/SE-COT)  

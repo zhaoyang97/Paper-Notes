@@ -13,8 +13,12 @@ tags:
   - "协同感知数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Griffin: Aerial-Ground Cooperative Detection and Tracking Dataset and Benchmark
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/](https://papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.06983](https://arxiv.org/abs/2503.06983)  
 **代码**: [https://github.com/wang-jh18-SVM/Griffin](https://github.com/wang-jh18-SVM/Griffin)  

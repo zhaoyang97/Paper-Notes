@@ -13,8 +13,12 @@ tags:
   - "上下文学习增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/skillverse_tree_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillVerse: Assessing and Enhancing LLMs with Tree Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/skillverse_tree_eval/](https://papernotes.org/ACL2025/llm_nlp/skillverse_tree_eval/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00319](https://arxiv.org/abs/2506.00319)  
 **代码**: 未公开  

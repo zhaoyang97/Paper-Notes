@@ -12,8 +12,12 @@ tags:
   - "最近邻检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/latentlens_revealing_highly_interpretable_visual_tokens_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LatentLens: Revealing Highly Interpretable Visual Tokens in LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/latentlens_revealing_highly_interpretable_visual_tokens_in_llms/](https://papernotes.org/ICML2026/interpretability/latentlens_revealing_highly_interpretable_visual_tokens_in_llms/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.00462](https://arxiv.org/abs/2602.00462)  
 **代码**: 有（论文提供 Demo 与 pip 包）  

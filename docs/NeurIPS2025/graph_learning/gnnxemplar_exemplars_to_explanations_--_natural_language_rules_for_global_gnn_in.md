@@ -13,8 +13,12 @@ tags:
   - "覆盖最大化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/gnnxemplar_exemplars_to_explanations_--_natural_language_rules_for_global_gnn_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GnnXemplar: Exemplars to Explanations -- Natural Language Rules for Global GNN Interpretability
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/gnnxemplar_exemplars_to_explanations_--_natural_language_rules_for_global_gnn_in/](https://papernotes.org/NeurIPS2025/graph_learning/gnnxemplar_exemplars_to_explanations_--_natural_language_rules_for_global_gnn_in/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2509.18376](https://arxiv.org/abs/2509.18376)  
 **代码**: [GitHub](https://github.com/idea-iitd/GnnXemplar.git)  

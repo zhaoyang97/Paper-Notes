@@ -13,8 +13,12 @@ tags:
   - "CPU offload"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/stem_scaling_transformers_with_embedding_modules/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STEM: Scaling Transformers with Embedding Modules
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/stem_scaling_transformers_with_embedding_modules/](https://papernotes.org/ICLR2026/llm_efficiency/stem_scaling_transformers_with_embedding_modules/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gufRimweSQ](https://openreview.net/forum?id=gufRimweSQ)  
 **代码**: 无  

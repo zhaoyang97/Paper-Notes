@@ -13,8 +13,12 @@ tags:
   - "子空间投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/enhancing_clip_robustness_via_crossmodality_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing CLIP Robustness via Cross-Modality Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/enhancing_clip_robustness_via_crossmodality_alignment/](https://papernotes.org/NeurIPS2025/llm_safety/enhancing_clip_robustness_via_crossmodality_alignment/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2510.24038](https://arxiv.org/abs/2510.24038)  
 **代码**: 无  

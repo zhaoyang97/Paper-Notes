@@ -13,8 +13,12 @@ tags:
   - "adversarial attack"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/towards_robust_defense_against_customization_via_protective_perturbation_resista/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Defense against Customization via Protective Perturbation Resistant to Diffusion-based Purification
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/towards_robust_defense_against_customization_via_protective_perturbation_resista/](https://papernotes.org/ICCV2025/image_generation/towards_robust_defense_against_customization_via_protective_perturbation_resista/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.13922](https://arxiv.org/abs/2509.13922)  
 **代码**: 无（未提及）  

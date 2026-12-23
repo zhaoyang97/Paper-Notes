@@ -13,8 +13,12 @@ tags:
   - "视觉锚点"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/videoanchor_reinforcing_subspace-structured_visual_cues_for_coherent_visual-spat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoAnchor: Reinforcing Subspace-Structured Visual Cues for Coherent Visual-Spatial Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/videoanchor_reinforcing_subspace-structured_visual_cues_for_coherent_visual-spat/](https://papernotes.org/ICLR2026/vlm_reasoning/videoanchor_reinforcing_subspace-structured_visual_cues_for_coherent_visual-spat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2JLPQbHABc](https://openreview.net/forum?id=2JLPQbHABc)  
 **代码**: https://github.com/feufhd/VideoAnchor  

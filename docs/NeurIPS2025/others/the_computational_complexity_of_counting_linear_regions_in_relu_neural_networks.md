@@ -12,8 +12,12 @@ tags:
   - "NP-hard"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/the_computational_complexity_of_counting_linear_regions_in_relu_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Computational Complexity of Counting Linear Regions in ReLU Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/the_computational_complexity_of_counting_linear_regions_in_relu_neural_networks/](https://papernotes.org/NeurIPS2025/others/the_computational_complexity_of_counting_linear_regions_in_relu_neural_networks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16716](https://arxiv.org/abs/2505.16716)  
 **代码**: 暂无  

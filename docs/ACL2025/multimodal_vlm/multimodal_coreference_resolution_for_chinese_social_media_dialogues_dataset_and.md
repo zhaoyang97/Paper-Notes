@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/multimodal_coreference_resolution_for_chinese_social_media_dialogues_dataset_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Coreference Resolution for Chinese Social Media Dialogues: Dataset and Benchmark Approach
+
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/multimodal_coreference_resolution_for_chinese_social_media_dialogues_dataset_and/](https://papernotes.org/ACL2025/multimodal_vlm/multimodal_coreference_resolution_for_chinese_social_media_dialogues_dataset_and/)  
 
 ## 基本信息
 

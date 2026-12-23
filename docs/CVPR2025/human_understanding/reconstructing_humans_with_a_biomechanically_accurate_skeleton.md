@@ -13,8 +13,12 @@ tags:
   - "伪标签精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/reconstructing_humans_with_a_biomechanically_accurate_skeleton/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstructing Humans with a Biomechanically Accurate Skeleton
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/reconstructing_humans_with_a_biomechanically_accurate_skeleton/](https://papernotes.org/CVPR2025/human_understanding/reconstructing_humans_with_a_biomechanically_accurate_skeleton/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21751](https://arxiv.org/abs/2503.21751)  
 **代码**: [https://isshikihugh.github.io/HSMR/](https://isshikihugh.github.io/HSMR/)  

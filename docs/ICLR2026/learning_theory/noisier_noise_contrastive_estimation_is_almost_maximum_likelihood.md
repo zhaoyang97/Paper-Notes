@@ -14,8 +14,12 @@ tags:
   - "扩散蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/noisier_noise_contrastive_estimation_is_almost_maximum_likelihood/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "Noisier" Noise Contrastive Estimation is (Almost) Maximum Likelihood
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/noisier_noise_contrastive_estimation_is_almost_maximum_likelihood/](https://papernotes.org/ICLR2026/learning_theory/noisier_noise_contrastive_estimation_is_almost_maximum_likelihood/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qR59RrG7Om](https://openreview.net/forum?id=qR59RrG7Om)  
 **代码**: [https://github.com/yuPeiyu98/Noisier-NCE](https://github.com/yuPeiyu98/Noisier-NCE)  

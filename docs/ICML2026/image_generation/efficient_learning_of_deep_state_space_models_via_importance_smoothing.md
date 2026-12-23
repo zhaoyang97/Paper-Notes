@@ -13,8 +13,12 @@ tags:
   - "变分推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/efficient_learning_of_deep_state_space_models_via_importance_smoothing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Learning of Deep State Space Models via Importance Smoothing
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/efficient_learning_of_deep_state_space_models_via_importance_smoothing/](https://papernotes.org/ICML2026/image_generation/efficient_learning_of_deep_state_space_models_via_importance_smoothing/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21108](https://arxiv.org/abs/2605.21108)  
 **代码**: https://github.com/John-JoB/parallel-variational-sequential-monte-carlo (有)  

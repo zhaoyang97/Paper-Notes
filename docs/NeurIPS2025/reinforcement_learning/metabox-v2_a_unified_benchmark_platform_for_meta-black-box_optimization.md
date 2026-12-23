@@ -13,8 +13,12 @@ tags:
   - "泛化能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/metabox-v2_a_unified_benchmark_platform_for_meta-black-box_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaBox-v2: A Unified Benchmark Platform for Meta-Black-Box Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/metabox-v2_a_unified_benchmark_platform_for_meta-black-box_optimization/](https://papernotes.org/NeurIPS2025/reinforcement_learning/metabox-v2_a_unified_benchmark_platform_for_meta-black-box_optimization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17745](https://arxiv.org/abs/2505.17745)  
 **代码**: [GitHub](https://github.com/MetaEvo/MetaBox)  

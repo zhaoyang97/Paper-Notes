@@ -13,8 +13,12 @@ tags:
   - "分布对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/wheres_the_liability_in_the_generative_era_recovery-based_black-box_detection_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where's the Liability in the Generative Era? Recovery-Based Black-Box Detection of AI-Generated Content
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/wheres_the_liability_in_the_generative_era_recovery-based_black-box_detection_of/](https://papernotes.org/CVPR2025/image_generation/wheres_the_liability_in_the_generative_era_recovery-based_black-box_detection_of/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.01008](https://arxiv.org/abs/2505.01008)  
 **代码**: [https://github.com/HaoyueBaiZJU/genai-detect](https://github.com/HaoyueBaiZJU/genai-detect)  

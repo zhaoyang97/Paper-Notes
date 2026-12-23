@@ -13,8 +13,12 @@ tags:
   - "批次效应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/learning_relative_gene_expression_trends_from_pathology_images_in_spatial_transc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Relative Gene Expression Trends from Pathology Images in Spatial Transcriptomics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/learning_relative_gene_expression_trends_from_pathology_images_in_spatial_transc/](https://papernotes.org/NeurIPS2025/computational_biology/learning_relative_gene_expression_trends_from_pathology_images_in_spatial_transc/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.06612](https://arxiv.org/abs/2512.06612)  
 **代码**: [GitHub](https://github.com/naivete5656/STRank)  

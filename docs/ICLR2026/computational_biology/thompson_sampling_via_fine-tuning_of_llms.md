@@ -7,8 +7,12 @@ tags:
   - "计算生物"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/thompson_sampling_via_fine-tuning_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thompson Sampling via Fine-Tuning of LLMs
 
+- **网页版**: [https://papernotes.org/ICLR2026/computational_biology/thompson_sampling_via_fine-tuning_of_llms/](https://papernotes.org/ICLR2026/computational_biology/thompson_sampling_via_fine-tuning_of_llms/)
 - **会议**: ICLR 2026
 - **arXiv**: [2510.13328](https://arxiv.org/abs/2510.13328)
 - **代码**: [GitHub](https://github.com/IBM/thompson-sampling-via-fine-tuning-of-llms)

@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/mstar_box-free_multi-query_scene_text_retrieval_with_attention_recycling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSTAR: Box-Free Multi-Query Scene Text Retrieval with Attention Recycling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/mstar_box-free_multi-query_scene_text_retrieval_with_attention_recycling/](https://papernotes.org/NeurIPS2025/object_detection/mstar_box-free_multi-query_scene_text_retrieval_with_attention_recycling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10609](https://arxiv.org/abs/2506.10609)  
 **代码**: [GitHub](https://github.com/yingift/MSTAR)  

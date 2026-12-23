@@ -13,8 +13,12 @@ tags:
   - "cell morphology"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/chammi-75_pre-training_multi-channel_models_with_heterogeneous_microscopy_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHAMMI-75: Pre-training multi-channel models with heterogeneous microscopy images
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/chammi-75_pre-training_multi-channel_models_with_heterogeneous_microscopy_images/](https://papernotes.org/ICLR2026/llm_pretraining/chammi-75_pre-training_multi-channel_models_with_heterogeneous_microscopy_images/)  
 **会议**: ICLR2026  
 **arXiv**: [2512.20833](https://arxiv.org/abs/2512.20833)  
 **代码**: [https://github.com/CaicedoLab/CHAMMI-75](https://github.com/CaicedoLab/CHAMMI-75)  

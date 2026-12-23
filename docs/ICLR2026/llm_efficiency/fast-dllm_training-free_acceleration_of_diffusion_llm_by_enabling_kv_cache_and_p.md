@@ -13,8 +13,12 @@ tags:
   - "置信度阈值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p/](https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3Z3Is6hnOT](https://openreview.net/forum?id=3Z3Is6hnOT)  
 **代码**: https://nvlabs.github.io/Fast-dLLM  

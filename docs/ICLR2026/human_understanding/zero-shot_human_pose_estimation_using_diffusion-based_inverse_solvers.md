@@ -13,8 +13,12 @@ tags:
   - "ΠGDM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Human Pose Estimation Using Diffusion-Based Inverse Solvers
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers/](https://papernotes.org/ICLR2026/human_understanding/zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview / ICLR 2026 Conference Paper](https://iclrinpose-crypto.github.io/ICLRInPose/)  
 **代码**: https://iclrinpose-crypto.github.io/ICLRInPose/ (有，项目页 + 动画)  

@@ -13,8 +13,12 @@ tags:
   - "渐进式思维编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/training_large_reasoning_models_efficiently_via_progressive_thought_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Large Reasoning Models Efficiently via Progressive Thought Encoding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/training_large_reasoning_models_efficiently_via_progressive_thought_encoding/](https://papernotes.org/ICLR2026/llm_reasoning/training_large_reasoning_models_efficiently_via_progressive_thought_encoding/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.16839](https://arxiv.org/abs/2602.16839)  
 **代码**: 无公开代码  

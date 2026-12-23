@@ -13,8 +13,12 @@ tags:
   - "可扩展训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/multianimate_pose-guided_image_animation_made_extensible/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiAnimate: Pose-Guided Image Animation Made Extensible
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/multianimate_pose-guided_image_animation_made_extensible/](https://papernotes.org/CVPR2026/video_generation/multianimate_pose-guided_image_animation_made_extensible/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_MultiAnimate_Pose-Guided_Image_Animation_Made_Extensible_CVPR_2026_paper.html)  
 **代码**: 项目页 https://hyc001.github.io/MultiAnimate/（代码待确认）  

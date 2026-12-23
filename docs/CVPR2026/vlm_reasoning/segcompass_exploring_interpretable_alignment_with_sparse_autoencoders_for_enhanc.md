@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/segcompass_exploring_interpretable_alignment_with_sparse_autoencoders_for_enhanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegCompass: Exploring Interpretable Alignment with Sparse Autoencoders for Enhanced Reasoning Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/segcompass_exploring_interpretable_alignment_with_sparse_autoencoders_for_enhanc/](https://papernotes.org/CVPR2026/vlm_reasoning/segcompass_exploring_interpretable_alignment_with_sparse_autoencoders_for_enhanc/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.22658](https://arxiv.org/abs/2605.22658)  
 **代码**: https://github.com/ZhenyuLU-Heliodore/SegCompass (有)  

@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/proactivebench_benchmarking_proactiveness_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProactiveBench: Benchmarking Proactiveness in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/proactivebench_benchmarking_proactiveness_in_multimodal_large_language_models/](https://papernotes.org/ECCV2026/multimodal_vlm/proactivebench_benchmarking_proactiveness_in_multimodal_large_language_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.19466](https://arxiv.org/abs/2603.19466)  
 **代码**: [https://github.com/tdemin16/ProactiveBench](https://github.com/tdemin16/ProactiveBench)  

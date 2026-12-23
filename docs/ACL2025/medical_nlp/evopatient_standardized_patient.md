@@ -13,8 +13,12 @@ tags:
   - "对话模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/evopatient_standardized_patient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Can Simulate Standardized Patients via Agent Coevolution
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/evopatient_standardized_patient/](https://papernotes.org/ACL2025/medical_nlp/evopatient_standardized_patient/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.11716](https://arxiv.org/abs/2412.11716)  
 **代码**: [https://github.com/ZJUMAI/EvoPatient](https://github.com/ZJUMAI/EvoPatient)  

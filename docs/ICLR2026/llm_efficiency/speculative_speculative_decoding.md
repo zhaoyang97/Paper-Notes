@@ -13,8 +13,12 @@ tags:
   - "吞吐延迟权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/speculative_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speculative Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/speculative_speculative_decoding/](https://papernotes.org/ICLR2026/llm_efficiency/speculative_speculative_decoding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aL1Wnml9Ef](https://openreview.net/forum?id=aL1Wnml9Ef)  
 **代码**: https://github.com/tanishqkumar/ssd  

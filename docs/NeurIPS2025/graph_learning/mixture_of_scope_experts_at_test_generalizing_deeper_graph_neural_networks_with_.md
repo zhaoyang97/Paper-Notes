@@ -13,8 +13,12 @@ tags:
   - "同质性子群"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/mixture_of_scope_experts_at_test_generalizing_deeper_graph_neural_networks_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Moscat: Mixture of Scope Experts at Test for Generalizing Deeper GNNs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/mixture_of_scope_experts_at_test_generalizing_deeper_graph_neural_networks_with_/](https://papernotes.org/NeurIPS2025/graph_learning/mixture_of_scope_experts_at_test_generalizing_deeper_graph_neural_networks_with_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2409.06998](https://arxiv.org/abs/2409.06998)  
 **代码**: [https://github.com/Hydrapse/moscat](https://github.com/Hydrapse/moscat)  

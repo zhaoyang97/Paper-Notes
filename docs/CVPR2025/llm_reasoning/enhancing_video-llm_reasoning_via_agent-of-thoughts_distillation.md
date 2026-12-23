@@ -13,8 +13,12 @@ tags:
   - "多步推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_reasoning/enhancing_video-llm_reasoning_via_agent-of-thoughts_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Video-LLM Reasoning via Agent-of-Thoughts Distillation
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_reasoning/enhancing_video-llm_reasoning_via_agent-of-thoughts_distillation/](https://papernotes.org/CVPR2025/llm_reasoning/enhancing_video-llm_reasoning_via_agent-of-thoughts_distillation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01694](https://arxiv.org/abs/2412.01694)  
 **代码**: [https://zhengrongz.github.io/AoTD/](https://zhengrongz.github.io/AoTD/)  

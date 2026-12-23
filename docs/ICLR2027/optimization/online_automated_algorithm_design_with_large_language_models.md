@@ -13,8 +13,12 @@ tags:
   - "演化计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Automated Algorithm Design with Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/](https://papernotes.org/ICLR2027/optimization/online_automated_algorithm_design_with_large_language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.25325](https://arxiv.org/abs/2609.25325)  
 **OpenReview**: [https://openreview.net/forum?id=mm4pTeeEST](https://openreview.net/forum?id=mm4pTeeEST)  

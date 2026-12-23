@@ -14,8 +14,12 @@ tags:
   - "跨物种泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/avex_what_matters_for_animal_vocalization_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVEX: What Matters for Animal Vocalization Encoding
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/avex_what_matters_for_animal_vocalization_encoding/](https://papernotes.org/ICLR2026/audio_speech/avex_what_matters_for_animal_vocalization_encoding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MFuM9KAEYc](https://openreview.net/forum?id=MFuM9KAEYc)  
 **代码**: [https://github.com/earthspecies/avex](https://github.com/earthspecies/avex)  

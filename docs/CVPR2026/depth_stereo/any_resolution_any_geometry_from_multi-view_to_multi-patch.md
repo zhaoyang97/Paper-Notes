@@ -13,8 +13,12 @@ tags:
   - "VGGT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/any_resolution_any_geometry_from_multi-view_to_multi-patch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any Resolution Any Geometry: From Multi-View To Multi-Patch
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/any_resolution_any_geometry_from_multi-view_to_multi-patch/](https://papernotes.org/CVPR2026/depth_stereo/any_resolution_any_geometry_from_multi-view_to_multi-patch/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_Any_Resolution_Any_Geometry_From_Multi-View_To_Multi-Patch_CVPR_2026_paper.html)  
 **代码**: https://dreamaker-mrc.github.io/Any-Resolution-Any-Geometry （项目页）  

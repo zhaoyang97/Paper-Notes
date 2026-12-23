@@ -13,8 +13,12 @@ tags:
   - "免验证集评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/human_understanding/efficient_validation-free_intrinsic_quality_estimation_for_large-scale_face_reco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient, Validation-Free Intrinsic Quality Estimation for Large-Scale Face Recognition Datasets
 
+**网页版**: [https://papernotes.org/ICML2026/human_understanding/efficient_validation-free_intrinsic_quality_estimation_for_large-scale_face_reco/](https://papernotes.org/ICML2026/human_understanding/efficient_validation-free_intrinsic_quality_estimation_for_large-scale_face_reco/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29720](https://arxiv.org/abs/2605.29720)  
 **代码**: 无  

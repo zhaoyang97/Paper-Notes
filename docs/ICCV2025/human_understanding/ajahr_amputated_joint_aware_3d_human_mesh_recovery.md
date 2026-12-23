@@ -13,8 +13,12 @@ tags:
   - "身体部位分类器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AJAHR: Amputated Joint Aware 3D Human Mesh Recovery
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/](https://papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.19939](https://arxiv.org/abs/2509.19939)  
 **代码**: [chojinie/AJAHR_official](https://github.com/chojinie/AJAHR_official)  

@@ -13,8 +13,12 @@ tags:
   - "归因对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/aligning_what_llms_do_and_say_towards_self-consistent_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning What LLMs Do and Say: Towards Self-Consistent Explanations
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/aligning_what_llms_do_and_say_towards_self-consistent_explanations/](https://papernotes.org/ACL2026/interpretability/aligning_what_llms_do_and_say_towards_self-consistent_explanations/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2506.07523](https://arxiv.org/abs/2506.07523)  
 **代码**: [GitHub](https://github.com/saharad1/ConstLLM)  

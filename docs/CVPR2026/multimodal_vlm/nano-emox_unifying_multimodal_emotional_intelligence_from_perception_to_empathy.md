@@ -13,8 +13,12 @@ tags:
   - "共情交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/nano-emox_unifying_multimodal_emotional_intelligence_from_perception_to_empathy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nano-EmoX: Unifying Multimodal Emotional Intelligence from Perception to Empathy
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/nano-emox_unifying_multimodal_emotional_intelligence_from_perception_to_empathy/](https://papernotes.org/CVPR2026/multimodal_vlm/nano-emox_unifying_multimodal_emotional_intelligence_from_perception_to_empathy/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02123](https://arxiv.org/abs/2603.02123)  
 **代码**: [https://github.com/waHAHJIAHAO/Nano-EmoX](https://github.com/waHAHJIAHAO/Nano-EmoX)  

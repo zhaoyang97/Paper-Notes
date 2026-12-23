@@ -14,8 +14,12 @@ tags:
   - "Chamfer similarity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/elvis_efficient_visual_similarity_from_local_descriptors_that_generalizes_across/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELViS: Efficient Visual Similarity from Local Descriptors that Generalizes Across Domains
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/elvis_efficient_visual_similarity_from_local_descriptors_that_generalizes_across/](https://papernotes.org/ICLR2026/information_retrieval/elvis_efficient_visual_similarity_from_local_descriptors_that_generalizes_across/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9nphGvSatt](https://openreview.net/forum?id=9nphGvSatt)  
 **代码**: [https://github.com/pavelsuma/ELViS](https://github.com/pavelsuma/ELViS)  

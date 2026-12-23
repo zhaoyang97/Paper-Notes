@@ -13,8 +13,12 @@ tags:
   - "LLM as annotator"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/from_human-level_ai_tales_to_ai_leveling_human_scales/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Human-Level AI Tales to AI Leveling Human Scales
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/from_human-level_ai_tales_to_ai_leveling_human_scales/](https://papernotes.org/ICML2026/llm_evaluation/from_human-level_ai_tales_to_ai_leveling_human_scales/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.18911](https://arxiv.org/abs/2602.18911)  
 **代码**: 无  

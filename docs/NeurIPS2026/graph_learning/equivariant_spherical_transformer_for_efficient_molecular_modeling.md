@@ -13,8 +13,12 @@ tags:
   - "混合专家系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/graph_learning/equivariant_spherical_transformer_for_efficient_molecular_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Equivariant Spherical Transformer for Efficient Molecular Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2026/graph_learning/equivariant_spherical_transformer_for_efficient_molecular_modeling/](https://papernotes.org/NeurIPS2026/graph_learning/equivariant_spherical_transformer_for_efficient_molecular_modeling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.23086](https://arxiv.org/abs/2505.23086)  
 **代码**: [https://github.com/anjunyi/EST](https://github.com/anjunyi/EST)  

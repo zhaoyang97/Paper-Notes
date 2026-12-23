@@ -13,8 +13,12 @@ tags:
   - "I2V 扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/controllable_first-frame-guided_video_editing_via_mask-aware_lora_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable First-Frame-Guided Video Editing via Mask-Aware LoRA Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/controllable_first-frame-guided_video_editing_via_mask-aware_lora_fine-tuning/](https://papernotes.org/ICLR2026/video_generation/controllable_first-frame-guided_video_editing_via_mask-aware_lora_fine-tuning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xkRMJ1Y7Um](https://openreview.net/forum?id=xkRMJ1Y7Um)  
 **代码**: https://cjeen.github.io/LoRAEdit （项目主页，含代码与视频）  

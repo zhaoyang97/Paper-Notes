@@ -13,8 +13,12 @@ tags:
   - "蛋白质生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/why_masking_diffusion_works_condition_on_the_jump_schedule_for_improved_discrete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Masking Diffusion Works: Condition on the Jump Schedule for Improved Discrete Diffusion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/why_masking_diffusion_works_condition_on_the_jump_schedule_for_improved_discrete/](https://papernotes.org/NeurIPS2025/computational_biology/why_masking_diffusion_works_condition_on_the_jump_schedule_for_improved_discrete/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.08316](https://arxiv.org/abs/2506.08316)  
 **代码**: [GitHub](https://github.com/AlanNawzadAmin/SCUD)  

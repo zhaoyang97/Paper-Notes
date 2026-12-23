@@ -13,8 +13,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/triforces_augmenting_atomistic_gnns_for_transferable_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriForces: Augmenting Atomistic GNNs for Transferable Representations
 
+**网页版**: [https://papernotes.org/ICML2026/physics/triforces_augmenting_atomistic_gnns_for_transferable_representations/](https://papernotes.org/ICML2026/physics/triforces_augmenting_atomistic_gnns_for_transferable_representations/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.20581](https://arxiv.org/abs/2605.20581)  
 **代码**: https://github.com/Ramlaoui/triforces (有)  

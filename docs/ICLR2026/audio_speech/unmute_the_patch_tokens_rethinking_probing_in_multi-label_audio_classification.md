@@ -13,8 +13,12 @@ tags:
   - "AudioSet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/unmute_the_patch_tokens_rethinking_probing_in_multi-label_audio_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unmute the Patch Tokens: Rethinking Probing in Multi-Label Audio Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/unmute_the_patch_tokens_rethinking_probing_in_multi-label_audio_classification/](https://papernotes.org/ICLR2026/audio_speech/unmute_the_patch_tokens_rethinking_probing_in_multi-label_audio_classification/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FbY5Co2NWk](https://openreview.net/forum?id=FbY5Co2NWk)  
 **领域**: 音频/语音 / 自监督表示  

@@ -12,8 +12,12 @@ tags:
   - "子任务分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/structure-induced_information_for_rerooting_levin_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Induced Information for Rerooting Levin Tree Search
 
+**网页版**: [https://papernotes.org/ICML2026/others/structure-induced_information_for_rerooting_levin_tree_search/](https://papernotes.org/ICML2026/others/structure-induced_information_for_rerooting_levin_tree_search/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30664](https://arxiv.org/abs/2605.30664)  
 **代码**: 暂未公开  

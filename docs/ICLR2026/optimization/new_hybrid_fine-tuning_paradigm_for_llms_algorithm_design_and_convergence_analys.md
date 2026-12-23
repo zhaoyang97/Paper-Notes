@@ -15,8 +15,12 @@ tags:
   - "收敛分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/new_hybrid_fine-tuning_paradigm_for_llms_algorithm_design_and_convergence_analys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # New Hybrid Fine-Tuning Paradigm for LLMs: Algorithm Design and Convergence Analysis Framework
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/new_hybrid_fine-tuning_paradigm_for_llms_algorithm_design_and_convergence_analys/](https://papernotes.org/ICLR2026/optimization/new_hybrid_fine-tuning_paradigm_for_llms_algorithm_design_and_convergence_analys/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=avgMb57IP5](https://openreview.net/forum?id=avgMb57IP5)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "链路预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COPF: An Online Framework for Deployment-Stable Counterfactual Fairness in Evolving Graphs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/](https://papernotes.org/ICML2026/llm_safety/copf_an_online_framework_for_deployment-stable_counterfactual_fairness_in_evolvi/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00700](https://arxiv.org/abs/2606.00700)  
 **代码**: https://github.com/lsnnnnnnnn/COPF (有)  

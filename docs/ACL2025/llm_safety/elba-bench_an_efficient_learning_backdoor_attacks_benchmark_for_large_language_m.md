@@ -13,8 +13,12 @@ tags:
   - "In-Context Learning Attack"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/elba-bench_an_efficient_learning_backdoor_attacks_benchmark_for_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELBA-Bench: An Efficient Learning Backdoor Attacks Benchmark for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/elba-bench_an_efficient_learning_backdoor_attacks_benchmark_for_large_language_m/](https://papernotes.org/ACL2025/llm_safety/elba-bench_an_efficient_learning_backdoor_attacks_benchmark_for_large_language_m/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.18511](https://arxiv.org/abs/2502.18511)  
 **代码**: 未公开（提供通用工具箱）  

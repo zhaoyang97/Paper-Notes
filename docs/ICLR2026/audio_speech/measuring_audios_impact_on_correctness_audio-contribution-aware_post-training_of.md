@@ -14,8 +14,12 @@ tags:
   - "AudioMCQ"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/measuring_audios_impact_on_correctness_audio-contribution-aware_post-training_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Audio's Impact on Correctness: Audio-Contribution-Aware Post-Training of Large Audio Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/measuring_audios_impact_on_correctness_audio-contribution-aware_post-training_of/](https://papernotes.org/ICLR2026/audio_speech/measuring_audios_impact_on_correctness_audio-contribution-aware_post-training_of/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sJ0jUO9Mxr](https://openreview.net/forum?id=sJ0jUO9Mxr)  
 **代码**: 待确认  

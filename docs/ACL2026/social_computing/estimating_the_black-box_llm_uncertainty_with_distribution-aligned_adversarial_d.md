@@ -13,8 +13,12 @@ tags:
   - "幻觉检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/estimating_the_black-box_llm_uncertainty_with_distribution-aligned_adversarial_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating the Black-box LLM Uncertainty with Distribution-Aligned Adversarial Distillation
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/estimating_the_black-box_llm_uncertainty_with_distribution-aligned_adversarial_d/](https://papernotes.org/ACL2026/social_computing/estimating_the_black-box_llm_uncertainty_with_distribution-aligned_adversarial_d/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.05777](https://arxiv.org/abs/2605.05777)  
 **代码**: https://github.com/huizi-Cui/DisAAD  

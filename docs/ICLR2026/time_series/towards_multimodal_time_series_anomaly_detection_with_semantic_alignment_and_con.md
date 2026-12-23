@@ -13,8 +13,12 @@ tags:
   - "内生/外生文本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/towards_multimodal_time_series_anomaly_detection_with_semantic_alignment_and_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Multimodal Time Series Anomaly Detection with Semantic Alignment and Condensed Interaction
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/towards_multimodal_time_series_anomaly_detection_with_semantic_alignment_and_con/](https://papernotes.org/ICLR2026/time_series/towards_multimodal_time_series_anomaly_detection_with_semantic_alignment_and_con/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fNFbGqu6Rg](https://openreview.net/forum?id=fNFbGqu6Rg)  
 **代码**: https://github.com/decisionintelligence/MindTS  

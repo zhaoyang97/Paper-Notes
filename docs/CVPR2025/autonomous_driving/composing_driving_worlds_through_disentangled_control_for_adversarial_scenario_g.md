@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/composing_driving_worlds_through_disentangled_control_for_adversarial_scenario_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompoSIA: Composing Driving Worlds through Disentangled Control for Adversarial Scenario Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/composing_driving_worlds_through_disentangled_control_for_adversarial_scenario_g/](https://papernotes.org/CVPR2025/autonomous_driving/composing_driving_worlds_through_disentangled_control_for_adversarial_scenario_g/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12864](https://arxiv.org/abs/2603.12864)  
 **代码**: [GitHub](https://github.com/Yifever20002/CompoSIA)  

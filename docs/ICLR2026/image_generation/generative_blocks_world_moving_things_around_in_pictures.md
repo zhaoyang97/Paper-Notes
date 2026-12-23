@@ -14,8 +14,12 @@ tags:
   - "相机移动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generative_blocks_world_moving_things_around_in_pictures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Blocks World: Moving Things Around in Pictures
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generative_blocks_world_moving_things_around_in_pictures/](https://papernotes.org/ICLR2026/image_generation/generative_blocks_world_moving_things_around_in_pictures/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ypFvQSXFNC](https://openreview.net/forum?id=ypFvQSXFNC)  
 **代码**: 待确认  

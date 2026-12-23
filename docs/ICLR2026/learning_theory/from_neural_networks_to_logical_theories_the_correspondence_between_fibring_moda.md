@@ -17,8 +17,12 @@ tags:
   - "神经符号 AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/from_neural_networks_to_logical_theories_the_correspondence_between_fibring_moda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Neural Networks to Logical Theories: The Correspondence between Fibring Modal Logics and Fibring Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/from_neural_networks_to_logical_theories_the_correspondence_between_fibring_moda/](https://papernotes.org/ICLR2026/learning_theory/from_neural_networks_to_logical_theories_the_correspondence_between_fibring_moda/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P1iAEhonhY](https://openreview.net/forum?id=P1iAEhonhY)  
 **代码**: 待确认  

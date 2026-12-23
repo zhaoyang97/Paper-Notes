@@ -13,8 +13,12 @@ tags:
   - "Lite PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/tricks_or_traps_a_deep_dive_into_rl_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tricks or Traps? A Deep Dive into RL for LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/tricks_or_traps_a_deep_dive_into_rl_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/tricks_or_traps_a_deep_dive_into_rl_for_llm_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=R0JM3BWP7W](https://openreview.net/forum?id=R0JM3BWP7W)  
 **代码**: https://github.com/alibaba/ROLL （实验基于 ROLL 框架）  

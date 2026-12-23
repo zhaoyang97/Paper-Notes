@@ -13,8 +13,12 @@ tags:
   - "LLaVA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/improving_visual_token_reduction_via_rectifying_distortions_for_efficient_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESTORE: 通过矫正失真改进视觉 Token 缩减以提升 MLLM 推理效率
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/improving_visual_token_reduction_via_rectifying_distortions_for_efficient_multim/](https://papernotes.org/ICML2026/multimodal_vlm/improving_visual_token_reduction_via_rectifying_distortions_for_efficient_multim/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01711](https://arxiv.org/abs/2606.01711)  
 **代码**: https://cvlab.yonsei.ac.kr/projects/RESTORE (项目主页)  

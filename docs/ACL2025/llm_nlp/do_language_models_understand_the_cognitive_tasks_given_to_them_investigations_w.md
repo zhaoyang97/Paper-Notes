@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_the_cognitive_tasks_given_to_them_investigations_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Language Models Understand the Cognitive Tasks Given to Them? Investigations with the N-Back Paradigm
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_the_cognitive_tasks_given_to_them_investigations_w/](https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_the_cognitive_tasks_given_to_them_investigations_w/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.18120](https://arxiv.org/abs/2412.18120)  
 **代码**: [https://github.com/hxiaoyang/lm-nback](https://github.com/hxiaoyang/lm-nback)  

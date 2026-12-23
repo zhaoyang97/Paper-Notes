@@ -13,8 +13,12 @@ tags:
   - "推理增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/chart-based_reasoning_transferring_capabilities_from_llms_to_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chart-based Reasoning: Transferring Capabilities from LLMs to VLMs
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/chart-based_reasoning_transferring_capabilities_from_llms_to_vlms/](https://papernotes.org/ACL2025/vlm_reasoning/chart-based_reasoning_transferring_capabilities_from_llms_to_vlms/)  
 **会议**: ACL 2025  
 **arXiv**: [2403.12596](https://arxiv.org/abs/2403.12596)  
 **代码**: 无  

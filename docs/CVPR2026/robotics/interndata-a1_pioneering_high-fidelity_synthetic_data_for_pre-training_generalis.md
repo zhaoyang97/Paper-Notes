@@ -13,8 +13,12 @@ tags:
   - "数据缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/interndata-a1_pioneering_high-fidelity_synthetic_data_for_pre-training_generalis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/interndata-a1_pioneering_high-fidelity_synthetic_data_for_pre-training_generalis/](https://papernotes.org/CVPR2026/robotics/interndata-a1_pioneering_high-fidelity_synthetic_data_for_pre-training_generalis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_InternData-A1_Pioneering_High-Fidelity_Synthetic_Data_for_Pre-training_Generalist_Policy_CVPR_2026_paper.html)  
 **代码**: 作者声明将开源数据集与生成管线（论文未给出具体仓库地址，⚠️ 以原文为准）  

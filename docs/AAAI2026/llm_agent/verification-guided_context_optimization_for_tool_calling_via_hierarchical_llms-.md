@@ -13,8 +13,12 @@ tags:
   - "文档优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/verification-guided_context_optimization_for_tool_calling_via_hierarchical_llms-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verification-Guided Context Optimization for Tool Calling via Hierarchical LLMs-as-editors
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/verification-guided_context_optimization_for_tool_calling_via_hierarchical_llms-/](https://papernotes.org/AAAI2026/llm_agent/verification-guided_context_optimization_for_tool_calling_via_hierarchical_llms-/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.13860](https://arxiv.org/abs/2512.13860)  
 **代码**: 无  

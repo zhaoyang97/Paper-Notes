@@ -13,8 +13,12 @@ tags:
   - "多智能体投票"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/msearth_a_multimodal_benchmark_for_earth_science_phenomenon_discovery_with_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSEarth: A Multimodal Benchmark for Earth Science Phenomenon Discovery with MLLMs
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/msearth_a_multimodal_benchmark_for_earth_science_phenomenon_discovery_with_mllms/](https://papernotes.org/ACL2026/multimodal_vlm/msearth_a_multimodal_benchmark_for_earth_science_phenomenon_discovery_with_mllms/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.20740](https://arxiv.org/abs/2505.20740)  
 **代码**: https://github.com/xiangyu-mm/MSEarth  

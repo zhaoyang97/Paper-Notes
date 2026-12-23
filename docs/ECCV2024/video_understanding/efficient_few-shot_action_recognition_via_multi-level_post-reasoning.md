@@ -13,8 +13,12 @@ tags:
   - "高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/efficient_few-shot_action_recognition_via_multi-level_post-reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Few-Shot Action Recognition via Multi-Level Post-Reasoning
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/efficient_few-shot_action_recognition_via_multi-level_post-reasoning/](https://papernotes.org/ECCV2024/video_understanding/efficient_few-shot_action_recognition_via_multi-level_post-reasoning/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/cong-wu/EMP-Net](https://github.com/cong-wu/EMP-Net)  
 **领域**: 视频理解  

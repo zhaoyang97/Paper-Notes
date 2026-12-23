@@ -13,8 +13,12 @@ tags:
   - "LLM规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/plan_then_act_bi-level_cad_command_sequence_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plan then Act: Bi-level CAD Command Sequence Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/plan_then_act_bi-level_cad_command_sequence_generation/](https://papernotes.org/ICLR2026/3d_generation/plan_then_act_bi-level_cad_command_sequence_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LhE03r8X8z](https://openreview.net/forum?id=LhE03r8X8z)  
 **代码**: [https://github.com/QiferG/Plan-then-Act](https://github.com/QiferG/Plan-then-Act)  

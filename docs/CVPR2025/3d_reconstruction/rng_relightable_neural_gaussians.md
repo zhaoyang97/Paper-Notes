@@ -13,8 +13,12 @@ tags:
   - "混合渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/rng_relightable_neural_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RNG: Relightable Neural Gaussians
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/rng_relightable_neural_gaussians/](https://papernotes.org/CVPR2025/3d_reconstruction/rng_relightable_neural_gaussians/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.19702](https://arxiv.org/abs/2409.19702)  
 **代码**: [https://whois-jiahui.fun/project_pages/RNG](https://whois-jiahui.fun/project_pages/RNG)  

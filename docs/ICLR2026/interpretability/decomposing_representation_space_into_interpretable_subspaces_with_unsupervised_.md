@@ -14,8 +14,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposing Representation Space into Interpretable Subspaces with Unsupervised Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_/](https://papernotes.org/ICLR2026/interpretability/decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.01916](https://arxiv.org/abs/2508.01916)  
 **代码**: [GitHub](https://github.com/huangxt39/SubspacePartition)  

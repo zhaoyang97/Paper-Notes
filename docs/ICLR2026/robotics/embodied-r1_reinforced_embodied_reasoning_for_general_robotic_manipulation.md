@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/embodied-r1_reinforced_embodied_reasoning_for_general_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied-R1: Reinforced Embodied Reasoning for General Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/embodied-r1_reinforced_embodied_reasoning_for_general_robotic_manipulation/](https://papernotes.org/ICLR2026/robotics/embodied-r1_reinforced_embodied_reasoning_for_general_robotic_manipulation/)  
 **会议**: ICLR 2026  
 **代码**: https://github.com/pickxiguapi/Embodied-R1  
 **领域**: 机器人操控 / 具身智能  

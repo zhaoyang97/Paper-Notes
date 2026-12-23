@@ -15,8 +15,12 @@ tags:
   - "组合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/e-lda_toward_interpretable_lda_topic_models_with_strong_guarantees_in_logarithmi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-LDA: Toward Interpretable LDA Topic Models with Strong Guarantees in Logarithmic Parallel Time
 
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/e-lda_toward_interpretable_lda_topic_models_with_strong_guarantees_in_logarithmi/](https://papernotes.org/ICML2025/causal_inference/e-lda_toward_interpretable_lda_topic_models_with_strong_guarantees_in_logarithmi/)  
 **会议**: ICML2025  
 **arXiv**: [2506.07747](https://arxiv.org/abs/2506.07747)  
 **代码**: [GitHub](https://github.com/BreuerLabs/E-LDA)  

@@ -13,8 +13,12 @@ tags:
   - "视频扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/pantheon360_taming_digital_twin_generation_via_3d-aware_360_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pantheon360: Taming Digital Twin Generation via 3D-Aware 360° Video Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/pantheon360_taming_digital_twin_generation_via_3d-aware_360_video_diffusion/](https://papernotes.org/CVPR2026/video_generation/pantheon360_taming_digital_twin_generation_via_3d-aware_360_video_diffusion/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.25449](https://arxiv.org/abs/2605.25449)  
 **代码**: https://koi953215.github.io/pantheon360_page/ (项目主页)  

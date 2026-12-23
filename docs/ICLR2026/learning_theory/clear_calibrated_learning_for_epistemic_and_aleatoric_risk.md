@@ -14,8 +14,12 @@ tags:
   - "条件覆盖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/clear_calibrated_learning_for_epistemic_and_aleatoric_risk/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLEAR: Calibrated Learning for Epistemic and Aleatoric Risk
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/clear_calibrated_learning_for_epistemic_and_aleatoric_risk/](https://papernotes.org/ICLR2026/learning_theory/clear_calibrated_learning_for_epistemic_and_aleatoric_risk/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RY4IHaDLik](https://openreview.net/forum?id=RY4IHaDLik)  
 **代码**: https://github.com/Unco3892/clear  

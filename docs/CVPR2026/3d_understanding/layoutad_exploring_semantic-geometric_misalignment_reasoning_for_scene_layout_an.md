@@ -13,8 +13,12 @@ tags:
   - "对象级推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/layoutad_exploring_semantic-geometric_misalignment_reasoning_for_scene_layout_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayoutAD: Exploring Semantic-Geometric Misalignment Reasoning for Scene Layout Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/layoutad_exploring_semantic-geometric_misalignment_reasoning_for_scene_layout_an/](https://papernotes.org/CVPR2026/3d_understanding/layoutad_exploring_semantic-geometric_misalignment_reasoning_for_scene_layout_an/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_LayoutAD_Exploring_Semantic-Geometric_Misalignment_Reasoning_for_Scene_Layout_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: 待确认  

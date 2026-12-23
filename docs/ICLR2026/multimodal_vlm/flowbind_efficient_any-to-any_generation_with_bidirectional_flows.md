@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/flowbind_efficient_any-to-any_generation_with_bidirectional_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowBind: Efficient Any-to-Any Generation with Bidirectional Flows
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/flowbind_efficient_any-to-any_generation_with_bidirectional_flows/](https://papernotes.org/ICLR2026/multimodal_vlm/flowbind_efficient_any-to-any_generation_with_bidirectional_flows/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7DeARTwvwL](https://openreview.net/forum?id=7DeARTwvwL)  
 **代码**: [https://yeonwoo378.github.io/official_flowbind](https://yeonwoo378.github.io/official_flowbind)  

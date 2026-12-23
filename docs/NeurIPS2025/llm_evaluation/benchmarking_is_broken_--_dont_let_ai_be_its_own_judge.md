@@ -13,8 +13,12 @@ tags:
   - "声誉系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_is_broken_--_dont_let_ai_be_its_own_judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking is Broken — Don't Let AI be its Own Judge
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_is_broken_--_dont_let_ai_be_its_own_judge/](https://papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_is_broken_--_dont_let_ai_be_its_own_judge/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07575](https://arxiv.org/abs/2510.07575)  
 **代码**: [https://peerbench.ai](https://peerbench.ai)  

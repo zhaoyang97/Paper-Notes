@@ -13,8 +13,12 @@ tags:
   - "点云识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/falip_visual_prompt_as_foveal_attention_boosts_clip_zero-shot_performance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALIP: Visual Prompt as Foveal Attention Boosts CLIP Zero-Shot Performance
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/falip_visual_prompt_as_foveal_attention_boosts_clip_zero-shot_performance/](https://papernotes.org/ECCV2024/multimodal_vlm/falip_visual_prompt_as_foveal_attention_boosts_clip_zero-shot_performance/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.05578](https://arxiv.org/abs/2407.05578)  
 **代码**: [https://pumpkin805.github.io/FALIP/](https://pumpkin805.github.io/FALIP/)  

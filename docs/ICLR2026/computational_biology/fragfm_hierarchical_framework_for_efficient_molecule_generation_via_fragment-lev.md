@@ -13,8 +13,12 @@ tags:
   - "天然产物基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/fragfm_hierarchical_framework_for_efficient_molecule_generation_via_fragment-lev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FragFM: Hierarchical Framework for Efficient Molecule Generation via Fragment-Level Discrete Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/fragfm_hierarchical_framework_for_efficient_molecule_generation_via_fragment-lev/](https://papernotes.org/ICLR2026/computational_biology/fragfm_hierarchical_framework_for_efficient_molecule_generation_via_fragment-lev/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tr6vRn2aPg](https://openreview.net/forum?id=tr6vRn2aPg)  
 **代码**: [https://github.com/lee-jwon/FragFM](https://github.com/lee-jwon/FragFM)  

@@ -13,8 +13,12 @@ tags:
   - "噪声标签校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/object_detection/outlier_gradient_analysis_efficiently_identifying_detrimental_training_samples_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Outlier Gradient Analysis: Efficiently Identifying Detrimental Training Samples for Deep Learning Models
 
+**网页版**: [https://papernotes.org/ICML2025/object_detection/outlier_gradient_analysis_efficiently_identifying_detrimental_training_samples_f/](https://papernotes.org/ICML2025/object_detection/outlier_gradient_analysis_efficiently_identifying_detrimental_training_samples_f/)  
 **会议**: ICML 2025 Oral  
 **arXiv**: [2405.03869](https://arxiv.org/abs/2405.03869)  
 **代码**: 无  

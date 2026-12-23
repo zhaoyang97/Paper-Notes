@@ -13,8 +13,12 @@ tags:
   - "privacy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/dflmoe_decentralized_federated_learning_via_mixture_of_experts_for_medical_data_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DFLMoE: Decentralized Federated Learning via Mixture of Experts for Medical Data
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/dflmoe_decentralized_federated_learning_via_mixture_of_experts_for_medical_data_/](https://papernotes.org/CVPR2025/medical_imaging/dflmoe_decentralized_federated_learning_via_mixture_of_experts_for_medical_data_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.10412](https://arxiv.org/abs/2503.10412)  
 **代码**: 无  

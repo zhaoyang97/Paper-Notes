@@ -13,8 +13,12 @@ tags:
   - "闭环评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/prioritizing_perception-guided_self-supervision_a_new_paradigm_for_causal_modeli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prioritizing Perception-Guided Self-Supervision: A New Paradigm for Causal Modeling in End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/prioritizing_perception-guided_self-supervision_a_new_paradigm_for_causal_modeli/](https://papernotes.org/NeurIPS2025/autonomous_driving/prioritizing_perception-guided_self-supervision_a_new_paradigm_for_causal_modeli/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08214](https://arxiv.org/abs/2511.08214)  
 **代码**: 有  

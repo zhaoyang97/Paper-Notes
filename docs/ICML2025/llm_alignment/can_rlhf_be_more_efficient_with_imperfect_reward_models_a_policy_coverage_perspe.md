@@ -17,8 +17,12 @@ tags:
   - "win rate"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/can_rlhf_be_more_efficient_with_imperfect_reward_models_a_policy_coverage_perspe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can RLHF be More Efficient with Imperfect Reward Models? A Policy Coverage Perspective
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/can_rlhf_be_more_efficient_with_imperfect_reward_models_a_policy_coverage_perspe/](https://papernotes.org/ICML2025/llm_alignment/can_rlhf_be_more_efficient_with_imperfect_reward_models_a_policy_coverage_perspe/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.19255](https://arxiv.org/abs/2502.19255)  
 **代码**: [https://github.com/jiaweihhuang/RLHF_RewardTransfer](https://github.com/jiaweihhuang/RLHF_RewardTransfer)  

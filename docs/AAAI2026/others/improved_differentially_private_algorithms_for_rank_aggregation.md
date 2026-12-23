@@ -12,8 +12,12 @@ tags:
   - "近似算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/improved_differentially_private_algorithms_for_rank_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Differentially Private Algorithms for Rank Aggregation
 
+**网页版**: [https://papernotes.org/AAAI2026/others/improved_differentially_private_algorithms_for_rank_aggregation/](https://papernotes.org/AAAI2026/others/improved_differentially_private_algorithms_for_rank_aggregation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11319](https://arxiv.org/abs/2511.11319)  
 **代码**: 无  

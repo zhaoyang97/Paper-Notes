@@ -13,8 +13,12 @@ tags:
   - "状态空间模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LinQuant: Functional Invariances for Low-Precision Linear Recurrences
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/](https://papernotes.org/ICLR2027/model_compression/linquant_functional_invariances_for_low-precision_linear_recurrences/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.39418](https://arxiv.org/abs/2610.39418)  
 **OpenReview**: [https://openreview.net/forum?id=6egpMpGwZE](https://openreview.net/forum?id=6egpMpGwZE)  

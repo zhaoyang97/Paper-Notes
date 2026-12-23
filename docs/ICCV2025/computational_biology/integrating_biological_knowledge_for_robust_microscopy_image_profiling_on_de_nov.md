@@ -13,8 +13,12 @@ tags:
   - "de novo细胞系"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/computational_biology/integrating_biological_knowledge_for_robust_microscopy_image_profiling_on_de_nov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Integrating Biological Knowledge for Robust Microscopy Image Profiling on De Novo Cell Lines
 
+**网页版**: [https://papernotes.org/ICCV2025/computational_biology/integrating_biological_knowledge_for_robust_microscopy_image_profiling_on_de_nov/](https://papernotes.org/ICCV2025/computational_biology/integrating_biological_knowledge_for_robust_microscopy_image_profiling_on_de_nov/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.10737](https://arxiv.org/abs/2507.10737)  
 **代码**: [https://github.com/The-Real-JerryChen/BioMicroscopyProfiler](https://github.com/The-Real-JerryChen/BioMicroscopyProfiler)  

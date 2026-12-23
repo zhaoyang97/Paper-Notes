@@ -13,8 +13,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-Sensitive Anytime-Valid Testing
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/](https://papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06521](https://arxiv.org/abs/2605.06521)  
 **OpenReview**: [https://openreview.net/forum?id=ugSaVm063Y](https://openreview.net/forum?id=ugSaVm063Y)  

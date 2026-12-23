@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/disc_dynamic_decomposition_improves_llm_inference_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISC: Dynamic Decomposition Improves LLM Inference Scaling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/disc_dynamic_decomposition_improves_llm_inference_scaling/](https://papernotes.org/NeurIPS2025/llm_efficiency/disc_dynamic_decomposition_improves_llm_inference_scaling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.16706](https://arxiv.org/abs/2502.16706)  
 **代码**: [disc-search.github.io](https://disc-search.github.io/)  

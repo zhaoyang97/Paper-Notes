@@ -13,8 +13,12 @@ tags:
   - "跨具身迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vlbiman_vision-language_anchored_one-shot_demonstration_enables_generalizable_bi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLBiMan: Vision-Language Anchored One-Shot Demonstration Enables Generalizable Bimanual Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vlbiman_vision-language_anchored_one-shot_demonstration_enables_generalizable_bi/](https://papernotes.org/ICLR2026/robotics/vlbiman_vision-language_anchored_one-shot_demonstration_enables_generalizable_bi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21723](https://arxiv.org/abs/2509.21723)  
 **代码**: [项目页面](https://hnuzhy.github.io/projects/VLBiMan)  

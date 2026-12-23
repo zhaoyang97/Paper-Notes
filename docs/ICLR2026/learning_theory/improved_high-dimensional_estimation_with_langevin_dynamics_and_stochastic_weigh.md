@@ -15,8 +15,12 @@ tags:
   - "张量 PCA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/improved_high-dimensional_estimation_with_langevin_dynamics_and_stochastic_weigh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved High-Dimensional Estimation with Langevin Dynamics and Stochastic Weight Averaging
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/improved_high-dimensional_estimation_with_langevin_dynamics_and_stochastic_weigh/](https://papernotes.org/ICLR2026/learning_theory/improved_high-dimensional_estimation_with_langevin_dynamics_and_stochastic_weigh/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GYXUD3hGTh](https://openreview.net/forum?id=GYXUD3hGTh)  
 **代码**: 待确认  

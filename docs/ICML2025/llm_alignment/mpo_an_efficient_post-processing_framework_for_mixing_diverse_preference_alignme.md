@@ -13,8 +13,12 @@ tags:
   - "Mirror Descent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/mpo_an_efficient_post-processing_framework_for_mixing_diverse_preference_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPO: An Efficient Post-Processing Framework for Mixing Diverse Preference Alignment
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/mpo_an_efficient_post-processing_framework_for_mixing_diverse_preference_alignme/](https://papernotes.org/ICML2025/llm_alignment/mpo_an_efficient_post-processing_framework_for_mixing_diverse_preference_alignme/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.18699](https://arxiv.org/abs/2502.18699)  
 **代码**: 无  

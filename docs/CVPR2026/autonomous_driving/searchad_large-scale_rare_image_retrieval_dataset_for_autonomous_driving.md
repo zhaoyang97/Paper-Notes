@@ -12,8 +12,12 @@ tags:
   - "数据集基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/searchad_large-scale_rare_image_retrieval_dataset_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SearchAD: Large-Scale Rare Image Retrieval Dataset for Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/searchad_large-scale_rare_image_retrieval_dataset_for_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/searchad_large-scale_rare_image_retrieval_dataset_for_autonomous_driving/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.08008](https://arxiv.org/abs/2604.08008)  
 **代码**: [https://github.com/iis-esslingen/searchad_devkit](https://github.com/iis-esslingen/searchad_devkit)  

@@ -14,8 +14,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/variation-aware_vision_token_dropping_for_faster_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variation-Aware Vision Token Dropping for Faster Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/variation-aware_vision_token_dropping_for_faster_large_vision-language_models/](https://papernotes.org/CVPR2026/vlm_efficiency/variation-aware_vision_token_dropping_for_faster_large_vision-language_models/)  
 **会议**: CVPR2026  
 **arXiv**: [2509.01552](https://arxiv.org/abs/2509.01552)  
 **代码**: [xuyang-liu16/V2Drop](https://github.com/xuyang-liu16/V2Drop)  

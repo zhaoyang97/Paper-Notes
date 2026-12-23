@@ -13,8 +13,12 @@ tags:
   - "多任务微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/beyond_profile_from_surface-level_facts_to_deep_persona_simulation_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Profile: From Surface-Level Facts to Deep Persona Simulation in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/beyond_profile_from_surface-level_facts_to_deep_persona_simulation_in_llms/](https://papernotes.org/ACL2025/llm_nlp/beyond_profile_from_surface-level_facts_to_deep_persona_simulation_in_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12988](https://arxiv.org/abs/2502.12988)  
 **代码**: [https://github.com/CharacterBot](https://github.com/CharacterBot)  

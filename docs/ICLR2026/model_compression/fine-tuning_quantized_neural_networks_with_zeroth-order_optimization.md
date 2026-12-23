@@ -13,8 +13,12 @@ tags:
   - "梯度方差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/fine-tuning_quantized_neural_networks_with_zeroth-order_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-tuning Quantized Neural Networks with Zeroth-order Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/fine-tuning_quantized_neural_networks_with_zeroth-order_optimization/](https://papernotes.org/ICLR2026/model_compression/fine-tuning_quantized_neural_networks_with_zeroth-order_optimization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.13430](https://arxiv.org/abs/2505.13430)  
 **代码**: [GitHub](https://github.com/maifoundations/QZO)  

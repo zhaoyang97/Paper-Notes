@@ -13,8 +13,12 @@ tags:
   - "形式化定理证明"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/information_retrieval/lean_finder_v2_semantic_search_for_mathlib_that_disambiguates_user_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lean Finder V2: Semantic Search for Mathlib That Disambiguates User Queries
 
+**网页版**: [https://papernotes.org/ICLR2027/information_retrieval/lean_finder_v2_semantic_search_for_mathlib_that_disambiguates_user_queries/](https://papernotes.org/ICLR2027/information_retrieval/lean_finder_v2_semantic_search_for_mathlib_that_disambiguates_user_queries/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.30843](https://arxiv.org/abs/2610.30843)  
 **OpenReview**: [https://openreview.net/forum?id=WyVkkjeYVr](https://openreview.net/forum?id=WyVkkjeYVr)  

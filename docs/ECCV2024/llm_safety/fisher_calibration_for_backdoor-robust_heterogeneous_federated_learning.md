@@ -13,8 +13,12 @@ tags:
   - "参数校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/fisher_calibration_for_backdoor-robust_heterogeneous_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fisher Calibration for Backdoor-Robust Heterogeneous Federated Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/fisher_calibration_for_backdoor-robust_heterogeneous_federated_learning/](https://papernotes.org/ECCV2024/llm_safety/fisher_calibration_for_backdoor-robust_heterogeneous_federated_learning/)  
 **会议**: ECCV 2024  
 **代码**: [GitHub](https://github.com/WenkeHuang/SDFC)  
 **领域**: 安全  

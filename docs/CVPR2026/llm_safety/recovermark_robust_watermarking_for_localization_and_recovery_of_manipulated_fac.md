@@ -13,8 +13,12 @@ tags:
   - "版权验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/recovermark_robust_watermarking_for_localization_and_recovery_of_manipulated_fac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RecoverMark: Robust Watermarking for Localization and Recovery of Manipulated Faces
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/recovermark_robust_watermarking_for_localization_and_recovery_of_manipulated_fac/](https://papernotes.org/CVPR2026/llm_safety/recovermark_robust_watermarking_for_localization_and_recovery_of_manipulated_fac/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20618](https://arxiv.org/abs/2602.20618)  
 **代码**: 待发布（论文声明接收后公开）  

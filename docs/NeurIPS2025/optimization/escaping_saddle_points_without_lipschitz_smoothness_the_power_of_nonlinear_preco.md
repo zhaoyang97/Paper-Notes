@@ -14,8 +14,12 @@ tags:
   - "梯度裁剪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/escaping_saddle_points_without_lipschitz_smoothness_the_power_of_nonlinear_preco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Escaping Saddle Points without Lipschitz Smoothness: The Power of Nonlinear Preconditioning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/escaping_saddle_points_without_lipschitz_smoothness_the_power_of_nonlinear_preco/](https://papernotes.org/NeurIPS2025/optimization/escaping_saddle_points_without_lipschitz_smoothness_the_power_of_nonlinear_preco/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.15817](https://arxiv.org/abs/2509.15817)  
 **代码**: 无  

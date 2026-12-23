@@ -13,8 +13,12 @@ tags:
   - "过拟合缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/wild-diffusion_a_wdro_inspired_training_method_for_diffusion_models_under_limite/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WILD-Diffusion：一种受 WDRO 启发的有限数据扩散模型训练方法
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/wild-diffusion_a_wdro_inspired_training_method_for_diffusion_models_under_limite/](https://papernotes.org/ICLR2026/image_generation/wild-diffusion_a_wdro_inspired_training_method_for_diffusion_models_under_limite/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OrCVuQAYzF](https://openreview.net/forum?id=OrCVuQAYzF)  
 **代码**: 有（论文声明开源，github repo）  

@@ -13,8 +13,12 @@ tags:
   - "query set"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/rare_learn_to_rank_and_retrieve_for_monocular_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RARE: Learn to RAnk and REtrieve for Monocular 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/rare_learn_to_rank_and_retrieve_for_monocular_3d_object_detection/](https://papernotes.org/CVPR2026/object_detection/rare_learn_to_rank_and_retrieve_for_monocular_3d_object_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_RARE_Learn_to_RAnk_and_REtrieve_for_Monocular_3D_Object_CVPR_2026_paper.html)  
 **代码**: https://github.com/HyeonjeongPark37/RARE  

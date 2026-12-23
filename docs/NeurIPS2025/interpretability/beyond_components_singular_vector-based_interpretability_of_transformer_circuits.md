@@ -14,8 +14,12 @@ tags:
   - "low-rank subfunctions"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/beyond_components_singular_vector-based_interpretability_of_transformer_circuits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Components: Singular Vector-Based Interpretability of Transformer Circuits
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/beyond_components_singular_vector-based_interpretability_of_transformer_circuits/](https://papernotes.org/NeurIPS2025/interpretability/beyond_components_singular_vector-based_interpretability_of_transformer_circuits/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.20273](https://arxiv.org/abs/2511.20273)  
 **代码**: [GitHub](https://github.com/Exploration-Lab/Beyond-Components)  

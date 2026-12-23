@@ -13,8 +13,12 @@ tags:
   - "表达能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/bora_towards_more_expressive_low-rank_adaptation_with_block_diversity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoRA: Towards More Expressive Low-Rank Adaptation with Block Diversity
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/bora_towards_more_expressive_low-rank_adaptation_with_block_diversity/](https://papernotes.org/ICLR2026/llm_efficiency/bora_towards_more_expressive_low-rank_adaptation_with_block_diversity/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eUMJXFgMjM](https://openreview.net/forum?id=eUMJXFgMjM)  
 **代码**: https://github.com/Leopold1423/bora-iclr26  

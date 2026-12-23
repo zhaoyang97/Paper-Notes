@@ -13,8 +13,12 @@ tags:
   - "LLM 智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/learning_randomized_reductions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Randomized Reductions
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/learning_randomized_reductions/](https://papernotes.org/ICML2026/optimization/learning_randomized_reductions/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2412.18134](https://arxiv.org/abs/2412.18134)  
 **代码**: https://github.com/ferhaterata/learning-randomized-reductions (有)  

@@ -13,8 +13,12 @@ tags:
   - "知识产权保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/wet_eaas_watermark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WET: Overcoming Paraphrasing Vulnerabilities in Embeddings-as-a-Service with Linear Transformation Watermark
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/wet_eaas_watermark/](https://papernotes.org/ACL2025/llm_safety/wet_eaas_watermark/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.04459](https://arxiv.org/abs/2409.04459)  
 **代码**: [https://github.com/anudeex/WET.git](https://github.com/anudeex/WET.git)  

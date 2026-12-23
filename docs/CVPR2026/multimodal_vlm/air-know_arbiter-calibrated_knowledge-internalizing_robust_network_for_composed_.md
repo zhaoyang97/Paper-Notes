@@ -13,8 +13,12 @@ tags:
   - "双流校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/air-know_arbiter-calibrated_knowledge-internalizing_robust_network_for_composed_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Air-Know: Arbiter-Calibrated Knowledge-Internalizing Robust Network for Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/air-know_arbiter-calibrated_knowledge-internalizing_robust_network_for_composed_/](https://papernotes.org/CVPR2026/multimodal_vlm/air-know_arbiter-calibrated_knowledge-internalizing_robust_network_for_composed_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.19386](https://arxiv.org/abs/2604.19386)  
 **代码**: https://github.com/ZhihFu/Air-Know/ (有)  

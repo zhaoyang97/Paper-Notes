@@ -13,8 +13,12 @@ tags:
   - "测试时搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/dynamics_language-based_representation_for_inferring_rigid-body_dynamics_from_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamics: Language-Based Representation for Inferring Rigid-Body Dynamics From Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/dynamics_language-based_representation_for_inferring_rigid-body_dynamics_from_vi/](https://papernotes.org/CVPR2026/video_understanding/dynamics_language-based_representation_for_inferring_rigid-body_dynamics_from_vi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kao_Dynamics_Language-Based_Representation_for_Inferring_Rigid-Body_Dynamics_From_Videos_CVPR_2026_paper.html)  
 **代码**: https://iandrover.github.io/2026_dynamics/ (项目页)  

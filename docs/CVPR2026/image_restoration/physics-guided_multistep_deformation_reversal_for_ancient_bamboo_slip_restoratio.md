@@ -13,8 +13,12 @@ tags:
   - "木材流变学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/physics-guided_multistep_deformation_reversal_for_ancient_bamboo_slip_restoratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Guided Multistep Deformation Reversal for Ancient Bamboo Slip Restoration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/physics-guided_multistep_deformation_reversal_for_ancient_bamboo_slip_restoratio/](https://papernotes.org/CVPR2026/image_restoration/physics-guided_multistep_deformation_reversal_for_ancient_bamboo_slip_restoratio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Physics-Guided_Multistep_Deformation_Reversal_for_Ancient_Bamboo_Slip_Restoration_CVPR_2026_paper.html)  
 **代码**: https://github.com/VillanelleQQ/PGDR-BambooSlips  

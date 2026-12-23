@@ -13,8 +13,12 @@ tags:
   - "Rationale生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/towards_rationale-answer_alignment_of_lvlms_via_self-rationale_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Rationale-Answer Alignment of LVLMs via Self-Rationale Calibration
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/towards_rationale-answer_alignment_of_lvlms_via_self-rationale_calibration/](https://papernotes.org/ICML2025/multimodal_vlm/towards_rationale-answer_alignment_of_lvlms_via_self-rationale_calibration/)  
 **会议**: ICML2025  
 **arXiv**: [2509.13919](https://arxiv.org/abs/2509.13919)  
 **作者**: Yuanchen Wu, Ke Yan, Shouhong Ding, Ziyin Zhou, Xiaoqiang Li  

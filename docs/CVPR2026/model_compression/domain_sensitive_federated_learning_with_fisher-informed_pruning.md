@@ -12,8 +12,12 @@ tags:
   - "结构对比正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/domain_sensitive_federated_learning_with_fisher-informed_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain Sensitive Federated Learning with Fisher-Informed Pruning
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/domain_sensitive_federated_learning_with_fisher-informed_pruning/](https://papernotes.org/CVPR2026/model_compression/domain_sensitive_federated_learning_with_fisher-informed_pruning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Domain_Sensitive_Federated_Learning_with_Fisher-Informed_Pruning_CVPR_2026_paper.html)  
 **代码**: 无  

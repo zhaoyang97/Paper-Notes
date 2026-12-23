@@ -13,8 +13,12 @@ tags:
   - "直通估计器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/faster_parameter-efficient_tuning_with_token_redundancy_reduction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faster Parameter-Efficient Tuning with Token Redundancy Reduction (FPET)
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/faster_parameter-efficient_tuning_with_token_redundancy_reduction/](https://papernotes.org/CVPR2025/model_compression/faster_parameter-efficient_tuning_with_token_redundancy_reduction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20282](https://arxiv.org/abs/2503.20282)  
 **代码**: [github.com/kyk120/fpet](https://github.com/kyk120/fpet)  

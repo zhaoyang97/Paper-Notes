@@ -14,8 +14,12 @@ tags:
   - "PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mira_memory-integrated_reinforcement_learning_agent_with_limited_llm_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRA: Memory-Integrated Reinforcement Learning Agent with Limited LLM Guidance
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mira_memory-integrated_reinforcement_learning_agent_with_limited_llm_guidance/](https://papernotes.org/ICLR2026/reinforcement_learning/mira_memory-integrated_reinforcement_learning_agent_with_limited_llm_guidance/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oWagByDNPc](https://openreview.net/forum?id=oWagByDNPc)  
 **代码**: [项目主页](https://narjesno.github.io/MIRA/)  

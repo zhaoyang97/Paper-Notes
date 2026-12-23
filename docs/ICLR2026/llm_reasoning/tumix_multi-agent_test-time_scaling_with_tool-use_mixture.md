@@ -14,8 +14,12 @@ tags:
   - "LLM-as-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/tumix_multi-agent_test-time_scaling_with_tool-use_mixture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TUMIX: Multi-Agent Test-Time Scaling with Tool-Use Mixture
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/tumix_multi-agent_test-time_scaling_with_tool-use_mixture/](https://papernotes.org/ICLR2026/llm_reasoning/tumix_multi-agent_test-time_scaling_with_tool-use_mixture/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HBm3MFtszH](https://openreview.net/forum?id=HBm3MFtszH)  
 **领域**: LLM推理 / 多智能体 / Test-Time Scaling  

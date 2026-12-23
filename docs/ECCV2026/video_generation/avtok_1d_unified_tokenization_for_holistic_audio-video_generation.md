@@ -13,8 +13,12 @@ tags:
   - "自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/avtok_1d_unified_tokenization_for_holistic_audio-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVTok: 1D Unified Tokenization for Holistic Audio-Video Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/avtok_1d_unified_tokenization_for_holistic_audio-video_generation/](https://papernotes.org/ECCV2026/video_generation/avtok_1d_unified_tokenization_for_holistic_audio-video_generation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30811](https://arxiv.org/abs/2606.30811)  
 **项目**: [https://hkust-longgroup.github.io/AVTok/](https://hkust-longgroup.github.io/AVTok/)  

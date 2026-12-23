@@ -13,8 +13,12 @@ tags:
   - "deception chain"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LH-Deception: Simulating and Understanding LLM Deceptive Behaviors in Long-Horizon Interactions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/](https://papernotes.org/ICLR2026/llm_agent/lh-deception_simulating_and_understanding_llm_deceptive_behaviors_in_long-horizo/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.03999](https://arxiv.org/abs/2510.03999)  
 **代码**: [github](https://github.com/deeplearning-wisc/LongHorizonDeception)  

@@ -13,8 +13,12 @@ tags:
   - "注意力汇"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/](https://papernotes.org/ICLR2027/llm_pretraining/smelt_scaling_laws_for_compute-matched_moe_looped_transformers/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.01343](https://arxiv.org/abs/2609.01343)  
 **OpenReview**: [https://openreview.net/forum?id=RFvMxqnGL9](https://openreview.net/forum?id=RFvMxqnGL9)  

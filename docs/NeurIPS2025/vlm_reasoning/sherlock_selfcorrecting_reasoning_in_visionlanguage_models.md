@@ -13,8 +13,12 @@ tags:
   - "自我改进"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/sherlock_selfcorrecting_reasoning_in_visionlanguage_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sherlock: Self-Correcting Reasoning in Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/sherlock_selfcorrecting_reasoning_in_visionlanguage_models/](https://papernotes.org/NeurIPS2025/vlm_reasoning/sherlock_selfcorrecting_reasoning_in_visionlanguage_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22651](https://arxiv.org/abs/2505.22651)  
 **代码**: [https://dripnowhy.github.io/Sherlock/](https://dripnowhy.github.io/Sherlock/)  

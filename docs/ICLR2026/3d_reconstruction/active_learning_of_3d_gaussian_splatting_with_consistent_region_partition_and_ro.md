@@ -13,8 +13,12 @@ tags:
   - "鲁棒位姿估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/active_learning_of_3d_gaussian_splatting_with_consistent_region_partition_and_ro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Learning of 3D Gaussian Splatting with Consistent Region Partition and Robust Pose Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/active_learning_of_3d_gaussian_splatting_with_consistent_region_partition_and_ro/](https://papernotes.org/ICLR2026/3d_reconstruction/active_learning_of_3d_gaussian_splatting_with_consistent_region_partition_and_ro/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yye5kN9jH7](https://openreview.net/forum?id=yye5kN9jH7)  
 **代码**: https://github.com/csrqli/al-3dgs  

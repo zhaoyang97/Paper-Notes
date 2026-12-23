@@ -13,8 +13,12 @@ tags:
   - "注意力引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/shining_yourself_high-fidelity_ornaments_virtual_try-on_with_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shining Yourself: High-Fidelity Ornaments Virtual Try-on with Diffusion Model
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/shining_yourself_high-fidelity_ornaments_virtual_try-on_with_diffusion_model/](https://papernotes.org/CVPR2025/image_generation/shining_yourself_high-fidelity_ornaments_virtual_try-on_with_diffusion_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16065](https://arxiv.org/abs/2503.16065)  
 **代码**: [项目主页](https://shiningyourself.github.io/)  

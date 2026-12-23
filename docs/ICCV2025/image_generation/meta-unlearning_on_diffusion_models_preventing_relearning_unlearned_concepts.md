@@ -13,8 +13,12 @@ tags:
   - "概念擦除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/meta-unlearning_on_diffusion_models_preventing_relearning_unlearned_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Unlearning on Diffusion Models: Preventing Relearning Unlearned Concepts
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/meta-unlearning_on_diffusion_models_preventing_relearning_unlearned_concepts/](https://papernotes.org/ICCV2025/image_generation/meta-unlearning_on_diffusion_models_preventing_relearning_unlearned_concepts/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.12777](https://arxiv.org/abs/2410.12777)  
 **代码**: 无  

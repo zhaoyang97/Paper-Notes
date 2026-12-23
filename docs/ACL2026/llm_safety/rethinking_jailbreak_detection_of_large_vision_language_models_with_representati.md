@@ -13,8 +13,12 @@ tags:
   - "安全对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/rethinking_jailbreak_detection_of_large_vision_language_models_with_representati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Jailbreak Detection of Large Vision Language Models with Representational Contrastive Scoring
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/rethinking_jailbreak_detection_of_large_vision_language_models_with_representati/](https://papernotes.org/ACL2026/llm_safety/rethinking_jailbreak_detection_of_large_vision_language_models_with_representati/)  
 **会议**: ACL 2026  
 **arXiv**: [2512.12069](https://arxiv.org/abs/2512.12069)  
 **代码**: [sarendis56/Jailbreak_Detection_RCS](https://github.com/sarendis56/Jailbreak_Detection_RCS)  

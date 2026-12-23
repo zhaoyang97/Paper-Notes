@@ -13,8 +13,12 @@ tags:
   - "时序建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/mambavlt_time-evolving_multimodal_state_space_model_for_vision-language_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaVLT: Time-Evolving Multimodal State Space Model for Vision-Language Tracking
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/mambavlt_time-evolving_multimodal_state_space_model_for_vision-language_tracking/](https://papernotes.org/CVPR2025/video_understanding/mambavlt_time-evolving_multimodal_state_space_model_for_vision-language_tracking/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15459](https://arxiv.org/abs/2411.15459)  
 **代码**: 无  

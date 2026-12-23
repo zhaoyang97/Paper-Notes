@@ -16,8 +16,12 @@ tags:
   - "LLM 推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/fate_a_formal_benchmark_series_for_frontier_algebra_of_multiple_difficulty_level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FATE: A Formal Benchmark Series for Frontier Algebra of Multiple Difficulty Levels
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/fate_a_formal_benchmark_series_for_frontier_algebra_of_multiple_difficulty_level/](https://papernotes.org/ICLR2026/llm_reasoning/fate_a_formal_benchmark_series_for_frontier_algebra_of_multiple_difficulty_level/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3bD19r4jqh](https://openreview.net/forum?id=3bD19r4jqh)  
 **代码**: [https://github.com/frenzymath/FATE](https://github.com/frenzymath/FATE)（评测代码 [FATE-Eval](https://github.com/frenzymath/FATE-Eval)）  

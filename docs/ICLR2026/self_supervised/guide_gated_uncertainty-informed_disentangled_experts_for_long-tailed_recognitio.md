@@ -13,8 +13,12 @@ tags:
   - "表示解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/guide_gated_uncertainty-informed_disentangled_experts_for_long-tailed_recognitio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUIDE: Gated Uncertainty-Informed Disentangled Experts for Long-tailed Recognition
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/guide_gated_uncertainty-informed_disentangled_experts_for_long-tailed_recognitio/](https://papernotes.org/ICLR2026/self_supervised/guide_gated_uncertainty-informed_disentangled_experts_for_long-tailed_recognitio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jY21fwcrjr](https://openreview.net/forum?id=jY21fwcrjr)  
 **代码**: 待确认  

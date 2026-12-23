@@ -12,8 +12,12 @@ tags:
   - "超导纳米线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/image_reconstruction_from_readout-multiplexed_single-photon_detector_arrays/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Reconstruction from Readout-Multiplexed Single-Photon Detector Arrays
 
+**网页版**: [https://papernotes.org/CVPR2025/others/image_reconstruction_from_readout-multiplexed_single-photon_detector_arrays/](https://papernotes.org/CVPR2025/others/image_reconstruction_from_readout-multiplexed_single-photon_detector_arrays/)  
 **会议**: CVPR 2025  
 **arXiv**: [2312.02971](https://arxiv.org/abs/2312.02971)  
 **代码**: 无  

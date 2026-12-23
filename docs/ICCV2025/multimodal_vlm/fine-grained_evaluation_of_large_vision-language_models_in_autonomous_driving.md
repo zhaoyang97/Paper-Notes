@@ -13,8 +13,12 @@ tags:
   - "驾驶场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/fine-grained_evaluation_of_large_vision-language_models_in_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Evaluation of Large Vision-Language Models in Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/fine-grained_evaluation_of_large_vision-language_models_in_autonomous_driving/](https://papernotes.org/ICCV2025/multimodal_vlm/fine-grained_evaluation_of_large_vision-language_models_in_autonomous_driving/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.21505](https://arxiv.org/abs/2503.21505)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "动态知识注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/streamrag_enhancing_real-time_video_understanding_with_retrieval_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamRAG: Enhancing Real-Time Video Understanding with Retrieval Augmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/streamrag_enhancing_real-time_video_understanding_with_retrieval_augmentation/](https://papernotes.org/CVPR2026/video_understanding/streamrag_enhancing_real-time_video_understanding_with_retrieval_augmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_StreamRAG_Enhancing_Real-Time_Video_Understanding_with_Retrieval_Augmentation_CVPR_2026_paper.html)  
 **代码**: 无  

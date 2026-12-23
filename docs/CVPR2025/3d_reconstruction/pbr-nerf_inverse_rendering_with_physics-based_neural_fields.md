@@ -13,8 +13,12 @@ tags:
   - "BRDF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/pbr-nerf_inverse_rendering_with_physics-based_neural_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PBR-NeRF: Inverse Rendering with Physics-Based Neural Fields
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/pbr-nerf_inverse_rendering_with_physics-based_neural_fields/](https://papernotes.org/CVPR2025/3d_reconstruction/pbr-nerf_inverse_rendering_with_physics-based_neural_fields/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09680](https://arxiv.org/abs/2412.09680)  
 **代码**: [https://github.com/s3anwu/pbrnerf](https://github.com/s3anwu/pbrnerf)  

@@ -13,8 +13,12 @@ tags:
   - "激活量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/blockdialect_block-wise_fine-grained_mixed_format_quantization_for_energy-effici/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BlockDialect: Block-wise Fine-grained Mixed Format Quantization for Energy-Efficient LLM Inference
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/blockdialect_block-wise_fine-grained_mixed_format_quantization_for_energy-effici/](https://papernotes.org/ICML2025/model_compression/blockdialect_block-wise_fine-grained_mixed_format_quantization_for_energy-effici/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.01144](https://arxiv.org/abs/2501.01144)  
 **代码**: 无  

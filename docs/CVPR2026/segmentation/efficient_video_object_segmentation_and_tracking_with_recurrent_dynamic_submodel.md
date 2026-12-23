@@ -13,8 +13,12 @@ tags:
   - "LoRA微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/efficient_video_object_segmentation_and_tracking_with_recurrent_dynamic_submodel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Video Object Segmentation and Tracking with Recurrent Dynamic Submodel
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/efficient_video_object_segmentation_and_tracking_with_recurrent_dynamic_submodel/](https://papernotes.org/CVPR2026/segmentation/efficient_video_object_segmentation_and_tracking_with_recurrent_dynamic_submodel/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Efficient_Video_Object_Segmentation_and_Tracking_with_Recurrent_Dynamic_Submodel_CVPR_2026_paper.html)  
 **代码**: 待确认  

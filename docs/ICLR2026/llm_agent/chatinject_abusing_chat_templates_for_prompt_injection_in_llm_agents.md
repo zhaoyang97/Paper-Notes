@@ -12,8 +12,12 @@ tags:
   - "multi-turn attack"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/chatinject_abusing_chat_templates_for_prompt_injection_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChatInject: Abusing Chat Templates for Prompt Injection in LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/chatinject_abusing_chat_templates_for_prompt_injection_in_llm_agents/](https://papernotes.org/ICLR2026/llm_agent/chatinject_abusing_chat_templates_for_prompt_injection_in_llm_agents/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.22830](https://arxiv.org/abs/2509.22830)  
 **代码**: [https://github.com/hwanchang00/ChatInject](https://github.com/hwanchang00/ChatInject)  

@@ -13,8 +13,12 @@ tags:
   - "KernelBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/stark_strategic_team_of_agents_for_refining_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STARK: Strategic Team of Agents for Refining Kernels
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/stark_strategic_team_of_agents_for_refining_kernels/](https://papernotes.org/ICLR2026/llm_agent/stark_strategic_team_of_agents_for_refining_kernels/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nWaZTH1JMx](https://openreview.net/forum?id=nWaZTH1JMx)  
 **代码**: 无  

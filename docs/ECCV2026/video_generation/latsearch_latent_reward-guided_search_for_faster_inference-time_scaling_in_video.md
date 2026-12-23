@@ -13,8 +13,12 @@ tags:
   - "golden noise"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/latsearch_latent_reward-guided_search_for_faster_inference-time_scaling_in_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LatSearch: Latent Reward-Guided Search for Faster Inference-Time Scaling in Video Diffusion
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/latsearch_latent_reward-guided_search_for_faster_inference-time_scaling_in_video/](https://papernotes.org/ECCV2026/video_generation/latsearch_latent_reward-guided_search_for_faster_inference-time_scaling_in_video/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.14526](https://arxiv.org/abs/2603.14526)    
 **代码**: [https://zengqunzhao.github.io/LatSearch](https://zengqunzhao.github.io/LatSearch) (项目页)  

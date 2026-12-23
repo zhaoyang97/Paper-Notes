@@ -13,8 +13,12 @@ tags:
   - "可学习变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/maximizing_incremental_information_entropy_for_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Maximizing Incremental Information Entropy for Contrastive Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/maximizing_incremental_information_entropy_for_contrastive_learning/](https://papernotes.org/ICLR2026/self_supervised/maximizing_incremental_information_entropy_for_contrastive_learning/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.12594](https://arxiv.org/abs/2603.12594)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "三元奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/truthrl_incentivizing_truthful_llms_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TruthRL: Incentivizing Truthful LLMs via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/truthrl_incentivizing_truthful_llms_via_reinforcement_learning/](https://papernotes.org/ICML2026/llm_alignment/truthrl_incentivizing_truthful_llms_via_reinforcement_learning/)  
 **会议**: ICML2026  
 **arXiv**: [2509.25760](https://arxiv.org/abs/2509.25760)  
 **代码**: https://github.com/facebookresearch/TruthRL  

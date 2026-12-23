@@ -13,8 +13,12 @@ tags:
   - "零样本迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/cross-lingual_relevance_transfer_for_document_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Lingual Relevance Transfer for Document Retrieval
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/cross-lingual_relevance_transfer_for_document_retrieval/](https://papernotes.org/ACL2025/information_retrieval/cross-lingual_relevance_transfer_for_document_retrieval/)  
 **会议**: ACL 2025  
 **领域**: NLP理解 / 跨语言信息检索  
 **关键词**: 跨语言检索, 相关性迁移, 文档检索, 多语言表示, 零样本迁移

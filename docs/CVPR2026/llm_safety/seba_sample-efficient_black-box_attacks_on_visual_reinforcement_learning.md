@@ -13,8 +13,12 @@ tags:
   - "世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/seba_sample-efficient_black-box_attacks_on_visual_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEBA: Sample-Efficient Black-Box Attacks on Visual Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/seba_sample-efficient_black-box_attacks_on_visual_reinforcement_learning/](https://papernotes.org/CVPR2026/llm_safety/seba_sample-efficient_black-box_attacks_on_visual_reinforcement_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SEBA_Sample-Efficient_Black-Box_Attacks_on_Visual_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/tairanhuang/seba  

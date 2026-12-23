@@ -13,8 +13,12 @@ tags:
   - "大规模布局"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/cg-floor_centroid-guided_diffusion_for_large-scale_floorplan_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CG-Floor: Centroid-Guided Diffusion for Large-Scale Floorplan Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/cg-floor_centroid-guided_diffusion_for_large-scale_floorplan_generation/](https://papernotes.org/CVPR2026/image_generation/cg-floor_centroid-guided_diffusion_for_large-scale_floorplan_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lian_CG-Floor_Centroid-Guided_Diffusion_for_Large-Scale_Floorplan_Generation_CVPR_2026_paper.html)  
 **代码**: https://cic.tju.edu.cn/faculty/likun/projects/CG-Floor （项目页，代码开放）  

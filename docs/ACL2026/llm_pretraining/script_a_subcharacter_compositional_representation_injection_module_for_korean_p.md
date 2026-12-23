@@ -13,8 +13,12 @@ tags:
   - "即插即用模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/script_a_subcharacter_compositional_representation_injection_module_for_korean_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCRIPT: A Subcharacter Compositional Representation Injection Module for Korean Pre-Trained Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/script_a_subcharacter_compositional_representation_injection_module_for_korean_p/](https://papernotes.org/ACL2026/llm_pretraining/script_a_subcharacter_compositional_representation_injection_module_for_korean_p/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12377](https://arxiv.org/abs/2604.12377)  
 **代码**: [GitHub](https://github.com/SungHo3268/SCRIPT)  

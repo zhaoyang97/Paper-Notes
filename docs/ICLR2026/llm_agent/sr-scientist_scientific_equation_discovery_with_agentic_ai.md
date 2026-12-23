@@ -13,8 +13,12 @@ tags:
   - "scientific discovery"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/sr-scientist_scientific_equation_discovery_with_agentic_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SR-Scientist: Scientific Equation Discovery With Agentic AI
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/sr-scientist_scientific_equation_discovery_with_agentic_ai/](https://papernotes.org/ICLR2026/llm_agent/sr-scientist_scientific_equation_discovery_with_agentic_ai/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.11661](https://arxiv.org/abs/2510.11661)  
 **代码**: [GitHub](https://github.com/GAIR-NLP/SR-Scientist)  

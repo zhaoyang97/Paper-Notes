@@ -13,8 +13,12 @@ tags:
   - "检索增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/do_retrieval_augmented_language_models_know_when_they_dont_know/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Retrieval Augmented Language Models Know When They Don't Know?
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/do_retrieval_augmented_language_models_know_when_they_dont_know/](https://papernotes.org/AAAI2026/information_retrieval/do_retrieval_augmented_language_models_know_when_they_dont_know/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.01476](https://arxiv.org/abs/2509.01476)  
 **代码**: [GitHub](https://github.com/zuochao912/refusal-ability-of-retrieval-augmented-LLMs)  

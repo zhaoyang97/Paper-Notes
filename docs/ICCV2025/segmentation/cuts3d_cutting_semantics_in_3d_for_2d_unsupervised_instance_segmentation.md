@@ -7,7 +7,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/cuts3d_cutting_semantics_in_3d_for_2d_unsupervised_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CutS3D: Cutting Semantics in 3D for 2D Unsupervised Instance Segmentation
+
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/cuts3d_cutting_semantics_in_3d_for_2d_unsupervised_instance_segmentation/](https://papernotes.org/ICCV2025/segmentation/cuts3d_cutting_semantics_in_3d_for_2d_unsupervised_instance_segmentation/)  
 
 ## 基本信息
 - **会议**: ICCV 2025

@@ -13,8 +13,12 @@ tags:
   - "user-role bias"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/exploring_the_impact_of_instruction-tuning_on_llms_susceptibility_to_misinformat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring the Impact of Instruction-Tuning on LLMs' Susceptibility to Misinformation
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/exploring_the_impact_of_instruction-tuning_on_llms_susceptibility_to_misinformat/](https://papernotes.org/ACL2025/social_computing/exploring_the_impact_of_instruction-tuning_on_llms_susceptibility_to_misinformat/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.18203](https://arxiv.org/abs/2507.18203)  
 **代码**: 无  

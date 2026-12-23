@@ -13,8 +13,12 @@ tags:
   - "长尾鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/autonomous_driving/roca_robust_cross-domain_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoCA: Robust Cross-Domain End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICML2026/autonomous_driving/roca_robust_cross-domain_end-to-end_autonomous_driving/](https://papernotes.org/ICML2026/autonomous_driving/roca_robust_cross-domain_end-to-end_autonomous_driving/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.10145](https://arxiv.org/abs/2506.10145)  
 **代码**: 待确认  

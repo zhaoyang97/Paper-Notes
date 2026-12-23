@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/showtable_unlocking_creative_table_visualization_with_collaborative_reflection_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShowTable: Unlocking Creative Table Visualization with Collaborative Reflection and Refinement
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/showtable_unlocking_creative_table_visualization_with_collaborative_reflection_a/](https://papernotes.org/CVPR2026/image_generation/showtable_unlocking_creative_table_visualization_with_collaborative_reflection_a/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.13303](https://arxiv.org/abs/2512.13303)  
 **代码**: [https://lntzm.github.io/showtable-page/](https://lntzm.github.io/showtable-page/)  

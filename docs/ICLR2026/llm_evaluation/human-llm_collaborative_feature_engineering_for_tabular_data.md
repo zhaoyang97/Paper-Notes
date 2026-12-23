@@ -13,8 +13,12 @@ tags:
   - "表格数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/human-llm_collaborative_feature_engineering_for_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human-LLM Collaborative Feature Engineering for Tabular Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/human-llm_collaborative_feature_engineering_for_tabular_data/](https://papernotes.org/ICLR2026/llm_evaluation/human-llm_collaborative_feature_engineering_for_tabular_data/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.21060](https://arxiv.org/abs/2601.21060)  
 **代码**: 无  

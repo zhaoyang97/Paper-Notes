@@ -14,8 +14,12 @@ tags:
   - "黑盒规约"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/monotone_near-zero-sum_games_a_generalization_of_convex-concave_minimax/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monotone Near-Zero-Sum Games: A Generalization of Convex-Concave Minimax
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/monotone_near-zero-sum_games_a_generalization_of_convex-concave_minimax/](https://papernotes.org/ICLR2026/optimization/monotone_near-zero-sum_games_a_generalization_of_convex-concave_minimax/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rAeAKiy116](https://openreview.net/forum?id=rAeAKiy116)  
 **代码**: [https://github.com/riekenluo/Monotone_Near_Zero_Sum_Games](https://github.com/riekenluo/Monotone_Near_Zero_Sum_Games)  

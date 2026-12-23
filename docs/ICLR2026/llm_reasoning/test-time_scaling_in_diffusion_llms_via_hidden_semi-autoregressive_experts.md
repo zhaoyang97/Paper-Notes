@@ -13,8 +13,12 @@ tags:
   - "多数投票"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_in_diffusion_llms_via_hidden_semi-autoregressive_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Scaling in Diffusion LLMs via Hidden Semi-Autoregressive Experts
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_in_diffusion_llms_via_hidden_semi-autoregressive_experts/](https://papernotes.org/ICLR2026/llm_reasoning/test-time_scaling_in_diffusion_llms_via_hidden_semi-autoregressive_experts/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L5y7in91vd](https://openreview.net/forum?id=L5y7in91vd)  
 **代码**: [https://github.com/junos-ai-org/Test-Time-Scaling](https://github.com/junos-ai-org/Test-Time-Scaling)  

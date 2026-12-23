@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/aligning_moments_in_time_using_video_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Moments in Time using Video Queries
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/aligning_moments_in_time_using_video_queries/](https://papernotes.org/ICCV2025/video_generation/aligning_moments_in_time_using_video_queries/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.15439](https://arxiv.org/abs/2508.15439)  
 **代码**: [GitHub](https://github.com/vl2g/MATR)  

@@ -13,8 +13,12 @@ tags:
   - "峰值分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/universal_one-third_time_scaling_in_learning_peaked_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 学习尖峰分布中的通用 1/3 时间缩放
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/universal_one-third_time_scaling_in_learning_peaked_distributions/](https://papernotes.org/ICML2026/interpretability/universal_one-third_time_scaling_in_learning_peaked_distributions/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.03685](https://arxiv.org/abs/2602.03685)  
 **代码**: https://github.com/liuyz0/TimeScaling  

@@ -8,8 +8,12 @@ tags:
   - "安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dataless_weight_disentanglement_in_task_arithmetic_via_kronecker-factored_approx/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataless Weight Disentanglement in Task Arithmetic via Kronecker-Factored Approximate Curvature
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dataless_weight_disentanglement_in_task_arithmetic_via_kronecker-factored_approx/](https://papernotes.org/ICLR2026/llm_safety/dataless_weight_disentanglement_in_task_arithmetic_via_kronecker-factored_approx/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.17385](https://arxiv.org/abs/2602.17385)  
 **代码**: [https://github.com/aimagelab/mammoth](https://github.com/aimagelab/mammoth)  

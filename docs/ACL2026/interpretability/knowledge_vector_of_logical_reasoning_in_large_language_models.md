@@ -13,8 +13,12 @@ tags:
   - "激活引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/knowledge_vector_of_logical_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Vector of Logical Reasoning in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/knowledge_vector_of_logical_reasoning_in_large_language_models/](https://papernotes.org/ACL2026/interpretability/knowledge_vector_of_logical_reasoning_in_large_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.23877](https://arxiv.org/abs/2604.23877)  
 **代码**: https://github.com/lei-nlp-lab/knowledge_vector_acl_2026  

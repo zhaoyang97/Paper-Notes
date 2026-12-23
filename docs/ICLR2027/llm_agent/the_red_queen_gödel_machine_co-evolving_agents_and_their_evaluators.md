@@ -13,8 +13,12 @@ tags:
   - "对抗正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/](https://papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.26294](https://arxiv.org/abs/2606.26294)  
 **OpenReview**: [https://openreview.net/forum?id=o3txFJw4JR](https://openreview.net/forum?id=o3txFJw4JR)  

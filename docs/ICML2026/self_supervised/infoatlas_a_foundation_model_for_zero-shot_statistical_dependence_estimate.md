@@ -13,8 +13,12 @@ tags:
   - "合成数据预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/infoatlas_a_foundation_model_for_zero-shot_statistical_dependence_estimate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoAtlas: A Foundation Model for Zero-Shot Statistical Dependence Estimation
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/infoatlas_a_foundation_model_for_zero-shot_statistical_dependence_estimate/](https://papernotes.org/ICML2026/self_supervised/infoatlas_a_foundation_model_for_zero-shot_statistical_dependence_estimate/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00241](https://arxiv.org/abs/2606.00241)  
 **代码**: 论文提及 InfoAtlas-project 页面（项目页链接见论文）  

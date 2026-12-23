@@ -13,8 +13,12 @@ tags:
   - "推理评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/](https://papernotes.org/ICLR2027/llm_evaluation/measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver/)  
 **会议**: ICLR 2027  
 **arXiv**: [2603.15617](https://arxiv.org/abs/2603.15617)  
 **OpenReview**: [https://openreview.net/forum?id=W98s9QNzlX](https://openreview.net/forum?id=W98s9QNzlX)  

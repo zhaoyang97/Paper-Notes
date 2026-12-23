@@ -13,8 +13,12 @@ tags:
   - "boundary-aware sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/aligning_by_misaligning_boundaryaware_curriculum_learning_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning by Misaligning: Boundary-aware Curriculum Learning for Multimodal Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/aligning_by_misaligning_boundaryaware_curriculum_learning_fo/](https://papernotes.org/NeurIPS2025/multimodal_vlm/aligning_by_misaligning_boundaryaware_curriculum_learning_fo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08399](https://arxiv.org/abs/2511.08399)  
 **代码**: 未公开  

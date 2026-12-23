@@ -13,8 +13,12 @@ tags:
   - "伪影分类体系"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/tridf_evaluating_perception_detection_and_hallucination_for_interpretable_deepfa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriDF: Evaluating Perception, Detection, and Hallucination for Interpretable DeepFake Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/tridf_evaluating_perception_detection_and_hallucination_for_interpretable_deepfa/](https://papernotes.org/CVPR2026/hallucination/tridf_evaluating_perception_detection_and_hallucination_for_interpretable_deepfa/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.10652](https://arxiv.org/abs/2512.10652)  
 **代码**: [https://j1anglin.github.io/TriDF/](https://j1anglin.github.io/TriDF/)  

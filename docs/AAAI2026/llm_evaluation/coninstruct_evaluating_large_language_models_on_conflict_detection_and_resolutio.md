@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConInstruct: Evaluating Large Language Models on Conflict Detection and Resolution in Instructions
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio/](https://papernotes.org/AAAI2026/llm_evaluation/coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14342](https://arxiv.org/abs/2511.14342)  
 **代码**: [GitHub](https://github.com/NLPCode/ConInstruct)  

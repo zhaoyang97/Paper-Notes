@@ -12,8 +12,12 @@ tags:
   - "路段感知编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/diffmm_efficient_method_for_accurate_noisy_and_sparse_trajectory_map_matching_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffMM: Efficient Method for Accurate Noisy and Sparse Trajectory Map Matching via One Step Diffusion
 
+**网页版**: [https://papernotes.org/AAAI2026/others/diffmm_efficient_method_for_accurate_noisy_and_sparse_trajectory_map_matching_vi/](https://papernotes.org/AAAI2026/others/diffmm_efficient_method_for_accurate_noisy_and_sparse_trajectory_map_matching_vi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.08482](https://arxiv.org/abs/2601.08482)  
 **代码**: [github.com/decisionintelligence/DiffMM](https://github.com/decisionintelligence/DiffMM)  

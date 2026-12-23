@@ -15,8 +15,12 @@ tags:
   - "位级编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/boosted_trees_on_a_diet_compact_models_for_resource-constrained_devices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosted Trees on a Diet: Compact Models for Resource-Constrained Devices
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/boosted_trees_on_a_diet_compact_models_for_resource-constrained_devices/](https://papernotes.org/ICLR2026/model_compression/boosted_trees_on_a_diet_compact_models_for_resource-constrained_devices/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=batDcksZsh](https://openreview.net/forum?id=batDcksZsh)  
 **代码**: [https://github.com/TinyAIoT/LightGBM-ToaD](https://github.com/TinyAIoT/LightGBM-ToaD)  

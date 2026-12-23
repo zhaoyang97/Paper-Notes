@@ -13,8 +13,12 @@ tags:
   - "时间一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapTracker: Tracking with Strided Memory Fusion for Consistent Vector HD Mapping
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/](https://papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.15951](https://arxiv.org/abs/2403.15951)  
 **代码**: 有 ([https://map-tracker.github.io](https://map-tracker.github.io))  

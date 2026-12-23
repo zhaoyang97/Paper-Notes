@@ -12,8 +12,12 @@ tags:
   - "仿射决策规则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/overfitting_in_adaptive_robust_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overfitting in Adaptive Robust Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/overfitting_in_adaptive_robust_optimization/](https://papernotes.org/NeurIPS2025/others/overfitting_in_adaptive_robust_optimization/)  
 **会议**: NeurIPS 2025 (Workshop: MLxOR)  
 **arXiv**: [2509.16451](https://arxiv.org/abs/2509.16451)  
 **代码**: 无  

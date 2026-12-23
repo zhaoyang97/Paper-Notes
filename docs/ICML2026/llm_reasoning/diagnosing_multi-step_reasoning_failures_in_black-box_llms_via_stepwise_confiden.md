@@ -13,8 +13,12 @@ tags:
   - "自我纠错"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/diagnosing_multi-step_reasoning_failures_in_black-box_llms_via_stepwise_confiden/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing Multi-step Reasoning Failures in Black-box LLMs via Stepwise Confidence Attribution
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/diagnosing_multi-step_reasoning_failures_in_black-box_llms_via_stepwise_confiden/](https://papernotes.org/ICML2026/llm_reasoning/diagnosing_multi-step_reasoning_failures_in_black-box_llms_via_stepwise_confiden/)  
 **会议**: ICML2026  
 **arXiv**: [2605.19228](https://arxiv.org/abs/2605.19228)  
 **代码**: https://anonymous.4open.science/r/ICML_2026_step_wise-2D45  

@@ -13,8 +13,12 @@ tags:
   - "事实核查"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/phrase-grounded_apo_for_improving_chest_x-ray_report_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phrase-grounded APO for Improving Chest X-ray Report Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/phrase-grounded_apo_for_improving_chest_x-ray_report_generation/](https://papernotes.org/CVPR2026/medical_imaging/phrase-grounded_apo_for_improving_chest_x-ray_report_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mahmood_Phrase-grounded_APO_for_Improving_Chest_X-ray_Report_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  

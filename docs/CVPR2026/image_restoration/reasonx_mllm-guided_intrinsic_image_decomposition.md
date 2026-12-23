@@ -13,8 +13,12 @@ tags:
   - "无标注微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/reasonx_mllm-guided_intrinsic_image_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReasonX: MLLM-Guided Intrinsic Image Decomposition
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/reasonx_mllm-guided_intrinsic_image_decomposition/](https://papernotes.org/CVPR2026/image_restoration/reasonx_mllm-guided_intrinsic_image_decomposition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dirik_ReasonX_MLLM-Guided_Intrinsic_Image_Decomposition_CVPR_2026_paper.html)  
 **代码**: https://github.com/alaradirik/reasonx  

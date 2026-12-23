@@ -13,8 +13,12 @@ tags:
   - "次子空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/splitlora_balancing_stability_and_plasticity_in_continual_learning_through_gradi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplitLoRA: Balancing Stability and Plasticity in Continual Learning Through Gradient Space Splitting
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/splitlora_balancing_stability_and_plasticity_in_continual_learning_through_gradi/](https://papernotes.org/ICLR2026/self_supervised/splitlora_balancing_stability_and_plasticity_in_continual_learning_through_gradi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Zm1hjXxRQV](https://openreview.net/forum?id=Zm1hjXxRQV)  
 **代码**: https://github.com/qhmiao/SplitLoRA  

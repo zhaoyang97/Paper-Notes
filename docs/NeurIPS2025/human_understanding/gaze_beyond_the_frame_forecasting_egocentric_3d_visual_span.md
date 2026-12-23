@@ -13,8 +13,12 @@ tags:
   - "体素预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/gaze_beyond_the_frame_forecasting_egocentric_3d_visual_span/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaze Beyond the Frame: Forecasting Egocentric 3D Visual Span
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/gaze_beyond_the_frame_forecasting_egocentric_3d_visual_span/](https://papernotes.org/NeurIPS2025/human_understanding/gaze_beyond_the_frame_forecasting_egocentric_3d_visual_span/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.18470](https://arxiv.org/abs/2511.18470)  
 **代码**: [有](https://hs-yn.github.io/GazeBeyondFrame/)  

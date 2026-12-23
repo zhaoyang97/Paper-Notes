@@ -13,8 +13,12 @@ tags:
   - "格式偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/debiasing_reward_models_via_causally_motivated_inference-time_intervention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debiasing Reward Models via Causally Motivated Inference-Time Intervention
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/debiasing_reward_models_via_causally_motivated_inference-time_intervention/](https://papernotes.org/ACL2026/llm_alignment/debiasing_reward_models_via_causally_motivated_inference-time_intervention/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.27495](https://arxiv.org/abs/2604.27495)  
 **代码**: 论文未公开仓库链接（缓存中未给出）  

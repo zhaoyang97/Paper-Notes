@@ -13,8 +13,12 @@ tags:
   - "text embedding sharpening"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/dice_distilling_classifier-free_guidance_into_text_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DICE: Distilling Classifier-Free Guidance into Text Embeddings
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/dice_distilling_classifier-free_guidance_into_text_embedding/](https://papernotes.org/AAAI2026/image_generation/dice_distilling_classifier-free_guidance_into_text_embedding/)  
 **会议**: AAAI 2026 **(Oral)**  
 **arXiv**: [2502.03726](https://arxiv.org/abs/2502.03726)  
 **代码**: [https://github.com/zju-pi/dice](https://github.com/zju-pi/dice)  

@@ -13,8 +13,12 @@ tags:
   - "弹性调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/hygen_efficient_llm_serving_via_elastic_online-offline_request_co-location/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyGen: Efficient LLM Serving via Elastic Online-Offline Request Co-location
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/hygen_efficient_llm_serving_via_elastic_online-offline_request_co-location/](https://papernotes.org/NeurIPS2025/llm_nlp/hygen_efficient_llm_serving_via_elastic_online-offline_request_co-location/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.14808](https://arxiv.org/abs/2501.14808)  
 **代码**: [https://github.com/UIUC-MLSys/HyGen](https://github.com/UIUC-MLSys/HyGen)  

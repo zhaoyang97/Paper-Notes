@@ -13,8 +13,12 @@ tags:
   - "ESM-2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/reverse_distillation_consistently_scaling_protein_language_model_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reverse Distillation: Consistently Scaling Protein Language Model Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/reverse_distillation_consistently_scaling_protein_language_model_representations/](https://papernotes.org/ICLR2026/computational_biology/reverse_distillation_consistently_scaling_protein_language_model_representations/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.07710](https://arxiv.org/abs/2603.07710)  
 **代码**: [GitHub](https://github.com/rohitsinghlab/plm_reverse_distillation)  

@@ -8,8 +8,12 @@ tags:
   - "LLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/elaboration_competitive_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELABORATION: A Comprehensive Benchmark on Human-LLM Competitive Programming
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/elaboration_competitive_programming/](https://papernotes.org/ACL2025/llm_evaluation/elaboration_competitive_programming/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.16667](https://arxiv.org/abs/2505.16667)  
 **代码**: [有](https://github.com/SCUNLP/ELABORATION)  

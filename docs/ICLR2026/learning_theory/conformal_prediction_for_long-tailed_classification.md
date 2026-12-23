@@ -14,8 +14,12 @@ tags:
   - "覆盖-集合大小权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_for_long-tailed_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Prediction for Long-Tailed Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_for_long-tailed_classification/](https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_for_long-tailed_classification/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8L83ZbFDjk](https://openreview.net/forum?id=8L83ZbFDjk)  
 **代码**: https://github.com/tiffanyding/long-tail-conformal  

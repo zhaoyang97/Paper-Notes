@@ -13,8 +13,12 @@ tags:
   - "逐步推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/faithful-first_reasoning_planning_and_acting_for_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faithful-First Reasoning, Planning, and Acting for Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/faithful-first_reasoning_planning_and_acting_for_multimodal_llms/](https://papernotes.org/ACL2026/vlm_reasoning/faithful-first_reasoning_planning_and_acting_for_multimodal_llms/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2511.08409](https://arxiv.org/abs/2511.08409)  
 **代码**: [GitHub](https://github.com/lijunxian111/Faithful-First-RPA)  

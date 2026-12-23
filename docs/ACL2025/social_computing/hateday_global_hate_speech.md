@@ -13,8 +13,12 @@ tags:
   - "内容审核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/hateday_global_hate_speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HateDay: Insights from a Global Hate Speech Dataset Representative of a Day on Twitter
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/hateday_global_hate_speech/](https://papernotes.org/ACL2025/social_computing/hateday_global_hate_speech/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.15462](https://arxiv.org/abs/2411.15462)  
 **代码**: 无（数据集: [https://huggingface.co/datasets/manueltonneau/hateday](https://huggingface.co/datasets/manueltonneau/hateday)）  

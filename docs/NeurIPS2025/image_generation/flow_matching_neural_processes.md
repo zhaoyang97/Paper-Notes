@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/flow_matching_neural_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Matching Neural Processes
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/flow_matching_neural_processes/](https://papernotes.org/NeurIPS2025/image_generation/flow_matching_neural_processes/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.23853](https://arxiv.org/abs/2512.23853)  
 **代码**: [danrsm/flowNP](https://github.com/danrsm/flowNP)  

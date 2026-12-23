@@ -13,8 +13,12 @@ tags:
   - "反事实编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/3d_generation/scenefabric_compiling_language_into_executable_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneFabric: Compiling Language into Executable Dynamic Scenes
 
+**网页版**: [https://papernotes.org/AAAI2027/3d_generation/scenefabric_compiling_language_into_executable_dynamic_scenes/](https://papernotes.org/AAAI2027/3d_generation/scenefabric_compiling_language_into_executable_dynamic_scenes/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.11115](https://arxiv.org/abs/2612.11115)  
 **领域**: 3D生成与编辑  

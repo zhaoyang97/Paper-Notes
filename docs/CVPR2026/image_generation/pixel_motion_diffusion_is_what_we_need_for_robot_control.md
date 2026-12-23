@@ -13,8 +13,12 @@ tags:
   - "层级扩散策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/pixel_motion_diffusion_is_what_we_need_for_robot_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel Motion Diffusion Is What We Need for Robot Control
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/pixel_motion_diffusion_is_what_we_need_for_robot_control/](https://papernotes.org/CVPR2026/image_generation/pixel_motion_diffusion_is_what_we_need_for_robot_control/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.22652](https://arxiv.org/abs/2509.22652)  
 **代码**: [有](https://eronguyen.github.io/DAWN)  

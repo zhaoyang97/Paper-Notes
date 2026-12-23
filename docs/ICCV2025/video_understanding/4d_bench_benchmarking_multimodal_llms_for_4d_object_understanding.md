@@ -13,8 +13,12 @@ tags:
   - "视频问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/4d_bench_benchmarking_multimodal_llms_for_4d_object_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4D-Bench: Benchmarking Multi-modal Large Language Models for 4D Object Understanding
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/4d_bench_benchmarking_multimodal_llms_for_4d_object_understanding/](https://papernotes.org/ICCV2025/video_understanding/4d_bench_benchmarking_multimodal_llms_for_4d_object_understanding/)  
 **会议**: ICCV 2025  
 **代码**: [https://4dbench.github.io/](https://4dbench.github.io/)  
 **领域**: 视频理解  

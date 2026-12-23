@@ -13,8 +13,12 @@ tags:
   - "V2X协同感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/probabilistic_discrepancy_learning_for_roadside_lidar_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Discrepancy Learning for Roadside LiDAR Scene Completion
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/probabilistic_discrepancy_learning_for_roadside_lidar_scene_completion/](https://papernotes.org/CVPR2026/autonomous_driving/probabilistic_discrepancy_learning_for_roadside_lidar_scene_completion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Probabilistic_Discrepancy_Learning_for_Roadside_LiDAR_Scene_Completion_CVPR_2026_paper.html)  
 **代码**: 待确认  

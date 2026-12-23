@@ -13,8 +13,12 @@ tags:
   - "自监督3D重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/regularizing_inr_with_diffusion_prior_self-supervised_3d_reconstruction_of_neutr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regularizing INR with Diffusion Prior for Self-Supervised 3D Reconstruction of Neutron CT Data
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/regularizing_inr_with_diffusion_prior_self-supervised_3d_reconstruction_of_neutr/](https://papernotes.org/CVPR2025/medical_imaging/regularizing_inr_with_diffusion_prior_self-supervised_3d_reconstruction_of_neutr/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.10947](https://arxiv.org/abs/2603.10947)  
 **代码**: 待公开  

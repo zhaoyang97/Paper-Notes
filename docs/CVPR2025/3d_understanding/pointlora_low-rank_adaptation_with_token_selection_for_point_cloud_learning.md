@@ -13,8 +13,12 @@ tags:
   - "预训练模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointLoRA: Low-Rank Adaptation with Token Selection for Point Cloud Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/](https://papernotes.org/CVPR2025/3d_understanding/pointlora_low-rank_adaptation_with_token_selection_for_point_cloud_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.16023](https://arxiv.org/abs/2504.16023)  
 **代码**: [https://github.com/songw-zju/PointLoRA](https://github.com/songw-zju/PointLoRA)  

@@ -13,8 +13,12 @@ tags:
   - "无训练编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/chordedit_one-step_low-energy_transport_for_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChordEdit: One-Step Low-Energy Transport for Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/chordedit_one-step_low-energy_transport_for_image_editing/](https://papernotes.org/CVPR2026/image_generation/chordedit_one-step_low-energy_transport_for_image_editing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19083](https://arxiv.org/abs/2602.19083)  
 **代码**: 有 (项目页: [https://chordedit.github.io](https://chordedit.github.io))  

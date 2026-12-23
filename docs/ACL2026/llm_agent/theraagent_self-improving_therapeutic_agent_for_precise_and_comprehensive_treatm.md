@@ -13,8 +13,12 @@ tags:
   - "推理时迭代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/theraagent_self-improving_therapeutic_agent_for_precise_and_comprehensive_treatm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TheraAgent: Self-Improving Therapeutic Agent for Precise and Comprehensive Treatment Planning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/theraagent_self-improving_therapeutic_agent_for_precise_and_comprehensive_treatm/](https://papernotes.org/ACL2026/llm_agent/theraagent_self-improving_therapeutic_agent_for_precise_and_comprehensive_treatm/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.05963](https://arxiv.org/abs/2605.05963)  
 **代码**: 无  

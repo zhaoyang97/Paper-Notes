@@ -13,8 +13,12 @@ tags:
   - "LLM安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/goal_hijacking_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Universal Goal Hijacking with Semantics-guided Prompt Organization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/goal_hijacking_attack/](https://papernotes.org/ACL2025/llm_nlp/goal_hijacking_attack/)  
 **会议**: ACL 2025  
 **arXiv**: [2405.14189](https://arxiv.org/abs/2405.14189)  
 **领域**: LLM 安全 / 对抗攻击  

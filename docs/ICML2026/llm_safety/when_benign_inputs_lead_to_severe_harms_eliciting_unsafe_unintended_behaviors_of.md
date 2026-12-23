@@ -13,8 +13,12 @@ tags:
   - "智能体安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/when_benign_inputs_lead_to_severe_harms_eliciting_unsafe_unintended_behaviors_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Benign Inputs Lead to Severe Harms: Eliciting Unsafe Unintended Behaviors of Computer-Use Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/when_benign_inputs_lead_to_severe_harms_eliciting_unsafe_unintended_behaviors_of/](https://papernotes.org/ICML2026/llm_safety/when_benign_inputs_lead_to_severe_harms_eliciting_unsafe_unintended_behaviors_of/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.08235](https://arxiv.org/abs/2602.08235)  
 **代码**: https://osu-nlp-group.github.io/AutoElicit/  

@@ -13,8 +13,12 @@ tags:
   - "视觉问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/the_llm_bottleneck_why_open-source_vision_llms_struggle_with_hierarchical_visual/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The LLM Bottleneck: Why Open-Source Vision LLMs Struggle with Hierarchical Visual Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/the_llm_bottleneck_why_open-source_vision_llms_struggle_with_hierarchical_visual/](https://papernotes.org/CVPR2026/multimodal_vlm/the_llm_bottleneck_why_open-source_vision_llms_struggle_with_hierarchical_visual/)  
 **会议**: CVPR2026  
 **arXiv**: [2505.24840](https://arxiv.org/abs/2505.24840)  
 **代码**: [yuanqing-ai.github.io/llm-hierarchy](https://yuanqing-ai.github.io/llm-hierarchy/)  

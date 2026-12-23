@@ -13,8 +13,12 @@ tags:
   - "plain ViT 兼容"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/thicker_and_quicker_the_jumbo_token_for_fast_plain_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thicker and Quicker: A Jumbo Token for Fast Plain Vision Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/thicker_and_quicker_the_jumbo_token_for_fast_plain_vision_transformers/](https://papernotes.org/ICLR2026/model_compression/thicker_and_quicker_the_jumbo_token_for_fast_plain_vision_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nxcevynv08](https://openreview.net/forum?id=nxcevynv08)  
 **代码**: https://github.com/antofuller/jumbo  

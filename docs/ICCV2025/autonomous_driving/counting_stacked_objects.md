@@ -13,8 +13,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/counting_stacked_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counting Stacked Objects
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/counting_stacked_objects/](https://papernotes.org/ICCV2025/autonomous_driving/counting_stacked_objects/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.19149](https://arxiv.org/abs/2411.19149)  
 **代码**: [https://corentindumery.github.io/projects/stacks.html](https://corentindumery.github.io/projects/stacks.html)  

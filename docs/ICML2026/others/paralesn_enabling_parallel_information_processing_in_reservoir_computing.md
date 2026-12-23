@@ -12,8 +12,12 @@ tags:
   - "衰退记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/paralesn_enabling_parallel_information_processing_in_reservoir_computing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParalESN: Enabling Parallel Information Processing in Reservoir Computing
 
+**网页版**: [https://papernotes.org/ICML2026/others/paralesn_enabling_parallel_information_processing_in_reservoir_computing/](https://papernotes.org/ICML2026/others/paralesn_enabling_parallel_information_processing_in_reservoir_computing/)  
 **会议**: ICML2026  
 **arXiv**: [2601.22296](https://arxiv.org/abs/2601.22296)  
 **代码**: https://github.com/nennomp/paralesn (有)  

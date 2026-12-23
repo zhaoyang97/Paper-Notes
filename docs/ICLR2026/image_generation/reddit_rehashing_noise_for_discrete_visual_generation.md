@@ -13,8 +13,12 @@ tags:
   - "ImageNet 生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/reddit_rehashing_noise_for_discrete_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReDDiT: Rehashing Noise for Discrete Visual Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/reddit_rehashing_noise_for_discrete_visual_generation/](https://papernotes.org/ICLR2026/image_generation/reddit_rehashing_noise_for_discrete_visual_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7R8ohzWB4i](https://openreview.net/forum?id=7R8ohzWB4i)  
 **代码**: https://github.com/martian422/ReDDiT  

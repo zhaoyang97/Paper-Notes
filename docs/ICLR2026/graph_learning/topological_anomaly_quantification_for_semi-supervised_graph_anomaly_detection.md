@@ -13,8 +13,12 @@ tags:
   - "图增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/topological_anomaly_quantification_for_semi-supervised_graph_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topological Anomaly Quantification for Semi-Supervised Graph Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/topological_anomaly_quantification_for_semi-supervised_graph_anomaly_detection/](https://papernotes.org/ICLR2026/graph_learning/topological_anomaly_quantification_for_semi-supervised_graph_anomaly_detection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZURYrJgigi](https://openreview.net/forum?id=ZURYrJgigi)  
 **代码**: https://github.com/TingGuo301/TAQ-GAD  

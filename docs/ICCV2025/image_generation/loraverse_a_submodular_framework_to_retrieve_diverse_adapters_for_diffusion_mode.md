@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/loraverse_a_submodular_framework_to_retrieve_diverse_adapters_for_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRAverse: A Submodular Framework to Retrieve Diverse Adapters for Diffusion Models
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/loraverse_a_submodular_framework_to_retrieve_diverse_adapters_for_diffusion_mode/](https://papernotes.org/ICCV2025/image_generation/loraverse_a_submodular_framework_to_retrieve_diverse_adapters_for_diffusion_mode/)  
 
 ## 元信息
 - **会议**: ICCV 2025

@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/flowtok_flowing_seamlessly_across_text_and_image_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowTok: Flowing Seamlessly Across Text and Image Tokens
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/flowtok_flowing_seamlessly_across_text_and_image_tokens/](https://papernotes.org/ICCV2025/image_generation/flowtok_flowing_seamlessly_across_text_and_image_tokens/)  
 
 ## 元信息
 - **会议**: ICCV 2025

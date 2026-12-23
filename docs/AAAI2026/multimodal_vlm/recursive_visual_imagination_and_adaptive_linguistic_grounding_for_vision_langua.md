@@ -14,8 +14,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/recursive_visual_imagination_and_adaptive_linguistic_grounding_for_vision_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recursive Visual Imagination and Adaptive Linguistic Grounding for Vision Language Navigation
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/recursive_visual_imagination_and_adaptive_linguistic_grounding_for_vision_langua/](https://papernotes.org/AAAI2026/multimodal_vlm/recursive_visual_imagination_and_adaptive_linguistic_grounding_for_vision_langua/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.21450](https://arxiv.org/abs/2507.21450)  
 **代码**: 无（论文提及匿名审查后公开，暂未发布）  

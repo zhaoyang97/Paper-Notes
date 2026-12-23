@@ -13,8 +13,12 @@ tags:
   - "多方对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/rethinking_meeting_effectiveness_a_benchmark_and_framework_for_temporal_fine-gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Meeting Effectiveness: A Benchmark and Framework for Temporal Fine-grained Automatic Meeting Effectiveness Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/rethinking_meeting_effectiveness_a_benchmark_and_framework_for_temporal_fine-gra/](https://papernotes.org/ACL2026/llm_evaluation/rethinking_meeting_effectiveness_a_benchmark_and_framework_for_temporal_fine-gra/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17260](https://arxiv.org/abs/2604.17260)  
 **代码**: [GitHub](https://github.com)  

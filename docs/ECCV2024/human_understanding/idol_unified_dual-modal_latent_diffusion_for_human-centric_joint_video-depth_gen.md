@@ -13,8 +13,12 @@ tags:
   - "视频-深度对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDOL: Unified Dual-Modal Latent Diffusion for Human-Centric Joint Video-Depth Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/](https://papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10937](https://arxiv.org/abs/2407.10937)  
 **代码**: [https://yhzhai.github.io/idol/](https://yhzhai.github.io/idol/) (有项目页)  

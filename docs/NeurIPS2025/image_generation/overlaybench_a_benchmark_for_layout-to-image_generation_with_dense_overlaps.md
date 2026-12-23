@@ -13,8 +13,12 @@ tags:
   - "基准评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/overlaybench_a_benchmark_for_layout-to-image_generation_with_dense_overlaps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OverLayBench: A Benchmark for Layout-to-Image Generation with Dense Overlaps
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/overlaybench_a_benchmark_for_layout-to-image_generation_with_dense_overlaps/](https://papernotes.org/NeurIPS2025/image_generation/overlaybench_a_benchmark_for_layout-to-image_generation_with_dense_overlaps/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19282](https://arxiv.org/abs/2509.19282)  
 **代码**: [https://mlpc-ucsd.github.io/OverLayBench](https://mlpc-ucsd.github.io/OverLayBench)  

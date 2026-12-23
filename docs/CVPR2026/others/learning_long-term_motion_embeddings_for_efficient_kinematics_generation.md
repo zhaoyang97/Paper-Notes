@@ -12,8 +12,12 @@ tags:
   - "轨迹自编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/learning_long-term_motion_embeddings_for_efficient_kinematics_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Long-term Motion Embeddings for Efficient Kinematics Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/others/learning_long-term_motion_embeddings_for_efficient_kinematics_generation/](https://papernotes.org/CVPR2026/others/learning_long-term_motion_embeddings_for_efficient_kinematics_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Stracke_Learning_Long-term_Motion_Embeddings_for_Efficient_Kinematics_Generation_CVPR_2026_paper.html)  
 **代码**: [compvis.github.io/long-term-motion](https://compvis.github.io/long-term-motion)（项目页）  

@@ -12,8 +12,12 @@ tags:
   - "In-Context Learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/from_raw_experience_to_skill_consumption_a_systematic_study_of_model_generated_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Raw Experience to Skill Consumption: A Systematic Study of Model-Generated Agent Skills
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/from_raw_experience_to_skill_consumption_a_systematic_study_of_model_generated_a/](https://papernotes.org/NeurIPS2026/llm_agent/from_raw_experience_to_skill_consumption_a_systematic_study_of_model_generated_a/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23899](https://arxiv.org/abs/2605.23899)  
 **代码**: [https://github.com/agentskills/agentskills](https://github.com/agentskills/agentskills)  

@@ -13,8 +13,12 @@ tags:
   - "思维崩塌"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/gtr_guided_thought_reinforcement_prevents_thought_collapse_in_rl-based_vlm_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GTR: Guided Thought Reinforcement Prevents Thought Collapse in RL-Based VLM Agent
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/gtr_guided_thought_reinforcement_prevents_thought_collapse_in_rl-based_vlm_agent/](https://papernotes.org/ICCV2025/multimodal_vlm/gtr_guided_thought_reinforcement_prevents_thought_collapse_in_rl-based_vlm_agent/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.08525](https://arxiv.org/abs/2503.08525)  
 **代码**: [GTR](https://github.com/WeihaoTan/GTR)  

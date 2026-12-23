@@ -13,8 +13,12 @@ tags:
   - "梯度解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/target-aware_invertible_encoder_with_reconstruction_guidance_for_infrared_small_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Target-Aware Invertible Encoder with Reconstruction Guidance for Infrared Small Target Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/target-aware_invertible_encoder_with_reconstruction_guidance_for_infrared_small_/](https://papernotes.org/CVPR2026/object_detection/target-aware_invertible_encoder_with_reconstruction_guidance_for_infrared_small_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Target-Aware_Invertible_Encoder_with_Reconstruction_Guidance_for_Infrared_Small_Target_CVPR_2026_paper.html)  
 **代码**: 无  

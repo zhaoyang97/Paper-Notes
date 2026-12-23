@@ -13,8 +13,12 @@ tags:
   - "自适应 CoT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/autonomous_driving/deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepSight: Long-Horizon World Modeling via Latent States Prediction for End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICML2026/autonomous_driving/deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en/](https://papernotes.org/ICML2026/autonomous_driving/deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.10564](https://arxiv.org/abs/2605.10564)  
 **代码**: https://github.com/hotdogcheesewhite/DeepSight  

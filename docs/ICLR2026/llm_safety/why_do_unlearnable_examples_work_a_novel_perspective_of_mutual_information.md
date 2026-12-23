@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/why_do_unlearnable_examples_work_a_novel_perspective_of_mutual_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Do Unlearnable Examples Work: A Novel Perspective of Mutual Information
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/why_do_unlearnable_examples_work_a_novel_perspective_of_mutual_information/](https://papernotes.org/ICLR2026/llm_safety/why_do_unlearnable_examples_work_a_novel_perspective_of_mutual_information/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.03725](https://arxiv.org/abs/2603.03725)  
 **代码**: [github.com/hala64/mi-ue](https://github.com/hala64/mi-ue)  

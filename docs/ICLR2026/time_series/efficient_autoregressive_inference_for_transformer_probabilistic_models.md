@@ -13,8 +13,12 @@ tags:
   - "表格基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/efficient_autoregressive_inference_for_transformer_probabilistic_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Autoregressive Inference for Transformer Probabilistic Models
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/efficient_autoregressive_inference_for_transformer_probabilistic_models/](https://papernotes.org/ICLR2026/time_series/efficient_autoregressive_inference_for_transformer_probabilistic_models/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview 5bfUqlOhAH](https://openreview.net/forum?id=5bfUqlOhAH)  
 **代码**: https://github.com/acerbilab/transformer-ar-buffer (有)  

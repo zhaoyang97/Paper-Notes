@@ -13,8 +13,12 @@ tags:
   - "Zero-shot"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/diffusion_image_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIIP: Diffusion Image Prior
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/diffusion_image_prior/](https://papernotes.org/ICCV2025/image_generation/diffusion_image_prior/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.21410](https://arxiv.org/abs/2503.21410)  
 **代码**: 无  

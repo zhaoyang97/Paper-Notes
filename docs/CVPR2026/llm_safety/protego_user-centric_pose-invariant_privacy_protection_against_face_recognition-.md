@@ -13,8 +13,12 @@ tags:
   - "黑盒防护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/protego_user-centric_pose-invariant_privacy_protection_against_face_recognition-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protego: User-Centric Pose-Invariant Privacy Protection Against Face Recognition-Induced Digital Footprint Exposure
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/protego_user-centric_pose-invariant_privacy_protection_against_face_recognition-/](https://papernotes.org/CVPR2026/llm_safety/protego_user-centric_pose-invariant_privacy_protection_against_face_recognition-/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Protego_User-Centric_Pose-Invariant_Privacy_Protection_Against_Face_Recognition-Induced_Digital_Footprint_CVPR_2026_paper.html)  
 **代码**: https://github.com/HKU-TASR/Protego  

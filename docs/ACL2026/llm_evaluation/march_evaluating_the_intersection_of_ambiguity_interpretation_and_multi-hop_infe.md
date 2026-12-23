@@ -13,8 +13,12 @@ tags:
   - "智能体框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/march_evaluating_the_intersection_of_ambiguity_interpretation_and_multi-hop_infe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARCH: Evaluating the Intersection of Ambiguity Interpretation and Multi-hop Inference
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/march_evaluating_the_intersection_of_ambiguity_interpretation_and_multi-hop_infe/](https://papernotes.org/ACL2026/llm_evaluation/march_evaluating_the_intersection_of_ambiguity_interpretation_and_multi-hop_infe/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.22750](https://arxiv.org/abs/2509.22750)  
 **代码**: [GitHub](https://github.com/jeonghyunpark2002/MARCH)  

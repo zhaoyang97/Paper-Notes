@@ -12,8 +12,12 @@ tags:
   - "社会选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/tight_bounds_on_the_distortion_of_randomized_and_deterministic_distributed_votin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tight Bounds On the Distortion of Randomized and Deterministic Distributed Voting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/tight_bounds_on_the_distortion_of_randomized_and_deterministic_distributed_votin/](https://papernotes.org/NeurIPS2025/others/tight_bounds_on_the_distortion_of_randomized_and_deterministic_distributed_votin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17134](https://arxiv.org/abs/2509.17134)  
 **代码**: 无  

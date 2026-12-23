@@ -13,8 +13,12 @@ tags:
   - "RLBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/spatialactor_exploring_disentangled_spatial_representations_for_robust_robotic_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialActor: Exploring Disentangled Spatial Representations for Robust Robotic Manipulation
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/spatialactor_exploring_disentangled_spatial_representations_for_robust_robotic_m/](https://papernotes.org/AAAI2026/robotics/spatialactor_exploring_disentangled_spatial_representations_for_robust_robotic_m/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.09555](https://arxiv.org/abs/2511.09555)  
 **作者**: Hao Shi, Bin Xie, Yingfei Liu, Yang Yue, Tiancai Wang, Haoqiang Fan, Xiangyu Zhang, Gao Huang  

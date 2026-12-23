@@ -13,8 +13,12 @@ tags:
   - "变分推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/deep_latent_variable_model_based_vertical_federated_learning_with_flexible_align/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Latent Variable Model based Vertical Federated Learning with Flexible Alignment and Labeling Scenarios
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/deep_latent_variable_model_based_vertical_federated_learning_with_flexible_align/](https://papernotes.org/ICLR2026/optimization/deep_latent_variable_model_based_vertical_federated_learning_with_flexible_align/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qCM2vo896B](https://openreview.net/forum?id=qCM2vo896B)  
 **代码**: 待确认  

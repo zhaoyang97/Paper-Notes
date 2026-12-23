@@ -13,8 +13,12 @@ tags:
   - "Physion基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Physical Dynamics with Counterfactual World Modeling
 
+**网页版**: [https://papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/](https://papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.06721](https://arxiv.org/abs/2312.06721)  
 **代码**: 有（项目页面）  

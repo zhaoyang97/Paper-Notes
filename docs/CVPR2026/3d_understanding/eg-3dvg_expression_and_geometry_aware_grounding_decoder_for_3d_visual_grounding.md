@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/eg-3dvg_expression_and_geometry_aware_grounding_decoder_for_3d_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EG-3DVG: Expression and Geometry Aware Grounding Decoder for 3D Visual Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/eg-3dvg_expression_and_geometry_aware_grounding_decoder_for_3d_visual_grounding/](https://papernotes.org/CVPR2026/3d_understanding/eg-3dvg_expression_and_geometry_aware_grounding_decoder_for_3d_visual_grounding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_EG-3DVG_Expression_and_Geometry_Aware_Grounding_Decoder_for_3D_Visual_CVPR_2026_paper.html)  
 **代码**: https://github.com/Gwan9Wook/EG3DVG  

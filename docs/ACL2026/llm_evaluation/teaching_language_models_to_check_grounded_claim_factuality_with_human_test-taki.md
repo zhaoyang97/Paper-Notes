@@ -13,8 +13,12 @@ tags:
   - "小型语言模型蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_check_grounded_claim_factuality_with_human_test-taki/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching Language Models to Check Grounded Claim Factuality with Human Test-Taking Strategies
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_check_grounded_claim_factuality_with_human_test-taki/](https://papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_check_grounded_claim_factuality_with_human_test-taki/)  
 **会议**: ACL2026  
 **arXiv**: [2605.29712](https://arxiv.org/abs/2605.29712)  
 **代码**: https://github.com/Haruhi07/Test-Taking  

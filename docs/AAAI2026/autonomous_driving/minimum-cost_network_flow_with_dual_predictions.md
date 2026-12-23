@@ -14,8 +14,12 @@ tags:
   - "交通网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/minimum-cost_network_flow_with_dual_predictions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimum-Cost Network Flow with Dual Predictions
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/minimum-cost_network_flow_with_dual_predictions/](https://papernotes.org/AAAI2026/autonomous_driving/minimum-cost_network_flow_with_dual_predictions/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.20203](https://arxiv.org/abs/2601.20203)  
 **代码**: 暂无  

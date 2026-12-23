@@ -15,8 +15,12 @@ tags:
   - "数据初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/on_the_robustness_of_langevin_dynamics_to_score_function_error/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Robustness of Langevin Dynamics to Score Function Error
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/on_the_robustness_of_langevin_dynamics_to_score_function_error/](https://papernotes.org/ICML2026/learning_theory/on_the_robustness_of_langevin_dynamics_to_score_function_error/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.11319](https://arxiv.org/abs/2603.11319)  
 **代码**: 无（理论 + 合成实验）  

@@ -12,8 +12,12 @@ tags:
   - "流式推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/flashvsr_towards_real-time_diffusion-based_streaming_video_super_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashVSR: Towards Real-time Diffusion-Based Streaming Video Super Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/others/flashvsr_towards_real-time_diffusion-based_streaming_video_super_resolution/](https://papernotes.org/CVPR2026/others/flashvsr_towards_real-time_diffusion-based_streaming_video_super_resolution/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_FlashVSR_Towards_Real-time_Diffusion-Based_Streaming_Video_Super_Resolution_CVPR_2026_paper.html)  
 **代码**: https://zhuang2002.github.io/FlashVSR/ （项目页，承诺开源代码/模型/数据集）  

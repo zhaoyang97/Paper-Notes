@@ -12,8 +12,12 @@ tags:
   - "可微正则项"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/confusion-aware_spectral_regularizer_for_long-tailed_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confusion-Aware Spectral Regularizer for Long-Tailed Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/others/confusion-aware_spectral_regularizer_for_long-tailed_recognition/](https://papernotes.org/CVPR2026/others/confusion-aware_spectral_regularizer_for_long-tailed_recognition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Confusion-Aware_Spectral_Regularizer_for_Long-Tailed_Recognition_CVPR_2026_paper.html)  
 **代码**: https://github.com/misswayguy/CAR  

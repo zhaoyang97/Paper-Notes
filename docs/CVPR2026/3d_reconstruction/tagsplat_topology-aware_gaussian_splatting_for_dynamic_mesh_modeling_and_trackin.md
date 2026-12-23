@@ -13,8 +13,12 @@ tags:
   - "流形保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/tagsplat_topology-aware_gaussian_splatting_for_dynamic_mesh_modeling_and_trackin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TagSplat: Topology-Aware Gaussian Splatting for Dynamic Mesh Modeling and Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/tagsplat_topology-aware_gaussian_splatting_for_dynamic_mesh_modeling_and_trackin/](https://papernotes.org/CVPR2026/3d_reconstruction/tagsplat_topology-aware_gaussian_splatting_for_dynamic_mesh_modeling_and_trackin/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.01329](https://arxiv.org/abs/2512.01329)  
 **代码**: [项目页面](https://haza628.github.io/tagSplat/)  

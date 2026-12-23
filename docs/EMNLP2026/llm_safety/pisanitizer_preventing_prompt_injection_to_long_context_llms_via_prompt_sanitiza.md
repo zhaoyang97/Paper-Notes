@@ -13,8 +13,12 @@ tags:
   - "对抗防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/pisanitizer_preventing_prompt_injection_to_long_context_llms_via_prompt_sanitiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PISanitizer: Preventing Prompt Injection to Long-Context LLMs via Prompt Sanitization
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/pisanitizer_preventing_prompt_injection_to_long_context_llms_via_prompt_sanitiza/](https://papernotes.org/EMNLP2026/llm_safety/pisanitizer_preventing_prompt_injection_to_long_context_llms_via_prompt_sanitiza/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.942/)  
 **代码**: [https://github.com/sleeepeer/PISanitizer](https://github.com/sleeepeer/PISanitizer)  

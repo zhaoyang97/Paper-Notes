@@ -13,8 +13,12 @@ tags:
   - "低质量数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/diffusion_curriculum_synthetic-to-real_data_curriculum_via_image-guided_diffusio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Curriculum: Synthetic-to-Real Data Curriculum via Image-Guided Diffusion
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/diffusion_curriculum_synthetic-to-real_data_curriculum_via_image-guided_diffusio/](https://papernotes.org/ICCV2025/object_detection/diffusion_curriculum_synthetic-to-real_data_curriculum_via_image-guided_diffusio/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.13674](https://arxiv.org/abs/2410.13674)  
 **代码**: [tianyi-lab/DisCL](https://github.com/tianyi-lab/DisCL)  

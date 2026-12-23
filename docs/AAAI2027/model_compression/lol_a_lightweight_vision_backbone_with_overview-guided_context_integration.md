@@ -12,8 +12,12 @@ tags:
   - "结构重参数化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/lol_a_lightweight_vision_backbone_with_overview-guided_context_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LOL: A Lightweight Vision Backbone with Overview-Guided Context Integration
 
+**网页版**: [https://papernotes.org/AAAI2027/model_compression/lol_a_lightweight_vision_backbone_with_overview-guided_context_integration/](https://papernotes.org/AAAI2027/model_compression/lol_a_lightweight_vision_backbone_with_overview-guided_context_integration/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核验）  
 **arXiv**: [2612.11260](https://arxiv.org/abs/2612.11260)  
 **代码**: [https://github.com/leomqyu/Light-OverLoCK](https://github.com/leomqyu/Light-OverLoCK)  

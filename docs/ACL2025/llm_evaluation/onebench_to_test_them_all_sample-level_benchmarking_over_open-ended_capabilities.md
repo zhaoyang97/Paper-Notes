@@ -13,8 +13,12 @@ tags:
   - "个性化评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/onebench_to_test_them_all_sample-level_benchmarking_over_open-ended_capabilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ONEBench to Test Them All: Sample-Level Benchmarking Over Open-Ended Capabilities
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/onebench_to_test_them_all_sample-level_benchmarking_over_open-ended_capabilities/](https://papernotes.org/ACL2025/llm_evaluation/onebench_to_test_them_all_sample-level_benchmarking_over_open-ended_capabilities/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.06745](https://arxiv.org/abs/2412.06745)  
 **代码**: [GitHub](https://github.com/open-psi/ONEBench)  

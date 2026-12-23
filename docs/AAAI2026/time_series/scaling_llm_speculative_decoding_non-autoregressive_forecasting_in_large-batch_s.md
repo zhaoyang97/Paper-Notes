@@ -13,8 +13,12 @@ tags:
   - "SpecFormer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/scaling_llm_speculative_decoding_non-autoregressive_forecasting_in_large-batch_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling LLM Speculative Decoding: Non-Autoregressive Forecasting in Large-Batch Scenarios
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/scaling_llm_speculative_decoding_non-autoregressive_forecasting_in_large-batch_s/](https://papernotes.org/AAAI2026/time_series/scaling_llm_speculative_decoding_non-autoregressive_forecasting_in_large-batch_s/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.20340](https://arxiv.org/abs/2511.20340)  
 **代码**: [https://github.com/ShiLuohe/SpecFormer](https://github.com/ShiLuohe/SpecFormer)  

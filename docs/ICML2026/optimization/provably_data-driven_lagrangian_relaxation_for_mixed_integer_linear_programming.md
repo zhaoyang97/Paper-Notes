@@ -13,8 +13,12 @@ tags:
   - "学习暖启动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/provably_data-driven_lagrangian_relaxation_for_mixed_integer_linear_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Data-Driven Lagrangian Relaxation for Mixed Integer Linear Programming
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/provably_data-driven_lagrangian_relaxation_for_mixed_integer_linear_programming/](https://papernotes.org/ICML2026/optimization/provably_data-driven_lagrangian_relaxation_for_mixed_integer_linear_programming/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.19052](https://arxiv.org/abs/2605.19052)  
 **代码**: 论文未公布  

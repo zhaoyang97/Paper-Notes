@@ -13,8 +13,12 @@ tags:
   - "零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/orionedit_bridging_reference_and_source_images_for_generalized_cross-image_editi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrionEdit: Bridging Reference and Source Images for Generalized Cross-Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/orionedit_bridging_reference_and_source_images_for_generalized_cross-image_editi/](https://papernotes.org/CVPR2026/image_generation/orionedit_bridging_reference_and_source_images_for_generalized_cross-image_editi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_OrionEdit_Bridging_Reference_and_Source_Images_for_Generalized_Cross-Image_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/cityuhkai/OrionEdit  

@@ -13,8 +13,12 @@ tags:
   - "几何推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/visuothink_empowering_lvlm_reasoning_with_multimodal_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisuoThink: Empowering LVLM Reasoning with Multimodal Tree Search
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/visuothink_empowering_lvlm_reasoning_with_multimodal_tree_search/](https://papernotes.org/ACL2025/vlm_reasoning/visuothink_empowering_lvlm_reasoning_with_multimodal_tree_search/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.09130](https://arxiv.org/abs/2504.09130)  
 **代码**: [GitHub](https://github.com/ekonwang/VisuoThink)  

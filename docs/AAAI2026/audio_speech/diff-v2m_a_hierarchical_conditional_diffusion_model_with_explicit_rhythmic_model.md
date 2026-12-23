@@ -13,8 +13,12 @@ tags:
   - "特征融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/diff-v2m_a_hierarchical_conditional_diffusion_model_with_explicit_rhythmic_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diff-V2M: A Hierarchical Conditional Diffusion Model with Explicit Rhythmic Modeling for Video-to-Music Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/diff-v2m_a_hierarchical_conditional_diffusion_model_with_explicit_rhythmic_model/](https://papernotes.org/AAAI2026/audio_speech/diff-v2m_a_hierarchical_conditional_diffusion_model_with_explicit_rhythmic_model/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09090](https://arxiv.org/abs/2511.09090)  
 **代码**: [Demo](https://Tayjsl97.github.io/Diff-V2M-Demo/)  

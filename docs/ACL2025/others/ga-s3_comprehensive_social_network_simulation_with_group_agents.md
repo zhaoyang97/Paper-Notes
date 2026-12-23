@@ -12,8 +12,12 @@ tags:
   - "Markov Network"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/ga-s3_comprehensive_social_network_simulation_with_group_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GA-S3: Comprehensive Social Network Simulation with Group Agents
 
+**网页版**: [https://papernotes.org/ACL2025/others/ga-s3_comprehensive_social_network_simulation_with_group_agents/](https://papernotes.org/ACL2025/others/ga-s3_comprehensive_social_network_simulation_with_group_agents/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03532](https://arxiv.org/abs/2506.03532)  
 **代码**: [AI4SS/GAS-3](https://github.com/AI4SS/GAS-3)  

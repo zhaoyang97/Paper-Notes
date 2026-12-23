@@ -13,8 +13,12 @@ tags:
   - "参数冻结"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/revisiting_diffusion_models_from_generative_pre-training_to_one-step_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Diffusion Models: From Generative Pre-training to One-Step Generation
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/revisiting_diffusion_models_from_generative_pre-training_to_one-step_generation/](https://papernotes.org/ICML2025/image_generation/revisiting_diffusion_models_from_generative_pre-training_to_one-step_generation/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.09376](https://arxiv.org/abs/2506.09376)  
 **代码**: 无  

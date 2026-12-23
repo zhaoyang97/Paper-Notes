@@ -12,8 +12,12 @@ tags:
   - "pBRDF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/neisf_neural_incident_stokes_field_for_polarized_inverse_rendering_of_conductors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeISF++: Neural Incident Stokes Field for Polarized Inverse Rendering of Conductors and Dielectrics
 
+**网页版**: [https://papernotes.org/CVPR2025/others/neisf_neural_incident_stokes_field_for_polarized_inverse_rendering_of_conductors/](https://papernotes.org/CVPR2025/others/neisf_neural_incident_stokes_field_for_polarized_inverse_rendering_of_conductors/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.10189](https://arxiv.org/abs/2411.10189)  
 **代码**: 待发布  

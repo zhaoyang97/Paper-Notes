@@ -14,8 +14,12 @@ tags:
   - "mesh editing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/instant3dit_multiview_inpainting_for_fast_editing_of_3d_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instant3dit: Multiview Inpainting for Fast Editing of 3D Objects
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/instant3dit_multiview_inpainting_for_fast_editing_of_3d_objects/](https://papernotes.org/CVPR2025/3d_generation/instant3dit_multiview_inpainting_for_fast_editing_of_3d_objects/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00518](https://arxiv.org/abs/2412.00518)  
 **代码**: [项目页面](https://amirbarda.github.io/Instant3dit.github.io/)  

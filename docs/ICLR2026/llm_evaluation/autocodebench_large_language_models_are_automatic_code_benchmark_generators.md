@@ -13,8 +13,12 @@ tags:
   - "AutoCodeBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/autocodebench_large_language_models_are_automatic_code_benchmark_generators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoCodeBench: Large Language Models are Automatic Code Benchmark Generators
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/autocodebench_large_language_models_are_automatic_code_benchmark_generators/](https://papernotes.org/ICLR2026/llm_evaluation/autocodebench_large_language_models_are_automatic_code_benchmark_generators/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fN0MED2Idq](https://openreview.net/forum?id=fN0MED2Idq)  
 **论文**: [https://autocodebench.github.io/](https://autocodebench.github.io/)  

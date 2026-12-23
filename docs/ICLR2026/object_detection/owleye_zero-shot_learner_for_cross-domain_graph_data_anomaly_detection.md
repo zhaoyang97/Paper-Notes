@@ -13,8 +13,12 @@ tags:
   - "持续学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/owleye_zero-shot_learner_for_cross-domain_graph_data_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OwlEye: Zero-Shot Learner for Cross-Domain Graph Data Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/owleye_zero-shot_learner_for_cross-domain_graph_data_anomaly_detection/](https://papernotes.org/ICLR2026/object_detection/owleye_zero-shot_learner_for_cross-domain_graph_data_anomaly_detection/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19102](https://arxiv.org/abs/2601.19102)  
 **代码**: 无  

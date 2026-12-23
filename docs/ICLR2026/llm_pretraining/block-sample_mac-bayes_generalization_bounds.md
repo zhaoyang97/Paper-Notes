@@ -13,8 +13,12 @@ tags:
   - "块样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/block-sample_mac-bayes_generalization_bounds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Block-Sample MAC-Bayes Generalization Bounds
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/block-sample_mac-bayes_generalization_bounds/](https://papernotes.org/ICLR2026/llm_pretraining/block-sample_mac-bayes_generalization_bounds/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.12605](https://arxiv.org/abs/2602.12605)  
 **代码**: 无  

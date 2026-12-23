@@ -13,8 +13,12 @@ tags:
   - "CMA-ES"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/evolutionary_negative_module_pruning_for_better_lora_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolutionary Negative Module Pruning for Better LoRA Merging
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/evolutionary_negative_module_pruning_for_better_lora_merging/](https://papernotes.org/ACL2026/model_compression/evolutionary_negative_module_pruning_for_better_lora_merging/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17753](https://arxiv.org/abs/2604.17753)  
 **代码**: [github](https://github.com/CaoAnda/ENMP-LoRAMerging)  

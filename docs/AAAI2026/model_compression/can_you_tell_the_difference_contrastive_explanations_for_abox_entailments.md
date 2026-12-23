@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/can_you_tell_the_difference_contrastive_explanations_for_abox_entailments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can You Tell the Difference? Contrastive Explanations for ABox Entailments
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/can_you_tell_the_difference_contrastive_explanations_for_abox_entailments/](https://papernotes.org/AAAI2026/model_compression/can_you_tell_the_difference_contrastive_explanations_for_abox_entailments/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11281](https://arxiv.org/abs/2511.11281)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "最弱环节安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/ecoalign_an_economically_rational_framework_for_efficient_lvlm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EcoAlign: An Economically Rational Framework for Efficient LVLM Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/ecoalign_an_economically_rational_framework_for_efficient_lvlm_alignment/](https://papernotes.org/CVPR2026/llm_alignment/ecoalign_an_economically_rational_framework_for_efficient_lvlm_alignment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_EcoAlign_An_Economically_Rational_Framework_for_Efficient_LVLM_Alignment_CVPR_2026_paper.html)  
 **代码**: 无  

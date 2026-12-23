@@ -12,8 +12,12 @@ tags:
   - "自适应早退"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/tabswift_an_efficient_tabular_foundation_model_with_row-wise_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TabSwift: An Efficient Tabular Foundation Model with Row-Wise Attention
 
+**网页版**: [https://papernotes.org/ICML2026/others/tabswift_an_efficient_tabular_foundation_model_with_row-wise_attention/](https://papernotes.org/ICML2026/others/tabswift_an_efficient_tabular_foundation_model_with_row-wise_attention/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.07345](https://arxiv.org/abs/2606.07345)  
 **代码**: https://github.com/LAMDA-Tabular/TabSwift  

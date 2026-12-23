@@ -13,8 +13,12 @@ tags:
   - "超分辨率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/uotip_unbalanced_optimal_transport_map_for_unpaired_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UOTIP：无须配对的反演问题的非平衡最优传输映射
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/uotip_unbalanced_optimal_transport_map_for_unpaired_inverse_problems/](https://papernotes.org/ICML2026/image_restoration/uotip_unbalanced_optimal_transport_map_for_unpaired_inverse_problems/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21094](https://arxiv.org/abs/2605.21094)  
 **代码**: 待确认  

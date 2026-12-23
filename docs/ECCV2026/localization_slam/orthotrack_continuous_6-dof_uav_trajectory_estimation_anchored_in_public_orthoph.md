@@ -13,8 +13,12 @@ tags:
   - "免训练位姿估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/orthotrack_continuous_6-dof_uav_trajectory_estimation_anchored_in_public_orthoph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrthoTrack: Continuous 6-DoF UAV Trajectory Estimation Anchored in Public Orthophotos
 
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/orthotrack_continuous_6-dof_uav_trajectory_estimation_anchored_in_public_orthoph/](https://papernotes.org/ECCV2026/localization_slam/orthotrack_continuous_6-dof_uav_trajectory_estimation_anchored_in_public_orthoph/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.25245](https://arxiv.org/abs/2606.25245)  
 **代码**: [https://github.com/cvg/orthotrack](https://github.com/cvg/orthotrack)  

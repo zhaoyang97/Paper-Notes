@@ -14,8 +14,12 @@ tags:
   - "token 效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/mago_beyond_fixed_hyperparameters_with_multi-objective_pareto_optimization_for_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAGO: Beyond Fixed Hyperparameters with Multi-Objective Pareto Optimization for Hybrid LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/mago_beyond_fixed_hyperparameters_with_multi-objective_pareto_optimization_for_h/](https://papernotes.org/ICLR2026/llm_reasoning/mago_beyond_fixed_hyperparameters_with_multi-objective_pareto_optimization_for_h/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i8vZvBFNJg](https://openreview.net/forum?id=i8vZvBFNJg)  
 **代码**: 待确认  

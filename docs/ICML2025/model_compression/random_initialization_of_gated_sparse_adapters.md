@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/random_initialization_of_gated_sparse_adapters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Initialization of Gated Sparse Adapters (RIGSA)
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/random_initialization_of_gated_sparse_adapters/](https://papernotes.org/ICML2025/model_compression/random_initialization_of_gated_sparse_adapters/)  
 **会议**: ICML 2025  
 **arXiv**: [2511.01794](https://arxiv.org/abs/2511.01794)  
 **代码**: -  

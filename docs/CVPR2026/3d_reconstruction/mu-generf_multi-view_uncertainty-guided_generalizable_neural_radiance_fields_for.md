@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MU-GeNeRF: Multi-view Uncertainty-guided Generalizable Neural Radiance Fields for Distractor-aware Scene
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/](https://papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.17965](https://arxiv.org/abs/2604.17965)  
 **代码**: https://github.com/Yanyilucas/MU-GeNeRF (有)  

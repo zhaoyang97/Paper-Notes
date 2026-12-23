@@ -13,8 +13,12 @@ tags:
   - "奖励模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/beyond_bradley-terry_models_a_general_preference_model_for_language_model_alignm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Bradley-Terry Models: A General Preference Model for Language Model Alignment
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/beyond_bradley-terry_models_a_general_preference_model_for_language_model_alignm/](https://papernotes.org/ICML2025/image_generation/beyond_bradley-terry_models_a_general_preference_model_for_language_model_alignm/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.02197](https://arxiv.org/abs/2410.02197)  
 **代码**: [https://github.com/general-preference/general-preference-model](https://github.com/general-preference/general-preference-model)  

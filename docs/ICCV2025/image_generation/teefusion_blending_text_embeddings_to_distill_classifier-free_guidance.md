@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/teefusion_blending_text_embeddings_to_distill_classifier-free_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeEFusion: Blending Text Embeddings to Distill Classifier-Free Guidance
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/teefusion_blending_text_embeddings_to_distill_classifier-free_guidance/](https://papernotes.org/ICCV2025/image_generation/teefusion_blending_text_embeddings_to_distill_classifier-free_guidance/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.18192](https://arxiv.org/abs/2507.18192)  
 **代码**: [https://github.com/AIDC-AI/TeEFusion](https://github.com/AIDC-AI/TeEFusion)  

@@ -14,8 +14,12 @@ tags:
   - "层级探测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/watch_out_your_album_on_the_inadvertent_privacy_memorization_in_multi-modal_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Watch Out Your Album! On the Inadvertent Privacy Memorization in Multi-Modal Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/watch_out_your_album_on_the_inadvertent_privacy_memorization_in_multi-modal_larg/](https://papernotes.org/ICML2025/llm_safety/watch_out_your_album_on_the_inadvertent_privacy_memorization_in_multi-modal_larg/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.01208](https://arxiv.org/abs/2503.01208)  
 **代码**: [https://github.com/illusionhi/ProbingPrivacy](https://github.com/illusionhi/ProbingPrivacy)  

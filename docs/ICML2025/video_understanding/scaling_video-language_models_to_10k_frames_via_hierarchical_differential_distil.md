@@ -13,8 +13,12 @@ tags:
   - "混合精度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/video_understanding/scaling_video-language_models_to_10k_frames_via_hierarchical_differential_distil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Video-Language Models to 10K Frames via Hierarchical Differential Distillation
 
+**网页版**: [https://papernotes.org/ICML2025/video_understanding/scaling_video-language_models_to_10k_frames_via_hierarchical_differential_distil/](https://papernotes.org/ICML2025/video_understanding/scaling_video-language_models_to_10k_frames_via_hierarchical_differential_distil/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.02438](https://arxiv.org/abs/2504.02438)  
 **代码**: [有](https://github.com/steven-ccq/ViLAMP)  

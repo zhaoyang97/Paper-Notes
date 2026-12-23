@@ -13,8 +13,12 @@ tags:
   - "AIGI 检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/unigendet_a_unified_generative-discriminative_framework_for_co-evolutionary_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniGenDet: 面向生成-检测协同进化的统一生成-判别框架
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/unigendet_a_unified_generative-discriminative_framework_for_co-evolutionary_imag/](https://papernotes.org/CVPR2026/image_generation/unigendet_a_unified_generative-discriminative_framework_for_co-evolutionary_imag/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.21904](https://arxiv.org/abs/2604.21904)  
 **代码**: https://github.com/Zhangyr2022/UniGenDet (有)  

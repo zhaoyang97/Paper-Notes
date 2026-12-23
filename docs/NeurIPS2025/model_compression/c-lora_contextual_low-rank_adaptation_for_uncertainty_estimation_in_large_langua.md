@@ -15,8 +15,12 @@ tags:
   - "数据依赖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/c-lora_contextual_low-rank_adaptation_for_uncertainty_estimation_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-LoRA: Contextual Low-Rank Adaptation for Uncertainty Estimation in Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/c-lora_contextual_low-rank_adaptation_for_uncertainty_estimation_in_large_langua/](https://papernotes.org/NeurIPS2025/model_compression/c-lora_contextual_low-rank_adaptation_for_uncertainty_estimation_in_large_langua/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17773](https://arxiv.org/abs/2505.17773)  
 **代码**: [GitHub](https://github.com/ahra99/c_lora)  

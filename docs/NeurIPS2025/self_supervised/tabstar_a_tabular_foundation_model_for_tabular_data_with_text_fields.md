@@ -13,8 +13,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/tabstar_a_tabular_foundation_model_for_tabular_data_with_text_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TabSTAR: A Tabular Foundation Model for Tabular Data with Text Fields
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/tabstar_a_tabular_foundation_model_for_tabular_data_with_text_fields/](https://papernotes.org/NeurIPS2025/self_supervised/tabstar_a_tabular_foundation_model_for_tabular_data_with_text_fields/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18125](https://arxiv.org/abs/2505.18125)  
 **代码**: [https://github.com/alanarazi7/TabSTAR](https://github.com/alanarazi7/TabSTAR)  

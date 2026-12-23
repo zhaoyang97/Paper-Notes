@@ -13,8 +13,12 @@ tags:
   - "面部优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/stableanimator_high-quality_identity-preserving_human_image_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StableAnimator: High-Quality Identity-Preserving Human Image Animation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/stableanimator_high-quality_identity-preserving_human_image_animation/](https://papernotes.org/CVPR2025/image_generation/stableanimator_high-quality_identity-preserving_human_image_animation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17697](https://arxiv.org/abs/2411.17697)  
 **代码**: [https://francis-rings.github.io/StableAnimator](https://francis-rings.github.io/StableAnimator)  

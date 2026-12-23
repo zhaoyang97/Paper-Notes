@@ -13,8 +13,12 @@ tags:
   - "社会技术评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/deeptrace_auditing_deep_research_ai_systems_for_tracking_reliability_across_cita/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepTRACE: Auditing Deep Research AI Systems for Tracking Reliability Across Citations and Evidence
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/deeptrace_auditing_deep_research_ai_systems_for_tracking_reliability_across_cita/](https://papernotes.org/ICLR2026/llm_evaluation/deeptrace_auditing_deep_research_ai_systems_for_tracking_reliability_across_cita/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QkaeTea16Y](https://openreview.net/forum?id=QkaeTea16Y)  
 **代码**: https://github.com/SalesforceAIResearch/answer-engine-eval  

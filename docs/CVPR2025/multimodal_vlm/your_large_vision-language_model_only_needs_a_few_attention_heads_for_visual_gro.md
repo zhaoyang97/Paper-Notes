@@ -13,8 +13,12 @@ tags:
   - "LVLM可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/your_large_vision-language_model_only_needs_a_few_attention_heads_for_visual_gro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Large Vision-Language Model Only Needs a Few Attention Heads for Visual Grounding
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/your_large_vision-language_model_only_needs_a_few_attention_heads_for_visual_gro/](https://papernotes.org/CVPR2025/multimodal_vlm/your_large_vision-language_model_only_needs_a_few_attention_heads_for_visual_gro/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.06287](https://arxiv.org/abs/2503.06287)  
 **代码**: 无（项目页待确认）  

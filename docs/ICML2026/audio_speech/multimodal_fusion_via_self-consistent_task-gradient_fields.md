@@ -13,8 +13,12 @@ tags:
   - "缺失模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/multimodal_fusion_via_self-consistent_task-gradient_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Fusion via Self-Consistent Task-Gradient Fields
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/multimodal_fusion_via_self-consistent_task-gradient_fields/](https://papernotes.org/ICML2026/audio_speech/multimodal_fusion_via_self-consistent_task-gradient_fields/)  
 **会议**: ICML 2026  
 **arXiv**: [2410.15475](https://arxiv.org/abs/2410.15475)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/kontinuous_kontext_continuous_strength_control_for_instruction-based_image_editi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kontinuous Kontext: Continuous Strength Control for Instruction-based Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/kontinuous_kontext_continuous_strength_control_for_instruction-based_image_editi/](https://papernotes.org/CVPR2026/image_generation/kontinuous_kontext_continuous_strength_control_for_instruction-based_image_editi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Parihar_Kontinuous_Kontext_Continuous_Strength_Control_for_Instruction-based_Image_Editing_CVPR_2026_paper.html)  
 **代码**: 待确认  

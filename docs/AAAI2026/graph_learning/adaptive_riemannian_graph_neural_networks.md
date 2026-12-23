@@ -13,8 +13,12 @@ tags:
   - "消息传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/adaptive_riemannian_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Riemannian Graph Neural Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/adaptive_riemannian_graph_neural_networks/](https://papernotes.org/AAAI2026/graph_learning/adaptive_riemannian_graph_neural_networks/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.02600](https://arxiv.org/abs/2508.02600)  
 **代码**: 有（公开仓库，基于 PyG + Geoopt）  

@@ -14,8 +14,12 @@ tags:
   - "消息传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/glstm_mitigating_over-squashing_by_increasing_storage_capacity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # gLSTM: Mitigating Over-Squashing by Increasing Storage Capacity
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/glstm_mitigating_over-squashing_by_increasing_storage_capacity/](https://papernotes.org/ICLR2026/graph_learning/glstm_mitigating_over-squashing_by_increasing_storage_capacity/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c4mXEOXlAL](https://openreview.net/forum?id=c4mXEOXlAL)  
 **代码**: 论文承诺开源（PyG GraphGym 框架，配置+绘图代码随附）  

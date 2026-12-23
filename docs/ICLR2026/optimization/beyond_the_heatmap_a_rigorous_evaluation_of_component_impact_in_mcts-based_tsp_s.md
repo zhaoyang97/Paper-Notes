@@ -13,8 +13,12 @@ tags:
   - "公平评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/beyond_the_heatmap_a_rigorous_evaluation_of_component_impact_in_mcts-based_tsp_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Heatmap: A Rigorous Evaluation of Component Impact in MCTS-Based TSP Solvers
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/beyond_the_heatmap_a_rigorous_evaluation_of_component_impact_in_mcts-based_tsp_s/](https://papernotes.org/ICLR2026/optimization/beyond_the_heatmap_a_rigorous_evaluation_of_component_impact_in_mcts-based_tsp_s/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=H6PLJnnK6e](https://openreview.net/forum?id=H6PLJnnK6e)  
 **代码**: https://github.com/LOGO-CUHKSZ/beyond-heatmap-mcts-tsp  

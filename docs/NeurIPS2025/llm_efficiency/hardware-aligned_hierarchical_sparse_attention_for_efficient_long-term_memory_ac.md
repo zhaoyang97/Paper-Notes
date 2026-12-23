@@ -15,8 +15,12 @@ tags:
   - "hardware-aligned kernel"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/hardware-aligned_hierarchical_sparse_attention_for_efficient_long-term_memory_ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hardware-aligned Hierarchical Sparse Attention for Efficient Long-term Memory Access
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/hardware-aligned_hierarchical_sparse_attention_for_efficient_long-term_memory_ac/](https://papernotes.org/NeurIPS2025/llm_efficiency/hardware-aligned_hierarchical_sparse_attention_for_efficient_long-term_memory_ac/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2504.16795](https://arxiv.org/abs/2504.16795)  
 **代码**: [ant-research/long-context-modeling](https://github.com/ant-research/long-context-modeling)  

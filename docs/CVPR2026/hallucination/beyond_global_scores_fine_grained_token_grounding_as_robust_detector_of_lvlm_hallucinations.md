@@ -13,8 +13,12 @@ tags:
   - "token-level"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/beyond_global_scores_fine_grained_token_grounding_as_robust_detector_of_lvlm_hallucinations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Global Scores: Fine-Grained Token Grounding as a Robust Detector of LVLM Hallucinations
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/beyond_global_scores_fine_grained_token_grounding_as_robust_detector_of_lvlm_hallucinations/](https://papernotes.org/CVPR2026/hallucination/beyond_global_scores_fine_grained_token_grounding_as_robust_detector_of_lvlm_hallucinations/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04863](https://arxiv.org/abs/2604.04863)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "格点场论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/analytic_bijections_for_smooth_and_interpretable_normalizing_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analytic Bijections for Smooth and Interpretable Normalizing Flows
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/analytic_bijections_for_smooth_and_interpretable_normalizing_flows/](https://papernotes.org/ICML2026/interpretability/analytic_bijections_for_smooth_and_interpretable_normalizing_flows/)  
 **会议**: ICML2026  
 **arXiv**: [2601.10774](https://arxiv.org/abs/2601.10774)  
 **代码**: 待确认  

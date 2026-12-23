@@ -13,8 +13,12 @@ tags:
   - "神经信息检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/the_multilingual_curse_at_the_retrieval_layer_evidence_from_amharic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 多语言检索中的低资源语言困境：Amharic 语言证据
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/the_multilingual_curse_at_the_retrieval_layer_evidence_from_amharic/](https://papernotes.org/ACL2026/information_retrieval/the_multilingual_curse_at_the_retrieval_layer_evidence_from_amharic/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.24556](https://arxiv.org/abs/2605.24556)  
 **代码**: https://github.com/rasyosef/amharic-neural-ir  

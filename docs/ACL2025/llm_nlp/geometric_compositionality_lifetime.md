@@ -14,8 +14,12 @@ tags:
   - "形式-意义二分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/geometric_compositionality_lifetime/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Signatures of Compositionality Across a Language Model's Lifetime
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/geometric_compositionality_lifetime/](https://papernotes.org/ACL2025/llm_nlp/geometric_compositionality_lifetime/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.01444](https://arxiv.org/abs/2410.01444)  
 **代码**: [jinhl9/llm-compositionality-lifetime](https://github.com/jinhl9/llm-compositionality-lifetime)  

@@ -13,8 +13,12 @@ tags:
   - "条件强度函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/in-context_learning_of_temporal_point_processes_with_foundation_inference_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Learning of Temporal Point Processes with Foundation Inference Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/in-context_learning_of_temporal_point_processes_with_foundation_inference_models/](https://papernotes.org/ICLR2026/llm_evaluation/in-context_learning_of_temporal_point_processes_with_foundation_inference_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.24762](https://arxiv.org/abs/2509.24762)  
 **代码**: [OpenFIM](https://fim4science.github.io/OpenFIM/intro.html)  

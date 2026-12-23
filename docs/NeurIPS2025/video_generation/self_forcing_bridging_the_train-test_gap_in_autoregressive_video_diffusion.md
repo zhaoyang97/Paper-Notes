@@ -13,8 +13,12 @@ tags:
   - "KV缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion/](https://papernotes.org/NeurIPS2025/video_generation/self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.08009](https://arxiv.org/abs/2506.08009)  
 **代码**: [https://github.com/self-forcing](https://github.com/self-forcing) (项目页面: [https://self-forcing.github.io/](https://self-forcing.github.io/))  

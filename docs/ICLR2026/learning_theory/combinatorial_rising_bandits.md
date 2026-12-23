@@ -14,8 +14,12 @@ tags:
   - "semi-bandit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/combinatorial_rising_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Combinatorial Rising Bandits
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/combinatorial_rising_bandits/](https://papernotes.org/ICLR2026/learning_theory/combinatorial_rising_bandits/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=S4dg60APOk](https://openreview.net/forum?id=S4dg60APOk)  
 **代码**: https://github.com/ml-postech/Combinatorial-Rising-Bandits  

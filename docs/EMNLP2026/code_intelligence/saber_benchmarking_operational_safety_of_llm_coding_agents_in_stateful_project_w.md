@@ -12,8 +12,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SABER: Benchmarking Operational Safety of LLM Coding Agents in Stateful Project Workspaces
 
+**网页版**: [https://papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/](https://papernotes.org/EMNLP2026/code_intelligence/saber_benchmarking_operational_safety_of_llm_coding_agents_in_stateful_project_w/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.211/)  
 **代码**: [https://github.com/sssr-lab/saber](https://github.com/sssr-lab/saber)  

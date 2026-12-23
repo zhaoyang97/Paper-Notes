@@ -13,8 +13,12 @@ tags:
   - "LLM ensemble"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/online_mixture_of_experts_no-regret_learning_for_optimal_collective_decision-mak/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Mixture of Experts: No-Regret Learning for Optimal Collective Decision-Making
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/online_mixture_of_experts_no-regret_learning_for_optimal_collective_decision-mak/](https://papernotes.org/NeurIPS2025/model_compression/online_mixture_of_experts_no-regret_learning_for_optimal_collective_decision-mak/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21788](https://arxiv.org/abs/2510.21788)  
 **代码**: 无  

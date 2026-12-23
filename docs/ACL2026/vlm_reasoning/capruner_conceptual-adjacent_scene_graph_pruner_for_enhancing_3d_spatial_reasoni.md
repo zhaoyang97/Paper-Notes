@@ -13,8 +13,12 @@ tags:
   - "节点级监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/capruner_conceptual-adjacent_scene_graph_pruner_for_enhancing_3d_spatial_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAPruner: Conceptual-Adjacent Scene Graph Pruner for Enhancing 3D Spatial Reasoning of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/capruner_conceptual-adjacent_scene_graph_pruner_for_enhancing_3d_spatial_reasoni/](https://papernotes.org/ACL2026/vlm_reasoning/capruner_conceptual-adjacent_scene_graph_pruner_for_enhancing_3d_spatial_reasoni/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.07529](https://arxiv.org/abs/2606.07529)  
 **代码**: https://github.com/fz-zsl/CAPruner  

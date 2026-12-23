@@ -13,8 +13,12 @@ tags:
   - "投影注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/mv-ssm_multi-view_state_space_modeling_for_3d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MV-SSM: Multi-View State Space Modeling for 3D Human Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/mv-ssm_multi-view_state_space_modeling_for_3d_human_pose_estimation/](https://papernotes.org/CVPR2025/segmentation/mv-ssm_multi-view_state_space_modeling_for_3d_human_pose_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2509.00649](https://arxiv.org/abs/2509.00649)  
 **代码**: [https://aviralchharia.github.io/MV-SSM](https://aviralchharia.github.io/MV-SSM) (项目页)  

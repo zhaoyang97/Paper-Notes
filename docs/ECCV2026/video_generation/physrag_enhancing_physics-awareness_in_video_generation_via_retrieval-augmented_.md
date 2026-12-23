@@ -13,8 +13,12 @@ tags:
   - "可学习查询"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/physrag_enhancing_physics-awareness_in_video_generation_via_retrieval-augmented_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysRAG: Enhancing Physics-Awareness in Video Generation via Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/physrag_enhancing_physics-awareness_in_video_generation_via_retrieval-augmented_/](https://papernotes.org/ECCV2026/video_generation/physrag_enhancing_physics-awareness_in_video_generation_via_retrieval-augmented_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.26916](https://arxiv.org/abs/2606.26916)  
 **代码**: [https://github.com/sediment1024/PhysRAG](https://github.com/sediment1024/PhysRAG)  

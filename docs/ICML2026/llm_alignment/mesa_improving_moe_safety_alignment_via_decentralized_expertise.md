@@ -13,8 +13,12 @@ tags:
   - "专家选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/mesa_improving_moe_safety_alignment_via_decentralized_expertise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MESA: Improving MoE Safety Alignment via Decentralized Expertise
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/mesa_improving_moe_safety_alignment_via_decentralized_expertise/](https://papernotes.org/ICML2026/llm_alignment/mesa_improving_moe_safety_alignment_via_decentralized_expertise/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00651](https://arxiv.org/abs/2606.00651)  
 **代码**: https://github.com/lorraine021/MESA (有)  

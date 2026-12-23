@@ -13,8 +13,12 @@ tags:
   - "数据选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/is_on-policy_data_always_the_best_choice_for_direct_preference_optimization-base/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is On-Policy Data always the Best Choice for Direct Preference Optimization-based LM Alignment?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/is_on-policy_data_always_the_best_choice_for_direct_preference_optimization-base/](https://papernotes.org/ICLR2026/llm_alignment/is_on-policy_data_always_the_best_choice_for_direct_preference_optimization-base/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.10530](https://arxiv.org/abs/2508.10530)  
 **代码**: 无（见可复现性声明）  

@@ -13,8 +13,12 @@ tags:
   - "测试时训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/can_video_world_models_track_unobserved_world_states/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Video World Models Track Unobserved World States?
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/can_video_world_models_track_unobserved_world_states/](https://papernotes.org/ICLR2027/video_generation/can_video_world_models_track_unobserved_world_states/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.30692](https://arxiv.org/abs/2608.30692)  
 **OpenReview**: [https://openreview.net/forum?id=10hgMQcDFl](https://openreview.net/forum?id=10hgMQcDFl)  

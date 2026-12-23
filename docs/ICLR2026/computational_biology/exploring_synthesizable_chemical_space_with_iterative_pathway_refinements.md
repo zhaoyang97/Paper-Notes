@@ -13,8 +13,12 @@ tags:
   - "ReaSyn"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/exploring_synthesizable_chemical_space_with_iterative_pathway_refinements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Synthesizable Chemical Space with Iterative Pathway Refinements
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/exploring_synthesizable_chemical_space_with_iterative_pathway_refinements/](https://papernotes.org/ICLR2026/computational_biology/exploring_synthesizable_chemical_space_with_iterative_pathway_refinements/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aQKVfKOkR5](https://openreview.net/forum?id=aQKVfKOkR5)  
 **代码**: [NVIDIA-Digital-Bio/ReaSyn](https://github.com/NVIDIA-Digital-Bio/ReaSyn)  

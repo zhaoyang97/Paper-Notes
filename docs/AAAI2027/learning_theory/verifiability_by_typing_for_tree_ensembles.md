@@ -13,8 +13,12 @@ tags:
   - "LightGBM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/learning_theory/verifiability_by_typing_for_tree_ensembles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verifiability by Typing for Tree Ensembles
 
+**网页版**: [https://papernotes.org/AAAI2027/learning_theory/verifiability_by_typing_for_tree_ensembles/](https://papernotes.org/AAAI2027/learning_theory/verifiability_by_typing_for_tree_ensembles/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.09148](https://arxiv.org/abs/2612.09148)  
 **领域**: 学习理论  

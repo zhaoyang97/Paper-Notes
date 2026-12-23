@@ -13,8 +13,12 @@ tags:
   - "图基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/sstag_structure-aware_self-supervised_learning_method_for_text-attributed_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSTAG: Structure-Aware Self-Supervised Learning Method for Text-Attributed Graphs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/sstag_structure-aware_self-supervised_learning_method_for_text-attributed_graphs/](https://papernotes.org/NeurIPS2025/graph_learning/sstag_structure-aware_self-supervised_learning_method_for_text-attributed_graphs/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.01248](https://arxiv.org/abs/2510.01248)  
 **代码**: 无  

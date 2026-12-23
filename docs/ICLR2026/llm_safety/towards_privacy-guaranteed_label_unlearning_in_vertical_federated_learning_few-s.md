@@ -13,8 +13,12 @@ tags:
   - "梯度上升"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/towards_privacy-guaranteed_label_unlearning_in_vertical_federated_learning_few-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Privacy-Guaranteed Label Unlearning in Vertical Federated Learning: Few-Shot Forgetting without Disclosure
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/towards_privacy-guaranteed_label_unlearning_in_vertical_federated_learning_few-s/](https://papernotes.org/ICLR2026/llm_safety/towards_privacy-guaranteed_label_unlearning_in_vertical_federated_learning_few-s/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G1JdmhkicJ](https://openreview.net/forum?id=G1JdmhkicJ)  
 **代码**: https://github.com/bryanhx/Towards-Privacy-Guaranteed-Label-Unlearning-in-Vertical-Federated-Learning  

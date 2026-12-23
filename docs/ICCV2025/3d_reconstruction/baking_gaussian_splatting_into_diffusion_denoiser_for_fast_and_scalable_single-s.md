@@ -13,8 +13,12 @@ tags:
   - "混合训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Baking Gaussian Splatting into Diffusion Denoiser for Fast and Scalable Single-stage Image-to-3D Generation and Reconstruction
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/](https://papernotes.org/ICCV2025/3d_reconstruction/baking_gaussian_splatting_into_diffusion_denoiser_for_fast_and_scalable_single-s/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.14384](https://arxiv.org/abs/2411.14384)  
 **代码**: [https://caiyuanhao1998.github.io/project/DiffusionGS/](https://caiyuanhao1998.github.io/project/DiffusionGS/)  

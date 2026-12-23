@@ -13,8 +13,12 @@ tags:
   - "特征蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/perspective-aware_teaching_adapting_knowledge_for_heterogeneous_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perspective-Aware Teaching: Adapting Knowledge for Heterogeneous Distillation
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/perspective-aware_teaching_adapting_knowledge_for_heterogeneous_distillation/](https://papernotes.org/ICCV2025/model_compression/perspective-aware_teaching_adapting_knowledge_for_heterogeneous_distillation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.08885](https://arxiv.org/abs/2501.08885)  
 **代码**: [https://github.com/jimmylin0979/PAT.git](https://github.com/jimmylin0979/PAT.git)  

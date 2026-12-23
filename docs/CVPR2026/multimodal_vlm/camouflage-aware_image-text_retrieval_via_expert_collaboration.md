@@ -13,8 +13,12 @@ tags:
   - "专家协同"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/camouflage-aware_image-text_retrieval_via_expert_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Camouflage-aware Image-Text Retrieval via Expert Collaboration
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/camouflage-aware_image-text_retrieval_via_expert_collaboration/](https://papernotes.org/CVPR2026/multimodal_vlm/camouflage-aware_image-text_retrieval_via_expert_collaboration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Camouflage-aware_Image-Text_Retrieval_via_Expert_Collaboration_CVPR_2026_paper.html)  
 **代码**: https://github.com/jiangyao-scu/CA-ITR  

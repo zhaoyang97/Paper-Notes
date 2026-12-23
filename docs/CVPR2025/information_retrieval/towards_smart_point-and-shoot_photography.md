@@ -13,8 +13,12 @@ tags:
   - "专家混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/towards_smart_point-and-shoot_photography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Smart Point-and-Shoot Photography
 
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/towards_smart_point-and-shoot_photography/](https://papernotes.org/CVPR2025/information_retrieval/towards_smart_point-and-shoot_photography/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.03638](https://arxiv.org/abs/2505.03638)  
 **代码**: 待公开（含数据集）  

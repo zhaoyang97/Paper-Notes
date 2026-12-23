@@ -13,8 +13,12 @@ tags:
   - "分子动力学加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Spatio-Temporal SE(3) Diffusion for Long-Horizon Protein Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics/](https://papernotes.org/ICLR2026/computational_biology/scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.02128](https://arxiv.org/abs/2602.02128)  
 **代码**: [https://bytedance-seed.github.io/ConfRover/starmd](https://bytedance-seed.github.io/ConfRover/starmd)  

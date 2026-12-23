@@ -13,8 +13,12 @@ tags:
   - "谓词消歧"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/learning_context-conditioned_predicate_semantics_via_prototype_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Context-Conditioned Predicate Semantics via Prototype Feedback
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/learning_context-conditioned_predicate_semantics_via_prototype_feedback/](https://papernotes.org/ICML2026/optimization/learning_context-conditioned_predicate_semantics_via_prototype_feedback/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29610](https://arxiv.org/abs/2605.29610)  
 **代码**: https://github.com/Namgyu97/AlignG-SGG.pytorch  

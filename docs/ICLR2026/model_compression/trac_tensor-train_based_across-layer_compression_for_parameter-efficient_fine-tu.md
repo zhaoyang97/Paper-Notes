@@ -13,8 +13,12 @@ tags:
   - "张量压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/trac_tensor-train_based_across-layer_compression_for_parameter-efficient_fine-tu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRAC: Tensor-Train Based Across-Layer Compression for Parameter-Efficient Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/trac_tensor-train_based_across-layer_compression_for_parameter-efficient_fine-tu/](https://papernotes.org/ICLR2026/model_compression/trac_tensor-train_based_across-layer_compression_for_parameter-efficient_fine-tu/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tz5yPWZp9W](https://openreview.net/forum?id=tz5yPWZp9W)  
 **代码**: https://github.com/BangguoYe/TRAC  

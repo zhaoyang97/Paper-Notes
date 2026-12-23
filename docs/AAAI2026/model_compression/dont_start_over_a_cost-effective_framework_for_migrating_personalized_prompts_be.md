@@ -13,8 +13,12 @@ tags:
   - "用户选择策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/dont_start_over_a_cost-effective_framework_for_migrating_personalized_prompts_be/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Start Over: A Cost-Effective Framework for Migrating Personalized Prompts Between LLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/dont_start_over_a_cost-effective_framework_for_migrating_personalized_prompts_be/](https://papernotes.org/AAAI2026/model_compression/dont_start_over_a_cost-effective_framework_for_migrating_personalized_prompts_be/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2601.12034](https://arxiv.org/abs/2601.12034)  
 **代码**: [github](https://github.com/Kimagure7/Dont-Start-Over)  

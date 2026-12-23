@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/dynamic_reflections_probing_video_representations_with_text_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Reflections: Probing Video Representations with Text Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/dynamic_reflections_probing_video_representations_with_text_alignment/](https://papernotes.org/ICLR2026/interpretability/dynamic_reflections_probing_video_representations_with_text_alignment/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.02767](https://arxiv.org/abs/2511.02767)  
 **代码**: [https://video-prh.github.io](https://video-prh.github.io)  

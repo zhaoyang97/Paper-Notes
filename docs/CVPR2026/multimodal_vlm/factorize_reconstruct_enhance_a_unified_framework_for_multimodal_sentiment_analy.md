@@ -13,8 +13,12 @@ tags:
   - "动态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/factorize_reconstruct_enhance_a_unified_framework_for_multimodal_sentiment_analy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factorize, Reconstruct, Enhance: A Unified Framework for Multimodal Sentiment Analysis
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/factorize_reconstruct_enhance_a_unified_framework_for_multimodal_sentiment_analy/](https://papernotes.org/CVPR2026/multimodal_vlm/factorize_reconstruct_enhance_a_unified_framework_for_multimodal_sentiment_analy/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Factorize_Reconstruct_Enhance_A_Unified_Framework_for_Multimodal_Sentiment_Analysis_CVPR_2026_paper.html)  
 **代码**: 无  

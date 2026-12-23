@@ -13,8 +13,12 @@ tags:
   - "深度正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/s2gaussian_sparse-view_super-resolution_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2Gaussian: Sparse-View Super-Resolution 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/s2gaussian_sparse-view_super-resolution_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/s2gaussian_sparse-view_super-resolution_3d_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.04314](https://arxiv.org/abs/2503.04314)  
 **代码**: [项目页面](https://jeasco.github.io/S2Gaussian/)  

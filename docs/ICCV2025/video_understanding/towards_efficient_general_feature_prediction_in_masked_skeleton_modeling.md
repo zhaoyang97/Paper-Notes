@@ -13,8 +13,12 @@ tags:
   - "动作识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/towards_efficient_general_feature_prediction_in_masked_skeleton_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Efficient General Feature Prediction in Masked Skeleton Modeling
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/towards_efficient_general_feature_prediction_in_masked_skeleton_modeling/](https://papernotes.org/ICCV2025/video_understanding/towards_efficient_general_feature_prediction_in_masked_skeleton_modeling/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.03609](https://arxiv.org/abs/2509.03609)  
 **代码**: 无  

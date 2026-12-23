@@ -13,8 +13,12 @@ tags:
   - "SeCVOS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/advancing_complex_video_object_segmentation_via_progressive_concept_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Complex Video Object Segmentation via Progressive Concept Construction
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/advancing_complex_video_object_segmentation_via_progressive_concept_construction/](https://papernotes.org/ICLR2026/segmentation/advancing_complex_video_object_segmentation_via_progressive_concept_construction/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hDM3YphhVx](https://openreview.net/forum?id=hDM3YphhVx)  
 **代码**: 待确认  

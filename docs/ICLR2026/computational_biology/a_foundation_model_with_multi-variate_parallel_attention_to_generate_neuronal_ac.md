@@ -14,8 +14,12 @@ tags:
   - "生成式预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_foundation_model_with_multi-variate_parallel_attention_to_generate_neuronal_ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Foundation Model with Multi-Variate Parallel Attention to Generate Neuronal Activity
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_foundation_model_with_multi-variate_parallel_attention_to_generate_neuronal_ac/](https://papernotes.org/ICLR2026/computational_biology/a_foundation_model_with_multi-variate_parallel_attention_to_generate_neuronal_ac/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5M1YOW3bRq](https://openreview.net/forum?id=5M1YOW3bRq)  
 **代码**: [https://github.com/IBM/multi-variate-parallel-transformer](https://github.com/IBM/multi-variate-parallel-transformer)  

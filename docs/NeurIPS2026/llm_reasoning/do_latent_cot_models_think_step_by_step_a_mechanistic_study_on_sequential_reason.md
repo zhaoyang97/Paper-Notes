@@ -13,8 +13,12 @@ tags:
   - "瓶颈表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/do_latent_cot_models_think_step_by_step_a_mechanistic_study_on_sequential_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Latent-CoT Models Think Step-by-Step? A Mechanistic Study on Sequential Reasoning Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/do_latent_cot_models_think_step_by_step_a_mechanistic_study_on_sequential_reason/](https://papernotes.org/NeurIPS2026/llm_reasoning/do_latent_cot_models_think_step_by_step_a_mechanistic_study_on_sequential_reason/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00449](https://arxiv.org/abs/2602.00449)  
 **OpenReview**: [https://openreview.net/forum?id=LAS8pm4WJ6](https://openreview.net/forum?id=LAS8pm4WJ6)  

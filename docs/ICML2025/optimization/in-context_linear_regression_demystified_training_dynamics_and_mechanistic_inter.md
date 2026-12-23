@@ -13,8 +13,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/in-context_linear_regression_demystified_training_dynamics_and_mechanistic_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Linear Regression Demystified: Training Dynamics and Mechanistic Interpretability of Multi-Head Softmax Attention
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/in-context_linear_regression_demystified_training_dynamics_and_mechanistic_inter/](https://papernotes.org/ICML2025/optimization/in-context_linear_regression_demystified_training_dynamics_and_mechanistic_inter/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.12734](https://arxiv.org/abs/2503.12734)  
 **代码**: 无  

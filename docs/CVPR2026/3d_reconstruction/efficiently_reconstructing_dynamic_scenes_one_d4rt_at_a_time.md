@@ -14,8 +14,12 @@ tags:
   - 相机位姿估计
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficiently Reconstructing Dynamic Scenes One D4RT at a Time
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/](https://papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.08924](https://arxiv.org/abs/2512.08924)  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Efficiently_Reconstructing_Dynamic_Scenes_One_D4RT_at_a_Time_CVPR_2026_paper.html)  

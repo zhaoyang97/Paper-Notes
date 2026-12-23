@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/scieval_evaluating_and_benchmarking_the_faithfulness_of_scientific_image_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCIEval: Evaluating and Benchmarking the Faithfulness of Scientific Image Generation and Interpretation with Large Multimodal Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/scieval_evaluating_and_benchmarking_the_faithfulness_of_scientific_image_generat/](https://papernotes.org/CVPR2026/image_generation/scieval_evaluating_and_benchmarking_the_faithfulness_of_scientific_image_generat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_SCIEval_Evaluating_and_Benchmarking_the_Faithfulness_of_Scientific_Image_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://SCIEval.github.io  

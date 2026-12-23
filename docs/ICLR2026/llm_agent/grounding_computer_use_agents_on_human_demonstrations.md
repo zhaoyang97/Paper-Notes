@@ -14,8 +14,12 @@ tags:
   - "数据效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/grounding_computer_use_agents_on_human_demonstrations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding Computer Use Agents on Human Demonstrations
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/grounding_computer_use_agents_on_human_demonstrations/](https://papernotes.org/ICLR2026/llm_agent/grounding_computer_use_agents_on_human_demonstrations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9WiPZy3Kro](https://openreview.net/forum?id=9WiPZy3Kro)  
 **代码 / 数据**: [https://groundcua.github.io](https://groundcua.github.io)（承诺开源数据集与模型）  

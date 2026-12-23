@@ -13,8 +13,12 @@ tags:
   - "新手用户"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/guide_a_benchmark_for_understanding_and_assisting_users_in_open-ended_gui_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUIDE: A Benchmark for Understanding and Assisting Users in Open-Ended GUI Tasks
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/guide_a_benchmark_for_understanding_and_assisting_users_in_open-ended_gui_tasks/](https://papernotes.org/CVPR2026/multimodal_vlm/guide_a_benchmark_for_understanding_and_assisting_users_in_open-ended_gui_tasks/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25864](https://arxiv.org/abs/2603.25864)  
 **代码**: [https://guide-bench.github.io/](https://guide-bench.github.io/)  

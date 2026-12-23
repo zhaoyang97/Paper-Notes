@@ -13,8 +13,12 @@ tags:
   - "工业维护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/industryasseteqa_a_neurosymbolic_operational_intelligence_system_for_embodied_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IndustryAssetEQA: A Neurosymbolic Operational Intelligence System for Embodied Question Answering in Industrial Asset Maintenance
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/industryasseteqa_a_neurosymbolic_operational_intelligence_system_for_embodied_qu/](https://papernotes.org/ACL2026/graph_learning/industryasseteqa_a_neurosymbolic_operational_intelligence_system_for_embodied_qu/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.23446](https://arxiv.org/abs/2604.23446)  
 **代码**: https://github.com/IBM/AssetOpsBench/tree/IndustryAssetEQA/IndustryAssetEQA (有)  

@@ -13,8 +13,12 @@ tags:
   - "编程抽象"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/sharing_state_between_prompts_and_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharing State Between Prompts and Programs
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/sharing_state_between_prompts_and_programs/](https://papernotes.org/ICLR2026/code_intelligence/sharing_state_between_prompts_and_programs/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.14805](https://arxiv.org/abs/2512.14805)  
 **代码**: [https://github.com/psg-mit/nightjarpy](https://github.com/psg-mit/nightjarpy)  

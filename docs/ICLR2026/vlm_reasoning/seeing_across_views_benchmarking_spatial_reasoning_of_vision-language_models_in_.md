@@ -13,8 +13,12 @@ tags:
   - "MV-RoboBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/seeing_across_views_benchmarking_spatial_reasoning_of_vision-language_models_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Across Views: Benchmarking Spatial Reasoning of Vision-Language Models in Robotic Scenes
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/seeing_across_views_benchmarking_spatial_reasoning_of_vision-language_models_in_/](https://papernotes.org/ICLR2026/vlm_reasoning/seeing_across_views_benchmarking_spatial_reasoning_of_vision-language_models_in_/)  
 **会议**: ICLR2026  
 **arXiv**: [2510.19400](https://arxiv.org/abs/2510.19400)  
 **代码**: [GitHub](https://github.com/) (项目页面已发布)  

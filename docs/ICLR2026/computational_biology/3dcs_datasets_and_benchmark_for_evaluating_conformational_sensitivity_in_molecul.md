@@ -13,8 +13,12 @@ tags:
   - "零样本评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/3dcs_datasets_and_benchmark_for_evaluating_conformational_sensitivity_in_molecul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DCS: Datasets and Benchmark for Evaluating Conformational Sensitivity in Molecular Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/3dcs_datasets_and_benchmark_for_evaluating_conformational_sensitivity_in_molecul/](https://papernotes.org/ICLR2026/computational_biology/3dcs_datasets_and_benchmark_for_evaluating_conformational_sensitivity_in_molecul/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JAb0y8lkqL](https://openreview.net/forum?id=JAb0y8lkqL)  
 **代码**: https://github.com/ComDec/3DCS  

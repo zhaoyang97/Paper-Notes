@@ -13,8 +13,12 @@ tags:
   - "分布式训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/metrogs_efficient_and_stable_reconstruction_of_geometrically_accurate_high-fidel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetroGS: Efficient and Stable Reconstruction of Geometrically Accurate High-Fidelity Large-Scale Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/metrogs_efficient_and_stable_reconstruction_of_geometrically_accurate_high-fidel/](https://papernotes.org/CVPR2026/3d_reconstruction/metrogs_efficient_and_stable_reconstruction_of_geometrically_accurate_high-fidel/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_MetroGS_Efficient_and_Stable_Reconstruction_of_Geometrically_Accurate_High-Fidelity_Large-Scale_CVPR_2026_paper.html)  
 **代码**: [项目页](https://m3phist0.github.io/MetroGS)  

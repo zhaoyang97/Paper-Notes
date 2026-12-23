@@ -13,8 +13,12 @@ tags:
   - "多样性度量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/randomized_dimensionality_reduction_for_euclidean_maximization_and_diversity_mea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Randomized Dimensionality Reduction for Euclidean Maximization and Diversity Measures
 
+**网页版**: [https://papernotes.org/ICML2025/others/randomized_dimensionality_reduction_for_euclidean_maximization_and_diversity_mea/](https://papernotes.org/ICML2025/others/randomized_dimensionality_reduction_for_euclidean_maximization_and_diversity_mea/)  
 **会议**: ICML2025  
 **arXiv**: [2506.00165](https://arxiv.org/abs/2506.00165)  
 **代码**: 无  

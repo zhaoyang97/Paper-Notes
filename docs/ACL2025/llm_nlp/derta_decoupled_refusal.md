@@ -13,8 +13,12 @@ tags:
   - "强化转换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/derta_decoupled_refusal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refuse Whenever You Feel Unsafe: Improving Safety in LLMs via Decoupled Refusal Training
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/derta_decoupled_refusal/](https://papernotes.org/ACL2025/llm_nlp/derta_decoupled_refusal/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.09121](https://arxiv.org/abs/2407.09121)  
 **代码**: [https://github.com/RobustNLP/DeRTa](https://github.com/RobustNLP/DeRTa)  

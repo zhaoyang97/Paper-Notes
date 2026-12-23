@@ -14,8 +14,12 @@ tags:
   - "工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/agora_an_archive_grounded_benchmark_for_agentic_web_traversal_and_historic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGORA: An Archive-Grounded Benchmark for Agentic Workplace Document Reasoning
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/agora_an_archive_grounded_benchmark_for_agentic_web_traversal_and_historic/](https://papernotes.org/EMNLP2026/llm_agent/agora_an_archive_grounded_benchmark_for_agentic_web_traversal_and_historic/)  
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.1237/](https://aclanthology.org/2026.emnlp-main.1237/)  
 **代码**: [https://github.com/KYLN24/Agora](https://github.com/KYLN24/Agora)  

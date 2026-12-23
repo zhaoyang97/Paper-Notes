@@ -12,8 +12,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/fastdrivevla_efficient_end-to-end_driving_via_plug-and-play_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastDriveVLA: Efficient End-to-End Driving via Plug-and-Play Reconstruction-based Token Pruning
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/fastdrivevla_efficient_end-to-end_driving_via_plug-and-play_/](https://papernotes.org/AAAI2026/autonomous_driving/fastdrivevla_efficient_end-to-end_driving_via_plug-and-play_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.23318](https://arxiv.org/abs/2507.23318)  
 **代码**: 未公开  

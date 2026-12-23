@@ -13,8 +13,12 @@ tags:
   - "未见类泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/language-driven_fine-grained_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-driven Fine-grained Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/language-driven_fine-grained_retrieval/](https://papernotes.org/CVPR2026/multimodal_vlm/language-driven_fine-grained_retrieval/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Language-driven_Fine-grained_Retrieval_CVPR_2026_paper.html)  
 **代码**: 待确认  

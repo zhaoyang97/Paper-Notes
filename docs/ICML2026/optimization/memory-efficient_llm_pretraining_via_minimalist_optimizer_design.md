@@ -13,8 +13,12 @@ tags:
   - "SGD vs Adam"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/memory-efficient_llm_pretraining_via_minimalist_optimizer_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Efficient LLM Pretraining via Minimalist Optimizer Design
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/memory-efficient_llm_pretraining_via_minimalist_optimizer_design/](https://papernotes.org/ICML2026/optimization/memory-efficient_llm_pretraining_via_minimalist_optimizer_design/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.16659](https://arxiv.org/abs/2506.16659)  
 **代码**: 有（论文末尾"Code is available at this link"）  

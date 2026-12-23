@@ -12,8 +12,12 @@ tags:
   - "综述分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/an_analysis_of_datasets_metrics_and_models_in_keyphrase_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Analysis of Datasets, Metrics and Models in Keyphrase Generation
 
+**网页版**: [https://papernotes.org/ACL2025/others/an_analysis_of_datasets_metrics_and_models_in_keyphrase_generation/](https://papernotes.org/ACL2025/others/an_analysis_of_datasets_metrics_and_models_in_keyphrase_generation/)  
 **会议**: ACL 2025 (GEM²)  
 **arXiv**: [2506.10346](https://arxiv.org/abs/2506.10346)  
 **代码**: 无（但发布了预训练模型）  

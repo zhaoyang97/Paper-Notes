@@ -13,8 +13,12 @@ tags:
   - "视觉-语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/semantic_discrepancy-aware_detector_for_image_forgery_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Discrepancy-aware Detector for Image Forgery Identification
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/semantic_discrepancy-aware_detector_for_image_forgery_identification/](https://papernotes.org/ICCV2025/image_generation/semantic_discrepancy-aware_detector_for_image_forgery_identification/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.12341](https://arxiv.org/abs/2508.12341)  
 **代码**: [GitHub](https://github.com/wzy1111111/SSD)  

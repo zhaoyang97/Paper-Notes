@@ -14,8 +14,12 @@ tags:
   - "inference-time scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/training_turn-by-turn_verifiers_for_dialogue_tutoring_agents_the_curious_case_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Turn-by-Turn Verifiers for Dialogue Tutoring Agents: The Curious Case of LLMs as Your Coding Tutors
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/training_turn-by-turn_verifiers_for_dialogue_tutoring_agents_the_curious_case_of/](https://papernotes.org/ACL2025/llm_reasoning/training_turn-by-turn_verifiers_for_dialogue_tutoring_agents_the_curious_case_of/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13311](https://arxiv.org/abs/2502.13311)  
 **代码**: [iwangjian/Coding-Tutor](https://github.com/iwangjian/Coding-Tutor)  

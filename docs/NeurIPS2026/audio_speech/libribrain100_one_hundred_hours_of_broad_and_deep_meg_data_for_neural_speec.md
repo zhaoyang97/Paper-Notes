@@ -13,8 +13,12 @@ tags:
   - "跨被试泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LibriBrain100: One Hundred Hours of Broad and Deep MEG Data for Neural Speech Decoding at Scale
 
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/](https://papernotes.org/NeurIPS2026/audio_speech/libribrain100_one_hundred_hours_of_broad_and_deep_meg_data_for_neural_speec/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.25204](https://arxiv.org/abs/2608.25204)  
 **代码**: [https://huggingface.co/datasets/pnpl/LibriBrain2](https://huggingface.co/datasets/pnpl/LibriBrain2)  

@@ -13,8 +13,12 @@ tags:
   - "温度自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diving into Self-Evolving Training for Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/](https://papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.17451](https://arxiv.org/abs/2412.17451)  
 **代码**: [https://mstar-lmm.github.io](https://mstar-lmm.github.io)  

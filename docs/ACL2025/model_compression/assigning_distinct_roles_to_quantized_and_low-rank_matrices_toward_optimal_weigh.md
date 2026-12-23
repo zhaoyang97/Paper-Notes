@@ -13,8 +13,12 @@ tags:
   - "2-bit量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/assigning_distinct_roles_to_quantized_and_low-rank_matrices_toward_optimal_weigh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Assigning Distinct Roles to Quantized and Low-Rank Matrices Toward Optimal Weight Decomposition
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/assigning_distinct_roles_to_quantized_and_low-rank_matrices_toward_optimal_weigh/](https://papernotes.org/ACL2025/model_compression/assigning_distinct_roles_to_quantized_and_low-rank_matrices_toward_optimal_weigh/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.02077](https://arxiv.org/abs/2506.02077)  
 **代码**: 无 (基于CALDERA框架)  

@@ -13,8 +13,12 @@ tags:
   - "状态空间模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/memba_membrane-driven_parameter-efficient_fine-tuning_for_mamba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memba: Membrane-driven Parameter-Efficient Fine-Tuning for Mamba
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/memba_membrane-driven_parameter-efficient_fine-tuning_for_mamba/](https://papernotes.org/ICLR2026/model_compression/memba_membrane-driven_parameter-efficient_fine-tuning_for_mamba/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.18184](https://arxiv.org/abs/2506.18184)  
 **代码**: [GitHub](https://github.com/Intelligent-Computing-Lab-Panda/Memba)  

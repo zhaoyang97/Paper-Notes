@@ -13,8 +13,12 @@ tags:
   - "噪声鲁棒正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/see_through_the_noise_improving_domain_generalization_in_gaze_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # See Through the Noise: Improving Domain Generalization in Gaze Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/see_through_the_noise_improving_domain_generalization_in_gaze_estimation/](https://papernotes.org/CVPR2026/human_understanding/see_through_the_noise_improving_domain_generalization_in_gaze_estimation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.16562](https://arxiv.org/abs/2604.16562)  
 **代码**: 待确认  

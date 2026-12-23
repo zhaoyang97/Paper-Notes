@@ -13,8 +13,12 @@ tags:
   - "多轮对话攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/searching_for_privacy_risks_in_llm_agents_via_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Searching for Privacy Risks in LLM Agents via Simulation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/searching_for_privacy_risks_in_llm_agents_via_simulation/](https://papernotes.org/ICLR2026/llm_safety/searching_for_privacy_risks_in_llm_agents_via_simulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nz4ZqbrBEi](https://openreview.net/forum?id=nz4ZqbrBEi)  
 **代码**: https://github.com/SALT-NLP/search_privacy_risk  

@@ -13,8 +13,12 @@ tags:
   - "计算最优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/pushing_test-time_scaling_limits_of_deep_search_with_asymmetric_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pushing Test-Time Scaling Limits of Deep Search with Asymmetric Verification
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/pushing_test-time_scaling_limits_of_deep_search_with_asymmetric_verification/](https://papernotes.org/ICLR2026/llm_agent/pushing_test-time_scaling_limits_of_deep_search_with_asymmetric_verification/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hxL4Uf9tR3](https://openreview.net/forum?id=hxL4Uf9tR3)  
 **代码**: https://github.com/hkust-nlp/deepsearch-tts  

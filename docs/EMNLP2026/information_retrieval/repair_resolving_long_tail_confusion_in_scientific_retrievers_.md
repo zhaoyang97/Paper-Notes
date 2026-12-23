@@ -13,8 +13,12 @@ tags:
   - "迭代对比自演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/repair_resolving_long_tail_confusion_in_scientific_retrievers_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REPAIR: Resolving Long-Tail Confusion in Scientific Retrievers via Fact-Verified Iterative Refinement
 
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/repair_resolving_long_tail_confusion_in_scientific_retrievers_/](https://papernotes.org/EMNLP2026/information_retrieval/repair_resolving_long_tail_confusion_in_scientific_retrievers_/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1204/)  
 **代码**: [https://github.com/yerimoh/REPAIR](https://github.com/yerimoh/REPAIR)  

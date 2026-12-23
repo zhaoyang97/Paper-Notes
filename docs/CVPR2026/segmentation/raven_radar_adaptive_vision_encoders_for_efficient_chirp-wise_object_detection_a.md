@@ -13,8 +13,12 @@ tags:
   - "提前退出"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/raven_radar_adaptive_vision_encoders_for_efficient_chirp-wise_object_detection_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAVEN: Radar Adaptive Vision Encoders for Efficient Chirp-wise Object Detection and Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/raven_radar_adaptive_vision_encoders_for_efficient_chirp-wise_object_detection_a/](https://papernotes.org/CVPR2026/segmentation/raven_radar_adaptive_vision_encoders_for_efficient_chirp-wise_object_detection_a/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sen_RAVEN_Radar_Adaptive_Vision_Encoders_for_Efficient_Chirp-wise_Object_Detection_CVPR_2026_paper.html)  
 **代码**: 待确认  

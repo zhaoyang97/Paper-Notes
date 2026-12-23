@@ -13,8 +13,12 @@ tags:
   - "身份混淆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/scaling_multi-identity_consistency_for_image_customization_via_multi-to-multi_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Multi-Identity Consistency for Image Customization via Multi-to-Multi Matching Paradigm
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/scaling_multi-identity_consistency_for_image_customization_via_multi-to-multi_ma/](https://papernotes.org/CVPR2026/image_generation/scaling_multi-identity_consistency_for_image_customization_via_multi-to-multi_ma/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Scaling_Multi-Identity_Consistency_for_Image_Customization_via_Multi-to-Multi_Matching_Paradigm_CVPR_2026_paper.html)  
 **代码**: https://github.com/bytedance/UMO  

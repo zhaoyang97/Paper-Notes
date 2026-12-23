@@ -13,8 +13,12 @@ tags:
   - "细粒度匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/cargait_cross_attention_based_re_ranking_for_gait_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CarGait: Cross-Attention based Re-ranking for Gait Recognition
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/cargait_cross_attention_based_re_ranking_for_gait_recognition/](https://papernotes.org/ICCV2025/human_understanding/cargait_cross_attention_based_re_ranking_for_gait_recognition/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.03501](https://arxiv.org/abs/2503.03501)  
 **代码**: 无  

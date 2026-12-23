@@ -12,8 +12,12 @@ tags:
   - "因果发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/how_to_marginalize_in_causal_structure_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Marginalize in Causal Structure Learning?
 
+**网页版**: [https://papernotes.org/AAAI2026/others/how_to_marginalize_in_causal_structure_learning/](https://papernotes.org/AAAI2026/others/how_to_marginalize_in_causal_structure_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14001](https://arxiv.org/abs/2511.14001)  
 **代码**: 无  

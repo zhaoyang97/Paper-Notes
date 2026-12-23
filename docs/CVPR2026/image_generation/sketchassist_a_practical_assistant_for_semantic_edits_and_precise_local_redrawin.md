@@ -13,8 +13,12 @@ tags:
   - "任务路由 MoE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/sketchassist_a_practical_assistant_for_semantic_edits_and_precise_local_redrawin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchAssist: A Practical Assistant for Semantic Edits and Precise Local Redrawing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/sketchassist_a_practical_assistant_for_semantic_edits_and_precise_local_redrawin/](https://papernotes.org/CVPR2026/image_generation/sketchassist_a_practical_assistant_for_semantic_edits_and_precise_local_redrawin/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zou_SketchAssist_A_Practical_Assistant_for_Semantic_Edits_and_Precise_Local_CVPR_2026_paper.html)  
 **代码**: 无  

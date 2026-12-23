@@ -13,8 +13,12 @@ tags:
   - "同源词"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/how_tokenization_limits_phonological_knowledge_representation_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Tokenization Limits Phonological Knowledge Representation in Language Models and How to Improve Them
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/how_tokenization_limits_phonological_knowledge_representation_in_language_models/](https://papernotes.org/ACL2026/audio_speech/how_tokenization_limits_phonological_knowledge_representation_in_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17105](https://arxiv.org/abs/2604.17105)  
 **代码**: https://github.com/liaodisen/Tokenization-Phonology (有)  

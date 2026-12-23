@@ -13,8 +13,12 @@ tags:
   - "条件分布评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/generative_forecasting_from_coarse_observations_does_cascading_help/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Forecasting from Coarse Observations: Does Cascading Help?
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/generative_forecasting_from_coarse_observations_does_cascading_help/](https://papernotes.org/ICLR2027/physics/generative_forecasting_from_coarse_observations_does_cascading_help/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.00686](https://arxiv.org/abs/2611.00686)  
 **OpenReview**: [https://openreview.net/forum?id=wqlsVnnqok](https://openreview.net/forum?id=wqlsVnnqok)  

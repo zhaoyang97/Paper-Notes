@@ -13,8 +13,12 @@ tags:
   - "文生图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/adapting_self-supervised_representations_as_a_latent_space_for_efficient_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting Self-Supervised Representations as a Latent Space for Efficient Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/adapting_self-supervised_representations_as_a_latent_space_for_efficient_generat/](https://papernotes.org/ICLR2026/image_generation/adapting_self-supervised_representations_as_a_latent_space_for_efficient_generat/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0b6a2SE23v](https://openreview.net/forum?id=0b6a2SE23v)  
 **代码**: https://github.com/CompVis/RepTok  

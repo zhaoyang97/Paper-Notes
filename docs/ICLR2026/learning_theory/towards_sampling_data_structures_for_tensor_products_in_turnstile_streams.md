@@ -15,8 +15,12 @@ tags:
   - "sketching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/towards_sampling_data_structures_for_tensor_products_in_turnstile_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Sampling Data Structures for Tensor Products in Turnstile Streams
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/towards_sampling_data_structures_for_tensor_products_in_turnstile_streams/](https://papernotes.org/ICLR2026/learning_theory/towards_sampling_data_structures_for_tensor_products_in_turnstile_streams/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZgLEEp7AwL](https://openreview.net/forum?id=ZgLEEp7AwL)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Token 互信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/your_var_model_is_secretly_an_efficient_and_explainable_generative_classifier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your VAR Model is Secretly an Efficient and Explainable Generative Classifier
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/your_var_model_is_secretly_an_efficient_and_explainable_generative_classifier/](https://papernotes.org/ICLR2026/interpretability/your_var_model_is_secretly_an_efficient_and_explainable_generative_classifier/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview / ICLR 2026 Proceedings](https://openreview.net/)（具体链接以原文为准）  
 **代码**: https://github.com/Yi-Chung-Chen/A-VARC （有）  

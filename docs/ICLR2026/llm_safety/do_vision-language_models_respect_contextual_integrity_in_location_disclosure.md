@@ -13,8 +13,12 @@ tags:
   - "VLM安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/do_vision-language_models_respect_contextual_integrity_in_location_disclosure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Vision-Language Models Respect Contextual Integrity in Location Disclosure?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/do_vision-language_models_respect_contextual_integrity_in_location_disclosure/](https://papernotes.org/ICLR2026/llm_safety/do_vision-language_models_respect_contextual_integrity_in_location_disclosure/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.05023](https://arxiv.org/abs/2602.05023)  
 **代码**: [https://github.com/99starman/VLM-GeoPrivacyBench](https://github.com/99starman/VLM-GeoPrivacyBench)  

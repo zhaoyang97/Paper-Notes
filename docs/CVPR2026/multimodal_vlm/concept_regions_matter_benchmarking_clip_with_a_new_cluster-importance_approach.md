@@ -13,8 +13,12 @@ tags:
   - "鲁棒性基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/concept_regions_matter_benchmarking_clip_with_a_new_cluster-importance_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept Regions Matter: Benchmarking CLIP with a New Cluster-Importance Approach
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/concept_regions_matter_benchmarking_clip_with_a_new_cluster-importance_approach/](https://papernotes.org/CVPR2026/multimodal_vlm/concept_regions_matter_benchmarking_clip_with_a_new_cluster-importance_approach/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Agarwal_Concept_Regions_Matter_Benchmarking_CLIP_with_a_New_Cluster-Importance_Approach_CVPR_2026_paper.html)  
 **代码**: 无（论文未给出）  

@@ -13,8 +13,12 @@ tags:
   - "SWE-bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/darwin_gödel_machine_open-ended_evolution_of_self-improving_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/darwin_gödel_machine_open-ended_evolution_of_self-improving_agents/](https://papernotes.org/ICLR2026/llm_agent/darwin_gödel_machine_open-ended_evolution_of_self-improving_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pUpzQZTvGY](https://openreview.net/forum?id=pUpzQZTvGY)  
 **代码**: 有（论文承诺开源 code / prompts / 评测产物，发布版会去掉提权组件并默认沙箱）  

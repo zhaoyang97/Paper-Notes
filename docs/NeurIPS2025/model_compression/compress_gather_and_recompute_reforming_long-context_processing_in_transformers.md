@@ -13,8 +13,12 @@ tags:
   - "on-demand recomputation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/compress_gather_and_recompute_reforming_long-context_processing_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compress, Gather, and Recompute: REFORMing Long-Context Processing in Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/compress_gather_and_recompute_reforming_long-context_processing_in_transformers/](https://papernotes.org/NeurIPS2025/model_compression/compress_gather_and_recompute_reforming_long-context_processing_in_transformers/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2506.01215](https://arxiv.org/abs/2506.01215)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "群体动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/performative_privacy_when_differential_privacy_maximizes_utility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Performative Privacy: When Differential Privacy Maximizes Utility
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/performative_privacy_when_differential_privacy_maximizes_utility/](https://papernotes.org/ICLR2027/optimization/performative_privacy_when_differential_privacy_maximizes_utility/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.28198](https://arxiv.org/abs/2608.28198)  
 **OpenReview**: [https://openreview.net/forum?id=OBaXUJDxsu](https://openreview.net/forum?id=OBaXUJDxsu)  

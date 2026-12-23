@@ -13,8 +13,12 @@ tags:
   - "SDXL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/moedit_on_learning_quantity_perception_for_multi-object_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoEdit: On Learning Quantity Perception for Multi-Object Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/moedit_on_learning_quantity_perception_for_multi-object_image_editing/](https://papernotes.org/CVPR2025/medical_imaging/moedit_on_learning_quantity_perception_for_multi-object_image_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.10112](https://arxiv.org/abs/2503.10112)  
 **代码**: [Tear-kitty/MoEdit](https://github.com/Tear-kitty/MoEdit)  

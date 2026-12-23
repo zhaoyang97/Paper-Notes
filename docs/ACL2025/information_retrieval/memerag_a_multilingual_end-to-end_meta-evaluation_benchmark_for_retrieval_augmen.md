@@ -13,8 +13,12 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/memerag_a_multilingual_end-to-end_meta-evaluation_benchmark_for_retrieval_augmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEMERAG: A Multilingual End-to-End Meta-Evaluation Benchmark for Retrieval Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/memerag_a_multilingual_end-to-end_meta-evaluation_benchmark_for_retrieval_augmen/](https://papernotes.org/ACL2025/information_retrieval/memerag_a_multilingual_end-to-end_meta-evaluation_benchmark_for_retrieval_augmen/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.17163](https://arxiv.org/abs/2502.17163)  
 **代码**: [GitHub](https://github.com/amazon-science/MEMERAG)  

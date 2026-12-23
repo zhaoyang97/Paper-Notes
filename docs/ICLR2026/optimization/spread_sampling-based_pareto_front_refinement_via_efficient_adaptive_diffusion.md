@@ -13,8 +13,12 @@ tags:
   - "多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/spread_sampling-based_pareto_front_refinement_via_efficient_adaptive_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPREAD：基于采样的高效自适应扩散 Pareto 前沿精化
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/spread_sampling-based_pareto_front_refinement_via_efficient_adaptive_diffusion/](https://papernotes.org/ICLR2026/optimization/spread_sampling-based_pareto_front_refinement_via_efficient_adaptive_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4731mIqv89](https://openreview.net/forum?id=4731mIqv89)  
 **代码**: https://github.com/safe-autonomous-systems/moo-spread  

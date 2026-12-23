@@ -12,8 +12,12 @@ tags:
   - "检索增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/do_not_abstain_identify_and_solve_the_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do not Abstain! Identify and Solve the Uncertainty
 
+**网页版**: [https://papernotes.org/ACL2025/others/do_not_abstain_identify_and_solve_the_uncertainty/](https://papernotes.org/ACL2025/others/do_not_abstain_identify_and_solve_the_uncertainty/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00780](https://arxiv.org/abs/2506.00780)  
 **代码**: [GitHub](https://github.com/somebodyhh1/ConfuseBench)  

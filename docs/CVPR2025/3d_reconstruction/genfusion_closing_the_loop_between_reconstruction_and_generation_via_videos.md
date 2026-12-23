@@ -13,8 +13,12 @@ tags:
   - "循环融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/genfusion_closing_the_loop_between_reconstruction_and_generation_via_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenFusion: Closing the Loop between Reconstruction and Generation via Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/genfusion_closing_the_loop_between_reconstruction_and_generation_via_videos/](https://papernotes.org/CVPR2025/3d_reconstruction/genfusion_closing_the_loop_between_reconstruction_and_generation_via_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21219](https://arxiv.org/abs/2503.21219)  
 **代码**: [https://genfusion.sibowu.com](https://genfusion.sibowu.com)  

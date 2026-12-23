@@ -13,8 +13,12 @@ tags:
   - "certified solving"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/faster_certified_symmetry_breaking_using_orders_with_auxiliary_variables/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faster Certified Symmetry Breaking Using Orders With Auxiliary Variables
 
+**网页版**: [https://papernotes.org/AAAI2026/others/faster_certified_symmetry_breaking_using_orders_with_auxiliary_variables/](https://papernotes.org/AAAI2026/others/faster_certified_symmetry_breaking_using_orders_with_auxiliary_variables/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16637](https://arxiv.org/abs/2511.16637)  
 **代码**: [satsuma](https://doi.org/10.5281/zenodo.17607863), [VeriPB](https://doi.org/10.5281/zenodo.17608873), [CakePB](https://doi.org/10.5281/zenodo.17609070)  

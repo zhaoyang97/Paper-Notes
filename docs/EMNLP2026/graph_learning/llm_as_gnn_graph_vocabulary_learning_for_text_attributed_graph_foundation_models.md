@@ -13,8 +13,12 @@ tags:
   - "前缀树约束解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/graph_learning/llm_as_gnn_graph_vocabulary_learning_for_text_attributed_graph_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM as GNN: Graph Vocabulary Learning for Text-Attributed Graph Foundation Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/graph_learning/llm_as_gnn_graph_vocabulary_learning_for_text_attributed_graph_foundation_models/](https://papernotes.org/EMNLP2026/graph_learning/llm_as_gnn_graph_vocabulary_learning_for_text_attributed_graph_foundation_models/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.929/)  
 **代码**: [https://github.com/agiresearch/PromptGFM](https://github.com/agiresearch/PromptGFM)  

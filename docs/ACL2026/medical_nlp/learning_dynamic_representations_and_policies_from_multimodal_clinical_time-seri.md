@@ -13,8 +13,12 @@ tags:
   - "ICU治疗策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/learning_dynamic_representations_and_policies_from_multimodal_clinical_time-seri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Dynamic Representations and Policies from Multimodal Clinical Time-Series with Informative Missingness
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/learning_dynamic_representations_and_policies_from_multimodal_clinical_time-seri/](https://papernotes.org/ACL2026/medical_nlp/learning_dynamic_representations_and_policies_from_multimodal_clinical_time-seri/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.21235](https://arxiv.org/abs/2604.21235)  
 **代码**: [GitHub](https://github.com/CausalMLResearch/OPL-MT-MNAR)  

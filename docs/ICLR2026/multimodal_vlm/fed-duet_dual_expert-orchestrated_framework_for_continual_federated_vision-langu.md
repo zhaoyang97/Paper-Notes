@@ -14,8 +14,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/fed-duet_dual_expert-orchestrated_framework_for_continual_federated_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fed-Duet: Dual Expert-Orchestrated Framework for Continual Federated Vision-Language Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/fed-duet_dual_expert-orchestrated_framework_for_continual_federated_vision-langu/](https://papernotes.org/ICLR2026/multimodal_vlm/fed-duet_dual_expert-orchestrated_framework_for_continual_federated_vision-langu/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Jk8g1OxyZY](https://openreview.net/forum?id=Jk8g1OxyZY)  
 **代码**: 已开源（论文标注 FedDuet）  

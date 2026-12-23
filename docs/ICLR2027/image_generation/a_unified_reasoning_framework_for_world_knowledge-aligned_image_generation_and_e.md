@@ -12,8 +12,12 @@ tags:
   - "视觉自反思优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/a_unified_reasoning_framework_for_world_knowledge-aligned_image_generation_and_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Reasoning Framework for World Knowledge-Aligned Image Generation and Editing
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/a_unified_reasoning_framework_for_world_knowledge-aligned_image_generation_and_e/](https://papernotes.org/ICLR2027/image_generation/a_unified_reasoning_framework_for_world_knowledge-aligned_image_generation_and_e/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.02437](https://arxiv.org/abs/2602.02437)  
 **OpenReview**: [https://openreview.net/forum?id=IlAkJHa45w](https://openreview.net/forum?id=IlAkJHa45w)  

@@ -13,8 +13,12 @@ tags:
   - "刚体/非刚体约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Space-Time Forecasting of Dynamic Scenes with Motion-aware Gaussian Grouping
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/](https://papernotes.org/CVPR2026/3d_reconstruction/space-time_forecasting_of_dynamic_scenes_with_motion-aware_gaussian_grouping/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Space-Time_Forecasting_of_Dynamic_Scenes_with_Motion-aware_Gaussian_Grouping_CVPR_2026_paper.html)  
 **代码**: 无  

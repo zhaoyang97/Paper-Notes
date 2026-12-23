@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/benchmarking_open-ended_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Open-ended Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/benchmarking_open-ended_segmentation/](https://papernotes.org/ICLR2026/segmentation/benchmarking_open-ended_segmentation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QSmwRnw8GP](https://openreview.net/forum?id=QSmwRnw8GP)  
 **代码**: https://github.com/BCV-Uniandes/open-ended_segmentation_benchmark  

@@ -13,8 +13,12 @@ tags:
   - "Recorrupted-to-Recorrupted"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/generalized_recorrupted-to-recorrupted_self-supervised_learning_beyond_gaussian_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Recorrupted-to-Recorrupted: Self-Supervised Learning Beyond Gaussian Noise
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/generalized_recorrupted-to-recorrupted_self-supervised_learning_beyond_gaussian_/](https://papernotes.org/CVPR2025/image_restoration/generalized_recorrupted-to-recorrupted_self-supervised_learning_beyond_gaussian_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04648](https://arxiv.org/abs/2412.04648)  
 **代码**: [https://github.com/bemc22/GeneralizedR2R](https://github.com/bemc22/GeneralizedR2R)  

@@ -13,8 +13,12 @@ tags:
   - "representation learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/connecting_jensenshannon_and_kullbackleibler_divergences_a_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Connecting Jensen-Shannon and Kullback-Leibler Divergences: A New Bound for Representation Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/connecting_jensenshannon_and_kullbackleibler_divergences_a_n/](https://papernotes.org/NeurIPS2025/self_supervised/connecting_jensenshannon_and_kullbackleibler_divergences_a_n/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20644](https://arxiv.org/abs/2510.20644)  
 **代码**: [https://github.com/ReubenDo/JSDlowerbound](https://github.com/ReubenDo/JSDlowerbound)  

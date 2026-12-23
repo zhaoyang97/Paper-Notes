@@ -15,8 +15,12 @@ tags:
   - "multi-task learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/zero-shot_performance_prediction_for_probabilistic_scaling_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Performance Prediction for Probabilistic Scaling Laws
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/zero-shot_performance_prediction_for_probabilistic_scaling_laws/](https://papernotes.org/NeurIPS2025/multilingual_mt/zero-shot_performance_prediction_for_probabilistic_scaling_laws/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16743](https://arxiv.org/abs/2510.16743)  
 **代码**: 论文称将公开（暂未确认链接）  

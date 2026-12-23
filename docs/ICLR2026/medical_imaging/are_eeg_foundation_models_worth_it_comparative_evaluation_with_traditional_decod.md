@@ -13,8 +13,12 @@ tags:
   - "缩放律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/are_eeg_foundation_models_worth_it_comparative_evaluation_with_traditional_decod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are EEG Foundation Models Worth It? Comparative Evaluation with Traditional Decoders in Diverse BCI Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/are_eeg_foundation_models_worth_it_comparative_evaluation_with_traditional_decod/](https://papernotes.org/ICLR2026/medical_imaging/are_eeg_foundation_models_worth_it_comparative_evaluation_with_traditional_decod/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5Xwm8e6vbh](https://openreview.net/forum?id=5Xwm8e6vbh)  
 **代码**: https://github.com/LiuyinYang1101/STEEGFormer  

@@ -13,8 +13,12 @@ tags:
   - "Strong2Weak"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/synergy_between_the_strong_and_the_weak_spiking_neural_networks_are_inherently_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synergy between the Strong and the Weak: Spiking Neural Networks Are Inherently Superior in Temporal Processing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/synergy_between_the_strong_and_the_weak_spiking_neural_networks_are_inherently_s/](https://papernotes.org/NeurIPS2025/model_compression/synergy_between_the_strong_and_the_weak_spiking_neural_networks_are_inherently_s/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07924](https://arxiv.org/abs/2510.07924)  
 **代码**: 无  

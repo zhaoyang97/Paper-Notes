@@ -13,8 +13,12 @@ tags:
   - "化学AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rxncaption_reformulating_reaction_diagram_parsing_as_visual_prompt_guided_captio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RxnCaption: Reformulating Reaction Diagram Parsing as Visual Prompt Guided Captioning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rxncaption_reformulating_reaction_diagram_parsing_as_visual_prompt_guided_captio/](https://papernotes.org/CVPR2026/multimodal_vlm/rxncaption_reformulating_reaction_diagram_parsing_as_visual_prompt_guided_captio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_RxnCaption_Reformulating_Reaction_Diagram_Parsing_as_Visual_Prompt_Guided_Captioning_CVPR_2026_paper.html)  
 **代码**: https://github.com/opendatalab/RxnCaption  

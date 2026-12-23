@@ -8,8 +8,12 @@ tags:
   - "代码智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/share_text_to_sql_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHARE: An SLM-based Hierarchical Action CorREction Assistant for Text-to-SQL
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/share_text_to_sql_correction/](https://papernotes.org/ACL2025/code_intelligence/share_text_to_sql_correction/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00391](https://arxiv.org/abs/2506.00391)  
 **代码**: [GitHub](https://github.com/quge2023/SHARE)  

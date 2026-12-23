@@ -13,8 +13,12 @@ tags:
   - "few-step generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/distillkac_few-step_image_generation_via_damped_wave_equations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DistillKac: Few-Step Image Generation via Damped Wave Equations
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/distillkac_few-step_image_generation_via_damped_wave_equations/](https://papernotes.org/ICLR2026/image_generation/distillkac_few-step_image_generation_via_damped_wave_equations/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21513](https://arxiv.org/abs/2509.21513)  
 **代码**: 无  

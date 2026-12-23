@@ -13,8 +13,12 @@ tags:
   - "视频合成加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Distribution Matching for Diffusion Distillation Towards Efficient Image and Video Synthesis
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_i/](https://papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_i/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.18569](https://arxiv.org/abs/2507.18569)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "自由视点渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/splat-sap_feed-forward_gaussian_splatting_for_human-centered_scene_with_scale-aw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splat-SAP: Feed-Forward Gaussian Splatting for Human-Centered Scene with Scale-Aware Point Map Reconstruction
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/splat-sap_feed-forward_gaussian_splatting_for_human-centered_scene_with_scale-aw/](https://papernotes.org/AAAI2026/3d_reconstruction/splat-sap_feed-forward_gaussian_splatting_for_human-centered_scene_with_scale-aw/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.22704](https://arxiv.org/abs/2511.22704)  
 **代码**: [项目页面](https://yaourtb.github.io/Splat-SAP)  

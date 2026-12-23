@@ -15,8 +15,12 @@ tags:
   - "对数似然"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/mean_estimation_from_coarse_data_characterizations_and_efficient_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mean Estimation from Coarse Data: Characterizations and Efficient Algorithms
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/mean_estimation_from_coarse_data_characterizations_and_efficient_algorithms/](https://papernotes.org/ICLR2026/learning_theory/mean_estimation_from_coarse_data_characterizations_and_efficient_algorithms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XV8hoBrPJ6](https://openreview.net/forum?id=XV8hoBrPJ6)  
 **代码**: 待确认  

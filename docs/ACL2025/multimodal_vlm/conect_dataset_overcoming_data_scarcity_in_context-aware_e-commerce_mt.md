@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/conect_dataset_overcoming_data_scarcity_in_context-aware_e-commerce_mt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConECT Dataset: Overcoming Data Scarcity in Context-Aware E-Commerce MT
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/conect_dataset_overcoming_data_scarcity_in_context-aware_e-commerce_mt/](https://papernotes.org/ACL2025/multimodal_vlm/conect_dataset_overcoming_data_scarcity_in_context-aware_e-commerce_mt/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04929](https://arxiv.org/abs/2506.04929)  
 **代码**: [有（数据集）](https://huggingface.co/datasets/allegro/ConECT)  

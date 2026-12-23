@@ -13,8 +13,12 @@ tags:
   - "非IID"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/clove_personalized_federated_learning_through_clustering_of_loss_vector_embeddin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLoVE: Personalized Federated Learning through Clustering of Loss Vector Embeddings
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/clove_personalized_federated_learning_through_clustering_of_loss_vector_embeddin/](https://papernotes.org/ICML2026/optimization/clove_personalized_federated_learning_through_clustering_of_loss_vector_embeddin/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.22427](https://arxiv.org/abs/2506.22427)  
 **代码**: https://github.com/Nokia-Bell-Labs/Loss-Vector-based-Clustered-Federated-Learning  

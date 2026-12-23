@@ -13,8 +13,12 @@ tags:
   - "无标注数据生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/differences_that_matter_auditing_models_for_capability_gap_discovery_and_rectifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differences That Matter: Auditing Models for Capability Gap Discovery and Rectification
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/differences_that_matter_auditing_models_for_capability_gap_discovery_and_rectifi/](https://papernotes.org/CVPR2026/multimodal_vlm/differences_that_matter_auditing_models_for_capability_gap_discovery_and_rectifi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Differences_That_Matter_Auditing_Models_for_Capability_Gap_Discovery_and_CVPR_2026_paper.html)  
 **代码**: 项目页 https://auditdm.github.io/ （未见开源代码）  

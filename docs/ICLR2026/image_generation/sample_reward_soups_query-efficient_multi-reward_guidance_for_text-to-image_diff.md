@@ -13,8 +13,12 @@ tags:
   - "Pareto 最优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sample_reward_soups_query-efficient_multi-reward_guidance_for_text-to-image_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample Reward Soups: Query-efficient Multi-Reward Guidance for Text-to-Image Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sample_reward_soups_query-efficient_multi-reward_guidance_for_text-to-image_diff/](https://papernotes.org/ICLR2026/image_generation/sample_reward_soups_query-efficient_multi-reward_guidance_for_text-to-image_diff/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MNVxrgRcJV](https://openreview.net/forum?id=MNVxrgRcJV)  
 **代码**: https://github.com/EvaFlower/Sample-Reward-Soups-ICLR26  

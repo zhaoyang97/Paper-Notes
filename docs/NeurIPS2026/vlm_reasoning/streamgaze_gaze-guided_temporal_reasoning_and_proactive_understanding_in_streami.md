@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamGaze: Gaze-Guided Temporal Reasoning and Proactive Understanding in Streaming Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/](https://papernotes.org/NeurIPS2026/vlm_reasoning/streamgaze_gaze-guided_temporal_reasoning_and_proactive_understanding_in_streami/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.01707](https://arxiv.org/abs/2512.01707)  
 **代码**: [https://github.com/daeunlee98/StreamGaze](https://github.com/daeunlee98/StreamGaze)  

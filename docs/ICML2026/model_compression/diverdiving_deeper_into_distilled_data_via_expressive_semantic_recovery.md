@@ -13,8 +13,12 @@ tags:
   - "双阶段蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/diverdiving_deeper_into_distilled_data_via_expressive_semantic_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIVER: Diving Deeper into Distilled Data via Expressive Semantic Recovery
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/diverdiving_deeper_into_distilled_data_via_expressive_semantic_recovery/](https://papernotes.org/ICML2026/model_compression/diverdiving_deeper_into_distilled_data_via_expressive_semantic_recovery/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.12649](https://arxiv.org/abs/2605.12649)  
 **代码**: 待确认  

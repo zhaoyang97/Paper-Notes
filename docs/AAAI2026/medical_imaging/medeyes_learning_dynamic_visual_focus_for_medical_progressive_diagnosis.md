@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/medeyes_learning_dynamic_visual_focus_for_medical_progressive_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedEyes: Learning Dynamic Visual Focus for Medical Progressive Diagnosis
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/medeyes_learning_dynamic_visual_focus_for_medical_progressive_diagnosis/](https://papernotes.org/AAAI2026/medical_imaging/medeyes_learning_dynamic_visual_focus_for_medical_progressive_diagnosis/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.22018](https://arxiv.org/abs/2511.22018)  
 **代码**: [GitHub](https://github.com/zhcz328/MedEyes)  

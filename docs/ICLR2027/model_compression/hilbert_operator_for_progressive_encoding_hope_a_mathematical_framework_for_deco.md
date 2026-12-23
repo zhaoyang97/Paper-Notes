@@ -13,8 +13,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hilbert Operator for Progressive Encoding (HOPE): A Mathematical Framework for Deconstructing Learned Representations in Deep Networks
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/](https://papernotes.org/ICLR2027/model_compression/hilbert_operator_for_progressive_encoding_hope_a_mathematical_framework_for_deco/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.21366](https://arxiv.org/abs/2607.21366)  
 **OpenReview**: [https://openreview.net/forum?id=eaiwREISSU](https://openreview.net/forum?id=eaiwREISSU)  

@@ -13,8 +13,12 @@ tags:
   - "机械可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/understanding_the_emergence_of_seemingly_useless_features_in_next-token_predicto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Emergence of Seemingly Useless Features in Next-Token Predictors
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/understanding_the_emergence_of_seemingly_useless_features_in_next-token_predicto/](https://papernotes.org/ICLR2026/llm_pretraining/understanding_the_emergence_of_seemingly_useless_features_in_next-token_predicto/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.14087](https://arxiv.org/abs/2603.14087)  
 **代码**: [https://github.com/Markfryazino/useless-features-iclr-code](https://github.com/Markfryazino/useless-features-iclr-code)  

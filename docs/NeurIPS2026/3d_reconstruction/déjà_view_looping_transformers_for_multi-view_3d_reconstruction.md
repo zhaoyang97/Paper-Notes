@@ -14,8 +14,12 @@ tags:
   - "姿态与深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/déjà_view_looping_transformers_for_multi-view_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Déjà View: Looping Transformers for Multi-View 3D Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/déjà_view_looping_transformers_for_multi-view_3d_reconstruction/](https://papernotes.org/NeurIPS2026/3d_reconstruction/déjà_view_looping_transformers_for_multi-view_3d_reconstruction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30215](https://arxiv.org/abs/2605.30215)  
 **OpenReview**: [https://openreview.net/forum?id=Eidz3t6qmk](https://openreview.net/forum?id=Eidz3t6qmk)  

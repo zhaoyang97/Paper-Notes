@@ -13,8 +13,12 @@ tags:
   - "单图重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/disco4d_disentangled_4d_human_generation_and_animation_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disco4D: Disentangled 4D Human Generation and Animation from a Single Image
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/disco4d_disentangled_4d_human_generation_and_animation_from_a_single_image/](https://papernotes.org/CVPR2025/human_understanding/disco4d_disentangled_4d_human_generation_and_animation_from_a_single_image/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.17280](https://arxiv.org/abs/2409.17280)  
 **代码**: [https://disco-4d.github.io/](https://disco-4d.github.io/)  

@@ -14,8 +14,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/performance_plateaus_in_inference-time_scaling_for_text-to-image_diffusion_witho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Performance Plateaus in Inference-Time Scaling for Text-to-Image Diffusion Without External Models
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/performance_plateaus_in_inference-time_scaling_for_text-to-image_diffusion_witho/](https://papernotes.org/ICML2025/image_generation/performance_plateaus_in_inference-time_scaling_for_text-to-image_diffusion_witho/)  
 **会议**: ICML2025  
 **arXiv**: [2506.12633](https://arxiv.org/abs/2506.12633)  
 **作者**: Changhyun Choi, Sungha Kim, H. Jin Kim

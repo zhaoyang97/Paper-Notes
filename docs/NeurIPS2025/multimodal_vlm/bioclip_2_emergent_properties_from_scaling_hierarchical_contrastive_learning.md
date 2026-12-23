@@ -13,8 +13,12 @@ tags:
   - "TreeOfLife"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/bioclip_2_emergent_properties_from_scaling_hierarchical_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioCLIP 2: Emergent Properties from Scaling Hierarchical Contrastive Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/bioclip_2_emergent_properties_from_scaling_hierarchical_contrastive_learning/](https://papernotes.org/NeurIPS2025/multimodal_vlm/bioclip_2_emergent_properties_from_scaling_hierarchical_contrastive_learning/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.23883](https://arxiv.org/abs/2505.23883)  
 **代码**: 待确认  

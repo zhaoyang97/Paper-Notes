@@ -13,8 +13,12 @@ tags:
   - "反事实回放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/dover_intervention-driven_auto_debugging_for_llm_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DoVer: Intervention-Driven Auto Debugging for LLM Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/dover_intervention-driven_auto_debugging_for_llm_multi-agent_systems/](https://papernotes.org/ICLR2026/llm_agent/dover_intervention-driven_auto_debugging_for_llm_multi-agent_systems/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mrEK16Jy6h](https://openreview.net/forum?id=mrEK16Jy6h)  
 **代码**: https://aka.ms/DoVer （论文承诺开源，发布时以官方为准）  

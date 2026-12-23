@@ -13,8 +13,12 @@ tags:
   - "formal verification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/grounding_generative_planners_in_verifiable_logic_a_hybrid_architecture_for_trus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding Generative Planners in Verifiable Logic: A Hybrid Architecture for Trustworthy Embodied AI
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/grounding_generative_planners_in_verifiable_logic_a_hybrid_architecture_for_trus/](https://papernotes.org/ICLR2026/robotics/grounding_generative_planners_in_verifiable_logic_a_hybrid_architecture_for_trus/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.08373](https://arxiv.org/abs/2602.08373)  
 **代码**: [https://github.com/Sn0wm1an/VIRF](https://github.com/Sn0wm1an/VIRF)  

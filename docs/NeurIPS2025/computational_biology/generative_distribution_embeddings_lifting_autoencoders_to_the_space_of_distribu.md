@@ -13,8 +13,12 @@ tags:
   - "计算生物学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/generative_distribution_embeddings_lifting_autoencoders_to_the_space_of_distribu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Distribution Embeddings: Lifting Autoencoders to the Space of Distributions for Multiscale Representation Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/generative_distribution_embeddings_lifting_autoencoders_to_the_space_of_distribu/](https://papernotes.org/NeurIPS2025/computational_biology/generative_distribution_embeddings_lifting_autoencoders_to_the_space_of_distribu/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18150](https://arxiv.org/abs/2505.18150)  
 **代码**: 有 (GitHub)  

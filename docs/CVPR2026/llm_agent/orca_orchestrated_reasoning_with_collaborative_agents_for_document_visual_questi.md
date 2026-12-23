@@ -13,8 +13,12 @@ tags:
   - "条件激活"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/orca_orchestrated_reasoning_with_collaborative_agents_for_document_visual_questi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORCA: Orchestrated Reasoning with Collaborative Agents for Document Visual Question Answering
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/orca_orchestrated_reasoning_with_collaborative_agents_for_document_visual_questi/](https://papernotes.org/CVPR2026/llm_agent/orca_orchestrated_reasoning_with_collaborative_agents_for_document_visual_questi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lassoued_ORCA_Orchestrated_Reasoning_with_Collaborative_Agents_for_Document_Visual_Question_CVPR_2026_paper.html)  
 **代码**: https://github.com/AymenLass/ORCA  

@@ -13,8 +13,12 @@ tags:
   - "O(N)复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/zeros_zero-sum_linear_attention_for_efficient_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZeroS: Zero-Sum Linear Attention for Efficient Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/zeros_zero-sum_linear_attention_for_efficient_transformers/](https://papernotes.org/NeurIPS2025/llm_efficiency/zeros_zero-sum_linear_attention_for_efficient_transformers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.05230](https://arxiv.org/abs/2602.05230)  
 **代码**: 有  

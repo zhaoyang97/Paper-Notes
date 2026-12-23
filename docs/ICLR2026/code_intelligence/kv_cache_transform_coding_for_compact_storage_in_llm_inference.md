@@ -13,8 +13,12 @@ tags:
   - "熵编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/kv_cache_transform_coding_for_compact_storage_in_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KV Cache Transform Coding for Compact Storage in LLM Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/kv_cache_transform_coding_for_compact_storage_in_llm_inference/](https://papernotes.org/ICLR2026/code_intelligence/kv_cache_transform_coding_for_compact_storage_in_llm_inference/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.01815](https://arxiv.org/abs/2511.01815)  
 **代码**: 无  

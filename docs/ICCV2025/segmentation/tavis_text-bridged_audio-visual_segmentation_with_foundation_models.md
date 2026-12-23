@@ -15,8 +15,12 @@ tags:
   - "零样本分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/tavis_text-bridged_audio-visual_segmentation_with_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAViS: Text-bridged Audio-Visual Segmentation with Foundation Models
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/tavis_text-bridged_audio-visual_segmentation_with_foundation_models/](https://papernotes.org/ICCV2025/segmentation/tavis_text-bridged_audio-visual_segmentation_with_foundation_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.11436](https://arxiv.org/abs/2506.11436)  
 **代码**: 未公开  

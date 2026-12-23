@@ -13,8 +13,12 @@ tags:
   - "端到端SLAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoMA: Topology-Guided Multi-Agent Dense RGB 3D Reconstruction via Distributed Inference
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/](https://papernotes.org/CVPR2026/localization_slam/topoma_topology-guided_multi-agent_dense_rgb_3d_reconstruction_via_distributed_i/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_TopoMA_Topology-Guided_Multi-Agent_Dense_RGB_3D_Reconstruction_via_Distributed_Inference_CVPR_2026_paper.html)  
 **领域**: 几何匹配与定位  

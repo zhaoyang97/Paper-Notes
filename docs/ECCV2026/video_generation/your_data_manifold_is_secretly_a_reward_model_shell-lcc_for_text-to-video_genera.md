@@ -13,8 +13,12 @@ tags:
   - "扩散模型对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/your_data_manifold_is_secretly_a_reward_model_shell-lcc_for_text-to-video_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Data Manifold is Secretly a Reward Model: Shell-LCC for Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/your_data_manifold_is_secretly_a_reward_model_shell-lcc_for_text-to-video_genera/](https://papernotes.org/ECCV2026/video_generation/your_data_manifold_is_secretly_a_reward_model_shell-lcc_for_text-to-video_genera/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30248](https://arxiv.org/abs/2606.30248)  
 **代码**: [https://needylove.github.io/Shell-LCC/](https://needylove.github.io/Shell-LCC/) (有)  

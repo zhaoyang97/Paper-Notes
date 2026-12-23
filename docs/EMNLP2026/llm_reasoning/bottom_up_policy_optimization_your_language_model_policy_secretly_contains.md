@@ -14,8 +14,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_secretly_contains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bottom-up Policy Optimization: Your Language Model Policy Secretly Contains Internal Policies
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_secretly_contains/](https://papernotes.org/EMNLP2026/llm_reasoning/bottom_up_policy_optimization_your_language_model_policy_secretly_contains/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1173/)  
 **代码**: [https://github.com/Trae1ounG](https://github.com/Trae1ounG)  

@@ -13,8 +13,12 @@ tags:
   - "检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/finelip_clip_long_text_fine_grained/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineLIP: Extending CLIP's Reach via Fine-Grained Alignment with Longer Text Inputs
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/finelip_clip_long_text_fine_grained/](https://papernotes.org/CVPR2025/image_generation/finelip_clip_long_text_fine_grained/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.01916](https://arxiv.org/abs/2504.01916)  
 **代码**: [https://github.com/tiiuae/FineLIP](https://github.com/tiiuae/FineLIP)  

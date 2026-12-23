@@ -14,8 +14,12 @@ tags:
   - "DDPG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/analysis_of_approximate_linear_programming_solution_to_markov_decision_problem_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analysis of Approximate Linear Programming Solution to Markov Decision Problem with Log Barrier Function
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/analysis_of_approximate_linear_programming_solution_to_markov_decision_problem_w/](https://papernotes.org/ICLR2026/reinforcement_learning/analysis_of_approximate_linear_programming_solution_to_markov_decision_problem_w/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Gy83NOlS8f](https://openreview.net/forum?id=Gy83NOlS8f)  
 **代码**: 待确认  

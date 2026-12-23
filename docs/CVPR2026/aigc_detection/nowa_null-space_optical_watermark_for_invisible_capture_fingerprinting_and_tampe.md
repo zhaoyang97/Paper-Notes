@@ -13,8 +13,12 @@ tags:
   - "端到端联合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NOWA: Null-space Optical Watermark for Invisible Capture Fingerprinting and Tamper Localization
 
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe/](https://papernotes.org/CVPR2026/aigc_detection/nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Vargas_NOWA_Null-space_Optical_Watermark_for_Invisible_Capture_Fingerprinting_and_Tamper_CVPR_2026_paper.html)  
 **代码**: 无  

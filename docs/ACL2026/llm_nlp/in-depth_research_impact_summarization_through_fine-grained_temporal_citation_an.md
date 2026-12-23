@@ -13,8 +13,12 @@ tags:
   - "LLM 评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-depth Research Impact Summarization through Fine-Grained Temporal Citation Analysis
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/](https://papernotes.org/ACL2026/llm_nlp/in-depth_research_impact_summarization_through_fine-grained_temporal_citation_an/)  
 **会议**: ACL2026  
 **arXiv**: [2505.14838](https://arxiv.org/abs/2505.14838)  
 **代码**: https://ukplab.github.io/acl2026-generating-impact-summaries  

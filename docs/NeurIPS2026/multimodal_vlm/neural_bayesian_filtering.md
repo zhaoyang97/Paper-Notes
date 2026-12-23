@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/neural_bayesian_filtering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Bayesian Filtering
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/neural_bayesian_filtering/](https://papernotes.org/NeurIPS2026/multimodal_vlm/neural_bayesian_filtering/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.03614](https://arxiv.org/abs/2510.03614)  
 **领域**: 多模态大模型  

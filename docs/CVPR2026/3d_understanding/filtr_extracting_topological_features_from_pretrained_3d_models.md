@@ -13,8 +13,12 @@ tags:
   - "DETR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/filtr_extracting_topological_features_from_pretrained_3d_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FILTR: Extracting Topological Features from Pretrained 3D Models
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/filtr_extracting_topological_features_from_pretrained_3d_models/](https://papernotes.org/CVPR2026/3d_understanding/filtr_extracting_topological_features_from_pretrained_3d_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Martinez_FILTR_Extracting_Topological_Features_from_Pretrained_3D_Models_CVPR_2026_paper.html)  
 **代码**: https://filtr-topology.github.io/  

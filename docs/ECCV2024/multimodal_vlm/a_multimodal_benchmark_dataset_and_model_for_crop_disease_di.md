@@ -13,8 +13,12 @@ tags:
   - "农业AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Multimodal Benchmark Dataset and Model for Crop Disease Diagnosis
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/](https://papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/)  
 **会议**: ECCV 2024  
 **arXiv**: [2503.06973](https://arxiv.org/abs/2503.06973)  
 **代码**: [https://github.com/UnicomAI/UnicomBenchmark/tree/main/CDDMBench](https://github.com/UnicomAI/UnicomBenchmark/tree/main/CDDMBench)  

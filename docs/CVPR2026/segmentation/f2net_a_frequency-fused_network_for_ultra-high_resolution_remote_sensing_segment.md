@@ -12,8 +12,12 @@ tags:
   - "梯度平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/f2net_a_frequency-fused_network_for_ultra-high_resolution_remote_sensing_segment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # F2Net: A Frequency-Fused Network for Ultra-High Resolution Remote Sensing Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/f2net_a_frequency-fused_network_for_ultra-high_resolution_remote_sensing_segment/](https://papernotes.org/CVPR2026/segmentation/f2net_a_frequency-fused_network_for_ultra-high_resolution_remote_sensing_segment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_F2Net_A_Frequency-Fused_Network_for_Ultra-High_Resolution_Remote_Sensing_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/easm002/F2Net  

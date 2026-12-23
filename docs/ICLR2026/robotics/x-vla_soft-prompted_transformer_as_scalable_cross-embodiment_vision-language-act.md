@@ -13,8 +13,12 @@ tags:
   - "机器人预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/x-vla_soft-prompted_transformer_as_scalable_cross-embodiment_vision-language-act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-VLA: Soft-Prompted Transformer as Scalable Cross-Embodiment Vision-Language-Action Model
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/x-vla_soft-prompted_transformer_as_scalable_cross-embodiment_vision-language-act/](https://papernotes.org/ICLR2026/robotics/x-vla_soft-prompted_transformer_as_scalable_cross-embodiment_vision-language-act/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kt51kZH4aG](https://openreview.net/forum?id=kt51kZH4aG)  
 **论文**: [项目主页](https://thu-air-dream.github.io/X-VLA/)  

@@ -13,8 +13,12 @@ tags:
   - "表征一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/there_is_no_vae_end-to-end_pixel-space_generative_modeling_via_self-supervised_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # There is No VAE: End-to-End Pixel-Space Generative Modeling via Self-Supervised Pre-Training
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/there_is_no_vae_end-to-end_pixel-space_generative_modeling_via_self-supervised_p/](https://papernotes.org/ICLR2026/image_generation/there_is_no_vae_end-to-end_pixel-space_generative_modeling_via_self-supervised_p/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HbUoKPIZmp](https://openreview.net/forum?id=HbUoKPIZmp)  
 **代码**: https://github.com/AMAP-ML/EPG  

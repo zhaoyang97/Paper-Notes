@@ -13,8 +13,12 @@ tags:
   - "WebGPU"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/high-fidelity_mobile_avatars_with_pruned_local_blendshapes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-Fidelity Mobile Avatars with Pruned Local Blendshapes
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/high-fidelity_mobile_avatars_with_pruned_local_blendshapes/](https://papernotes.org/CVPR2026/human_understanding/high-fidelity_mobile_avatars_with_pruned_local_blendshapes/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.01854](https://arxiv.org/abs/2605.01854)  
 **代码**: https://gapszju.github.io/webavatar/ (有)  

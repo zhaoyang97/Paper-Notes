@@ -13,8 +13,12 @@ tags:
   - "紧凑表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Compact Dynamic 3D Gaussian Representation for Real-Time Dynamic View Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/](https://papernotes.org/ECCV2024/3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.12897](https://arxiv.org/abs/2311.12897)  
 **代码**: [https://github.com/seoha-kim/Compact3D](https://github.com/seoha-kim/Compact3D)  

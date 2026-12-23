@@ -13,8 +13,12 @@ tags:
   - "道德基础理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/conceptcarve_dynamic_realization_of_evidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConceptCarve: Dynamic Realization of Evidence
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/conceptcarve_dynamic_realization_of_evidence/](https://papernotes.org/ACL2025/llm_nlp/conceptcarve_dynamic_realization_of_evidence/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.07228](https://arxiv.org/abs/2504.07228)  
 **代码**: 有 (数据集发布于 HuggingFace: ecaplan/conceptcarve)  

@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/edcflow_exploring_temporally_dense_difference_maps_for_event-based_optical_flow_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDCFlow: Exploring Temporally Dense Difference Maps for Event-based Optical Flow Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/edcflow_exploring_temporally_dense_difference_maps_for_event-based_optical_flow_/](https://papernotes.org/CVPR2025/video_understanding/edcflow_exploring_temporally_dense_difference_maps_for_event-based_optical_flow_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.03512](https://arxiv.org/abs/2506.03512)  
 **代码**: 无  

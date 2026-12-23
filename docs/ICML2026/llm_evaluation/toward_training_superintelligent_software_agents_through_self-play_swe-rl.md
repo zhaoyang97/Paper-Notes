@@ -13,8 +13,12 @@ tags:
   - "课程演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/toward_training_superintelligent_software_agents_through_self-play_swe-rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Training Superintelligent Software Agents through Self-Play SWE-RL
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/toward_training_superintelligent_software_agents_through_self-play_swe-rl/](https://papernotes.org/ICML2026/llm_evaluation/toward_training_superintelligent_software_agents_through_self-play_swe-rl/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.18552](https://arxiv.org/abs/2512.18552)  
 **代码**: 无  

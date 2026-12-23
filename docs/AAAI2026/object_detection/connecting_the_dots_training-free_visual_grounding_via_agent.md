@@ -13,8 +13,12 @@ tags:
   - "Open-Vocabulary Detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/connecting_the_dots_training-free_visual_grounding_via_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Connecting the Dots: Training-Free Visual Grounding via Agentic Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/connecting_the_dots_training-free_visual_grounding_via_agent/](https://papernotes.org/AAAI2026/object_detection/connecting_the_dots_training-free_visual_grounding_via_agent/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.19516](https://arxiv.org/abs/2511.19516)  
 **代码**: [https://github.com/loiqy/GroundingAgent](https://github.com/loiqy/GroundingAgent)  

@@ -13,8 +13,12 @@ tags:
   - "旋转位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/unic-adapter_unified_image-instruction_adapter_with_multi-modal_transformer_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNIC-Adapter: Unified Image-Instruction Adapter with Multi-modal Transformer for Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/unic-adapter_unified_image-instruction_adapter_with_multi-modal_transformer_for_/](https://papernotes.org/CVPR2025/image_generation/unic-adapter_unified_image-instruction_adapter_with_multi-modal_transformer_for_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.18928](https://arxiv.org/abs/2412.18928)  
 **代码**: 无  

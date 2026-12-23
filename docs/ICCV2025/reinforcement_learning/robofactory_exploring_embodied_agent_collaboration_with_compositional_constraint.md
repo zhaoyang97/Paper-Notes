@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/reinforcement_learning/robofactory_exploring_embodied_agent_collaboration_with_compositional_constraint/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboFactory: Exploring Embodied Agent Collaboration with Compositional Constraints
 
+**网页版**: [https://papernotes.org/ICCV2025/reinforcement_learning/robofactory_exploring_embodied_agent_collaboration_with_compositional_constraint/](https://papernotes.org/ICCV2025/reinforcement_learning/robofactory_exploring_embodied_agent_collaboration_with_compositional_constraint/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.16408](https://arxiv.org/abs/2503.16408)  
 **代码**: 无  

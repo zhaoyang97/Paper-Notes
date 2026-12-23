@@ -13,8 +13,12 @@ tags:
   - "cosine scheduler"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/adalrs_lossguided_adaptive_learning_rate_search_for_efficien/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaLRS: Loss-Guided Adaptive Learning Rate Search for Efficient Foundation Model Pretraining
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/adalrs_lossguided_adaptive_learning_rate_search_for_efficien/](https://papernotes.org/NeurIPS2025/multimodal_vlm/adalrs_lossguided_adaptive_learning_rate_search_for_efficien/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.13274](https://arxiv.org/abs/2506.13274)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Omni-MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/have-bench_hierarchical_audio-visual_evaluation_from_perception_to_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAVE-Bench: Hierarchical Audio-Visual Evaluation from Perception to Interaction
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/have-bench_hierarchical_audio-visual_evaluation_from_perception_to_interaction/](https://papernotes.org/CVPR2026/multimodal_vlm/have-bench_hierarchical_audio-visual_evaluation_from_perception_to_interaction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_HAVE-Bench_Hierarchical_Audio-Visual_Evaluation_from_Perception_to_Interaction_CVPR_2026_paper.html)  
 **代码**: 未公开（论文称将释出统一评测工具包，正文未给链接 ⚠️ 以原文为准）  

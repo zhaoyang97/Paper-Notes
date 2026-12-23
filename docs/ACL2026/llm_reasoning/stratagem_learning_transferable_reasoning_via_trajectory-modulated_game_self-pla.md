@@ -13,8 +13,12 @@ tags:
   - "代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/stratagem_learning_transferable_reasoning_via_trajectory-modulated_game_self-pla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stratagem: Learning Transferable Reasoning via Trajectory-Modulated Game Self-Play
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/stratagem_learning_transferable_reasoning_via_trajectory-modulated_game_self-pla/](https://papernotes.org/ACL2026/llm_reasoning/stratagem_learning_transferable_reasoning_via_trajectory-modulated_game_self-pla/)  
 **会议**: ACL2026  
 **arXiv**: [2604.17696](https://arxiv.org/abs/2604.17696)  
 **代码**: https://github.com/ydyyyy/Stratagem  

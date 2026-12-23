@@ -13,8 +13,12 @@ tags:
   - "移动端渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Stippling: Efficient Sorting-Free 3D Gaussian Rendering through Hybrid Sampling and Spatiotemporal Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s/](https://papernotes.org/ICLR2027/3d_reconstruction/gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38488](https://arxiv.org/abs/2609.38488)  
 **OpenReview**: [https://openreview.net/forum?id=QeRq8zo3fu](https://openreview.net/forum?id=QeRq8zo3fu)  

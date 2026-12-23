@@ -7,7 +7,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/solving_parameter-robust_avoid_problems_with_unknown_feasibility_using_reinforce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Parameter-Robust Avoid Problems with Unknown Feasibility using Reinforcement Learning
+
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/solving_parameter-robust_avoid_problems_with_unknown_feasibility_using_reinforce/](https://papernotes.org/ICLR2026/reinforcement_learning/solving_parameter-robust_avoid_problems_with_unknown_feasibility_using_reinforce/)  
 
 ## 元信息
 - **会议**: ICLR 2026

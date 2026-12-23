@@ -13,8 +13,12 @@ tags:
   - "Weighted-REINFORCE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/the_surprising_effectiveness_of_negative_reinforcement_in_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Surprising Effectiveness of Negative Reinforcement in LLM Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/the_surprising_effectiveness_of_negative_reinforcement_in_llm_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/the_surprising_effectiveness_of_negative_reinforcement_in_llm_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01347](https://arxiv.org/abs/2506.01347)  
 **代码**: [GitHub](https://github.com/TianHongZXY/RLVR-Decomposed)  

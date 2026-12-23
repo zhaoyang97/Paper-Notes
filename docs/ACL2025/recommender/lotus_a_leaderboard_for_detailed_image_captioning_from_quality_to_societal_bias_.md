@@ -13,8 +13,12 @@ tags:
   - "评估基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/recommender/lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LOTUS: A Leaderboard for Detailed Image Captioning from Quality to Societal Bias and User Preferences
 
+**网页版**: [https://papernotes.org/ACL2025/recommender/lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_/](https://papernotes.org/ACL2025/recommender/lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.19362](https://arxiv.org/abs/2507.19362)  
 **代码**: [https://huggingface.co/spaces/nvidia/lotus-vlm-bias-leaderboard](https://huggingface.co/spaces/nvidia/lotus-vlm-bias-leaderboard) (有，Leaderboard)  

@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/beyond_transcripts_a_renewed_perspective_on_audio_chaptering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Transcripts: A Renewed Perspective on Audio Chaptering
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/beyond_transcripts_a_renewed_perspective_on_audio_chaptering/](https://papernotes.org/ACL2026/audio_speech/beyond_transcripts_a_renewed_perspective_on_audio_chaptering/)  
 **会议**: ACL2026  
 **arXiv**: [2602.08979](https://arxiv.org/abs/2602.08979)  
 **代码**: 有，论文声明发布 chunkseg 评测包、AudioSeg 模型和 YTSeg 附加标注，缓存未保留具体链接  

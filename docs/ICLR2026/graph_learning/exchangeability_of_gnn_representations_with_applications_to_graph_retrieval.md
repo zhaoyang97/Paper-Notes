@@ -13,8 +13,12 @@ tags:
   - "图检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/exchangeability_of_gnn_representations_with_applications_to_graph_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exchangeability of GNN Representations with Applications to Graph Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/exchangeability_of_gnn_representations_with_applications_to_graph_retrieval/](https://papernotes.org/ICLR2026/graph_learning/exchangeability_of_gnn_representations_with_applications_to_graph_retrieval/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HQcCd0laFq](https://openreview.net/forum?id=HQcCd0laFq)  
 **代码**: [https://rebrand.ly/graphhash](https://rebrand.ly/graphhash)  

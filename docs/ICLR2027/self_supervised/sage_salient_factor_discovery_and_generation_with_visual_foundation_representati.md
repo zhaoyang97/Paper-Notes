@@ -13,8 +13,12 @@ tags:
   - "条件流匹配生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGE: Salient Factor Discovery and Generation with Visual Foundation Representations
 
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/](https://papernotes.org/ICLR2027/self_supervised/sage_salient_factor_discovery_and_generation_with_visual_foundation_representati/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39635](https://arxiv.org/abs/2609.39635)  
 **OpenReview**: [https://openreview.net/forum?id=m440IhB0kZ](https://openreview.net/forum?id=m440IhB0kZ)  

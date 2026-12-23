@@ -13,8 +13,12 @@ tags:
   - "FPGA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/neuronspark-vision_parameter-matched_spiking_visual_towers_for_frozen_multimodal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuronSpark-Vision: Parameter-Matched Spiking Visual Towers for Frozen Multimodal Models
 
+**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/neuronspark-vision_parameter-matched_spiking_visual_towers_for_frozen_multimodal/](https://papernotes.org/AAAI2027/multimodal_vlm/neuronspark-vision_parameter-matched_spiking_visual_towers_for_frozen_multimodal/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.06681](https://arxiv.org/abs/2612.06681)  
 **领域**: 多模态VLM  

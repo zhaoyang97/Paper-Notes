@@ -14,8 +14,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/idea_enhancing_the_rule_learning_ability_of_large_language_model_agent_through_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing the Rule Learning Ability of Large Language Model Agent through Induction, Deduction, and Abduction
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/idea_enhancing_the_rule_learning_ability_of_large_language_model_agent_through_i/](https://papernotes.org/ACL2025/llm_nlp/idea_enhancing_the_rule_learning_ability_of_large_language_model_agent_through_i/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.10455](https://arxiv.org/abs/2408.10455)  
 **代码**: [https://github.com/KaiyuHe998/RULEARN_IDEA](https://github.com/KaiyuHe998/RULEARN_IDEA)  

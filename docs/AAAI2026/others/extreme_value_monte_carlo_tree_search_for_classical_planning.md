@@ -14,8 +14,12 @@ tags:
   - "Full Bellman Backup"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/extreme_value_monte_carlo_tree_search_for_classical_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extreme Value Monte Carlo Tree Search for Classical Planning
 
+**网页版**: [https://papernotes.org/AAAI2026/others/extreme_value_monte_carlo_tree_search_for_classical_planning/](https://papernotes.org/AAAI2026/others/extreme_value_monte_carlo_tree_search_for_classical_planning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2405.18248](https://arxiv.org/abs/2405.18248)  
 **代码**: [https://github.com/guicho271828/pyperplan-mcts](https://github.com/guicho271828/pyperplan-mcts)  

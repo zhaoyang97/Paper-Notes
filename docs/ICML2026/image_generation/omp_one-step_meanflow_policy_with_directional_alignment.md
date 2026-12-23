@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/omp_one-step_meanflow_policy_with_directional_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMP: One-step Meanflow Policy with Directional Alignment
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/omp_one-step_meanflow_policy_with_directional_alignment/](https://papernotes.org/ICML2026/image_generation/omp_one-step_meanflow_policy_with_directional_alignment/)  
 **会议**: ICML2026  
 **arXiv**: [2512.19347](https://arxiv.org/abs/2512.19347)  
 **代码**: 待确认  

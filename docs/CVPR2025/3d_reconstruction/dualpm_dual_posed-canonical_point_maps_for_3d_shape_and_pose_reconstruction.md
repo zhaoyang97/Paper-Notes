@@ -7,7 +7,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_posed-canonical_point_maps_for_3d_shape_and_pose_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualPM: Dual Posed-Canonical Point Maps for 3D Shape and Pose Reconstruction
+
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_posed-canonical_point_maps_for_3d_shape_and_pose_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/dualpm_dual_posed-canonical_point_maps_for_3d_shape_and_pose_reconstruction/)  
 
 ## 一句话总结
 

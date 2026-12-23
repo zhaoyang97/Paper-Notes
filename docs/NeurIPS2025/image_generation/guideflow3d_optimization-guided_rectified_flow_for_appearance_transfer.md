@@ -13,8 +13,12 @@ tags:
   - "part-aware loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/guideflow3d_optimization-guided_rectified_flow_for_appearance_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuideFlow3D: Optimization-Guided Rectified Flow For Appearance Transfer
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/guideflow3d_optimization-guided_rectified_flow_for_appearance_transfer/](https://papernotes.org/NeurIPS2025/image_generation/guideflow3d_optimization-guided_rectified_flow_for_appearance_transfer/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16136](https://arxiv.org/abs/2510.16136)  
 **代码**: [项目页面](https://sayands.github.io/guideflow3d)  

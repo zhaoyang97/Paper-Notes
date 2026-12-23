@@ -13,8 +13,12 @@ tags:
   - "4D物体问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/4dbench_benchmarking_multimodal_large_language_models_for_4d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4D-Bench: Benchmarking Multi-modal Large Language Models for 4D Object Understanding
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/4dbench_benchmarking_multimodal_large_language_models_for_4d/](https://papernotes.org/ICCV2025/video_understanding/4dbench_benchmarking_multimodal_large_language_models_for_4d/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.17827](https://arxiv.org/abs/2503.17827)  
 **代码**: [https://4dbench.github.io/](https://4dbench.github.io/)  

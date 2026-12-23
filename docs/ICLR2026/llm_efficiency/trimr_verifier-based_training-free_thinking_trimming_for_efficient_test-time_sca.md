@@ -13,8 +13,12 @@ tags:
   - "在线推理系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/trimr_verifier-based_training-free_thinking_trimming_for_efficient_test-time_sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrimR：基于验证器、免训练的思维裁剪，用于高效测试时扩展
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/trimr_verifier-based_training-free_thinking_trimming_for_efficient_test-time_sca/](https://papernotes.org/ICLR2026/llm_efficiency/trimr_verifier-based_training-free_thinking_trimming_for_efficient_test-time_sca/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ofEkphaqg7](https://openreview.net/forum?id=ofEkphaqg7)  
 **代码**: 无  

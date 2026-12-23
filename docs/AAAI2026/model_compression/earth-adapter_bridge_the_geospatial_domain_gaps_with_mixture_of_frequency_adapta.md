@@ -13,8 +13,12 @@ tags:
   - "伪影缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/earth-adapter_bridge_the_geospatial_domain_gaps_with_mixture_of_frequency_adapta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Earth-Adapter: Bridge Geospatial Domain Gaps with Mixture of Frequency Adaptation
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/earth-adapter_bridge_the_geospatial_domain_gaps_with_mixture_of_frequency_adapta/](https://papernotes.org/AAAI2026/model_compression/earth-adapter_bridge_the_geospatial_domain_gaps_with_mixture_of_frequency_adapta/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.06220](https://arxiv.org/abs/2504.06220)  
 **代码**: [有](https://github.com/VisionXLab/Earth-Adapter)  

@@ -13,8 +13,12 @@ tags:
   - "内部特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/logical_consistency_as_a_bridge_improving_llm_hallucination_detection_via_label_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Logical Consistency as a Bridge: Improving LLM Hallucination Detection via Label Constraint Modeling between Responses and Self-Judgments
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/logical_consistency_as_a_bridge_improving_llm_hallucination_detection_via_label_/](https://papernotes.org/ACL2026/hallucination/logical_consistency_as_a_bridge_improving_llm_hallucination_detection_via_label_/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.03971](https://arxiv.org/abs/2605.03971)  
 **代码**: https://summerrice.github.io/LaaB (项目主页)  

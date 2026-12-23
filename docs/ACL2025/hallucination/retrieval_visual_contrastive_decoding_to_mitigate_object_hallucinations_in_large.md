@@ -13,8 +13,12 @@ tags:
   - "plug-and-play"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/retrieval_visual_contrastive_decoding_to_mitigate_object_hallucinations_in_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval Visual Contrastive Decoding to Mitigate Object Hallucinations in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/retrieval_visual_contrastive_decoding_to_mitigate_object_hallucinations_in_large/](https://papernotes.org/ACL2025/hallucination/retrieval_visual_contrastive_decoding_to_mitigate_object_hallucinations_in_large/)  
 **会议**: ACL2025  
 **arXiv**: [2505.20569](https://arxiv.org/abs/2505.20569)  
 **作者**: Jihoon Lee, Min Song (Yonsei University, Onoma AI)

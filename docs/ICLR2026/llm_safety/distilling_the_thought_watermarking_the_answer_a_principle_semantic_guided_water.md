@@ -14,8 +14,12 @@ tags:
   - "可追溯性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling the Thought, Watermarking the Answer: A Principle Semantic Guided Watermark for Reasoning Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/](https://papernotes.org/ICLR2026/llm_safety/distilling_the_thought_watermarking_the_answer_a_principle_semantic_guided_water/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T6NVogsXCZ](https://openreview.net/forum?id=T6NVogsXCZ)  
 **代码**: 论文称已开源（"source code is available here"），仓库链接见原文  

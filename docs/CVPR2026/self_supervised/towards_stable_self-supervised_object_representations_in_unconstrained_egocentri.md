@@ -13,8 +13,12 @@ tags:
   - "深度正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/towards_stable_self-supervised_object_representations_in_unconstrained_egocentri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Stable Self-Supervised Object Representations in Unconstrained Egocentric Video
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/towards_stable_self-supervised_object_representations_in_unconstrained_egocentri/](https://papernotes.org/CVPR2026/self_supervised/towards_stable_self-supervised_object_representations_in_unconstrained_egocentri/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Towards_Stable_Self-Supervised_Object_Representations_in_Unconstrained_Egocentric_Video_CVPR_2026_paper.html)  
 **领域**: 自监督 / 表示学习  

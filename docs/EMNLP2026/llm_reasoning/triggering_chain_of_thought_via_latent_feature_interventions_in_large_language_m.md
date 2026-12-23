@@ -12,8 +12,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Triggering Chain-of-Thought via Latent Feature Interventions in Large Language Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/](https://papernotes.org/EMNLP2026/llm_reasoning/triggering_chain_of_thought_via_latent_feature_interventions_in_large_language_m/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.102/)  
 **代码**: [https://github.com/Zhenghao-He/LatentCoT](https://github.com/Zhenghao-He/LatentCoT)  

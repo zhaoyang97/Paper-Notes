@@ -13,8 +13,12 @@ tags:
   - "推理能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/differential_fine-tuning_large_language_models_towards_better_diverse_reasoning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differential Fine-Tuning Large Language Models Towards Better Diverse Reasoning Abilities
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/differential_fine-tuning_large_language_models_towards_better_diverse_reasoning_/](https://papernotes.org/ICLR2026/llm_nlp/differential_fine-tuning_large_language_models_towards_better_diverse_reasoning_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aIhn4GhTBW](https://openreview.net/forum?id=aIhn4GhTBW)  
 **代码**: 待确认  

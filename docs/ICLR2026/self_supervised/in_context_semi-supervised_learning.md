@@ -13,8 +13,12 @@ tags:
   - "谱表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/in_context_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In Context Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/in_context_semi-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/in_context_semi-supervised_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lqrpmqrTnH](https://openreview.net/forum?id=lqrpmqrTnH)  
 **代码**: https://github.com/Jason-fan20/ICL_Semi  

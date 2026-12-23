@@ -13,8 +13,12 @@ tags:
   - "运动感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/radarmp_motion_perception_for_4d_mmwave_radar_in_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RadarMP: Motion Perception for 4D mmWave Radar in Autonomous Driving
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/radarmp_motion_perception_for_4d_mmwave_radar_in_autonomous_driving/](https://papernotes.org/AAAI2026/autonomous_driving/radarmp_motion_perception_for_4d_mmwave_radar_in_autonomous_driving/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12117](https://arxiv.org/abs/2511.12117)  
 **代码**: [github.com/chengrui7/RadarMP](https://github.com/chengrui7/RadarMP)  

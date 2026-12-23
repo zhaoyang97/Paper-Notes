@@ -14,8 +14,12 @@ tags:
   - "DyTC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/casspec_cascade_adaptive_selfspeculative_decoding_for_onthef/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAS-Spec: Cascade Adaptive Self-Speculative Decoding for On-the-Fly Lossless Inference Acceleration of LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/casspec_cascade_adaptive_selfspeculative_decoding_for_onthef/](https://papernotes.org/NeurIPS2025/model_compression/casspec_cascade_adaptive_selfspeculative_decoding_for_onthef/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26843](https://arxiv.org/abs/2510.26843)  
 **代码**: 已提交（开源）  

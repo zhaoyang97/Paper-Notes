@@ -14,8 +14,12 @@ tags:
   - "OOD 泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/i2mole_interaction-aware_invariant_molecular_learning_for_generalizable_property/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I2Mole: Interaction-aware Invariant Molecular Learning for Generalizable Drug-Drug Interaction Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/i2mole_interaction-aware_invariant_molecular_learning_for_generalizable_property/](https://papernotes.org/ICLR2026/computational_biology/i2mole_interaction-aware_invariant_molecular_learning_for_generalizable_property/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IqwF00TCmf](https://openreview.net/forum?id=IqwF00TCmf)  
 **代码**: [https://anonymous.4open.science/r/I2Mol-C616](https://anonymous.4open.science/r/I2Mol-C616)  

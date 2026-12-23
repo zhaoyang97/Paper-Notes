@@ -14,8 +14,12 @@ tags:
   - "锐度感知最小化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/zeroth-order_optimization_finds_flat_minima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zeroth-Order Optimization Finds Flat Minima
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/zeroth-order_optimization_finds_flat_minima/](https://papernotes.org/NeurIPS2025/reinforcement_learning/zeroth-order_optimization_finds_flat_minima/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05454](https://arxiv.org/abs/2506.05454)  
 **作者**: Liang Zhang (ETH Zurich / MPI-IS), Bingcong Li (ETH Zurich), Kiran Koshy Thekumparampil (Amazon), Sewoong Oh (UW), Michael Muehlebach (MPI-IS), Niao He (ETH Zurich)  

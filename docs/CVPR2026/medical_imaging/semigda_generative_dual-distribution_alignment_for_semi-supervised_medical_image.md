@@ -13,8 +13,12 @@ tags:
   - "一致性学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemiGDA: Generative Dual-distribution Alignment for Semi-Supervised Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/](https://papernotes.org/CVPR2026/medical_imaging/semigda_generative_dual-distribution_alignment_for_semi-supervised_medical_image/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.23274](https://arxiv.org/abs/2604.23274)  
 **代码**: https://github.com/taozh2017/SemiGDA (有)  

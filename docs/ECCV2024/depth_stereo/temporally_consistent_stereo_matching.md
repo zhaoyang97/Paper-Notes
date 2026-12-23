@@ -13,8 +13,12 @@ tags:
   - "视频立体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TC-Stereo: Temporally Consistent Stereo Matching
 
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/](https://papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.11950](https://arxiv.org/abs/2407.11950)  
 **代码**: [GitHub](https://github.com/jiaxiZeng/Temporally-Consistent-Stereo-Matching)  

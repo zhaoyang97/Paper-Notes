@@ -15,8 +15,12 @@ tags:
   - "ASR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llm_as_effective_streaming_processor_bridging_streaming-batch_mismatches_with_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM as Effective Streaming Processor: Bridging Streaming-Batch Mismatches with Group Position Encoding
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llm_as_effective_streaming_processor_bridging_streaming-batch_mismatches_with_gr/](https://papernotes.org/ACL2025/llm_nlp/llm_as_effective_streaming_processor_bridging_streaming-batch_mismatches_with_gr/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.16983](https://arxiv.org/abs/2505.16983)  
 **代码**: [https://github.com/EIT-NLP/StreamingLLM](https://github.com/EIT-NLP/StreamingLLM)  

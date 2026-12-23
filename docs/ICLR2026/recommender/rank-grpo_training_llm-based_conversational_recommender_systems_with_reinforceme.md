@@ -13,8 +13,12 @@ tags:
   - "行为克隆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/rank-grpo_training_llm-based_conversational_recommender_systems_with_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rank-GRPO: Training LLM-based Conversational Recommender Systems with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/rank-grpo_training_llm-based_conversational_recommender_systems_with_reinforceme/](https://papernotes.org/ICLR2026/recommender/rank-grpo_training_llm-based_conversational_recommender_systems_with_reinforceme/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Xgw2D9cALS](https://openreview.net/forum?id=Xgw2D9cALS)  
 **代码**: https://github.com/yaochenzhu/Rank-GRPO  

@@ -13,8 +13,12 @@ tags:
   - "cycle consistency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/bootstrap_your_generator_unpaired_visual_editing_with_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrap Your Generator: Unpaired Visual Editing with Flow Matching
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/bootstrap_your_generator_unpaired_visual_editing_with_flow_matching/](https://papernotes.org/ICML2026/image_generation/bootstrap_your_generator_unpaired_visual_editing_with_flow_matching/)  
 **会议**: ICML2026  
 **arXiv**: [2606.03911](https://arxiv.org/abs/2606.03911)  
 **代码**: https://research.nvidia.com/labs/par/byg/ (项目页)  

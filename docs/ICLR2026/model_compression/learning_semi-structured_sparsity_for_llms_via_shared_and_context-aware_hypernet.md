@@ -13,8 +13,12 @@ tags:
   - "特征离群点正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/learning_semi-structured_sparsity_for_llms_via_shared_and_context-aware_hypernet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Semi-Structured Sparsity for LLMs via Shared and Context-Aware Hypernetwork
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/learning_semi-structured_sparsity_for_llms_via_shared_and_context-aware_hypernet/](https://papernotes.org/ICLR2026/model_compression/learning_semi-structured_sparsity_for_llms_via_shared_and_context-aware_hypernet/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lqjQs2lVNm](https://openreview.net/forum?id=lqjQs2lVNm)  
 **代码**: [https://github.com/futuresun912/HyperPrune](https://github.com/futuresun912/HyperPrune)  

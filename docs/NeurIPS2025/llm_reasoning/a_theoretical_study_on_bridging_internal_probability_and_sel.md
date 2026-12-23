@@ -13,8 +13,12 @@ tags:
   - "LLM Reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/a_theoretical_study_on_bridging_internal_probability_and_sel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Theoretical Study on Bridging Internal Probability and Self-Consistency for LLM Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/a_theoretical_study_on_bridging_internal_probability_and_sel/](https://papernotes.org/NeurIPS2025/llm_reasoning/a_theoretical_study_on_bridging_internal_probability_and_sel/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.15444](https://arxiv.org/abs/2510.15444)  
 **代码**: [https://wnjxyk.github.io/RPC](https://wnjxyk.github.io/RPC)  

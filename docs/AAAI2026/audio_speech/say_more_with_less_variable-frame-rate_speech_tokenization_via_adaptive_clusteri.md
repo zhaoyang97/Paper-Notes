@@ -13,8 +13,12 @@ tags:
   - "speech language model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/say_more_with_less_variable-frame-rate_speech_tokenization_via_adaptive_clusteri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Say More with Less: Variable-Frame-Rate Speech Tokenization via Adaptive Clustering and Implicit Duration Coding
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/say_more_with_less_variable-frame-rate_speech_tokenization_via_adaptive_clusteri/](https://papernotes.org/AAAI2026/audio_speech/say_more_with_less_variable-frame-rate_speech_tokenization_via_adaptive_clusteri/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.04685](https://arxiv.org/abs/2509.04685)  
 **代码**: [VARSTok](https://zhengrachel.github.io/VARSTok)  

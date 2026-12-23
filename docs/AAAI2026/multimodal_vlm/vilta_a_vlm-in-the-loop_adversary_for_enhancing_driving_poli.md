@@ -13,8 +13,12 @@ tags:
   - "驾驶策略鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/vilta_a_vlm-in-the-loop_adversary_for_enhancing_driving_poli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VILTA: A VLM-in-the-Loop Adversary for Enhancing Driving Policy Robustness
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/vilta_a_vlm-in-the-loop_adversary_for_enhancing_driving_poli/](https://papernotes.org/AAAI2026/multimodal_vlm/vilta_a_vlm-in-the-loop_adversary_for_enhancing_driving_poli/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.12672](https://arxiv.org/abs/2601.12672)  
 **代码**: 无  

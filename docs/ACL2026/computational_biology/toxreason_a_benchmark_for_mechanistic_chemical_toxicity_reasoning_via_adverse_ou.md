@@ -13,8 +13,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/computational_biology/toxreason_a_benchmark_for_mechanistic_chemical_toxicity_reasoning_via_adverse_ou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToxReason: A Benchmark for Mechanistic Chemical Toxicity Reasoning via Adverse Outcome Pathway
 
+**网页版**: [https://papernotes.org/ACL2026/computational_biology/toxreason_a_benchmark_for_mechanistic_chemical_toxicity_reasoning_via_adverse_ou/](https://papernotes.org/ACL2026/computational_biology/toxreason_a_benchmark_for_mechanistic_chemical_toxicity_reasoning_via_adverse_ou/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.06264](https://arxiv.org/abs/2604.06264)  
 **代码**: 无  

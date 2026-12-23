@@ -13,8 +13,12 @@ tags:
   - "identity preservation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/magref_masked_guidance_for_any-reference_video_generation_with_subject_disentang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAGREF: Masked Guidance for Any-Reference Video Generation with Subject Disentanglement
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/magref_masked_guidance_for_any-reference_video_generation_with_subject_disentang/](https://papernotes.org/ICLR2026/video_generation/magref_masked_guidance_for_any-reference_video_generation_with_subject_disentang/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Nbl43eAVaE](https://openreview.net/forum?id=Nbl43eAVaE)  
 **代码**: 待确认（补充材料含 demo）  

@@ -13,8 +13,12 @@ tags:
   - "多模态脑架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/beyond_brain_decoding_visualsemantic_reconstructions_to_ment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Brain Decoding: Visual-Semantic Reconstructions to Mental Creation Extension Based on fMRI
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/beyond_brain_decoding_visualsemantic_reconstructions_to_ment/](https://papernotes.org/ICCV2025/medical_imaging/beyond_brain_decoding_visualsemantic_reconstructions_to_ment/)  
 **会议**: ICCV 2025  
 **CVF**: [论文页面](https://openaccess.thecvf.com/content/ICCV2025/html/Jing_Beyond_Brain_Decoding_Visual-Semantic_Reconstructions_to_Mental_Creation_Extension_Based_ICCV_2025_paper.html) / [PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Jing_Beyond_Brain_Decoding_Visual-Semantic_Reconstructions_to_Mental_Creation_Extension_Based_ICCV_2025_paper.pdf)  
 **代码**: 无公开代码  

@@ -13,8 +13,12 @@ tags:
   - "探针分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/does_object_binding_naturally_emerge_in_large_pretrained_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Object Binding Naturally Emerge in Large Pretrained Vision Transformers?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/does_object_binding_naturally_emerge_in_large_pretrained_vision_transformers/](https://papernotes.org/NeurIPS2025/llm_pretraining/does_object_binding_naturally_emerge_in_large_pretrained_vision_transformers/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.24709](https://arxiv.org/abs/2510.24709)  
 **代码**: [GitHub](https://github.com/liyihao0302/vit-object-binding)  

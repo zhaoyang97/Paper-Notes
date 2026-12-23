@@ -13,8 +13,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/posebh_prototypical_multi-dataset_training_beyond_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseBH: Prototypical Multi-Dataset Training Beyond Human Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/posebh_prototypical_multi-dataset_training_beyond_human_pose_estimation/](https://papernotes.org/CVPR2025/human_understanding/posebh_prototypical_multi-dataset_training_beyond_human_pose_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.17475](https://arxiv.org/abs/2505.17475)  
 **代码**: [https://github.com/uyoung-jeong/PoseBH](https://github.com/uyoung-jeong/PoseBH)  

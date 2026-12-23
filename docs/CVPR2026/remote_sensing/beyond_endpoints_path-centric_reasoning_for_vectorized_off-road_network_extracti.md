@@ -13,8 +13,12 @@ tags:
   - "遥感影像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/beyond_endpoints_path-centric_reasoning_for_vectorized_off-road_network_extracti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Endpoints: Path-Centric Reasoning for Vectorized Off-Road Network Extraction
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/beyond_endpoints_path-centric_reasoning_for_vectorized_off-road_network_extracti/](https://papernotes.org/CVPR2026/remote_sensing/beyond_endpoints_path-centric_reasoning_for_vectorized_off-road_network_extracti/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guan_Beyond_Endpoints_Path-Centric_Reasoning_for_Vectorized_Off-Road_Network_Extraction_CVPR_2026_paper.html)  
 **代码**: 有（论文声明随数据集一起开源，仓库地址见论文）  

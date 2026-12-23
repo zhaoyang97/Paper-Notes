@@ -13,8 +13,12 @@ tags:
   - "信息瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/frequency-balanced_retinal_representation_learning_with_mutual_information_regul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency-Balanced Retinal Representation Learning with Mutual Information Regularization
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/frequency-balanced_retinal_representation_learning_with_mutual_information_regul/](https://papernotes.org/ICLR2026/medical_imaging/frequency-balanced_retinal_representation_learning_with_mutual_information_regul/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=K5tcKEQaUr](https://openreview.net/forum?id=K5tcKEQaUr)  
 **代码**: 待确认  

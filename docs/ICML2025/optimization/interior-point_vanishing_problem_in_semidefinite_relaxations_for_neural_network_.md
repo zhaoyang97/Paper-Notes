@@ -14,8 +14,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/interior-point_vanishing_problem_in_semidefinite_relaxations_for_neural_network_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interior-Point Vanishing Problem in Semidefinite Relaxations for Neural Network Verification
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/interior-point_vanishing_problem_in_semidefinite_relaxations_for_neural_network_/](https://papernotes.org/ICML2025/optimization/interior-point_vanishing_problem_in_semidefinite_relaxations_for_neural_network_/)  
 **会议**: ICML2025  
 **arXiv**: [2506.10269](https://arxiv.org/abs/2506.10269)  
 **代码**: 未公开  

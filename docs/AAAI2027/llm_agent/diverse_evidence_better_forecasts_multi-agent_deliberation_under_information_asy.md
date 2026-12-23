@@ -13,8 +13,12 @@ tags:
   - "概率校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/diverse_evidence_better_forecasts_multi-agent_deliberation_under_information_asy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverse Evidence, Better Forecasts: Multi-Agent Deliberation Under Information Asymmetry
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_agent/diverse_evidence_better_forecasts_multi-agent_deliberation_under_information_asy/](https://papernotes.org/AAAI2027/llm_agent/diverse_evidence_better_forecasts_multi-agent_deliberation_under_information_asy/)  
 **会议**: AAAI 2027（作者自报录用）  
 **arXiv**: [2607.01661](https://arxiv.org/abs/2607.01661)  
 **领域**: LLM Agent  

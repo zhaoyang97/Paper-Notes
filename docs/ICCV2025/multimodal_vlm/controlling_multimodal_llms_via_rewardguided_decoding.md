@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/controlling_multimodal_llms_via_rewardguided_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controlling Multimodal LLMs via Reward-guided Decoding
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/controlling_multimodal_llms_via_rewardguided_decoding/](https://papernotes.org/ICCV2025/multimodal_vlm/controlling_multimodal_llms_via_rewardguided_decoding/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.11616](https://arxiv.org/abs/2508.11616)  
 **代码**: 无  

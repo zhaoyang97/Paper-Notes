@@ -13,8 +13,12 @@ tags:
   - "流式预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/progressive_guessing_to_fixed_point_rethinking_human_motion_prediction_with_deep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Guessing to Fixed Point: Rethinking Human Motion Prediction with Deep Equilibrium Models
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/progressive_guessing_to_fixed_point_rethinking_human_motion_prediction_with_deep/](https://papernotes.org/CVPR2026/human_understanding/progressive_guessing_to_fixed_point_rethinking_human_motion_prediction_with_deep/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Progressive_Guessing_to_Fixed_Point_Rethinking_Human_Motion_Prediction_with_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "efficient fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/mastering_negation_boosting_grounding_models_via_grouped_opposition-based_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mastering Negation: Boosting Grounding Models via Grouped Opposition-Based Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/mastering_negation_boosting_grounding_models_via_grouped_opposition-based_learni/](https://papernotes.org/CVPR2025/multimodal_vlm/mastering_negation_boosting_grounding_models_via_grouped_opposition-based_learni/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12606](https://arxiv.org/abs/2603.12606)  
 **代码**: 待确认  

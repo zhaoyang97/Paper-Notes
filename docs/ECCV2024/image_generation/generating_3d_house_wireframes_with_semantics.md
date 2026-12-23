@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/generating_3d_house_wireframes_with_semantics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating 3D House Wireframes with Semantics
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/generating_3d_house_wireframes_with_semantics/](https://papernotes.org/ECCV2024/image_generation/generating_3d_house_wireframes_with_semantics/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12267](https://arxiv.org/abs/2407.12267)  
 **代码**: [有](https://vcc.tech/research/2024/3DWire)  

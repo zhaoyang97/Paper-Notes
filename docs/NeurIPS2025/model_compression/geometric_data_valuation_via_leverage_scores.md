@@ -13,8 +13,12 @@ tags:
   - "实验设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/geometric_data_valuation_via_leverage_scores/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Data Valuation via Leverage Scores
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/geometric_data_valuation_via_leverage_scores/](https://papernotes.org/NeurIPS2025/model_compression/geometric_data_valuation_via_leverage_scores/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02100](https://arxiv.org/abs/2511.02100)  
 **代码**: [GitHub](https://github.com/rodrgo/geosh)  

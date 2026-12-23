@@ -13,8 +13,12 @@ tags:
   - "实时全局光照"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GHPT: Real-Time Relightable Gaussian Splatting using Hybrid Path Tracing
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/](https://papernotes.org/CVPR2026/3d_reconstruction/ghpt_real-time_relightable_gaussian_splatting_using_hybrid_path_tracing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bo_GHPT_Real-Time_Relightable_Gaussian_Splatting_using_Hybrid_Path_Tracing_CVPR_2026_paper.html)  
 **代码**: 无  

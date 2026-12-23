@@ -13,8 +13,12 @@ tags:
   - "波动方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/neuro-spectral_architectures_for_causal_physics-informed_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neuro-Spectral Architectures for Causal Physics-Informed Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/neuro-spectral_architectures_for_causal_physics-informed_networks/](https://papernotes.org/NeurIPS2025/physics/neuro-spectral_architectures_for_causal_physics-informed_networks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.04966](https://arxiv.org/abs/2509.04966)  
 **代码**: [https://github.com/arthur-bizzi/neusa](https://github.com/arthur-bizzi/neusa)  

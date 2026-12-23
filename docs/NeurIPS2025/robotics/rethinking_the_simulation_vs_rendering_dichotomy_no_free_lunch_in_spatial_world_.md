@@ -13,8 +13,12 @@ tags:
   - "具身AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/rethinking_the_simulation_vs_rendering_dichotomy_no_free_lunch_in_spatial_world_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking the Simulation vs. Rendering Dichotomy: No Free Lunch in Spatial World Modelling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/rethinking_the_simulation_vs_rendering_dichotomy_no_free_lunch_in_spatial_world_/](https://papernotes.org/NeurIPS2025/robotics/rethinking_the_simulation_vs_rendering_dichotomy_no_free_lunch_in_spatial_world_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20835](https://arxiv.org/abs/2510.20835)  
 **代码**: 暂无  

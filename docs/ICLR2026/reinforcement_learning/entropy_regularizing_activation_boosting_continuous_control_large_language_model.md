@@ -13,8 +13,12 @@ tags:
   - "LLM 对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/entropy_regularizing_activation_boosting_continuous_control_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy Regularizing Activation: Boosting Continuous Control, Large Language Models, and Image Classification with Activation as Entropy Constraints
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/entropy_regularizing_activation_boosting_continuous_control_large_language_model/](https://papernotes.org/ICLR2026/reinforcement_learning/entropy_regularizing_activation_boosting_continuous_control_large_language_model/)  
 **会议**: ICLR 2026  
 **代码**: https://nothingbutbut.github.io/era  
 **领域**: 强化学习  

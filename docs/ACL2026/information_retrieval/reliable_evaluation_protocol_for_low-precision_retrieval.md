@@ -13,8 +13,12 @@ tags:
   - "并列感知指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/reliable_evaluation_protocol_for_low-precision_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Evaluation Protocol for Low-Precision Retrieval
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/reliable_evaluation_protocol_for_low-precision_retrieval/](https://papernotes.org/ACL2026/information_retrieval/reliable_evaluation_protocol_for_low-precision_retrieval/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.03306](https://arxiv.org/abs/2508.03306)  
 **代码**: 无  

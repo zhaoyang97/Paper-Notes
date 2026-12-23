@@ -13,8 +13,12 @@ tags:
   - "近端梯度下降"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/multi-scale_gradient-guided_unrolling_architecture_with_adaptive_mamba_for_compr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Scale Gradient-Guided Unrolling Architecture with Adaptive Mamba for Compressive Sensing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/multi-scale_gradient-guided_unrolling_architecture_with_adaptive_mamba_for_compr/](https://papernotes.org/CVPR2026/image_restoration/multi-scale_gradient-guided_unrolling_architecture_with_adaptive_mamba_for_compr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Multi-Scale_Gradient-Guided_Unrolling_Architecture_with_Adaptive_Mamba_for_Compressive_Sensing_CVPR_2026_paper.html)  
 **代码**: https://github.com/（论文称已开源 MambaCS，具体地址⚠️以原文为准）  

@@ -13,8 +13,12 @@ tags:
   - "社会福利最大化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/strategyproof_reinforcement_learning_from_human_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strategyproof Reinforcement Learning from Human Feedback
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/strategyproof_reinforcement_learning_from_human_feedback/](https://papernotes.org/NeurIPS2025/llm_alignment/strategyproof_reinforcement_learning_from_human_feedback/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.09561](https://arxiv.org/abs/2503.09561)  
 **代码**: 未公开  

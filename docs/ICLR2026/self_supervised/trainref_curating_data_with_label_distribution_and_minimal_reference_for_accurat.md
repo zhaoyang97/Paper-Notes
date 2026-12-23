@@ -13,8 +13,12 @@ tags:
   - "参考集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/trainref_curating_data_with_label_distribution_and_minimal_reference_for_accurat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrainRef：用标签分布与极少参考样本策展数据，兼顾准确预测与可靠置信
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/trainref_curating_data_with_label_distribution_and_minimal_reference_for_accurat/](https://papernotes.org/ICLR2026/self_supervised/trainref_curating_data_with_label_distribution_and_minimal_reference_for_accurat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jSs8CDsF0A](https://openreview.net/forum?id=jSs8CDsF0A)  
 **领域**: 自监督表示学习 / 噪声标签学习  

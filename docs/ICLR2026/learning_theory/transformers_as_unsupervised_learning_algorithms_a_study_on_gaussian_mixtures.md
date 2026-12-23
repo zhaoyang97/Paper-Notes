@@ -14,8 +14,12 @@ tags:
   - "in-context learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/transformers_as_unsupervised_learning_algorithms_a_study_on_gaussian_mixtures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers as Unsupervised Learning Algorithms: A study on Gaussian Mixtures
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/transformers_as_unsupervised_learning_algorithms_a_study_on_gaussian_mixtures/](https://papernotes.org/ICLR2026/learning_theory/transformers_as_unsupervised_learning_algorithms_a_study_on_gaussian_mixtures/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4hKNGmjXVQ](https://openreview.net/forum?id=4hKNGmjXVQ)  
 **代码**: https://github.com/Rorschach1989/transformer-for-gmm  

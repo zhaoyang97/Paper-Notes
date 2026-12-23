@@ -13,8 +13,12 @@ tags:
   - "流式视图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/anti-degradation_lifelong_multi-view_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anti-Degradation Lifelong Multi-View Clustering
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/anti-degradation_lifelong_multi-view_clustering/](https://papernotes.org/CVPR2026/multimodal_vlm/anti-degradation_lifelong_multi-view_clustering/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Anti-Degradation_Lifelong_Multi-View_Clustering_CVPR_2026_paper.html)  
 **代码**: https://github.com/lee-xingfeng/ALMC/  

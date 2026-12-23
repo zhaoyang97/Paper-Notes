@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/wisca_a_lightweight_model_transition_method_to_improve_llm_training_via_weight_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WISCA: A Lightweight Model Transition Method to Improve LLM Training via Weight Scaling
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/wisca_a_lightweight_model_transition_method_to_improve_llm_training_via_weight_s/](https://papernotes.org/ACL2026/model_compression/wisca_a_lightweight_model_transition_method_to_improve_llm_training_via_weight_s/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.16676](https://arxiv.org/abs/2508.16676)  
 **代码**: 无  

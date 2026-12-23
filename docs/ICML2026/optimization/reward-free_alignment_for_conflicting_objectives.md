@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/reward-free_alignment_for_conflicting_objectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RACO: Reward-free Alignment for Conflicting Objectives
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/reward-free_alignment_for_conflicting_objectives/](https://papernotes.org/ICML2026/optimization/reward-free_alignment_for_conflicting_objectives/)  
 **会议**: ICML 2026 Oral  
 **arXiv**: [2602.02495](https://arxiv.org/abs/2602.02495)  
 **代码**: 待确认  

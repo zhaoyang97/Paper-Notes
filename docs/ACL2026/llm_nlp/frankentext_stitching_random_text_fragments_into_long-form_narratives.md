@@ -13,8 +13,12 @@ tags:
   - "人机协作写作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frankentext: Stitching Random Text Fragments into Long-Form Narratives
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/](https://papernotes.org/ACL2026/llm_nlp/frankentext_stitching_random_text_fragments_into_long-form_narratives/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.18128](https://arxiv.org/abs/2505.18128)  
 **代码**: [GitHub](https://github.com/chtmp223/Frankentext)  

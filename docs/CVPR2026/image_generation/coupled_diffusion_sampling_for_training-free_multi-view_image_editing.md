@@ -13,8 +13,12 @@ tags:
   - "三维一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/coupled_diffusion_sampling_for_training-free_multi-view_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coupled Diffusion Sampling for Training-Free Multi-View Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/coupled_diffusion_sampling_for_training-free_multi-view_image_editing/](https://papernotes.org/CVPR2026/image_generation/coupled_diffusion_sampling_for_training-free_multi-view_image_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Alzayer_Coupled_Diffusion_Sampling_for_Training-Free_Multi-View_Image_Editing_CVPR_2026_paper.html)  
 **代码**: [项目页 coupled-diffusion.github.io](https://coupled-diffusion.github.io)  

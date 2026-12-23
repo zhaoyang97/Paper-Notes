@@ -13,8 +13,12 @@ tags:
   - "margin-based softmax"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaDistill: Adaptive Knowledge Distillation for Deep Face Recognition
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/](https://papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.01332](https://arxiv.org/abs/2407.01332)  
 **代码**: 无  

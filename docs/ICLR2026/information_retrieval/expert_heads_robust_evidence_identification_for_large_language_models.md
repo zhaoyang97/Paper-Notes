@@ -13,8 +13,12 @@ tags:
   - "幻觉检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/expert_heads_robust_evidence_identification_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expert Heads: Robust Evidence Identification for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/expert_heads_robust_evidence_identification_for_large_language_models/](https://papernotes.org/ICLR2026/information_retrieval/expert_heads_robust_evidence_identification_for_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rdKL5Uxyim](https://openreview.net/forum?id=rdKL5Uxyim)  
 **代码**: [Xuan-Van/ExpertHead](https://github.com/Xuan-Van/ExpertHead)  

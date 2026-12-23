@@ -7,8 +7,12 @@ tags:
   - "优化/理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/optimization/federated_continual_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated Continual Instruction Tuning
 
+- **网页版**: [https://papernotes.org/ICCV2025/optimization/federated_continual_instruction_tuning/](https://papernotes.org/ICCV2025/optimization/federated_continual_instruction_tuning/)
 - **会议**: ICCV 2025
 - **arXiv**: [2503.12897](https://arxiv.org/abs/2503.12897)
 - **领域**: 优化

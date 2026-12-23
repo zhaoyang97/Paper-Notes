@@ -12,8 +12,12 @@ tags:
   - "异常检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/decor_deep_embedding_clustering_with_orientation_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DECOR: Deep Embedding Clustering with Orientation Robustness
 
+**网页版**: [https://papernotes.org/AAAI2026/others/decor_deep_embedding_clustering_with_orientation_robustness/](https://papernotes.org/AAAI2026/others/decor_deep_embedding_clustering_with_orientation_robustness/)  
 **会议**: AAAI 2026 (KGML Bridge, non-archival)  
 **arXiv**: [2510.03328](https://arxiv.org/abs/2510.03328)  
 **代码**: 无  

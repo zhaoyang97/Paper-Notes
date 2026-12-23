@@ -14,8 +14,12 @@ tags:
   - "电路保真度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Curse of Multiple Mediators: Hidden Interaction Effects in Activation Patching
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/](https://papernotes.org/NeurIPS2026/interpretability/the_curse_of_multiple_mediators_hidden_interaction_effects_in_activation_patchin/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.27510](https://arxiv.org/abs/2606.27510)  
 **OpenReview**: [https://openreview.net/forum?id=DA12jH1hET](https://openreview.net/forum?id=DA12jH1hET)  

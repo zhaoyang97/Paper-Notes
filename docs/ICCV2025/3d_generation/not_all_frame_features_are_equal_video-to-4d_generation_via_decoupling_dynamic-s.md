@@ -13,8 +13,12 @@ tags:
   - "时空相似性融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/not_all_frame_features_are_equal_video-to-4d_generation_via_decoupling_dynamic-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Frame Features Are Equal: Video-to-4D Generation via Decoupling Dynamic-Static Features
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/not_all_frame_features_are_equal_video-to-4d_generation_via_decoupling_dynamic-s/](https://papernotes.org/ICCV2025/3d_generation/not_all_frame_features_are_equal_video-to-4d_generation_via_decoupling_dynamic-s/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.08377](https://arxiv.org/abs/2502.08377)  
 **代码**: 即将公开  

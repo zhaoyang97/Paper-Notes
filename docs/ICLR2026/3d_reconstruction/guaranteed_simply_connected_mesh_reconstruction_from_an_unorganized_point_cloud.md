@@ -14,8 +14,12 @@ tags:
   - "单连通"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/guaranteed_simply_connected_mesh_reconstruction_from_an_unorganized_point_cloud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guaranteed Simply Connected Mesh Reconstruction from an Unorganized Point Cloud
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/guaranteed_simply_connected_mesh_reconstruction_from_an_unorganized_point_cloud/](https://papernotes.org/ICLR2026/3d_reconstruction/guaranteed_simply_connected_mesh_reconstruction_from_an_unorganized_point_cloud/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jjEnTBsffi](https://openreview.net/forum?id=jjEnTBsffi)  
 **代码**: 待确认  

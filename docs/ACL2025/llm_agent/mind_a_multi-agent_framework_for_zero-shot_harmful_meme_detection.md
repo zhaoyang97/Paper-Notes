@@ -13,8 +13,12 @@ tags:
   - "检索增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/mind_a_multi-agent_framework_for_zero-shot_harmful_meme_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIND: A Multi-agent Framework for Zero-shot Harmful Meme Detection
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/mind_a_multi-agent_framework_for_zero-shot_harmful_meme_detection/](https://papernotes.org/ACL2025/llm_agent/mind_a_multi-agent_framework_for_zero-shot_harmful_meme_detection/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.06908](https://arxiv.org/abs/2507.06908)  
 **代码**: [https://github.com/destroy-lonely/MIND](https://github.com/destroy-lonely/MIND)  

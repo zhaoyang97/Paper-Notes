@@ -13,8 +13,12 @@ tags:
   - "Cross-Domain Generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/deepshield_fortifying_deepfake_video_detection_with_local_and_global_forgery_ana/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepShield: Fortifying Deepfake Video Detection with Local and Global Forgery Analysis
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/deepshield_fortifying_deepfake_video_detection_with_local_and_global_forgery_ana/](https://papernotes.org/ICCV2025/image_generation/deepshield_fortifying_deepfake_video_detection_with_local_and_global_forgery_ana/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.25237](https://arxiv.org/abs/2510.25237)  
 **代码**: [GitHub](https://github.com/lijichang/DeepShield)  

@@ -14,8 +14,12 @@ tags:
   - "灵长类行为"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/model-guided_microstimulation_steers_primate_visual_behavior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model-Guided Microstimulation Steers Primate Visual Behavior
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/model-guided_microstimulation_steers_primate_visual_behavior/](https://papernotes.org/ICLR2026/computational_biology/model-guided_microstimulation_steers_primate_visual_behavior/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S4B7Iq7S3C](https://openreview.net/forum?id=S4B7Iq7S3C)  
 **代码**: 待确认  

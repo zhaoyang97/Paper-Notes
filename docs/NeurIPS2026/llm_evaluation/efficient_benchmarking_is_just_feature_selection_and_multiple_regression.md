@@ -13,8 +13,12 @@ tags:
   - "核岭回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Benchmarking Is Just Feature Selection and Multiple Regression
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_benchmarking_is_just_feature_selection_and_multiple_regression/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.25773](https://arxiv.org/abs/2605.25773)  
 **代码**: [https://github.com/sambowyer/mrmr_eval](https://github.com/sambowyer/mrmr_eval)  

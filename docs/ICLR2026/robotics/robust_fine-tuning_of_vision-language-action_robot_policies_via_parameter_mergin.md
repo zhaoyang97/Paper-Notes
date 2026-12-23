@@ -13,8 +13,12 @@ tags:
   - "持续学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/robust_fine-tuning_of_vision-language-action_robot_policies_via_parameter_mergin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Finetuning of Vision-Language-Action Robot Policies via Parameter Merging
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/robust_fine-tuning_of_vision-language-action_robot_policies_via_parameter_mergin/](https://papernotes.org/ICLR2026/robotics/robust_fine-tuning_of_vision-language-action_robot_policies_via_parameter_mergin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uWJwQ5SZoM](https://openreview.net/forum?id=uWJwQ5SZoM)  
 **论文**: [Project Page](https://retain.yajatyadav.com)  

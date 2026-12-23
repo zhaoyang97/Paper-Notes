@@ -13,8 +13,12 @@ tags:
   - "canonical image space"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/3dmood_lifting_2d_to_3d_for_monocular_openset_object_detecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-MOOD: Lifting 2D to 3D for Monocular Open-Set Object Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/3dmood_lifting_2d_to_3d_for_monocular_openset_object_detecti/](https://papernotes.org/ICCV2025/object_detection/3dmood_lifting_2d_to_3d_for_monocular_openset_object_detecti/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.23567](https://arxiv.org/abs/2507.23567)  
 **代码**: [royyang0714.github.io/3D-MOOD](https://royyang0714.github.io/3D-MOOD)  

@@ -13,8 +13,12 @@ tags:
   - "主动协助"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/mindzero_learning_online_mental_reasoning_with_zero_annotations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindZero: Learning Online Mental Reasoning with Zero Annotations
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/mindzero_learning_online_mental_reasoning_with_zero_annotations/](https://papernotes.org/ICML2026/reinforcement_learning/mindzero_learning_online_mental_reasoning_with_zero_annotations/)  
 **会议**: ICML2026  
 **arXiv**: [2606.00240](https://arxiv.org/abs/2606.00240)  
 **代码**: https://scai.cs.jhu.edu/MindZero  

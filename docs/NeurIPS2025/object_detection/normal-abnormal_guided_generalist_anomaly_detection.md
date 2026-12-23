@@ -13,8 +13,12 @@ tags:
   - "元学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/normal-abnormal_guided_generalist_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Normal-Abnormal Guided Generalist Anomaly Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/normal-abnormal_guided_generalist_anomaly_detection/](https://papernotes.org/NeurIPS2025/object_detection/normal-abnormal_guided_generalist_anomaly_detection/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.00495](https://arxiv.org/abs/2510.00495)  
 **代码**: [GitHub](https://github.com/JasonKyng/NAGL)  

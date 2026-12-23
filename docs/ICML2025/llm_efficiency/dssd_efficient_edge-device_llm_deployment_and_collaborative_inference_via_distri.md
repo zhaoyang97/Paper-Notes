@@ -14,8 +14,12 @@ tags:
   - "分布式推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/dssd_efficient_edge-device_llm_deployment_and_collaborative_inference_via_distri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSSD: Efficient Edge-Device LLM Deployment and Collaborative Inference via Distributed Split Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/dssd_efficient_edge-device_llm_deployment_and_collaborative_inference_via_distri/](https://papernotes.org/ICML2025/llm_efficiency/dssd_efficient_edge-device_llm_deployment_and_collaborative_inference_via_distri/)  
 **会议**: ICML2025  
 **arXiv**: [2507.12000](https://arxiv.org/abs/2507.12000)  
 **作者**: Jiahong Ning, Ce Zheng, Tingting Yang

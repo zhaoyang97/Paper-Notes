@@ -12,8 +12,12 @@ tags:
   - "遥感数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/gtpbd_a_fine-grained_global_terraced_parcel_and_boundary_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GTPBD: A Fine-Grained Global Terraced Parcel and Boundary Dataset
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/gtpbd_a_fine-grained_global_terraced_parcel_and_boundary_dataset/](https://papernotes.org/NeurIPS2025/segmentation/gtpbd_a_fine-grained_global_terraced_parcel_and_boundary_dataset/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.14697](https://arxiv.org/abs/2507.14697)  
 **代码**: [有](https://github.com/Z-ZW-WXQ/GTPBD/)  

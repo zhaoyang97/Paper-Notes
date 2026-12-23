@@ -13,8 +13,12 @@ tags:
   - "时空分离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/fast_training_of_accurate_physics-informed_neural_networks_without_gradient_desc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast training of accurate physics-informed neural networks without gradient descent
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/fast_training_of_accurate_physics-informed_neural_networks_without_gradient_desc/](https://papernotes.org/ICLR2026/physics/fast_training_of_accurate_physics-informed_neural_networks_without_gradient_desc/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3VdSuh3sie](https://openreview.net/forum?id=3VdSuh3sie)  
 **代码**: https://gitlab.com/felix.dietrich/swimpde-paper；https://gitlab.com/fd-research/swimpde  

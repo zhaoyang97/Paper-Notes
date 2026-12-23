@@ -12,8 +12,12 @@ tags:
   - "all-around scanning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/eamamba_efficient_all-around_vision_state_space_model_for_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EAMamba: Efficient All-Around Vision State Space Model for Image Restoration
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/eamamba_efficient_all-around_vision_state_space_model_for_image_restoration/](https://papernotes.org/ICCV2025/image_restoration/eamamba_efficient_all-around_vision_state_space_model_for_image_restoration/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.22246](https://arxiv.org/abs/2506.22246)  
 **代码**: [https://github.com/daidaijr/EAMamba](https://github.com/daidaijr/EAMamba)  

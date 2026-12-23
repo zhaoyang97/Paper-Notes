@@ -13,8 +13,12 @@ tags:
   - "Agent评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/complexconstraints_and_beyond_expert_rubrics_for_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComplexConstraints and Beyond: Expert Rubrics for RLVR
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/complexconstraints_and_beyond_expert_rubrics_for_rlvr/](https://papernotes.org/ACL2026/llm_alignment/complexconstraints_and_beyond_expert_rubrics_for_rlvr/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.09118](https://arxiv.org/abs/2606.09118)  
 **代码**: 待确认  

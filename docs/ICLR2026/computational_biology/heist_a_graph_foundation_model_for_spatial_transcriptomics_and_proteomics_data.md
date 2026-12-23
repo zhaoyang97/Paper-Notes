@@ -14,8 +14,12 @@ tags:
   - "自监督预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HEIST: A Graph Foundation Model for Spatial Transcriptomics and Proteomics Data
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data/](https://papernotes.org/ICLR2026/computational_biology/heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Graph-and-Geometric-Learning/HEIST](https://github.com/Graph-and-Geometric-Learning/HEIST)  
 **领域**: 计算生物学 / 空间组学基础模型 / 图神经网络  

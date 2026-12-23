@@ -13,8 +13,12 @@ tags:
   - "密集预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_efficiency/mixant_observation-dependent_memory_propagation_for_stochastic_dense_action_anti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixANT: Observation-dependent Memory Propagation for Stochastic Dense Action Anticipation
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_efficiency/mixant_observation-dependent_memory_propagation_for_stochastic_dense_action_anti/](https://papernotes.org/ICCV2025/llm_efficiency/mixant_observation-dependent_memory_propagation_for_stochastic_dense_action_anti/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.11394](https://arxiv.org/abs/2509.11394)  
 **代码**: [talalwasim.github.io/MixANT](https://talalwasim.github.io/MixANT/)  

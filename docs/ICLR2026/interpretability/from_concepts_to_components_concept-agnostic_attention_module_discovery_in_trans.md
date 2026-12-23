@@ -14,8 +14,12 @@ tags:
   - "multilingualism"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/from_concepts_to_components_concept-agnostic_attention_module_discovery_in_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Concepts to Components: Concept-Agnostic Attention Module Discovery in Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/from_concepts_to_components_concept-agnostic_attention_module_discovery_in_trans/](https://papernotes.org/ICLR2026/interpretability/from_concepts_to_components_concept-agnostic_attention_module_discovery_in_trans/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Va2tLzb1NX](https://openreview.net/forum?id=Va2tLzb1NX)  
 **代码**: [facebookresearch/Concept-Agnostic-Attention-Module-Discovery-in-Transformers](https://github.com/facebookresearch/Concept-Agnostic-Attention-Module-Discovery-in-Transformers)  

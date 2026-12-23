@@ -13,8 +13,12 @@ tags:
   - "预言近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/universal_safety_controllers_with_learned_prophecies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Safety Controllers with Learned Prophecies
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/universal_safety_controllers_with_learned_prophecies/](https://papernotes.org/AAAI2026/interpretability/universal_safety_controllers_with_learned_prophecies/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11390](https://arxiv.org/abs/2511.11390)  
 **代码**: [UCLearn](https://github.com/) (uclearn 工具)  

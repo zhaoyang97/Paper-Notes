@@ -13,8 +13,12 @@ tags:
   - "跨域知识复用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/dynamic_magic_unleashing_restricted_knowledge_for_lifelong_person_re-identificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Magic: Unleashing Restricted Knowledge for Lifelong Person Re-Identification
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/dynamic_magic_unleashing_restricted_knowledge_for_lifelong_person_re-identificat/](https://papernotes.org/CVPR2026/human_understanding/dynamic_magic_unleashing_restricted_knowledge_for_lifelong_person_re-identificat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_Dynamic_Magic_Unleashing_Restricted_Knowledge_for_Lifelong_Person_Re-Identification_CVPR_2026_paper.html)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "样条轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Tokens to Nodes: Semantic-Guided Motion Control for Dynamic 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/](https://papernotes.org/ICLR2026/3d_reconstruction/from_tokens_to_nodes_semantic-guided_motion_control_for_dynamic_3d_gaussian_spla/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ginzNWATI1](https://openreview.net/forum?id=ginzNWATI1)  
 **代码**: 待确认  

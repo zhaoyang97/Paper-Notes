@@ -14,8 +14,12 @@ tags:
   - "长尾威胁"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/inverse_reinforcement_learning_with_dynamic_reward_scaling_for_llm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inverse Reinforcement Learning with Dynamic Reward Scaling for LLM Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/inverse_reinforcement_learning_with_dynamic_reward_scaling_for_llm_alignment/](https://papernotes.org/ICLR2026/llm_alignment/inverse_reinforcement_learning_with_dynamic_reward_scaling_for_llm_alignment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=K0Zh6mzTzc](https://openreview.net/forum?id=K0Zh6mzTzc)  
 **代码**: 待确认  

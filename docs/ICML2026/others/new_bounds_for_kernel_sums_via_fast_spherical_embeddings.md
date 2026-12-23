@@ -12,8 +12,12 @@ tags:
   - "Wiener chaos"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/new_bounds_for_kernel_sums_via_fast_spherical_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # New Bounds for Kernel Sums via Fast Spherical Embeddings
 
+**网页版**: [https://papernotes.org/ICML2026/others/new_bounds_for_kernel_sums_via_fast_spherical_embeddings/](https://papernotes.org/ICML2026/others/new_bounds_for_kernel_sums_via_fast_spherical_embeddings/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01263](https://arxiv.org/abs/2605.01263)  
 **代码**: 无  

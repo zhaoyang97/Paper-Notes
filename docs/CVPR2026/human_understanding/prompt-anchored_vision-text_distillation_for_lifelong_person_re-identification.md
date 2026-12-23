@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/prompt-anchored_vision-text_distillation_for_lifelong_person_re-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-Anchored Vision–Text Distillation for Lifelong Person Re-identification
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/prompt-anchored_vision-text_distillation_for_lifelong_person_re-identification/](https://papernotes.org/CVPR2026/human_understanding/prompt-anchored_vision-text_distillation_for_lifelong_person_re-identification/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.05027](https://arxiv.org/abs/2605.05027)  
 **代码**: https://github.com/zu-zi/PAD (有)  

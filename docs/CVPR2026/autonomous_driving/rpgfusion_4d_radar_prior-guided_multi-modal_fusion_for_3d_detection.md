@@ -13,8 +13,12 @@ tags:
   - "稀疏到稠密"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/rpgfusion_4d_radar_prior-guided_multi-modal_fusion_for_3d_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RPGFusion: 4D Radar Prior-Guided Multi-Modal Fusion for 3D Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/rpgfusion_4d_radar_prior-guided_multi-modal_fusion_for_3d_detection/](https://papernotes.org/CVPR2026/autonomous_driving/rpgfusion_4d_radar_prior-guided_multi-modal_fusion_for_3d_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_RPGFusion_4D_Radar_Prior-Guided_Multi-Modal_Fusion_for_3D_Detection_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  

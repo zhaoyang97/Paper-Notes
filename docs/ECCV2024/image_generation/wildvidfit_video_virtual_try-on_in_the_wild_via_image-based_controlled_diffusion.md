@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/wildvidfit_video_virtual_try-on_in_the_wild_via_image-based_controlled_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildVidFit: Video Virtual Try-On in the Wild via Image-Based Controlled Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/wildvidfit_video_virtual_try-on_in_the_wild_via_image-based_controlled_diffusion/](https://papernotes.org/ECCV2024/image_generation/wildvidfit_video_virtual_try-on_in_the_wild_via_image-based_controlled_diffusion/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10625](https://arxiv.org/abs/2407.10625)  
 **领域**: 图像生成

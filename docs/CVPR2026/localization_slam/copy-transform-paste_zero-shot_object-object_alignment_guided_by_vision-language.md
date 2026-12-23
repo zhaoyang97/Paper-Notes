@@ -13,8 +13,12 @@ tags:
   - "软ICP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Copy-Transform-Paste: Zero-Shot Object-Object Alignment Guided by Vision-Language and Geometric Constraints
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/](https://papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gatenyo_Copy-Transform-Paste_Zero-Shot_Object-Object_Alignment_Guided_by_Vision-Language_and_Geometric_Constraints_CVPR_2026_paper.html)  
 **代码**: 无（项目页见论文，未公开实现）  

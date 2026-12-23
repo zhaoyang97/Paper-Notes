@@ -15,8 +15,12 @@ tags:
   - "mesh enhancement"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kiss3DGen: Repurposing Image Diffusion Models for 3D Asset Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation/](https://papernotes.org/CVPR2025/3d_generation/kiss3dgen_repurposing_image_diffusion_models_for_3d_asset_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01370](https://arxiv.org/abs/2503.01370)  
 **代码**: [项目页](https://ltt-o.github.io/Kiss3dgen.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "多条件约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/l-differ_single_image_reflection_removal_with_language-based_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L-DiffER: Single Image Reflection Removal with Language-Based Diffusion Model
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/l-differ_single_image_reflection_removal_with_language-based_diffusion_model/](https://papernotes.org/ECCV2024/image_generation/l-differ_single_image_reflection_removal_with_language-based_diffusion_model/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 扩散模型  

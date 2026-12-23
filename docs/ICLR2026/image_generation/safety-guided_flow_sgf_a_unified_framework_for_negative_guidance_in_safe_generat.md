@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/safety-guided_flow_sgf_a_unified_framework_for_negative_guidance_in_safe_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety-Guided Flow (SGF): A Unified Framework for Negative Guidance in Safe Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/safety-guided_flow_sgf_a_unified_framework_for_negative_guidance_in_safe_generat/](https://papernotes.org/ICLR2026/image_generation/safety-guided_flow_sgf_a_unified_framework_for_negative_guidance_in_safe_generat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EA80Zib9UI](https://openreview.net/forum?id=EA80Zib9UI)  
 **代码**: 无  

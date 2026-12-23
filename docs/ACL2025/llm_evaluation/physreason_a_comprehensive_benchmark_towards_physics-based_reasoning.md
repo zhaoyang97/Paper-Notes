@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/physreason_a_comprehensive_benchmark_towards_physics-based_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysReason: A Comprehensive Benchmark towards Physics-Based Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/physreason_a_comprehensive_benchmark_towards_physics-based_reasoning/](https://papernotes.org/ACL2025/llm_evaluation/physreason_a_comprehensive_benchmark_towards_physics-based_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12054](https://arxiv.org/abs/2502.12054)  
 **代码**: [dxzxy12138/PhysReason](https://dxzxy12138.github.io/PhysReason/)  

@@ -13,8 +13,12 @@ tags:
   - "Patch策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisCoPatch: Taming Adversarially-driven Batch Statistics for Improved Out-of-Distribution Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist/](https://papernotes.org/ICCV2025/llm_evaluation/discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.08005](https://arxiv.org/abs/2501.08005)  
 **代码**: [https://github.com/caetas/DisCoPatch](https://github.com/caetas/DisCoPatch)  

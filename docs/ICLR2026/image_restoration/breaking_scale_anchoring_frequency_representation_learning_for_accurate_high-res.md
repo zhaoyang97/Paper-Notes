@@ -13,8 +13,12 @@ tags:
   - "Nyquist frequency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/breaking_scale_anchoring_frequency_representation_learning_for_accurate_high-res/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Scale Anchoring: Frequency Representation Learning for Accurate High-Resolution Inference from Low-Resolution Training
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/breaking_scale_anchoring_frequency_representation_learning_for_accurate_high-res/](https://papernotes.org/ICLR2026/image_restoration/breaking_scale_anchoring_frequency_representation_learning_for_accurate_high-res/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.05132](https://arxiv.org/abs/2512.05132)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "伪路径自训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/damr_efficient_and_adaptive_context-aware_knowledge_graph_question_answering_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAMR: Efficient and Adaptive Context-Aware Knowledge Graph Question Answering with LLM-Guided MCTS
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/damr_efficient_and_adaptive_context-aware_knowledge_graph_question_answering_wit/](https://papernotes.org/ICLR2026/graph_learning/damr_efficient_and_adaptive_context-aware_knowledge_graph_question_answering_wit/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mUx7WLC8q6](https://openreview.net/forum?id=mUx7WLC8q6)  
 **代码**: 待确认  

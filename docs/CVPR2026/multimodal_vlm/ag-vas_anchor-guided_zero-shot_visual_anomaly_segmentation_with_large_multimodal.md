@@ -13,8 +13,12 @@ tags:
   - "工业/医学缺陷"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/ag-vas_anchor-guided_zero-shot_visual_anomaly_segmentation_with_large_multimodal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AG-VAS: Anchor-Guided Zero-Shot Visual Anomaly Segmentation with Large Multimodal Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/ag-vas_anchor-guided_zero-shot_visual_anomaly_segmentation_with_large_multimodal/](https://papernotes.org/CVPR2026/multimodal_vlm/ag-vas_anchor-guided_zero-shot_visual_anomaly_segmentation_with_large_multimodal/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_AG-VAS_Anchor-Guided_Zero-Shot_Visual_Anomaly_Segmentation_with_Large_Multimodal_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/xiaozhen228/AG-VAS  

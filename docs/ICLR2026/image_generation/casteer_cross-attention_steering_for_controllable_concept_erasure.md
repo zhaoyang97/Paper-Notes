@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/casteer_cross-attention_steering_for_controllable_concept_erasure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CASteer: Cross-Attention Steering for Controllable Concept Erasure
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/casteer_cross-attention_steering_for_controllable_concept_erasure/](https://papernotes.org/ICLR2026/image_generation/casteer_cross-attention_steering_for_controllable_concept_erasure/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6D5Odqol1B](https://openreview.net/forum?id=6D5Odqol1B)  
 **代码**: https://github.com/Atmyre/CASteer  

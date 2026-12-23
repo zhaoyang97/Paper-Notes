@@ -13,8 +13,12 @@ tags:
   - "重掩码策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_diffusion_penalize_and_guide_visual-grounded_reasoning_in_diffusion_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking Diffusion: Penalize and Guide Visual-Grounded Reasoning in Diffusion Multimodal Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/thinking_diffusion_penalize_and_guide_visual-grounded_reasoning_in_diffusion_mul/](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_diffusion_penalize_and_guide_visual-grounded_reasoning_in_diffusion_mul/)  
 **会议**: CVPR2026  
 **arXiv**: [2604.05497](https://arxiv.org/abs/2604.05497)  
 **代码**: 无  

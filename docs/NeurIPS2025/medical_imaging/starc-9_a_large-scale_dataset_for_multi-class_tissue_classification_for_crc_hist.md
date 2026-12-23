@@ -13,8 +13,12 @@ tags:
   - "深度聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/starc-9_a_large-scale_dataset_for_multi-class_tissue_classification_for_crc_hist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STARC-9: A Large-scale Dataset for Multi-Class Tissue Classification for CRC Histopathology
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/starc-9_a_large-scale_dataset_for_multi-class_tissue_classification_for_crc_hist/](https://papernotes.org/NeurIPS2025/medical_imaging/starc-9_a_large-scale_dataset_for_multi-class_tissue_classification_for_crc_hist/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00383](https://arxiv.org/abs/2511.00383)  
 **代码**: [GitHub](https://github.com/Path2AI/STARC-9)  

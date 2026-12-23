@@ -13,8 +13,12 @@ tags:
   - "WALT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/from_image_to_video_an_empirical_study_of_diffusion_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Image to Video: An Empirical Study of Diffusion Representations
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/from_image_to_video_an_empirical_study_of_diffusion_representations/](https://papernotes.org/ICCV2025/self_supervised/from_image_to_video_an_empirical_study_of_diffusion_representations/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.07001](https://arxiv.org/abs/2502.07001)  
 **代码**: 无公开代码  

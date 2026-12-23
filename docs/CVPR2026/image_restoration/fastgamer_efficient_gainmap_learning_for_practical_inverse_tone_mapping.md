@@ -13,8 +13,12 @@ tags:
   - "实时4K"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/fastgamer_efficient_gainmap_learning_for_practical_inverse_tone_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastGaMer: Efficient GainMap Learning for Practical Inverse Tone Mapping
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/fastgamer_efficient_gainmap_learning_for_practical_inverse_tone_mapping/](https://papernotes.org/CVPR2026/image_restoration/fastgamer_efficient_gainmap_learning_for_practical_inverse_tone_mapping/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guan_FastGaMer_Efficient_GainMap_Learning_for_Practical_Inverse_Tone_Mapping_CVPR_2026_paper.html)  
 **代码**: 无  

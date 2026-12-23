@@ -14,8 +14,12 @@ tags:
   - "LLM驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/yocity_personalized_and_boundless_3d_realistic_city_scene_generation_via_self-cr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Yo'City: Personalized and Boundless 3D Realistic City Scene Generation via Self-Critic Expansion
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/yocity_personalized_and_boundless_3d_realistic_city_scene_generation_via_self-cr/](https://papernotes.org/CVPR2026/3d_generation/yocity_personalized_and_boundless_3d_realistic_city_scene_generation_via_self-cr/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.18734](https://arxiv.org/abs/2511.18734)  
 **代码**: 待确认  

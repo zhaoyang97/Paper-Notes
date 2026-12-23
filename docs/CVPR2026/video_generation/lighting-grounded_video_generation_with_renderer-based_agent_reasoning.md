@@ -13,8 +13,12 @@ tags:
   - "场景Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/lighting-grounded_video_generation_with_renderer-based_agent_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lighting-grounded Video Generation with Renderer-based Agent Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/lighting-grounded_video_generation_with_renderer-based_agent_reasoning/](https://papernotes.org/CVPR2026/video_generation/lighting-grounded_video_generation_with_renderer-based_agent_reasoning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.07966](https://arxiv.org/abs/2604.07966)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Fisher Information Matrix"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/towards_balanced_multi-modal_learning_in_3d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Balanced Multi-Modal Learning in 3D Human Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/towards_balanced_multi-modal_learning_in_3d_human_pose_estimation/](https://papernotes.org/CVPR2026/autonomous_driving/towards_balanced_multi-modal_learning_in_3d_human_pose_estimation/)  
 **会议**: CVPR2026  
 **arXiv**: [2501.05264](https://arxiv.org/abs/2501.05264)  
 **代码**: [MICLAB-BUPT/AWC](https://github.com/MICLAB-BUPT/AWC)  

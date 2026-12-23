@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/beyond_final_answers_crystal_benchmark_for_transparent_multimodal_reasoning_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Final Answers: CRYSTAL Benchmark for Transparent Multimodal Reasoning Evaluation
 
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/beyond_final_answers_crystal_benchmark_for_transparent_multimodal_reasoning_eval/](https://papernotes.org/CVPR2025/vlm_reasoning/beyond_final_answers_crystal_benchmark_for_transparent_multimodal_reasoning_eval/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13099](https://arxiv.org/abs/2603.13099)  
 **代码**: 待确认  

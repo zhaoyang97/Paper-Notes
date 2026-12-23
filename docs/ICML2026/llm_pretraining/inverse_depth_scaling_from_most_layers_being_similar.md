@@ -13,8 +13,12 @@ tags:
   - "宽深权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/inverse_depth_scaling_from_most_layers_being_similar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inverse Depth Scaling From Most Layers Being Similar
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/inverse_depth_scaling_from_most_layers_being_similar/](https://papernotes.org/ICML2026/llm_pretraining/inverse_depth_scaling_from_most_layers_being_similar/)  
 **会议**: ICML2026  
 **arXiv**: [2602.05970](https://arxiv.org/abs/2602.05970)  
 **代码**: https://github.com/liuyz0/DepthScaling  

@@ -13,8 +13,12 @@ tags:
   - "提示工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/nsw-epnews_a_news-augmented_benchmark_for_electricity_price_forecasting_with_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NSW-EPNews: A News-Augmented Benchmark for Electricity Price Forecasting with LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/nsw-epnews_a_news-augmented_benchmark_for_electricity_price_forecasting_with_llm/](https://papernotes.org/NeurIPS2025/time_series/nsw-epnews_a_news-augmented_benchmark_for_electricity_price_forecasting_with_llm/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.11050](https://arxiv.org/abs/2506.11050)  
 **代码**: [Figshare Dataset](https://figshare.com/s/e25f3a98679d347f2a2e)  

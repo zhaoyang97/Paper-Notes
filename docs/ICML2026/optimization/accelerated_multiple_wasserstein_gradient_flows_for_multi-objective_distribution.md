@@ -13,8 +13,12 @@ tags:
   - "粒子采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/accelerated_multiple_wasserstein_gradient_flows_for_multi-objective_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerated Multiple Wasserstein Gradient Flows for Multi-objective Distributional Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/accelerated_multiple_wasserstein_gradient_flows_for_multi-objective_distribution/](https://papernotes.org/ICML2026/optimization/accelerated_multiple_wasserstein_gradient_flows_for_multi-objective_distribution/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.19220](https://arxiv.org/abs/2601.19220)  
 **代码**: 无公开代码 / 未确认  

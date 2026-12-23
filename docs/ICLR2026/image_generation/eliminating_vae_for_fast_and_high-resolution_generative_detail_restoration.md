@@ -13,8 +13,12 @@ tags:
   - "pixel-shuffle"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/eliminating_vae_for_fast_and_high-resolution_generative_detail_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eliminating VAE for Fast and High-Resolution Generative Detail Restoration
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/eliminating_vae_for_fast_and_high-resolution_generative_detail_restoration/](https://papernotes.org/ICLR2026/image_generation/eliminating_vae_for_fast_and_high-resolution_generative_detail_restoration/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.10630](https://arxiv.org/abs/2602.10630)  
 **代码**: 无（基于 GenDR 的改进）  

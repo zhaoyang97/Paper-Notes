@@ -12,8 +12,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JuDi: Revisiting Judge Decoding from First Principles via Training-Free Distributional Divergence
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/](https://papernotes.org/EMNLP2026/llm_evaluation/judi_revisiting_judge_decoding_from_first_principles_via_training_free_distribut/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.150/)  
 **代码**: [https://github.com/sunshy-1/JuDi](https://github.com/sunshy-1/JuDi)  

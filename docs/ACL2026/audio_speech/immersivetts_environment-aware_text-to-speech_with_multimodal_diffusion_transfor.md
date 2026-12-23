@@ -13,8 +13,12 @@ tags:
   - "音频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/immersivetts_environment-aware_text-to-speech_with_multimodal_diffusion_transfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImmersiveTTS: Environment-Aware Text-to-Speech with Multimodal Diffusion Transformer and Domain-Specific Representation Alignment
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/immersivetts_environment-aware_text-to-speech_with_multimodal_diffusion_transfor/](https://papernotes.org/ACL2026/audio_speech/immersivetts_environment-aware_text-to-speech_with_multimodal_diffusion_transfor/)  
 **会议**: ACL2026  
 **arXiv**: [2605.30965](https://arxiv.org/abs/2605.30965)  
 **代码**: https://jjunak-yun.github.io/ImmersiveTTS  

@@ -13,8 +13,12 @@ tags:
   - "跨模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/remote_sensing/gtpbd-mm_a_global_terraced_parcel_and_boundary_dataset_with_multi-modality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GTPBD-MM: A Global Terraced Parcel and Boundary Dataset with Multi-Modality
 
+**网页版**: [https://papernotes.org/AAAI2027/remote_sensing/gtpbd-mm_a_global_terraced_parcel_and_boundary_dataset_with_multi-modality/](https://papernotes.org/AAAI2027/remote_sensing/gtpbd-mm_a_global_terraced_parcel_and_boundary_dataset_with_multi-modality/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2604.12315](https://arxiv.org/abs/2604.12315)  
 **领域**: 遥感  

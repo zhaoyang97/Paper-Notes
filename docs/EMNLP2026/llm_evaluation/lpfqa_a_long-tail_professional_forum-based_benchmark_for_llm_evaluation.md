@@ -13,8 +13,12 @@ tags:
   - "LLM Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LPFQA: A Long-Tail Professional Forum-based Benchmark for LLM Evaluation
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/](https://papernotes.org/EMNLP2026/llm_evaluation/lpfqa_a_long-tail_professional_forum-based_benchmark_for_llm_evaluation/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1741/)  
 **代码**: [https://huggingface.co/datasets/m-a-p/LPFQA](https://huggingface.co/datasets/m-a-p/LPFQA)  

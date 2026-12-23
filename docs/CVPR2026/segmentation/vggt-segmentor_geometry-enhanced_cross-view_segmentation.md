@@ -13,8 +13,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/vggt-segmentor_geometry-enhanced_cross-view_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGGT-Segmentor: Geometry-Enhanced Cross-View Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/vggt-segmentor_geometry-enhanced_cross-view_segmentation/](https://papernotes.org/CVPR2026/segmentation/vggt-segmentor_geometry-enhanced_cross-view_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_VGGT-Segmentor_Geometry-Enhanced_Cross-View_Segmentation_CVPR_2026_paper.html)  
 **领域**: 跨视图分割 / 3D 视觉  

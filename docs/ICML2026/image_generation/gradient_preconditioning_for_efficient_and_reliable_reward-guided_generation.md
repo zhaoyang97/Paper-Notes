@@ -13,8 +13,12 @@ tags:
   - "谱域投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/gradient_preconditioning_for_efficient_and_reliable_reward-guided_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Preconditioning for Efficient and Reliable Reward-Guided Generation
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/gradient_preconditioning_for_efficient_and_reliable_reward-guided_generation/](https://papernotes.org/ICML2026/image_generation/gradient_preconditioning_for_efficient_and_reliable_reward-guided_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.08646](https://arxiv.org/abs/2602.08646)  
 **代码**: 待确认  

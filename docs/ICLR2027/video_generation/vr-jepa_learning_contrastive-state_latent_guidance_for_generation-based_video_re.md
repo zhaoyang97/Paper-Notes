@@ -13,8 +13,12 @@ tags:
   - "潜空间轨迹引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VR-JEPA: Learning Contrastive-State Latent Guidance for Generation-based Video Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/](https://papernotes.org/ICLR2027/video_generation/vr-jepa_learning_contrastive-state_latent_guidance_for_generation-based_video_re/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.40129](https://arxiv.org/abs/2609.40129)  
 **领域**: 视频生成  

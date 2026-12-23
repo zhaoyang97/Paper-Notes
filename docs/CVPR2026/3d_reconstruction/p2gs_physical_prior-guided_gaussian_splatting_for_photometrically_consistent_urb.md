@@ -13,8 +13,12 @@ tags:
   - "光度一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/p2gs_physical_prior-guided_gaussian_splatting_for_photometrically_consistent_urb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P2GS: Physical Prior-guided Gaussian Splatting for Photometrically Consistent Urban Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/p2gs_physical_prior-guided_gaussian_splatting_for_photometrically_consistent_urb/](https://papernotes.org/CVPR2026/3d_reconstruction/p2gs_physical_prior-guided_gaussian_splatting_for_photometrically_consistent_urb/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shimomura_P2GS_Physical_Prior-guided_Gaussian_Splatting_for_Photometrically_Consistent_Urban_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "State Tracking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/fixed-point_rnns_interpolating_from_diagonal_to_dense/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fixed-Point RNNs: Interpolating from Diagonal to Dense
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/fixed-point_rnns_interpolating_from_diagonal_to_dense/](https://papernotes.org/NeurIPS2025/others/fixed-point_rnns_interpolating_from_diagonal_to_dense/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.10799](https://arxiv.org/abs/2503.10799)  
 **代码**: 无（暂未公开）  

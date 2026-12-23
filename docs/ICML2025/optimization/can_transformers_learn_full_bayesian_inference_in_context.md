@@ -13,8 +13,12 @@ tags:
   - "归一化流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/can_transformers_learn_full_bayesian_inference_in_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Transformers Learn Full Bayesian Inference In Context?
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/can_transformers_learn_full_bayesian_inference_in_context/](https://papernotes.org/ICML2025/optimization/can_transformers_learn_full_bayesian_inference_in_context/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.16825](https://arxiv.org/abs/2501.16825)  
 **代码**: [https://github.com/ArikReuter/ICL_for_Full_Bayesian_Inference](https://github.com/ArikReuter/ICL_for_Full_Bayesian_Inference)  

@@ -13,8 +13,12 @@ tags:
   - "指令数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/p2p_automated_paper-to-poster_generation_and_fine-grained_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P2P: Automated Paper-to-Poster Generation and Fine-Grained Benchmark
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/p2p_automated_paper-to-poster_generation_and_fine-grained_benchmark/](https://papernotes.org/ICLR2026/multimodal_vlm/p2p_automated_paper-to-poster_generation_and_fine-grained_benchmark/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JojyT9niJL](https://openreview.net/forum?id=JojyT9niJL)  
 **代码**: https://github.com/multimodal-art-projection/P2P  

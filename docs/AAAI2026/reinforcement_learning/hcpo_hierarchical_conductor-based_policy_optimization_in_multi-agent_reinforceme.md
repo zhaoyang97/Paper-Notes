@@ -13,8 +13,12 @@ tags:
   - "trust region"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/hcpo_hierarchical_conductor-based_policy_optimization_in_multi-agent_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HCPO: Hierarchical Conductor-Based Policy Optimization in Multi-Agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/hcpo_hierarchical_conductor-based_policy_optimization_in_multi-agent_reinforceme/](https://papernotes.org/AAAI2026/reinforcement_learning/hcpo_hierarchical_conductor-based_policy_optimization_in_multi-agent_reinforceme/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.12123](https://arxiv.org/abs/2511.12123)  
 **领域**: 强化学习  

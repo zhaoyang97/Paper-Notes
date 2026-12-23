@@ -13,8 +13,12 @@ tags:
   - "异配图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/cooperative_sheaf_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cooperative Sheaf Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/cooperative_sheaf_neural_networks/](https://papernotes.org/ICLR2026/graph_learning/cooperative_sheaf_neural_networks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.00647](https://arxiv.org/abs/2507.00647)  
 **代码**: 无  

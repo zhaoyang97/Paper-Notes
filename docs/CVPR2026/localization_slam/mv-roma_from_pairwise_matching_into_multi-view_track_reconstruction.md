@@ -13,8 +13,12 @@ tags:
   - "特征融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/mv-roma_from_pairwise_matching_into_multi-view_track_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MV-RoMa: From Pairwise Matching into Multi-View Track Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/mv-roma_from_pairwise_matching_into_multi-view_track_reconstruction/](https://papernotes.org/CVPR2026/localization_slam/mv-roma_from_pairwise_matching_into_multi-view_track_reconstruction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27542](https://arxiv.org/abs/2603.27542)  
 **代码**: [项目主页](https://icetea-cv.github.io/mv-roma/)  

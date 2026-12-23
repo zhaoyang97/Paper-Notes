@@ -13,8 +13,12 @@ tags:
   - "D3.js"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/chartgalaxy_a_dataset_for_infographic_chart_understanding_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartGalaxy: A Dataset for Infographic Chart Understanding and Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/chartgalaxy_a_dataset_for_infographic_chart_understanding_and_generation/](https://papernotes.org/ICLR2026/multimodal_vlm/chartgalaxy_a_dataset_for_infographic_chart_understanding_and_generation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=P4lFbvZ4HH](https://openreview.net/forum?id=P4lFbvZ4HH)  
 **代码**: https://github.com/ChartGalaxy/ChartGalaxy  

@@ -13,8 +13,12 @@ tags:
   - "遥感"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Splatting for Efficient Satellite Image Photogrammetry (EOGS)
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/](https://papernotes.org/CVPR2025/3d_reconstruction/gaussian_splatting_for_efficient_satellite_image_photogrammetry/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.13047](https://arxiv.org/abs/2412.13047)  
 **代码**: [https://mezzelfo.github.io/EOGS/](https://mezzelfo.github.io/EOGS/)  

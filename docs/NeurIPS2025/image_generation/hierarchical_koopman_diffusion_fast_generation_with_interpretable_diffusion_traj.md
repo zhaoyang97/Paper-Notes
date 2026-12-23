@@ -14,8 +14,12 @@ tags:
   - "谱分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/hierarchical_koopman_diffusion_fast_generation_with_interpretable_diffusion_traj/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Koopman Diffusion: Fast Generation with Interpretable Diffusion Trajectory
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/hierarchical_koopman_diffusion_fast_generation_with_interpretable_diffusion_traj/](https://papernotes.org/NeurIPS2025/image_generation/hierarchical_koopman_diffusion_fast_generation_with_interpretable_diffusion_traj/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12220](https://arxiv.org/abs/2510.12220)  
 **作者**: Hanru Bai (Fudan University), Weiyang Ding (Fudan University), Difan Zou (The University of Hong Kong)  

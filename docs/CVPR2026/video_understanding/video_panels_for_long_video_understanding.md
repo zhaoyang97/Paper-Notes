@@ -13,8 +13,12 @@ tags:
   - "视频问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/video_panels_for_long_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Panels for Long Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/video_panels_for_long_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/video_panels_for_long_video_understanding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.23724](https://arxiv.org/abs/2509.23724)  
 **代码**: https://fedespu.github.io/Video-Panels  

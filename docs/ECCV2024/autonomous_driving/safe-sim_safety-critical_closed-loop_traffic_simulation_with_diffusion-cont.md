@@ -13,8 +13,12 @@ tags:
   - "可控性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe-Sim: Safety-Critical Closed-Loop Traffic Simulation with Diffusion-Controllable Adversaries
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/](https://papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/)  
 **会议**: ECCV 2024  
 **arXiv**: [2401.00391](https://arxiv.org/abs/2401.00391)  
 **代码**: [https://safe-sim.github.io/](https://safe-sim.github.io/) (有项目页)  

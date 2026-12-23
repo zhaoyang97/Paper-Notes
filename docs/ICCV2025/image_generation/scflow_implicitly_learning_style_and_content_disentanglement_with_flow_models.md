@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/scflow_implicitly_learning_style_and_content_disentanglement_with_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCFlow: Implicitly Learning Style and Content Disentanglement with Flow Models
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/scflow_implicitly_learning_style_and_content_disentanglement_with_flow_models/](https://papernotes.org/ICCV2025/image_generation/scflow_implicitly_learning_style_and_content_disentanglement_with_flow_models/)  
 
 ## 元信息
 - **会议**: ICCV 2025

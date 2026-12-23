@@ -13,8 +13,12 @@ tags:
   - "导航与交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Human Interaction Motions in Scenes with Text Control
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/](https://papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.10685](https://arxiv.org/abs/2404.10685)  
 **代码**: [有](https://research.nvidia.com/labs/toronto-ai/tesmo)  

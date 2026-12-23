@@ -15,8 +15,12 @@ tags:
   - "Lie algebra"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/transformative_or_conservative_conservation_laws_for_resnets_and_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformative or Conservative? Conservation Laws for ResNets and Transformers
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/transformative_or_conservative_conservation_laws_for_resnets_and_transformers/](https://papernotes.org/ICML2025/optimization/transformative_or_conservative_conservation_laws_for_resnets_and_transformers/)  
 **会议**: ICML2025  
 **arXiv**: [2506.06194](https://arxiv.org/abs/2506.06194)  
 **代码**: 待确认  

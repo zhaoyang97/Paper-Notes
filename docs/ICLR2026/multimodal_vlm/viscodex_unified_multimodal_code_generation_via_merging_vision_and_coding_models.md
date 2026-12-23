@@ -13,8 +13,12 @@ tags:
   - "视觉到代码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/viscodex_unified_multimodal_code_generation_via_merging_vision_and_coding_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisCodex: Unified Multimodal Code Generation via Merging Vision and Coding Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/viscodex_unified_multimodal_code_generation_via_merging_vision_and_coding_models/](https://papernotes.org/ICLR2026/multimodal_vlm/viscodex_unified_multimodal_code_generation_via_merging_vision_and_coding_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hUXzPauNEM](https://openreview.net/forum?id=hUXzPauNEM)  
 **代码**: https://github.com/JackLingjie/VisCodex  

@@ -12,8 +12,12 @@ tags:
   - "块坐标下降"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoEEdit: Efficient and Routing-Stable Knowledge Editing for Mixture-of-Experts LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/](https://papernotes.org/ICLR2026/llm_nlp/moeedit_efficient_and_routing-stable_knowledge_editing_for_mixture-of-experts_ll/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BV4oHxGBx7](https://openreview.net/forum?id=BV4oHxGBx7)  
 **代码**: [https://github.com/Terence-Gu/MoEEdit](https://github.com/Terence-Gu/MoEEdit)  

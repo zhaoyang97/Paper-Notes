@@ -7,7 +7,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/efficientmt_efficient_temporal_adaptation_for_motion_transfer_in_text-to-video_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EfficientMT: Efficient Temporal Adaptation for Motion Transfer in Text-to-Video Diffusion Models
+
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/efficientmt_efficient_temporal_adaptation_for_motion_transfer_in_text-to-video_d/](https://papernotes.org/ICCV2025/video_generation/efficientmt_efficient_temporal_adaptation_for_motion_transfer_in_text-to-video_d/)  
 
 ## 论文信息
 

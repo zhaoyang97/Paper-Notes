@@ -13,8 +13,12 @@ tags:
   - "约束生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/prefix_parsing_is_just_parsing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prefix Parsing is Just Parsing
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/prefix_parsing_is_just_parsing/](https://papernotes.org/ACL2026/llm_nlp/prefix_parsing_is_just_parsing/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.21191](https://arxiv.org/abs/2604.21191)  
 **代码**: 无  

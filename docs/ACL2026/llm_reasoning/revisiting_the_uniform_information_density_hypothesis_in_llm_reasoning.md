@@ -13,8 +13,12 @@ tags:
   - "思维链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/revisiting_the_uniform_information_density_hypothesis_in_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Uniform Information Density Hypothesis in LLM Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/revisiting_the_uniform_information_density_hypothesis_in_llm_reasoning/](https://papernotes.org/ACL2026/llm_reasoning/revisiting_the_uniform_information_density_hypothesis_in_llm_reasoning/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.06953](https://arxiv.org/abs/2510.06953)  
 **代码**: [GitHub](https://github.com/talzoomanzoo/uid-reasoning)  

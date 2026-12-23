@@ -13,8 +13,12 @@ tags:
   - "视觉生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/focusing_on_what_matters_saliency-harnessing_accurate_routing_for_diffusion_moe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focusing on What Matters: Saliency-Harnessing Accurate Routing for Diffusion MoE
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/focusing_on_what_matters_saliency-harnessing_accurate_routing_for_diffusion_moe/](https://papernotes.org/ECCV2026/image_generation/focusing_on_what_matters_saliency-harnessing_accurate_routing_for_diffusion_moe/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.26938](https://arxiv.org/abs/2606.26938)  
 **代码**: 无  

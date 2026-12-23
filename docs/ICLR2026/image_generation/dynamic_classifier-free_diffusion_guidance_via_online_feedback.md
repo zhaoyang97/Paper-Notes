@@ -13,8 +13,12 @@ tags:
   - "Imagen 3"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/dynamic_classifier-free_diffusion_guidance_via_online_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Classifier-Free Diffusion Guidance via Online Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/dynamic_classifier-free_diffusion_guidance_via_online_feedback/](https://papernotes.org/ICLR2026/image_generation/dynamic_classifier-free_diffusion_guidance_via_online_feedback/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=z9YC9bvfUL](https://openreview.net/forum?id=z9YC9bvfUL)  
 **代码**: 暂未公开  

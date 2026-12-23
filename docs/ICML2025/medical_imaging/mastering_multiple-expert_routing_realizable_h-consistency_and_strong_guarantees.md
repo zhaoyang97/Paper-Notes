@@ -13,8 +13,12 @@ tags:
   - "Bayes 一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/mastering_multiple-expert_routing_realizable_h-consistency_and_strong_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mastering Multiple-Expert Routing: Realizable H-Consistency and Strong Guarantees
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/mastering_multiple-expert_routing_realizable_h-consistency_and_strong_guarantees/](https://papernotes.org/ICML2025/medical_imaging/mastering_multiple-expert_routing_realizable_h-consistency_and_strong_guarantees/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.20650](https://arxiv.org/abs/2506.20650)  
 **代码**: 无  

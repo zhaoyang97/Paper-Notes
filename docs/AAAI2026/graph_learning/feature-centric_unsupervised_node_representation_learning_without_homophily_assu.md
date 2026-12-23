@@ -13,8 +13,12 @@ tags:
   - "特征中心"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feature-Centric Unsupervised Node Representation Learning Without Homophily Assumption
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/](https://papernotes.org/AAAI2026/graph_learning/feature-centric_unsupervised_node_representation_learning_without_homophily_assu/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.15112](https://arxiv.org/abs/2512.15112)  
 **作者**: Sunwoo Kim, Soo Yong Lee, Kyungho Kim, Hyunjin Hwang, Jaemin Yoo, Kijung Shin (KAIST)  

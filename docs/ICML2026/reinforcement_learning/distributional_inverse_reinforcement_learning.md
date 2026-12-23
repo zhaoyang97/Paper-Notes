@@ -13,8 +13,12 @@ tags:
   - "神经行为建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/distributional_inverse_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional Inverse Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/distributional_inverse_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/distributional_inverse_reinforcement_learning/)  
 **会议**: ICML 2026 Oral  
 **arXiv**: [2510.03013](https://arxiv.org/abs/2510.03013)  
 **代码**: 未公开  

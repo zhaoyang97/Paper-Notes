@@ -13,8 +13,12 @@ tags:
   - "实体-意图-关系"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/secon-rag_a_two-stage_semantic_filtering_and_conflict-free_framework_for_trustwo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeCon-RAG: A Two-Stage Semantic Filtering and Conflict-Free Framework for Trustworthy RAG
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/secon-rag_a_two-stage_semantic_filtering_and_conflict-free_framework_for_trustwo/](https://papernotes.org/NeurIPS2025/information_retrieval/secon-rag_a_two-stage_semantic_filtering_and_conflict-free_framework_for_trustwo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09710](https://arxiv.org/abs/2510.09710)  
 **代码**: [GitHub](https://github.com/) (mentioned in paper)  

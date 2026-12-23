@@ -13,8 +13,12 @@ tags:
   - "鲁棒性评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGENTQ: Quantization-Conditioned Backdoor Attacks on LLM Agents
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/](https://papernotes.org/EMNLP2026/llm_reasoning/agentq_quantization_conditioned_backdoor_attacks_on_llm_agents_1566/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1566/)  
 **领域**: LLM推理  

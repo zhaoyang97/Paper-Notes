@@ -13,8 +13,12 @@ tags:
   - "Mahalanobis范数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/implicit_bias_of_per-sample_adam_on_separable_data_departure_from_the_full-batch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Bias of Per-sample Adam on Separable Data: Departure from the Full-batch Regime
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/implicit_bias_of_per-sample_adam_on_separable_data_departure_from_the_full-batch/](https://papernotes.org/ICLR2026/optimization/implicit_bias_of_per-sample_adam_on_separable_data_departure_from_the_full-batch/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.26303](https://arxiv.org/abs/2510.26303)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "图像修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/detection_and_simulation_of_urban_heat_islands_using_a_fine-tuned_geospatial_fou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detection and Simulation of Urban Heat Islands Using a Fine-Tuned Geospatial Foundation Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/detection_and_simulation_of_urban_heat_islands_using_a_fine-tuned_geospatial_fou/](https://papernotes.org/NeurIPS2025/image_generation/detection_and_simulation_of_urban_heat_islands_using_a_fine-tuned_geospatial_fou/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18773](https://arxiv.org/abs/2510.18773)  
 **代码**: 基于 Granite-Geospatial-LST 模型（HuggingFace 可获取）  

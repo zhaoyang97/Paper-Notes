@@ -13,8 +13,12 @@ tags:
   - "偏好冲突"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/data_selection_for_llm_alignment_using_fine-grained_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Selection for LLM Alignment Using Fine-Grained Preferences
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/data_selection_for_llm_alignment_using_fine-grained_preferences/](https://papernotes.org/ICLR2026/llm_alignment/data_selection_for_llm_alignment_using_fine-grained_preferences/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nRS87hbAqU](https://openreview.net/forum?id=nRS87hbAqU)  
 **代码**: 待确认  

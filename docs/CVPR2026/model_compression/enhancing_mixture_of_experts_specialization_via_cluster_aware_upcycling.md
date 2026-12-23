@@ -13,8 +13,12 @@ tags:
   - "self-distillation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/enhancing_mixture_of_experts_specialization_via_cluster_aware_upcycling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Mixture-of-Experts Specialization via Cluster-Aware Upcycling
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/enhancing_mixture_of_experts_specialization_via_cluster_aware_upcycling/](https://papernotes.org/CVPR2026/model_compression/enhancing_mixture_of_experts_specialization_via_cluster_aware_upcycling/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.13508](https://arxiv.org/abs/2604.13508)  
 **代码**: 无  

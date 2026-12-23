@@ -13,8 +13,12 @@ tags:
   - "知识增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/contextual_biasing_with_the_knowledgeable_external_language_model_for_end-to-end/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Biasing with the Knowledgeable External Language Model for End-to-End Speech Recognition
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/contextual_biasing_with_the_knowledgeable_external_language_model_for_end-to-end/](https://papernotes.org/ACL2025/audio_speech/contextual_biasing_with_the_knowledgeable_external_language_model_for_end-to-end/)  
 **会议**: ACL 2025  
 **领域**: 语音识别  
 **关键词**: 上下文偏置、外部语言模型、端到端语音识别、热词识别、知识增强

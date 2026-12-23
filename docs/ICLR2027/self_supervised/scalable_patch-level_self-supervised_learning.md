@@ -12,8 +12,12 @@ tags:
   - "稠密预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/scalable_patch-level_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Patch-Level Self-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/scalable_patch-level_self-supervised_learning/](https://papernotes.org/ICLR2027/self_supervised/scalable_patch-level_self-supervised_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.10013](https://arxiv.org/abs/2610.10013)  
 **OpenReview**: [https://openreview.net/forum?id=BA5DBUsGbS](https://openreview.net/forum?id=BA5DBUsGbS)  

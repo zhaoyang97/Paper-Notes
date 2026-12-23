@@ -13,8 +13,12 @@ tags:
   - "reasoner-verifier gap"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/sapo_self-adaptive_process_optimization_makes_small_reasoners_stronger/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAPO: Self-Adaptive Process Optimization Makes Small Reasoners Stronger
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/sapo_self-adaptive_process_optimization_makes_small_reasoners_stronger/](https://papernotes.org/AAAI2026/llm_reasoning/sapo_self-adaptive_process_optimization_makes_small_reasoners_stronger/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.20312](https://arxiv.org/abs/2601.20312)  
 **代码**: 无  

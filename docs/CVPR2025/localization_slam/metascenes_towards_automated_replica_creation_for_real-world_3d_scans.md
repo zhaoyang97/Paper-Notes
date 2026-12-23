@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/metascenes_towards_automated_replica_creation_for_real-world_3d_scans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaScenes: Towards Automated Replica Creation for Real-world 3D Scans
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/metascenes_towards_automated_replica_creation_for_real-world_3d_scans/](https://papernotes.org/CVPR2025/localization_slam/metascenes_towards_automated_replica_creation_for_real-world_3d_scans/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.02388](https://arxiv.org/abs/2505.02388)  
 **代码**: [https://meta-scenes.github.io/](https://meta-scenes.github.io/)  

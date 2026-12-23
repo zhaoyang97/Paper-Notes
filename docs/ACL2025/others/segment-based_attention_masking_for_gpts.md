@@ -12,8 +12,12 @@ tags:
   - "常识推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/segment-based_attention_masking_for_gpts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment-Based Attention Masking for GPTs
 
+**网页版**: [https://papernotes.org/ACL2025/others/segment-based_attention_masking_for_gpts/](https://papernotes.org/ACL2025/others/segment-based_attention_masking_for_gpts/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.18487](https://arxiv.org/abs/2412.18487)  
 **代码**: [shacharKZ/MAS-Segment-Based-Attention-Masking](https://github.com/shacharKZ/MAS-Segment-Based-Attention-Masking)  

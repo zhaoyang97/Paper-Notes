@@ -13,8 +13,12 @@ tags:
   - "多视角扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/crm_single_image_to_3d_textured_mesh_with_convolutional_reconstruction_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRM: Single Image to 3D Textured Mesh with Convolutional Reconstruction Model
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/crm_single_image_to_3d_textured_mesh_with_convolutional_reconstruction_model/](https://papernotes.org/ECCV2024/3d_generation/crm_single_image_to_3d_textured_mesh_with_convolutional_reconstruction_model/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.05034](https://arxiv.org/abs/2403.05034)  
 **代码**: 有 ([https://github.com/thu-ml/CRM](https://github.com/thu-ml/CRM))  

@@ -13,8 +13,12 @@ tags:
   - "概念引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/the_deleuzian_representation_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Deleuzian Representation Hypothesis
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/the_deleuzian_representation_hypothesis/](https://papernotes.org/ICLR2026/interpretability/the_deleuzian_representation_hypothesis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=10JEfJtiJM](https://openreview.net/forum?id=10JEfJtiJM)  
 **代码**: 待确认  

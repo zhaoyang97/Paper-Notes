@@ -13,8 +13,12 @@ tags:
   - "标签打乱对照"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergent Emergence of In-Context Learning Across Modalities
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities/](https://papernotes.org/ICLR2027/llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.14011](https://arxiv.org/abs/2609.14011)  
 **OpenReview**: [https://openreview.net/forum?id=o0eustAJW1](https://openreview.net/forum?id=o0eustAJW1)  

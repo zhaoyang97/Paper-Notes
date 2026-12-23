@@ -13,8 +13,12 @@ tags:
   - "可验证/不可验证奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/simultaneous_multi-objective_alignment_across_verifiable_and_non-verifiable_rewa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simultaneous Multi-objective Alignment Across Verifiable and Non-verifiable Rewards
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/simultaneous_multi-objective_alignment_across_verifiable_and_non-verifiable_rewa/](https://papernotes.org/ICML2026/llm_alignment/simultaneous_multi-objective_alignment_across_verifiable_and_non-verifiable_rewa/)  
 **会议**: ICML2026  
 **arXiv**: [2510.01167](https://arxiv.org/abs/2510.01167)  
 **代码**: https://github.com/pearls-lab/multiobj-align  

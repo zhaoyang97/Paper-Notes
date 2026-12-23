@@ -13,8 +13,12 @@ tags:
   - "关键token"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cer_confidence_enhanced_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CER: Confidence Enhanced Reasoning in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cer_confidence_enhanced_reasoning/](https://papernotes.org/ACL2025/llm_nlp/cer_confidence_enhanced_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14634](https://arxiv.org/abs/2502.14634)  
 **代码**: [https://github.com/sharif-ml-lab/CER](https://github.com/sharif-ml-lab/CER)  

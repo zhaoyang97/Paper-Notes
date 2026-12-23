@@ -13,8 +13,12 @@ tags:
   - "文本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dont_shift_the_trigger_robust_gradient_ascent_for_backdoor_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Shift the Trigger: Robust Gradient Ascent for Backdoor Unlearning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dont_shift_the_trigger_robust_gradient_ascent_for_backdoor_unlearning/](https://papernotes.org/ICLR2026/llm_safety/dont_shift_the_trigger_robust_gradient_ascent_for_backdoor_unlearning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=voqtsqYS6j](https://openreview.net/forum?id=voqtsqYS6j)  
 **代码**: https://github.com/xingyizhao/RGA  

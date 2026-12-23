@@ -13,8 +13,12 @@ tags:
   - "数据-模型协同设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ultraflux_data-model_co-design_for_high-quality_native_4k_text-to-image_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UltraFlux: Data-Model Co-Design for High-quality Native 4K Text-to-Image Generation across Diverse Aspect Ratios
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ultraflux_data-model_co-design_for_high-quality_native_4k_text-to-image_generati/](https://papernotes.org/CVPR2026/image_generation/ultraflux_data-model_co-design_for_high-quality_native_4k_text-to-image_generati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_UltraFlux_Data-Model_Co-Design_for_High-quality_Native_4K_Text-to-Image_Generation_across_CVPR_2026_paper.html)  
 **代码**: 项目页 https://w2genai-lab.github.io/UltraFlux/ （承诺开源数据/权重/训练与推理代码）  

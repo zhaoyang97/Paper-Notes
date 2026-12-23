@@ -13,8 +13,12 @@ tags:
   - "冲激噪声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Symbol Modeling for Demodulation of Oversampled Baseband Communication Signals
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/](https://papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.01428](https://arxiv.org/abs/2512.01428)  
 **代码**: [https://github.com/OguzBedir/Masked_Symbol_Modeling](https://github.com/OguzBedir/Masked_Symbol_Modeling)  

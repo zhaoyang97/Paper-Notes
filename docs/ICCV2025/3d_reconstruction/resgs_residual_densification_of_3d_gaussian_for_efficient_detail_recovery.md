@@ -7,7 +7,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/resgs_residual_densification_of_3d_gaussian_for_efficient_detail_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResGS: Residual Densification of 3D Gaussian for Efficient Detail Recovery
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/resgs_residual_densification_of_3d_gaussian_for_efficient_detail_recovery/](https://papernotes.org/ICCV2025/3d_reconstruction/resgs_residual_densification_of_3d_gaussian_for_efficient_detail_recovery/)  
 
 ## 元信息
 - **会议**: ICCV 2025

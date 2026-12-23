@@ -15,8 +15,12 @@ tags:
   - "Pythia"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/evolution_of_concepts_in_language_model_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolution of Concepts in Language Model Pre-Training
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/evolution_of_concepts_in_language_model_pre-training/](https://papernotes.org/ICLR2026/interpretability/evolution_of_concepts_in_language_model_pre-training/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.17196](https://arxiv.org/abs/2509.17196)  
 **代码**: [GitHub](https://github.com/OpenMOSS/Language-Model-SAEs)  

@@ -13,8 +13,12 @@ tags:
   - "时序下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/a_scalable_configuration-search_framework_for_multi-agent_path_finding_with_prec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints
 
+**网页版**: [https://papernotes.org/AAAI2027/robotics/a_scalable_configuration-search_framework_for_multi-agent_path_finding_with_prec/](https://papernotes.org/AAAI2027/robotics/a_scalable_configuration-search_framework_for_multi-agent_path_finding_with_prec/)  
 **会议**: AAAI 2027（据作者声明）  
 **arXiv**: [2612.10390](https://arxiv.org/abs/2612.10390)  
 **代码**: [https://github.com/virajparimi/scalable-mapf-pc](https://github.com/virajparimi/scalable-mapf-pc)  

@@ -13,8 +13,12 @@ tags:
   - "memorization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/tighter_cmi-based_generalization_bounds_via_stochastic_projection_and_quantizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tighter CMI-Based Generalization Bounds via Stochastic Projection and Quantization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/tighter_cmi-based_generalization_bounds_via_stochastic_projection_and_quantizati/](https://papernotes.org/NeurIPS2025/model_compression/tighter_cmi-based_generalization_bounds_via_stochastic_projection_and_quantizati/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2510.23485](https://arxiv.org/abs/2510.23485)  
 **代码**: 无  

@@ -15,8 +15,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_generation/3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D4D: An Interactive Editable 4D World Model via 3D Video Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/video_generation/3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation/](https://papernotes.org/AAAI2026/video_generation/3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08536](https://arxiv.org/abs/2511.08536)  
 **代码**: [项目页](https://yunhonghe1021.github.io/NOVA/)  

@@ -13,8 +13,12 @@ tags:
   - "边缘设备部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/binarized_mamba-transformer_for_lightweight_quad_bayer_hybridevs_demosaicing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Binarized Mamba-Transformer for Lightweight Quad Bayer HybridEVS Demosaicing
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/binarized_mamba-transformer_for_lightweight_quad_bayer_hybridevs_demosaicing/](https://papernotes.org/CVPR2025/model_compression/binarized_mamba-transformer_for_lightweight_quad_bayer_hybridevs_demosaicing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16134](https://arxiv.org/abs/2503.16134)  
 **代码**: 有（论文中提到GitHub链接）  

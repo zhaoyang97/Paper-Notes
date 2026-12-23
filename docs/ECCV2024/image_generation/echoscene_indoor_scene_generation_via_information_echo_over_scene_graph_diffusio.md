@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoScene: Indoor Scene Generation via Information Echo over Scene Graph Diffusion
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/](https://papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.00915](https://arxiv.org/abs/2405.00915)  
 **代码**: [GitHub](https://github.com/ymxlzgy/echoscene)  

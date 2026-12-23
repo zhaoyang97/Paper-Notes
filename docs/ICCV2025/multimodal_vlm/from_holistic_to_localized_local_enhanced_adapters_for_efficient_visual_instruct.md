@@ -13,8 +13,12 @@ tags:
   - "高效指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/from_holistic_to_localized_local_enhanced_adapters_for_efficient_visual_instruct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Holistic to Localized: Local Enhanced Adapters for Efficient Visual Instruction Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/from_holistic_to_localized_local_enhanced_adapters_for_efficient_visual_instruct/](https://papernotes.org/ICCV2025/multimodal_vlm/from_holistic_to_localized_local_enhanced_adapters_for_efficient_visual_instruct/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.12787](https://arxiv.org/abs/2411.12787)  
 **代码**: [https://github.com/pengkun-jiao/Dual-LoRA](https://github.com/pengkun-jiao/Dual-LoRA)  

@@ -13,8 +13,12 @@ tags:
   - "embedding perturbation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Flat Facts to Sharp Hallucinations: Detecting Stubborn Errors via Gradient Sensitivity
 
+**网页版**: [https://papernotes.org/ICML2026/hallucination/from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s/](https://papernotes.org/ICML2026/hallucination/from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00939](https://arxiv.org/abs/2605.00939)  
 **代码**: 无  

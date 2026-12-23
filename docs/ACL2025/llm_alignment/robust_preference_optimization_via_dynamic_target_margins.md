@@ -13,8 +13,12 @@ tags:
   - "奖励边际"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/robust_preference_optimization_via_dynamic_target_margins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Preference Optimization via Dynamic Target Margins
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/robust_preference_optimization_via_dynamic_target_margins/](https://papernotes.org/ACL2025/llm_alignment/robust_preference_optimization_via_dynamic_target_margins/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2506.03690](https://arxiv.org/abs/2506.03690)  
 **代码**: [https://github.com/sunjie279/gammaPO](https://github.com/sunjie279/gammaPO)  

@@ -13,8 +13,12 @@ tags:
   - "长程操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/slap_shortcut_learning_for_abstract_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLAP: Shortcut Learning for Abstract Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/slap_shortcut_learning_for_abstract_planning/](https://papernotes.org/ICLR2026/robotics/slap_shortcut_learning_for_abstract_planning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=enprG5H9aD](https://openreview.net/forum?id=enprG5H9aD)  
 **代码**: https://github.com/isabelliu0/SLAP  

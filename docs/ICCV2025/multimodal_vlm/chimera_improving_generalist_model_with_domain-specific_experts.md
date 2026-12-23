@@ -13,8 +13,12 @@ tags:
   - "视觉内容提取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/chimera_improving_generalist_model_with_domain-specific_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chimera: Improving Generalist Model with Domain-Specific Experts
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/chimera_improving_generalist_model_with_domain-specific_experts/](https://papernotes.org/ICCV2025/multimodal_vlm/chimera_improving_generalist_model_with_domain-specific_experts/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.05983](https://arxiv.org/abs/2412.05983)  
 **代码**: 开源（权重、数据、评估）  

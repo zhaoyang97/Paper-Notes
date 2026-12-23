@@ -13,8 +13,12 @@ tags:
   - "多延迟问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/timepro_efficient_multivariate_long-term_time_series_forecasting_with_variable-_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimePro: Efficient Multivariate Long-term Time Series Forecasting with Variable- and Time-Aware Hyper-state
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/timepro_efficient_multivariate_long-term_time_series_forecasting_with_variable-_/](https://papernotes.org/ICML2025/time_series/timepro_efficient_multivariate_long-term_time_series_forecasting_with_variable-_/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.20774](https://arxiv.org/abs/2505.20774)  
 **代码**: [有](https://github.com/xwmaxwma/TimePro)  

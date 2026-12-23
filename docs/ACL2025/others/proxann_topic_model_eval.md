@@ -12,8 +12,12 @@ tags:
   - "qualitative content analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/proxann_topic_model_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProxAnn: Use-Oriented Evaluations of Topic Models and Document Clustering
 
+**网页版**: [https://papernotes.org/ACL2025/others/proxann_topic_model_eval/](https://papernotes.org/ACL2025/others/proxann_topic_model_eval/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.00828](https://arxiv.org/abs/2507.00828)  
 **代码**: [github.com/ahoho/proxann](https://github.com/ahoho/proxann)  

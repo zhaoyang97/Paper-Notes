@@ -13,8 +13,12 @@ tags:
   - "LLM对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/robust_llm_alignment_via_distributionally_robust_direct_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust LLM Alignment via Distributionally Robust Direct Preference Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/robust_llm_alignment_via_distributionally_robust_direct_preference_optimization/](https://papernotes.org/NeurIPS2025/optimization/robust_llm_alignment_via_distributionally_robust_direct_preference_optimization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01930](https://arxiv.org/abs/2502.01930)  
 **代码**: [https://github.com/TheBlackCat22/distributionally_robust_dpo](https://github.com/TheBlackCat22/distributionally_robust_dpo)  

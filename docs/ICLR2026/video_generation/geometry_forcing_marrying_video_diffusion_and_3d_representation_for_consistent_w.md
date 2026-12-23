@@ -14,8 +14,12 @@ tags:
   - "几何一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/geometry_forcing_marrying_video_diffusion_and_3d_representation_for_consistent_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry Forcing: Marrying Video Diffusion and 3D Representation for Consistent World Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/geometry_forcing_marrying_video_diffusion_and_3d_representation_for_consistent_w/](https://papernotes.org/ICLR2026/video_generation/geometry_forcing_marrying_video_diffusion_and_3d_representation_for_consistent_w/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ULXYZCms41](https://openreview.net/forum?id=ULXYZCms41)  
 **代码**: [https://GeometryForcing.github.io](https://GeometryForcing.github.io)  

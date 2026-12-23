@@ -13,8 +13,12 @@ tags:
   - "LLM 安全评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/trace_task-aware_adaptive_self-evolving_agentic_jailbreaking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE: Task-Aware Adaptive Self-Evolving Agentic Jailbreaking
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/trace_task-aware_adaptive_self-evolving_agentic_jailbreaking/](https://papernotes.org/ICLR2027/llm_safety/trace_task-aware_adaptive_self-evolving_agentic_jailbreaking/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.30883](https://arxiv.org/abs/2605.30883)  
 **代码**: [https://github.com/ZJU-LLM-Safety/TRACE](https://github.com/ZJU-LLM-Safety/TRACE)  

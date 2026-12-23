@@ -13,8 +13,12 @@ tags:
   - "黑盒方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/where_mllms_attend_and_what_they_rely_on_explaining_autoregressive_token_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where MLLMs Attend and What They Rely On: Explaining Autoregressive Token Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/where_mllms_attend_and_what_they_rely_on_explaining_autoregressive_token_generat/](https://papernotes.org/CVPR2026/multimodal_vlm/where_mllms_attend_and_what_they_rely_on_explaining_autoregressive_token_generat/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.22496](https://arxiv.org/abs/2509.22496)  
 **代码**: [https://ruoyuchen10.github.io/EAGLE/](https://ruoyuchen10.github.io/EAGLE/)  

@@ -13,8 +13,12 @@ tags:
   - "能力解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/lmgame-bench_how_good_are_llms_at_playing_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LMGame-Bench: How Good are LLMs at Playing Games?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/lmgame-bench_how_good_are_llms_at_playing_games/](https://papernotes.org/ICLR2026/llm_evaluation/lmgame-bench_how_good_are_llms_at_playing_games/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qeziG97WUZ](https://openreview.net/forum?id=qeziG97WUZ)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "几何仲裁"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StructRecon: Robust Prior-Guided Neural Mapping under Trajectory-Constrained Degraded Geometry
 
+**网页版**: [https://papernotes.org/AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr/](https://papernotes.org/AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核验）  
 **arXiv**: [2612.10577](https://arxiv.org/abs/2612.10577)  
 **代码**: [https://github.com/mihoutao-liu/StructRecon](https://github.com/mihoutao-liu/StructRecon)  

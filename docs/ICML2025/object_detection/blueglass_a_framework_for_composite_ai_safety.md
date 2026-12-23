@@ -12,8 +12,12 @@ tags:
   - "线性探针"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/object_detection/blueglass_a_framework_for_composite_ai_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BlueGlass: A Framework for Composite AI Safety
 
+**网页版**: [https://papernotes.org/ICML2025/object_detection/blueglass_a_framework_for_composite_ai_safety/](https://papernotes.org/ICML2025/object_detection/blueglass_a_framework_for_composite_ai_safety/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.10106](https://arxiv.org/abs/2507.10106)  
 **代码**: [https://github.com/](https://github.com/) (开源框架)  

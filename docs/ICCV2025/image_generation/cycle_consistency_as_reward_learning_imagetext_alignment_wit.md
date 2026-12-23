@@ -14,8 +14,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/cycle_consistency_as_reward_learning_imagetext_alignment_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cycle Consistency as Reward: Learning Image-Text Alignment without Human Preferences
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/cycle_consistency_as_reward_learning_imagetext_alignment_wit/](https://papernotes.org/ICCV2025/image_generation/cycle_consistency_as_reward_learning_imagetext_alignment_wit/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.02095](https://arxiv.org/abs/2506.02095)  
 **代码**: [https://cyclereward.github.io/](https://cyclereward.github.io/)  

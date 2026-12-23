@@ -13,8 +13,12 @@ tags:
   - "Long Range Arena"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/fractal_ssm_with_fractional_recurrent_architecture_for_computational_temporal_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FRACTAL: State Space Model with Fractional Recurrent Architecture for Computational Temporal Analysis of Long Sequences
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/fractal_ssm_with_fractional_recurrent_architecture_for_computational_temporal_an/](https://papernotes.org/ICML2026/time_series/fractal_ssm_with_fractional_recurrent_architecture_for_computational_temporal_an/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.08833](https://arxiv.org/abs/2605.08833)  
 **代码**: 无  

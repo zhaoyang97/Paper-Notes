@@ -13,8 +13,12 @@ tags:
   - "tokenization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/buildinggpt_auto-regressive_building_wireframe_reconstruction_model_with_reinfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BuildingGPT: Auto-Regressive Building Wireframe Reconstruction Model with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/others/buildinggpt_auto-regressive_building_wireframe_reconstruction_model_with_reinfor/](https://papernotes.org/CVPR2026/others/buildinggpt_auto-regressive_building_wireframe_reconstruction_model_with_reinfor/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_BuildingGPT_Auto-Regressive_Building_Wireframe_Reconstruction_Model_with_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/3dv-casia/BuildingGPT/  

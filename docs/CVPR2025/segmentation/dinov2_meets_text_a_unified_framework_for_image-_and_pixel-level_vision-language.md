@@ -13,8 +13,12 @@ tags:
   - "开放词汇分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/dinov2_meets_text_a_unified_framework_for_image-_and_pixel-level_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DINOv2 Meets Text: A Unified Framework for Image- and Pixel-Level Vision-Language Alignment
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/dinov2_meets_text_a_unified_framework_for_image-_and_pixel-level_vision-language/](https://papernotes.org/CVPR2025/segmentation/dinov2_meets_text_a_unified_framework_for_image-_and_pixel-level_vision-language/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.16334](https://arxiv.org/abs/2412.16334)  
 **代码**: 无（Meta FAIR 内部项目）  

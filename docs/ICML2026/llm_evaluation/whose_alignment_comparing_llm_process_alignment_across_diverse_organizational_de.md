@@ -13,8 +13,12 @@ tags:
   - "公平性审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/whose_alignment_comparing_llm_process_alignment_across_diverse_organizational_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Whose Alignment? Comparing LLM Process Alignment Across Diverse Organizational Decision Contexts
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/whose_alignment_comparing_llm_process_alignment_across_diverse_organizational_de/](https://papernotes.org/ICML2026/llm_evaluation/whose_alignment_comparing_llm_process_alignment_across_diverse_organizational_de/)  
 **会议**: ICML2026  
 **arXiv**: [2605.25256](https://arxiv.org/abs/2605.25256)  
 **代码**: 未见公开代码  

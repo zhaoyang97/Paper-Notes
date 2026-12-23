@@ -13,8 +13,12 @@ tags:
   - "空间元属性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/hydrodcm_hydrological_domain-conditioned_modulation_for_cross-reservoir_inflow_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HydroDCM: Hydrological Domain-Conditioned Modulation for Cross-Reservoir Inflow Prediction
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/hydrodcm_hydrological_domain-conditioned_modulation_for_cross-reservoir_inflow_p/](https://papernotes.org/AAAI2026/time_series/hydrodcm_hydrological_domain-conditioned_modulation_for_cross-reservoir_inflow_p/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.03300](https://arxiv.org/abs/2512.03300)  
 **代码**: [github.com/humphreyhuu/HydroDCM](https://github.com/humphreyhuu/HydroDCM)  

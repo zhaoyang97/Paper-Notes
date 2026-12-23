@@ -13,8 +13,12 @@ tags:
   - "分布外鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/low-rank_test-time_training_for_pre-trained_point_cloud_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Rank Test-Time Training for Pre-Trained Point Cloud Models
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/low-rank_test-time_training_for_pre-trained_point_cloud_models/](https://papernotes.org/CVPR2026/3d_understanding/low-rank_test-time_training_for_pre-trained_point_cloud_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Low-Rank_Test-Time_Training_for_Pre-Trained_Point_Cloud_Models_CVPR_2026_paper.html)  
 **代码**: 未公开  

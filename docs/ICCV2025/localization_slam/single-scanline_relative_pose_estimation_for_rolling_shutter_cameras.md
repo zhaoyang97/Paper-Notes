@@ -13,8 +13,12 @@ tags:
   - "结构光场运动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/single-scanline_relative_pose_estimation_for_rolling_shutter_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single-Scanline Relative Pose Estimation for Rolling Shutter Cameras
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/single-scanline_relative_pose_estimation_for_rolling_shutter_cameras/](https://papernotes.org/ICCV2025/localization_slam/single-scanline_relative_pose_estimation_for_rolling_shutter_cameras/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.22069](https://arxiv.org/abs/2506.22069)  
 **代码**: 即将公开  

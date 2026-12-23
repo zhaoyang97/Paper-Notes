@@ -12,8 +12,12 @@ tags:
   - "数值计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/autonumerics-zero_automated_discovery_of_state-of-the-art_mathematical_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoNumerics-Zero: Automated Discovery of State-of-the-Art Mathematical Functions
 
+**网页版**: [https://papernotes.org/ICML2026/others/autonumerics-zero_automated_discovery_of_state-of-the-art_mathematical_functions/](https://papernotes.org/ICML2026/others/autonumerics-zero_automated_discovery_of_state-of-the-art_mathematical_functions/)  
 **会议**: ICML2026  
 **arXiv**: [2312.08472](https://arxiv.org/abs/2312.08472)  
 **代码**: https://github.com/google-deepmind/autonumerics_zero  

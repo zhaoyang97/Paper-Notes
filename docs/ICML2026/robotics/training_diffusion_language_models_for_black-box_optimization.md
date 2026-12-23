@@ -13,8 +13,12 @@ tags:
   - "离线 RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/training_diffusion_language_models_for_black-box_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiBO: 用扩散语言模型做离线黑盒优化（DNA + 机器人形态）
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/training_diffusion_language_models_for_black-box_optimization/](https://papernotes.org/ICML2026/robotics/training_diffusion_language_models_for_black-box_optimization/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2603.17919](https://arxiv.org/abs/2603.17919)  
 **代码**: 论文页提供（here 链接）  

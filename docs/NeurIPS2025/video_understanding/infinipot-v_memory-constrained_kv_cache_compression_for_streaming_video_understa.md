@@ -13,8 +13,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/infinipot-v_memory-constrained_kv_cache_compression_for_streaming_video_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfiniPot-V: Memory-Constrained KV Cache Compression for Streaming Video Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/infinipot-v_memory-constrained_kv_cache_compression_for_streaming_video_understa/](https://papernotes.org/NeurIPS2025/video_understanding/infinipot-v_memory-constrained_kv_cache_compression_for_streaming_video_understa/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.15745](https://arxiv.org/abs/2506.15745)  
 **代码**: [GitHub](https://github.com/aiha-lab/InfiniPot-V)  

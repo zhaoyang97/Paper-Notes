@@ -13,8 +13,12 @@ tags:
   - "单次推理 OOD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEM-FI: Gated Evidential Mixtures with Fisher Modulation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/](https://papernotes.org/ICML2026/llm_safety/gem-fi_gated_evidential_mixtures_with_fisher_modulation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.03750](https://arxiv.org/abs/2605.03750)  
 **代码**: 无  

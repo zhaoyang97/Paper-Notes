@@ -12,8 +12,12 @@ tags:
   - "忠实度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/interpretability/glimpse_holistic_cross-modal_explainability_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLIMPSE: Holistic Cross-Modal Explainability for Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/AAAI2027/interpretability/glimpse_holistic_cross-modal_explainability_for_large_vision-language_models/](https://papernotes.org/AAAI2027/interpretability/glimpse_holistic_cross-modal_explainability_for_large_vision-language_models/)  
 **会议**: AAAI2027（录用仅作者自报）  
 **arXiv**: [2506.18985](https://arxiv.org/abs/2506.18985)  
 **领域**: 可解释性  

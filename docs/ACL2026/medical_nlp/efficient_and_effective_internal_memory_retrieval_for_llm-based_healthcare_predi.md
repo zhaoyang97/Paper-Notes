@@ -13,8 +13,12 @@ tags:
   - "交叉注意力重排"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/efficient_and_effective_internal_memory_retrieval_for_llm-based_healthcare_predi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient and Effective Internal Memory Retrieval for LLM-Based Healthcare Prediction
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/efficient_and_effective_internal_memory_retrieval_for_llm-based_healthcare_predi/](https://papernotes.org/ACL2026/medical_nlp/efficient_and_effective_internal_memory_retrieval_for_llm-based_healthcare_predi/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.07659](https://arxiv.org/abs/2604.07659)  
 **代码**: [https://anonymous.4open.science/r/K2K-2390/](https://anonymous.4open.science/r/K2K-2390/)  

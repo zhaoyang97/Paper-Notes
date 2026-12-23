@@ -12,8 +12,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/flexible_concept_bottleneck_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flexible Concept Bottleneck Model
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/flexible_concept_bottleneck_model/](https://papernotes.org/AAAI2026/interpretability/flexible_concept_bottleneck_model/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06678](https://arxiv.org/abs/2511.06678)  
 **代码**: [https://github.com/deepopo/FCBM](https://github.com/deepopo/FCBM)  

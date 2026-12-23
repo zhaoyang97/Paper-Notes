@@ -12,8 +12,12 @@ tags:
   - "推理时引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/steerx_creating_any_camera-free_3d_and_4d_scenes_with_geometric_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SteerX: Creating Any Camera-Free 3D and 4D Scenes with Geometric Steering
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/steerx_creating_any_camera-free_3d_and_4d_scenes_with_geometric_steering/](https://papernotes.org/ICCV2025/video_generation/steerx_creating_any_camera-free_3d_and_4d_scenes_with_geometric_steering/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.12024](https://arxiv.org/abs/2503.12024)  
 **代码**: [https://github.com/byeongjun-park/SteerX](https://github.com/byeongjun-park/SteerX)  

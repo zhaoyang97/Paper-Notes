@@ -13,8 +13,12 @@ tags:
   - "数据构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/rap_retrieval-augmented_personalization_for_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAP: Retrieval-Augmented Personalization for Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/rap_retrieval-augmented_personalization_for_multimodal_large_language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/rap_retrieval-augmented_personalization_for_multimodal_large_language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.13360](https://arxiv.org/abs/2410.13360)  
 **代码**: [https://hoar012.github.io/RAP-Project/](https://hoar012.github.io/RAP-Project/)  

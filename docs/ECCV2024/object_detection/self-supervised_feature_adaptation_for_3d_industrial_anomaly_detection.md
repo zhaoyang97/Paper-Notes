@@ -13,8 +13,12 @@ tags:
   - "工业检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/self-supervised_feature_adaptation_for_3d_industrial_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-supervised Feature Adaptation for 3D Industrial Anomaly Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/self-supervised_feature_adaptation_for_3d_industrial_anomaly_detection/](https://papernotes.org/ECCV2024/object_detection/self-supervised_feature_adaptation_for_3d_industrial_anomaly_detection/)  
 **会议**: ECCV 2024  
 **arXiv**: [2401.03145](https://arxiv.org/abs/2401.03145)  
 **代码**: 未公开  

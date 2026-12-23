@@ -12,8 +12,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/gaia2_benchmarking_llm_agents_on_dynamic_and_asynchronous_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/gaia2_benchmarking_llm_agents_on_dynamic_and_asynchronous_environments/](https://papernotes.org/ICLR2026/llm_agent/gaia2_benchmarking_llm_agents_on_dynamic_and_asynchronous_environments/)  
 **会议**: ICLR 2026 (Oral)  
 **arXiv**: [2602.11964](https://arxiv.org/abs/2602.11964)  
 **代码**: 基于 Agents Research Environments (ARE) 平台，开源  

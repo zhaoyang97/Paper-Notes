@@ -13,8 +13,12 @@ tags:
   - "渐进式掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/membership_inference_attacks_against_fine-tuned_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Membership Inference Attacks Against Fine-tuned Diffusion Language Models (SAMA)
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/membership_inference_attacks_against_fine-tuned_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_safety/membership_inference_attacks_against_fine-tuned_diffusion_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.20125](https://arxiv.org/abs/2601.20125)  
 **代码**: [https://github.com/Stry233/SAMA](https://github.com/Stry233/SAMA)  

@@ -13,8 +13,12 @@ tags:
   - "多维度指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/towards_scalable_human-aligned_benchmark_for_text-guided_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Scalable Human-Aligned Benchmark for Text-Guided Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/towards_scalable_human-aligned_benchmark_for_text-guided_image_editing/](https://papernotes.org/CVPR2025/image_generation/towards_scalable_human-aligned_benchmark_for_text-guided_image_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.00502](https://arxiv.org/abs/2505.00502)  
 **代码**: [https://github.com/SuhoRyu/HATIE](https://github.com/SuhoRyu/HATIE)  

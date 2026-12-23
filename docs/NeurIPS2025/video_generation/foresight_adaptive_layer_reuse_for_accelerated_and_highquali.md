@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/foresight_adaptive_layer_reuse_for_accelerated_and_highquali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foresight: Adaptive Layer Reuse for Accelerated and High-Quality Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/foresight_adaptive_layer_reuse_for_accelerated_and_highquali/](https://papernotes.org/NeurIPS2025/video_generation/foresight_adaptive_layer_reuse_for_accelerated_and_highquali/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.00329](https://arxiv.org/abs/2506.00329)  
 **代码**: [https://github.com/STAR-Laboratory/foresight](https://github.com/STAR-Laboratory/foresight)  

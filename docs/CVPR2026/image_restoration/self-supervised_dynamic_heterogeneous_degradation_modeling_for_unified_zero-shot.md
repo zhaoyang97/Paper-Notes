@@ -13,8 +13,12 @@ tags:
   - "潜空间扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/self-supervised_dynamic_heterogeneous_degradation_modeling_for_unified_zero-shot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-supervised Dynamic Heterogeneous Degradation Modeling for Unified Zero-Shot Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/self-supervised_dynamic_heterogeneous_degradation_modeling_for_unified_zero-shot/](https://papernotes.org/CVPR2026/image_restoration/self-supervised_dynamic_heterogeneous_degradation_modeling_for_unified_zero-shot/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Self-supervised_Dynamic_Heterogeneous_Degradation_Modeling_for_Unified_Zero-Shot_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: https://github.com/yangjinglyy/UP-ZeroIR  

@@ -13,8 +13,12 @@ tags:
   - "分布对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DistDF: Time-series Forecasting Needs Joint-distribution Wasserstein Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment/](https://papernotes.org/ICLR2026/time_series/distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VrdLwUmzBy](https://openreview.net/forum?id=VrdLwUmzBy)  
 **代码**: https://github.com/Master-PLC/DistDF  

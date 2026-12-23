@@ -13,8 +13,12 @@ tags:
   - "稀疏表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/compact_and_compressible_representations_for_llms_using_structured_sparse_decom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compact and Compressible Representations for LLMs Using Structured Sparse Decomposition
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/compact_and_compressible_representations_for_llms_using_structured_sparse_decom/](https://papernotes.org/ACL2025/model_compression/compact_and_compressible_representations_for_llms_using_structured_sparse_decom/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 模型压缩  

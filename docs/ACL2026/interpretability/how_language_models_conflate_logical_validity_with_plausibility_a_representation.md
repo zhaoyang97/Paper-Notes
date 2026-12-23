@@ -13,8 +13,12 @@ tags:
   - "转向向量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/how_language_models_conflate_logical_validity_with_plausibility_a_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Language Models Conflate Logical Validity with Plausibility: A Representational Analysis of Content Effects
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/how_language_models_conflate_logical_validity_with_plausibility_a_representation/](https://papernotes.org/ACL2026/interpretability/how_language_models_conflate_logical_validity_with_plausibility_a_representation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.06700](https://arxiv.org/abs/2510.06700)  
 **代码**: [https://github.com/leobertolazzi/content-effect-interpretability](https://github.com/leobertolazzi/content-effect-interpretability)  

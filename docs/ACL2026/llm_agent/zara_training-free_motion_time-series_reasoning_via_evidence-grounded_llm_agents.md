@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/zara_training-free_motion_time-series_reasoning_via_evidence-grounded_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZARA: Training-Free Motion Time-Series Reasoning via Evidence-Grounded LLM Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/zara_training-free_motion_time-series_reasoning_via_evidence-grounded_llm_agents/](https://papernotes.org/ACL2026/llm_agent/zara_training-free_motion_time-series_reasoning_via_evidence-grounded_llm_agents/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.04038](https://arxiv.org/abs/2508.04038)  
 **代码**: [https://github.com/zechenli03/ZARA](https://github.com/zechenli03/ZARA)  

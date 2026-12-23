@@ -15,8 +15,12 @@ tags:
   - "teacher-student"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/umdatrack_unified_multi-domain_adaptive_tracking_under_adverse_weather_condition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UMDATrack: Unified Multi-Domain Adaptive Tracking Under Adverse Weather Conditions
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/umdatrack_unified_multi-domain_adaptive_tracking_under_adverse_weather_condition/](https://papernotes.org/ICCV2025/video_understanding/umdatrack_unified_multi-domain_adaptive_tracking_under_adverse_weather_condition/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.00648](https://arxiv.org/abs/2507.00648)  
 **代码**: [https://github.com/Z-Z188/UMDATrack](https://github.com/Z-Z188/UMDATrack)  

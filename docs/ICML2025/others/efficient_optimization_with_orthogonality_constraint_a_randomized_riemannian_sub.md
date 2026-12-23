@@ -12,8 +12,12 @@ tags:
   - "坐标下降"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/efficient_optimization_with_orthogonality_constraint_a_randomized_riemannian_sub/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Optimization with Orthogonality Constraint: a Randomized Riemannian Submanifold Method
 
+**网页版**: [https://papernotes.org/ICML2025/others/efficient_optimization_with_orthogonality_constraint_a_randomized_riemannian_sub/](https://papernotes.org/ICML2025/others/efficient_optimization_with_orthogonality_constraint_a_randomized_riemannian_sub/)  
 **会议**: ICML2025  
 **arXiv**: [2505.12378](https://arxiv.org/abs/2505.12378)  
 **代码**: [andyjm3/RSDM](https://github.com/andyjm3/RSDM)  

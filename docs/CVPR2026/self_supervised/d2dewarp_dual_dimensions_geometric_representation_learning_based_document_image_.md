@@ -13,8 +13,12 @@ tags:
   - "HV Fusion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/d2dewarp_dual_dimensions_geometric_representation_learning_based_document_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D2Dewarp: Dual Dimensions Geometric Representation Learning Based Document Image Dewarping
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/d2dewarp_dual_dimensions_geometric_representation_learning_based_document_image_/](https://papernotes.org/CVPR2026/self_supervised/d2dewarp_dual_dimensions_geometric_representation_learning_based_document_image_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2507.08492](https://arxiv.org/abs/2507.08492)  
 **代码**: [有](https://github.com/xiaomore/D2Dewarp)  

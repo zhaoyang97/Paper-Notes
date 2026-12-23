@@ -13,8 +13,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/time_reversal_symmetry_for_efficient_robotic_manipulations_in_deep_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time Reversal Symmetry for Efficient Robotic Manipulations in Deep Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/time_reversal_symmetry_for_efficient_robotic_manipulations_in_deep_reinforcement/](https://papernotes.org/NeurIPS2025/robotics/time_reversal_symmetry_for_efficient_robotic_manipulations_in_deep_reinforcement/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13925](https://arxiv.org/abs/2505.13925)  
 **代码**: [https://github.com/jyp9961/TR-DRL](https://github.com/jyp9961/TR-DRL)  

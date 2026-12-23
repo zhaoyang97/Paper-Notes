@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/learning_3d_representations_for_spatial_intelligence_from_unposed_multi-view_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning 3D Representations for Spatial Intelligence from Unposed Multi-View Images
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/learning_3d_representations_for_spatial_intelligence_from_unposed_multi-view_ima/](https://papernotes.org/CVPR2026/3d_understanding/learning_3d_representations_for_spatial_intelligence_from_unposed_multi-view_ima/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Learning_3D_Representations_for_Spatial_Intelligence_from_Unposed_Multi-View_Images_CVPR_2026_paper.html)  
 **代码**: https://bobochow.github.io/UniSplat （项目页）  

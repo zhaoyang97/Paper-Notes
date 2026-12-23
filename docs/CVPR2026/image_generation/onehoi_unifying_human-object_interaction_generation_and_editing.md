@@ -13,8 +13,12 @@ tags:
   - "注意力掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/onehoi_unifying_human-object_interaction_generation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneHOI: Unifying Human-Object Interaction Generation and Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/onehoi_unifying_human-object_interaction_generation_and_editing/](https://papernotes.org/CVPR2026/image_generation/onehoi_unifying_human-object_interaction_generation_and_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hoe_OneHOI_Unifying_Human-Object_Interaction_Generation_and_Editing_CVPR_2026_paper.html)  
 **代码**: https://jiuntian.github.io/OneHOI/ (项目页/数据集)  

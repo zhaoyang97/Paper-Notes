@@ -13,8 +13,12 @@ tags:
   - "合作博弈论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/incentivizing_time-aware_fairness_in_data_sharing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentivizing Time-Aware Fairness in Data Sharing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/incentivizing_time-aware_fairness_in_data_sharing/](https://papernotes.org/NeurIPS2025/llm_safety/incentivizing_time-aware_fairness_in_data_sharing/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09240](https://arxiv.org/abs/2510.09240)  
 **代码**: 无  

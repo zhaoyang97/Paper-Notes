@@ -13,8 +13,12 @@ tags:
   - "synthetic supervision"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/interpreting_style_representations_via_style-eliciting_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpreting Style Representations via Style-Eliciting Prompts
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/interpreting_style_representations_via_style-eliciting_prompts/](https://papernotes.org/ACL2026/interpretability/interpreting_style_representations_via_style-eliciting_prompts/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2606.05716](https://arxiv.org/abs/2606.05716)  
 **代码**: https://github.com/junghwanjkim/style-decoding  

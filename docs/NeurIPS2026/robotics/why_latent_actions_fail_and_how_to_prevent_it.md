@@ -12,8 +12,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/why_latent_actions_fail_and_how_to_prevent_it/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Latent Actions Fail, and How to Prevent It
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/why_latent_actions_fail_and_how_to_prevent_it/](https://papernotes.org/NeurIPS2026/robotics/why_latent_actions_fail_and_how_to_prevent_it/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20223](https://arxiv.org/abs/2605.20223)  
 **OpenReview**: [https://openreview.net/forum?id=LWmFD8ITV8](https://openreview.net/forum?id=LWmFD8ITV8)  

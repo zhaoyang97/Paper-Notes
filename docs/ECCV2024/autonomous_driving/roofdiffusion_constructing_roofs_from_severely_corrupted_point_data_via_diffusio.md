@@ -13,8 +13,12 @@ tags:
   - "遥感"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/roofdiffusion_constructing_roofs_from_severely_corrupted_point_data_via_diffusio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoofDiffusion: Constructing Roofs from Severely Corrupted Point Data via Diffusion
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/roofdiffusion_constructing_roofs_from_severely_corrupted_point_data_via_diffusio/](https://papernotes.org/ECCV2024/autonomous_driving/roofdiffusion_constructing_roofs_from_severely_corrupted_point_data_via_diffusio/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.09290](https://arxiv.org/abs/2404.09290)  
 **代码**: [https://github.com/kylelo/RoofDiffusion](https://github.com/kylelo/RoofDiffusion)  

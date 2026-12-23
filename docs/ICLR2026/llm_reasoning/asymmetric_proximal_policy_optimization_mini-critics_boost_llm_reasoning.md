@@ -14,8 +14,12 @@ tags:
   - "RLVR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/asymmetric_proximal_policy_optimization_mini-critics_boost_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asymmetric Proximal Policy Optimization: Mini-Critics Boost LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/asymmetric_proximal_policy_optimization_mini-critics_boost_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/asymmetric_proximal_policy_optimization_mini-critics_boost_llm_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0vgzrcv4Dr](https://openreview.net/forum?id=0vgzrcv4Dr)  
 **代码**: 待确认  

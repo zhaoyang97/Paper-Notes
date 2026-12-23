@@ -13,8 +13,12 @@ tags:
   - "XLM-SWCM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/multilingual_encoder_knows_more_than_you_realize_shared_weights_pretraining_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multilingual Encoder Knows More Than You Realize: Shared Weights Pretraining for Extremely Low-Resource Languages
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/multilingual_encoder_knows_more_than_you_realize_shared_weights_pretraining_for_/](https://papernotes.org/ACL2025/multilingual_mt/multilingual_encoder_knows_more_than_you_realize_shared_weights_pretraining_for_/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.10852](https://arxiv.org/abs/2502.10852)  
 **代码**: [https://github.com/asd765973346/xlm-swcm](https://github.com/asd765973346/xlm-swcm)  

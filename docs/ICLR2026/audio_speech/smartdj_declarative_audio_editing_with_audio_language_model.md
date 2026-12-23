@@ -13,8 +13,12 @@ tags:
   - "原子编辑操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/smartdj_declarative_audio_editing_with_audio_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SmartDJ: Declarative Audio Editing with Audio Language Model
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/smartdj_declarative_audio_editing_with_audio_language_model/](https://papernotes.org/ICLR2026/audio_speech/smartdj_declarative_audio_editing_with_audio_language_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eNmANCkefl](https://openreview.net/forum?id=eNmANCkefl)  
 **论文**: [项目页](https://waves.seas.upenn.edu/projects/smartdj)  

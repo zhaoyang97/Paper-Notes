@@ -13,8 +13,12 @@ tags:
   - "提示集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/adaboosting_text_prompts_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaBoosting Text Prompts for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/adaboosting_text_prompts_for_vision-language_models/](https://papernotes.org/ECCV2026/multimodal_vlm/adaboosting_text_prompts_for_vision-language_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00684](https://arxiv.org/abs/2607.00684)  
 **代码**: [https://sung0503.github.io/TPB](https://sung0503.github.io/TPB)  

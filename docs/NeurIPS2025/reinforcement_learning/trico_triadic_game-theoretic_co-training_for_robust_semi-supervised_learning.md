@@ -13,8 +13,12 @@ tags:
   - "对抗扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/trico_triadic_game-theoretic_co-training_for_robust_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRiCo: Triadic Game-Theoretic Co-Training for Robust Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/trico_triadic_game-theoretic_co-training_for_robust_semi-supervised_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/trico_triadic_game-theoretic_co-training_for_robust_semi-supervised_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.21526](https://arxiv.org/abs/2509.21526)  
 **代码**: 暂无  

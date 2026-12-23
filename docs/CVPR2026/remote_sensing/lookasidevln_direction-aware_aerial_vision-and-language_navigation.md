@@ -13,8 +13,12 @@ tags:
   - "零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/lookasidevln_direction-aware_aerial_vision-and-language_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LookasideVLN: Direction-Aware Aerial Vision-and-Language Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/lookasidevln_direction-aware_aerial_vision-and-language_navigation/](https://papernotes.org/CVPR2026/remote_sensing/lookasidevln_direction-aware_aerial_vision-and-language_navigation/)  
 **会议**: CVPR2026  
 **arXiv**: [2604.17190](https://arxiv.org/abs/2604.17190)  
 **代码**: 待确认  

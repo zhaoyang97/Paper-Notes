@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/caspa_graph-structured_concept_anchors_for_modality-agnostic_adaptation_in_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CASPA: Graph-Structured Concept Anchors for Modality-Agnostic Adaptation in Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/caspa_graph-structured_concept_anchors_for_modality-agnostic_adaptation_in_visio/](https://papernotes.org/CVPR2026/multimodal_vlm/caspa_graph-structured_concept_anchors_for_modality-agnostic_adaptation_in_visio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chatterjee_CASPA_Graph-Structured_Concept_Anchors_for_Modality-Agnostic_Adaptation_in_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://abhiroopchatterjee123.github.io/CASPA-CVPR-2026/ (项目页)  

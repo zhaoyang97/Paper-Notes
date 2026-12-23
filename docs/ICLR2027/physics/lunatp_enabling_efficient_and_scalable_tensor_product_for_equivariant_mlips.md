@@ -13,8 +13,12 @@ tags:
   - "高阶微分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LunaTP: Enabling Efficient and Scalable Tensor Product for Equivariant MLIPs
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips/](https://papernotes.org/ICLR2027/physics/lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.18393](https://arxiv.org/abs/2610.18393)  
 **OpenReview**: [https://openreview.net/forum?id=mnSqH5lBww](https://openreview.net/forum?id=mnSqH5lBww)  

@@ -13,8 +13,12 @@ tags:
   - "无域标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/whats_in_a_latent_leveraging_diffusion_latent_space_for_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What's in a Latent? Leveraging Diffusion Latent Space for Domain Generalization
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/whats_in_a_latent_leveraging_diffusion_latent_space_for_domain_generalization/](https://papernotes.org/ICCV2025/image_generation/whats_in_a_latent_leveraging_diffusion_latent_space_for_domain_generalization/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.06698](https://arxiv.org/abs/2503.06698)  
 **代码**: [xthomasbu/GUIDE](https://xthomasbu.github.io/GUIDE)  

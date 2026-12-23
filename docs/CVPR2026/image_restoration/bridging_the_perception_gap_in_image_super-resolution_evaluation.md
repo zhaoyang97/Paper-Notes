@@ -13,8 +13,12 @@ tags:
   - "用户研究"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/bridging_the_perception_gap_in_image_super-resolution_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Perception Gap in Image Super-Resolution Evaluation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/bridging_the_perception_gap_in_image_super-resolution_evaluation/](https://papernotes.org/CVPR2026/image_restoration/bridging_the_perception_gap_in_image_super-resolution_evaluation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2503.13074](https://arxiv.org/abs/2503.13074)  
 **代码**: [项目页面](https://color.cvc.uab.cat/rqi/)  

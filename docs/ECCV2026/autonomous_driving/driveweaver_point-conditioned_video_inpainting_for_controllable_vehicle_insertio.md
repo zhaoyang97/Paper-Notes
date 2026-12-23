@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/driveweaver_point-conditioned_video_inpainting_for_controllable_vehicle_insertio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveWeaver: Point-Conditioned Video Inpainting for Controllable Vehicle Insertion in Autonomous Driving Simulation
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/driveweaver_point-conditioned_video_inpainting_for_controllable_vehicle_insertio/](https://papernotes.org/ECCV2026/autonomous_driving/driveweaver_point-conditioned_video_inpainting_for_controllable_vehicle_insertio/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.31918](https://arxiv.org/abs/2606.31918)  
 **代码**: [https://github.com/LogosRoboticsGroup/DriveWeaver](https://github.com/LogosRoboticsGroup/DriveWeaver)  

@@ -13,8 +13,12 @@ tags:
   - "Gromov-Wasserstein"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/hgot_self-supervised_heterogeneous_graph_neural_network_with_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HGOT: Self-supervised Heterogeneous Graph Neural Network with Optimal Transport
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/hgot_self-supervised_heterogeneous_graph_neural_network_with_optimal_transport/](https://papernotes.org/ICML2025/graph_learning/hgot_self-supervised_heterogeneous_graph_neural_network_with_optimal_transport/)  
 **会议**: ICML2025  
 **arXiv**: [2506.02619](https://arxiv.org/abs/2506.02619)  
 **作者**: Yanbei Liu, Chongxu Wang, Zhitao Xiao, Lei Geng, Yanwei Pang, Xiao Wang

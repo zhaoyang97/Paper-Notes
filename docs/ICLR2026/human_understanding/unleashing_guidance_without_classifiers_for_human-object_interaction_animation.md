@@ -13,8 +13,12 @@ tags:
   - "接触保真度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/unleashing_guidance_without_classifiers_for_human-object_interaction_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Guidance Without Classifiers for Human-Object Interaction Animation
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/unleashing_guidance_without_classifiers_for_human-object_interaction_animation/](https://papernotes.org/ICLR2026/human_understanding/unleashing_guidance_without_classifiers_for_human-object_interaction_animation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7lgQernr2Z](https://openreview.net/forum?id=7lgQernr2Z)  
 **论文**: [项目主页](http://ziyinwang1.github.io/LIGHT)  

@@ -13,8 +13,12 @@ tags:
   - "推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/taming_knowledge_conflicts_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Knowledge Conflicts in Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/taming_knowledge_conflicts_in_language_models/](https://papernotes.org/ICML2025/interpretability/taming_knowledge_conflicts_in_language_models/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2503.10996](https://arxiv.org/abs/2503.10996)  
 **代码**: [GaotangLi/JUICE](https://github.com/GaotangLi/JUICE)  

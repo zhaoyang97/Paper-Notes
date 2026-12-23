@@ -13,8 +13,12 @@ tags:
   - "temporal understanding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/self-alignment_of_large_video_language_models_with_refined_regularized_preferenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-alignment of Large Video Language Models with Refined Regularized Preference Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/self-alignment_of_large_video_language_models_with_refined_regularized_preferenc/](https://papernotes.org/NeurIPS2025/video_understanding/self-alignment_of_large_video_language_models_with_refined_regularized_preferenc/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.12083](https://arxiv.org/abs/2504.12083)  
 **代码**: [GitHub](https://pritamsarkar.com/RRPO)  

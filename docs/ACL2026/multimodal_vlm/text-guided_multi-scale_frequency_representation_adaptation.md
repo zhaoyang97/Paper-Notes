@@ -13,8 +13,12 @@ tags:
   - "CLIP/LLaVA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/text-guided_multi-scale_frequency_representation_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Guided Multi-Scale Frequency Representation Adaptation
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/text-guided_multi-scale_frequency_representation_adaptation/](https://papernotes.org/ACL2026/multimodal_vlm/text-guided_multi-scale_frequency_representation_adaptation/)  
 **会议**: ACL2026  
 **arXiv**: [2605.08181](https://arxiv.org/abs/2605.08181)  
 **代码**: https://github.com/Kelvin-ywc/FreqAdapter  

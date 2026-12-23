@@ -13,8 +13,12 @@ tags:
   - "工业部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/filter-and-refine_a_mllm_based_cascade_system_for_industrial-scale_video_content/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Filter-And-Refine: A MLLM Based Cascade System for Industrial-Scale Video Content Moderation
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/filter-and-refine_a_mllm_based_cascade_system_for_industrial-scale_video_content/](https://papernotes.org/ACL2025/multimodal_vlm/filter-and-refine_a_mllm_based_cascade_system_for_industrial-scale_video_content/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.17204](https://arxiv.org/abs/2507.17204)  
 **代码**: 无  

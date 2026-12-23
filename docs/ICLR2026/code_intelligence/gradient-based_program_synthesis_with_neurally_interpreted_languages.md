@@ -14,8 +14,12 @@ tags:
   - "组合泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/gradient-based_program_synthesis_with_neurally_interpreted_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Based Program Synthesis with Neurally Interpreted Languages
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/gradient-based_program_synthesis_with_neurally_interpreted_languages/](https://papernotes.org/ICLR2026/code_intelligence/gradient-based_program_synthesis_with_neurally_interpreted_languages/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NAORIWBaoO](https://openreview.net/forum?id=NAORIWBaoO)  
 **代码**: 待确认  

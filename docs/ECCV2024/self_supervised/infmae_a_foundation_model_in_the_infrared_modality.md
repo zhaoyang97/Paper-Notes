@@ -13,8 +13,12 @@ tags:
   - "自监督预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/infmae_a_foundation_model_in_the_infrared_modality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfMAE: A Foundation Model in the Infrared Modality
 
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/infmae_a_foundation_model_in_the_infrared_modality/](https://papernotes.org/ECCV2024/self_supervised/infmae_a_foundation_model_in_the_infrared_modality/)  
 **会议**: ECCV 2024  
 **arXiv**: [2402.00407](https://arxiv.org/abs/2402.00407)  
 **代码**: 无  

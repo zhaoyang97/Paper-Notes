@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/m2d2m_multi-motion_generation_from_text_with_discrete_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M2D2M: Multi-Motion Generation from Text with Discrete Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/m2d2m_multi-motion_generation_from_text_with_discrete_diffusion_models/](https://papernotes.org/ECCV2024/image_generation/m2d2m_multi-motion_generation_from_text_with_discrete_diffusion_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.14502](https://arxiv.org/abs/2407.14502)  
 **领域**: 图像生成

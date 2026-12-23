@@ -13,8 +13,12 @@ tags:
   - "Position Awareness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/character_level_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Character-Level Understanding in LLMs through Token Internal Structure Learning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/character_level_understanding/](https://papernotes.org/ACL2025/llm_nlp/character_level_understanding/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.17679](https://arxiv.org/abs/2411.17679)  
 **代码**: [https://github.com/FloatFrank/TIPA](https://github.com/FloatFrank/TIPA)  

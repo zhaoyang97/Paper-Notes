@@ -14,8 +14,12 @@ tags:
   - "研究伦理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/awes_laws_and_flaws_from_todays_llm_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Awes, Laws, and Flaws From Today's LLM Research
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/awes_laws_and_flaws_from_todays_llm_research/](https://papernotes.org/ACL2025/llm_nlp/awes_laws_and_flaws_from_todays_llm_research/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.15409](https://arxiv.org/abs/2408.15409)  
 **代码**: [adewynter/awes_laws_and_flaws](https://github.com/adewynter/awes_laws_and_flaws)  

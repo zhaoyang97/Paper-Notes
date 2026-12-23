@@ -14,8 +14,12 @@ tags:
   - "前馈 3D 生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-fidelity 3D Object Generation from Single Image with RGBN-Volume Gaussian Reconstruction Model
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/](https://papernotes.org/CVPR2025/3d_reconstruction/high-fidelity_3d_object_generation_from_single_image_with_rgbn-volume_gaussian_r/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.01512](https://arxiv.org/abs/2504.01512)  
 **代码**: 无  

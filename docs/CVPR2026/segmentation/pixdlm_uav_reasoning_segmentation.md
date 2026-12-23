@@ -13,8 +13,12 @@ tags:
   - "像素级预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/pixdlm_uav_reasoning_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PixDLM: A Dual-Path Multimodal Language Model for UAV Reasoning Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/pixdlm_uav_reasoning_segmentation/](https://papernotes.org/CVPR2026/segmentation/pixdlm_uav_reasoning_segmentation/)  
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2604.15670](https://arxiv.org/abs/2604.15670)  
 **代码**: [https://github.com/XIEFOX/PixDLM](https://github.com/XIEFOX/PixDLM)  

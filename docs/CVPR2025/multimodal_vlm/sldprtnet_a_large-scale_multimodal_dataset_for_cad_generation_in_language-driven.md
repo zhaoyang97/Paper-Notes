@@ -13,8 +13,12 @@ tags:
   - "SolidWorks"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/sldprtnet_a_large-scale_multimodal_dataset_for_cad_generation_in_language-driven/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SldprtNet: A Large-Scale Multimodal Dataset for CAD Generation in Language-Driven 3D Design
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/sldprtnet_a_large-scale_multimodal_dataset_for_cad_generation_in_language-driven/](https://papernotes.org/CVPR2025/multimodal_vlm/sldprtnet_a_large-scale_multimodal_dataset_for_cad_generation_in_language-driven/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13098](https://arxiv.org/abs/2603.13098)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "模型合并与蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intelligence
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence/](https://papernotes.org/ICLR2027/robotics/capek_05_an_execution-centric_vision-language_model_for_embodied_intelligence/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.06756](https://arxiv.org/abs/2608.06756)  
 **OpenReview**: [https://openreview.net/forum?id=D2YgKYmfm4](https://openreview.net/forum?id=D2YgKYmfm4)  

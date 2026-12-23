@@ -13,8 +13,12 @@ tags:
   - "鲁棒问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/counterfactual_reasoning_for_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Reasoning for Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/counterfactual_reasoning_for_retrieval-augmented_generation/](https://papernotes.org/ICLR2026/information_retrieval/counterfactual_reasoning_for_retrieval-augmented_generation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9U51rOnGko](https://openreview.net/forum?id=9U51rOnGko)  
 **代码**: https://github.com/CF-RAG/CF-RAG  

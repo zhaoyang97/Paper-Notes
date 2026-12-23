@@ -13,8 +13,12 @@ tags:
   - "Gumbel-Softmax"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point Cloud Quantization through Multimodal Prompting for 3D Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/](https://papernotes.org/AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12079](https://arxiv.org/abs/2511.12079)  
 **代码**: [github.com/li-hongxuan/PCQ](https://github.com/li-hongxuan/PCQ)  

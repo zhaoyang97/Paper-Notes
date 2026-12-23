@@ -13,8 +13,12 @@ tags:
   - "自然语言解释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/from_nodes_to_narratives_explaining_graph_neural_networks_with_llms_and_graph_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Nodes to Narratives: Explaining Graph Neural Networks with LLMs and Graph Context
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/from_nodes_to_narratives_explaining_graph_neural_networks_with_llms_and_graph_co/](https://papernotes.org/ACL2026/graph_learning/from_nodes_to_narratives_explaining_graph_neural_networks_with_llms_and_graph_co/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.07117](https://arxiv.org/abs/2508.07117)  
 **代码**: 无  

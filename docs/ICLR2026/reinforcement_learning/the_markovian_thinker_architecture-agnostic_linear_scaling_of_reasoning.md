@@ -13,8 +13,12 @@ tags:
   - "KV cache"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/the_markovian_thinker_architecture-agnostic_linear_scaling_of_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Markovian Thinker: Architecture-Agnostic Linear Scaling of Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/the_markovian_thinker_architecture-agnostic_linear_scaling_of_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/the_markovian_thinker_architecture-agnostic_linear_scaling_of_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3As6AQ9ELI](https://openreview.net/forum?id=3As6AQ9ELI)  
 **代码**: 无（论文称基于 verl + sglang 实现，未明确放出仓库）  

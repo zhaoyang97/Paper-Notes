@@ -13,8 +13,12 @@ tags:
   - "rubric 评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/webgym_scaling_training_environments_for_long-horizon_visual_web_agents_with_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebGym: Scaling Training Environments for Long-Horizon Visual Web Agents with Realistic Tasks
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/webgym_scaling_training_environments_for_long-horizon_visual_web_agents_with_rea/](https://papernotes.org/CVPR2026/llm_agent/webgym_scaling_training_environments_for_long-horizon_visual_web_agents_with_rea/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_WebGym_Scaling_Training_Environments_for_Long-Horizon_Visual_Web_Agents_with_CVPR_2026_paper.html)  
 **领域**: Agent  

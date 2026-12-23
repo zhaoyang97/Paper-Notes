@@ -13,8 +13,12 @@ tags:
   - "多模态查询"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/open-world_object_counting_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CountVid: Open-World Object Counting in Videos
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/open-world_object_counting_in_videos/](https://papernotes.org/AAAI2026/object_detection/open-world_object_counting_in_videos/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.15368](https://arxiv.org/abs/2506.15368)  
 **代码**: 有（论文公开）  

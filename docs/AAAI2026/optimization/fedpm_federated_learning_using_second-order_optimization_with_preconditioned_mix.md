@@ -13,8 +13,12 @@ tags:
   - "收敛分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/fedpm_federated_learning_using_second-order_optimization_with_preconditioned_mix/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedPM: Federated Learning Using Second-order Optimization with Preconditioned Mixing of Local Parameters
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/fedpm_federated_learning_using_second-order_optimization_with_preconditioned_mix/](https://papernotes.org/AAAI2026/optimization/fedpm_federated_learning_using_second-order_optimization_with_preconditioned_mix/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09100](https://arxiv.org/abs/2511.09100)  
 **代码**: [https://github.com/rioyokotalab/fedpm](https://github.com/rioyokotalab/fedpm)  

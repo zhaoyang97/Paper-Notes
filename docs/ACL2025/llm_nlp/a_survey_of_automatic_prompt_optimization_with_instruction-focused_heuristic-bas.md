@@ -13,8 +13,12 @@ tags:
   - "分类体系"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_survey_of_automatic_prompt_optimization_with_instruction-focused_heuristic-bas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey of Automatic Prompt Optimization with Instruction-focused Heuristic-based Search Algorithm
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_survey_of_automatic_prompt_optimization_with_instruction-focused_heuristic-bas/](https://papernotes.org/ACL2025/llm_nlp/a_survey_of_automatic_prompt_optimization_with_instruction-focused_heuristic-bas/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.18746](https://arxiv.org/abs/2502.18746)  
 **代码**: [GitHub](https://github.com/jxzhangjhu/Awesome-LLM-Prompt-Optimization)  

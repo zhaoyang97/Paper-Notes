@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/reflectdiffu_empathetic_response/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReflectDiffu: Reflect between Emotion-intent Contagion and Mimicry for Empathetic Response Generation via a RL-Diffusion Framework
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/reflectdiffu_empathetic_response/](https://papernotes.org/ACL2025/llm_nlp/reflectdiffu_empathetic_response/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.10289](https://arxiv.org/abs/2409.10289)  
 **代码**: 无  

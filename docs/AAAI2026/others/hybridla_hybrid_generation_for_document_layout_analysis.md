@@ -12,8 +12,12 @@ tags:
   - "多尺度特征融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/hybridla_hybrid_generation_for_document_layout_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HybriDLA: Hybrid Generation for Document Layout Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/others/hybridla_hybrid_generation_for_document_layout_analysis/](https://papernotes.org/AAAI2026/others/hybridla_hybrid_generation_for_document_layout_analysis/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.19919](https://arxiv.org/abs/2511.19919)  
 **代码**: [GitHub](https://yufanchen96.github.io/projects/HybriDLA)  

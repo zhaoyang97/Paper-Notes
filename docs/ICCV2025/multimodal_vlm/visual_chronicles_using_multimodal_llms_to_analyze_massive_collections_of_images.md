@@ -13,8 +13,12 @@ tags:
   - "街景图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/visual_chronicles_using_multimodal_llms_to_analyze_massive_collections_of_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Chronicles: Using Multimodal LLMs to Analyze Massive Collections of Images
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/visual_chronicles_using_multimodal_llms_to_analyze_massive_collections_of_images/](https://papernotes.org/ICCV2025/multimodal_vlm/visual_chronicles_using_multimodal_llms_to_analyze_massive_collections_of_images/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.08727](https://arxiv.org/abs/2504.08727)  
 **代码**: 无  

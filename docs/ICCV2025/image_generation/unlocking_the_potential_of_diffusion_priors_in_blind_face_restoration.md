@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/unlocking_the_potential_of_diffusion_priors_in_blind_face_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking the Potential of Diffusion Priors in Blind Face Restoration
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/unlocking_the_potential_of_diffusion_priors_in_blind_face_restoration/](https://papernotes.org/ICCV2025/image_generation/unlocking_the_potential_of_diffusion_priors_in_blind_face_restoration/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.08556](https://arxiv.org/abs/2508.08556)  
 **代码**: 暂无  

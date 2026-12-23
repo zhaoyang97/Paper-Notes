@@ -13,8 +13,12 @@ tags:
   - "平坦极小点"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/training_dynamics_impact_post-training_quantization_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Dynamics Impact Post-Training Quantization Robustness
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/training_dynamics_impact_post-training_quantization_robustness/](https://papernotes.org/ICLR2026/model_compression/training_dynamics_impact_post-training_quantization_robustness/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZXr3Xx7Z1O](https://openreview.net/forum?id=ZXr3Xx7Z1O)  
 **领域**: 模型压缩  

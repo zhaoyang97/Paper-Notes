@@ -13,8 +13,12 @@ tags:
   - "长文本事实性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/answer_only_as_precisely_as_justified_calibrated_claim-level_specificity_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Answer Only as Precisely as Justified: Calibrated Claim-Level Specificity Control for Agentic Systems
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/answer_only_as_precisely_as_justified_calibrated_claim-level_specificity_control/](https://papernotes.org/ICML2026/llm_agent/answer_only_as_precisely_as_justified_calibrated_claim-level_specificity_control/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.17487](https://arxiv.org/abs/2604.17487)  
 **代码**: 未在缓存正文中提供  

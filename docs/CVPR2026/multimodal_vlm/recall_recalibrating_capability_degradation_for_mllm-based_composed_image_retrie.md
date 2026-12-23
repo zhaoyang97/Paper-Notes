@@ -13,8 +13,12 @@ tags:
   - "诊断-生成-精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/recall_recalibrating_capability_degradation_for_mllm-based_composed_image_retrie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCALL: Recalibrating Capability Degradation for MLLM-based Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/recall_recalibrating_capability_degradation_for_mllm-based_composed_image_retrie/](https://papernotes.org/CVPR2026/multimodal_vlm/recall_recalibrating_capability_degradation_for_mllm-based_composed_image_retrie/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.01639](https://arxiv.org/abs/2602.01639)  
 **代码**: [https://github.com/RemRico/Recall](https://github.com/RemRico/Recall)  

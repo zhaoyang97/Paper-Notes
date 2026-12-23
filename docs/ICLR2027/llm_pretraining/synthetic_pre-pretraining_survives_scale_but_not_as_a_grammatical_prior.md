@@ -13,8 +13,12 @@ tags:
   - "预训练数据配比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/](https://papernotes.org/ICLR2027/llm_pretraining/synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39827](https://arxiv.org/abs/2609.39827)  
 **OpenReview**: [https://openreview.net/forum?id=P8cMuhbbfz](https://openreview.net/forum?id=P8cMuhbbfz)  

@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/llmc_benchmarking_vision-language_model_compression_with_a_plug-and-play_toolkit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMC+: Benchmarking Vision-Language Model Compression with a Plug-and-play Toolkit
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/llmc_benchmarking_vision-language_model_compression_with_a_plug-and-play_toolkit/](https://papernotes.org/AAAI2026/multimodal_vlm/llmc_benchmarking_vision-language_model_compression_with_a_plug-and-play_toolkit/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.09981](https://arxiv.org/abs/2508.09981)  
 **代码**: [GitHub](https://github.com/ModelTC/LightCompress)  

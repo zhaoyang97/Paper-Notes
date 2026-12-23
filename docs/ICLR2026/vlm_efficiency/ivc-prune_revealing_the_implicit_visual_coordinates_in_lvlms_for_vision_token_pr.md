@@ -13,8 +13,12 @@ tags:
   - "训练免微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/ivc-prune_revealing_the_implicit_visual_coordinates_in_lvlms_for_vision_token_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IVC-Prune: Revealing the Implicit Visual Coordinates in LVLMs for Vision Token Pruning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/ivc-prune_revealing_the_implicit_visual_coordinates_in_lvlms_for_vision_token_pr/](https://papernotes.org/ICLR2026/vlm_efficiency/ivc-prune_revealing_the_implicit_visual_coordinates_in_lvlms_for_vision_token_pr/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.03060](https://arxiv.org/abs/2602.03060)  
 **代码**: [GitHub](https://github.com/FireRedTeam/IVC-Prune)  

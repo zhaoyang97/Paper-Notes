@@ -13,8 +13,12 @@ tags:
   - "表示空间鸿沟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/soundwave_less_is_more_for_speech-text_alignment_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soundwave: Less is More for Speech-Text Alignment in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/soundwave_less_is_more_for_speech-text_alignment_in_llms/](https://papernotes.org/ACL2025/audio_speech/soundwave_less_is_more_for_speech-text_alignment_in_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12900](https://arxiv.org/abs/2502.12900)  
 **代码**: [GitHub](https://github.com/FreedomIntelligence/Soundwave)  

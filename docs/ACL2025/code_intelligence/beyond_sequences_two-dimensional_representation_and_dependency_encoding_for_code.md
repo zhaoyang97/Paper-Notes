@@ -13,8 +13,12 @@ tags:
   - "结构化代码表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/beyond_sequences_two-dimensional_representation_and_dependency_encoding_for_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Sequences: Two-dimensional Representation and Dependency Encoding for Code Generation
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/beyond_sequences_two-dimensional_representation_and_dependency_encoding_for_code/](https://papernotes.org/ACL2025/code_intelligence/beyond_sequences_two-dimensional_representation_and_dependency_encoding_for_code/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 代码智能  

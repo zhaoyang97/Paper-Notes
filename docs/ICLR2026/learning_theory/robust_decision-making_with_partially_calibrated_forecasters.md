@@ -14,8 +14,12 @@ tags:
   - "对偶刻画"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/robust_decision-making_with_partially_calibrated_forecasters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Decision Making with Partially Calibrated Forecasts
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/robust_decision-making_with_partially_calibrated_forecasters/](https://papernotes.org/ICLR2026/learning_theory/robust_decision-making_with_partially_calibrated_forecasters/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mHRuCmc9lo](https://openreview.net/forum?id=mHRuCmc9lo)  
 **领域**: 学习理论 / 决策理论  

@@ -13,8 +13,12 @@ tags:
   - "强化学习后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RelayVSR: Large-Small Model Collaboration for Efficient Real-World Video Super-Resolution
 
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/](https://papernotes.org/ICLR2027/image_restoration/relayvsr_large-small_model_collaboration_for_efficient_real-world_video_super-re/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.37850](https://arxiv.org/abs/2609.37850)  
 **代码**: [https://github.com/kopperx/RelayVSR](https://github.com/kopperx/RelayVSR)  

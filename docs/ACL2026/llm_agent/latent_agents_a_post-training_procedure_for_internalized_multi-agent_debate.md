@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Agents: A Post-Training Procedure for Internalized Multi-Agent Debate
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/](https://papernotes.org/ACL2026/llm_agent/latent_agents_a_post-training_procedure_for_internalized_multi-agent_debate/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.24881](https://arxiv.org/abs/2604.24881)  
 **代码**: https://github.com/johnsk95/latent_agents  

@@ -13,8 +13,12 @@ tags:
   - "联合信念估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/efficient_multiagent_planning_via_shared_action_suggestions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Multiagent Planning via Shared Action Suggestions
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/efficient_multiagent_planning_via_shared_action_suggestions/](https://papernotes.org/AAAI2026/reinforcement_learning/efficient_multiagent_planning_via_shared_action_suggestions/)  
 **会议**: AAAI 2026  
 **arXiv**: [2412.11430](https://arxiv.org/abs/2412.11430)  
 **代码**: [github.com/sisl/MCAS](https://github.com/sisl/MCAS)  

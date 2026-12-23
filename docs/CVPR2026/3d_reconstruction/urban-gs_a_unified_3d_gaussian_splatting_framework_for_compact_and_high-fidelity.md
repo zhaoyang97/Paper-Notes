@@ -13,8 +13,12 @@ tags:
   - "锚点剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Urban-GS: A Unified 3D Gaussian Splatting Framework for Compact and High-Fidelity Aerial-to-Street Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/](https://papernotes.org/CVPR2026/3d_reconstruction/urban-gs_a_unified_3d_gaussian_splatting_framework_for_compact_and_high-fidelity/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Urban-GS_A_Unified_3D_Gaussian_Splatting_Framework_for_Compact_and_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -14,8 +14,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/language_driven_occupancy_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Driven Occupancy Prediction (LOcc)
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/language_driven_occupancy_prediction/](https://papernotes.org/ICCV2025/autonomous_driving/language_driven_occupancy_prediction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.16072](https://arxiv.org/abs/2411.16072)  
 **代码**: [https://github.com/pkqbajng/LOcc](https://github.com/pkqbajng/LOcc)  

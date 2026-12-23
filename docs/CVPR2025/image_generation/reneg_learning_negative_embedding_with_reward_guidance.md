@@ -13,8 +13,12 @@ tags:
   - "人类偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/reneg_learning_negative_embedding_with_reward_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReNeg: Learning Negative Embedding with Reward Guidance
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/reneg_learning_negative_embedding_with_reward_guidance/](https://papernotes.org/CVPR2025/image_generation/reneg_learning_negative_embedding_with_reward_guidance/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.19637](https://arxiv.org/abs/2412.19637)  
 **代码**: 有（见论文 URL）  

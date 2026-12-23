@@ -13,8 +13,12 @@ tags:
   - "奖励聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/deva_fine-tuning_multimodal_large_language_models_for_visual_perception_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEVA: Fine-tuning Multimodal Large Language Models for Visual Perception Tasks
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/deva_fine-tuning_multimodal_large_language_models_for_visual_perception_tasks/](https://papernotes.org/CVPR2026/multimodal_vlm/deva_fine-tuning_multimodal_large_language_models_for_visual_perception_tasks/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Das_DEVA_Fine-tuning_Multimodal_Large_Language_Models_for_Visual_Perception_Tasks_CVPR_2026_paper.html)  
 **代码**: 无  

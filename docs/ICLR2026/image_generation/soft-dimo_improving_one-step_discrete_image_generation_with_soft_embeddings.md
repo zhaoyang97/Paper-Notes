@@ -13,8 +13,12 @@ tags:
   - "reward fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/soft-dimo_improving_one-step_discrete_image_generation_with_soft_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft-Di[M]O: Improving One-Step Discrete Image Generation with Soft Embeddings
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/soft-dimo_improving_one-step_discrete_image_generation_with_soft_embeddings/](https://papernotes.org/ICLR2026/image_generation/soft-dimo_improving_one-step_discrete_image_generation_with_soft_embeddings/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=83pHDDmkXt](https://openreview.net/forum?id=83pHDDmkXt)  
 **代码**: 待发布  

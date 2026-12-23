@@ -13,8 +13,12 @@ tags:
   - "视频问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/mlvu_benchmarking_multi-task_long_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MLVU: Benchmarking Multi-task Long Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/mlvu_benchmarking_multi-task_long_video_understanding/](https://papernotes.org/CVPR2025/video_understanding/mlvu_benchmarking_multi-task_long_video_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.04264](https://arxiv.org/abs/2406.04264)  
 **代码**: [https://github.com/JUNJIE99/MLVU](https://github.com/JUNJIE99/MLVU)  

@@ -13,8 +13,12 @@ tags:
   - "线性复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/test-time_training_done_right/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Training Done Right
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/test-time_training_done_right/](https://papernotes.org/ICLR2026/llm_efficiency/test-time_training_done_right/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tb9qAxT3xv](https://openreview.net/forum?id=Tb9qAxT3xv)  
 **代码**: 已开源（项目页 https://tianyuanzhang.com/projects/ttt-done-right/ ）  

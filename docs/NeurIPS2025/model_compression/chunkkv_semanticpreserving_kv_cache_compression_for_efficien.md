@@ -13,8 +13,12 @@ tags:
   - "memory efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/chunkkv_semanticpreserving_kv_cache_compression_for_efficien/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChunkKV: Semantic-Preserving KV Cache Compression for Efficient Long-Context LLM Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/chunkkv_semanticpreserving_kv_cache_compression_for_efficien/](https://papernotes.org/NeurIPS2025/model_compression/chunkkv_semanticpreserving_kv_cache_compression_for_efficien/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.00299](https://arxiv.org/abs/2502.00299)  
 **代码**: [https://github.com/NVIDIA/kvpress](https://github.com/NVIDIA/kvpress)  

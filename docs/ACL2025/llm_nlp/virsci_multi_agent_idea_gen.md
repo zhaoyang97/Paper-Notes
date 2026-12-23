@@ -13,8 +13,12 @@ tags:
   - "LLM Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/virsci_multi_agent_idea_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Many Heads Are Better Than One: Improved Scientific Idea Generation by A LLM-Based Multi-Agent System
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/virsci_multi_agent_idea_gen/](https://papernotes.org/ACL2025/llm_nlp/virsci_multi_agent_idea_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.09403](https://arxiv.org/abs/2410.09403)  
 **代码**: [https://github.com/open-sciencelab/Virtual-Scientists](https://github.com/open-sciencelab/Virtual-Scientists)  

@@ -13,8 +13,12 @@ tags:
   - "异质性奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/fast-dllm_fréchet_profile_decoding_for_faster_diffusion_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-dLLM++: Fréchet Profile Decoding for Faster Diffusion LLM Inference
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/fast-dllm_fréchet_profile_decoding_for_faster_diffusion_llm_inference/](https://papernotes.org/ICML2026/llm_efficiency/fast-dllm_fréchet_profile_decoding_for_faster_diffusion_llm_inference/)  
 **会议**: ICML 2026 (Workshop on Structured Probabilistic Inference & Generative Modeling)  
 **arXiv**: [2606.02955](https://arxiv.org/abs/2606.02955)  
 **代码**: https://github.com/Ringo-Star/FastdLLM_plusplus (有)  

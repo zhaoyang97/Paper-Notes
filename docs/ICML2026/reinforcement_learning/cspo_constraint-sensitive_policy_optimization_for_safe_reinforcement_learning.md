@@ -13,8 +13,12 @@ tags:
   - "拉格朗日乘子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/cspo_constraint-sensitive_policy_optimization_for_safe_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSPO: Constraint-Sensitive Policy Optimization for Safe Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/cspo_constraint-sensitive_policy_optimization_for_safe_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/cspo_constraint-sensitive_policy_optimization_for_safe_reinforcement_learning/)  
 **会议**: ICML2026  
 **arXiv**: [2606.14415](https://arxiv.org/abs/2606.14415)  
 **代码**: https://github.com/serval-uni-lu/CSPO  

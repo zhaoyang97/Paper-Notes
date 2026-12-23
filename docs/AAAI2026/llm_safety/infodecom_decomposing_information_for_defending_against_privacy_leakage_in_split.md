@@ -13,8 +13,12 @@ tags:
   - "频域变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoDecom: Decomposing Information for Defending Against Privacy Leakage in Split Inference
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/](https://papernotes.org/AAAI2026/llm_safety/infodecom_decomposing_information_for_defending_against_privacy_leakage_in_split/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13365](https://arxiv.org/abs/2511.13365)  
 **代码**: [github.com/SASA-cloud/InfoDecom](https://github.com/SASA-cloud/InfoDecom)  

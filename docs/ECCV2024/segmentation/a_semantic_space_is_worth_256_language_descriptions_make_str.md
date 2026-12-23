@@ -13,8 +13,12 @@ tags:
   - "K-Means聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/a_semantic_space_is_worth_256_language_descriptions_make_str/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Semantic Space is Worth 256 Language Descriptions: Make Stronger Segmentation Models with Descriptive Properties
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/a_semantic_space_is_worth_256_language_descriptions_make_str/](https://papernotes.org/ECCV2024/segmentation/a_semantic_space_is_worth_256_language_descriptions_make_str/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.13764](https://arxiv.org/abs/2312.13764)  
 **代码**: [https://github.com/lambert-x/ProLab](https://github.com/lambert-x/ProLab)  

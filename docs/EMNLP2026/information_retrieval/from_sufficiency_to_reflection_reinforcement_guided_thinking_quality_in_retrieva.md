@@ -12,8 +12,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/from_sufficiency_to_reflection_reinforcement_guided_thinking_quality_in_retrieva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Sufficiency to Reflection: Reinforcement-Guided Thinking Quality in Retrieval-Augmented Reasoning for LLMs
 
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/from_sufficiency_to_reflection_reinforcement_guided_thinking_quality_in_retrieva/](https://papernotes.org/EMNLP2026/information_retrieval/from_sufficiency_to_reflection_reinforcement_guided_thinking_quality_in_retrieva/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.213/)  
 **代码**: [https://github.com/probe2/TIRESRAG-R1](https://github.com/probe2/TIRESRAG-R1)  

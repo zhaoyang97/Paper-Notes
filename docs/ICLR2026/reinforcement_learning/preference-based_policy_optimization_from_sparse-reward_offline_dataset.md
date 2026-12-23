@@ -13,8 +13,12 @@ tags:
   - "数据退化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/preference-based_policy_optimization_from_sparse-reward_offline_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference-based Policy Optimization from Sparse-reward Offline Dataset
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/preference-based_policy_optimization_from_sparse-reward_offline_dataset/](https://papernotes.org/ICLR2026/reinforcement_learning/preference-based_policy_optimization_from_sparse-reward_offline_dataset/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zyLI9LEmry](https://openreview.net/forum?id=zyLI9LEmry)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "测试时计算效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/cot-valve_length-compressible_chain-of-thought_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-Valve: Length-Compressible Chain-of-Thought Tuning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/cot-valve_length-compressible_chain-of-thought_tuning/](https://papernotes.org/ACL2025/llm_reasoning/cot-valve_length-compressible_chain-of-thought_tuning/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.09601](https://arxiv.org/abs/2502.09601)  
 **代码**: 无  

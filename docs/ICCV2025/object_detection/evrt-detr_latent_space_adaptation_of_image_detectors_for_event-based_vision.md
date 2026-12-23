@@ -12,8 +12,12 @@ tags:
   - "时序建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/evrt-detr_latent_space_adaptation_of_image_detectors_for_event-based_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvRT-DETR: Latent Space Adaptation of Image Detectors for Event-based Vision
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/evrt-detr_latent_space_adaptation_of_image_detectors_for_event-based_vision/](https://papernotes.org/ICCV2025/object_detection/evrt-detr_latent_space_adaptation_of_image_detectors_for_event-based_vision/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.02890](https://arxiv.org/abs/2412.02890)  
 **代码**: [https://github.com/realtime-intelligence/evrt-detr](https://github.com/realtime-intelligence/evrt-detr)  

@@ -13,8 +13,12 @@ tags:
   - "目标中心图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/obstruction_reasoning_for_robotic_grasping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Obstruction Reasoning for Robotic Grasping
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/obstruction_reasoning_for_robotic_grasping/](https://papernotes.org/CVPR2026/robotics/obstruction_reasoning_for_robotic_grasping/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiao_Obstruction_Reasoning_for_Robotic_Grasping_CVPR_2026_paper.html)  
 **代码**: https://tev-fbk.github.io/UnoGrasp/ (有，项目主页承诺开放数据/模型/代码)  

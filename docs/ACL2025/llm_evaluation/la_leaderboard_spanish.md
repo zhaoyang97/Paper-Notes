@@ -13,8 +13,12 @@ tags:
   - "社区驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/la_leaderboard_spanish/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # La Leaderboard: A Large Language Model Leaderboard for Spanish Varieties and Languages of Spain and Latin America
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/la_leaderboard_spanish/](https://papernotes.org/ACL2025/llm_evaluation/la_leaderboard_spanish/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.00999](https://arxiv.org/abs/2507.00999)  
 **代码**: [https://hf.co/spaces/la-leaderboard/la-leaderboard](https://hf.co/spaces/la-leaderboard/la-leaderboard)  

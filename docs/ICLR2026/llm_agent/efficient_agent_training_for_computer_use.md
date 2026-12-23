@@ -13,8 +13,12 @@ tags:
   - "SFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/efficient_agent_training_for_computer_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Agent Training for Computer Use
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/efficient_agent_training_for_computer_use/](https://papernotes.org/ICLR2026/llm_agent/efficient_agent_training_for_computer_use/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.13909](https://arxiv.org/abs/2505.13909)  
 **代码**: [https://github.com/GAIR-NLP/PC-Agent-E](https://github.com/GAIR-NLP/PC-Agent-E)  

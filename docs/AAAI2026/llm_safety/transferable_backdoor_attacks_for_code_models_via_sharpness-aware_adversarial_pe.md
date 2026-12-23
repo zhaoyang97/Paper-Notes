@@ -13,8 +13,12 @@ tags:
   - "对抗扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/transferable_backdoor_attacks_for_code_models_via_sharpness-aware_adversarial_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transferable Backdoor Attacks for Code Models via Sharpness-Aware Adversarial Perturbation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/transferable_backdoor_attacks_for_code_models_via_sharpness-aware_adversarial_pe/](https://papernotes.org/AAAI2026/llm_safety/transferable_backdoor_attacks_for_code_models_via_sharpness-aware_adversarial_pe/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.11213](https://arxiv.org/abs/2602.11213)  
 **代码**: [github.com/ChangShuyu/STAB](https://github.com/ChangShuyu/STAB)  

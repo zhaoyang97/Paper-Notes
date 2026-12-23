@@ -13,8 +13,12 @@ tags:
   - "嵌入即数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/tessera_temporal_embeddings_of_surface_spectra_for_earth_representation_and_anal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TESSERA: Temporal Embeddings of Surface Spectra for Earth Representation and Analysis
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/tessera_temporal_embeddings_of_surface_spectra_for_earth_representation_and_anal/](https://papernotes.org/CVPR2026/remote_sensing/tessera_temporal_embeddings_of_surface_spectra_for_earth_representation_and_anal/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_TESSERA_Temporal_Embeddings_of_Surface_Spectra_for_Earth_Representation_and_CVPR_2026_paper.html)  
 **代码**: https://github.com/ucam-eo/tessera  

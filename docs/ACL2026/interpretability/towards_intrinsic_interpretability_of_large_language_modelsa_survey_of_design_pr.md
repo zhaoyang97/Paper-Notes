@@ -13,8 +13,12 @@ tags:
   - "稀疏归纳"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/towards_intrinsic_interpretability_of_large_language_modelsa_survey_of_design_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Intrinsic Interpretability of Large Language Models: A Survey of Design Principles and Architectures
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/towards_intrinsic_interpretability_of_large_language_modelsa_survey_of_design_pr/](https://papernotes.org/ACL2026/interpretability/towards_intrinsic_interpretability_of_large_language_modelsa_survey_of_design_pr/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.16042](https://arxiv.org/abs/2604.16042)  
 **代码**: 无  

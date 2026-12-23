@@ -13,8 +13,12 @@ tags:
   - "自底向上搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/cvsearch_empowering_multimodal_llms_with_cognitive_visual_search_for_high-resolu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CVSearch: Empowering Multimodal LLMs with Cognitive Visual Search for High-Resolution Image Perception
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/cvsearch_empowering_multimodal_llms_with_cognitive_visual_search_for_high-resolu/](https://papernotes.org/ICML2026/multimodal_vlm/cvsearch_empowering_multimodal_llms_with_cognitive_visual_search_for_high-resolu/)  
 **会议**: ICML2026  
 **arXiv**: [2605.23655](https://arxiv.org/abs/2605.23655)  
 **代码**: https://github.com/ICML26-CVSearch (论文声明已开源)  

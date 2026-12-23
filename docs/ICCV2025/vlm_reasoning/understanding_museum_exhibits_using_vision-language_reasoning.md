@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/understanding_museum_exhibits_using_vision-language_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Museum Exhibits using Vision-Language Reasoning
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/understanding_museum_exhibits_using_vision-language_reasoning/](https://papernotes.org/ICCV2025/vlm_reasoning/understanding_museum_exhibits_using_vision-language_reasoning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.01370](https://arxiv.org/abs/2412.01370)  
 **代码**: [github.com/insait-institute/Museum-65](https://github.com/insait-institute/Museum-65)  

@@ -13,8 +13,12 @@ tags:
   - "自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/rlvr-world_training_world_models_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLVR-World: Training World Models with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/rlvr-world_training_world_models_with_reinforcement_learning/](https://papernotes.org/NeurIPS2025/image_generation/rlvr-world_training_world_models_with_reinforcement_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13934](https://arxiv.org/abs/2505.13934)  
 **代码**: [GitHub](https://thuml.github.io/RLVR-World)  

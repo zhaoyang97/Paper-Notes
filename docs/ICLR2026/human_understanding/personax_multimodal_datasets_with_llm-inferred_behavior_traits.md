@@ -14,8 +14,12 @@ tags:
   - "identifiability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/personax_multimodal_datasets_with_llm-inferred_behavior_traits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PersonaX: Multimodal Datasets with LLM-Inferred Behavior Traits
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/personax_multimodal_datasets_with_llm-inferred_behavior_traits/](https://papernotes.org/ICLR2026/human_understanding/personax_multimodal_datasets_with_llm-inferred_behavior_traits/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.11362](https://arxiv.org/abs/2509.11362)  
 **代码**: [lokali/PersonaX](https://github.com/lokali/PersonaX)  

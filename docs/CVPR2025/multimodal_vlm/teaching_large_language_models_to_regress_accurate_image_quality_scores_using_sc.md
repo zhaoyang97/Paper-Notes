@@ -14,8 +14,12 @@ tags:
   - "多数据集联合训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/teaching_large_language_models_to_regress_accurate_image_quality_scores_using_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching Large Language Models to Regress Accurate Image Quality Scores Using Score Distribution
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/teaching_large_language_models_to_regress_accurate_image_quality_scores_using_sc/](https://papernotes.org/CVPR2025/multimodal_vlm/teaching_large_language_models_to_regress_accurate_image_quality_scores_using_sc/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.11561](https://arxiv.org/abs/2501.11561)  
 **代码**: [https://depictqa.github.io/deqa-score/](https://depictqa.github.io/deqa-score/)  

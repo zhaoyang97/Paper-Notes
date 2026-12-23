@@ -13,8 +13,12 @@ tags:
   - "扩散策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/masked_skill_token_training_for_hierarchical_off-dynamics_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Skill Token Training for Hierarchical Off-Dynamics Transfer
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/masked_skill_token_training_for_hierarchical_off-dynamics_transfer/](https://papernotes.org/ICLR2026/reinforcement_learning/masked_skill_token_training_for_hierarchical_off-dynamics_transfer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=K4ngUOra9m](https://openreview.net/forum?id=K4ngUOra9m)  
 **代码**: 待确认  

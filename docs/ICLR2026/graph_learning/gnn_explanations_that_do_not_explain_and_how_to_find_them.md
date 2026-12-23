@@ -13,8 +13,12 @@ tags:
   - "EST"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/gnn_explanations_that_do_not_explain_and_how_to_find_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GNN Explanations that do not Explain and How to find Them
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/gnn_explanations_that_do_not_explain_and_how_to_find_them/](https://papernotes.org/ICLR2026/graph_learning/gnn_explanations_that_do_not_explain_and_how_to_find_them/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HBcgLe6NZD](https://openreview.net/forum?id=HBcgLe6NZD)  
 **代码**: 无  

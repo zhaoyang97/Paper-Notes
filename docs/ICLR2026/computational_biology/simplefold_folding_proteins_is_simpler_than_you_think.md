@@ -13,8 +13,12 @@ tags:
   - "构象集合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/simplefold_folding_proteins_is_simpler_than_you_think/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimpleFold: Folding Proteins is Simpler Than You Think
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/simplefold_folding_proteins_is_simpler_than_you_think/](https://papernotes.org/ICLR2026/computational_biology/simplefold_folding_proteins_is_simpler_than_you_think/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0j0MmK7EMA](https://openreview.net/forum?id=0j0MmK7EMA)  
 **代码**: 无  

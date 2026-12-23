@@ -13,8 +13,12 @@ tags:
   - "布局规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/global-local_tree_search_in_vlms_for_3d_indoor_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global-Local Tree Search in VLMs for 3D Indoor Scene Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/global-local_tree_search_in_vlms_for_3d_indoor_scene_generation/](https://papernotes.org/CVPR2025/multimodal_vlm/global-local_tree_search_in_vlms_for_3d_indoor_scene_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18476](https://arxiv.org/abs/2503.18476)  
 **代码**: [https://github.com/dw-dengwei/TreeSearchGen](https://github.com/dw-dengwei/TreeSearchGen)  

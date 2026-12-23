@@ -12,8 +12,12 @@ tags:
   - "$Q$引导采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/aligning_flow_map_policies_with_optimal_q-guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Flow Map Policies with Optimal $Q$-Guidance
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/aligning_flow_map_policies_with_optimal_q-guidance/](https://papernotes.org/NeurIPS2026/reinforcement_learning/aligning_flow_map_policies_with_optimal_q-guidance/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12416](https://arxiv.org/abs/2605.12416)  
 **论文**: [https://arxiv.org/abs/2605.12416](https://arxiv.org/abs/2605.12416)  

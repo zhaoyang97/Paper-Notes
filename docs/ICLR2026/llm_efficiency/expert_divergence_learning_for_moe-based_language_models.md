@@ -13,8 +13,12 @@ tags:
   - "领域特化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/expert_divergence_learning_for_moe-based_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expert Divergence Learning for MoE-based Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/expert_divergence_learning_for_moe-based_language_models/](https://papernotes.org/ICLR2026/llm_efficiency/expert_divergence_learning_for_moe-based_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.00054](https://arxiv.org/abs/2603.00054)  
 **代码**: 未公开  

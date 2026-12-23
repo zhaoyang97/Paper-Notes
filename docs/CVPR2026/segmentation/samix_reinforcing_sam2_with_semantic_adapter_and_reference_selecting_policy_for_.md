@@ -13,8 +13,12 @@ tags:
   - "伪标签生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/samix_reinforcing_sam2_with_semantic_adapter_and_reference_selecting_policy_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAMIX: Reinforcing SAM2 with Semantic Adapter and Reference Selecting Policy for Mix-Supervised Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/samix_reinforcing_sam2_with_semantic_adapter_and_reference_selecting_policy_for_/](https://papernotes.org/CVPR2026/segmentation/samix_reinforcing_sam2_with_semantic_adapter_and_reference_selecting_policy_for_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SAMIX_Reinforcing_SAM2_with_Semantic_Adapter_and_Reference_Selecting_Policy_CVPR_2026_paper.html)  
 **代码**: https://github.com/Huster-Hq/SAMIX  

@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/dictas_a_framework_for_class-generalizable_few-shot_anomaly_segmentation_via_dic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DictAS: A Framework for Class-Generalizable Few-Shot Anomaly Segmentation via Dictionary Lookup
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/dictas_a_framework_for_class-generalizable_few-shot_anomaly_segmentation_via_dic/](https://papernotes.org/ICCV2025/segmentation/dictas_a_framework_for_class-generalizable_few-shot_anomaly_segmentation_via_dic/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.13560](https://arxiv.org/abs/2508.13560)  
 **代码**: [github.com/xiaozhen228/DictAS](https://github.com/xiaozhen228/DictAS)  

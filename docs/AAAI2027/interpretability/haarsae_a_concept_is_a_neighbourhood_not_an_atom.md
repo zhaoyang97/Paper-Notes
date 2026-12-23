@@ -12,8 +12,12 @@ tags:
   - "语义局部性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/interpretability/haarsae_a_concept_is_a_neighbourhood_not_an_atom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HaarSAE: A Concept Is a Neighbourhood, Not an Atom
 
+**网页版**: [https://papernotes.org/AAAI2027/interpretability/haarsae_a_concept_is_a_neighbourhood_not_an_atom/](https://papernotes.org/AAAI2027/interpretability/haarsae_a_concept_is_a_neighbourhood_not_an_atom/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.07792](https://arxiv.org/abs/2612.07792)  
 **代码**: [https://github.com/gmum/HaarSAE](https://github.com/gmum/HaarSAE)  

@@ -13,8 +13,12 @@ tags:
   - "anytime-valid 假设检验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/social_computing/three_years_of_rchatgpt_societal_impact_evaluations_from_social_media_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Three Years of r/ChatGPT: Societal Impact Evaluations from Social Media Data
 
+**网页版**: [https://papernotes.org/ICML2026/social_computing/three_years_of_rchatgpt_societal_impact_evaluations_from_social_media_data/](https://papernotes.org/ICML2026/social_computing/three_years_of_rchatgpt_societal_impact_evaluations_from_social_media_data/)  
 **会议**: ICML2026  
 **arXiv**: [2606.05750](https://arxiv.org/abs/2606.05750)  
 **代码**: [rchatgpt-pulse.github.io](https://rchatgpt-pulse.github.io)（交互式站点，每日更新）  

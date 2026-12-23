@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_llms_identify_critical_limitations_within_scientific_research_a_systematic_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Identify Critical Limitations within Scientific Research? A Systematic Evaluation on AI Research Papers
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_llms_identify_critical_limitations_within_scientific_research_a_systematic_e/](https://papernotes.org/ACL2025/llm_nlp/can_llms_identify_critical_limitations_within_scientific_research_a_systematic_e/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.02694](https://arxiv.org/abs/2507.02694)  
 **代码**: [yale-nlp/LimitGen](https://github.com/yale-nlp/LimitGen)  

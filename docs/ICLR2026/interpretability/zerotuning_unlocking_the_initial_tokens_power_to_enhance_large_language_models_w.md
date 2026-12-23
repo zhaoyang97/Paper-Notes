@@ -7,7 +7,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZeroTuning: Unlocking the Initial Token's Power to Enhance Large Language Models Without Training
+
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w/](https://papernotes.org/ICLR2026/interpretability/zerotuning_unlocking_the_initial_tokens_power_to_enhance_large_language_models_w/)  
 
 ## 论文信息
 - **会议**: ICLR 2026

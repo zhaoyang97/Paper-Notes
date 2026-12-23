@@ -14,8 +14,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Framework for Studying AI Agent Behavior: Evidence from Consumer Choice Experiments
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim/](https://papernotes.org/ICLR2026/llm_agent/a_framework_for_studying_ai_agent_behavior_evidence_from_consumer_choice_experim/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xAPoscV2Bw](https://openreview.net/forum?id=xAPoscV2Bw)  
 **代码**: abxlab.media.mit.edu（开源 benchmark）  

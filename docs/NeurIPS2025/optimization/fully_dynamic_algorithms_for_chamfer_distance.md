@@ -13,8 +13,12 @@ tags:
   - "点云相似性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fully Dynamic Algorithms for Chamfer Distance
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/](https://papernotes.org/NeurIPS2025/optimization/fully_dynamic_algorithms_for_chamfer_distance/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.16639](https://arxiv.org/abs/2512.16639)  
 **代码**: 无  

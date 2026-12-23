@@ -14,8 +14,12 @@ tags:
   - "resource efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resource Efficient Sleep Staging via Multi-Level Masking and Prompt Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning/](https://papernotes.org/AAAI2026/llm_efficiency/resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.06785](https://arxiv.org/abs/2511.06785)  
 **代码**: [AnsonAiTRAY/MASS](https://github.com/AnsonAiTRAY/MASS)  

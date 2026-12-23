@@ -13,8 +13,12 @@ tags:
   - "网页导航"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/browsing_like_human_a_multimodal_web_agent_with_experiential_fast-and-slow_think/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Browsing Like Human: A Multimodal Web Agent with Experiential Fast-and-Slow Thinking
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/browsing_like_human_a_multimodal_web_agent_with_experiential_fast-and-slow_think/](https://papernotes.org/ACL2025/llm_agent/browsing_like_human_a_multimodal_web_agent_with_experiential_fast-and-slow_think/)  
 **会议**: ACL 2025  
 **链接**: [ACL Anthology](https://aclanthology.org/2025.acl-long.697/)
 **代码**: 无  

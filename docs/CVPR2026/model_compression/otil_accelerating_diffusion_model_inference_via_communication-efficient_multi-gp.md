@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/otil_accelerating_diffusion_model_inference_via_communication-efficient_multi-gp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Otil: Accelerating Diffusion Model Inference via Communication-Efficient Multi-GPU Parallelism
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/otil_accelerating_diffusion_model_inference_via_communication-efficient_multi-gp/](https://papernotes.org/CVPR2026/model_compression/otil_accelerating_diffusion_model_inference_via_communication-efficient_multi-gp/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Otil_Accelerating_Diffusion_Model_Inference_via_Communication-Efficient_Multi-GPU_Parallelism_CVPR_2026_paper.html)  
 **代码**: https://github.com/uplaoli/OTIL-PROJECT  

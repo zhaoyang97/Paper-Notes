@@ -13,8 +13,12 @@ tags:
   - "多智能体协调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/sign_schema-induced_games_for_naming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGN: Schema-Induced Games for Naming
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/sign_schema-induced_games_for_naming/](https://papernotes.org/AAAI2026/model_compression/sign_schema-induced_games_for_naming/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2510.21855](https://arxiv.org/abs/2510.21855)  
 **代码**: [github.com/ryanzhangofficial/llm-naming-game-steering](https://github.com/ryanzhangofficial/llm-naming-game-steering)  

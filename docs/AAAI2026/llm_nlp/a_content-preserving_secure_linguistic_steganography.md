@@ -13,8 +13,12 @@ tags:
   - "安全通信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/a_content-preserving_secure_linguistic_steganography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Content-Preserving Secure Linguistic Steganography
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/a_content-preserving_secure_linguistic_steganography/](https://papernotes.org/AAAI2026/llm_nlp/a_content-preserving_secure_linguistic_steganography/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12565](https://arxiv.org/abs/2511.12565)  
 **代码**: 无  

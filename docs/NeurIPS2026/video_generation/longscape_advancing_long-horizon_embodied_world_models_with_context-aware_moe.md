@@ -9,8 +9,12 @@ tags:
   - "具身世界模型 / 长时序视频生成 / 混合自回归扩散 / 动作引导分块 / 上下文感知混合专家 (CMoE)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/longscape_advancing_long-horizon_embodied_world_models_with_context-aware_moe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongScape: Advancing Long-Horizon Embodied World Models with Context-Aware MoE
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/longscape_advancing_long-horizon_embodied_world_models_with_context-aware_moe/](https://papernotes.org/NeurIPS2026/video_generation/longscape_advancing_long-horizon_embodied_world_models_with_context-aware_moe/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.21790](https://arxiv.org/abs/2509.21790)  
 **代码**: [https://github.com/tsinghua-fib-lab/Longscape](https://github.com/tsinghua-fib-lab/Longscape)  

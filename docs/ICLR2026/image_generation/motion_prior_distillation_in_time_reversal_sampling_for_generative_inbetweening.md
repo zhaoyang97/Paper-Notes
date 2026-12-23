@@ -13,8 +13,12 @@ tags:
   - "SVD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/motion_prior_distillation_in_time_reversal_sampling_for_generative_inbetweening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motion Prior Distillation in Time Reversal Sampling for Generative Inbetweening
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/motion_prior_distillation_in_time_reversal_sampling_for_generative_inbetweening/](https://papernotes.org/ICLR2026/image_generation/motion_prior_distillation_in_time_reversal_sampling_for_generative_inbetweening/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.12679](https://arxiv.org/abs/2602.12679)  
 **代码**: [https://vvsjeon.github.io/MPD/](https://vvsjeon.github.io/MPD/)  

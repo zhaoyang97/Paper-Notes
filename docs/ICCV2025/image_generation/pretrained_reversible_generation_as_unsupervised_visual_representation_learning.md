@@ -13,8 +13,12 @@ tags:
   - "互信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/pretrained_reversible_generation_as_unsupervised_visual_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pretrained Reversible Generation as Unsupervised Visual Representation Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/pretrained_reversible_generation_as_unsupervised_visual_representation_learning/](https://papernotes.org/ICCV2025/image_generation/pretrained_reversible_generation_as_unsupervised_visual_representation_learning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.01787](https://arxiv.org/abs/2412.01787)  
 **代码**: [项目页面](https://opendilab.github.io/PRG/)  

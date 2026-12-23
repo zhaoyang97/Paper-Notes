@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/end-to-end_compression_for_tabular_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-End Compression for Tabular Foundation Models
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/end-to-end_compression_for_tabular_foundation_models/](https://papernotes.org/ICML2026/model_compression/end-to-end_compression_for_tabular_foundation_models/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.05649](https://arxiv.org/abs/2602.05649)  
 **代码**: https://github.com/machinelearningnuremberg/TACO (有)  

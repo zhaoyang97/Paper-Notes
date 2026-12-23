@@ -13,8 +13,12 @@ tags:
   - "bubble diagram"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/generative_floor_plan_design_with_llms_via_reinforcement_learning_with_verifiabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Floor Plan Design with LLMs via Reinforcement Learning with Verifiable Rewards
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/generative_floor_plan_design_with_llms_via_reinforcement_learning_with_verifiabl/](https://papernotes.org/ACL2026/llm_nlp/generative_floor_plan_design_with_llms_via_reinforcement_learning_with_verifiabl/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.14117](https://arxiv.org/abs/2605.14117)  
 **代码**: <https://github.com/ludolara/floor-plan-rlvr>  

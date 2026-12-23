@@ -13,8 +13,12 @@ tags:
   - "logit margin"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/beyond_scattered_acceptance_fast_and_coherent_inference_for_dlms_via_longest_sta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Scattered Acceptance: Fast and Coherent Inference for DLMs via Longest Stable Prefixes
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/beyond_scattered_acceptance_fast_and_coherent_inference_for_dlms_via_longest_sta/](https://papernotes.org/ICLR2026/image_restoration/beyond_scattered_acceptance_fast_and_coherent_inference_for_dlms_via_longest_sta/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.05454](https://arxiv.org/abs/2603.05454)  
 **代码**: 无  

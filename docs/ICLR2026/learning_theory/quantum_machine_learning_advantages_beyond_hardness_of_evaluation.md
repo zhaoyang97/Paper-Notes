@@ -14,8 +14,12 @@ tags:
   - "多项式层级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/quantum_machine_learning_advantages_beyond_hardness_of_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantum Machine Learning Advantages Beyond Hardness of Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/quantum_machine_learning_advantages_beyond_hardness_of_evaluation/](https://papernotes.org/ICLR2026/learning_theory/quantum_machine_learning_advantages_beyond_hardness_of_evaluation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=on2lie43Kl](https://openreview.net/forum?id=on2lie43Kl)  
 **代码**: 无（纯理论论文）  

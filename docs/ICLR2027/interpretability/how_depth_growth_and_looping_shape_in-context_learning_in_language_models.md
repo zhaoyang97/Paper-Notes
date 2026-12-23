@@ -13,8 +13,12 @@ tags:
   - "函数向量头"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Depth Growth and Looping Shape In-Context Learning in Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/](https://papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31421](https://arxiv.org/abs/2610.31421)  
 **OpenReview**: [https://openreview.net/forum?id=MOIKCu9eSG](https://openreview.net/forum?id=MOIKCu9eSG)  

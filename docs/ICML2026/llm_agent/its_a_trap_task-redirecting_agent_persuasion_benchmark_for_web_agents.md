@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/its_a_trap_task-redirecting_agent_persuasion_benchmark_for_web_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's a TRAP! Task-Redirecting Agent Persuasion Benchmark for Web Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/its_a_trap_task-redirecting_agent_persuasion_benchmark_for_web_agents/](https://papernotes.org/ICML2026/llm_agent/its_a_trap_task-redirecting_agent_persuasion_benchmark_for_web_agents/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.23128](https://arxiv.org/abs/2512.23128)  
 **代码**: 待确认（论文承诺开源可扩展框架）  

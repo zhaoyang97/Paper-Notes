@@ -13,8 +13,12 @@ tags:
   - "大规模制图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/prue_a_practical_recipe_for_field_boundary_segmentation_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRUE: A Practical Recipe for Field Boundary Segmentation at Scale
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/prue_a_practical_recipe_for_field_boundary_segmentation_at_scale/](https://papernotes.org/CVPR2026/segmentation/prue_a_practical_recipe_for_field_boundary_segmentation_at_scale/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27101](https://arxiv.org/abs/2603.27101)  
 **代码**: [https://github.com/fieldsoftheworld/ftw-prue](https://github.com/fieldsoftheworld/ftw-prue)  

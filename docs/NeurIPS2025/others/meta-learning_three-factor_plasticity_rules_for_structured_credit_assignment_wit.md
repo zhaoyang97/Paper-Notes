@@ -12,8 +12,12 @@ tags:
   - "信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/meta-learning_three-factor_plasticity_rules_for_structured_credit_assignment_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-learning three-factor plasticity rules for structured credit assignment with sparse feedback
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/meta-learning_three-factor_plasticity_rules_for_structured_credit_assignment_wit/](https://papernotes.org/NeurIPS2025/others/meta-learning_three-factor_plasticity_rules_for_structured_credit_assignment_wit/)  
 **会议**: NeurIPS 2025 (Workshop: Symmetry and Geometry in Neural Representations)  
 **arXiv**: [2512.09366](https://arxiv.org/abs/2512.09366)  
 **代码**: 无  

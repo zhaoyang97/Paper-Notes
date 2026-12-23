@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/learning_parameterized_skills_from_demonstrations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Parameterized Skills from Demonstrations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/learning_parameterized_skills_from_demonstrations/](https://papernotes.org/NeurIPS2025/robotics/learning_parameterized_skills_from_demonstrations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24095](https://arxiv.org/abs/2510.24095)  
 **代码**: [GitHub](https://github.com/guptbot/DEPS)  

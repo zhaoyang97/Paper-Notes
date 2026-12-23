@@ -13,8 +13,12 @@ tags:
   - "计算代数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/hatsolver_learning_gröbner_bases_with_hierarchical_attention_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HATSolver: Learning Gröbner Bases with Hierarchical Attention Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/hatsolver_learning_gröbner_bases_with_hierarchical_attention_transformers/](https://papernotes.org/ICLR2026/llm_reasoning/hatsolver_learning_gröbner_bases_with_hierarchical_attention_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5C3LljOEGC](https://openreview.net/forum?id=5C3LljOEGC)  
 **代码**: 待确认  

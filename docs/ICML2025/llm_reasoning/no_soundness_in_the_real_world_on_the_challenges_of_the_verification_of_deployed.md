@@ -14,8 +14,12 @@ tags:
   - "区间分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/no_soundness_in_the_real_world_on_the_challenges_of_the_verification_of_deployed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Soundness in the Real World: On the Challenges of the Verification of Deployed Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/no_soundness_in_the_real_world_on_the_challenges_of_the_verification_of_deployed/](https://papernotes.org/ICML2025/llm_reasoning/no_soundness_in_the_real_world_on_the_challenges_of_the_verification_of_deployed/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.01054](https://arxiv.org/abs/2506.01054)  
 **代码**: [https://github.com/szasza1/no_soundness](https://github.com/szasza1/no_soundness)  

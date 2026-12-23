@@ -13,8 +13,12 @@ tags:
   - "low-NFE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/dual-solver_a_generalized_ode_solver_for_diffusion_models_with_dual_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Solver: A Generalized ODE Solver for Diffusion Models with Dual Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/dual-solver_a_generalized_ode_solver_for_diffusion_models_with_dual_prediction/](https://papernotes.org/ICLR2026/image_generation/dual-solver_a_generalized_ode_solver_for_diffusion_models_with_dual_prediction/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.03973](https://arxiv.org/abs/2603.03973)  
 **代码**: 无  

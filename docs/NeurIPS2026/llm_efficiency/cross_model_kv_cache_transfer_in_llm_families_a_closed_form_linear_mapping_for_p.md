@@ -13,8 +13,12 @@ tags:
   - "LLM家族"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/cross_model_kv_cache_transfer_in_llm_families_a_closed_form_linear_mapping_for_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Model KV Cache Transfer in LLM Families: A Closed-Form Linear Mapping for Prefill Reuse
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/cross_model_kv_cache_transfer_in_llm_families_a_closed_form_linear_mapping_for_p/](https://papernotes.org/NeurIPS2026/llm_efficiency/cross_model_kv_cache_transfer_in_llm_families_a_closed_form_linear_mapping_for_p/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.03893](https://arxiv.org/abs/2608.03893)  
 **领域**: LLM效率  

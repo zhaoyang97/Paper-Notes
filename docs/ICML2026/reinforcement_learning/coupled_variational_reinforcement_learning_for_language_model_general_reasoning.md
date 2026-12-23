@@ -13,8 +13,12 @@ tags:
   - "无验证器奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/coupled_variational_reinforcement_learning_for_language_model_general_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coupled Variational Reinforcement Learning for Language Model General Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/coupled_variational_reinforcement_learning_for_language_model_general_reasoning/](https://papernotes.org/ICML2026/reinforcement_learning/coupled_variational_reinforcement_learning_for_language_model_general_reasoning/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.12576](https://arxiv.org/abs/2512.12576)  
 **代码**: https://github.com/wenxueru/CoVRL  

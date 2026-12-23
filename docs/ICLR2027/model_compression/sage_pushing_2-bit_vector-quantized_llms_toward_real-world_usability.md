@@ -14,8 +14,12 @@ tags:
   - "CUDA 内核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGE: Pushing 2-Bit Vector-Quantized LLMs toward Real-World Usability
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/](https://papernotes.org/ICLR2027/model_compression/sage_pushing_2-bit_vector-quantized_llms_toward_real-world_usability/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.14745](https://arxiv.org/abs/2610.14745)  
 **OpenReview**: [https://openreview.net/forum?id=K6mOMIOghl](https://openreview.net/forum?id=K6mOMIOghl)  

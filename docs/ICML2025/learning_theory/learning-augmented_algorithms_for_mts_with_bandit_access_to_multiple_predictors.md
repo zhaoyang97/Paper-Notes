@@ -14,8 +14,12 @@ tags:
   - "Regret界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/learning-augmented_algorithms_for_mts_with_bandit_access_to_multiple_predictors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-Augmented Algorithms for MTS with Bandit Access to Multiple Predictors
 
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/learning-augmented_algorithms_for_mts_with_bandit_access_to_multiple_predictors/](https://papernotes.org/ICML2025/learning_theory/learning-augmented_algorithms_for_mts_with_bandit_access_to_multiple_predictors/)  
 **会议**: ICML2025  
 **arXiv**: [2506.05479](https://arxiv.org/abs/2506.05479)  
 **代码**: 无  

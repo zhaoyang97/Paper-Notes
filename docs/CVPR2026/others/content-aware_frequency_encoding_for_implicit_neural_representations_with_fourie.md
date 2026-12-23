@@ -13,8 +13,12 @@ tags:
   - "频率编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/content-aware_frequency_encoding_for_implicit_neural_representations_with_fourie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Content-Aware Frequency Encoding for Implicit Neural Representations with Fourier-Chebyshev Features
 
+**网页版**: [https://papernotes.org/CVPR2026/others/content-aware_frequency_encoding_for_implicit_neural_representations_with_fourie/](https://papernotes.org/CVPR2026/others/content-aware_frequency_encoding_for_implicit_neural_representations_with_fourie/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ke_Content-Aware_Frequency_Encoding_for_Implicit_Neural_Representations_with_Fourier-Chebyshev_Features_CVPR_2026_paper.html)  
 **代码**: https://github.com/JunboKe0619/CAFE  

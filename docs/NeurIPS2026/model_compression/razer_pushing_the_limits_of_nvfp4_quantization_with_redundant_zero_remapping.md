@@ -13,8 +13,12 @@ tags:
   - "大语言模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/razer_pushing_the_limits_of_nvfp4_quantization_with_redundant_zero_remapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RaZeR: Pushing the Limits of NVFP4 Quantization with Redundant Zero Remapping
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/razer_pushing_the_limits_of_nvfp4_quantization_with_redundant_zero_remapping/](https://papernotes.org/NeurIPS2026/model_compression/razer_pushing_the_limits_of_nvfp4_quantization_with_redundant_zero_remapping/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2501.04052](https://arxiv.org/abs/2501.04052)  
 **代码**: [https://github.com/yc2367/NVFP4-RaZeR](https://github.com/yc2367/NVFP4-RaZeR)  

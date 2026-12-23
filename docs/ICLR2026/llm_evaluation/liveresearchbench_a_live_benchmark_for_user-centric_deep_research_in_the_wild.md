@@ -13,8 +13,12 @@ tags:
   - "LLM-as-a-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/liveresearchbench_a_live_benchmark_for_user-centric_deep_research_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveResearchBench: A Live Benchmark for User-Centric Deep Research in the Wild
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/liveresearchbench_a_live_benchmark_for_user-centric_deep_research_in_the_wild/](https://papernotes.org/ICLR2026/llm_evaluation/liveresearchbench_a_live_benchmark_for_user-centric_deep_research_in_the_wild/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ghwbZ3uhEd](https://openreview.net/forum?id=ghwbZ3uhEd)  
 **代码**: [https://github.com/SalesforceAIResearch/LiveResearchBench](https://github.com/SalesforceAIResearch/LiveResearchBench)  

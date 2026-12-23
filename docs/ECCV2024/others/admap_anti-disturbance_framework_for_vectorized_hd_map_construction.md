@@ -12,8 +12,12 @@ tags:
   - "方向差异损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/admap_anti-disturbance_framework_for_vectorized_hd_map_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADMap: Anti-disturbance Framework for Vectorized HD Map Construction
 
+**网页版**: [https://papernotes.org/ECCV2024/others/admap_anti-disturbance_framework_for_vectorized_hd_map_construction/](https://papernotes.org/ECCV2024/others/admap_anti-disturbance_framework_for_vectorized_hd_map_construction/)  
 **会议**: ECCV 2024  
 **arXiv**: [2401.13172](https://arxiv.org/abs/2401.13172)  
 **代码**: [https://github.com/hht1996ok/ADMap](https://github.com/hht1996ok/ADMap)  

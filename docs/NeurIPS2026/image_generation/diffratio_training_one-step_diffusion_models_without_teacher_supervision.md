@@ -13,8 +13,12 @@ tags:
   - "推断期并行扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/diffratio_training_one-step_diffusion_models_without_teacher_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffRatio: Training One-Step Diffusion Models Without Teacher Supervision
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/diffratio_training_one-step_diffusion_models_without_teacher_supervision/](https://papernotes.org/NeurIPS2026/image_generation/diffratio_training_one-step_diffusion_models_without_teacher_supervision/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2502.08005](https://arxiv.org/abs/2502.08005)  
 **领域**: 图像生成  

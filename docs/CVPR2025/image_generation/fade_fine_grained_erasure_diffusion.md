@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/fade_fine_grained_erasure_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FADE: Fine-Grained Erasure in Text-to-Image Diffusion-based Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/fade_fine_grained_erasure_diffusion/](https://papernotes.org/CVPR2025/image_generation/fade_fine_grained_erasure_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19783](https://arxiv.org/abs/2503.19783)  
 **代码**: [https://iab-rubric/unlearning/FG-Un](https://iab-rubric/unlearning/FG-Un)  

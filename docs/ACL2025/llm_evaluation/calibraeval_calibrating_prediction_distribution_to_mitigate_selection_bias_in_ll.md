@@ -13,8 +13,12 @@ tags:
   - "去偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/calibraeval_calibrating_prediction_distribution_to_mitigate_selection_bias_in_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CalibraEval: Calibrating Prediction Distribution to Mitigate Selection Bias in LLMs-as-Judges
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/calibraeval_calibrating_prediction_distribution_to_mitigate_selection_bias_in_ll/](https://papernotes.org/ACL2025/llm_evaluation/calibraeval_calibrating_prediction_distribution_to_mitigate_selection_bias_in_ll/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.15393](https://arxiv.org/abs/2410.15393)  
 **代码**: [github.com/CSHaitao/CalibraEval](https://github.com/CSHaitao/CalibraEval)  

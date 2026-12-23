@@ -13,8 +13,12 @@ tags:
   - "模式覆盖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/diverseflow_sample-efficient_diverse_mode_coverage_in_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiverseFlow: Sample-Efficient Diverse Mode Coverage in Flows
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/diverseflow_sample-efficient_diverse_mode_coverage_in_flows/](https://papernotes.org/CVPR2025/image_generation/diverseflow_sample-efficient_diverse_mode_coverage_in_flows/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.07894](https://arxiv.org/abs/2504.07894)  
 **代码**: 无  

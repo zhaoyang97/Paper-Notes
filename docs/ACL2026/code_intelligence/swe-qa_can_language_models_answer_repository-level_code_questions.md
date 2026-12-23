@@ -13,8 +13,12 @@ tags:
   - "SWE-Bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/swe-qa_can_language_models_answer_repository-level_code_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE-QA: Can Language Models Answer Repository-level Code Questions?
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/swe-qa_can_language_models_answer_repository-level_code_questions/](https://papernotes.org/ACL2026/code_intelligence/swe-qa_can_language_models_answer_repository-level_code_questions/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.14635](https://arxiv.org/abs/2509.14635)  
 **代码**: https://github.com/peng-weihan/SWE-QA-Bench  

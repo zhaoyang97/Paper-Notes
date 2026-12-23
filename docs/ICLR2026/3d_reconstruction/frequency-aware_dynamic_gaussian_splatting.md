@@ -14,8 +14,12 @@ tags:
   - "傅里叶嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/frequency-aware_dynamic_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency-Aware Dynamic Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/frequency-aware_dynamic_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/frequency-aware_dynamic_gaussian_splatting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UZ00ac4eqA](https://openreview.net/forum?id=UZ00ac4eqA)  
 **代码**: 待确认  

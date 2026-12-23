@@ -13,8 +13,12 @@ tags:
   - "奖励模型污染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auditing LLM Benchmarks with Item Response Theory
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/](https://papernotes.org/EMNLP2026/llm_evaluation/auditing_llm_benchmarks_with_item_response_theory/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.775.pdf)  
 **代码**: [https://huggingface.co/datasets/Writer/IRT-mislabeled-items](https://huggingface.co/datasets/Writer/IRT-mislabeled-items)  

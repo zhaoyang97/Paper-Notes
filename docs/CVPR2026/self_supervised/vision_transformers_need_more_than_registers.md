@@ -13,8 +13,12 @@ tags:
   - "Dense Feature Alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/vision_transformers_need_more_than_registers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision Transformers Need More Than Registers
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/vision_transformers_need_more_than_registers/](https://papernotes.org/CVPR2026/self_supervised/vision_transformers_need_more_than_registers/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22394](https://arxiv.org/abs/2602.22394)  
 **代码**: [https://github.com/ChengShiest/LAST-ViT](https://github.com/ChengShiest/LAST-ViT)  

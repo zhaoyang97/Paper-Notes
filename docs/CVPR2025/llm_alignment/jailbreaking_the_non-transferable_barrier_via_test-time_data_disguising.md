@@ -13,8 +13,12 @@ tags:
   - "data disguising"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_alignment/jailbreaking_the_non-transferable_barrier_via_test-time_data_disguising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreaking the Non-Transferable Barrier via Test-Time Data Disguising
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_alignment/jailbreaking_the_non-transferable_barrier_via_test-time_data_disguising/](https://papernotes.org/CVPR2025/llm_alignment/jailbreaking_the_non-transferable_barrier_via_test-time_data_disguising/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17198](https://arxiv.org/abs/2503.17198)  
 **代码**: [https://github.com/tmllab/2025_CVPR_JailNTL](https://github.com/tmllab/2025_CVPR_JailNTL)  

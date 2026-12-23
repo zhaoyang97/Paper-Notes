@@ -13,8 +13,12 @@ tags:
   - "端到端"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/posemaster_a_unified_3d_native_framework_for_stylized_pose_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseMaster: A Unified 3D Native Framework for Stylized Pose Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/posemaster_a_unified_3d_native_framework_for_stylized_pose_generation/](https://papernotes.org/CVPR2026/human_understanding/posemaster_a_unified_3d_native_framework_for_stylized_pose_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.21076](https://arxiv.org/abs/2506.21076)  
 **代码**: 无（暂未开源）  

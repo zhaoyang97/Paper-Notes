@@ -13,8 +13,12 @@ tags:
   - "因子搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/alphabench_benchmarking_large_language_models_in_formulaic_alpha_factor_mining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlphaBench: Benchmarking Large Language Models in Formulaic Alpha Factor Mining
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/alphabench_benchmarking_large_language_models_in_formulaic_alpha_factor_mining/](https://papernotes.org/ICLR2026/llm_evaluation/alphabench_benchmarking_large_language_models_in_formulaic_alpha_factor_mining/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=d97Q8r7ZKZ](https://openreview.net/forum?id=d97Q8r7ZKZ)  
 **代码**: https://alphabench.cc/  

@@ -13,8 +13,12 @@ tags:
   - "CFG-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffusionnft_online_diffusion_reinforcement_with_forward_process/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffusionNFT: Online Diffusion Reinforcement with Forward Process
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffusionnft_online_diffusion_reinforcement_with_forward_process/](https://papernotes.org/ICLR2026/image_generation/diffusionnft_online_diffusion_reinforcement_with_forward_process/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2509.16117](https://arxiv.org/abs/2509.16117)  
 **代码**: [https://research.nvidia.com/labs/dir/DiffusionNFT](https://research.nvidia.com/labs/dir/DiffusionNFT)  

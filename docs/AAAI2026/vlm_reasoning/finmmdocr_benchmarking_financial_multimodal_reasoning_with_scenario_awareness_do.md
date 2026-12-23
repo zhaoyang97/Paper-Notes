@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_reasoning/finmmdocr_benchmarking_financial_multimodal_reasoning_with_scenario_awareness_do/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinMMDocR: Benchmarking Financial Multimodal Reasoning with Scenario Awareness, Document Understanding, and Multi-Step Computation
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_reasoning/finmmdocr_benchmarking_financial_multimodal_reasoning_with_scenario_awareness_do/](https://papernotes.org/AAAI2026/vlm_reasoning/finmmdocr_benchmarking_financial_multimodal_reasoning_with_scenario_awareness_do/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.24903](https://arxiv.org/abs/2512.24903)  
 **代码**: [https://bupt-reasoning-lab.github.io/FinMMDocR](https://bupt-reasoning-lab.github.io/FinMMDocR)  

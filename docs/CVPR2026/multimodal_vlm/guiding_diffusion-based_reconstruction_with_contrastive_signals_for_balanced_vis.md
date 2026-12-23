@@ -13,8 +13,12 @@ tags:
   - "表示增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/guiding_diffusion-based_reconstruction_with_contrastive_signals_for_balanced_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding Diffusion-based Reconstruction with Contrastive Signals for Balanced Visual Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/guiding_diffusion-based_reconstruction_with_contrastive_signals_for_balanced_vis/](https://papernotes.org/CVPR2026/multimodal_vlm/guiding_diffusion-based_reconstruction_with_contrastive_signals_for_balanced_vis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Guiding_Diffusion-based_Reconstruction_with_Contrastive_Signals_for_Balanced_Visual_Representation_CVPR_2026_paper.html)  
 **代码**: https://github.com/boyuh/DCR  

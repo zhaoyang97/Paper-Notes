@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/distill_once_adapt_life-long_exploring_dataset_distillation_for_continual_test-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distill Once, Adapt Life-Long: Exploring Dataset Distillation for Continual Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/distill_once_adapt_life-long_exploring_dataset_distillation_for_continual_test-t/](https://papernotes.org/ECCV2026/model_compression/distill_once_adapt_life-long_exploring_dataset_distillation_for_continual_test-t/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.20196](https://arxiv.org/abs/2606.20196)  
 **代码**: [https://github.com/blue-531/DOALL](https://github.com/blue-531/DOALL)  

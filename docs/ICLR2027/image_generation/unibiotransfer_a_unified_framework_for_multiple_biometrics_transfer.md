@@ -13,8 +13,12 @@ tags:
   - "多任务统一生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/unibiotransfer_a_unified_framework_for_multiple_biometrics_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniBioTransfer: A Unified Framework for Multiple Biometrics Transfer
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/unibiotransfer_a_unified_framework_for_multiple_biometrics_transfer/](https://papernotes.org/ICLR2027/image_generation/unibiotransfer_a_unified_framework_for_multiple_biometrics_transfer/)  
 **会议**: ICLR 2027  
 **arXiv**: [2603.19637](https://arxiv.org/abs/2603.19637)  
 **OpenReview**: [https://openreview.net/forum?id=CSvwscsOjR](https://openreview.net/forum?id=CSvwscsOjR)  

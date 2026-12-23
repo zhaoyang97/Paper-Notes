@@ -13,8 +13,12 @@ tags:
   - "条件图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/one_diffusion_to_generate_them_all/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Diffusion to Generate Them All
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/one_diffusion_to_generate_them_all/](https://papernotes.org/CVPR2025/image_generation/one_diffusion_to_generate_them_all/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16318](https://arxiv.org/abs/2411.16318)  
 **代码**: [GitHub](https://github.com/lehduong/OneDiffusion)  

@@ -13,8 +13,12 @@ tags:
   - "红队测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/tempest_autonomous_multi-turn_jailbreaking_of_large_language_models_with_tree_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tempest: Autonomous Multi-Turn Jailbreaking of Large Language Models with Tree Search
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/tempest_autonomous_multi-turn_jailbreaking_of_large_language_models_with_tree_se/](https://papernotes.org/ACL2025/llm_alignment/tempest_autonomous_multi-turn_jailbreaking_of_large_language_models_with_tree_se/)  
 **会议**: ACL 2025 Main  
 **arXiv**: [2503.10619](https://arxiv.org/abs/2503.10619)  
 **代码**: 无  

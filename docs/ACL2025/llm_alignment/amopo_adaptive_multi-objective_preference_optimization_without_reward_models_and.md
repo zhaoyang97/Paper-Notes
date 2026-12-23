@@ -13,8 +13,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/amopo_adaptive_multi-objective_preference_optimization_without_reward_models_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMoPO: Adaptive Multi-objective Preference Optimization without Reward Models and Reference Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/amopo_adaptive_multi-objective_preference_optimization_without_reward_models_and/](https://papernotes.org/ACL2025/llm_alignment/amopo_adaptive_multi-objective_preference_optimization_without_reward_models_and/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2506.07165](https://arxiv.org/abs/2506.07165)  
 **代码**: [https://github.com/Javkonline/AMoPO](https://github.com/Javkonline/AMoPO)  

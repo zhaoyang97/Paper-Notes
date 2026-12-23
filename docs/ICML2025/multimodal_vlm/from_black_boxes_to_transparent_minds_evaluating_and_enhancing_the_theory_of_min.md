@@ -13,8 +13,12 @@ tags:
   - "GridToM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/from_black_boxes_to_transparent_minds_evaluating_and_enhancing_the_theory_of_min/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Black Boxes to Transparent Minds: Evaluating and Enhancing the Theory of Mind in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/from_black_boxes_to_transparent_minds_evaluating_and_enhancing_the_theory_of_min/](https://papernotes.org/ICML2025/multimodal_vlm/from_black_boxes_to_transparent_minds_evaluating_and_enhancing_the_theory_of_min/)  
 **会议**: ICML2025  
 **arXiv**: [2506.14224](https://arxiv.org/abs/2506.14224)  
 **代码**: [项目页](https://annaisavailable.github.io/GridToM)  

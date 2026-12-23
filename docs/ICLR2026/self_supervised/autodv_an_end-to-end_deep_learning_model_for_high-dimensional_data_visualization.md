@@ -13,8 +13,12 @@ tags:
   - "仿射不变损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/autodv_an_end-to-end_deep_learning_model_for_high-dimensional_data_visualization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoDV: An End-to-End Deep Learning Model for High-Dimensional Data Visualization
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/autodv_an_end-to-end_deep_learning_model_for_high-dimensional_data_visualization/](https://papernotes.org/ICLR2026/self_supervised/autodv_an_end-to-end_deep_learning_model_for_high-dimensional_data_visualization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vaflHrZhlY](https://openreview.net/forum?id=vaflHrZhlY)  
 **代码**: https://github.com/DryDew/AutoDV (有)  

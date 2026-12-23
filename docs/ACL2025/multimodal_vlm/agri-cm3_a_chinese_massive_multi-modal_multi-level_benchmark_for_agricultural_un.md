@@ -13,8 +13,12 @@ tags:
   - "领域特定评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/agri-cm3_a_chinese_massive_multi-modal_multi-level_benchmark_for_agricultural_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGRI-CM3: A Chinese Massive Multi-Modal Multi-Level Benchmark for Agricultural Understanding
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/agri-cm3_a_chinese_massive_multi-modal_multi-level_benchmark_for_agricultural_un/](https://papernotes.org/ACL2025/multimodal_vlm/agri-cm3_a_chinese_massive_multi-modal_multi-level_benchmark_for_agricultural_un/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 多模态VLM / 农业AI  

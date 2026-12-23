@@ -13,8 +13,12 @@ tags:
   - "去偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/social_computing/no_more_sibling_rivalry_debiasing_human-object_interaction_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No More Sibling Rivalry: Debiasing Human-Object Interaction Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/social_computing/no_more_sibling_rivalry_debiasing_human-object_interaction_detection/](https://papernotes.org/ICCV2025/social_computing/no_more_sibling_rivalry_debiasing_human-object_interaction_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.00760](https://arxiv.org/abs/2509.00760)  
 **代码**: 无  

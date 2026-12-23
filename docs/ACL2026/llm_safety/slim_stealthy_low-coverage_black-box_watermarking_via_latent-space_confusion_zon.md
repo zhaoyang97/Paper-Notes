@@ -13,8 +13,12 @@ tags:
   - "训练数据溯源"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/slim_stealthy_low-coverage_black-box_watermarking_via_latent-space_confusion_zon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLIM: Stealthy Low-Coverage Black-Box Watermarking via Latent-Space Confusion Zones
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/slim_stealthy_low-coverage_black-box_watermarking_via_latent-space_confusion_zon/](https://papernotes.org/ACL2026/llm_safety/slim_stealthy_low-coverage_black-box_watermarking_via_latent-space_confusion_zon/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2601.03242](https://arxiv.org/abs/2601.03242)  
 **代码**: https://github.com/Henry-WWHHYY/SLIM/  

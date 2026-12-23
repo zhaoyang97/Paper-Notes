@@ -14,8 +14,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mergeprint_fingerprint_ownership/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MergePrint: Merge-Resistant Fingerprints for Robust Black-box Ownership Verification of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mergeprint_fingerprint_ownership/](https://papernotes.org/ACL2025/llm_nlp/mergeprint_fingerprint_ownership/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.08604](https://arxiv.org/abs/2410.08604)  
 **代码**: 无（论文附有补充代码，接收后公开）  

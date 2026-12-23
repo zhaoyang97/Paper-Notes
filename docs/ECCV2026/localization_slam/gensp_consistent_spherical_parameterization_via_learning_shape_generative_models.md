@@ -13,8 +13,12 @@ tags:
   - "几何处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/gensp_consistent_spherical_parameterization_via_learning_shape_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenSP: Consistent Spherical Parameterization via Learning Shape Generative Models
 
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/gensp_consistent_spherical_parameterization_via_learning_shape_generative_models/](https://papernotes.org/ECCV2026/localization_slam/gensp_consistent_spherical_parameterization_via_learning_shape_generative_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00492](https://arxiv.org/abs/2607.00492)  
 **代码**: 无  

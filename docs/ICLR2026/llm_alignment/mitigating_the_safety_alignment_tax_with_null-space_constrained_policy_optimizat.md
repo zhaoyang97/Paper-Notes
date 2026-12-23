@@ -13,8 +13,12 @@ tags:
   - "gradient projection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/mitigating_the_safety_alignment_tax_with_null-space_constrained_policy_optimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating the Safety Alignment Tax with Null-Space Constrained Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/mitigating_the_safety_alignment_tax_with_null-space_constrained_policy_optimizat/](https://papernotes.org/ICLR2026/llm_alignment/mitigating_the_safety_alignment_tax_with_null-space_constrained_policy_optimizat/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.11391](https://arxiv.org/abs/2512.11391)  
 **代码**: [https://github.com/ivanniu/NSPO](https://github.com/ivanniu/NSPO)  

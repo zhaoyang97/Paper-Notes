@@ -13,8 +13,12 @@ tags:
   - "全身捕获"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/humanolat_a_large-scale_dataset_for_full-body_human_relighting_and_novel-view_sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanOLAT: A Large-Scale Dataset for Full-Body Human Relighting and Novel-View Synthesis
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/humanolat_a_large-scale_dataset_for_full-body_human_relighting_and_novel-view_sy/](https://papernotes.org/ICCV2025/human_understanding/humanolat_a_large-scale_dataset_for_full-body_human_relighting_and_novel-view_sy/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.09137](https://arxiv.org/abs/2508.09137)  
 **代码**: [项目页](https://vcai.mpi-inf.mpg.de/projects/HumanOLAT/)  

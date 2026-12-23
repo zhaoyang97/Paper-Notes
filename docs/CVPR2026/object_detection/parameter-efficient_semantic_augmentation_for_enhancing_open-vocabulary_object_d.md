@@ -13,8 +13,12 @@ tags:
   - "领域适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/parameter-efficient_semantic_augmentation_for_enhancing_open-vocabulary_object_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-Efficient Semantic Augmentation for Enhancing Open-Vocabulary Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/parameter-efficient_semantic_augmentation_for_enhancing_open-vocabulary_object_d/](https://papernotes.org/CVPR2026/object_detection/parameter-efficient_semantic_augmentation_for_enhancing_open-vocabulary_object_d/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04444](https://arxiv.org/abs/2604.04444)  
 **代码**: 无  

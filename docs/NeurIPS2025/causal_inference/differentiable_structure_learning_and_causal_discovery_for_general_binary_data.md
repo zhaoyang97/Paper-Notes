@@ -13,8 +13,12 @@ tags:
   - "多元伯努利分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/differentiable_structure_learning_and_causal_discovery_for_general_binary_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Structure Learning and Causal Discovery for General Binary Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/differentiable_structure_learning_and_causal_discovery_for_general_binary_data/](https://papernotes.org/NeurIPS2025/causal_inference/differentiable_structure_learning_and_causal_discovery_for_general_binary_data/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2509.21658](https://arxiv.org/abs/2509.21658)  
 **代码**: 待确认  

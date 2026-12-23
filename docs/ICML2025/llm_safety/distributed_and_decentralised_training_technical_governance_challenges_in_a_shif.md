@@ -13,8 +13,12 @@ tags:
   - "AI政策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/distributed_and_decentralised_training_technical_governance_challenges_in_a_shif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributed and Decentralised Training: Technical Governance Challenges in a Shifting AI Landscape
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/distributed_and_decentralised_training_technical_governance_challenges_in_a_shif/](https://papernotes.org/ICML2025/llm_safety/distributed_and_decentralised_training_technical_governance_challenges_in_a_shif/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.07765](https://arxiv.org/abs/2507.07765)  
 **代码**: 无  

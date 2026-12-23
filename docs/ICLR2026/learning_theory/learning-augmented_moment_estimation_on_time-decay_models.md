@@ -15,8 +15,12 @@ tags:
   - "滑动窗口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning-augmented_moment_estimation_on_time-decay_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-Augmented Moment Estimation on Time-Decay Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning-augmented_moment_estimation_on_time-decay_models/](https://papernotes.org/ICLR2026/learning_theory/learning-augmented_moment_estimation_on_time-decay_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x0xBJxrVTy](https://openreview.net/forum?id=x0xBJxrVTy)  
 **代码**: https://github.com/ndsoham/learning-augmented-fp-time-decay  

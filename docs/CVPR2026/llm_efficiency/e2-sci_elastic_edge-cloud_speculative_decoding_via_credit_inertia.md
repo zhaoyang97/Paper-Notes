@@ -13,8 +13,12 @@ tags:
   - "异步流水线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_efficiency/e2-sci_elastic_edge-cloud_speculative_decoding_via_credit_inertia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E$^2$-SCI: Elastic Edge-Cloud Speculative Decoding via Credit Inertia
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_efficiency/e2-sci_elastic_edge-cloud_speculative_decoding_via_credit_inertia/](https://papernotes.org/CVPR2026/llm_efficiency/e2-sci_elastic_edge-cloud_speculative_decoding_via_credit_inertia/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_E2-SCI_Elastic_Edge-Cloud_Speculative_Decoding_via_Credit_Inertia_CVPR_2026_paper.html)  
 **代码**: 无  

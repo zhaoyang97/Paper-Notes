@@ -13,8 +13,12 @@ tags:
   - "智能体评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMMBench: A Benchmark for Source-Distributed Multimodal Agent Memory
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/](https://papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15710](https://arxiv.org/abs/2605.15710)  
 **论文**: [https://arxiv.org/abs/2605.15710](https://arxiv.org/abs/2605.15710)  

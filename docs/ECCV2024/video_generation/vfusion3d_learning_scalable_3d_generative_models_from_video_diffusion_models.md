@@ -8,8 +8,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/vfusion3d_learning_scalable_3d_generative_models_from_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VFusion3D: Learning Scalable 3D Generative Models from Video Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/vfusion3d_learning_scalable_3d_generative_models_from_video_diffusion_models/](https://papernotes.org/ECCV2024/video_generation/vfusion3d_learning_scalable_3d_generative_models_from_video_diffusion_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.12034](https://arxiv.org/abs/2403.12034)  
 **领域**: 视频生成

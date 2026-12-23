@@ -13,8 +13,12 @@ tags:
   - "成对专家相似度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/load_balancing_mixture_of_experts_with_similarity_preserving_routers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Load Balancing Mixture of Experts with Similarity Preserving Routers
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/load_balancing_mixture_of_experts_with_similarity_preserving_routers/](https://papernotes.org/NeurIPS2026/llm_efficiency/load_balancing_mixture_of_experts_with_similarity_preserving_routers/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2506.14038](https://arxiv.org/abs/2506.14038)  
 **代码**: [https://github.com/lucidrains/st-moe-pytorch](https://github.com/lucidrains/st-moe-pytorch)  

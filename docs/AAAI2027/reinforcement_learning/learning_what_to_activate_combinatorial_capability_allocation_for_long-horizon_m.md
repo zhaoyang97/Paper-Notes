@@ -13,8 +13,12 @@ tags:
   - "轨迹级强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What to Activate: Combinatorial Capability Allocation for Long-Horizon Multimodal Agents
 
+**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/](https://papernotes.org/AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2609.27869](https://arxiv.org/abs/2609.27869)  
 **领域**: 强化学习  

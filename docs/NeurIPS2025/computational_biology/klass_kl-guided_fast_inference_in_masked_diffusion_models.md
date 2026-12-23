@@ -13,8 +13,12 @@ tags:
   - "并行解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/klass_kl-guided_fast_inference_in_masked_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KLASS: KL-Guided Fast Inference in Masked Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/klass_kl-guided_fast_inference_in_masked_diffusion_models/](https://papernotes.org/NeurIPS2025/computational_biology/klass_kl-guided_fast_inference_in_masked_diffusion_models/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.05664](https://arxiv.org/abs/2511.05664)  
 **代码**: [GitHub](https://github.com/shkim0116/KLASS)  

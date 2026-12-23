@@ -13,8 +13,12 @@ tags:
   - "数值稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/treegrad-ranker_feature_ranking_via_ol-time_gradients_for_decision_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TreeGrad-Ranker: Feature Ranking via O(L)-Time Gradients for Decision Trees
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/treegrad-ranker_feature_ranking_via_ol-time_gradients_for_decision_trees/](https://papernotes.org/ICLR2026/interpretability/treegrad-ranker_feature_ranking_via_ol-time_gradients_for_decision_trees/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OcMeNbkN13](https://openreview.net/forum?id=OcMeNbkN13)  
 **代码**: https://github.com/watml/TreeGrad  

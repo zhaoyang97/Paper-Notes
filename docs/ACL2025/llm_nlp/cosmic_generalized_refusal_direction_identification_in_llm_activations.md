@@ -13,8 +13,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cosmic_generalized_refusal_direction_identification_in_llm_activations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COSMIC: Generalized Refusal Direction Identification in LLM Activations
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cosmic_generalized_refusal_direction_identification_in_llm_activations/](https://papernotes.org/ACL2025/llm_nlp/cosmic_generalized_refusal_direction_identification_in_llm_activations/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00085](https://arxiv.org/abs/2506.00085)  
 **代码**: [https://github.com/wang-research-lab/COSMIC](https://github.com/wang-research-lab/COSMIC)  

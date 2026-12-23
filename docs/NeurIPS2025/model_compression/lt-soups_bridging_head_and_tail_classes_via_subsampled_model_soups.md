@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/lt-soups_bridging_head_and_tail_classes_via_subsampled_model_soups/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LT-Soups: Bridging Head and Tail Classes via Subsampled Model Soups
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/lt-soups_bridging_head_and_tail_classes_via_subsampled_model_soups/](https://papernotes.org/NeurIPS2025/model_compression/lt-soups_bridging_head_and_tail_classes_via_subsampled_model_soups/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10683](https://arxiv.org/abs/2511.10683)  
 **代码**: [GitHub](https://github.com/Masseeh/LT-Soups)  

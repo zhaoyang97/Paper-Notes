@@ -14,8 +14,12 @@ tags:
   - "具身AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/tpru_advancing_temporal_and_procedural_understanding_in_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TPRU: Advancing Temporal and Procedural Understanding in Large Multimodal Models
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/tpru_advancing_temporal_and_procedural_understanding_in_large_multimodal_models/](https://papernotes.org/ICLR2026/robotics/tpru_advancing_temporal_and_procedural_understanding_in_large_multimodal_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.18884](https://arxiv.org/abs/2602.18884)  
 **代码**: [https://github.com/Stephen-gzk/TPRU/](https://github.com/Stephen-gzk/TPRU/)  

@@ -13,8 +13,12 @@ tags:
   - "推理策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/small_language_models_as_compiler_experts_auto-parallelization_for_heterogeneous/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Language Models as Compiler Experts: Auto-Parallelization for Heterogeneous Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/small_language_models_as_compiler_experts_auto-parallelization_for_heterogeneous/](https://papernotes.org/NeurIPS2025/llm_evaluation/small_language_models_as_compiler_experts_auto-parallelization_for_heterogeneous/)  
 **会议**: NeurIPS 2025 (ML for Systems Workshop)  
 **arXiv**: [2512.19250](https://arxiv.org/abs/2512.19250)  
 **代码**: 未公开  

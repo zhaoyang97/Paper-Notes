@@ -13,8 +13,12 @@ tags:
   - "块压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Dynamic GI: Random-Access Neural Compression for Temporal Lightmaps in Dynamic Lighting Environments
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/](https://papernotes.org/CVPR2026/3d_reconstruction/neural_dynamic_gi_random-access_neural_compression_for_temporal_lightmaps_in_dyn/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.12625](https://arxiv.org/abs/2604.12625)  
 **代码**: https://magicdawnlab.github.io/ (项目主页)  

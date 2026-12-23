@@ -13,8 +13,12 @@ tags:
   - "动态基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MiroEval: Benchmarking Multimodal Deep Research Agents in Process and Outcome
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/](https://papernotes.org/NeurIPS2026/multimodal_vlm/miroeval_benchmarking_multimodal_deep_research_agents_in_process_and_outcome/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.28407](https://arxiv.org/abs/2603.28407)  
 **OpenReview**: [https://openreview.net/forum?id=iGWauw47NW](https://openreview.net/forum?id=iGWauw47NW)  

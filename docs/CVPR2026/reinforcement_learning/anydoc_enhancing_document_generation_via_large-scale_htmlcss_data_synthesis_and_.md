@@ -12,8 +12,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/anydoc_enhancing_document_generation_via_large-scale_htmlcss_data_synthesis_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyDoc: Enhancing Document Generation via Large-Scale HTML/CSS Data Synthesis and Height-Aware Reinforcement Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/anydoc_enhancing_document_generation_via_large-scale_htmlcss_data_synthesis_and_/](https://papernotes.org/CVPR2026/reinforcement_learning/anydoc_enhancing_document_generation_via_large-scale_htmlcss_data_synthesis_and_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25118](https://arxiv.org/abs/2603.25118)  
 **代码**: 无  

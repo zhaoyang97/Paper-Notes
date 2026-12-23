@@ -13,8 +13,12 @@ tags:
   - "推理偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/on_the_thinking-language_modeling_gap_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Thinking-Language Modeling Gap in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/on_the_thinking-language_modeling_gap_in_large_language_models/](https://papernotes.org/ICLR2026/llm_reasoning/on_the_thinking-language_modeling_gap_in_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lSWIzMX2Ie](https://openreview.net/forum?id=lSWIzMX2Ie)  
 **代码**: https://causalcoat.github.io/lot  

@@ -13,8 +13,12 @@ tags:
   - "表征评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/probing_the_mid-level_vision_capabilities_of_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing the Mid-Level Vision Capabilities of Self-Supervised Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/probing_the_mid-level_vision_capabilities_of_self-supervised_learning/](https://papernotes.org/CVPR2025/interpretability/probing_the_mid-level_vision_capabilities_of_self-supervised_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17474](https://arxiv.org/abs/2411.17474)  
 **代码**: 无  

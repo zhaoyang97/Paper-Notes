@@ -13,8 +13,12 @@ tags:
   - "常数读出诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/purify_before_you_align_improving_representation_alignment_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Purify Before You Align: Improving Representation Alignment for Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/purify_before_you_align_improving_representation_alignment_for_diffusion_models/](https://papernotes.org/ICLR2027/image_generation/purify_before_you_align_improving_representation_alignment_for_diffusion_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.20761](https://arxiv.org/abs/2610.20761)  
 **OpenReview**: [https://openreview.net/forum?id=xOhoguIa2K](https://openreview.net/forum?id=xOhoguIa2K)  

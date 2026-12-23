@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/pace_phase-aware_chunk_execution_for_robot_policies_with_action_chunking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PACE: Phase-Aware Chunk Execution for Robot Policies with Action Chunking
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/pace_phase-aware_chunk_execution_for_robot_policies_with_action_chunking/](https://papernotes.org/NeurIPS2026/robotics/pace_phase-aware_chunk_execution_for_robot_policies_with_action_chunking/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.00537](https://arxiv.org/abs/2606.00537)  
 **OpenReview**: [https://openreview.net/forum?id=mjYg599A94](https://openreview.net/forum?id=mjYg599A94)  

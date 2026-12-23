@@ -13,8 +13,12 @@ tags:
   - "拓扑感知注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/self-adaptive_graph_mixture_of_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Adaptive Graph Mixture of Models
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/self-adaptive_graph_mixture_of_models/](https://papernotes.org/AAAI2026/graph_learning/self-adaptive_graph_mixture_of_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13062](https://arxiv.org/abs/2511.13062)  
 **代码**: [SAGMM](https://github.com/ast-fri/SAGMM)  

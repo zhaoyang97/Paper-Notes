@@ -14,8 +14,12 @@ tags:
   - "3D空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/oasis_observation-action_space_alignment_via_se3_trajectory_prediction_for_robot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OASIS: Observation-Action Space Alignment via SE(3) Trajectory Prediction for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/oasis_observation-action_space_alignment_via_se3_trajectory_prediction_for_robot/](https://papernotes.org/NeurIPS2026/robotics/oasis_observation-action_space_alignment_via_se3_trajectory_prediction_for_robot/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.25829](https://arxiv.org/abs/2605.25829)  
 **OpenReview**: [https://openreview.net/forum?id=PGq5jFALJa](https://openreview.net/forum?id=PGq5jFALJa)  

@@ -13,8 +13,12 @@ tags:
   - "k近邻"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_to_clean_reinforcement_learning_for_noisy_label_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Clean: Reinforcement Learning for Noisy Label Correction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_to_clean_reinforcement_learning_for_noisy_label_correction/](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_to_clean_reinforcement_learning_for_noisy_label_correction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.19808](https://arxiv.org/abs/2511.19808)  
 **代码**: 暂无  

@@ -13,8 +13,12 @@ tags:
   - "统一UV纹理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FISHuman: Fine-grained Single-image 3D Human Reconstruction via Multi-view 4D Remeshing
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/](https://papernotes.org/CVPR2026/human_understanding/fishuman_fine-grained_single-image_3d_human_reconstruction_via_multi-view_4d_rem/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_FISHuman_Fine-grained_Single-image_3D_Human_Reconstruction_via_Multi-view_4D_Remeshing_CVPR_2026_paper.html)  
 **代码**: 无  

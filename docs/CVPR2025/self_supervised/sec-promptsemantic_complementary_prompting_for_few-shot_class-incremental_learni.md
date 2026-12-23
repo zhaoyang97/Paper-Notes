@@ -13,8 +13,12 @@ tags:
   - "提示聚类损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/sec-promptsemantic_complementary_prompting_for_few-shot_class-incremental_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEC-Prompt: SEmantic Complementary Prompting for Few-Shot Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/sec-promptsemantic_complementary_prompting_for_few-shot_class-incremental_learni/](https://papernotes.org/CVPR2025/self_supervised/sec-promptsemantic_complementary_prompting_for_few-shot_class-incremental_learni/)  
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: 少样本类增量学习  

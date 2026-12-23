@@ -12,8 +12,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dont_just_fine-tune_the_agent_tune_the_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Just Fine-tune the Agent, Tune the Environment
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dont_just_fine-tune_the_agent_tune_the_environment/](https://papernotes.org/ICLR2026/reinforcement_learning/dont_just_fine-tune_the_agent_tune_the_environment/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.10197](https://arxiv.org/abs/2510.10197)  
 **代码**: [https://github.com/inclusionAI/AWorld-RL/tree/main/EnvTuning](https://github.com/inclusionAI/AWorld-RL/tree/main/EnvTuning)  

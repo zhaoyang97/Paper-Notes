@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/bilateral_information-aware_test-time_adaptation_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilateral Information-aware Test-time Adaptation for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/bilateral_information-aware_test-time_adaptation_for_vision-language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/bilateral_information-aware_test-time_adaptation_for_vision-language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vv8EcCoBfr](https://openreview.net/forum?id=vv8EcCoBfr)  
 **代码**: https://github.com/tmlr-group/BITTA  

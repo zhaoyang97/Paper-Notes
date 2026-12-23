@@ -13,8 +13,12 @@ tags:
   - "皮肤病诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/doctor_approved_generating_medically_accurate_skin_disease_images_through_ai-exp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doctor Approved: Generating Medically Accurate Skin Disease Images through AI-Expert Feedback
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/doctor_approved_generating_medically_accurate_skin_disease_images_through_ai-exp/](https://papernotes.org/NeurIPS2025/medical_imaging/doctor_approved_generating_medically_accurate_skin_disease_images_through_ai-exp/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.12323](https://arxiv.org/abs/2506.12323)  
 **代码**: [https://github.com/janet-sw/MAGIC.git](https://github.com/janet-sw/MAGIC.git)  

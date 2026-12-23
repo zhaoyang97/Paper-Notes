@@ -12,8 +12,12 @@ tags:
   - "部署治理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/beyond_model_readiness_institutional_readiness_for_ai_deployment_in_public_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Model Readiness: Institutional Readiness for AI Deployment in Public Systems
 
+**网页版**: [https://papernotes.org/ICML2026/others/beyond_model_readiness_institutional_readiness_for_ai_deployment_in_public_syste/](https://papernotes.org/ICML2026/others/beyond_model_readiness_institutional_readiness_for_ai_deployment_in_public_syste/)  
 **会议**: ICML2026  
 **arXiv**: [2605.17203](https://arxiv.org/abs/2605.17203)  
 **代码**: 无  

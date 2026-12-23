@@ -13,8 +13,12 @@ tags:
   - "State-aware Reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/see_think_act_teaching_multimodal_agents_to_effectively_interact_with_gui_by_ide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # See, Think, Act: Teaching Multimodal Agents to Effectively Interact with GUI by Identifying Toggles
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/see_think_act_teaching_multimodal_agents_to_effectively_interact_with_gui_by_ide/](https://papernotes.org/CVPR2026/vlm_reasoning/see_think_act_teaching_multimodal_agents_to_effectively_interact_with_gui_by_ide/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.13615](https://arxiv.org/abs/2509.13615)  
 **代码**: [有](https://github.com/ZrW00/StaR)  

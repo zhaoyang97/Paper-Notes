@@ -13,8 +13,12 @@ tags:
   - "质量保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/scicoqa_quality_assurance_for_scientific_paper--code_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciCoQA: Quality Assurance for Scientific Paper–Code Alignment
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/scicoqa_quality_assurance_for_scientific_paper--code_alignment/](https://papernotes.org/ACL2026/code_intelligence/scicoqa_quality_assurance_for_scientific_paper--code_alignment/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.12910](https://arxiv.org/abs/2601.12910)  
 **代码**: [https://github.com/ukplab/scicoqa](https://github.com/ukplab/scicoqa)  

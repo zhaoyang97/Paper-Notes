@@ -12,8 +12,12 @@ tags:
   - "密度图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/exploring_contextual_attribute_density_in_referring_expression_counting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Contextual Attribute Density in Referring Expression Counting (CAD-GD)
 
+**网页版**: [https://papernotes.org/CVPR2025/others/exploring_contextual_attribute_density_in_referring_expression_counting/](https://papernotes.org/CVPR2025/others/exploring_contextual_attribute_density_in_referring_expression_counting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12460](https://arxiv.org/abs/2503.12460)  
 **代码**: [github.com/Xu3XiWang/CAD-GD](https://github.com/Xu3XiWang/CAD-GD)  

@@ -13,8 +13,12 @@ tags:
   - "拒绝响应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/leave_my_images_alone_preventing_multi-modal_large_language_models_from_analyzin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leave My Images Alone: Preventing Multi-Modal Large Language Models from Analyzing Unauthorized Images
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/leave_my_images_alone_preventing_multi-modal_large_language_models_from_analyzin/](https://papernotes.org/ACL2026/multimodal_vlm/leave_my_images_alone_preventing_multi-modal_large_language_models_from_analyzin/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.09024](https://arxiv.org/abs/2604.09024)  
 **代码**: 无  

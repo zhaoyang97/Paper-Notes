@@ -13,8 +13,12 @@ tags:
   - "SGD noise"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/contribution_of_task-irrelevant_stimuli_to_drift_of_neural_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contribution of Task-Irrelevant Stimuli to Drift of Neural Representations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/contribution_of_task-irrelevant_stimuli_to_drift_of_neural_representations/](https://papernotes.org/NeurIPS2025/optimization/contribution_of_task-irrelevant_stimuli_to_drift_of_neural_representations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21588](https://arxiv.org/abs/2510.21588)  
 **代码**: 无  

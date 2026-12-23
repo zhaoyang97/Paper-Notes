@@ -13,8 +13,12 @@ tags:
   - "Omni 模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/optmerge_unifying_multimodal_llm_capabilities_and_modalities_via_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OptMerge: Unifying Multimodal LLM Capabilities and Modalities via Model Merging
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/optmerge_unifying_multimodal_llm_capabilities_and_modalities_via_model_merging/](https://papernotes.org/ICLR2026/multimodal_vlm/optmerge_unifying_multimodal_llm_capabilities_and_modalities_via_model_merging/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Me0n0iESJY](https://openreview.net/forum?id=Me0n0iESJY)  
 **代码**: 有（论文声明 code 与 checkpoints 全部公开）  

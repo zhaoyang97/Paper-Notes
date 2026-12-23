@@ -13,8 +13,12 @@ tags:
   - "统一剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEGS2: Memory-Efficient Gaussian Splatting via Spherical Gaussians and Unified Pruning
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/](https://papernotes.org/ICLR2026/3d_reconstruction/megs2_memory-efficient_gaussian_splatting_via_spherical_gaussians_and_unified_pr/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.07021](https://arxiv.org/abs/2509.07021)  
 **代码**: 待发布  

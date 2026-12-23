@@ -12,8 +12,12 @@ tags:
   - "interactive planning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/neural_force_field_few-shot_learning_of_generalized_physical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Force Field: Few-shot Learning of Generalized Physical Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/others/neural_force_field_few-shot_learning_of_generalized_physical_reasoning/](https://papernotes.org/ICLR2026/others/neural_force_field_few-shot_learning_of_generalized_physical_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.08987](https://arxiv.org/abs/2502.08987)  
 **代码**: [项目页面](https://neuralforcefield.github.io/)  

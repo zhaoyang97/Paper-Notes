@@ -13,8 +13,12 @@ tags:
   - "深度基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/depth_stereo/zero-shot_depth_from_defocus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Depth from Defocus: 从对焦堆栈零样本估计度量深度
 
+**网页版**: [https://papernotes.org/ECCV2026/depth_stereo/zero-shot_depth_from_defocus/](https://papernotes.org/ECCV2026/depth_stereo/zero-shot_depth_from_defocus/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.26658](https://arxiv.org/abs/2603.26658)  
 **代码**: [https://github.com/princeton-vl/FOSSA](https://github.com/princeton-vl/FOSSA)  

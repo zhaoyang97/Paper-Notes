@@ -13,8 +13,12 @@ tags:
   - "即插即用优化器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/the_double_dilemma_in_multi-task_radiology_report_generation_a_gradient_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAME-Grad: The Double Dilemma in Multi-Task Radiology Report Generation — A Gradient Dynamics Analysis and Solution
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/the_double_dilemma_in_multi-task_radiology_report_generation_a_gradient_dynamics/](https://papernotes.org/ICML2026/medical_imaging/the_double_dilemma_in_multi-task_radiology_report_generation_a_gradient_dynamics/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.22635](https://arxiv.org/abs/2605.22635)  
 **代码**: https://github.com/vpsg-research/CAME-Grad  

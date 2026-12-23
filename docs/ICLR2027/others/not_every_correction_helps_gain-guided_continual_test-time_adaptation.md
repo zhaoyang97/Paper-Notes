@@ -12,8 +12,12 @@ tags:
   - "在线统计估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/others/not_every_correction_helps_gain-guided_continual_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not Every Correction Helps: Gain-Guided Continual Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2027/others/not_every_correction_helps_gain-guided_continual_test-time_adaptation/](https://papernotes.org/ICLR2027/others/not_every_correction_helps_gain-guided_continual_test-time_adaptation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36655](https://arxiv.org/abs/2609.36655)  
 **OpenReview**: [https://openreview.net/forum?id=JzjNi4rkcX](https://openreview.net/forum?id=JzjNi4rkcX)  

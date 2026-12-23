@@ -14,8 +14,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/kg_llm_trustworthy_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Knowledge Graphs Make Large Language Models More Trustworthy? An Empirical Study Over Open-ended Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/kg_llm_trustworthy_qa/](https://papernotes.org/ACL2025/graph_learning/kg_llm_trustworthy_qa/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.08085](https://arxiv.org/abs/2410.08085)  
 **代码**: [https://github.com/Y-Sui/OKGQA](https://github.com/Y-Sui/OKGQA)  

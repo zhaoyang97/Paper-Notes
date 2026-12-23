@@ -13,8 +13,12 @@ tags:
   - "嵌入服务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/robust_and_minimally_invasive_watermarking_for_eaas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust and Minimally Invasive Watermarking for EaaS
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/robust_and_minimally_invasive_watermarking_for_eaas/](https://papernotes.org/ACL2025/llm_safety/robust_and_minimally_invasive_watermarking_for_eaas/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.17552](https://arxiv.org/abs/2410.17552)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "判例约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/cyberjurors_a_multi-agent_simulation_task_for_e-commerce_disputes_verdict/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CyberJurors: A Multi-Agent Simulation Task for E-Commerce Disputes Verdict
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/cyberjurors_a_multi-agent_simulation_task_for_e-commerce_disputes_verdict/](https://papernotes.org/ICML2026/multimodal_vlm/cyberjurors_a_multi-agent_simulation_task_for_e-commerce_disputes_verdict/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28369](https://arxiv.org/abs/2605.28369)  
 **代码**: https://github.com/YanhuiS/CyberJurors  

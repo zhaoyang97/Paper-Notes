@@ -13,8 +13,12 @@ tags:
   - "GraphRank"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/n2n-gqa_noise-to-narrative_for_graph-based_table-text_question_answering_using_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # N2N-GQA: Noise-to-Narrative for Graph-Based Table-Text Question Answering Using LLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/n2n-gqa_noise-to-narrative_for_graph-based_table-text_question_answering_using_l/](https://papernotes.org/AAAI2026/information_retrieval/n2n-gqa_noise-to-narrative_for_graph-based_table-text_question_answering_using_l/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.06603](https://arxiv.org/abs/2601.06603)  
 **代码**: 无  

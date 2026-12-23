@@ -13,8 +13,12 @@ tags:
   - "能量模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/uncovering_conceptual_blindspots_in_generative_image_models_using_sparse_autoenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Conceptual Blindspots in Generative Image Models Using Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/uncovering_conceptual_blindspots_in_generative_image_models_using_sparse_autoenc/](https://papernotes.org/ICLR2026/interpretability/uncovering_conceptual_blindspots_in_generative_image_models_using_sparse_autoenc/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2sNrnTTEcv](https://openreview.net/forum?id=2sNrnTTEcv)  
 **代码**: https://conceptual-blindspots.github.io  

@@ -13,8 +13,12 @@ tags:
   - "长文本推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/freqkv_key-value_compression_in_frequency_domain_for_context_window_extension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreqKV: Key-Value Compression in Frequency Domain for Context Window Extension
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/freqkv_key-value_compression_in_frequency_domain_for_context_window_extension/](https://papernotes.org/ICLR2026/model_compression/freqkv_key-value_compression_in_frequency_domain_for_context_window_extension/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.00570](https://arxiv.org/abs/2505.00570)  
 **代码**: [GitHub](https://github.com/LUMIA-Group/FreqKV)  

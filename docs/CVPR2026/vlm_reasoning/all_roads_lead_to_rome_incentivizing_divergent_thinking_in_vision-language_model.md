@@ -13,8 +13,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/all_roads_lead_to_rome_incentivizing_divergent_thinking_in_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Roads Lead to Rome: Incentivizing Divergent Thinking in Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/all_roads_lead_to_rome_incentivizing_divergent_thinking_in_vision-language_model/](https://papernotes.org/CVPR2026/vlm_reasoning/all_roads_lead_to_rome_incentivizing_divergent_thinking_in_vision-language_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_All_Roads_Lead_to_Rome_Incentivizing_Divergent_Thinking_in_Vision-Language_CVPR_2026_paper.html)  
 **代码**: 无  

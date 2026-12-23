@@ -13,8 +13,12 @@ tags:
   - "冲突消歧"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/collabmem_a_diagnostic_benchmark_for_collaborative_memory_operations_in_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COLLABMEM: A Diagnostic Benchmark for Collaborative Memory Operations in Multi-Agent LLM Systems
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/collabmem_a_diagnostic_benchmark_for_collaborative_memory_operations_in_mul/](https://papernotes.org/EMNLP2026/llm_agent/collabmem_a_diagnostic_benchmark_for_collaborative_memory_operations_in_mul/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1194/)  
 **代码**: [https://github.com/NLPerWS/COLLABMEM](https://github.com/NLPerWS/COLLABMEM)  

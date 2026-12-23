@@ -14,8 +14,12 @@ tags:
   - "置信度校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/inclusivevidpose_bridging_the_pose_estimation_gap_for_individuals_with_limb_defi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InclusiveVidPose: Bridging the Pose Estimation Gap for Individuals with Limb Deficiencies in Videos
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/inclusivevidpose_bridging_the_pose_estimation_gap_for_individuals_with_limb_defi/](https://papernotes.org/ICLR2026/human_understanding/inclusivevidpose_bridging_the_pose_estimation_gap_for_individuals_with_limb_defi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SyQqXAdWUq](https://openreview.net/forum?id=SyQqXAdWUq)  
 **代码/数据**: 项目主页 InclusiveVidPose（数据集 CC BY-NC-SA 4.0）  

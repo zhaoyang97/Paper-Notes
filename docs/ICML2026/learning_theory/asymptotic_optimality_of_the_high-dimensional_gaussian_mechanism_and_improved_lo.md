@@ -13,8 +13,12 @@ tags:
   - "紧致组合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/asymptotic_optimality_of_the_high-dimensional_gaussian_mechanism_and_improved_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asymptotic Optimality of the High-Dimensional Gaussian Mechanism and Improved Low-Dimensional Mechanisms for Differential Privacy
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/asymptotic_optimality_of_the_high-dimensional_gaussian_mechanism_and_improved_lo/](https://papernotes.org/ICML2026/learning_theory/asymptotic_optimality_of_the_high-dimensional_gaussian_mechanism_and_improved_lo/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08681](https://arxiv.org/abs/2606.08681)  
 **代码**: 无（理论 + 数值算法，论文未给代码链接）  

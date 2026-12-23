@@ -13,8 +13,12 @@ tags:
   - "光流精化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/remora_multimodal_large_language_model_based_on_refined_motion_representation_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReMoRa: Multimodal Large Language Model based on Refined Motion Representation for Long-Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/remora_multimodal_large_language_model_based_on_refined_motion_representation_fo/](https://papernotes.org/CVPR2026/multimodal_vlm/remora_multimodal_large_language_model_based_on_refined_motion_representation_fo/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.16412](https://arxiv.org/abs/2602.16412)  
 **代码**: 无  

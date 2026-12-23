@@ -13,8 +13,12 @@ tags:
   - "TC0"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/exact_expressive_power_of_transformers_with_padding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exact Expressive Power of Transformers with Padding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/exact_expressive_power_of_transformers_with_padding/](https://papernotes.org/NeurIPS2025/llm_reasoning/exact_expressive_power_of_transformers_with_padding/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18948](https://arxiv.org/abs/2505.18948)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/constraint_matters_multi-modal_representation_for_reducing_mixed-integer_linear_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constraint Matters: Multi-Modal Representation for Reducing Mixed-Integer Linear programming
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/constraint_matters_multi-modal_representation_for_reducing_mixed-integer_linear_/](https://papernotes.org/ICLR2026/optimization/constraint_matters_multi-modal_representation_for_reducing_mixed-integer_linear_/)  
 **会议**: ICLR2026  
 **arXiv**: [2508.18742](https://arxiv.org/abs/2508.18742)  
 **代码**: [https://github.com/Liwow/Constraint_Matters](https://github.com/Liwow/Constraint_Matters)  

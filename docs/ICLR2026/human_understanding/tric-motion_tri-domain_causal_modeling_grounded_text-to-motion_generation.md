@@ -13,8 +13,12 @@ tags:
   - "反事实解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/tric-motion_tri-domain_causal_modeling_grounded_text-to-motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriC-Motion: 三域因果建模驱动的文本到动作生成
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/tric-motion_tri-domain_causal_modeling_grounded_text-to-motion_generation/](https://papernotes.org/ICLR2026/human_understanding/tric-motion_tri-domain_causal_modeling_grounded_text-to-motion_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ROh4oDPVpD](https://openreview.net/forum?id=ROh4oDPVpD)  
 **代码**: https://caoyiyang1105.github.io/TriC-Motion/ (有)  

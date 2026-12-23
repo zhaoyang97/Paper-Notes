@@ -14,8 +14,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/more_thought_less_accuracy_on_the_dual_nature_of_reasoning_in_vision-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Thought, Less Accuracy? On the Dual Nature of Reasoning in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/more_thought_less_accuracy_on_the_dual_nature_of_reasoning_in_vision-language_mo/](https://papernotes.org/ICLR2026/vlm_reasoning/more_thought_less_accuracy_on_the_dual_nature_of_reasoning_in_vision-language_mo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XpL5eqjCjF](https://openreview.net/forum?id=XpL5eqjCjF)  
 **代码**: 待确认  

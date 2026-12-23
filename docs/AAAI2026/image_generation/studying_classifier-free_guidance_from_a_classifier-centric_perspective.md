@@ -13,8 +13,12 @@ tags:
   - "扩散模型理论分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/studying_classifier-free_guidance_from_a_classifier-centric_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Studying Classifier(-Free) Guidance From A Classifier-Centric Perspective
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/studying_classifier-free_guidance_from_a_classifier-centric_perspective/](https://papernotes.org/AAAI2026/image_generation/studying_classifier-free_guidance_from_a_classifier-centric_perspective/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.10638](https://arxiv.org/abs/2503.10638)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/gvgen_text-to-3d_generation_with_volumetric_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GVGEN: Text-to-3D Generation with Volumetric Representation
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/gvgen_text-to-3d_generation_with_volumetric_representation/](https://papernotes.org/ECCV2024/3d_generation/gvgen_text-to-3d_generation_with_volumetric_representation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.12957](https://arxiv.org/abs/2403.12957)  
 **代码**: [https://gvgen.github.io/](https://gvgen.github.io/)  

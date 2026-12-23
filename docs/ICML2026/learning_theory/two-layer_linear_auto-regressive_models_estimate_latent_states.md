@@ -14,8 +14,12 @@ tags:
   - "非凸优化景观"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/two-layer_linear_auto-regressive_models_estimate_latent_states/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Layer Linear Auto-Regressive Models Estimate Latent States
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/two-layer_linear_auto-regressive_models_estimate_latent_states/](https://papernotes.org/ICML2026/learning_theory/two-layer_linear_auto-regressive_models_estimate_latent_states/)  
 **会议**: ICML2026  
 **arXiv**: [2606.12691](https://arxiv.org/abs/2606.12691)  
 **代码**: 待确认  

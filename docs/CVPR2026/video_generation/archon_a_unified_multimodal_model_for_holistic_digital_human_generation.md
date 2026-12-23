@@ -13,8 +13,12 @@ tags:
   - "Thinking in Modality"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/archon_a_unified_multimodal_model_for_holistic_digital_human_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Archon: A Unified Multimodal Model for Holistic Digital Human Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/archon_a_unified_multimodal_model_for_holistic_digital_human_generation/](https://papernotes.org/CVPR2026/video_generation/archon_a_unified_multimodal_model_for_holistic_digital_human_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.30311](https://arxiv.org/abs/2605.30311)  
 **代码**: 项目页 https://zju3dv.github.io/archon/ （未见开源代码）  

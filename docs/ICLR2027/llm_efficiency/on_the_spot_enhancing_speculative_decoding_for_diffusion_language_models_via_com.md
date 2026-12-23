@@ -13,8 +13,12 @@ tags:
   - "动态阈值解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/](https://papernotes.org/ICLR2027/llm_efficiency/on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.22543](https://arxiv.org/abs/2610.22543)  
 **OpenReview**: [https://openreview.net/forum?id=3iP01ustNZ](https://openreview.net/forum?id=3iP01ustNZ)  

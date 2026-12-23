@@ -13,8 +13,12 @@ tags:
   - "实时生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/portraitdirector_a_hierarchical_disentanglement_framework_for_controllable_and_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PortraitDirector: A Hierarchical Disentanglement Framework for Controllable and Real-time Facial Reenactment
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/portraitdirector_a_hierarchical_disentanglement_framework_for_controllable_and_r/](https://papernotes.org/CVPR2026/image_generation/portraitdirector_a_hierarchical_disentanglement_framework_for_controllable_and_r/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_PortraitDirector_A_Hierarchical_Disentanglement_Framework_for_Controllable_and_Real-time_Facial_CVPR_2026_paper.html)  
 **代码**: 待确认  

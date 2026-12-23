@@ -13,8 +13,12 @@ tags:
   - "静默失败检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReLoop: Structured Modeling and Behavioral Verification for Reliable LLM-Based Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/](https://papernotes.org/NeurIPS2026/llm_nlp/reloop_structured_modeling_and_behavioral_verification_for_reliable_llm-based_op/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.15983](https://arxiv.org/abs/2602.15983)  
 **OpenReview**: [https://openreview.net/forum?id=L82BI6w4zr](https://openreview.net/forum?id=L82BI6w4zr)  

@@ -13,8 +13,12 @@ tags:
   - "跨层交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/life-iqa_boosting_blind_image_quality_assessment_through_gcn-enhanced_layer_inte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Life-IQA: Boosting Blind Image Quality Assessment through GCN-enhanced Layer Interaction and MoE-based Feature Decoupling
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/life-iqa_boosting_blind_image_quality_assessment_through_gcn-enhanced_layer_inte/](https://papernotes.org/CVPR2026/image_restoration/life-iqa_boosting_blind_image_quality_assessment_through_gcn-enhanced_layer_inte/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Life-IQA_Boosting_Blind_Image_Quality_Assessment_through_GCN-enhanced_Layer_Interaction_CVPR_2026_paper.html)  
 **代码**: 无  

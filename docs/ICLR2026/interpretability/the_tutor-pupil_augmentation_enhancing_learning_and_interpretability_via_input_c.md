@@ -12,8 +12,12 @@ tags:
   - "诊断工具"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/the_tutor-pupil_augmentation_enhancing_learning_and_interpretability_via_input_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Tutor-Pupil Augmentation: Enhancing Learning and Interpretability via Input Corrections
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/the_tutor-pupil_augmentation_enhancing_learning_and_interpretability_via_input_c/](https://papernotes.org/ICLR2026/interpretability/the_tutor-pupil_augmentation_enhancing_learning_and_interpretability_via_input_c/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TvP90DWijM](https://openreview.net/forum?id=TvP90DWijM)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "隐式神经表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/uniinr_event-guided_unified_rolling_shutter_correction_deblurring_and_interpolat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniINR: Event-guided Unified Rolling Shutter Correction, Deblurring, and Interpolation
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/uniinr_event-guided_unified_rolling_shutter_correction_deblurring_and_interpolat/](https://papernotes.org/ECCV2024/video_understanding/uniinr_event-guided_unified_rolling_shutter_correction_deblurring_and_interpolat/)  
 **会议**: ECCV 2024  
 **arXiv**: [2305.15078](https://arxiv.org/abs/2305.15078)  
 **代码**: [有](https://github.com/yunfanLu/UniINR)  

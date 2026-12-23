@@ -13,8 +13,12 @@ tags:
   - "Real2Sim2Real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/video2robo_3dgs-based_synthetic_data_from_one_video_enables_scalable_robot_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video2Robo: 3DGS-based Synthetic Data from One Video Enables Scalable Robot Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/video2robo_3dgs-based_synthetic_data_from_one_video_enables_scalable_robot_learn/](https://papernotes.org/CVPR2026/robotics/video2robo_3dgs-based_synthetic_data_from_one_video_enables_scalable_robot_learn/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Video2Robo_3DGS-based_Synthetic_Data_from_One_Video_Enables_Scalable_Robot_CVPR_2026_paper.html)  
 **代码**: 项目页 Video2Robo（论文未给出明确仓库链接）  

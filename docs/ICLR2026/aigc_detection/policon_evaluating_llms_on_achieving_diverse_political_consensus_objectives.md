@@ -13,8 +13,12 @@ tags:
   - "投票模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/policon_evaluating_llms_on_achieving_diverse_political_consensus_objectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoliCon: Evaluating LLMs on Achieving Diverse Political Consensus Objectives
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/policon_evaluating_llms_on_achieving_diverse_political_consensus_objectives/](https://papernotes.org/ICLR2026/aigc_detection/policon_evaluating_llms_on_achieving_diverse_political_consensus_objectives/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.19558](https://arxiv.org/abs/2505.19558)
 

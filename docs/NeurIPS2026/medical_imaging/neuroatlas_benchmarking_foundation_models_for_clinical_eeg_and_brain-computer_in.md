@@ -13,8 +13,12 @@ tags:
   - "脑机接口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/neuroatlas_benchmarking_foundation_models_for_clinical_eeg_and_brain-computer_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuroAtlas: Benchmarking Foundation Models for Clinical EEG and Brain-Computer Interfaces
 
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/neuroatlas_benchmarking_foundation_models_for_clinical_eeg_and_brain-computer_in/](https://papernotes.org/NeurIPS2026/medical_imaging/neuroatlas_benchmarking_foundation_models_for_clinical_eeg_and_brain-computer_in/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14698](https://arxiv.org/abs/2605.14698)  
 **领域**: 医学图像  

@@ -14,8 +14,12 @@ tags:
   - "RHAS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/hopadiff_holistic-partial_aware_fourier_conditioned_diffusion_for_referring_huma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HopaDIFF: Holistic-Partial Aware Fourier Conditioned Diffusion for Referring Human Action Segmentation in Multi-Person Scenarios
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/hopadiff_holistic-partial_aware_fourier_conditioned_diffusion_for_referring_huma/](https://papernotes.org/NeurIPS2025/segmentation/hopadiff_holistic-partial_aware_fourier_conditioned_diffusion_for_referring_huma/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09650](https://arxiv.org/abs/2506.09650)  
 **代码**: [https://github.com/KPeng9510/HopaDIFF](https://github.com/KPeng9510/HopaDIFF)  

@@ -13,8 +13,12 @@ tags:
   - "位姿无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/reconviagen_towards_accurate_multi-view_3d_object_reconstruction_via_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReconViaGen: Towards Accurate Multi-view 3D Object Reconstruction via Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/reconviagen_towards_accurate_multi-view_3d_object_reconstruction_via_generation/](https://papernotes.org/ICLR2026/3d_reconstruction/reconviagen_towards_accurate_multi-view_3d_object_reconstruction_via_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z0QLeooEEf](https://openreview.net/forum?id=z0QLeooEEf)  
 **论文**: [项目主页](https://jiahao620.github.io/reconviagen)  

@@ -13,8 +13,12 @@ tags:
   - "flow matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiTo: Surface Light Field Tokenization
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/](https://papernotes.org/ICLR2026/3d_reconstruction/lito_surface_light_field_tokenization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.11047](https://arxiv.org/abs/2603.11047)  
 **代码**: 无(Apple内部)  

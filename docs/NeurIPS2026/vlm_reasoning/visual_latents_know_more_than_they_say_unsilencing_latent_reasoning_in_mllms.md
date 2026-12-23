@@ -13,8 +13,12 @@ tags:
   - "注意力捷径"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Latents Know More Than They Say: Unsilencing Latent Reasoning in MLLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/](https://papernotes.org/NeurIPS2026/vlm_reasoning/visual_latents_know_more_than_they_say_unsilencing_latent_reasoning_in_mllms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.02735](https://arxiv.org/abs/2605.02735)  
 **OpenReview**: [https://openreview.net/forum?id=RT4EGzFy8o](https://openreview.net/forum?id=RT4EGzFy8o)  

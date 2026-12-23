@@ -13,8 +13,12 @@ tags:
   - "全局收敛性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/sobolev_regularized_mmd_gradient_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sobolev Regularized MMD Gradient Flow
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/sobolev_regularized_mmd_gradient_flow/](https://papernotes.org/NeurIPS2026/optimization/sobolev_regularized_mmd_gradient_flow/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11884](https://arxiv.org/abs/2605.11884)  
 **OpenReview**: [https://openreview.net/forum?id=RiNRfwPQ7Z](https://openreview.net/forum?id=RiNRfwPQ7Z)  

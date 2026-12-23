@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/find_a_scapegoat_poisoning_membership_inference_attack_and_defense_to_federated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Find a Scapegoat: Poisoning Membership Inference Attack and Defense to Federated Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/find_a_scapegoat_poisoning_membership_inference_attack_and_defense_to_federated_/](https://papernotes.org/ICCV2025/llm_safety/find_a_scapegoat_poisoning_membership_inference_attack_and_defense_to_federated_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.00423](https://arxiv.org/abs/2507.00423)  
 **代码**: 无  

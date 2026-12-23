@@ -13,8 +13,12 @@ tags:
   - "依赖性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/actions_speak_louder_than_prompts_a_large-scale_study_of_llms_for_graph_inferenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Actions Speak Louder than Prompts: A Large-Scale Study of LLMs for Graph Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/actions_speak_louder_than_prompts_a_large-scale_study_of_llms_for_graph_inferenc/](https://papernotes.org/ICLR2026/graph_learning/actions_speak_louder_than_prompts_a_large-scale_study_of_llms_for_graph_inferenc/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MgJUj9Sk3C](https://openreview.net/forum?id=MgJUj9Sk3C)  
 **代码**: 待确认  

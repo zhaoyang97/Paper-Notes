@@ -15,8 +15,12 @@ tags:
   - "Multi-Condition Selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/multi-condition_conformal_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Condition Conformal Selection
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/multi-condition_conformal_selection/](https://papernotes.org/ICLR2026/learning_theory/multi-condition_conformal_selection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=giL8Q1V26J](https://openreview.net/forum?id=giL8Q1V26J)  
 **代码**: [https://github.com/hqy-new/mccs-iclr26](https://github.com/hqy-new/mccs-iclr26)  

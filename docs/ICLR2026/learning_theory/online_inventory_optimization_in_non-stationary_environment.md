@@ -13,8 +13,12 @@ tags:
   - "切换代价"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/online_inventory_optimization_in_non-stationary_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Inventory Optimization in Non-Stationary Environment
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/online_inventory_optimization_in_non-stationary_environment/](https://papernotes.org/ICLR2026/learning_theory/online_inventory_optimization_in_non-stationary_environment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mkl9iIXIr2](https://openreview.net/forum?id=mkl9iIXIr2)  
 **代码**: 待确认  

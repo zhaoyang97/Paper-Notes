@@ -15,8 +15,12 @@ tags:
   - "算子条件作用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/ads_that_stick_near-optimal_ad_optimization_through_psychological_behavior_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ads that Stick: Near-Optimal Ad Optimization through Psychological Behavior Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/ads_that_stick_near-optimal_ad_optimization_through_psychological_behavior_model/](https://papernotes.org/ICLR2026/learning_theory/ads_that_stick_near-optimal_ad_optimization_through_psychological_behavior_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=A8wfXZkoMs](https://openreview.net/forum?id=A8wfXZkoMs)  
 **代码**: https://anonymous.4open.science/r/Ads-that-Stick-5E13  

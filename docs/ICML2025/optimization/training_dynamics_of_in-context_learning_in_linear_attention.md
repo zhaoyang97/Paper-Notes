@@ -14,8 +14,12 @@ tags:
   - "principal component regression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/training_dynamics_of_in-context_learning_in_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Dynamics of In-Context Learning in Linear Attention
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/training_dynamics_of_in-context_learning_in_linear_attention/](https://papernotes.org/ICML2025/optimization/training_dynamics_of_in-context_learning_in_linear_attention/)  
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2501.16265](https://arxiv.org/abs/2501.16265)  
 **代码**: [yedizhang/linattn-icl](https://github.com/yedizhang/linattn-icl)  

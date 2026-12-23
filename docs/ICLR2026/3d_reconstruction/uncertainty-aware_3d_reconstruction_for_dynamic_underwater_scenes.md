@@ -13,8 +13,12 @@ tags:
   - "异方差不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Aware 3D Reconstruction for Dynamic Underwater Scenes
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/](https://papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=96DTvuYq4h](https://openreview.net/forum?id=96DTvuYq4h)  
 **项目主页**: [https://underwater-dynamic-field.github.io/UDF](https://underwater-dynamic-field.github.io/UDF)  

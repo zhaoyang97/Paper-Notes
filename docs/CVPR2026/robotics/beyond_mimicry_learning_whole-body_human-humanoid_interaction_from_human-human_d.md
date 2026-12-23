@@ -13,8 +13,12 @@ tags:
   - "全身控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/beyond_mimicry_learning_whole-body_human-humanoid_interaction_from_human-human_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Mimicry: Learning Whole-Body Human-Humanoid Interaction from Human-Human Demonstrations
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/beyond_mimicry_learning_whole-body_human-humanoid_interaction_from_human-human_d/](https://papernotes.org/CVPR2026/robotics/beyond_mimicry_learning_whole-body_human-humanoid_interaction_from_human-human_d/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Beyond_Mimicry_Learning_Whole-Body_Human-Humanoid_Interaction_from_Human-Human_Demonstrations_CVPR_2026_paper.html)  
 **代码**: 无（未公开）  

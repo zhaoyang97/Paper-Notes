@@ -14,8 +14,12 @@ tags:
   - "岭回归泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Augment or Not to Augment? Diagnosing Distributional Symmetry Breaking
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking/](https://papernotes.org/ICLR2026/learning_theory/to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZTb4YmHD9n](https://openreview.net/forum?id=ZTb4YmHD9n)  
 **领域**: 学习理论 / 等变学习 / 数据增强  

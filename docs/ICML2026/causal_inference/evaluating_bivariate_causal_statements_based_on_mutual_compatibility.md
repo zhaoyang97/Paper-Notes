@@ -12,8 +12,12 @@ tags:
   - "LLM 因果评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/evaluating_bivariate_causal_statements_based_on_mutual_compatibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Bivariate Causal Statements Based on Mutual Compatibility
 
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/evaluating_bivariate_causal_statements_based_on_mutual_compatibility/](https://papernotes.org/ICML2026/causal_inference/evaluating_bivariate_causal_statements_based_on_mutual_compatibility/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00278](https://arxiv.org/abs/2606.00278)  
 **代码**: https://github.com/ejahn17/compatibility-scores  

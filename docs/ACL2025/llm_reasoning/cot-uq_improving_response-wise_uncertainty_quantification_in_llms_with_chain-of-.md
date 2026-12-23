@@ -13,8 +13,12 @@ tags:
   - "过度自信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/cot-uq_improving_response-wise_uncertainty_quantification_in_llms_with_chain-of-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-UQ: Improving Response-wise Uncertainty Quantification in LLMs with Chain-of-Thought
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/cot-uq_improving_response-wise_uncertainty_quantification_in_llms_with_chain-of-/](https://papernotes.org/ACL2025/llm_reasoning/cot-uq_improving_response-wise_uncertainty_quantification_in_llms_with_chain-of-/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.17214](https://arxiv.org/abs/2502.17214)  
 **代码**: [https://github.com/ZBox1005/CoT-UQ](https://github.com/ZBox1005/CoT-UQ)  

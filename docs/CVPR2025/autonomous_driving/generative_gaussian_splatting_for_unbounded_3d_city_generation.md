@@ -13,8 +13,12 @@ tags:
   - "场景合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/generative_gaussian_splatting_for_unbounded_3d_city_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Gaussian Splatting for Unbounded 3D City Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/generative_gaussian_splatting_for_unbounded_3d_city_generation/](https://papernotes.org/CVPR2025/autonomous_driving/generative_gaussian_splatting_for_unbounded_3d_city_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.06526](https://arxiv.org/abs/2406.06526)  
 **代码**: [https://haozhexie.com/project/gaussian-city](https://haozhexie.com/project/gaussian-city)  

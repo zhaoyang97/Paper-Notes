@@ -13,8 +13,12 @@ tags:
   - "排序学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/learning_distributions_over_permutations_and_rankings_with_factorized_representa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Distributions over Permutations and Rankings with Factorized Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/others/learning_distributions_over_permutations_and_rankings_with_factorized_representa/](https://papernotes.org/ICLR2026/others/learning_distributions_over_permutations_and_rankings_with_factorized_representa/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aE1VU6Ui4M](https://openreview.net/forum?id=aE1VU6Ui4M)  
 **代码**: 待确认  

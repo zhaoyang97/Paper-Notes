@@ -14,8 +14,12 @@ tags:
   - "零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/maskinversion_localized_embeddings_via_optimization_of_explainability_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskInversion: Localized Embeddings via Optimization of Explainability Maps
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/maskinversion_localized_embeddings_via_optimization_of_explainability_maps/](https://papernotes.org/ICLR2026/multimodal_vlm/maskinversion_localized_embeddings_via_optimization_of_explainability_maps/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3xyx2ncRln](https://openreview.net/forum?id=3xyx2ncRln)  
 **代码**: [https://walidbousselham.com/MaskInversion](https://walidbousselham.com/MaskInversion)  

@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIMCAN: Visual-Inertial 3D Human Pose Estimation with Hybrid Mamba-Cross-Attention Network
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/](https://papernotes.org/CVPR2026/human_understanding/vimcan_visual-inertial_3d_human_pose_estimation_with_hybrid_mamba-cross-attentio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.07552](https://arxiv.org/abs/2605.07552)  
 **代码**: https://github.com/Eddieyzp/VIMCAN (有)  

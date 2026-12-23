@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/targeted_forgetting_of_image_subgroups_in_clip_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Targeted Forgetting of Image Subgroups in CLIP Models
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/targeted_forgetting_of_image_subgroups_in_clip_models/](https://papernotes.org/CVPR2025/llm_safety/targeted_forgetting_of_image_subgroups_in_clip_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.03117](https://arxiv.org/abs/2506.03117)  
 **代码**: 无  

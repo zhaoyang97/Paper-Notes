@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/ominicontrol_minimal_and_universal_control_for_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OminiControl: Minimal and Universal Control for Diffusion Transformer
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/ominicontrol_minimal_and_universal_control_for_diffusion_transformer/](https://papernotes.org/ICCV2025/image_generation/ominicontrol_minimal_and_universal_control_for_diffusion_transformer/)  
 
 ## 元信息
 - **会议**: ICCV 2025

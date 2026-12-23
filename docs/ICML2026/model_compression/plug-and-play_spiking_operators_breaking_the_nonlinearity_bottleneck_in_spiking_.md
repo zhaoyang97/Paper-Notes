@@ -13,8 +13,12 @@ tags:
   - "训练-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/plug-and-play_spiking_operators_breaking_the_nonlinearity_bottleneck_in_spiking_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Spiking Operators: Breaking the Nonlinearity Bottleneck in Spiking Transformers
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/plug-and-play_spiking_operators_breaking_the_nonlinearity_bottleneck_in_spiking_/](https://papernotes.org/ICML2026/model_compression/plug-and-play_spiking_operators_breaking_the_nonlinearity_bottleneck_in_spiking_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.20289](https://arxiv.org/abs/2605.20289)  
 **代码**: 暂未公开  

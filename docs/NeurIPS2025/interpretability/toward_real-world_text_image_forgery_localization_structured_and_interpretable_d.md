@@ -13,8 +13,12 @@ tags:
   - "篡改参数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/toward_real-world_text_image_forgery_localization_structured_and_interpretable_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Real-world Text Image Forgery Localization: Structured and Interpretable Data Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/toward_real-world_text_image_forgery_localization_structured_and_interpretable_d/](https://papernotes.org/NeurIPS2025/interpretability/toward_real-world_text_image_forgery_localization_structured_and_interpretable_d/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.12658](https://arxiv.org/abs/2511.12658)  
 **代码**: [Project Page](https://github.com/)（论文提到有Project Page发布数据集）  

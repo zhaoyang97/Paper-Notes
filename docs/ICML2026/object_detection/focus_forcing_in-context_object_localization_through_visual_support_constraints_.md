@@ -13,8 +13,12 @@ tags:
   - "类别无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/object_detection/focus_forcing_in-context_object_localization_through_visual_support_constraints_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOCUS: Forcing In-Context Object Localization through Visual Support Constraints and Policy Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/object_detection/focus_forcing_in-context_object_localization_through_visual_support_constraints_/](https://papernotes.org/ICML2026/object_detection/focus_forcing_in-context_object_localization_through_visual_support_constraints_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31145](https://arxiv.org/abs/2605.31145)  
 **代码**: 待确认  

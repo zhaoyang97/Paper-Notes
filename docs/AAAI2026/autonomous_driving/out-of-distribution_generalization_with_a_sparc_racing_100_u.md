@@ -13,8 +13,12 @@ tags:
   - "SPARC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/out-of-distribution_generalization_with_a_sparc_racing_100_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Out-of-Distribution Generalization with a SPARC: Racing 100 Unseen Vehicles with a Single Policy
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/out-of-distribution_generalization_with_a_sparc_racing_100_u/](https://papernotes.org/AAAI2026/autonomous_driving/out-of-distribution_generalization_with_a_sparc_racing_100_u/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.09737](https://arxiv.org/abs/2511.09737)  
 **代码**: [https://github.com/bramgrooten/sparc](https://github.com/bramgrooten/sparc)  

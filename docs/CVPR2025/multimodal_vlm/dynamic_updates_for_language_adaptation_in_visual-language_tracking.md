@@ -13,8 +13,12 @@ tags:
   - "目标跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/dynamic_updates_for_language_adaptation_in_visual-language_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Updates for Language Adaptation in Visual-Language Tracking
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/dynamic_updates_for_language_adaptation_in_visual-language_tracking/](https://papernotes.org/CVPR2025/multimodal_vlm/dynamic_updates_for_language_adaptation_in_visual-language_tracking/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.06621](https://arxiv.org/abs/2503.06621)  
 **代码**: [https://github.com/GXNU-ZhongLab/DUTrack](https://github.com/GXNU-ZhongLab/DUTrack)  

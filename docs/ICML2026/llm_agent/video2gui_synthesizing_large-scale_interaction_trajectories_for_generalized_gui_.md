@@ -13,8 +13,12 @@ tags:
   - "WildGUI 数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/video2gui_synthesizing_large-scale_interaction_trajectories_for_generalized_gui_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video2GUI: Synthesizing Large-Scale Interaction Trajectories for Generalized GUI Agent Pretraining
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/video2gui_synthesizing_large-scale_interaction_trajectories_for_generalized_gui_/](https://papernotes.org/ICML2026/llm_agent/video2gui_synthesizing_large-scale_interaction_trajectories_for_generalized_gui_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.14747](https://arxiv.org/abs/2605.14747)  
 **代码**: 项目页 <https://weiminxiong.github.io/Video2GUI/>  

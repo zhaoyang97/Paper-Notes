@@ -12,8 +12,12 @@ tags:
   - "生成式验证器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/rl_tango_reinforcing_generator_and_verifier_together_for_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL Tango: Reinforcing Generator and Verifier Together for Language Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/rl_tango_reinforcing_generator_and_verifier_together_for_lan/](https://papernotes.org/NeurIPS2025/reinforcement_learning/rl_tango_reinforcing_generator_and_verifier_together_for_lan/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15034](https://arxiv.org/abs/2505.15034)  
 **代码**: [github.com/kaiwenzha/rl-tango](https://github.com/kaiwenzha/rl-tango)  

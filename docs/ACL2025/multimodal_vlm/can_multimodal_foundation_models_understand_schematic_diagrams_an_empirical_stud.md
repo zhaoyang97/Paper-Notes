@@ -13,8 +13,12 @@ tags:
   - "信息检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/can_multimodal_foundation_models_understand_schematic_diagrams_an_empirical_stud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Multimodal Foundation Models Understand Schematic Diagrams? An Empirical Study on Information-Seeking QA over Scientific Papers
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/can_multimodal_foundation_models_understand_schematic_diagrams_an_empirical_stud/](https://papernotes.org/ACL2025/multimodal_vlm/can_multimodal_foundation_models_understand_schematic_diagrams_an_empirical_stud/)  
 **会议**: ACL 2025 Findings  
 **arXiv**: [2507.10787](https://arxiv.org/abs/2507.10787)  
 **代码**: [https://github.com/yilunzhao/MISS-QA](https://github.com/yilunzhao/MISS-QA)  

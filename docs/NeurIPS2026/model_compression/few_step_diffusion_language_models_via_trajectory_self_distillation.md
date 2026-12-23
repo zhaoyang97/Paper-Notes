@@ -13,8 +13,12 @@ tags:
   - "直接判别优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/few_step_diffusion_language_models_via_trajectory_self_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Step Diffusion Language Models via Trajectory Self-Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/few_step_diffusion_language_models_via_trajectory_self_distillation/](https://papernotes.org/NeurIPS2026/model_compression/few_step_diffusion_language_models_via_trajectory_self_distillation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.12262](https://arxiv.org/abs/2602.12262)  
 **代码**: [https://github.com/Tyrion58/T3D](https://github.com/Tyrion58/T3D)  

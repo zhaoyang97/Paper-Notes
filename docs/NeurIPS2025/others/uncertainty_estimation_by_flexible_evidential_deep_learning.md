@@ -12,8 +12,12 @@ tags:
   - "单前向传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/uncertainty_estimation_by_flexible_evidential_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Estimation by Flexible Evidential Deep Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/uncertainty_estimation_by_flexible_evidential_deep_learning/](https://papernotes.org/NeurIPS2025/others/uncertainty_estimation_by_flexible_evidential_deep_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18322](https://arxiv.org/abs/2510.18322)  
 **代码**: [有](https://github.com/TaeseongYoon/F-EDL)  

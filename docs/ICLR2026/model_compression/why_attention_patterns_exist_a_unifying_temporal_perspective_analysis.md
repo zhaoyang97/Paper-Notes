@@ -14,8 +14,12 @@ tags:
   - "剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/why_attention_patterns_exist_a_unifying_temporal_perspective_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Attention Patterns Exist: A Unifying Temporal Perspective Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/why_attention_patterns_exist_a_unifying_temporal_perspective_analysis/](https://papernotes.org/ICLR2026/model_compression/why_attention_patterns_exist_a_unifying_temporal_perspective_analysis/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.21709](https://arxiv.org/abs/2601.21709)  
 **代码**: [GitHub](https://github.com/MIRALab-USTC/LLM-TAPPA)  

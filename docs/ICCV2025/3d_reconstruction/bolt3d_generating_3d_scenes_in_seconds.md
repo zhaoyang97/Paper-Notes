@@ -13,8 +13,12 @@ tags:
   - "Splatter Image"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bolt3D: Generating 3D Scenes in Seconds
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/](https://papernotes.org/ICCV2025/3d_reconstruction/bolt3d_generating_3d_scenes_in_seconds/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14445](https://arxiv.org/abs/2503.14445)  
 **代码**: [szymanowiczs.github.io/bolt3d](https://szymanowiczs.github.io/bolt3d) (项目主页，代码未开源)  

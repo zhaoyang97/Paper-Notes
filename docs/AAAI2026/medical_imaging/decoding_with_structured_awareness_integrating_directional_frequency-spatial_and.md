@@ -13,8 +13,12 @@ tags:
   - "多尺度特征融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/decoding_with_structured_awareness_integrating_directional_frequency-spatial_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding with Structured Awareness: Integrating Directional, Frequency-Spatial, and Structural Attention for Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/decoding_with_structured_awareness_integrating_directional_frequency-spatial_and/](https://papernotes.org/AAAI2026/medical_imaging/decoding_with_structured_awareness_integrating_directional_frequency-spatial_and/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.05494](https://arxiv.org/abs/2512.05494)  
 **代码**: 无  

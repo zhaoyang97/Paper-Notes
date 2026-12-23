@@ -13,8 +13,12 @@ tags:
   - "室内场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/channel-wise_noise_scheduled_diffusion_for_inverse_rendering_in_indoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Channel-wise Noise Scheduled Diffusion for Inverse Rendering in Indoor Scenes
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/channel-wise_noise_scheduled_diffusion_for_inverse_rendering_in_indoor_scenes/](https://papernotes.org/CVPR2025/image_generation/channel-wise_noise_scheduled_diffusion_for_inverse_rendering_in_indoor_scenes/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.09993](https://arxiv.org/abs/2503.09993)  
 **代码**: 无（未提及）  

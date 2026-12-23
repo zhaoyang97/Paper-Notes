@@ -14,8 +14,12 @@ tags:
   - "Teacher-Student"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/hybrid-tta_continual_test-time_adaptation_via_dynamic_domain_shift_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid-TTA: Continual Test-time Adaptation via Dynamic Domain Shift Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/hybrid-tta_continual_test-time_adaptation_via_dynamic_domain_shift_detection/](https://papernotes.org/ICCV2025/segmentation/hybrid-tta_continual_test-time_adaptation_via_dynamic_domain_shift_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2409.08566](https://arxiv.org/abs/2409.08566)  
 **代码**: 未公开  

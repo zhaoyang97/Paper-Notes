@@ -13,8 +13,12 @@ tags:
   - "物理仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/articulated_kinematics_distillation_from_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Articulated Kinematics Distillation from Video Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/articulated_kinematics_distillation_from_video_diffusion_models/](https://papernotes.org/CVPR2025/video_generation/articulated_kinematics_distillation_from_video_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.01204](https://arxiv.org/abs/2504.01204)  
 **代码**: [项目页](https://research.nvidia.com/labs/dir/akd/)  

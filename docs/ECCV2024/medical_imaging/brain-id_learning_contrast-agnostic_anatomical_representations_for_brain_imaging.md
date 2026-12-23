@@ -13,8 +13,12 @@ tags:
   - "多任务适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/brain-id_learning_contrast-agnostic_anatomical_representations_for_brain_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brain-ID: Learning Contrast-agnostic Anatomical Representations for Brain Imaging
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/brain-id_learning_contrast-agnostic_anatomical_representations_for_brain_imaging/](https://papernotes.org/ECCV2024/medical_imaging/brain-id_learning_contrast-agnostic_anatomical_representations_for_brain_imaging/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.16914](https://arxiv.org/abs/2311.16914)  
 **代码**: [https://github.com/peirong26/Brain-ID](https://github.com/peirong26/Brain-ID)  

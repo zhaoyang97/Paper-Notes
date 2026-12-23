@@ -13,8 +13,12 @@ tags:
   - "重光照"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/lumimotion_gaussian_relighting_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LumiMotion: Improving Gaussian Relighting with Scene Dynamics
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/lumimotion_gaussian_relighting_dynamics/](https://papernotes.org/CVPR2026/3d_reconstruction/lumimotion_gaussian_relighting_dynamics/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.10994](https://arxiv.org/abs/2604.10994)  
 **代码**: [https://joaxkal.github.io/LumiMotion/](https://joaxkal.github.io/LumiMotion/)  

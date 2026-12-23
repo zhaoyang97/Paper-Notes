@@ -13,8 +13,12 @@ tags:
   - "视频扩散修补"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G4Splat: Geometry-Guided Gaussian Splatting with Generative Prior
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/](https://papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kdPmsMVhZf](https://openreview.net/forum?id=kdPmsMVhZf)  
 **项目主页**: [https://dali-jack.github.io/g4splat-web/](https://dali-jack.github.io/g4splat-web/)  

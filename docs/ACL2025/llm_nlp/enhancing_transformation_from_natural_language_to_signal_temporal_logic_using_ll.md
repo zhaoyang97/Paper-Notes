@@ -13,8 +13,12 @@ tags:
   - "dataset construction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/enhancing_transformation_from_natural_language_to_signal_temporal_logic_using_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Transformation from Natural Language to Signal Temporal Logic Using LLMs with Diverse External Knowledge
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/enhancing_transformation_from_natural_language_to_signal_temporal_logic_using_ll/](https://papernotes.org/ACL2025/llm_nlp/enhancing_transformation_from_natural_language_to_signal_temporal_logic_using_ll/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.20658](https://arxiv.org/abs/2505.20658)  
 **代码**: [https://github.com/YueFang0618/STL-DivEn](https://github.com/YueFang0618/STL-DivEn)  

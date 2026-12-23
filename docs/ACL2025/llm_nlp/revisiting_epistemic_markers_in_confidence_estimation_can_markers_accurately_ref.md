@@ -13,8 +13,12 @@ tags:
   - "分布外泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/revisiting_epistemic_markers_in_confidence_estimation_can_markers_accurately_ref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Epistemic Markers in Confidence Estimation: Can Markers Accurately Reflect Large Language Models' Uncertainty?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/revisiting_epistemic_markers_in_confidence_estimation_can_markers_accurately_ref/](https://papernotes.org/ACL2025/llm_nlp/revisiting_epistemic_markers_in_confidence_estimation_can_markers_accurately_ref/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24778](https://arxiv.org/abs/2505.24778)  
 **代码**: [github.com/HKUST-KnowComp/MarCon](https://github.com/HKUST-KnowComp/MarCon)  

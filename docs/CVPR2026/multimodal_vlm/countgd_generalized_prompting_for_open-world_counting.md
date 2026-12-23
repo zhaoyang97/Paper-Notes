@@ -13,8 +13,12 @@ tags:
   - "LLM 视觉专家 Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/countgd_generalized_prompting_for_open-world_counting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CountGD++: Generalized Prompting for Open-World Counting
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/countgd_generalized_prompting_for_open-world_counting/](https://papernotes.org/CVPR2026/multimodal_vlm/countgd_generalized_prompting_for_open-world_counting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.23351](https://arxiv.org/abs/2512.23351)  
 **代码**: https://github.com/niki-amini-naieni/CountGDPlusPlus/ (有)  

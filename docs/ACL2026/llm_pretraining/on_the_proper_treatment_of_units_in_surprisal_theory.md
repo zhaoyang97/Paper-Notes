@@ -13,8 +13,12 @@ tags:
   - "GPT-2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/on_the_proper_treatment_of_units_in_surprisal_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Proper Treatment of Units in Surprisal Theory
 
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/on_the_proper_treatment_of_units_in_surprisal_theory/](https://papernotes.org/ACL2026/llm_pretraining/on_the_proper_treatment_of_units_in_surprisal_theory/)  
 **会议**: ACL2026  
 **arXiv**: [2604.28147](https://arxiv.org/abs/2604.28147)  
 **代码**: https://github.com/samuki/units-surprisal  

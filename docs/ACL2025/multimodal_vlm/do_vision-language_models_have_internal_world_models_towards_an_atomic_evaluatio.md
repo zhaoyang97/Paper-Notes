@@ -13,8 +13,12 @@ tags:
   - "原子化基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Vision-Language Models Have Internal World Models? Towards an Atomic Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/](https://papernotes.org/ACL2025/multimodal_vlm/do_vision-language_models_have_internal_world_models_towards_an_atomic_evaluatio/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.21876](https://arxiv.org/abs/2506.21876)  
 **代码**: [项目主页](https://wm-abench.maitrix.org/)  

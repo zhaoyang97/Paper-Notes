@@ -13,8 +13,12 @@ tags:
   - "VLA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/stamo_unsupervised_learning_of_generalizable_robot_motion_from_compact_state_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StaMo: Unsupervised Learning of Generalizable Robot Motion from Compact State Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/stamo_unsupervised_learning_of_generalizable_robot_motion_from_compact_state_rep/](https://papernotes.org/CVPR2026/robotics/stamo_unsupervised_learning_of_generalizable_robot_motion_from_compact_state_rep/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_StaMo_Unsupervised_Learning_of_Generalizable_Robot_Motion_from_Compact_State_CVPR_2026_paper.html)  
 **代码**: https://aim-uofa.github.io/StaMo/ (项目页)  

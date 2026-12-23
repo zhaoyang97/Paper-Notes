@@ -13,8 +13,12 @@ tags:
   - "多模态大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/bridging_videoqa_and_video-guided_agentic_tasks_via_generalized_keyframe_extract/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging VideoQA and Video-Guided Agentic Tasks via Generalized Keyframe Extraction
 
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/bridging_videoqa_and_video-guided_agentic_tasks_via_generalized_keyframe_extract/](https://papernotes.org/ECCV2026/video_understanding/bridging_videoqa_and_video-guided_agentic_tasks_via_generalized_keyframe_extract/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29445](https://arxiv.org/abs/2606.29445)  
 **项目**: [https://vg-gui-tasker.github.io/](https://vg-gui-tasker.github.io/)  

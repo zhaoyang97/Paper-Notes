@@ -14,8 +14,12 @@ tags:
   - "Track Finding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/fm4npp_a_scaling_foundation_model_for_nuclear_and_particle_physics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FM4NPP: A Scaling Foundation Model for Nuclear and Particle Physics
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/fm4npp_a_scaling_foundation_model_for_nuclear_and_particle_physics/](https://papernotes.org/ICLR2026/physics/fm4npp_a_scaling_foundation_model_for_nuclear_and_particle_physics/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qaI3cLFsiX](https://openreview.net/forum?id=qaI3cLFsiX)  
 **代码**: 待确认  

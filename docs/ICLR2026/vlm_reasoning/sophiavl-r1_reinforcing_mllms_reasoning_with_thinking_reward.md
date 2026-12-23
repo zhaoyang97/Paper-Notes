@@ -13,8 +13,12 @@ tags:
   - "过程监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SophiaVL-R1: Reinforcing MLLMs Reasoning with Thinking Reward
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward/](https://papernotes.org/ICLR2026/vlm_reasoning/sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.17018](https://arxiv.org/abs/2505.17018)  
 **代码**: [GitHub](https://github.com/kxfan2002/SophiaVL-R1)  

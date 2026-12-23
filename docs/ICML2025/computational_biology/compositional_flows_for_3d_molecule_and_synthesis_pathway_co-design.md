@@ -13,8 +13,12 @@ tags:
   - "药物设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/compositional_flows_for_3d_molecule_and_synthesis_pathway_co-design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Flows for 3D Molecule and Synthesis Pathway Co-design
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/compositional_flows_for_3d_molecule_and_synthesis_pathway_co-design/](https://papernotes.org/ICML2025/computational_biology/compositional_flows_for_3d_molecule_and_synthesis_pathway_co-design/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.08051](https://arxiv.org/abs/2504.08051)  
 **代码**: 无  

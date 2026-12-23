@@ -13,8 +13,12 @@ tags:
   - "多阶段训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/reasonedit_towards_reasoning-enhanced_image_editing_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReasonEdit: Towards Reasoning-Enhanced Image Editing Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/reasonedit_towards_reasoning-enhanced_image_editing_models/](https://papernotes.org/CVPR2026/image_generation/reasonedit_towards_reasoning-enhanced_image_editing_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_ReasonEdit_Towards_Reasoning-Enhanced_Image_Editing_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/stepfun-ai/Step1X-Edit  

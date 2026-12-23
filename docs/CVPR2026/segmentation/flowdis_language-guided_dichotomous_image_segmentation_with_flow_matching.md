@@ -13,8 +13,12 @@ tags:
   - "确定性生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/flowdis_language-guided_dichotomous_image_segmentation_with_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowDIS: Language-Guided Dichotomous Image Segmentation with Flow Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/flowdis_language-guided_dichotomous_image_segmentation_with_flow_matching/](https://papernotes.org/CVPR2026/segmentation/flowdis_language-guided_dichotomous_image_segmentation_with_flow_matching/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.05077](https://arxiv.org/abs/2605.05077)  
 **代码**: https://github.com/Picsart-AI-Research/FlowDIS （有）  

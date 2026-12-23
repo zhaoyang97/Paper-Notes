@@ -13,8 +13,12 @@ tags:
   - "Parseval 正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/sphere_mitigating_the_loss_of_spectral_plasticity_in_mixture-of-experts_for_deep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPHERE: Mitigating the Loss of Spectral Plasticity in Mixture-of-Experts for Deep Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/sphere_mitigating_the_loss_of_spectral_plasticity_in_mixture-of-experts_for_deep/](https://papernotes.org/ICML2026/reinforcement_learning/sphere_mitigating_the_loss_of_spectral_plasticity_in_mixture-of-experts_for_deep/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.04712](https://arxiv.org/abs/2605.04712)  
 **代码**: 论文未公开  

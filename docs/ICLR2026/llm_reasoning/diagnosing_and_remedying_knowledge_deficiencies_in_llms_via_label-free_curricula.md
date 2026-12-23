@@ -13,8 +13,12 @@ tags:
   - "知识增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/diagnosing_and_remedying_knowledge_deficiencies_in_llms_via_label-free_curricula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing and Remedying Knowledge Deficiencies in LLMs via Label-free Curricular Meaningful Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/diagnosing_and_remedying_knowledge_deficiencies_in_llms_via_label-free_curricula/](https://papernotes.org/ICLR2026/llm_reasoning/diagnosing_and_remedying_knowledge_deficiencies_in_llms_via_label-free_curricula/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qVadFFSfrI](https://openreview.net/forum?id=qVadFFSfrI)  
 **代码**: https://github.com/Waste-Wood/LaMer  

@@ -13,8 +13,12 @@ tags:
   - "长序列一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mocodiff_a_controllable_autoregressive_diffusion_model_for_expressive_motion_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoCoDiff: A Controllable Autoregressive Diffusion Model for Expressive Motion Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mocodiff_a_controllable_autoregressive_diffusion_model_for_expressive_motion_gen/](https://papernotes.org/CVPR2026/image_generation/mocodiff_a_controllable_autoregressive_diffusion_model_for_expressive_motion_gen/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_MoCoDiff_A_Controllable_Autoregressive_Diffusion_Model_for_Expressive_Motion_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Xuehan0530/MoCoDiff-code  

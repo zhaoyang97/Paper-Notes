@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/thinksound_chain-of-thought_reasoning_in_multimodal_large_language_models_for_au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkSound: Chain-of-Thought Reasoning in Multimodal Large Language Models for Audio Generation and Editing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/thinksound_chain-of-thought_reasoning_in_multimodal_large_language_models_for_au/](https://papernotes.org/NeurIPS2025/audio_speech/thinksound_chain-of-thought_reasoning_in_multimodal_large_language_models_for_au/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.21448](https://arxiv.org/abs/2506.21448)  
 **代码**: [https://ThinkSound-Project.github.io](https://ThinkSound-Project.github.io)  

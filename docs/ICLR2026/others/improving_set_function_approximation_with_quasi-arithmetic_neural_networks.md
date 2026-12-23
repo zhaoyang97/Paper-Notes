@@ -12,8 +12,12 @@ tags:
   - "置换不变性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/improving_set_function_approximation_with_quasi-arithmetic_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Set Function Approximation with Quasi-Arithmetic Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/others/improving_set_function_approximation_with_quasi-arithmetic_neural_networks/](https://papernotes.org/ICLR2026/others/improving_set_function_approximation_with_quasi-arithmetic_neural_networks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.04941](https://arxiv.org/abs/2602.04941)  
 **代码**: 无  

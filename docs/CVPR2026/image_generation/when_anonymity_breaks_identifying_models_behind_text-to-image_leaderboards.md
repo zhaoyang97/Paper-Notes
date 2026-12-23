@@ -13,8 +13,12 @@ tags:
   - "投票评测安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/when_anonymity_breaks_identifying_models_behind_text-to-image_leaderboards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Anonymity Breaks: Identifying Models Behind Text-to-Image Leaderboards
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/when_anonymity_breaks_identifying_models_behind_text-to-image_leaderboards/](https://papernotes.org/CVPR2026/image_generation/when_anonymity_breaks_identifying_models_behind_text-to-image_leaderboards/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Naseh_When_Anonymity_Breaks_Identifying_Models_Behind_Text-to-Image_Leaderboards_CVPR_2026_paper.html)  
 **领域**: 图像生成 / AI 安全  

@@ -13,8 +13,12 @@ tags:
   - "证据利用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/when_retrieval_doesnt_help_a_large-scale_study_of_biomedical_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 生物医学 RAG 中检索何时无效：大规模实证研究
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/when_retrieval_doesnt_help_a_large-scale_study_of_biomedical_rag/](https://papernotes.org/ACL2026/information_retrieval/when_retrieval_doesnt_help_a_large-scale_study_of_biomedical_rag/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.04127](https://arxiv.org/abs/2606.04127)  
 **代码**: https://github.com/erfan-nourbakhsh/BioMedicalRAG  

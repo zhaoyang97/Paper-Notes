@@ -13,8 +13,12 @@ tags:
   - "N 因子模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/score-based_greedy_search_for_structure_identification_of_partially_observed_cau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score-based Greedy Search for Structure Identification of Partially Observed Causal Models
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/score-based_greedy_search_for_structure_identification_of_partially_observed_cau/](https://papernotes.org/ICLR2026/causal_inference/score-based_greedy_search_for_structure_identification_of_partially_observed_cau/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BNHplerBYE](https://openreview.net/forum?id=BNHplerBYE)  
 **代码**: https://github.com/dongxinshuai/scm-identify (有)  

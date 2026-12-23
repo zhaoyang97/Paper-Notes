@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Many Faces of On-Policy Distillation: Pitfalls, Mechanisms, and Fixes
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/](https://papernotes.org/NeurIPS2026/model_compression/the_many_faces_of_on-policy_distillation_pitfalls_mechanisms_and_fixes/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11182](https://arxiv.org/abs/2605.11182)  
 **领域**: 模型压缩  

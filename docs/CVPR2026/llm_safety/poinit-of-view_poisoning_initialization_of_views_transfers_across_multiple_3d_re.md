@@ -13,8 +13,12 @@ tags:
   - "3D 重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoInit-of-View: Poisoning Initialization of Views Transfers Across Multiple 3D Reconstruction Systems
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/](https://papernotes.org/CVPR2026/llm_safety/poinit-of-view_poisoning_initialization_of_views_transfers_across_multiple_3d_re/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.16540](https://arxiv.org/abs/2604.16540)  
 **代码**: 无  

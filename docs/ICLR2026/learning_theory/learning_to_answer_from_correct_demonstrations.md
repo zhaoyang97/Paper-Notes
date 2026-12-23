@@ -14,8 +14,12 @@ tags:
   - "奖励类假设"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_to_answer_from_correct_demonstrations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Answer from Correct Demonstrations
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_to_answer_from_correct_demonstrations/](https://papernotes.org/ICLR2026/learning_theory/learning_to_answer_from_correct_demonstrations/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.15464](https://arxiv.org/abs/2510.15464)  
 **OpenReview**: [https://openreview.net/forum?id=69fIHgLjyH](https://openreview.net/forum?id=69fIHgLjyH)  

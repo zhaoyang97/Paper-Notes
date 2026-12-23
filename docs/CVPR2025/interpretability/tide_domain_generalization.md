@@ -12,8 +12,12 @@ tags:
   - "单源域"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/tide_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/tide_domain_generalization/](https://papernotes.org/CVPR2025/interpretability/tide_domain_generalization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16788](https://arxiv.org/abs/2411.16788)  
 **代码**: 无  

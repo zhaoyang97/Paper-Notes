@@ -13,8 +13,12 @@ tags:
   - "注意力分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/when_backdoors_speak_understanding_llm_backdoor_attacks_through_model-generated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Backdoors Speak: Understanding LLM Backdoor Attacks Through Model-Generated Explanations
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/when_backdoors_speak_understanding_llm_backdoor_attacks_through_model-generated_/](https://papernotes.org/ACL2025/llm_safety/when_backdoors_speak_understanding_llm_backdoor_attacks_through_model-generated_/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.12701](https://arxiv.org/abs/2411.12701)  
 **代码**: 无  

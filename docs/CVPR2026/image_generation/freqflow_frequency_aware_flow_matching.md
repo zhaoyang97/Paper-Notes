@@ -12,8 +12,12 @@ tags:
   - "自适应加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/freqflow_frequency_aware_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency-Aware Flow Matching for High-Quality Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/freqflow_frequency_aware_flow_matching/](https://papernotes.org/CVPR2026/image_generation/freqflow_frequency_aware_flow_matching/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.15521](https://arxiv.org/abs/2604.15521)  
 **代码**: [https://github.com/OliverRensu/FreqFlow](https://github.com/OliverRensu/FreqFlow)  

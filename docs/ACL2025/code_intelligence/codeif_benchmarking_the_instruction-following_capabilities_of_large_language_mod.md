@@ -13,8 +13,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/codeif_benchmarking_the_instruction-following_capabilities_of_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeIF: Benchmarking the Instruction-Following Capabilities of Large Language Models for Code Generation
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/codeif_benchmarking_the_instruction-following_capabilities_of_large_language_mod/](https://papernotes.org/ACL2025/code_intelligence/codeif_benchmarking_the_instruction-following_capabilities_of_large_language_mod/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.19166](https://arxiv.org/abs/2502.19166)  
 **代码**: [https://github.com/lin-rany/codeIF](https://github.com/lin-rany/codeIF)  

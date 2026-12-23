@@ -14,7 +14,12 @@ tags:
   - "moderation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/pku-saferlhf_towards_multi-level_safety_alignment_for_llms_with_human_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PKU-SafeRLHF: Towards Multi-Level Safety Alignment for LLMs with Human Preference
+
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/pku-saferlhf_towards_multi-level_safety_alignment_for_llms_with_human_preference/](https://papernotes.org/ACL2025/llm_alignment/pku-saferlhf_towards_multi-level_safety_alignment_for_llms_with_human_preference/)  
 
 ## 基本信息
 

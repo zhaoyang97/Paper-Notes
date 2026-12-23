@@ -12,8 +12,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/cchall_a_novel_benchmark_for_joint_cross-lingual_and_cross-modal_hallucinations_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CCHall: A Novel Benchmark for Joint Cross-Lingual and Cross-Modal Hallucinations Detection in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/cchall_a_novel_benchmark_for_joint_cross-lingual_and_cross-modal_hallucinations_/](https://papernotes.org/ACL2025/hallucination/cchall_a_novel_benchmark_for_joint_cross-lingual_and_cross-modal_hallucinations_/)  
 **会议**: ACL2025  
 **arXiv**: [2505.19108](https://arxiv.org/abs/2505.19108)  
 **代码**: [GitHub](https://github.com/BRZ911/CCHall)  

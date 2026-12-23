@@ -14,8 +14,12 @@ tags:
   - "监督微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/nextquill_causal_preference_modeling_for_enhancing_llm_personalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NextQuill: Causal Preference Modeling for Enhancing LLM Personalization
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/nextquill_causal_preference_modeling_for_enhancing_llm_personalization/](https://papernotes.org/ICLR2026/causal_inference/nextquill_causal_preference_modeling_for_enhancing_llm_personalization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xYpVlKMFqv](https://openreview.net/forum?id=xYpVlKMFqv)  
 **代码**: [https://github.com/juntaoyou/NextQuill](https://github.com/juntaoyou/NextQuill)  

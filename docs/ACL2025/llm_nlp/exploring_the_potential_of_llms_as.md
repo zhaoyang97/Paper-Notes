@@ -13,8 +13,12 @@ tags:
   - "自动评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/exploring_the_potential_of_llms_as/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiCUPID: Exploring the Potential of LLMs as Personalized Assistants
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/exploring_the_potential_of_llms_as/](https://papernotes.org/ACL2025/llm_nlp/exploring_the_potential_of_llms_as/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01262](https://arxiv.org/abs/2506.01262)  
 **代码**: [GitHub](https://github.com/12kimih/HiCUPID)  

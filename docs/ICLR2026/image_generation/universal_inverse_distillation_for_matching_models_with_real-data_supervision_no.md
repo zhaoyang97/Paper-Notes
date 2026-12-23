@@ -13,8 +13,12 @@ tags:
   - "flow matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/universal_inverse_distillation_for_matching_models_with_real-data_supervision_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealUID：用真实数据监督蒸馏所有 Matching 模型（无需 GAN）
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/universal_inverse_distillation_for_matching_models_with_real-data_supervision_no/](https://papernotes.org/ICLR2026/image_generation/universal_inverse_distillation_for_matching_models_with_real-data_supervision_no/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8NuN5UzXLC](https://openreview.net/forum?id=8NuN5UzXLC)  
 **代码**: https://github.com/David-cripto/RealUID  

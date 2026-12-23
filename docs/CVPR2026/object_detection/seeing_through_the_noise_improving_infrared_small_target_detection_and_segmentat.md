@@ -13,8 +13,12 @@ tags:
   - "虚警抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/seeing_through_the_noise_improving_infrared_small_target_detection_and_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Through the Noise: Improving Infrared Small Target Detection and Segmentation from Noise Suppression Perspective
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/seeing_through_the_noise_improving_infrared_small_target_detection_and_segmentat/](https://papernotes.org/CVPR2026/object_detection/seeing_through_the_noise_improving_infrared_small_target_detection_and_segmentat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Seeing_Through_the_Noise_Improving_Infrared_Small_Target_Detection_and_CVPR_2026_paper.html)  
 **代码**: 无  

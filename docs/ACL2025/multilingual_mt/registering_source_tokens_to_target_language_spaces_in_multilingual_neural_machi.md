@@ -13,8 +13,12 @@ tags:
   - "decoder-only"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/registering_source_tokens_to_target_language_spaces_in_multilingual_neural_machi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Registering Source Tokens to Target Language Spaces in Multilingual Neural Machine Translation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/registering_source_tokens_to_target_language_spaces_in_multilingual_neural_machi/](https://papernotes.org/ACL2025/multilingual_mt/registering_source_tokens_to_target_language_spaces_in_multilingual_neural_machi/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.02979](https://arxiv.org/abs/2501.02979)  
 **代码**: [GitHub](https://github.com/zhiqu22/mitre)  

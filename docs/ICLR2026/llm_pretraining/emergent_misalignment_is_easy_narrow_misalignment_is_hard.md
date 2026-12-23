@@ -13,8 +13,12 @@ tags:
   - "模型有机体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/emergent_misalignment_is_easy_narrow_misalignment_is_hard/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent Misalignment is Easy, Narrow Misalignment is Hard
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/emergent_misalignment_is_easy_narrow_misalignment_is_hard/](https://papernotes.org/ICLR2026/llm_pretraining/emergent_misalignment_is_easy_narrow_misalignment_is_hard/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.07852](https://arxiv.org/abs/2602.07852)  
 

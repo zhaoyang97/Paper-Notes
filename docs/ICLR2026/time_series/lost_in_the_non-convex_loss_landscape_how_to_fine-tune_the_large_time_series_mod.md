@@ -13,8 +13,12 @@ tags:
   - "锐利极小值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/lost_in_the_non-convex_loss_landscape_how_to_fine-tune_the_large_time_series_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in the Non-convex Loss Landscape: How to Fine-tune the Large Time Series Model?
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/lost_in_the_non-convex_loss_landscape_how_to_fine-tune_the_large_time_series_mod/](https://papernotes.org/ICLR2026/time_series/lost_in_the_non-convex_loss_landscape_how_to_fine-tune_the_large_time_series_mod/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8o4t5DHaE1](https://openreview.net/forum?id=8o4t5DHaE1)  
 **代码**: [https://github.com/Meteor-Stars/SFF](https://github.com/Meteor-Stars/SFF)  

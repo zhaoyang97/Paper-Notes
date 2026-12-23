@@ -13,8 +13,12 @@ tags:
   - "梯度干扰"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/network_sparsity_unlocks_the_scaling_potential_of_deep_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Network Sparsity Unlocks the Scaling Potential of Deep Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/network_sparsity_unlocks_the_scaling_potential_of_deep_reinforcement_learning/](https://papernotes.org/ICML2025/reinforcement_learning/network_sparsity_unlocks_the_scaling_potential_of_deep_reinforcement_learning/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.17204](https://arxiv.org/abs/2506.17204)  
 **代码**: 无  

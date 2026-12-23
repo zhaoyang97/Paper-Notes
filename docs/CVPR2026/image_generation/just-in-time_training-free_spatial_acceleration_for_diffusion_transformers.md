@@ -14,8 +14,12 @@ tags:
   - "ODE求解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/just-in-time_training-free_spatial_acceleration_for_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Just-in-Time: Training-Free Spatial Acceleration for Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/just-in-time_training-free_spatial_acceleration_for_diffusion_transformers/](https://papernotes.org/CVPR2026/image_generation/just-in-time_training-free_spatial_acceleration_for_diffusion_transformers/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.10744](https://arxiv.org/abs/2603.10744)  
 **代码**: [项目主页](https://wenhao-sun77.github.io/JiT/)  

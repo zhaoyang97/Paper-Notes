@@ -13,8 +13,12 @@ tags:
   - "大规模演示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/pretraining_a_unified_pddl_domain_from_real-world_demonstrations_for_generalizab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniDomain: Pretraining a Unified PDDL Domain from Real-World Demonstrations for Generalizable Task Planning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/pretraining_a_unified_pddl_domain_from_real-world_demonstrations_for_generalizab/](https://papernotes.org/NeurIPS2025/robotics/pretraining_a_unified_pddl_domain_from_real-world_demonstrations_for_generalizab/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.21545](https://arxiv.org/abs/2507.21545)  
 **代码**: [https://roboticsjtu.github.io/UniDomain/](https://roboticsjtu.github.io/UniDomain/)  

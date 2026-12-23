@@ -13,8 +13,12 @@ tags:
   - "迭代修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/proofbridge_auto-formalization_of_natural_language_proofs_in_lean_via_joint_embe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProofBridge: Auto-Formalization of Natural Language Proofs in Lean via Joint Embeddings
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/proofbridge_auto-formalization_of_natural_language_proofs_in_lean_via_joint_embe/](https://papernotes.org/ICLR2026/llm_reasoning/proofbridge_auto-formalization_of_natural_language_proofs_in_lean_via_joint_embe/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U2jxHXuOX9](https://openreview.net/forum?id=U2jxHXuOX9)  
 **代码**: 待确认  

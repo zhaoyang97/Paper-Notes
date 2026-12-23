@@ -13,8 +13,12 @@ tags:
   - "元防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/metadefense_defending_finetuning-based_jailbreak_attack_before_and_during_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaDefense: Defending Finetuning-based Jailbreak Attack Before and During Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/metadefense_defending_finetuning-based_jailbreak_attack_before_and_during_genera/](https://papernotes.org/NeurIPS2025/llm_alignment/metadefense_defending_finetuning-based_jailbreak_attack_before_and_during_genera/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2510.07835](https://arxiv.org/abs/2510.07835)

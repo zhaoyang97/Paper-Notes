@@ -13,8 +13,12 @@ tags:
   - "递归抽象"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/fractalbench_diagnosing_visual-mathematical_reasoning_through_recursive_program_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FractalBench: Diagnosing Visual-Mathematical Reasoning Through Recursive Program Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/fractalbench_diagnosing_visual-mathematical_reasoning_through_recursive_program_/](https://papernotes.org/NeurIPS2025/llm_reasoning/fractalbench_diagnosing_visual-mathematical_reasoning_through_recursive_program_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.06522](https://arxiv.org/abs/2511.06522)  
 **代码**: [https://github.com/NaiveNeuron/FractalBench](https://github.com/NaiveNeuron/FractalBench)  

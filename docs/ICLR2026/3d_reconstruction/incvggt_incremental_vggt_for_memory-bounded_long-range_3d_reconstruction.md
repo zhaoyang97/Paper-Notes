@@ -14,8 +14,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/incvggt_incremental_vggt_for_memory-bounded_long-range_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IncVGGT: Incremental VGGT for Memory-Bounded Long-Range 3D Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/incvggt_incremental_vggt_for_memory-bounded_long-range_3d_reconstruction/](https://papernotes.org/ICLR2026/3d_reconstruction/incvggt_incremental_vggt_for_memory-bounded_long-range_3d_reconstruction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CezA1eLa1Y](https://openreview.net/forum?id=CezA1eLa1Y)  
 **代码**: 待确认  

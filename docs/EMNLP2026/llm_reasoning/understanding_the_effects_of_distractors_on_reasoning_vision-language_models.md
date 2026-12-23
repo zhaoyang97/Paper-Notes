@@ -14,8 +14,12 @@ tags:
   - "属性归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Effects of Distractors on Reasoning Vision-Language Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1114/)  
 **代码**: [https://github.com/effl-lab/Idis](https://github.com/effl-lab/Idis)  

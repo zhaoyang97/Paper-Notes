@@ -13,8 +13,12 @@ tags:
   - "RAG增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/counterrefine_answer-conditioned_counterevidence_retrieval_for_inference-time_kn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CounterRefine: Answer-Conditioned Counterevidence Retrieval for Inference-Time Knowledge Repair in Factual Question Answering
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/counterrefine_answer-conditioned_counterevidence_retrieval_for_inference-time_kn/](https://papernotes.org/ACL2026/information_retrieval/counterrefine_answer-conditioned_counterevidence_retrieval_for_inference-time_kn/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.16091](https://arxiv.org/abs/2603.16091)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "无标定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/must3r_multi-view_network_for_stereo_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUSt3R: Multi-view Network for Stereo 3D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/must3r_multi-view_network_for_stereo_3d_reconstruction/](https://papernotes.org/CVPR2025/localization_slam/must3r_multi-view_network_for_stereo_3d_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01661](https://arxiv.org/abs/2503.01661)  
 **代码**: [https://github.com/naver/must3r](https://github.com/naver/must3r)  

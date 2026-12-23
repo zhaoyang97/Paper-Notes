@@ -14,8 +14,12 @@ tags:
   - "自我/他者视角"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/do_llms_capture_embodied_cognition_and_cultural_variation_cross-linguistic_evide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLMs Capture Embodied Cognition and Cultural Variation? Cross-Linguistic Evidence from Demonstratives
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/do_llms_capture_embodied_cognition_and_cultural_variation_cross-linguistic_evide/](https://papernotes.org/ACL2026/interpretability/do_llms_capture_embodied_cognition_and_cultural_variation_cross-linguistic_evide/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.25423](https://arxiv.org/abs/2604.25423)  
 **代码**: 待确认 (论文未直接给出)  

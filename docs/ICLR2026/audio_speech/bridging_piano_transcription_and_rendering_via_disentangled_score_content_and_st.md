@@ -13,8 +13,12 @@ tags:
   - "扩散风格推荐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/bridging_piano_transcription_and_rendering_via_disentangled_score_content_and_st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Piano Transcription and Rendering via Disentangled Score Content and Style
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/bridging_piano_transcription_and_rendering_via_disentangled_score_content_and_st/](https://papernotes.org/ICLR2026/audio_speech/bridging_piano_transcription_and_rendering_via_disentangled_score_content_and_st/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=173Pq3F31r](https://openreview.net/forum?id=173Pq3F31r)  
 **代码**: [https://wei-zeng98.github.io/joint-apt-epr/](https://wei-zeng98.github.io/joint-apt-epr/)（demo 页）  

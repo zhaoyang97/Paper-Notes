@@ -13,8 +13,12 @@ tags:
   - "推测编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/qimeng-prepair_precise_code_repair_via_edit-aware_reward_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QiMeng-PRepair: Precise Code Repair via Edit-Aware Reward Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/qimeng-prepair_precise_code_repair_via_edit-aware_reward_optimization/](https://papernotes.org/ACL2026/code_intelligence/qimeng-prepair_precise_code_repair_via_edit-aware_reward_optimization/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05963](https://arxiv.org/abs/2604.05963)  
 **代码**: [GitHub](https://github.com/...)  

@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/computational_narrative_understanding_for_expressive_text-to-speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computational Narrative Understanding for Expressive Text-to-Speech
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/computational_narrative_understanding_for_expressive_text-to-speech/](https://papernotes.org/ACL2026/audio_speech/computational_narrative_understanding_for_expressive_text-to-speech/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.04072](https://arxiv.org/abs/2509.04072)  
 **代码**: [GitHub](https://github.com/deezer/libriquote)  

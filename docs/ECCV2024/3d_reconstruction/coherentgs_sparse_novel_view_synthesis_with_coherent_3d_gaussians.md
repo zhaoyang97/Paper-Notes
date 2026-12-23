@@ -13,8 +13,12 @@ tags:
   - "正则化优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/coherentgs_sparse_novel_view_synthesis_with_coherent_3d_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoherentGS: Sparse Novel View Synthesis with Coherent 3D Gaussians
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/coherentgs_sparse_novel_view_synthesis_with_coherent_3d_gaussians/](https://papernotes.org/ECCV2024/3d_reconstruction/coherentgs_sparse_novel_view_synthesis_with_coherent_3d_gaussians/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.19495](https://arxiv.org/abs/2403.19495)  
 **代码**: [https://people.engr.tamu.edu/nimak/Papers/CoherentGS](https://people.engr.tamu.edu/nimak/Papers/CoherentGS) (项目页面)  

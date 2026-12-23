@@ -13,8 +13,12 @@ tags:
   - "安全对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/safenlidb_a_privacy-preserving_safety_alignment_framework_for_llm-based_natural_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeNlidb: A Privacy-Preserving Safety Alignment Framework for LLM-based Natural Language Database Interfaces
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/safenlidb_a_privacy-preserving_safety_alignment_framework_for_llm-based_natural_/](https://papernotes.org/AAAI2026/llm_safety/safenlidb_a_privacy-preserving_safety_alignment_framework_for_llm-based_natural_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06778](https://arxiv.org/abs/2511.06778)  
 **代码**: [GitHub](https://github.com/tom68-ll/SAFENLIDB)  

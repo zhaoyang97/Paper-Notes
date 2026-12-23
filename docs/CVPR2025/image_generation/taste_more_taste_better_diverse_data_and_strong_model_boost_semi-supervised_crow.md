@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/taste_more_taste_better_diverse_data_and_strong_model_boost_semi-supervised_crow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taste More, Taste Better: Diverse Data and Strong Model Boost Semi-Supervised Crowd Counting
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/taste_more_taste_better_diverse_data_and_strong_model_boost_semi-supervised_crow/](https://papernotes.org/CVPR2025/image_generation/taste_more_taste_better_diverse_data_and_strong_model_boost_semi-supervised_crow/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17984](https://arxiv.org/abs/2503.17984)  
 **代码**: [https://github.com/syhien/taste_more_taste_better](https://github.com/syhien/taste_more_taste_better)  

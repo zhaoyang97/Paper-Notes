@@ -13,8 +13,12 @@ tags:
   - "奖励黑客"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OdysSim: Building Foundation Models for Human Behavior Simulation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/](https://papernotes.org/NeurIPS2026/self_supervised/odyssim_building_foundation_models_for_human_behavior_simulation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.14199](https://arxiv.org/abs/2606.14199)  
 **OpenReview**: [https://openreview.net/forum?id=dwBRLnNr28](https://openreview.net/forum?id=dwBRLnNr28)  

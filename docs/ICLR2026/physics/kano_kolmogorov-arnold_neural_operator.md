@@ -14,8 +14,12 @@ tags:
   - "量子哈密顿量学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/kano_kolmogorov-arnold_neural_operator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KANO: Kolmogorov–Arnold Neural Operator
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/kano_kolmogorov-arnold_neural_operator/](https://papernotes.org/ICLR2026/physics/kano_kolmogorov-arnold_neural_operator/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2QmiKXfsIr](https://openreview.net/forum?id=2QmiKXfsIr)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "诊断基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/same_content_different_representations_a_controlled_study_for_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Same Content, Different Representations: A Controlled Study for Table QA
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/same_content_different_representations_a_controlled_study_for_t/](https://papernotes.org/ICLR2026/llm_evaluation/same_content_different_representations_a_controlled_study_for_t/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.22983](https://arxiv.org/abs/2509.22983)  
 **代码**: [https://github.com/megagonlabs/RePairTQA](https://github.com/megagonlabs/RePairTQA)  

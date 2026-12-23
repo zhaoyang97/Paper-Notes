@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/rex-thinker_grounded_object_referring_via_chain-of-thought_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rex-Thinker: Grounded Object Referring via Chain-of-Thought Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/rex-thinker_grounded_object_referring_via_chain-of-thought_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/rex-thinker_grounded_object_referring_via_chain-of-thought_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=btWHQoSZZ1](https://openreview.net/forum?id=btWHQoSZZ1)  
 **代码**: https://github.com/IDEA-Research/Rex-Thinker  

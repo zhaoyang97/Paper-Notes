@@ -13,8 +13,12 @@ tags:
   - "性能驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/less_is_more_elevating_rag_via_performance-driven_context_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less Is More: Elevating RAG via Performance-Driven Context Compression
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/less_is_more_elevating_rag_via_performance-driven_context_compression/](https://papernotes.org/ICML2026/information_retrieval/less_is_more_elevating_rag_via_performance-driven_context_compression/)  
 **会议**: ICML 2026  
 **arXiv**: [2508.19282](https://arxiv.org/abs/2508.19282)  
 **代码**: https://github.com/ziqiangcui/CORE-RAG-ICML26 (有)  

@@ -13,8 +13,12 @@ tags:
   - "即插即用模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/a_hidden_stumbling_block_in_generalized_category_discovery_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Hidden Stumbling Block in Generalized Category Discovery: Distracted Attention
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/a_hidden_stumbling_block_in_generalized_category_discovery_d/](https://papernotes.org/ICCV2025/self_supervised/a_hidden_stumbling_block_in_generalized_category_discovery_d/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.14315](https://arxiv.org/abs/2507.14315)  
 **代码**: [https://github.com/Afleve/AFGCD](https://github.com/Afleve/AFGCD)  

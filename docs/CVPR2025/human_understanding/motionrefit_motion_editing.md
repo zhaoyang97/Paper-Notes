@@ -13,8 +13,12 @@ tags:
   - "风格迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/motionrefit_motion_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionReFit: Dynamic Motion Blending for Versatile Motion Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/motionrefit_motion_editing/](https://papernotes.org/CVPR2025/human_understanding/motionrefit_motion_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20724](https://arxiv.org/abs/2503.20724)  
 **代码**: [https://awfuact.github.io/motionrefit/](https://awfuact.github.io/motionrefit/)  

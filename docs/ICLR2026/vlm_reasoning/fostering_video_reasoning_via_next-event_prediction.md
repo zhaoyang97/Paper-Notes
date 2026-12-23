@@ -13,8 +13,12 @@ tags:
   - "FutureBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/fostering_video_reasoning_via_next-event_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fostering Video Reasoning via Next-Event Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/fostering_video_reasoning_via_next-event_prediction/](https://papernotes.org/ICLR2026/vlm_reasoning/fostering_video_reasoning_via_next-event_prediction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8nUgzuvskm](https://openreview.net/forum?id=8nUgzuvskm)  
 **代码**: 待确认  

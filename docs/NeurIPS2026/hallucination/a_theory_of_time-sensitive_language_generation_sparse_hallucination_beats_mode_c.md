@@ -13,8 +13,12 @@ tags:
   - "生成密度下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/hallucination/a_theory_of_time-sensitive_language_generation_sparse_hallucination_beats_mode_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Theory of Time-Sensitive Language Generation: Sparse Hallucination Beats Mode Collapse
 
+**网页版**: [https://papernotes.org/NeurIPS2026/hallucination/a_theory_of_time-sensitive_language_generation_sparse_hallucination_beats_mode_c/](https://papernotes.org/NeurIPS2026/hallucination/a_theory_of_time-sensitive_language_generation_sparse_hallucination_beats_mode_c/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11302](https://arxiv.org/abs/2605.11302)  
 **OpenReview**: [https://openreview.net/forum?id=AAGGtvkuee](https://openreview.net/forum?id=AAGGtvkuee)  

@@ -13,8 +13,12 @@ tags:
   - "机器人感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_part-level_point_grounding_for_any_open-source_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Part-Level Point Grounding for Any Open-Source MLLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_part-level_point_grounding_for_any_open-source_mllms/](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_part-level_point_grounding_for_any_open-source_mllms/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jhang_Enhancing_Part-Level_Point_Grounding_for_Any_Open-Source_MLLMs_CVPR_2026_paper.html)  
 **代码**: 无（未公开）  

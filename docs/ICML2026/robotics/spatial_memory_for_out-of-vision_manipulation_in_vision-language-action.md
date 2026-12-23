@@ -13,8 +13,12 @@ tags:
   - "记忆引导操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/spatial_memory_for_out-of-vision_manipulation_in_vision-language-action/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Memory for Out-of-Vision Manipulation in Vision-Language-Action
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/spatial_memory_for_out-of-vision_manipulation_in_vision-language-action/](https://papernotes.org/ICML2026/robotics/spatial_memory_for_out-of-vision_manipulation_in_vision-language-action/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.22283](https://arxiv.org/abs/2605.22283)  
 **代码**: 待发布  

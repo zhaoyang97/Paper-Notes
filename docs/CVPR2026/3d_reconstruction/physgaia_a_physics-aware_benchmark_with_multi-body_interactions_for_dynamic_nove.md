@@ -13,8 +13,12 @@ tags:
   - "物理参数评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysGaia: A Physics-Aware Benchmark with Multi-Body Interactions for Dynamic Novel View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/](https://papernotes.org/CVPR2026/3d_reconstruction/physgaia_a_physics-aware_benchmark_with_multi-body_interactions_for_dynamic_nove/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.02794](https://arxiv.org/abs/2506.02794)  
 **代码**: [https://cv.snu.ac.kr/research/PhysGaia/](https://cv.snu.ac.kr/research/PhysGaia/)  

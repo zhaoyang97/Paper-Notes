@@ -13,8 +13,12 @@ tags:
   - "低密度采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/stein_diffusion_guidance_training-free_posterior_correction_for_sampling_beyond_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stein Diffusion Guidance: Training-Free Posterior Correction for Sampling Beyond High-Density Regions
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/stein_diffusion_guidance_training-free_posterior_correction_for_sampling_beyond_/](https://papernotes.org/ICML2026/computational_biology/stein_diffusion_guidance_training-free_posterior_correction_for_sampling_beyond_/)  
 **会议**: ICML 2026  
 **arXiv**: [2507.05482](https://arxiv.org/abs/2507.05482)  
 **代码**: 待确认  

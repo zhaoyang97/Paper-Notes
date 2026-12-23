@@ -13,8 +13,12 @@ tags:
   - "安全评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LieCraft: A Multi-Agent Framework for Evaluating Deceptive Capabilities in Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/](https://papernotes.org/AAAI2026/llm_agent/liecraft_a_multi-agent_framework_for_evaluating_deceptive_capabilities_in_langua/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.06874](https://arxiv.org/abs/2603.06874)  
 **代码**: [GitHub](https://github.com/LieCraftGame/LieCraft)  

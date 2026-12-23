@@ -13,8 +13,12 @@ tags:
   - "Cross-Gated Unit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/dpflow_adaptive_optical_flow_estimation_with_a_dual-pyramid_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPFlow: Adaptive Optical Flow Estimation with a Dual-Pyramid Framework
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/dpflow_adaptive_optical_flow_estimation_with_a_dual-pyramid_framework/](https://papernotes.org/CVPR2025/video_understanding/dpflow_adaptive_optical_flow_estimation_with_a_dual-pyramid_framework/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14880](https://arxiv.org/abs/2503.14880)  
 **代码**: [https://github.com/hmorimitsu/ptlflow/tree/main/ptlflow/models/dpflow](https://github.com/hmorimitsu/ptlflow/tree/main/ptlflow/models/dpflow)  

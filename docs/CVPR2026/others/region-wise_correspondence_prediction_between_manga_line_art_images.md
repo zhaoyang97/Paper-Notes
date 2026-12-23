@@ -12,8 +12,12 @@ tags:
   - "边缘感知分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/region-wise_correspondence_prediction_between_manga_line_art_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Region-Wise Correspondence Prediction between Manga Line Art Images
 
+**网页版**: [https://papernotes.org/CVPR2026/others/region-wise_correspondence_prediction_between_manga_line_art_images/](https://papernotes.org/CVPR2026/others/region-wise_correspondence_prediction_between_manga_line_art_images/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Region-Wise_Correspondence_Prediction_between_Manga_Line_Art_Images_CVPR_2026_paper.html)  
 **代码**: https://github.com/liyingxuan1012/r2r-lineart-correspondence  

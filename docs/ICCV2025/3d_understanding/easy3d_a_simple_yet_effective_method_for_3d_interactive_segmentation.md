@@ -7,7 +7,12 @@ tags:
   - "3D表示与场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Easy3D: A Simple Yet Effective Method for 3D Interactive Segmentation
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/](https://papernotes.org/ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

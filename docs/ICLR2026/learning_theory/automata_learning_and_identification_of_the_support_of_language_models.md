@@ -15,8 +15,12 @@ tags:
   - "语言模型可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/automata_learning_and_identification_of_the_support_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automata Learning and Identification of the Support of Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/automata_learning_and_identification_of_the_support_of_language_models/](https://papernotes.org/ICLR2026/learning_theory/automata_learning_and_identification_of_the_support_of_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L8SMNWsxfK](https://openreview.net/forum?id=L8SMNWsxfK)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "无真值评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/veriequivbench_an_equivalence_score_for_ground-truth-free_evaluation_of_formally/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VeriEquivBench: An Equivalence Score for Ground-Truth-Free Evaluation of Formally Verifiable Code
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/veriequivbench_an_equivalence_score_for_ground-truth-free_evaluation_of_formally/](https://papernotes.org/ICLR2026/code_intelligence/veriequivbench_an_equivalence_score_for_ground-truth-free_evaluation_of_formally/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tRRHVUwP2B](https://openreview.net/forum?id=tRRHVUwP2B)  
 **代码**: https://github.com/PunyGoood/VeriEquivBench  

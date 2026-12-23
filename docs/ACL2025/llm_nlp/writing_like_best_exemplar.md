@@ -13,8 +13,12 @@ tags:
   - "检索增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/writing_like_best_exemplar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Writing Like the Best: Exemplar-Based Expository Text Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/writing_like_best_exemplar/](https://papernotes.org/ACL2025/llm_nlp/writing_like_best_exemplar/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.18859](https://arxiv.org/abs/2505.18859)  
 **代码**: [https://github.com/liuyuxiang512/RePA.git](https://github.com/liuyuxiang512/RePA.git)  

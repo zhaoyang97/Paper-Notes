@@ -13,8 +13,12 @@ tags:
   - "CUDA 内核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/matgptq_efficient_and_accurate_inference_over_nested_quantized_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatGPTQ: Efficient and Accurate Inference over Nested Quantized Models
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/matgptq_efficient_and_accurate_inference_over_nested_quantized_models/](https://papernotes.org/ICLR2027/model_compression/matgptq_efficient_and_accurate_inference_over_nested_quantized_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.03537](https://arxiv.org/abs/2602.03537)  
 **OpenReview**: [https://openreview.net/forum?id=Y6SR8urjb1](https://openreview.net/forum?id=Y6SR8urjb1)  

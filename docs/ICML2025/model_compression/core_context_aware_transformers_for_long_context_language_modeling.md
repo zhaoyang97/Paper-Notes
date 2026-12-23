@@ -13,8 +13,12 @@ tags:
   - "线性复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/core_context_aware_transformers_for_long_context_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Core Context Aware Transformers for Long Context Language Modeling
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/core_context_aware_transformers_for_long_context_language_modeling/](https://papernotes.org/ICML2025/model_compression/core_context_aware_transformers_for_long_context_language_modeling/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.12465](https://arxiv.org/abs/2412.12465)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "模型多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/few-for-many_personalized_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-for-Many Personalized Federated Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/few-for-many_personalized_federated_learning/](https://papernotes.org/CVPR2026/optimization/few-for-many_personalized_federated_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Few-for-Many_Personalized_Federated_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/pgg3/FedFew  

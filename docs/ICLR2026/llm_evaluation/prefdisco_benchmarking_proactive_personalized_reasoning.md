@@ -13,8 +13,12 @@ tags:
   - "主动提问"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/prefdisco_benchmarking_proactive_personalized_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrefDisco: Benchmarking Proactive Personalized Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/prefdisco_benchmarking_proactive_personalized_reasoning/](https://papernotes.org/ICLR2026/llm_evaluation/prefdisco_benchmarking_proactive_personalized_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=O1hfVE0UxG](https://openreview.net/forum?id=O1hfVE0UxG)  
 **代码**: https://github.com/stellalisy/PrefDisco  

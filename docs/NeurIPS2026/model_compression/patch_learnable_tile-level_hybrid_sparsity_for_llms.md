@@ -13,8 +13,12 @@ tags:
   - "硬件加速推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/patch_learnable_tile-level_hybrid_sparsity_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PATCH: Learnable Tile-Level Hybrid Sparsity for LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/patch_learnable_tile-level_hybrid_sparsity_for_llms/](https://papernotes.org/NeurIPS2026/model_compression/patch_learnable_tile-level_hybrid_sparsity_for_llms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.23410](https://arxiv.org/abs/2509.23410)  
 **代码**: [https://github.com/Paramathic/patch](https://github.com/Paramathic/patch)  

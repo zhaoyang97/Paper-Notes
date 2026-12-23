@@ -13,8 +13,12 @@ tags:
   - "CUA safety"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/redteamcua_adversarial_testing_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/redteamcua_adversarial_testing_agents/](https://papernotes.org/ICLR2026/audio_speech/redteamcua_adversarial_testing_agents/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2505.21936](https://arxiv.org/abs/2505.21936)  
 **代码**: 有（RTC-Bench + RedTeamCUA 框架）  

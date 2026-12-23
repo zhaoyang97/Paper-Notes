@@ -7,7 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/towards_sustainable_investment_policies_informed_by_opponent_shaping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Sustainable Investment Policies Informed by Opponent Shaping
+
+**网页版**: [https://papernotes.org/ICLR2026/others/towards_sustainable_investment_policies_informed_by_opponent_shaping/](https://papernotes.org/ICLR2026/others/towards_sustainable_investment_policies_informed_by_opponent_shaping/)  
 
 ## 论文信息
 - **会议**: ICLR 2026

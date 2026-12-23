@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/visulogic_a_benchmark_for_evaluating_visual_reasoning_in_multi-modal_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisuLogic：评测多模态大模型视觉推理能力的基准
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/visulogic_a_benchmark_for_evaluating_visual_reasoning_in_multi-modal_large_langu/](https://papernotes.org/ICLR2026/vlm_reasoning/visulogic_a_benchmark_for_evaluating_visual_reasoning_in_multi-modal_large_langu/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mXuzDDVXxi](https://openreview.net/forum?id=mXuzDDVXxi)  
 **代码**: https://visulogic-benchmark.github.io/VisuLogic  

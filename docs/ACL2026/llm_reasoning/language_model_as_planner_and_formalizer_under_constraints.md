@@ -13,8 +13,12 @@ tags:
   - "PDDL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/language_model_as_planner_and_formalizer_under_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Model as Planner and Formalizer under Constraints
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/language_model_as_planner_and_formalizer_under_constraints/](https://papernotes.org/ACL2026/llm_reasoning/language_model_as_planner_and_formalizer_under_constraints/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.05486](https://arxiv.org/abs/2510.05486)  
 **代码**: [GitHub](https://github.com/CassieHuang22/LLM-as-Formalizer-constraints)  

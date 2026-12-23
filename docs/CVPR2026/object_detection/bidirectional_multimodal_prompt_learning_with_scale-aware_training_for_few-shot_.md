@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/bidirectional_multimodal_prompt_learning_with_scale-aware_training_for_few-shot_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bidirectional Multimodal Prompt Learning with Scale-Aware Training for Few-Shot Multi-Class Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/bidirectional_multimodal_prompt_learning_with_scale-aware_training_for_few-shot_/](https://papernotes.org/CVPR2026/object_detection/bidirectional_multimodal_prompt_learning_with_scale-aware_training_for_few-shot_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2408.13516](https://arxiv.org/abs/2408.13516)  
 **代码**: 无  

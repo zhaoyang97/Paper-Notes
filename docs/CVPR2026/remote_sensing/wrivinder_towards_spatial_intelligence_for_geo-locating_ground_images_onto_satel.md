@@ -13,8 +13,12 @@ tags:
   - "卫星影像对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/wrivinder_towards_spatial_intelligence_for_geo-locating_ground_images_onto_satel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WRIVINDER: Towards Spatial Intelligence for Geo-locating Ground Images onto Satellite Imagery
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/wrivinder_towards_spatial_intelligence_for_geo-locating_ground_images_onto_satel/](https://papernotes.org/CVPR2026/remote_sensing/wrivinder_towards_spatial_intelligence_for_geo-locating_ground_images_onto_satel/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gudavalli_WRIVINDER_Towards_Spatial_Intelligence_for_Geo-locating_Ground_Images_onto_Satellite_CVPR_2026_paper.html)  
 **代码**: https://github.com/Mayachitra-Inc/wrivinder  

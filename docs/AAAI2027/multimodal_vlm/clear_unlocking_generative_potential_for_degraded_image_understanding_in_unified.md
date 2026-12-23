@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/clear_unlocking_generative_potential_for_degraded_image_understanding_in_unified/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLEAR: Unlocking Generative Potential for Degraded Image Understanding in Unified Multimodal Models
 
+**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/clear_unlocking_generative_potential_for_degraded_image_understanding_in_unified/](https://papernotes.org/AAAI2027/multimodal_vlm/clear_unlocking_generative_potential_for_degraded_image_understanding_in_unified/)  
 **会议**: AAAI 2027（录用为作者自报，未获官方核实）  
 **arXiv**: [2604.04780](https://arxiv.org/abs/2604.04780)  
 **领域**: 多模态VLM  

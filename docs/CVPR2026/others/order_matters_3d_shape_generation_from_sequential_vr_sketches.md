@@ -12,8 +12,12 @@ tags:
   - "sketch-to-shape"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/order_matters_3d_shape_generation_from_sequential_vr_sketches/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Order Matters: 3D Shape Generation from Sequential VR Sketches
 
+**网页版**: [https://papernotes.org/CVPR2026/others/order_matters_3d_shape_generation_from_sequential_vr_sketches/](https://papernotes.org/CVPR2026/others/order_matters_3d_shape_generation_from_sequential_vr_sketches/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.04761](https://arxiv.org/abs/2512.04761)  
 **作者**: Yizi Chen, Sidi Wu, Tianyi Xiao, Nina Wiedemann, Loic Landrieu (ETH Zurich, LIGM/ENPC/IP Paris)

@@ -14,8 +14,12 @@ tags:
   - "跨数据集泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/exploration_of_incremental_synthetic_non-morphed_images_for_single_morphing_atta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploration of Incremental Synthetic Non-Morphed Images for Single Morphing Attack Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/exploration_of_incremental_synthetic_non-morphed_images_for_single_morphing_atta/](https://papernotes.org/NeurIPS2025/llm_safety/exploration_of_incremental_synthetic_non-morphed_images_for_single_morphing_atta/)  
 **会议**: NeurIPS 2025 (LXAI Workshop)  
 **arXiv**: [2510.09836](https://arxiv.org/abs/2510.09836)  
 **代码**: 无公开代码  

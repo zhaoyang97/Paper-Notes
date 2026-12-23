@@ -13,8 +13,12 @@ tags:
   - "混合矩阵特征谱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/improved_convergence_analysis_of_topology_dependence_in_decentralized_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Convergence Analysis of Topology Dependence in Decentralized SGD
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/improved_convergence_analysis_of_topology_dependence_in_decentralized_sgd/](https://papernotes.org/ICML2026/optimization/improved_convergence_analysis_of_topology_dependence_in_decentralized_sgd/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.09154](https://arxiv.org/abs/2606.09154)  
 **代码**: 待确认  

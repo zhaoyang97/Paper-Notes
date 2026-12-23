@@ -13,8 +13,12 @@ tags:
   - "证据推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/think_then_verify_a_hypothesis-verification_multi-agent_framework_for_long_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think, Then Verify: A Hypothesis-Verification Multi-Agent Framework for Long Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/think_then_verify_a_hypothesis-verification_multi-agent_framework_for_long_video/](https://papernotes.org/CVPR2026/llm_agent/think_then_verify_a_hypothesis-verification_multi-agent_framework_for_long_video/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.04977](https://arxiv.org/abs/2603.04977)  
 **代码**: [GitHub](https://github.com/Haorane/VideoHV-Agent)  

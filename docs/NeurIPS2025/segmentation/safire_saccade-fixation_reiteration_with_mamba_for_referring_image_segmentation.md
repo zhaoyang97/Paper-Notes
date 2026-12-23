@@ -13,8 +13,12 @@ tags:
   - "线性复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/safire_saccade-fixation_reiteration_with_mamba_for_referring_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SaFiRe: Saccade-Fixation Reiteration with Mamba for Referring Image Segmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/safire_saccade-fixation_reiteration_with_mamba_for_referring_image_segmentation/](https://papernotes.org/NeurIPS2025/segmentation/safire_saccade-fixation_reiteration_with_mamba_for_referring_image_segmentation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10160](https://arxiv.org/abs/2510.10160)  
 **代码**: 有 (项目页面)  

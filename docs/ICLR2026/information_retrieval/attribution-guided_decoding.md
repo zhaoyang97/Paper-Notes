@@ -14,8 +14,12 @@ tags:
   - "controlled decoding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/attribution-guided_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attribution-Guided Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/attribution-guided_decoding/](https://papernotes.org/ICLR2026/information_retrieval/attribution-guided_decoding/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.26307](https://arxiv.org/abs/2509.26307)  
 **代码**: [GitHub](https://github.com/piotr-komorowski/AGD)  

@@ -13,8 +13,12 @@ tags:
   - "跨流形蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/information_retrieval/hyfl-clip_hyperbolic_fine-tuning_of_clip_for_robust_long-context_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyFL-CLIP: Hyperbolic Fine-Tuning of CLIP for Robust Long-Context Understanding
 
+**网页版**: [https://papernotes.org/ECCV2026/information_retrieval/hyfl-clip_hyperbolic_fine-tuning_of_clip_for_robust_long-context_understanding/](https://papernotes.org/ECCV2026/information_retrieval/hyfl-clip_hyperbolic_fine-tuning_of_clip_for_robust_long-context_understanding/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00428](https://arxiv.org/abs/2607.00428)  
 **项目页**: [https://janeyeon.github.io/hyflclip](https://janeyeon.github.io/hyflclip)  

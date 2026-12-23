@@ -13,8 +13,12 @@ tags:
   - "材料与蛋白质生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/riemannian_variational_flow_matching_for_material_and_protein_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Variational Flow Matching for Material and Protein Design
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/riemannian_variational_flow_matching_for_material_and_protein_design/](https://papernotes.org/ICLR2026/computational_biology/riemannian_variational_flow_matching_for_material_and_protein_design/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NlnDselrtl](https://openreview.net/forum?id=NlnDselrtl)  
 **代码**: 无  

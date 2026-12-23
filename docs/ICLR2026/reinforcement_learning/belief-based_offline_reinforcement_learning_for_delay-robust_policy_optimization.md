@@ -13,8 +13,12 @@ tags:
   - "D4RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Belief-Based Offline Reinforcement Learning for Delay-Robust Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/belief-based_offline_reinforcement_learning_for_delay-robust_policy_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3C1U86DcW4](https://openreview.net/forum?id=3C1U86DcW4)  
 **论文**: [OpenReview Forum](https://openreview.net/forum?id=3C1U86DcW4)  

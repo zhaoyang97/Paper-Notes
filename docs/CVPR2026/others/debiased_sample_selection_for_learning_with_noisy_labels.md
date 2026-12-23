@@ -12,8 +12,12 @@ tags:
   - "即插即用模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/debiased_sample_selection_for_learning_with_noisy_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debiased Sample Selection for Learning with Noisy Labels
 
+**网页版**: [https://papernotes.org/CVPR2026/others/debiased_sample_selection_for_learning_with_noisy_labels/](https://papernotes.org/CVPR2026/others/debiased_sample_selection_for_learning_with_noisy_labels/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Debiased_Sample_Selection_for_Learning_with_Noisy_Labels_CVPR_2026_paper.html)  
 **代码**: https://github.com/Aliinton/DSS  

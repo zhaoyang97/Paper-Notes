@@ -13,8 +13,12 @@ tags:
   - "多语言对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/what_factors_affect_llms_and_rllms_in_financial_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Factors Affect LLMs and RLLMs in Financial Question Answering?
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/what_factors_affect_llms_and_rllms_in_financial_question_answering/](https://papernotes.org/ACL2026/multilingual_mt/what_factors_affect_llms_and_rllms_in_financial_question_answering/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2507.08339](https://arxiv.org/abs/2507.08339)  
 **代码**: [https://github.com/WPENGxs/LLM_RLLM_financial_analysis](https://github.com/WPENGxs/LLM_RLLM_financial_analysis)  

@@ -13,8 +13,12 @@ tags:
   - "共享几何潜空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/geo2_geometry-guided_cross-view_geo-localization_and_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geo2: Geometry-Guided Cross-view Geo-Localization and Image Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/geo2_geometry-guided_cross-view_geo-localization_and_image_synthesis/](https://papernotes.org/CVPR2026/remote_sensing/geo2_geometry-guided_cross-view_geo-localization_and_image_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Geo2_Geometry-Guided_Cross-view_Geo-Localization_and_Image_Synthesis_CVPR_2026_paper.html)  
 **代码**: https://fobow.github.io/geo2.github.io/  

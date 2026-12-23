@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_without_classifier-free_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Models without Classifier-free Guidance
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_without_classifier-free_guidance/](https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_without_classifier-free_guidance/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2502.12154](https://arxiv.org/abs/2502.12154)  
 **代码**: [https://github.com/tzco/Diffusion-wo-CFG](https://github.com/tzco/Diffusion-wo-CFG)  

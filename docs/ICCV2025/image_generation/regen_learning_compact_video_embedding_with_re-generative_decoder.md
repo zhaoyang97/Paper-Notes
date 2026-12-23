@@ -7,8 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/regen_learning_compact_video_embedding_with_re-generative_decoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REGEN: Learning Compact Video Embedding with (Re-)Generative Decoder
 
+> **网页版**: [https://papernotes.org/ICCV2025/image_generation/regen_learning_compact_video_embedding_with_re-generative_decoder/](https://papernotes.org/ICCV2025/image_generation/regen_learning_compact_video_embedding_with_re-generative_decoder/)  
 > **会议**: ICCV 2025
 > **arXiv**: [2503.08665](https://arxiv.org/abs/2503.08665)
 > **代码**: [项目页面](https://bespontaneous.github.io/REGEN/)

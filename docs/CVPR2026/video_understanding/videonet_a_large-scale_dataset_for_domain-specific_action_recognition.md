@@ -13,8 +13,12 @@ tags:
   - "难负样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/videonet_a_large-scale_dataset_for_domain-specific_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoNet: A Large-Scale Dataset for Domain-Specific Action Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/videonet_a_large-scale_dataset_for_domain-specific_action_recognition/](https://papernotes.org/CVPR2026/video_understanding/videonet_a_large-scale_dataset_for_domain-specific_action_recognition/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.02834](https://arxiv.org/abs/2605.02834)  
 **代码**: https://tanu.sh/research/videonet (项目主页，评测/标注代码待开源)  

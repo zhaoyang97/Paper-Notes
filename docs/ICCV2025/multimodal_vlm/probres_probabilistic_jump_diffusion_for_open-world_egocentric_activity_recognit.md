@@ -13,8 +13,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/probres_probabilistic_jump_diffusion_for_open-world_egocentric_activity_recognit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProbRes: Probabilistic Jump Diffusion for Open-World Egocentric Activity Recognition
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/probres_probabilistic_jump_diffusion_for_open-world_egocentric_activity_recognit/](https://papernotes.org/ICCV2025/multimodal_vlm/probres_probabilistic_jump_diffusion_for_open-world_egocentric_activity_recognit/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.03948](https://arxiv.org/abs/2504.03948)  
 **代码**: 待公开  

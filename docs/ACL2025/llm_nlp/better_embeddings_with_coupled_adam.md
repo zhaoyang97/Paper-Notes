@@ -13,8 +13,12 @@ tags:
   - "LLM训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/better_embeddings_with_coupled_adam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better Embeddings with Coupled Adam
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/better_embeddings_with_coupled_adam/](https://papernotes.org/ACL2025/llm_nlp/better_embeddings_with_coupled_adam/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.08441](https://arxiv.org/abs/2502.08441)  
 **代码**: 无  

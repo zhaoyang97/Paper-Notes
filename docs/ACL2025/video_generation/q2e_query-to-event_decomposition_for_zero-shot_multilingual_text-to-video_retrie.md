@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/video_generation/q2e_query-to-event_decomposition_for_zero-shot_multilingual_text-to-video_retrie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q2E: Query-to-Event Decomposition for Zero-Shot Multilingual Text-to-Video Retrieval
 
+**网页版**: [https://papernotes.org/ACL2025/video_generation/q2e_query-to-event_decomposition_for_zero-shot_multilingual_text-to-video_retrie/](https://papernotes.org/ACL2025/video_generation/q2e_query-to-event_decomposition_for_zero-shot_multilingual_text-to-video_retrie/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.10202](https://arxiv.org/abs/2506.10202)  
 **代码**: [有](https://dipta007.github.io/Q2E/)  

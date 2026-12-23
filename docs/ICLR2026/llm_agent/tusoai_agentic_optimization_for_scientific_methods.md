@@ -12,8 +12,12 @@ tags:
   - "单细胞分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/tusoai_agentic_optimization_for_scientific_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TusoAI: Agentic Optimization for Scientific Methods
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/tusoai_agentic_optimization_for_scientific_methods/](https://papernotes.org/ICLR2026/llm_agent/tusoai_agentic_optimization_for_scientific_methods/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0M6BfcAVMW](https://openreview.net/forum?id=0M6BfcAVMW)  
 **代码**: https://github.com/Alistair-Turcan/TusoAI  

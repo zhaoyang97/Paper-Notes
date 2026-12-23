@@ -13,8 +13,12 @@ tags:
   - "跨生成器迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/images_as_tables_in-context_learning_with_tabpfn_for_low-data_detection_of_ai-ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Images as Tables: In-Context Learning with TabPFN for Low-Data Detection of AI-Generated Images
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/images_as_tables_in-context_learning_with_tabpfn_for_low-data_detection_of_ai-ge/](https://papernotes.org/ICML2026/model_compression/images_as_tables_in-context_learning_with_tabpfn_for_low-data_detection_of_ai-ge/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00872](https://arxiv.org/abs/2606.00872)  
 **代码**: https://github.com/jpwalter30/Towards-Generalizable-Detection-of-AI-Generated-Images  

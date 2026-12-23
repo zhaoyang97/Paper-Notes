@@ -13,8 +13,12 @@ tags:
   - "临床决策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/one_size_fits_none_rethinking_fairness_in_medical_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Size Fits None: Rethinking Fairness in Medical AI
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/one_size_fits_none_rethinking_fairness_in_medical_ai/](https://papernotes.org/ACL2025/medical_nlp/one_size_fits_none_rethinking_fairness_in_medical_ai/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.14400](https://arxiv.org/abs/2506.14400)  
 **代码**: 无  

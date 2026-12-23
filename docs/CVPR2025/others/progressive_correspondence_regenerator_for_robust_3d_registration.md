@@ -12,8 +12,12 @@ tags:
   - "渐进迭代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/progressive_correspondence_regenerator_for_robust_3d_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regor: Progressive Correspondence Regenerator for Robust 3D Registration
 
+**网页版**: [https://papernotes.org/CVPR2025/others/progressive_correspondence_regenerator_for_robust_3d_registration/](https://papernotes.org/CVPR2025/others/progressive_correspondence_regenerator_for_robust_3d_registration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.02163](https://arxiv.org/abs/2502.02163)  
 **代码**: 即将发布  

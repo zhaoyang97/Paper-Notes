@@ -13,8 +13,12 @@ tags:
   - "MeanFlow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/bifm_bidirectional_flow_matching_for_few-step_image_editing_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiFM: Bidirectional Flow Matching for Few-Step Image Editing and Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/bifm_bidirectional_flow_matching_for_few-step_image_editing_and_generation/](https://papernotes.org/CVPR2026/image_generation/bifm_bidirectional_flow_matching_for_few-step_image_editing_and_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_BiFM_Bidirectional_Flow_Matching_for_Few-Step_Image_Editing_and_Generation_CVPR_2026_paper.html)  
 **代码**: 暂未公开  

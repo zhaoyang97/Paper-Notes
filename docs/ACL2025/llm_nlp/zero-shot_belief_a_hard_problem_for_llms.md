@@ -8,8 +8,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/zero-shot_belief_a_hard_problem_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Belief: A Hard Problem for LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/zero-shot_belief_a_hard_problem_for_llms/](https://papernotes.org/ACL2025/llm_nlp/zero-shot_belief_a_hard_problem_for_llms/)  
 **会议**: ACL 2025  
 **作者**: John Murzaku, Owen Rambow (Stony Brook University)
 **arXiv**: [2502.08777](https://arxiv.org/abs/2502.08777)  

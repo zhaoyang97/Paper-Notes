@@ -13,8 +13,12 @@ tags:
   - "合成数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/animer_animal_pose_and_shape_estimation_using_family_aware_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AniMer: Animal Pose and Shape Estimation Using Family Aware Transformer
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/animer_animal_pose_and_shape_estimation_using_family_aware_transformer/](https://papernotes.org/CVPR2025/image_generation/animer_animal_pose_and_shape_estimation_using_family_aware_transformer/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00837](https://arxiv.org/abs/2412.00837)  
 **代码**: [https://luoxue-star.github.io/AniMer_project_page/](https://luoxue-star.github.io/AniMer_project_page/) (项目页)  

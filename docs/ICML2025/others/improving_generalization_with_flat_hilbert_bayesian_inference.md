@@ -13,8 +13,12 @@ tags:
   - "泛化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/improving_generalization_with_flat_hilbert_bayesian_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Generalization with Flat Hilbert Bayesian Inference
 
+**网页版**: [https://papernotes.org/ICML2025/others/improving_generalization_with_flat_hilbert_bayesian_inference/](https://papernotes.org/ICML2025/others/improving_generalization_with_flat_hilbert_bayesian_inference/)  
 **会议**: ICML2025  
 **arXiv**: [2410.04196](https://arxiv.org/abs/2410.04196)  
 **代码**: 待确认  

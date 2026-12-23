@@ -13,8 +13,12 @@ tags:
   - "增量采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/task-aware_data_selection_via_proxy-label_enhanced_distribution_matching_for_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Aware Data Selection via Proxy-Label Enhanced Distribution Matching for LLM Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/task-aware_data_selection_via_proxy-label_enhanced_distribution_matching_for_llm/](https://papernotes.org/ICLR2026/llm_pretraining/task-aware_data_selection_via_proxy-label_enhanced_distribution_matching_for_llm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=R40WoYbYab](https://openreview.net/forum?id=R40WoYbYab)  
 **代码**: https://github.com/tmlr-group/TADS  

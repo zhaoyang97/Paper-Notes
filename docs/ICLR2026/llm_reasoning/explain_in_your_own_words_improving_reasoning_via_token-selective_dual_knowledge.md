@@ -14,8 +14,12 @@ tags:
   - "链式思维"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/explain_in_your_own_words_improving_reasoning_via_token-selective_dual_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explain in Your Own Words: Improving Reasoning via Token-Selective Dual Knowledge Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/explain_in_your_own_words_improving_reasoning_via_token-selective_dual_knowledge/](https://papernotes.org/ICLR2026/llm_reasoning/explain_in_your_own_words_improving_reasoning_via_token-selective_dual_knowledge/)  
 **会议**: ICLR 2026  
 **代码**: [github.com/kmswin1/TSD-KD](https://github.com/kmswin1/TSD-KD)  
 **领域**: LLM 推理 / 知识蒸馏  

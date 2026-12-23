@@ -14,8 +14,12 @@ tags:
   - "FFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency-Domain Better than Time-Domain for Causal Structure Recovery in Dynamical Systems on Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami/](https://papernotes.org/ICLR2026/causal_inference/frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S1OCRfHJAg](https://openreview.net/forum?id=S1OCRfHJAg)  
 **代码**: 待确认  

@@ -12,8 +12,12 @@ tags:
   - "多视图几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/practical_solutions_to_the_relative_pose_of_three_calibrated_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Practical Solutions to the Relative Pose of Three Calibrated Cameras
 
+**网页版**: [https://papernotes.org/CVPR2025/others/practical_solutions_to_the_relative_pose_of_three_calibrated_cameras/](https://papernotes.org/CVPR2025/others/practical_solutions_to_the_relative_pose_of_three_calibrated_cameras/)  
 **会议**: CVPR 2025  
 **arXiv**: [2303.16078](https://arxiv.org/abs/2303.16078)  
 **代码**: [https://github.com/kocurvik/threeview](https://github.com/kocurvik/threeview)  

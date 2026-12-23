@@ -13,8 +13,12 @@ tags:
   - "BEV融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/cvfusion_cross-view_fusion_of_4d_radar_and_camera_for_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CVFusion: Cross-View Fusion of 4D Radar and Camera for 3D Object Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/cvfusion_cross-view_fusion_of_4d_radar_and_camera_for_3d_object_detection/](https://papernotes.org/ICCV2025/autonomous_driving/cvfusion_cross-view_fusion_of_4d_radar_and_camera_for_3d_object_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04587](https://arxiv.org/abs/2507.04587)  
 **代码**: [https://github.com/zhzhzhzhzhz/CVFusion](https://github.com/zhzhzhzhzhz/CVFusion)  

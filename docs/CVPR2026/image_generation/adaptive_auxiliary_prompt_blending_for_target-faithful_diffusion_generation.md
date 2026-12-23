@@ -15,8 +15,12 @@ tags:
   - "Classifier-Free Guidance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/adaptive_auxiliary_prompt_blending_for_target-faithful_diffusion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Auxiliary Prompt Blending for Target-Faithful Diffusion Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/adaptive_auxiliary_prompt_blending_for_target-faithful_diffusion_generation/](https://papernotes.org/CVPR2026/image_generation/adaptive_auxiliary_prompt_blending_for_target-faithful_diffusion_generation/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.19158](https://arxiv.org/abs/2603.19158)  
 **代码**: [GitHub](https://github.com/) (论文声明已开源，具体链接待确认)  

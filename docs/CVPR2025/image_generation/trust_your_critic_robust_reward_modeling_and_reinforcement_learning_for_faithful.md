@@ -14,8 +14,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/trust_your_critic_robust_reward_modeling_and_reinforcement_learning_for_faithful/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trust Your Critic: Robust Reward Modeling and Reinforcement Learning for Faithful Image Editing and Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/trust_your_critic_robust_reward_modeling_and_reinforcement_learning_for_faithful/](https://papernotes.org/CVPR2025/image_generation/trust_your_critic_robust_reward_modeling_and_reinforcement_learning_for_faithful/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12247](https://arxiv.org/abs/2603.12247)  
 **代码**: [https://github.com/VisionXLab/FIRM-Reward](https://github.com/VisionXLab/FIRM-Reward)  

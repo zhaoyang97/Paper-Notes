@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/m4v_multimodal_mamba_for_efficient_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M4V: Multimodal Mamba for Efficient Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/m4v_multimodal_mamba_for_efficient_text-to-video_generation/](https://papernotes.org/CVPR2026/video_generation/m4v_multimodal_mamba_for_efficient_text-to-video_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_M4V_Multimodal_Mamba_for_Efficient_Text-to-Video_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://huangjch526.github.io/M4V_project/（代码待确认）  

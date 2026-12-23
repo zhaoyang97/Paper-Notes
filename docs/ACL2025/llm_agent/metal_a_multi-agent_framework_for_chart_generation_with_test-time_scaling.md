@@ -7,7 +7,12 @@ tags:
   - "LLM Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/metal_a_multi-agent_framework_for_chart_generation_with_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # METAL: A Multi-Agent Framework for Chart Generation with Test-Time Scaling
+
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/metal_a_multi-agent_framework_for_chart_generation_with_test-time_scaling/](https://papernotes.org/ACL2025/llm_agent/metal_a_multi-agent_framework_for_chart_generation_with_test-time_scaling/)  
 
 ## 基本信息
 

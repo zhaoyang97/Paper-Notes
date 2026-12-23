@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/gsalign_geometric_and_semantic_alignment_network_for_aerial-ground_person_re-ide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GSAlign: Geometric and Semantic Alignment Network for Aerial-Ground Person Re-Identification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/gsalign_geometric_and_semantic_alignment_network_for_aerial-ground_person_re-ide/](https://papernotes.org/NeurIPS2025/autonomous_driving/gsalign_geometric_and_semantic_alignment_network_for_aerial-ground_person_re-ide/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22268](https://arxiv.org/abs/2510.22268)  
 **代码**: 待确认  

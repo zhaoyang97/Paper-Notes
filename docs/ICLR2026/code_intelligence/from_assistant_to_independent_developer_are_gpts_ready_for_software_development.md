@@ -13,8 +13,12 @@ tags:
   - "自动化测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/from_assistant_to_independent_developer_are_gpts_ready_for_software_development/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Assistant to Independent Developer — Are GPTs Ready for Software Development?
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/from_assistant_to_independent_developer_are_gpts_ready_for_software_development/](https://papernotes.org/ICLR2026/code_intelligence/from_assistant_to_independent_developer_are_gpts_ready_for_software_development/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XrP8dp1rCg](https://openreview.net/forum?id=XrP8dp1rCg)  
 **代码**: [https://github.com/TongmingLAIC/AppForge](https://github.com/TongmingLAIC/AppForge)  

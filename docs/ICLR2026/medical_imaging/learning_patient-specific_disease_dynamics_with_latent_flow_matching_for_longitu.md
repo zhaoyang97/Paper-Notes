@@ -13,8 +13,12 @@ tags:
   - "ArcRank loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Patient-Specific Disease Dynamics with Latent Flow Matching for Longitudinal Imaging Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu/](https://papernotes.org/ICLR2026/medical_imaging/learning_patient-specific_disease_dynamics_with_latent_flow_matching_for_longitu/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.09185](https://arxiv.org/abs/2512.09185)  
 **代码**: 无  

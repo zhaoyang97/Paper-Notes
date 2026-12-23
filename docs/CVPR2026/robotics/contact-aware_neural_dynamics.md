@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/contact-aware_neural_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contact-Aware Neural Dynamics
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/contact-aware_neural_dynamics/](https://papernotes.org/CVPR2026/robotics/contact-aware_neural_dynamics/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jing_Contact-Aware_Neural_Dynamics_CVPR_2026_paper.html)  
 **代码**: [项目页](https://changwei-jing.github.io/neural-physics/)  

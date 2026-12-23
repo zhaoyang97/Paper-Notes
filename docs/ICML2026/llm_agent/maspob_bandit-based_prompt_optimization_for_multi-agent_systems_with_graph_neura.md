@@ -14,8 +14,12 @@ tags:
   - "黑盒优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASPOB: 用 GNN 代理 + LinUCB + 坐标上升做多智能体提示优化
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/](https://papernotes.org/ICML2026/llm_agent/maspob_bandit-based_prompt_optimization_for_multi-agent_systems_with_graph_neura/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2603.02630](https://arxiv.org/abs/2603.02630)  
 **代码**: https://github.com/HZ1008/MASPOB  

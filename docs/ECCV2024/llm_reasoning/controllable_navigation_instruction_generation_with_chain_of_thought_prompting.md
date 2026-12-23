@@ -13,8 +13,12 @@ tags:
   - "风格可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_reasoning/controllable_navigation_instruction_generation_with_chain_of_thought_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Navigation Instruction Generation with Chain of Thought Prompting
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_reasoning/controllable_navigation_instruction_generation_with_chain_of_thought_prompting/](https://papernotes.org/ECCV2024/llm_reasoning/controllable_navigation_instruction_generation_with_chain_of_thought_prompting/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.07433](https://arxiv.org/abs/2407.07433)  
 **代码**: [GitHub](https://github.com/refkxh/C-Instructor)  

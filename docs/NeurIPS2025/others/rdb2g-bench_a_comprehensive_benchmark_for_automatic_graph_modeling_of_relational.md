@@ -12,8 +12,12 @@ tags:
   - "自动建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/rdb2g-bench_a_comprehensive_benchmark_for_automatic_graph_modeling_of_relational/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RDB2G-Bench: A Comprehensive Benchmark for Automatic Graph Modeling of Relational Databases
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/rdb2g-bench_a_comprehensive_benchmark_for_automatic_graph_modeling_of_relational/](https://papernotes.org/NeurIPS2025/others/rdb2g-bench_a_comprehensive_benchmark_for_automatic_graph_modeling_of_relational/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01360](https://arxiv.org/abs/2506.01360)  
 **代码**: [github.com/chlehdwon/RDB2G-Bench](https://github.com/chlehdwon/RDB2G-Bench)  

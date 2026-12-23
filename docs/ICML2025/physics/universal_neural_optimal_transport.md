@@ -14,8 +14,12 @@ tags:
   - "自举损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/universal_neural_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Neural Optimal Transport
 
+**网页版**: [https://papernotes.org/ICML2025/physics/universal_neural_optimal_transport/](https://papernotes.org/ICML2025/physics/universal_neural_optimal_transport/)  
 **会议**: ICML2025  
 **arXiv**: [2212.00133](https://arxiv.org/abs/2212.00133)  
 **代码**: [GregorKornhardt/UNOT](https://github.com/GregorKornhardt/UNOT)  

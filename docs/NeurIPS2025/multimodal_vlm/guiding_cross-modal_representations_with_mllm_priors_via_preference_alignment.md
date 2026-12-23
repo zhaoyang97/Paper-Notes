@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/guiding_cross-modal_representations_with_mllm_priors_via_preference_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding Cross-Modal Representations with MLLM Priors via Preference Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/guiding_cross-modal_representations_with_mllm_priors_via_preference_alignment/](https://papernotes.org/NeurIPS2025/multimodal_vlm/guiding_cross-modal_representations_with_mllm_priors_via_preference_alignment/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06970](https://arxiv.org/abs/2506.06970)  
 **代码**: 无  

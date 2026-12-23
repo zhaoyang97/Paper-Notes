@@ -13,8 +13,12 @@ tags:
   - "后训练对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/srum_fine-grained_self-rewarding_for_unified_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRUM: Fine-Grained Self-Rewarding for Unified Multimodal Models
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/srum_fine-grained_self-rewarding_for_unified_multimodal_models/](https://papernotes.org/ECCV2026/image_generation/srum_fine-grained_self-rewarding_for_unified_multimodal_models/)  
 **会议**: ECCV2026  
 **arXiv**: [2510.12784](https://arxiv.org/abs/2510.12784)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "LLM基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/llmtm_benchmarking_and_optimizing_llms_for_temporal_motif_analysis_in_dynamic_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMTM: Benchmarking and Optimizing LLMs for Temporal Motif Analysis in Dynamic Graphs
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/llmtm_benchmarking_and_optimizing_llms_for_temporal_motif_analysis_in_dynamic_gr/](https://papernotes.org/AAAI2026/llm_agent/llmtm_benchmarking_and_optimizing_llms_for_temporal_motif_analysis_in_dynamic_gr/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.22266](https://arxiv.org/abs/2512.22266)  
 **代码**: [https://github.com/Wjerry5/LLMTM](https://github.com/Wjerry5/LLMTM)  

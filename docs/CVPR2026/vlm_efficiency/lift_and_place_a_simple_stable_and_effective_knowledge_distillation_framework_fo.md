@@ -13,8 +13,12 @@ tags:
   - "局部自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/lift_and_place_a_simple_stable_and_effective_knowledge_distillation_framework_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIFT and PLACE: A Simple, Stable, and Effective Knowledge Distillation Framework for Lightweight Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/lift_and_place_a_simple_stable_and_effective_knowledge_distillation_framework_fo/](https://papernotes.org/CVPR2026/vlm_efficiency/lift_and_place_a_simple_stable_and_effective_knowledge_distillation_framework_fo/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.19729](https://arxiv.org/abs/2605.19729)  
 **代码**: 有（项目主页，论文未给出明确 GitHub 链接）  

@@ -13,8 +13,12 @@ tags:
   - "强化学习对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/improving_consistency_in_retrieval-augmented_systems_with_group_similarity_rewar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Consistency in Retrieval-Augmented Systems with Group Similarity Rewards
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/improving_consistency_in_retrieval-augmented_systems_with_group_similarity_rewar/](https://papernotes.org/NeurIPS2025/information_retrieval/improving_consistency_in_retrieval-augmented_systems_with_group_similarity_rewar/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04392](https://arxiv.org/abs/2510.04392)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "自蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/ffp-300k_scaling_first-frame_propagation_for_generalizable_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FFP-300K: Scaling First-Frame Propagation for Generalizable Video Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/ffp-300k_scaling_first-frame_propagation_for_generalizable_video_editing/](https://papernotes.org/CVPR2026/video_generation/ffp-300k_scaling_first-frame_propagation_for_generalizable_video_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_FFP-300K_Scaling_First-Frame_Propagation_for_Generalizable_Video_Editing_CVPR_2026_paper.html)  
 **代码**: https://ffp-300k.github.io （项目页）  

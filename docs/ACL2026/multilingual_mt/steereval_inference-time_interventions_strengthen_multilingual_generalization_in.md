@@ -13,8 +13,12 @@ tags:
   - "英文枢轴语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/steereval_inference-time_interventions_strengthen_multilingual_generalization_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SteerEval: Inference-time Interventions Strengthen Multilingual Generalization in Neural Summarization Metrics
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/steereval_inference-time_interventions_strengthen_multilingual_generalization_in/](https://papernotes.org/ACL2026/multilingual_mt/steereval_inference-time_interventions_strengthen_multilingual_generalization_in/)  
 **会议**: ACL2026  
 **arXiv**: [2601.15809](https://arxiv.org/abs/2601.15809)  
 **代码**: 论文未提供公开仓库链接  

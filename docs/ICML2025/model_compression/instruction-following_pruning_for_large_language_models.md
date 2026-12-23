@@ -14,8 +14,12 @@ tags:
   - "端侧推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/instruction-following_pruning_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instruction-Following Pruning for Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/instruction-following_pruning_for_large_language_models/](https://papernotes.org/ICML2025/model_compression/instruction-following_pruning_for_large_language_models/)  
 **会议**: ICML2025  
 **arXiv**: [2501.02086](https://arxiv.org/abs/2501.02086)  
 **代码**: 未开源  

@@ -15,8 +15,12 @@ tags:
   - "代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/consistencychecker_tree_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConsistencyChecker: Tree-based Evaluation of LLM Generalization Capabilities
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/consistencychecker_tree_evaluation/](https://papernotes.org/ACL2025/llm_nlp/consistencychecker_tree_evaluation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.12376](https://arxiv.org/abs/2506.12376)  
 **代码**: [https://github.com/ulab-uiuc/consistencychecker](https://github.com/ulab-uiuc/consistencychecker)  

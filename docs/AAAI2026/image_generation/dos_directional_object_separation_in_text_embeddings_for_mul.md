@@ -13,8 +13,12 @@ tags:
   - "方向性分离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/dos_directional_object_separation_in_text_embeddings_for_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DOS: Directional Object Separation in Text Embeddings for Multi-Object Image Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/dos_directional_object_separation_in_text_embeddings_for_mul/](https://papernotes.org/AAAI2026/image_generation/dos_directional_object_separation_in_text_embeddings_for_mul/)  
 **会议**: AAAI 2026  
 **arXiv**: [2510.14376](https://arxiv.org/abs/2510.14376)  
 **代码**: [https://github.com/dongnami/DOS](https://github.com/dongnami/DOS)  

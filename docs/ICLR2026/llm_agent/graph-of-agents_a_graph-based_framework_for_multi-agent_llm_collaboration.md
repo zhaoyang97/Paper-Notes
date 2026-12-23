@@ -14,8 +14,12 @@ tags:
   - "智能体选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-of-Agents: A Graph-based Framework for Multi-Agent LLM Collaboration
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/](https://papernotes.org/ICLR2026/llm_agent/graph-of-agents_a_graph-based_framework_for_multi-agent_llm_collaboration/)  
 **会议**: ICLR 2026  
 **arXiv**: [2604.17148](https://arxiv.org/abs/2604.17148)  
 **代码**: [UNITES-Lab/GoA](https://github.com/UNITES-Lab/GoA)  

@@ -14,8 +14,12 @@ tags:
   - "句子级定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fine-grained_privacy_extraction_from_retrieval-augmented_generation_systems_by_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Privacy Extraction from Retrieval-Augmented Generation Systems by Exploiting Knowledge Asymmetry
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fine-grained_privacy_extraction_from_retrieval-augmented_generation_systems_by_e/](https://papernotes.org/ICLR2026/llm_safety/fine-grained_privacy_extraction_from_retrieval-augmented_generation_systems_by_e/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=B6ILMPPKnK](https://openreview.net/forum?id=B6ILMPPKnK)  
 **代码**: 待确认  

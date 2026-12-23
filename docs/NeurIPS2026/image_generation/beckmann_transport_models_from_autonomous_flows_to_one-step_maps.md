@@ -13,8 +13,12 @@ tags:
   - "特征线守恒律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/beckmann_transport_models_from_autonomous_flows_to_one-step_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beckmann Transport Models: From Autonomous Flows to One-Step Maps
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/beckmann_transport_models_from_autonomous_flows_to_one-step_maps/](https://papernotes.org/NeurIPS2026/image_generation/beckmann_transport_models_from_autonomous_flows_to_one-step_maps/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.01692](https://arxiv.org/abs/2608.01692)  
 **论文**: [https://arxiv.org/abs/2608.01692](https://arxiv.org/abs/2608.01692)  

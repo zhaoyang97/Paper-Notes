@@ -12,8 +12,12 @@ tags:
   - "字典学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/superpixel-informed_implicit_neural_representation_for_multi-dimensional_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Superpixel-Informed Implicit Neural Representation for Multi-Dimensional Data
 
+**网页版**: [https://papernotes.org/ECCV2024/others/superpixel-informed_implicit_neural_representation_for_multi-dimensional_data/](https://papernotes.org/ECCV2024/others/superpixel-informed_implicit_neural_representation_for_multi-dimensional_data/)  
 **会议**: ECCV 2024  
 **arXiv**: [2411.11356](https://arxiv.org/abs/2411.11356)  
 **代码**: 无  

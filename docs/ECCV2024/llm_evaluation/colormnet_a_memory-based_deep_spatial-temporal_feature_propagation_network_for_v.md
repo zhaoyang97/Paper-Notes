@@ -13,8 +13,12 @@ tags:
   - "exemplar-based"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ColorMNet: A Memory-based Deep Spatial-Temporal Feature Propagation Network for Video Colorization
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/](https://papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.06251](https://arxiv.org/abs/2404.06251)  
 **代码**: [GitHub](https://github.com/yyang181/colormnet)  

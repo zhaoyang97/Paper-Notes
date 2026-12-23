@@ -13,8 +13,12 @@ tags:
   - "子集优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/harp_efficient_data_selection_for_finetuning_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HARP: Efficient Data Selection for Finetuning Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/harp_efficient_data_selection_for_finetuning_large_language_models/](https://papernotes.org/ICLR2027/llm_efficiency/harp_efficient_data_selection_for_finetuning_large_language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.07690](https://arxiv.org/abs/2606.07690)  
 **OpenReview**: [https://openreview.net/forum?id=ntDX6zio1N](https://openreview.net/forum?id=ntDX6zio1N)  

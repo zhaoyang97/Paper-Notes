@@ -13,8 +13,12 @@ tags:
   - "自我反思"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/meta-rl_induces_exploration_in_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-RL Induces Exploration in Language Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/meta-rl_induces_exploration_in_language_agents/](https://papernotes.org/ICLR2026/llm_agent/meta-rl_induces_exploration_in_language_agents/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.16848](https://arxiv.org/abs/2512.16848)  
 **代码**: [mlbio-epfl/LaMer](https://github.com/mlbio-epfl/LaMer)  

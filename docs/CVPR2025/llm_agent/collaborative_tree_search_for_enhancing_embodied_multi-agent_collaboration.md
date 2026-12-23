@@ -13,8 +13,12 @@ tags:
   - "任务分工"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/collaborative_tree_search_for_enhancing_embodied_multi-agent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative Tree Search for Enhancing Embodied Multi-Agent Collaboration
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/collaborative_tree_search_for_enhancing_embodied_multi-agent_collaboration/](https://papernotes.org/CVPR2025/llm_agent/collaborative_tree_search_for_enhancing_embodied_multi-agent_collaboration/)  
 **会议**: CVPR 2025  
 **代码**: 待确认  
 **领域**: LLM Agent  

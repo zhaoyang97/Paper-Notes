@@ -14,8 +14,12 @@ tags:
   - "隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/understanding_and_mitigating_memorization_in_generative_models_via_sharpness_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Mitigating Memorization in Generative Models via Sharpness of Probability Landscapes
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/understanding_and_mitigating_memorization_in_generative_models_via_sharpness_of_/](https://papernotes.org/ICML2025/image_generation/understanding_and_mitigating_memorization_in_generative_models_via_sharpness_of_/)  
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2412.04140](https://arxiv.org/abs/2412.04140)  
 **代码**: [GitHub](https://github.com/Dongjae0324/sharpness_memorization_diffusion)  

@@ -14,8 +14,12 @@ tags:
   - "第一人称视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaVAction: Evaluating and Training Multi-modal Large Language Models for Action Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_/](https://papernotes.org/ICLR2026/video_understanding/llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pPKqLyWiNr](https://openreview.net/forum?id=pPKqLyWiNr)  
 **代码**: [https://github.com/AdaptiveMotorControlLab/LLaVAction](https://github.com/AdaptiveMotorControlLab/LLaVAction)  

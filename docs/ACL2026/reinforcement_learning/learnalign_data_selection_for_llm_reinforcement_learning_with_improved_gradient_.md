@@ -14,8 +14,12 @@ tags:
   - "近端发展区"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/learnalign_data_selection_for_llm_reinforcement_learning_with_improved_gradient_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LearnAlign: Data Selection for LLM Reinforcement Learning with Improved Gradient Alignment
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/learnalign_data_selection_for_llm_reinforcement_learning_with_improved_gradient_/](https://papernotes.org/ACL2026/reinforcement_learning/learnalign_data_selection_for_llm_reinforcement_learning_with_improved_gradient_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2506.11480](https://arxiv.org/abs/2506.11480)  
 **代码**: 待确认  

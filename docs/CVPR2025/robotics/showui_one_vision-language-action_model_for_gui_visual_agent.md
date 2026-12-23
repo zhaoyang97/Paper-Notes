@@ -13,8 +13,12 @@ tags:
   - "轻量级模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/showui_one_vision-language-action_model_for_gui_visual_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShowUI: One Vision-Language-Action Model for GUI Visual Agent
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/showui_one_vision-language-action_model_for_gui_visual_agent/](https://papernotes.org/CVPR2025/robotics/showui_one_vision-language-action_model_for_gui_visual_agent/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17465](https://arxiv.org/abs/2411.17465)  
 **代码**: [https://github.com/showlab/ShowUI](https://github.com/showlab/ShowUI) (开源)  

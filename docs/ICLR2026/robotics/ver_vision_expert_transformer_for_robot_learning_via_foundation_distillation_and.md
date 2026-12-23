@@ -13,8 +13,12 @@ tags:
   - "课程式 Top-K 退火"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/ver_vision_expert_transformer_for_robot_learning_via_foundation_distillation_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VER: Vision Expert Transformer for Robot Learning via Foundation Distillation and Dynamic Routing
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/ver_vision_expert_transformer_for_robot_learning_via_foundation_distillation_and/](https://papernotes.org/ICLR2026/robotics/ver_vision_expert_transformer_for_robot_learning_via_foundation_distillation_and/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aoorNQFpM6](https://openreview.net/forum?id=aoorNQFpM6)  
 **代码**: https://yixiaowang7.github.io/ver_page/  

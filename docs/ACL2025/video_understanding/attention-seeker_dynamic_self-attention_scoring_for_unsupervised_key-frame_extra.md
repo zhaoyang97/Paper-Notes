@@ -13,8 +13,12 @@ tags:
   - "视频摘要"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/video_understanding/attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention-Seeker: Dynamic Self-Attention Scoring for Unsupervised Key-Frame Extraction
 
+**网页版**: [https://papernotes.org/ACL2025/video_understanding/attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra/](https://papernotes.org/ACL2025/video_understanding/attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 视频理解 / 无监督学习  

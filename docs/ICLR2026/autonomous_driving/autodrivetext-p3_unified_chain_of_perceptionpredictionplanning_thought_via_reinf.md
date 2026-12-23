@@ -13,8 +13,12 @@ tags:
   - "Chain-of-Thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/autodrivetext-p3_unified_chain_of_perceptionpredictionplanning_thought_via_reinf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $AutoDrive\text{-}P^3$: Unified Chain of Perception-Prediction-Planning Thought via Reinforcement Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/autodrivetext-p3_unified_chain_of_perceptionpredictionplanning_thought_via_reinf/](https://papernotes.org/ICLR2026/autonomous_driving/autodrivetext-p3_unified_chain_of_perceptionpredictionplanning_thought_via_reinf/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CMU8GxwpUL](https://openreview.net/forum?id=CMU8GxwpUL)  
 **论文**: OpenReview 会议论文  

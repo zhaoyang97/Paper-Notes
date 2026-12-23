@@ -14,8 +14,12 @@ tags:
   - "linear regression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_to_adapt_in-context_learning_beyond_stationarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Adapt: In-Context Learning Beyond Stationarity
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_to_adapt_in-context_learning_beyond_stationarity/](https://papernotes.org/ICLR2026/learning_theory/learning_to_adapt_in-context_learning_beyond_stationarity/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=giA3v1Lo0G](https://openreview.net/forum?id=giA3v1Lo0G)  
 **代码**: 待确认  

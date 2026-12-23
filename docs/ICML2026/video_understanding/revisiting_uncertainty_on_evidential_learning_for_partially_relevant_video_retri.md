@@ -13,8 +13,12 @@ tags:
   - "查询歧义"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/revisiting_uncertainty_on_evidential_learning_for_partially_relevant_video_retri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Uncertainty: On Evidential Learning for Partially Relevant Video Retrieval
 
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/revisiting_uncertainty_on_evidential_learning_for_partially_relevant_video_retri/](https://papernotes.org/ICML2026/video_understanding/revisiting_uncertainty_on_evidential_learning_for_partially_relevant_video_retri/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.06083](https://arxiv.org/abs/2605.06083)  
 **代码**: https://github.com/ICML26-Holmes (有)  

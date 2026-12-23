@@ -13,8 +13,12 @@ tags:
   - "自适应聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/feddag_clustered_federated_learning_via_global_data_and_gradient_integration_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedDAG: Clustered Federated Learning via Global Data and Gradient Integration for Heterogeneous Environments
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/feddag_clustered_federated_learning_via_global_data_and_gradient_integration_for/](https://papernotes.org/ICLR2026/optimization/feddag_clustered_federated_learning_via_global_data_and_gradient_integration_for/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.23504](https://arxiv.org/abs/2602.23504)  
 **代码**: [https://tinyurl.com/2rbkb3zu](https://tinyurl.com/2rbkb3zu)  

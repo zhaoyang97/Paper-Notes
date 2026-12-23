@@ -13,8 +13,12 @@ tags:
   - "大规模数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/dexvlg_dexterous_vision-language-grasp_model_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DexVLG: Dexterous Vision-Language-Grasp Model at Scale
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/dexvlg_dexterous_vision-language-grasp_model_at_scale/](https://papernotes.org/ICCV2025/robotics/dexvlg_dexterous_vision-language-grasp_model_at_scale/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.02747](https://arxiv.org/abs/2507.02747)  
 **代码**: 无  

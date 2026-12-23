@@ -13,8 +13,12 @@ tags:
   - "geometry-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # True Self-Supervised Novel View Synthesis is Transferable
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/](https://papernotes.org/ICLR2026/3d_reconstruction/true_self-supervised_novel_view_synthesis_is_transferable/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aJJppqAm6r](https://openreview.net/forum?id=aJJppqAm6r)  
 **论文**: [Project Page](https://www.mitchel.computer/xfactor/)  

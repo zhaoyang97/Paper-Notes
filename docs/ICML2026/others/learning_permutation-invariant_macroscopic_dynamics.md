@@ -12,8 +12,12 @@ tags:
   - "宏观动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/learning_permutation-invariant_macroscopic_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Permutation-Invariant Macroscopic Dynamics
 
+**网页版**: [https://papernotes.org/ICML2026/others/learning_permutation-invariant_macroscopic_dynamics/](https://papernotes.org/ICML2026/others/learning_permutation-invariant_macroscopic_dynamics/)  
 **会议**: ICML2026  
 **arXiv**: [2605.30812](https://arxiv.org/abs/2605.30812)  
 **代码**: 暂未公开  

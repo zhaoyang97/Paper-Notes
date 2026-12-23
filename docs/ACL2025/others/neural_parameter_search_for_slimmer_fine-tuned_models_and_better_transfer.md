@@ -12,8 +12,12 @@ tags:
   - "Model Merging"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/neural_parameter_search_for_slimmer_fine-tuned_models_and_better_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Parameter Search for Slimmer Fine-Tuned Models and Better Transfer
 
+**网页版**: [https://papernotes.org/ACL2025/others/neural_parameter_search_for_slimmer_fine-tuned_models_and_better_transfer/](https://papernotes.org/ACL2025/others/neural_parameter_search_for_slimmer_fine-tuned_models_and_better_transfer/)  
 **会议**: ACL2025  
 **arXiv**: [2505.18713](https://arxiv.org/abs/2505.18713)  
 **代码**: [NPS-Pruning](https://github.com/duguodong7/NPS-Pruning)  

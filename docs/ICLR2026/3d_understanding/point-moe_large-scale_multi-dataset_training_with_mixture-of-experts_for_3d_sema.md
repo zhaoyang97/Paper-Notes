@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/point-moe_large-scale_multi-dataset_training_with_mixture-of-experts_for_3d_sema/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point-MoE: Large-Scale Multi-Dataset Training with Mixture-of-Experts for 3D Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/point-moe_large-scale_multi-dataset_training_with_mixture-of-experts_for_3d_sema/](https://papernotes.org/ICLR2026/3d_understanding/point-moe_large-scale_multi-dataset_training_with_mixture-of-experts_for_3d_sema/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=35HahPHrFG](https://openreview.net/forum?id=35HahPHrFG)  
 **项目页**: [https://point-moe.cs.virginia.edu/](https://point-moe.cs.virginia.edu/)  

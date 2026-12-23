@@ -13,8 +13,12 @@ tags:
   - "外观纹理保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/multi-focal_conditioned_latent_diffusion_for_person_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-focal Conditioned Latent Diffusion for Person Image Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/multi-focal_conditioned_latent_diffusion_for_person_image_synthesis/](https://papernotes.org/CVPR2025/image_generation/multi-focal_conditioned_latent_diffusion_for_person_image_synthesis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15686](https://arxiv.org/abs/2503.15686)  
 **代码**: [https://github.com/jqliu09/mcld](https://github.com/jqliu09/mcld)  

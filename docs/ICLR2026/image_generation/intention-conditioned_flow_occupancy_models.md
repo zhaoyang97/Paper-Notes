@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/intention-conditioned_flow_occupancy_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intention-Conditioned Flow Occupancy Models
+
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/intention-conditioned_flow_occupancy_models/](https://papernotes.org/ICLR2026/image_generation/intention-conditioned_flow_occupancy_models/)  
 
 ## 一句话总结
 

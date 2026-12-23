@@ -12,8 +12,12 @@ tags:
   - "参数化场景恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/recovering_parametric_scenes_from_very_few_time-of-flight_pixels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recovering Parametric Scenes from Very Few Time-of-Flight Pixels
 
+**网页版**: [https://papernotes.org/ICCV2025/others/recovering_parametric_scenes_from_very_few_time-of-flight_pixels/](https://papernotes.org/ICCV2025/others/recovering_parametric_scenes_from_very_few_time-of-flight_pixels/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.16132](https://arxiv.org/abs/2509.16132)  
 **代码**: [项目主页](https://cpsiff.github.io/recovering_parametric_scenes)  

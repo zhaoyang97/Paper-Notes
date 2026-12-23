@@ -13,8 +13,12 @@ tags:
   - "负语义"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/dnmpl_dual-negative_multimodal_prompt_learning_for_few-shot_out-of-distribution_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DNMPL: Dual-Negative Multimodal Prompt Learning for Few-Shot Out-of-Distribution Detection
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/dnmpl_dual-negative_multimodal_prompt_learning_for_few-shot_out-of-distribution_/](https://papernotes.org/AAAI2027/llm_safety/dnmpl_dual-negative_multimodal_prompt_learning_for_few-shot_out-of-distribution_/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2612.10632](https://arxiv.org/abs/2612.10632)  
 **代码**: [https://github.com/jh-yang77/DNMPL](https://github.com/jh-yang77/DNMPL)  

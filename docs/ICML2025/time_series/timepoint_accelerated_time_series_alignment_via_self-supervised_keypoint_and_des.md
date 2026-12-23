@@ -14,8 +14,12 @@ tags:
   - "小波卷积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/timepoint_accelerated_time_series_alignment_via_self-supervised_keypoint_and_des/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimePoint: Accelerated Time Series Alignment via Self-Supervised Keypoint and Descriptor Learning
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/timepoint_accelerated_time_series_alignment_via_self-supervised_keypoint_and_des/](https://papernotes.org/ICML2025/time_series/timepoint_accelerated_time_series_alignment_via_self-supervised_keypoint_and_des/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.23475](https://arxiv.org/abs/2505.23475)  
 **代码**: [https://github.com/BGU-CS-VIL/TimePoint](https://github.com/BGU-CS-VIL/TimePoint)  

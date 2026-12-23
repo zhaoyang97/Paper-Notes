@@ -13,8 +13,12 @@ tags:
   - "符号表达式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/aristotle_logical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aristotle: Mastering Logical Reasoning with A Logic-Complete Decompose-Search-Resolve Framework
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/aristotle_logical_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/aristotle_logical_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.16953](https://arxiv.org/abs/2412.16953)  
 **代码**: [http://llm-symbol.github.io/Aristotle](http://llm-symbol.github.io/Aristotle)  

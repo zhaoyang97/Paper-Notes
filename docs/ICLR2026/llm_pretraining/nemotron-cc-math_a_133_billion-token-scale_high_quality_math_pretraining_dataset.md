@@ -13,8 +13,12 @@ tags:
   - "数据清洗"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/nemotron-cc-math_a_133_billion-token-scale_high_quality_math_pretraining_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nemotron-CC-Math: A 133 Billion-Token-Scale High Quality Math Pretraining Dataset
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/nemotron-cc-math_a_133_billion-token-scale_high_quality_math_pretraining_dataset/](https://papernotes.org/ICLR2026/llm_pretraining/nemotron-cc-math_a_133_billion-token-scale_high_quality_math_pretraining_dataset/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rhPnkTKfMy](https://openreview.net/forum?id=rhPnkTKfMy)  
 **代码**: [NVIDIA-NeMo/Curator (tutorials/math)](https://github.com/NVIDIA-NeMo/Curator/tree/main/tutorials/math) · [数据集](https://huggingface.co/datasets/nvidia/Nemotron-CC-Math-v1)  

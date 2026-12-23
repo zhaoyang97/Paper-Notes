@@ -13,8 +13,12 @@ tags:
   - "PGExplainer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WOMBAT: Whitebox Oracle for Molecular Benchmarking and Attribution Testing
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/](https://papernotes.org/ICLR2027/interpretability/wombat_whitebox_oracle_for_molecular_benchmarking_and_attribution_testing/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.00713](https://arxiv.org/abs/2610.00713)  
 **OpenReview**: [https://openreview.net/forum?id=fPyMZ3IrSf](https://openreview.net/forum?id=fPyMZ3IrSf)  

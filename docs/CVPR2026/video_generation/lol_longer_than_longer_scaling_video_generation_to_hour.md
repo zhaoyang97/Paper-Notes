@@ -13,8 +13,12 @@ tags:
   - "流式生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/lol_longer_than_longer_scaling_video_generation_to_hour/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoL: Longer than Longer, Scaling Video Generation to Hour
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/lol_longer_than_longer_scaling_video_generation_to_hour/](https://papernotes.org/CVPR2026/video_generation/lol_longer_than_longer_scaling_video_generation_to_hour/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_LoL_Longer_than_Longer_Scaling_Video_Generation_to_Hour_CVPR_2026_paper.html)  
 **代码**: 待确认  

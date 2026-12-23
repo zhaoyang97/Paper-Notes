@@ -13,8 +13,12 @@ tags:
   - "动作连贯性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/party_part-guidance_for_expressive_text-to-motion_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParTY: Part-Guidance for Expressive Text-to-Motion Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/party_part-guidance_for_expressive_text-to-motion_synthesis/](https://papernotes.org/CVPR2026/human_understanding/party_part-guidance_for_expressive_text-to-motion_synthesis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.09611](https://arxiv.org/abs/2603.09611)  
 **代码**: [项目主页](https://heokunho.github.io/ParTY/)  

@@ -14,8 +14,12 @@ tags:
   - "网络安全benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_large_language_models_for_zero-shot_and_few-shot_phishing_url_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Large Language Models for Zero-Shot and Few-Shot Phishing URL Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_large_language_models_for_zero-shot_and_few-shot_phishing_url_detec/](https://papernotes.org/NeurIPS2025/llm_evaluation/benchmarking_large_language_models_for_zero-shot_and_few-shot_phishing_url_detec/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.02641](https://arxiv.org/abs/2602.02641)  
 **代码**: 有  

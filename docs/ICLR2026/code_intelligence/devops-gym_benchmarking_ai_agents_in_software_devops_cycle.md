@@ -13,8 +13,12 @@ tags:
   - "长程任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/](https://papernotes.org/ICLR2026/code_intelligence/devops-gym_benchmarking_ai_agents_in_software_devops_cycle/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bP48r4dt7Z](https://openreview.net/forum?id=bP48r4dt7Z)  
 **代码**: 待确认（论文承诺开源，含评测框架与 baseline 实现）  

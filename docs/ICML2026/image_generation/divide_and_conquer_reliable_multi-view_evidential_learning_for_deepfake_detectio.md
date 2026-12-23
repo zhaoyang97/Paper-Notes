@@ -13,8 +13,12 @@ tags:
   - "不确定性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/divide_and_conquer_reliable_multi-view_evidential_learning_for_deepfake_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide and Conquer: Reliable Multi-View Evidential Learning for Deepfake Detection
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/divide_and_conquer_reliable_multi-view_evidential_learning_for_deepfake_detectio/](https://papernotes.org/ICML2026/image_generation/divide_and_conquer_reliable_multi-view_evidential_learning_for_deepfake_detectio/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01885](https://arxiv.org/abs/2606.01885)  
 **代码**: https://github.com/kxl0825/DiCoME.git (有)  

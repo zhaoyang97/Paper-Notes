@@ -13,8 +13,12 @@ tags:
   - "时空融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/sparsely_timing_the_change_a_spiking_temporal_framework_for_remote_sensing_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparsely Timing the Change: A Spiking Temporal Framework for Remote Sensing Interpretation
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/sparsely_timing_the_change_a_spiking_temporal_framework_for_remote_sensing_inter/](https://papernotes.org/CVPR2026/remote_sensing/sparsely_timing_the_change_a_spiking_temporal_framework_for_remote_sensing_inter/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Sparsely_Timing_the_Change_A_Spiking_Temporal_Framework_for_Remote_CVPR_2026_paper.html)  
 **代码**: 无  

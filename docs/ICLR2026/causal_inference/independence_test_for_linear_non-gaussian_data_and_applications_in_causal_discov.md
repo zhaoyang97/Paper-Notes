@@ -13,8 +13,12 @@ tags:
   - "核方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/independence_test_for_linear_non-gaussian_data_and_applications_in_causal_discov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Independence Test for Linear Non-Gaussian Data and Applications in Causal Discovery
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/independence_test_for_linear_non-gaussian_data_and_applications_in_causal_discov/](https://papernotes.org/ICLR2026/causal_inference/independence_test_for_linear_non-gaussian_data_and_applications_in_causal_discov/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Uc1EAICxTD](https://openreview.net/forum?id=Uc1EAICxTD)  
 **代码**: 暂无公开代码  

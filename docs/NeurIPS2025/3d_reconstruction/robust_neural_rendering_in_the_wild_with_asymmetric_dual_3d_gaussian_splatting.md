@@ -13,8 +13,12 @@ tags:
   - "EMA代理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/robust_neural_rendering_in_the_wild_with_asymmetric_dual_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Neural Rendering in the Wild with Asymmetric Dual 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/robust_neural_rendering_in_the_wild_with_asymmetric_dual_3d_gaussian_splatting/](https://papernotes.org/NeurIPS2025/3d_reconstruction/robust_neural_rendering_in_the_wild_with_asymmetric_dual_3d_gaussian_splatting/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.03538](https://arxiv.org/abs/2506.03538)  
 **代码**: [GitHub](https://steveli88.github.io/AsymGS)  

@@ -14,8 +14,12 @@ tags:
   - "AI-人协同标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/liveclin_a_live_clinical_benchmark_without_leakage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveClin: A Live Clinical Benchmark without Leakage
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/liveclin_a_live_clinical_benchmark_without_leakage/](https://papernotes.org/ICLR2026/llm_evaluation/liveclin_a_live_clinical_benchmark_without_leakage/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E0WSAugJ0j](https://openreview.net/forum?id=E0WSAugJ0j)  
 **代码**: [https://github.com/AQ-MedAI/LiveClin](https://github.com/AQ-MedAI/LiveClin)  

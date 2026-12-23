@@ -13,8 +13,12 @@ tags:
   - "kNN graph"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/one_prompt_fits_all_universal_graph_adaptation_for_pretrained_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Prompt Fits All: Universal Graph Adaptation for Pretrained Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/one_prompt_fits_all_universal_graph_adaptation_for_pretrained_models/](https://papernotes.org/NeurIPS2025/llm_pretraining/one_prompt_fits_all_universal_graph_adaptation_for_pretrained_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.22416](https://arxiv.org/abs/2509.22416)  
 **代码**: [GitHub](https://github.com/hedongxiao-tju/UniPrompt)  

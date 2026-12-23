@@ -15,8 +15,12 @@ tags:
   - "BIG-bench Hard"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/how_reliable_is_language_model_micro-benchmarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Reliable is Language Model Micro-Benchmarking?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/how_reliable_is_language_model_micro-benchmarking/](https://papernotes.org/ICLR2026/llm_evaluation/how_reliable_is_language_model_micro-benchmarking/)  
 **会议**: ICLR2026  
 **arXiv**: [2510.08730](https://arxiv.org/abs/2510.08730)  
 **代码**: [dill-lab/micro-benchmarking-reliability](https://github.com/dill-lab/micro-benchmarking-reliability)  

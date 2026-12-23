@@ -13,8 +13,12 @@ tags:
   - "无训练推理干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/deleaker_dynamic_inference-time_reweighting_for_semantic_leakage_mitigation_in_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeLeaker: Dynamic Inference-Time Reweighting For Semantic Leakage Mitigation in Text-to-Image Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/deleaker_dynamic_inference-time_reweighting_for_semantic_leakage_mitigation_in_t/](https://papernotes.org/ICLR2026/image_generation/deleaker_dynamic_inference-time_reweighting_for_semantic_leakage_mitigation_in_t/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SXirwhrQyc](https://openreview.net/forum?id=SXirwhrQyc)  
 **代码**: [https://venturamor.github.io/DeLeaker](https://venturamor.github.io/DeLeaker)  

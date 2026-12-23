@@ -13,8 +13,12 @@ tags:
   - "概念级遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/align-then-unlearn_embedding_alignment_for_llm_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align-then-Unlearn: Embedding Alignment for LLM Unlearning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/align-then-unlearn_embedding_alignment_for_llm_unlearning/](https://papernotes.org/ICML2025/llm_safety/align-then-unlearn_embedding_alignment_for_llm_unlearning/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.13181](https://arxiv.org/abs/2506.13181)  
 **代码**: [https://github.com/ExplainableML/align-then-unlearn](https://github.com/ExplainableML/align-then-unlearn)  

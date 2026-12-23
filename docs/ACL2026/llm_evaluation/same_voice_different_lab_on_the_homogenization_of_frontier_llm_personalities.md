@@ -13,8 +13,12 @@ tags:
   - "用户体验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/same_voice_different_lab_on_the_homogenization_of_frontier_llm_personalities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Same Voice, Different Lab: On the Homogenization of Frontier LLM Personalities
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/same_voice_different_lab_on_the_homogenization_of_frontier_llm_personalities/](https://papernotes.org/ACL2026/llm_evaluation/same_voice_different_lab_on_the_homogenization_of_frontier_llm_personalities/)  
 **会议**: ACL2026  
 **arXiv**: [2605.02897](https://arxiv.org/abs/2605.02897)  
 **代码**: https://github.com/p3rciv3l/character_elicitation  

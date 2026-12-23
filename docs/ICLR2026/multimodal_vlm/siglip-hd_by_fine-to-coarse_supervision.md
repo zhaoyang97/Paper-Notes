@@ -13,8 +13,12 @@ tags:
   - "特征蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/siglip-hd_by_fine-to-coarse_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SigLIP-HD by Fine-to-Coarse Supervision
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/siglip-hd_by_fine-to-coarse_supervision/](https://papernotes.org/ICLR2026/multimodal_vlm/siglip-hd_by_fine-to-coarse_supervision/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XeLrfKEOZS](https://openreview.net/forum?id=XeLrfKEOZS)  
 **论文**: [OpenReview](https://openreview.net/forum?id=XeLrfKEOZS)  

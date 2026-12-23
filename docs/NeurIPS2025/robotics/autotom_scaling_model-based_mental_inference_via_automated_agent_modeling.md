@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/autotom_scaling_model-based_mental_inference_via_automated_agent_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoToM: Scaling Model-based Mental Inference via Automated Agent Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/autotom_scaling_model-based_mental_inference_via_automated_agent_modeling/](https://papernotes.org/NeurIPS2025/robotics/autotom_scaling_model-based_mental_inference_via_automated_agent_modeling/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.15676](https://arxiv.org/abs/2502.15676)  
 **代码**: 有  

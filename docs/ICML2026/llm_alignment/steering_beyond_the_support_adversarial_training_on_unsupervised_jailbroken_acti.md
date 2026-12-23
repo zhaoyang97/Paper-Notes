@@ -13,8 +13,12 @@ tags:
   - "optimal transport"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/steering_beyond_the_support_adversarial_training_on_unsupervised_jailbroken_acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Beyond the Support: Adversarial Training on Unsupervised Jailbroken Activation Simulation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/steering_beyond_the_support_adversarial_training_on_unsupervised_jailbroken_acti/](https://papernotes.org/ICML2026/llm_alignment/steering_beyond_the_support_adversarial_training_on_unsupervised_jailbroken_acti/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24535](https://arxiv.org/abs/2605.24535)  
 **代码**: 无  

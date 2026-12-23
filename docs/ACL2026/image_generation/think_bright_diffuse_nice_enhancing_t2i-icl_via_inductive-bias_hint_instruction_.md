@@ -13,8 +13,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/image_generation/think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Bright, Diffuse Nice: Enhancing T2I-ICL via Inductive-Bias Hint Instruction and Query Contrastive Decoding
 
+**网页版**: [https://papernotes.org/ACL2026/image_generation/think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_/](https://papernotes.org/ACL2026/image_generation/think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.06169](https://arxiv.org/abs/2601.06169)  
 **代码**: https://github.com/Calendula597/TBDN  

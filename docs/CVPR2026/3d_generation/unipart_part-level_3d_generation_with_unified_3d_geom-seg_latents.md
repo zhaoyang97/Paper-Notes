@@ -13,8 +13,12 @@ tags:
   - "隐式分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/unipart_part-level_3d_generation_with_unified_3d_geom-seg_latents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPart: Part-Level 3D Generation with Unified 3D Geom-Seg Latents
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/unipart_part-level_3d_generation_with_unified_3d_geom-seg_latents/](https://papernotes.org/CVPR2026/3d_generation/unipart_part-level_3d_generation_with_unified_3d_geom-seg_latents/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_UniPart_Part-Level_3D_Generation_with_Unified_3D_Geom-Seg_Latents_CVPR_2026_paper.html)  
 **代码**: 未公开  

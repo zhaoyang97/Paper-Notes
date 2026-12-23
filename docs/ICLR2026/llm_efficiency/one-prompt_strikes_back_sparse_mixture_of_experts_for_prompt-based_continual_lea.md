@@ -13,8 +13,12 @@ tags:
   - "Prefix Tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea/](https://papernotes.org/ICLR2026/llm_efficiency/one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.24483](https://arxiv.org/abs/2509.24483)  
 **代码**: [https://github.com/Minhchuyentoancbn/SMoPE](https://github.com/Minhchuyentoancbn/SMoPE)  

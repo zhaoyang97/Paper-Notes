@@ -13,8 +13,12 @@ tags:
   - "率失真优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/neural_compression_of_3d_meshes_using_sparse_implicit_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Compression of 3D Meshes using Sparse Implicit Representation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/neural_compression_of_3d_meshes_using_sparse_implicit_representation/](https://papernotes.org/ICLR2026/model_compression/neural_compression_of_3d_meshes_using_sparse_implicit_representation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AzsN1qdLwv](https://openreview.net/forum?id=AzsN1qdLwv)  
 **代码**: [https://github.com/yydlmzyz1/SIR-SNC](https://github.com/yydlmzyz1/SIR-SNC)  

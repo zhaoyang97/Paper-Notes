@@ -13,8 +13,12 @@ tags:
   - "biological foundation models"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/tada-bench_a_million-variant_benchmark_for_future-round_discovery_toward_agentic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TadA-Bench: A Million-Variant Benchmark for Future-Round Discovery Toward Agentic Protein Engineering
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/tada-bench_a_million-variant_benchmark_for_future-round_discovery_toward_agentic/](https://papernotes.org/ICML2026/computational_biology/tada-bench_a_million-variant_benchmark_for_future-round_discovery_toward_agentic/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02624](https://arxiv.org/abs/2606.02624)  
 **代码**: 已开源（Hugging Face + GitHub）  

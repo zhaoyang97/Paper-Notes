@@ -13,8 +13,12 @@ tags:
   - "接地综合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/from_ai_reviewers_to_evidence_assistants_quantifying_the_human-ai_responsibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/from_ai_reviewers_to_evidence_assistants_quantifying_the_human-ai_responsibility/](https://papernotes.org/EMNLP2026/llm_reasoning/from_ai_reviewers_to_evidence_assistants_quantifying_the_human-ai_responsibility/)  
 **会议**: EMNLP 2026  
 **Anthology**: [2026.emnlp-main.1296](https://aclanthology.org/2026.emnlp-main.1296/)  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1296.pdf)  

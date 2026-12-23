@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/raven_end-to-end_equivariant_robot_learning_with_rgb_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAVEN: End-to-end Equivariant Robot Learning with RGB Cameras
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/raven_end-to-end_equivariant_robot_learning_with_rgb_cameras/](https://papernotes.org/ICLR2026/robotics/raven_end-to-end_equivariant_robot_learning_with_rgb_cameras/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z8BN7KyaPl](https://openreview.net/forum?id=z8BN7KyaPl)  
 **代码**: https://dmklee.github.io/raven (项目页，承诺录用后开源)  

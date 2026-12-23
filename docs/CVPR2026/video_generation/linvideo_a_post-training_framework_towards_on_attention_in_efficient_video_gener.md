@@ -13,8 +13,12 @@ tags:
   - "distribution matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/linvideo_a_post-training_framework_towards_on_attention_in_efficient_video_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LinVideo: A Post-Training Framework towards O(n) Attention in Efficient Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/linvideo_a_post-training_framework_towards_on_attention_in_efficient_video_gener/](https://papernotes.org/CVPR2026/video_generation/linvideo_a_post-training_framework_towards_on_attention_in_efficient_video_gener/)  
 **会议**: CVPR2026  
 **arXiv**: [2510.08318](https://arxiv.org/abs/2510.08318)  
 **代码**: 无  

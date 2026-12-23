@@ -13,8 +13,12 @@ tags:
   - "双脑架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/homesafe-bench_evaluating_vision-language_models_on_unsafe_action_detection_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HomeSafe-Bench: Evaluating Vision-Language Models on Unsafe Action Detection for Embodied Agents in Household Scenarios
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/homesafe-bench_evaluating_vision-language_models_on_unsafe_action_detection_for_/](https://papernotes.org/CVPR2025/multimodal_vlm/homesafe-bench_evaluating_vision-language_models_on_unsafe_action_detection_for_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.11975](https://arxiv.org/abs/2603.11975)  
 **代码**: 有  

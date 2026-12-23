@@ -13,8 +13,12 @@ tags:
   - "单样本修补"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/safety_at_one_shot_patching_fine-tuned_llms_with_a_single_instance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety at One Shot: Patching Fine-Tuned LLMs with A Single Instance
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/safety_at_one_shot_patching_fine-tuned_llms_with_a_single_instance/](https://papernotes.org/ICLR2026/llm_safety/safety_at_one_shot_patching_fine-tuned_llms_with_a_single_instance/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EyH8Fu3vtZ](https://openreview.net/forum?id=EyH8Fu3vtZ)  
 **代码**: https://github.com/Kevin-Zh-CS/safety-at-one-shot  

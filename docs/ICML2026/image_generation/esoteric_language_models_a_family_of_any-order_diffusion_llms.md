@@ -13,8 +13,12 @@ tags:
   - "混合训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/esoteric_language_models_a_family_of_any-order_diffusion_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Esoteric Language Models: A Family of Any-Order Diffusion LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/esoteric_language_models_a_family_of_any-order_diffusion_llms/](https://papernotes.org/ICML2026/image_generation/esoteric_language_models_a_family_of_any-order_diffusion_llms/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.01928](https://arxiv.org/abs/2506.01928)  
 **代码**: https://s-sahoo.com/Eso-LMs (有)  

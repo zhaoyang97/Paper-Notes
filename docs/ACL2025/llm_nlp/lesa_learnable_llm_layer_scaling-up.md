@@ -13,8 +13,12 @@ tags:
   - "持续预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/lesa_learnable_llm_layer_scaling-up/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LESA: Learnable LLM Layer Scaling-Up
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/lesa_learnable_llm_layer_scaling-up/](https://papernotes.org/ACL2025/llm_nlp/lesa_learnable_llm_layer_scaling-up/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13794](https://arxiv.org/abs/2502.13794)  
 **代码**: [github.com/yangyifei729/LESA](https://github.com/yangyifei729/LESA)  

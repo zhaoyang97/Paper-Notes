@@ -13,8 +13,12 @@ tags:
   - "实景标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Coarse-to-Fine Segmentation of Moveable Parts from Real Images
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/](https://papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/)  
 **会议**: ECCV 2024  
 **arXiv**: [2303.11530](https://arxiv.org/abs/2303.11530)  
 **代码**: 无  

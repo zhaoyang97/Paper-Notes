@@ -15,8 +15,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/context_tokens_are_anchors_understanding_the_repeat_curse_in_dmllms_from_an_info/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context Tokens are Anchors: Understanding the Repeat Curse in dMLLMs from an Information Flow Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/context_tokens_are_anchors_understanding_the_repeat_curse_in_dmllms_from_an_info/](https://papernotes.org/ICLR2026/multimodal_vlm/context_tokens_are_anchors_understanding_the_repeat_curse_in_dmllms_from_an_info/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mOz9jVYxsD](https://openreview.net/forum?id=mOz9jVYxsD)  
 **代码**: [https://github.com/ErikZ719/CoTA](https://github.com/ErikZ719/CoTA)  

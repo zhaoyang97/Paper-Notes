@@ -13,8 +13,12 @@ tags:
   - "标签接地"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning-Based Refinement of Unsupervised Text Clusters with LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/](https://papernotes.org/ACL2026/llm_reasoning/reasoning-based_refinement_of_unsupervised_text_clusters_with_llms/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.07562](https://arxiv.org/abs/2604.07562)  
 **代码**: [GitHub](https://github.com/tunazislam/reasoning-based-refinement-llms-vegan)  

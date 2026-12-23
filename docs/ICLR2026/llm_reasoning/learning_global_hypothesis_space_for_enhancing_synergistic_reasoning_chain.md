@@ -14,8 +14,12 @@ tags:
   - "自洽推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/learning_global_hypothesis_space_for_enhancing_synergistic_reasoning_chain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Global Hypothesis Space for Enhancing Synergistic Reasoning Chain
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/learning_global_hypothesis_space_for_enhancing_synergistic_reasoning_chain/](https://papernotes.org/ICLR2026/llm_reasoning/learning_global_hypothesis_space_for_enhancing_synergistic_reasoning_chain/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9QSWEdHDnT](https://openreview.net/forum?id=9QSWEdHDnT)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Canonical Space"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnimatableDreamer: Text-Guided Non-rigid 3D Model Generation and Reconstruction with Canonical Score Distillation
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/](https://papernotes.org/ECCV2024/3d_generation/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.03795](https://arxiv.org/abs/2312.03795)  
 **代码**: [https://zz7379.github.io/AnimatableDreamer/](https://zz7379.github.io/AnimatableDreamer/)  

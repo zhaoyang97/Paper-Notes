@@ -13,8 +13,12 @@ tags:
   - "配对数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/teethgenerator_a_two-stage_framework_for_paired_pre-_and_post-orthodontic_3d_den/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeethGenerator: A Two-Stage Framework for Paired Pre- and Post-Orthodontic 3D Dental Data Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/teethgenerator_a_two-stage_framework_for_paired_pre-_and_post-orthodontic_3d_den/](https://papernotes.org/ICCV2025/medical_imaging/teethgenerator_a_two-stage_framework_for_paired_pre-_and_post-orthodontic_3d_den/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04685](https://arxiv.org/abs/2507.04685)  
 **代码**: [https://github.com/lcshhh/teeth_generator](https://github.com/lcshhh/teeth_generator)  

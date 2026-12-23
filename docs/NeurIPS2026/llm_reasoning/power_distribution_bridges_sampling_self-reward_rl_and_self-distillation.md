@@ -13,8 +13,12 @@ tags:
   - "分布锐化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/power_distribution_bridges_sampling_self-reward_rl_and_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Power Distribution Bridges Sampling, Self-Reward RL, and Self-Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/power_distribution_bridges_sampling_self-reward_rl_and_self-distillation/](https://papernotes.org/NeurIPS2026/llm_reasoning/power_distribution_bridges_sampling_self-reward_rl_and_self-distillation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.04542](https://arxiv.org/abs/2605.04542)  
 **论文**: [https://arxiv.org/abs/2605.04542](https://arxiv.org/abs/2605.04542) [https://openreview.net/forum?id=AjW8i6kx9F](https://openreview.net/forum?id=AjW8i6kx9F)  

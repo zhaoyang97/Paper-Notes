@@ -13,8 +13,12 @@ tags:
   - "渲染感知 RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/vanim_rendering-aware_sparse_state_modeling_for_structure-preserving_vector_anim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAnim: Rendering-Aware Sparse State Modeling for Structure-Preserving Vector Animation
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/vanim_rendering-aware_sparse_state_modeling_for_structure-preserving_vector_anim/](https://papernotes.org/ICML2026/video_generation/vanim_rendering-aware_sparse_state_modeling_for_structure-preserving_vector_anim/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01517](https://arxiv.org/abs/2605.01517)  
 **代码**: 无（仅项目主页）  

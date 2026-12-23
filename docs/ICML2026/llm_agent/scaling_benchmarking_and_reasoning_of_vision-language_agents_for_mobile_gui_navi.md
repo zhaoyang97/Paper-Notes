@@ -13,8 +13,12 @@ tags:
   - "半在线评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/scaling_benchmarking_and_reasoning_of_vision-language_agents_for_mobile_gui_navi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling, Benchmarking, and Reasoning of Vision-Language Agents for Mobile GUI Navigation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/scaling_benchmarking_and_reasoning_of_vision-language_agents_for_mobile_gui_navi/](https://papernotes.org/ICML2026/llm_agent/scaling_benchmarking_and_reasoning_of_vision-language_agents_for_mobile_gui_navi/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.27134](https://arxiv.org/abs/2605.27134)  
 **代码**: https://github.com/xiaomi-research/guievalkit (有)  

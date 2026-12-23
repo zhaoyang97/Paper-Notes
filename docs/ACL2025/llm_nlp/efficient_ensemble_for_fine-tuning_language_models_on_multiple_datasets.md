@@ -14,8 +14,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/efficient_ensemble_for_fine-tuning_language_models_on_multiple_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Ensemble for Fine-tuning Language Models on Multiple Datasets
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/efficient_ensemble_for_fine-tuning_language_models_on_multiple_datasets/](https://papernotes.org/ACL2025/llm_nlp/efficient_ensemble_for_fine-tuning_language_models_on_multiple_datasets/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21930](https://arxiv.org/abs/2505.21930)  
 **代码**: [https://github.com/VirtuosoResearch/EnsembleLoRA](https://github.com/VirtuosoResearch/EnsembleLoRA)  

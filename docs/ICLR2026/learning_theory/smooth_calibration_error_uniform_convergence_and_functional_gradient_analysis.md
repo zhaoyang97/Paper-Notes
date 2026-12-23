@@ -14,8 +14,12 @@ tags:
   - "梯度提升"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/smooth_calibration_error_uniform_convergence_and_functional_gradient_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smooth Calibration Error: Uniform Convergence and Functional Gradient Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/smooth_calibration_error_uniform_convergence_and_functional_gradient_analysis/](https://papernotes.org/ICLR2026/learning_theory/smooth_calibration_error_uniform_convergence_and_functional_gradient_analysis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qXVmmj8J0T](https://openreview.net/forum?id=qXVmmj8J0T)  
 **代码**: 附录提供实验源代码（理论为主）  

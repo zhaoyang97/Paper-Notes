@@ -14,8 +14,12 @@ tags:
   - "大规模视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/realvlg-r1_a_large-scale_real-world_visual-language_grounding_benchmark_for_robo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealVLG-R1: A Large-Scale Real-World Visual-Language Grounding Benchmark for Robotic Perception and Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/realvlg-r1_a_large-scale_real-world_visual-language_grounding_benchmark_for_robo/](https://papernotes.org/CVPR2026/segmentation/realvlg-r1_a_large-scale_real-world_visual-language_grounding_benchmark_for_robo/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.14880](https://arxiv.org/abs/2603.14880)  
 **代码**: [lif314/RealVLG-R1](https://github.com/lif314/RealVLG-R1)  

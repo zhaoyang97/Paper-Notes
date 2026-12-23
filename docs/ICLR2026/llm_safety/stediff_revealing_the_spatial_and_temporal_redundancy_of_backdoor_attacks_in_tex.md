@@ -13,8 +13,12 @@ tags:
   - "后门检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/stediff_revealing_the_spatial_and_temporal_redundancy_of_backdoor_attacks_in_tex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STEDiff：揭示文生图扩散模型后门攻击中的时空冗余
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/stediff_revealing_the_spatial_and_temporal_redundancy_of_backdoor_attacks_in_tex/](https://papernotes.org/ICLR2026/llm_safety/stediff_revealing_the_spatial_and_temporal_redundancy_of_backdoor_attacks_in_tex/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=O02qsgSUtY](https://openreview.net/forum?id=O02qsgSUtY)  
 **代码**: https://github.com/paoche11/STEDiff  

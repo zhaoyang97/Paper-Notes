@@ -12,8 +12,12 @@ tags:
   - "硬件优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/veda_scalable_video_diffusion_via_distilled_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VEDA: Scalable Video Diffusion via Distilled Sparse Attention
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/veda_scalable_video_diffusion_via_distilled_sparse_attention/](https://papernotes.org/ICML2026/video_generation/veda_scalable_video_diffusion_via_distilled_sparse_attention/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30325](https://arxiv.org/abs/2605.30325)  
 **代码**: 待确认  

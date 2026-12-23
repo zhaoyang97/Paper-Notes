@@ -13,8 +13,12 @@ tags:
   - "特权位姿蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Together: Multi-Robot Cooperative Egocentric Spatial Reasoning with Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/](https://papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18431](https://arxiv.org/abs/2605.18431)  
 **OpenReview**: [https://openreview.net/forum?id=9LAZdtxn3n](https://openreview.net/forum?id=9LAZdtxn3n)  

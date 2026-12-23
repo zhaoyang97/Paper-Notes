@@ -14,8 +14,12 @@ tags:
   - "频率分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/reparameterized_tensor_ring_functional_decomposition_for_multi-dimensional_data_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reparameterized Tensor Ring Functional Decomposition for Multi-Dimensional Data Recovery
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/reparameterized_tensor_ring_functional_decomposition_for_multi-dimensional_data_/](https://papernotes.org/CVPR2026/image_restoration/reparameterized_tensor_ring_functional_decomposition_for_multi-dimensional_data_/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.01034](https://arxiv.org/abs/2603.01034)  
 **代码**: [YangyangXu2002/RepTRFD](https://github.com/YangyangXu2002/RepTRFD)  

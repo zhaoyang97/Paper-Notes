@@ -13,8 +13,12 @@ tags:
   - "隐式正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/can_recommender_systems_teach_themselves_a_recursive_self-improving_framework_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Recommender Systems Teach Themselves? A Recursive Self-Improving Framework with Fidelity Control
 
+**网页版**: [https://papernotes.org/ICML2026/recommender/can_recommender_systems_teach_themselves_a_recursive_self-improving_framework_wi/](https://papernotes.org/ICML2026/recommender/can_recommender_systems_teach_themselves_a_recursive_self-improving_framework_wi/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.15659](https://arxiv.org/abs/2602.15659)  
 **代码**: https://github.com/USTC-StarTeam/RSIR  

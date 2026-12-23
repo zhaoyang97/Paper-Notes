@@ -13,8 +13,12 @@ tags:
   - "互蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/spatial_structure_and_selective_text_jointly_facilitate_image_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Structure and Selective Text Jointly Facilitate Image Clustering
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/spatial_structure_and_selective_text_jointly_facilitate_image_clustering/](https://papernotes.org/ICLR2026/self_supervised/spatial_structure_and_selective_text_jointly_facilitate_image_clustering/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3DOgmfZ2k6](https://openreview.net/forum?id=3DOgmfZ2k6)  
 **代码**: https://zizhjiu.github.io/SATC/ (项目页)  

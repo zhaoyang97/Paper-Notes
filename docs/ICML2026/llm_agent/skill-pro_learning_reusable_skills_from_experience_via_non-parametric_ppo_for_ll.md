@@ -13,8 +13,12 @@ tags:
   - "程序性记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/skill-pro_learning_reusable_skills_from_experience_via_non-parametric_ppo_for_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skill-Pro: Learning Reusable Skills from Experience via Non-Parametric PPO for LLM Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/skill-pro_learning_reusable_skills_from_experience_via_non-parametric_ppo_for_ll/](https://papernotes.org/ICML2026/llm_agent/skill-pro_learning_reusable_skills_from_experience_via_non-parametric_ppo_for_ll/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.01869](https://arxiv.org/abs/2602.01869)  
 **代码**: https://github.com/Miracle1207/Skill-Pro (有)  

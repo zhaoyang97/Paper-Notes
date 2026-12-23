@@ -14,8 +14,12 @@ tags:
   - "联想记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exact Flow Linear Attention: Exact Solution from Continuous-Time Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/](https://papernotes.org/NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.12602](https://arxiv.org/abs/2512.12602)  
 **代码**: [https://github.com/declare-lab/EFLA](https://github.com/declare-lab/EFLA)  

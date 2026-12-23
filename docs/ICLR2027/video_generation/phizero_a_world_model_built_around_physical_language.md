@@ -12,8 +12,12 @@ tags:
   - "离散状态转移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhiZero: A World Model Built Around Physical Language
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/](https://papernotes.org/ICLR2027/video_generation/phizero_a_world_model_built_around_physical_language/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.28624](https://arxiv.org/abs/2607.28624)  
 **OpenReview**: [https://openreview.net/forum?id=7kXAUvQqkf](https://openreview.net/forum?id=7kXAUvQqkf)  

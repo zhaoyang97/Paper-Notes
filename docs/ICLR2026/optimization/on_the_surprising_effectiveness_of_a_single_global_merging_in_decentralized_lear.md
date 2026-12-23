@@ -13,8 +13,12 @@ tags:
   - "收敛分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Surprising Effectiveness of a Single Global Merging in Decentralized Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear/](https://papernotes.org/ICLR2026/optimization/on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zrFnwRHuQo](https://openreview.net/forum?id=zrFnwRHuQo)  
 **代码**: https://github.com/Raiden-Zhu/ICLR-2026-Grokking-in-Decentralized-Learning  

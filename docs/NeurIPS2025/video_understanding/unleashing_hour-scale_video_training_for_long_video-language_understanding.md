@@ -13,8 +13,12 @@ tags:
   - "小时级视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/unleashing_hour-scale_video_training_for_long_video-language_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Hour-Scale Video Training for Long Video-Language Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/unleashing_hour-scale_video_training_for_long_video-language_understanding/](https://papernotes.org/NeurIPS2025/video_understanding/unleashing_hour-scale_video_training_for_long_video-language_understanding/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05332](https://arxiv.org/abs/2506.05332)  
 **代码**: [Project Page](https://videomarathon.github.io/)  

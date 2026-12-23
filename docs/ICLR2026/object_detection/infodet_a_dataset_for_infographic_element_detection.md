@@ -13,8 +13,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/infodet_a_dataset_for_infographic_element_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoDet: A Dataset for Infographic Element Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/infodet_a_dataset_for_infographic_element_detection/](https://papernotes.org/ICLR2026/object_detection/infodet_a_dataset_for_infographic_element_detection/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.17473](https://arxiv.org/abs/2505.17473)  
 **代码**: [https://github.com/InfoDet2025/InfoDet](https://github.com/InfoDet2025/InfoDet)  

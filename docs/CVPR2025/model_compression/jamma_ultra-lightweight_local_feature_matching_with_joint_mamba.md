@@ -13,8 +13,12 @@ tags:
   - "半密集匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/jamma_ultra-lightweight_local_feature_matching_with_joint_mamba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JamMa: Ultra-lightweight Local Feature Matching with Joint Mamba
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/jamma_ultra-lightweight_local_feature_matching_with_joint_mamba/](https://papernotes.org/CVPR2025/model_compression/jamma_ultra-lightweight_local_feature_matching_with_joint_mamba/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.03437](https://arxiv.org/abs/2503.03437)  
 **代码**: [https://leoluxxx.github.io/JamMa-page/](https://leoluxxx.github.io/JamMa-page/)  

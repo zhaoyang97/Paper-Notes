@@ -13,8 +13,12 @@ tags:
   - "零样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/entity_framing_and_role_portrayal_in_the_news/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entity Framing and Role Portrayal in the News
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/entity_framing_and_role_portrayal_in_the_news/](https://papernotes.org/ACL2025/llm_nlp/entity_framing_and_role_portrayal_in_the_news/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14718](https://arxiv.org/abs/2502.14718)  
 **代码**: [数据集页面](https://mbzuai-nlp.github.io/entity-framing/)  

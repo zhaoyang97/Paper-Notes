@@ -13,8 +13,12 @@ tags:
   - "伪标签可靠性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/rosamdepth_robust_self-supervised_depth_estimation_leveraging_segment_anything_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoSAMDepth: Robust Self-supervised Depth Estimation Leveraging Segment Anything Model
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/rosamdepth_robust_self-supervised_depth_estimation_leveraging_segment_anything_m/](https://papernotes.org/CVPR2026/depth_stereo/rosamdepth_robust_self-supervised_depth_estimation_leveraging_segment_anything_m/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_RoSAMDepth_Robust_Self-supervised_Depth_Estimation_Leveraging_Segment_Anything_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/xagao/RoSAMDepth  

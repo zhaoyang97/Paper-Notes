@@ -13,8 +13,12 @@ tags:
   - "non-IID"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/layer-wise_update_aggregation_with_recycling_for_communication-efficient_federat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layer-wise Update Aggregation with Recycling for Communication-Efficient Federated Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/layer-wise_update_aggregation_with_recycling_for_communication-efficient_federat/](https://papernotes.org/NeurIPS2025/optimization/layer-wise_update_aggregation_with_recycling_for_communication-efficient_federat/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.11146](https://arxiv.org/abs/2503.11146)  
 **代码**: [swblaster/FedLUAR](https://github.com/swblaster/FedLUAR)  

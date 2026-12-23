@@ -13,8 +13,12 @@ tags:
   - "双线程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/real-time_reasoning_agents_in_evolving_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Reasoning Agents in Evolving Environments
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/real-time_reasoning_agents_in_evolving_environments/](https://papernotes.org/ICLR2026/llm_agent/real-time_reasoning_agents_in_evolving_environments/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n1AvXiU2lu](https://openreview.net/forum?id=n1AvXiU2lu)  
 **代码**: 待开源（作者承诺论文发表后放出）  

@@ -13,8 +13,12 @@ tags:
   - "图文冲突"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/amps_adaptive_modality_preference_steering_via_functional_entropy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMPS: Adaptive Modality Preference Steering via Functional Entropy
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/amps_adaptive_modality_preference_steering_via_functional_entropy/](https://papernotes.org/NeurIPS2026/multimodal_vlm/amps_adaptive_modality_preference_steering_via_functional_entropy/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.12533](https://arxiv.org/abs/2602.12533)  
 **OpenReview**: [https://openreview.net/forum?id=sebyXeDUnB](https://openreview.net/forum?id=sebyXeDUnB)  

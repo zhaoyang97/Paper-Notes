@@ -13,8 +13,12 @@ tags:
   - "噪声鲁棒生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/mistake-bounded_language_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mistake-Bounded Language Generation
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/mistake-bounded_language_generation/](https://papernotes.org/ICLR2027/learning_theory/mistake-bounded_language_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.10809](https://arxiv.org/abs/2605.10809)  
 **OpenReview**: [https://openreview.net/forum?id=LFdwaKqxJL](https://openreview.net/forum?id=LFdwaKqxJL)  

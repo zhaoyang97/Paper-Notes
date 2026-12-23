@@ -13,8 +13,12 @@ tags:
   - "RGB 视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ov3R: Open-Vocabulary Semantic 3D Reconstruction from RGB Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/](https://papernotes.org/CVPR2026/3d_reconstruction/ov3r_open-vocabulary_semantic_3d_reconstruction_from_rgb_videos/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Ov3R_Open-Vocabulary_Semantic_3D_Reconstruction_from_RGB_Videos_CVPR_2026_paper.html)  
 **代码**: 项目页 https://zorangong.github.io/Ov3R_page/  

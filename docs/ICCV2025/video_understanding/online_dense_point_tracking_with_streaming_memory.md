@@ -13,8 +13,12 @@ tags:
   - "可见性估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/online_dense_point_tracking_with_streaming_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Dense Point Tracking with Streaming Memory
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/online_dense_point_tracking_with_streaming_memory/](https://papernotes.org/ICCV2025/video_understanding/online_dense_point_tracking_with_streaming_memory/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.06471](https://arxiv.org/abs/2503.06471)  
 **代码**: [项目页面](https://dqiaole.github.io/SPOT/)  

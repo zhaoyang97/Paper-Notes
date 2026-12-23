@@ -14,8 +14,12 @@ tags:
   - "灵巧操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/spatial-temporal_aware_visuomotor_diffusion_policy_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial-Temporal Aware Visuomotor Diffusion Policy Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/spatial-temporal_aware_visuomotor_diffusion_policy_learning/](https://papernotes.org/ICCV2025/robotics/spatial-temporal_aware_visuomotor_diffusion_policy_learning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.06710](https://arxiv.org/abs/2507.06710)  
 **代码**: [项目主页](https://ZhenyangLiu.github.io/DP4)  

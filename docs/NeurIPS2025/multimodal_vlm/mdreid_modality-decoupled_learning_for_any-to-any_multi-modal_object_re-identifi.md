@@ -13,8 +13,12 @@ tags:
   - "度量学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/mdreid_modality-decoupled_learning_for_any-to-any_multi-modal_object_re-identifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDReID: Modality-Decoupled Learning for Any-to-Any Multi-Modal Object Re-Identification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/mdreid_modality-decoupled_learning_for_any-to-any_multi-modal_object_re-identifi/](https://papernotes.org/NeurIPS2025/multimodal_vlm/mdreid_modality-decoupled_learning_for_any-to-any_multi-modal_object_re-identifi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23301](https://arxiv.org/abs/2510.23301)  
 **代码**: [GitHub](https://github.com/stone96123/MDReID)  

@@ -12,8 +12,12 @@ tags:
   - "智能体设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/plasticity_as_the_mirror_of_empowerment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plasticity as the Mirror of Empowerment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/plasticity_as_the_mirror_of_empowerment/](https://papernotes.org/NeurIPS2025/others/plasticity_as_the_mirror_of_empowerment/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2505.10361](https://arxiv.org/abs/2505.10361)  
 **代码**: 无  

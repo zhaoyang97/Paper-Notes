@@ -13,8 +13,12 @@ tags:
   - "LLM蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/universal_cross-tokenizer_distillation_via_approximate_likelihood_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Cross-Tokenizer Distillation via Approximate Likelihood Matching
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/universal_cross-tokenizer_distillation_via_approximate_likelihood_matching/](https://papernotes.org/NeurIPS2025/model_compression/universal_cross-tokenizer_distillation_via_approximate_likelihood_matching/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.20083](https://arxiv.org/abs/2503.20083)  
 **代码**: [https://github.com/bminixhofer/tokenkit](https://github.com/bminixhofer/tokenkit)  

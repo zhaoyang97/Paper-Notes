@@ -13,8 +13,12 @@ tags:
   - "subspace intervention"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/exploring_the_translation_mechanism_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring the Translation Mechanism of Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/exploring_the_translation_mechanism_of_large_language_models/](https://papernotes.org/NeurIPS2025/multilingual_mt/exploring_the_translation_mechanism_of_large_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.11806](https://arxiv.org/abs/2502.11806)  
 **代码**: 有（论文附链接）  

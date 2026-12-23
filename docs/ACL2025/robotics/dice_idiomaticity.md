@@ -7,7 +7,12 @@ tags:
   - "机器人"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/robotics/dice_idiomaticity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rolling the DICE on Idiomaticity: How LLMs Fail to Grasp Context
+
+**网页版**: [https://papernotes.org/ACL2025/robotics/dice_idiomaticity/](https://papernotes.org/ACL2025/robotics/dice_idiomaticity/)  
 
 | 信息 | 内容 |
 |------|------|

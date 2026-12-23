@@ -14,8 +14,12 @@ tags:
   - "不完备性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/when_machine_learning_gets_personal_evaluating_prediction_and_explanation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Machine Learning Gets Personal: Evaluating Prediction and Explanation
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/when_machine_learning_gets_personal_evaluating_prediction_and_explanation/](https://papernotes.org/ICLR2026/interpretability/when_machine_learning_gets_personal_evaluating_prediction_and_explanation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.02786](https://arxiv.org/abs/2502.02786)  
 **代码**: 无（UCSB）  

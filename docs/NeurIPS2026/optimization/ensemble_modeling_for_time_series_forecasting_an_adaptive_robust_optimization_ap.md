@@ -13,8 +13,12 @@ tags:
   - "模型漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ensemble Modeling for Time Series Forecasting: an Adaptive Robust Optimization Approach
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/](https://papernotes.org/NeurIPS2026/optimization/ensemble_modeling_for_time_series_forecasting_an_adaptive_robust_optimization_ap/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2304.04308](https://arxiv.org/abs/2304.04308)  
 **代码**: [https://github.com/leobix/hurricast](https://github.com/leobix/hurricast)  

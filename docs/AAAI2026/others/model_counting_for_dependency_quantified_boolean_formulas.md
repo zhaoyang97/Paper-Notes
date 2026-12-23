@@ -12,8 +12,12 @@ tags:
   - "符号可达性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/model_counting_for_dependency_quantified_boolean_formulas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Counting for Dependency Quantified Boolean Formulas
 
+**网页版**: [https://papernotes.org/AAAI2026/others/model_counting_for_dependency_quantified_boolean_formulas/](https://papernotes.org/AAAI2026/others/model_counting_for_dependency_quantified_boolean_formulas/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07337](https://arxiv.org/abs/2511.07337)  
 **代码**: [GitHub](https://github.com/Sat-DQBF/sharp2DQR)  

@@ -11,8 +11,12 @@ tags:
   - "多模态条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/itryon_mastering_interactive_video_virtual_try-on_with_spatial-semantic_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iTryOn: Mastering Interactive Video Virtual Try-On with Spatial-Semantic Guidance
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/itryon_mastering_interactive_video_virtual_try-on_with_spatial-semantic_guidance/](https://papernotes.org/ICML2026/video_generation/itryon_mastering_interactive_video_virtual_try-on_with_spatial-semantic_guidance/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21431](https://arxiv.org/abs/2605.21431)  
 **代码**: 待确认  

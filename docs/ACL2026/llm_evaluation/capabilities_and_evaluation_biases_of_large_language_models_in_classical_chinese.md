@@ -13,8 +13,12 @@ tags:
   - "人机评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/capabilities_and_evaluation_biases_of_large_language_models_in_classical_chinese/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capabilities and Evaluation Biases of Large Language Models in Classical Chinese Poetry Generation: A Case Study on Tang Poetry
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/capabilities_and_evaluation_biases_of_large_language_models_in_classical_chinese/](https://papernotes.org/ACL2026/llm_evaluation/capabilities_and_evaluation_biases_of_large_language_models_in_classical_chinese/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.15313](https://arxiv.org/abs/2510.15313)  
 **代码**: [https://github.com/boleima/Tang-Poetry](https://github.com/boleima/Tang-Poetry)  

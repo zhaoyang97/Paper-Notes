@@ -13,8 +13,12 @@ tags:
   - "技术债"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/evoclaw_evaluating_ai_agents_on_continuous_software_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoClaw: Evaluating AI Agents on Continuous Software Evolution
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/evoclaw_evaluating_ai_agents_on_continuous_software_evolution/](https://papernotes.org/ICML2026/llm_agent/evoclaw_evaluating_ai_agents_on_continuous_software_evolution/)  
 **会议**: ICML2026  
 **arXiv**: [2603.13428](https://arxiv.org/abs/2603.13428)  
 **代码**: https://github.com/EvoClaw-Bench/EvoClaw （含 DeepCommit 流水线、数据集、榜单 evo-claw.com）  

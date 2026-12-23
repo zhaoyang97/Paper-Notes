@@ -13,8 +13,12 @@ tags:
   - "linear least squares"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/semantic_aware_linear_transfer_by_recycling_pre-trained_language_models_for_cros/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Aware Linear Transfer by Recycling Pre-trained Language Models for Cross-Lingual Transfer
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/semantic_aware_linear_transfer_by_recycling_pre-trained_language_models_for_cros/](https://papernotes.org/ACL2025/multilingual_mt/semantic_aware_linear_transfer_by_recycling_pre-trained_language_models_for_cros/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10945](https://arxiv.org/abs/2505.10945)  
 **代码**: 无  

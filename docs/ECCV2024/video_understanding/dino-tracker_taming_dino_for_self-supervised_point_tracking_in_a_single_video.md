@@ -13,8 +13,12 @@ tags:
   - "长程遮挡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/dino-tracker_taming_dino_for_self-supervised_point_tracking_in_a_single_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DINO-Tracker: Taming DINO for Self-Supervised Point Tracking in a Single Video
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/dino-tracker_taming_dino_for_self-supervised_point_tracking_in_a_single_video/](https://papernotes.org/ECCV2024/video_understanding/dino-tracker_taming_dino_for_self-supervised_point_tracking_in_a_single_video/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14548](https://arxiv.org/abs/2403.14548)  
 **代码**: [有](https://dino-tracker.github.io)  

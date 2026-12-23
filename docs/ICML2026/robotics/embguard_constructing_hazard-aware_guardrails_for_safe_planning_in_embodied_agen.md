@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/embguard_constructing_hazard-aware_guardrails_for_safe_planning_in_embodied_agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMBGuard: Constructing Hazard-Aware Guardrails for Safe Planning in Embodied Agents
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/embguard_constructing_hazard-aware_guardrails_for_safe_planning_in_embodied_agen/](https://papernotes.org/ICML2026/robotics/embguard_constructing_hazard-aware_guardrails_for_safe_planning_in_embodied_agen/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30924](https://arxiv.org/abs/2605.30924)  
 **代码**: 论文承诺公开（code/data/models）  

@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/lsa_layer-wise_sparsity_allocation_for_large_language_model_pruning_based_on_min/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LSA: Layer-wise Sparsity Allocation for Large Language Model Pruning Based on Minimal Linear Reconstruction Error
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/lsa_layer-wise_sparsity_allocation_for_large_language_model_pruning_based_on_min/](https://papernotes.org/ICLR2026/model_compression/lsa_layer-wise_sparsity_allocation_for_large_language_model_pruning_based_on_min/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xq3lza5IjN](https://openreview.net/forum?id=xq3lza5IjN)  
 **代码**: [https://github.com/BeiYazi0/LSA](https://github.com/BeiYazi0/LSA)  

@@ -13,8 +13,12 @@ tags:
   - "cross-lingual alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Just Go Parallel: Improving the Multilingual Capabilities of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/](https://papernotes.org/ACL2025/multilingual_mt/just_go_parallel_improving_the_multilingual_capabilities_of_large_language_model/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.13044](https://arxiv.org/abs/2506.13044)  
 **代码**: [nusnlp/just-go-parallel](https://github.com/nusnlp/just-go-parallel)  

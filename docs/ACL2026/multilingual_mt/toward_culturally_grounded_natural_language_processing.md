@@ -13,8 +13,12 @@ tags:
   - "生态有效性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/toward_culturally_grounded_natural_language_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Culturally Grounded Natural Language Processing
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/toward_culturally_grounded_natural_language_processing/](https://papernotes.org/ACL2026/multilingual_mt/toward_culturally_grounded_natural_language_processing/)  
 **会议**: ACL2026  
 **arXiv**: [2603.26013](https://arxiv.org/abs/2603.26013)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "Runge 现象"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/resilphase_plug-and-play_phase_mapping_and_noise-resilient_macro-trajectory_extr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResilPhase: Plug-and-Play Phase Mapping and Noise-Resilient Macro-Trajectory Extrapolation for Diffusion Acceleration
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/resilphase_plug-and-play_phase_mapping_and_noise-resilient_macro-trajectory_extr/](https://papernotes.org/ECCV2026/vlm_efficiency/resilphase_plug-and-play_phase_mapping_and_noise-resilient_macro-trajectory_extr/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.26769](https://arxiv.org/abs/2606.26769)  
 **代码**: [https://github.com/zqc214/ResilPhase](https://github.com/zqc214/ResilPhase)  

@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Average Precision for Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/](https://papernotes.org/ICLR2027/self_supervised/global_average_precision_for_representation_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.09863](https://arxiv.org/abs/2610.09863)  
 **OpenReview**: [https://openreview.net/forum?id=AsDkLi7mAk](https://openreview.net/forum?id=AsDkLi7mAk)  

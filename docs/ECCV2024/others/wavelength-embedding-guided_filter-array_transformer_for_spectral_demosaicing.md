@@ -12,8 +12,12 @@ tags:
   - "多光谱成像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/wavelength-embedding-guided_filter-array_transformer_for_spectral_demosaicing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wavelength-Embedding-guided Filter-Array Transformer for Spectral Demosaicing
 
+**网页版**: [https://papernotes.org/ECCV2024/others/wavelength-embedding-guided_filter-array_transformer_for_spectral_demosaicing/](https://papernotes.org/ECCV2024/others/wavelength-embedding-guided_filter-array_transformer_for_spectral_demosaicing/)  
 **会议**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/02182.pdf)
 **代码**: 无  

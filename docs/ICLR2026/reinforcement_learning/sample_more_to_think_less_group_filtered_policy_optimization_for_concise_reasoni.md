@@ -13,8 +13,12 @@ tags:
   - "推理长度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/sample_more_to_think_less_group_filtered_policy_optimization_for_concise_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample More to Think Less: Group Filtered Policy Optimization for Concise Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/sample_more_to_think_less_group_filtered_policy_optimization_for_concise_reasoni/](https://papernotes.org/ICLR2026/reinforcement_learning/sample_more_to_think_less_group_filtered_policy_optimization_for_concise_reasoni/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UKOqoULbZS](https://openreview.net/forum?id=UKOqoULbZS)  
 **代码**: 无  

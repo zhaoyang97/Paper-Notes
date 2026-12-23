@@ -14,8 +14,12 @@ tags:
   - "语言层级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/far_from_the_shallow_brain-predictive_reasoning_embedding_through_residual_disen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Far from the Shallow: Brain-Predictive Reasoning Embedding through Residual Disentanglement
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/far_from_the_shallow_brain-predictive_reasoning_embedding_through_residual_disen/](https://papernotes.org/NeurIPS2025/interpretability/far_from_the_shallow_brain-predictive_reasoning_embedding_through_residual_disen/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22860](https://arxiv.org/abs/2510.22860)  
 **代码**: 有（论文注脚链接）  

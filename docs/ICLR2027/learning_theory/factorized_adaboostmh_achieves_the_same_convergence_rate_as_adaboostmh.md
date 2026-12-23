@@ -13,8 +13,12 @@ tags:
   - "收敛速率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/factorized_adaboostmh_achieves_the_same_convergence_rate_as_adaboostmh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factorized AdaBoost.MH Achieves the Same Convergence Rate as AdaBoost.MH
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/factorized_adaboostmh_achieves_the_same_convergence_rate_as_adaboostmh/](https://papernotes.org/ICLR2027/learning_theory/factorized_adaboostmh_achieves_the_same_convergence_rate_as_adaboostmh/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.01091](https://arxiv.org/abs/2608.01091)  
 **OpenReview**: [https://openreview.net/forum?id=a13x7esw55](https://openreview.net/forum?id=a13x7esw55)  

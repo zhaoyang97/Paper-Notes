@@ -13,8 +13,12 @@ tags:
   - "self-referential"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/a_selfimproving_coding_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Self-Improving Coding Agent
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/a_selfimproving_coding_agent/](https://papernotes.org/NeurIPS2025/code_intelligence/a_selfimproving_coding_agent/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.15228](https://arxiv.org/abs/2504.15228)  
 **代码**: [https://github.com/MaximeRobeyns/self_improving_coding_agent](https://github.com/MaximeRobeyns/self_improving_coding_agent)  

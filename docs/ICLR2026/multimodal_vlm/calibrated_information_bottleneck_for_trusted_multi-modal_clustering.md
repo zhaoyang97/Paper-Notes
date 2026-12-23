@@ -13,8 +13,12 @@ tags:
   - "可信聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/calibrated_information_bottleneck_for_trusted_multi-modal_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibrated Information Bottleneck for Trusted Multi-modal Clustering
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/calibrated_information_bottleneck_for_trusted_multi-modal_clustering/](https://papernotes.org/ICLR2026/multimodal_vlm/calibrated_information_bottleneck_for_trusted_multi-modal_clustering/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iedlZOdI0d](https://openreview.net/forum?id=iedlZOdI0d)  
 **代码**: https://shizhehu.github.io/  

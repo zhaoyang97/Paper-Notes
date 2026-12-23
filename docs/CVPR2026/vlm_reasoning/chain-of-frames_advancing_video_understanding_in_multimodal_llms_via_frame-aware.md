@@ -13,8 +13,12 @@ tags:
   - "InternVL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-frames_advancing_video_understanding_in_multimodal_llms_via_frame-aware/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Frames: Advancing Video Understanding in Multimodal LLMs via Frame-Aware Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-frames_advancing_video_understanding_in_multimodal_llms_via_frame-aware/](https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-frames_advancing_video_understanding_in_multimodal_llms_via_frame-aware/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ghazanfari_Chain-of-Frames_Advancing_Video_Understanding_in_Multimodal_LLMs_via_Frame-Aware_Reasoning_CVPR_2026_paper.html)  
 **代码**: 未公开（⚠️ 论文未给出仓库链接）  

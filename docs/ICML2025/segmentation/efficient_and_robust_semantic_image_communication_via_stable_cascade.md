@@ -13,8 +13,12 @@ tags:
   - "信道鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/efficient_and_robust_semantic_image_communication_via_stable_cascade/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient and Robust Semantic Image Communication via Stable Cascade
 
+**网页版**: [https://papernotes.org/ICML2025/segmentation/efficient_and_robust_semantic_image_communication_via_stable_cascade/](https://papernotes.org/ICML2025/segmentation/efficient_and_robust_semantic_image_communication_via_stable_cascade/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.17416](https://arxiv.org/abs/2507.17416)  
 **代码**: [GitHub](https://github.com/abilalk02/SC-SIC)  

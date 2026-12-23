@@ -13,8 +13,12 @@ tags:
   - "LLM evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/logical_forms_complement_probability_in_understanding_language_model_and_human_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Logical Forms Complement Probability in Understanding Language Model (and Human) Performance
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/logical_forms_complement_probability_in_understanding_language_model_and_human_p/](https://papernotes.org/ACL2025/llm_nlp/logical_forms_complement_probability_in_understanding_language_model_and_human_p/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.09589](https://arxiv.org/abs/2502.09589)  
 **代码**: —  

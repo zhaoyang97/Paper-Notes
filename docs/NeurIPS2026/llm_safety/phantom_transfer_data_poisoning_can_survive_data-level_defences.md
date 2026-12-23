@@ -12,8 +12,12 @@ tags:
 - 模型审计
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phantom Transfer: Data Poisoning Can Survive Data-Level Defences
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/](https://papernotes.org/NeurIPS2026/llm_safety/phantom_transfer_data_poisoning_can_survive_data-level_defences/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.04899](https://arxiv.org/abs/2602.04899)  
 **OpenReview**: [https://openreview.net/forum?id=uqYXmNMqRZ](https://openreview.net/forum?id=uqYXmNMqRZ)  

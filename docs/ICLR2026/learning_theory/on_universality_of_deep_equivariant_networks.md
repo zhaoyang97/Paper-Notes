@@ -14,8 +14,12 @@ tags:
   - "逐分量分离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Universality of Deep Equivariant Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks/](https://papernotes.org/ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q2D1PI6zY1](https://openreview.net/forum?id=Q2D1PI6zY1)  
 **代码**: 无（纯理论论文，无实验代码）  

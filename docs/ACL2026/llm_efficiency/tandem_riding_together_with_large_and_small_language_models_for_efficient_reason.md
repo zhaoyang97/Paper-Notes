@@ -13,8 +13,12 @@ tags:
   - "成本感知路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/tandem_riding_together_with_large_and_small_language_models_for_efficient_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tandem: Riding Together with Large and Small Language Models for Efficient Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/tandem_riding_together_with_large_and_small_language_models_for_efficient_reason/](https://papernotes.org/ACL2026/llm_efficiency/tandem_riding_together_with_large_and_small_language_models_for_efficient_reason/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.23623](https://arxiv.org/abs/2604.23623)  
 **代码**: https://github.com/Applied-Machine-Learning-Lab/ACL2026_Tandem  

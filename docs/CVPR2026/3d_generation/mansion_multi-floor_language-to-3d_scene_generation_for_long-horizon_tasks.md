@@ -13,8 +13,12 @@ tags:
   - "多智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/mansion_multi-floor_language-to-3d_scene_generation_for_long-horizon_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MANSION: Multi-floor Language-to-3D Scene Generation for Long-horizon Tasks
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/mansion_multi-floor_language-to-3d_scene_generation_for_long-horizon_tasks/](https://papernotes.org/CVPR2026/3d_generation/mansion_multi-floor_language-to-3d_scene_generation_for_long-horizon_tasks/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Che_MANSION_Multi-floor_lANguage-to-3D_Scene_generatIOn_for_loNg-horizon_tasks_CVPR_2026_paper.html)  
 **代码**: 项目主页（Mansion Webpage，论文中给出链接，⚠️ 具体仓库地址以原文为准）  

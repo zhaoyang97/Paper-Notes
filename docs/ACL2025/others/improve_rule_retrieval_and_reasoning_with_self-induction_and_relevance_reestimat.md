@@ -12,8 +12,12 @@ tags:
   - "LLM推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/improve_rule_retrieval_and_reasoning_with_self-induction_and_relevance_reestimat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improve Rule Retrieval and Reasoning with Self-Induction and Relevance ReEstimate
 
+**网页版**: [https://papernotes.org/ACL2025/others/improve_rule_retrieval_and_reasoning_with_self-induction_and_relevance_reestimat/](https://papernotes.org/ACL2025/others/improve_rule_retrieval_and_reasoning_with_self-induction_and_relevance_reestimat/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10870](https://arxiv.org/abs/2505.10870)  
 **代码**: 无  

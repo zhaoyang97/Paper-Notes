@@ -14,8 +14,12 @@ tags:
   - "QR 分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/feature_compression_is_the_root_cause_of_adversarial_fragility_in_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feature Compression is the Root Cause of Adversarial Fragility in Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/feature_compression_is_the_root_cause_of_adversarial_fragility_in_neural_network/](https://papernotes.org/ICLR2026/learning_theory/feature_compression_is_the_root_cause_of_adversarial_fragility_in_neural_network/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UYM3yaiUX9](https://openreview.net/forum?id=UYM3yaiUX9)  
 **代码**: 未公开  

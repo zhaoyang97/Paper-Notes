@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADen: Adaptive Density Representations for Sparse-view Camera Pose Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/](https://papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.09042](https://arxiv.org/abs/2408.09042)  
 **领域**: 3D视觉 / 相机位姿估计  

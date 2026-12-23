@@ -13,8 +13,12 @@ tags:
   - "安全评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/strategic_obfuscation_of_deceptive_reasoning_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strategic Obfuscation of Deceptive Reasoning in Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/strategic_obfuscation_of_deceptive_reasoning_in_language_models/](https://papernotes.org/ICLR2026/llm_safety/strategic_obfuscation_of_deceptive_reasoning_in_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=It2Nwp7QSy](https://openreview.net/forum?id=It2Nwp7QSy)  
 **领域**: AI 安全 / LLM 推理可解释性  

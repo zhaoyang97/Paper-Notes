@@ -13,8 +13,12 @@ tags:
   - "双语评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/orchestrationbench_llm-driven_agentic_planning_and_tool_use_in_multi-domain_scen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrchestrationBench: LLM-Driven Agentic Planning and Tool Use in Multi-Domain Scenarios
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/orchestrationbench_llm-driven_agentic_planning_and_tool_use_in_multi-domain_scen/](https://papernotes.org/ICLR2026/llm_agent/orchestrationbench_llm-driven_agentic_planning_and_tool_use_in_multi-domain_scen/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Oljnxmf4pc](https://openreview.net/forum?id=Oljnxmf4pc)  
 **代码**: https://github.com/kakao/OrchestrationBench  

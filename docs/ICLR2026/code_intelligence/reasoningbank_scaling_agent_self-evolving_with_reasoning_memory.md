@@ -13,8 +13,12 @@ tags:
   - "经验学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/reasoningbank_scaling_agent_self-evolving_with_reasoning_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/reasoningbank_scaling_agent_self-evolving_with_reasoning_memory/](https://papernotes.org/ICLR2026/code_intelligence/reasoningbank_scaling_agent_self-evolving_with_reasoning_memory/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25140](https://arxiv.org/abs/2509.25140)  
 **代码**: [google-research/reasoning-bank](https://github.com/google-research/reasoning-bank)  

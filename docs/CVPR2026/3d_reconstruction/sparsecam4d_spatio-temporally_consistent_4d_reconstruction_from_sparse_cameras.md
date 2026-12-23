@@ -13,8 +13,12 @@ tags:
   - "动态场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sparsecam4d_spatio-temporally_consistent_4d_reconstruction_from_sparse_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseCam4D: Spatio-Temporally Consistent 4D Reconstruction from Sparse Cameras
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sparsecam4d_spatio-temporally_consistent_4d_reconstruction_from_sparse_cameras/](https://papernotes.org/CVPR2026/3d_reconstruction/sparsecam4d_spatio-temporally_consistent_4d_reconstruction_from_sparse_cameras/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26481](https://arxiv.org/abs/2603.26481)  
 **代码**: [https://inspatio.github.io/sparse-cam4d/](https://inspatio.github.io/sparse-cam4d/)  

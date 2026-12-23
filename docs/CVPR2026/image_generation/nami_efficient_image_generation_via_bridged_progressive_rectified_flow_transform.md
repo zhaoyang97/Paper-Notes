@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/nami_efficient_image_generation_via_bridged_progressive_rectified_flow_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NAMI: Efficient Image Generation via Bridged Progressive Rectified Flow Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/nami_efficient_image_generation_via_bridged_progressive_rectified_flow_transform/](https://papernotes.org/CVPR2026/image_generation/nami_efficient_image_generation_via_bridged_progressive_rectified_flow_transform/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_NAMI_Efficient_Image_Generation_via_Bridged_Progressive_Rectified_Flow_Transformers_CVPR_2026_paper.html)  
 **代码**: 未提及  

@@ -13,8 +13,12 @@ tags:
   - "代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/coda_agentic_systems_for_collaborative_data_visualization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoDA: Agentic Systems for Collaborative Data Visualization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/coda_agentic_systems_for_collaborative_data_visualization/](https://papernotes.org/ICLR2026/llm_agent/coda_agentic_systems_for_collaborative_data_visualization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=M4RKeHIAxw](https://openreview.net/forum?id=M4RKeHIAxw)  
 **项目页**: [https://coda-agent.github.io/CoDA/](https://coda-agent.github.io/CoDA/)  

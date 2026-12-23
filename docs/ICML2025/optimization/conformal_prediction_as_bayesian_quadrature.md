@@ -13,8 +13,12 @@ tags:
   - "分布无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/conformal_prediction_as_bayesian_quadrature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Prediction as Bayesian Quadrature
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/conformal_prediction_as_bayesian_quadrature/](https://papernotes.org/ICML2025/optimization/conformal_prediction_as_bayesian_quadrature/)  
 **会议**: ICML 2025 Oral  
 **arXiv**: [2502.13228](https://arxiv.org/abs/2502.13228)  
 **代码**: 无  

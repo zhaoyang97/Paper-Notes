@@ -13,8 +13,12 @@ tags:
   - "多Agent讨论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/compileagent_automated_real-world_repo-level_compilation_with_tool-integrated_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompileAgent: Automated Real-World Repo-Level Compilation with Tool-Integrated LLM-based Agent System
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/compileagent_automated_real-world_repo-level_compilation_with_tool-integrated_ll/](https://papernotes.org/ACL2025/code_intelligence/compileagent_automated_real-world_repo-level_compilation_with_tool-integrated_ll/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.04254](https://arxiv.org/abs/2505.04254)  
 **代码**: 无  

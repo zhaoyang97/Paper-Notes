@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/nautilus_locality-aware_autoencoder_for_scalable_mesh_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nautilus: Locality-aware Autoencoder for Scalable Mesh Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/nautilus_locality-aware_autoencoder_for_scalable_mesh_generation/](https://papernotes.org/ICCV2025/3d_generation/nautilus_locality-aware_autoencoder_for_scalable_mesh_generation/)  
 **会议**: ICCV2025  
 **arXiv**: [2501.14317](https://arxiv.org/abs/2501.14317)  
 **代码**: -  

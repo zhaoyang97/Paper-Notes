@@ -12,8 +12,12 @@ tags:
   - "视觉风格化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiEI: A Universal Framework for Generating High-quality Emerging Images from Natural Images
 
+**网页版**: [https://papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/](https://papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 其他  

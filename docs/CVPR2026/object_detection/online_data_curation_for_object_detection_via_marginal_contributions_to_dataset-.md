@@ -12,8 +12,12 @@ tags:
   - "即插即用采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/online_data_curation_for_object_detection_via_marginal_contributions_to_dataset-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Data Curation for Object Detection via Marginal Contributions to Dataset-level Average Precision
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/online_data_curation_for_object_detection_via_marginal_contributions_to_dataset-/](https://papernotes.org/CVPR2026/object_detection/online_data_curation_for_object_detection_via_marginal_contributions_to_dataset-/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Online_Data_Curation_for_Object_Detection_via_Marginal_Contributions_to_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -14,8 +14,12 @@ tags:
   - "全局最优解构造"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/composing_global_solutions_to_reasoning_tasks_via_algebraic_objects_in_neural_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composing Global Solutions to Reasoning Tasks via Algebraic Objects in Neural Nets
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/composing_global_solutions_to_reasoning_tasks_via_algebraic_objects_in_neural_ne/](https://papernotes.org/NeurIPS2025/optimization/composing_global_solutions_to_reasoning_tasks_via_algebraic_objects_in_neural_ne/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.01779](https://arxiv.org/abs/2410.01779)  
 **代码**: [facebookresearch/luckmatters](https://github.com/facebookresearch/luckmatters/tree/yuandong3/ssl/real-dataset)  

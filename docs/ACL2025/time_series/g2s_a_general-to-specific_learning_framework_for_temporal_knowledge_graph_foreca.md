@@ -13,8 +13,12 @@ tags:
   - "知识解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/time_series/g2s_a_general-to-specific_learning_framework_for_temporal_knowledge_graph_foreca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G2S: A General-to-Specific Learning Framework for Temporal Knowledge Graph Forecasting with Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/time_series/g2s_a_general-to-specific_learning_framework_for_temporal_knowledge_graph_foreca/](https://papernotes.org/ACL2025/time_series/g2s_a_general-to-specific_learning_framework_for_temporal_knowledge_graph_foreca/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00445](https://arxiv.org/abs/2506.00445)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "注意力掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/contextgen_contextual_layout_anchoring_for_identity-consistent_multi-instance_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ContextGen: Contextual Layout Anchoring for Identity-Consistent Multi-Instance Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/contextgen_contextual_layout_anchoring_for_identity-consistent_multi-instance_ge/](https://papernotes.org/ICLR2026/image_generation/contextgen_contextual_layout_anchoring_for_identity-consistent_multi-instance_ge/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wEuWyQnLY5](https://openreview.net/forum?id=wEuWyQnLY5)  
 **代码**: https://github.com/nenhang/ContextGen  

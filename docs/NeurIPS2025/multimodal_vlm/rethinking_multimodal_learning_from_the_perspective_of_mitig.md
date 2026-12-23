@@ -12,8 +12,12 @@ tags:
   - "adaptive classifier assignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/rethinking_multimodal_learning_from_the_perspective_of_mitig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Multimodal Learning from the Perspective of Mitigating Classification Ability Disproportion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/rethinking_multimodal_learning_from_the_perspective_of_mitig/](https://papernotes.org/NeurIPS2025/multimodal_vlm/rethinking_multimodal_learning_from_the_perspective_of_mitig/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.20120](https://arxiv.org/abs/2502.20120)  
 **代码**: [https://github.com/njustkmg/NeurIPS25-AUG](https://github.com/njustkmg/NeurIPS25-AUG)  

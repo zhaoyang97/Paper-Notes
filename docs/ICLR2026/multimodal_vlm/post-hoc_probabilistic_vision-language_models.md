@@ -13,8 +13,12 @@ tags:
   - "主动学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/post-hoc_probabilistic_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-hoc Probabilistic Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/post-hoc_probabilistic_vision-language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/post-hoc_probabilistic_vision-language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2412.06014](https://arxiv.org/abs/2412.06014)  
 **代码**: 有（Project page）  

@@ -13,8 +13,12 @@ tags:
   - "本构混合专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeformMaster: An Interactive Physics-Neural World Model for Deformable Objects from Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/](https://papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09586](https://arxiv.org/abs/2605.09586)  
 **领域**: 机器人  

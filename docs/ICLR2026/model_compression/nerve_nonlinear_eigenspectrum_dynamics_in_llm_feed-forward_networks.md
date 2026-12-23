@@ -13,8 +13,12 @@ tags:
   - "频谱诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/nerve_nonlinear_eigenspectrum_dynamics_in_llm_feed-forward_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NerVE: Nonlinear Eigenspectrum Dynamics in LLM Feed-Forward Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/nerve_nonlinear_eigenspectrum_dynamics_in_llm_feed-forward_networks/](https://papernotes.org/ICLR2026/model_compression/nerve_nonlinear_eigenspectrum_dynamics_in_llm_feed-forward_networks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.06922](https://arxiv.org/abs/2603.06922)  
 **代码**: [项目主页](https://nerve-eigenspectrum.github.io/)  

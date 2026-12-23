@@ -13,8 +13,12 @@ tags:
   - "语义泄漏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/make_it_sing_analyzing_semantic_invariants_in_classifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Make it SING: Analyzing Semantic Invariants in Classifiers
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/make_it_sing_analyzing_semantic_invariants_in_classifiers/](https://papernotes.org/CVPR2026/interpretability/make_it_sing_analyzing_semantic_invariants_in_classifiers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yadid_Make_it_SING_Analyzing_Semantic_Invariants_in_Classifiers_CVPR_2026_paper.html)  
 **代码**: https://tinyurl.com/githubSING  

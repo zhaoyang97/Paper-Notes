@@ -15,8 +15,12 @@ tags:
   - "路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/multi-action_self-improvement_for_neural_combinatorial_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Action Self-Improvement for Neural Combinatorial Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/multi-action_self-improvement_for_neural_combinatorial_optimization/](https://papernotes.org/ICLR2026/optimization/multi-action_self-improvement_for_neural_combinatorial_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6KrETIaOYD](https://openreview.net/forum?id=6KrETIaOYD)  
 **代码**: [https://github.com/LTluttmann/macsim](https://github.com/LTluttmann/macsim)  

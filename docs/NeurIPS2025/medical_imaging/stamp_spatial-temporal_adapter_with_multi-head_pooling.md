@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/stamp_spatial-temporal_adapter_with_multi-head_pooling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAMP: Spatial-Temporal Adapter with Multi-Head Pooling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/stamp_spatial-temporal_adapter_with_multi-head_pooling/](https://papernotes.org/NeurIPS2025/medical_imaging/stamp_spatial-temporal_adapter_with_multi-head_pooling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10848](https://arxiv.org/abs/2511.10848)  
 **代码**: [https://github.com/autonlab/STAMP](https://github.com/autonlab/STAMP)  

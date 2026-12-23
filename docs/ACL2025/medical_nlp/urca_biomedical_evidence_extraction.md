@@ -13,8 +13,12 @@ tags:
   - "forest plot"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/urca_biomedical_evidence_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query-driven Document-level Scientific Evidence Extraction from Biomedical Studies
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/urca_biomedical_evidence_extraction/](https://papernotes.org/ACL2025/medical_nlp/urca_biomedical_evidence_extraction/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.06186](https://arxiv.org/abs/2505.06186)  
 **代码**: 待公开  

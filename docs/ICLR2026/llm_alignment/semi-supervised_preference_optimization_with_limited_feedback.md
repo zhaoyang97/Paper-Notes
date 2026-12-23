@@ -13,8 +13,12 @@ tags:
   - "数据效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/semi-supervised_preference_optimization_with_limited_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-Supervised Preference Optimization with Limited Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/semi-supervised_preference_optimization_with_limited_feedback/](https://papernotes.org/ICLR2026/llm_alignment/semi-supervised_preference_optimization_with_limited_feedback/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ghwxbTx7do](https://openreview.net/forum?id=ghwxbTx7do)  
 **代码**: https://github.com/MLAI-Yonsei/SSPO  

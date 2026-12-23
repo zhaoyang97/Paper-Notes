@@ -13,8 +13,12 @@ tags:
   - "非自回归采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/edit-based_flow_matching_for_temporal_point_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit-Based Flow Matching for Temporal Point Processes
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/edit-based_flow_matching_for_temporal_point_processes/](https://papernotes.org/ICLR2026/image_generation/edit-based_flow_matching_for_temporal_point_processes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FNf9IV1P2L](https://openreview.net/forum?id=FNf9IV1P2L)  
 **论文**: [OpenReview Forum](https://openreview.net/forum?id=FNf9IV1P2L)  

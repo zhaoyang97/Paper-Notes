@@ -13,8 +13,12 @@ tags:
   - "科学文献组织"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/taxoadapt_aligning_llm-based_multidimensional_taxonomy_construction_to_evolving_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaxoAdapt: Aligning LLM-Based Multidimensional Taxonomy Construction to Evolving Research Corpora
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/taxoadapt_aligning_llm-based_multidimensional_taxonomy_construction_to_evolving_/](https://papernotes.org/ACL2025/llm_nlp/taxoadapt_aligning_llm-based_multidimensional_taxonomy_construction_to_evolving_/)  
 **会议**: ACL2025  
 **arXiv**: [2506.10737](https://arxiv.org/abs/2506.10737)  
 **代码**: [pkargupta/taxoadapt](https://github.com/pkargupta/taxoadapt)  

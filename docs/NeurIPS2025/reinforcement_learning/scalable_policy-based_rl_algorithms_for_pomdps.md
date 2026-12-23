@@ -13,8 +13,12 @@ tags:
   - "Linear Function Approximation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/scalable_policy-based_rl_algorithms_for_pomdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Policy-Based RL Algorithms for POMDPs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/scalable_policy-based_rl_algorithms_for_pomdps/](https://papernotes.org/NeurIPS2025/reinforcement_learning/scalable_policy-based_rl_algorithms_for_pomdps/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.06540](https://arxiv.org/abs/2510.06540)  
 **代码**: 无  

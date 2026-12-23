@@ -13,8 +13,12 @@ tags:
   - "双分支流模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RelaxFlow: Text-Driven Amodal 3D Generation
 
+**网页版**: [https://papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/](https://papernotes.org/ICML2026/3d_generation/relaxflow_text-driven_amodal_3d_generation/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2603.05425](https://arxiv.org/abs/2603.05425)  
 **代码**: https://github.com/viridityzhu/RelaxFlow  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/mosaic_multi-subject_personalized_generation_via_correspondence-aware_alignment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOSAIC: Multi-Subject Personalized Generation via Correspondence-Aware Alignment and Disentanglement
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/mosaic_multi-subject_personalized_generation_via_correspondence-aware_alignment_/](https://papernotes.org/ICLR2026/image_generation/mosaic_multi-subject_personalized_generation_via_correspondence-aware_alignment_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7AH0y1OtnC](https://openreview.net/forum?id=7AH0y1OtnC)  
 **代码**: [https://github.com/bytedance-fanqie-ai/MOSAIC](https://github.com/bytedance-fanqie-ai/MOSAIC)  

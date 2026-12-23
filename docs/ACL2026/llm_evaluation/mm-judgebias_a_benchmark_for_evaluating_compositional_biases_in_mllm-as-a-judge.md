@@ -13,8 +13,12 @@ tags:
   - "Bias-Conformity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/mm-judgebias_a_benchmark_for_evaluating_compositional_biases_in_mllm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-JudgeBias: A Benchmark for Evaluating Compositional Biases in MLLM-as-a-Judge
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/mm-judgebias_a_benchmark_for_evaluating_compositional_biases_in_mllm-as-a-judge/](https://papernotes.org/ACL2026/llm_evaluation/mm-judgebias_a_benchmark_for_evaluating_compositional_biases_in_mllm-as-a-judge/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18164](https://arxiv.org/abs/2604.18164)  
 **代码**: 论文 project page + GitHub（abstract 中标注）  

@@ -12,8 +12,12 @@ tags:
   - "检测器无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/portable_active_learning_for_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Portable Active Learning for Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/portable_active_learning_for_object_detection/](https://papernotes.org/CVPR2026/object_detection/portable_active_learning_for_object_detection/)  
 **会议**: CVPR 2026 (Highlight)  
 **arXiv**: [2605.10349](https://arxiv.org/abs/2605.10349)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "高效序列建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/native_hybrid_attention_for_efficient_sequence_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Native Hybrid Attention for Efficient Sequence Modeling
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/native_hybrid_attention_for_efficient_sequence_modeling/](https://papernotes.org/ACL2026/llm_efficiency/native_hybrid_attention_for_efficient_sequence_modeling/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.07019](https://arxiv.org/abs/2510.07019)  
 **代码**: [GitHub](https://github.com/JusenD/NHA)  

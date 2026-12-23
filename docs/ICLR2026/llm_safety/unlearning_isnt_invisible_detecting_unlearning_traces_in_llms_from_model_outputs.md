@@ -13,8 +13,12 @@ tags:
   - "逆向工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/unlearning_isnt_invisible_detecting_unlearning_traces_in_llms_from_model_outputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlearning Isn't Invisible: Detecting Unlearning Traces in LLMs from Model Outputs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/unlearning_isnt_invisible_detecting_unlearning_traces_in_llms_from_model_outputs/](https://papernotes.org/ICLR2026/llm_safety/unlearning_isnt_invisible_detecting_unlearning_traces_in_llms_from_model_outputs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bqEnnzfhBZ](https://openreview.net/forum?id=bqEnnzfhBZ)  
 **代码**: https://github.com/OPTML-Group/Unlearn-Trace  

@@ -13,8 +13,12 @@ tags:
   - "score-based生成模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/kuramoto_orientation_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kuramoto Orientation Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/kuramoto_orientation_diffusion_models/](https://papernotes.org/NeurIPS2025/image_generation/kuramoto_orientation_diffusion_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15328](https://arxiv.org/abs/2509.15328)  
 **代码**: [GitHub](https://github.com/KingJamesSong/OrientationDiffusion)  

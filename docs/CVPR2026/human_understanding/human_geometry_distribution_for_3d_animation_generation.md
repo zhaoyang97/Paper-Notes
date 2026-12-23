@@ -13,8 +13,12 @@ tags:
   - "服装动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Geometry Distribution for 3D Animation Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/](https://papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Human_Geometry_Distribution_for_3D_Animation_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  

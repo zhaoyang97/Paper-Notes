@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/katfishnet_detecting_llm-generated_korean_text_through_linguistic_feature_analys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KatFishNet: Detecting LLM-Generated Korean Text through Linguistic Feature Analysis
 
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/katfishnet_detecting_llm-generated_korean_text_through_linguistic_feature_analys/](https://papernotes.org/ACL2025/aigc_detection/katfishnet_detecting_llm-generated_korean_text_through_linguistic_feature_analys/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.00032](https://arxiv.org/abs/2503.00032)  
 **代码**: [GitHub](https://github.com/Shinwoo-Park/detecting_llm_generated_korean_text_through_linguistic_analysis)  

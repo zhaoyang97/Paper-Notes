@@ -12,8 +12,12 @@ tags:
   - "学术诚信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/plagiarism_ai_generated_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All That Glitters is Not Novel: Plagiarism in AI Generated Research
 
+**网页版**: [https://papernotes.org/ACL2025/others/plagiarism_ai_generated_research/](https://papernotes.org/ACL2025/others/plagiarism_ai_generated_research/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.16487](https://arxiv.org/abs/2502.16487)  
 **代码**: [https://github.com/tarun360/AI-Papers-Plagiarism/](https://github.com/tarun360/AI-Papers-Plagiarism/)  

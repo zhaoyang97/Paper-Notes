@@ -13,8 +13,12 @@ tags:
   - "文生视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/transporter_transferring_visual_semantics_from_vlm_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRANSPORTER: Transferring Visual Semantics from VLM Manifolds
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/transporter_transferring_visual_semantics_from_vlm_manifolds/](https://papernotes.org/CVPR2026/multimodal_vlm/transporter_transferring_visual_semantics_from_vlm_manifolds/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Stergiou_TRANSPORTER_Transferring_Visual_Semantics_from_VLM_Manifolds_CVPR_2026_paper.html)  
 **代码**: [项目页](https://alexandrosstergiou.github.io/TRANSPORTER)  

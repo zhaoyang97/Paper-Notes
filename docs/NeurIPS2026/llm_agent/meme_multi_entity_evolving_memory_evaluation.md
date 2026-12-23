@@ -13,8 +13,12 @@ tags:
   - "智能体记忆系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/meme_multi_entity_evolving_memory_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEME: Multi-entity & Evolving Memory Evaluation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/meme_multi_entity_evolving_memory_evaluation/](https://papernotes.org/NeurIPS2026/llm_agent/meme_multi_entity_evolving_memory_evaluation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12477](https://arxiv.org/abs/2605.12477)  
 **代码**: [https://github.com/seokwonjung-jay/meme-eval](https://github.com/seokwonjung-jay/meme-eval)  

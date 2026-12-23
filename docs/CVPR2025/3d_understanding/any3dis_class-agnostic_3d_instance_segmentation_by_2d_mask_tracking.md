@@ -13,8 +13,12 @@ tags:
   - "动态规划优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any3DIS: Class-Agnostic 3D Instance Segmentation by 2D Mask Tracking
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/](https://papernotes.org/CVPR2025/3d_understanding/any3dis_class-agnostic_3d_instance_segmentation_by_2d_mask_tracking/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16183](https://arxiv.org/abs/2411.16183)  
 **代码**: [https://any3dis.github.io/](https://any3dis.github.io/)  

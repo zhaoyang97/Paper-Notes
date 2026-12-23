@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/world_action_verifier_self_improving_world_models_via_forward_inverse_asymmetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World Action Verifier: Self-Improving World Models via Forward-Inverse Asymmetry
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/world_action_verifier_self_improving_world_models_via_forward_inverse_asymmetry/](https://papernotes.org/NeurIPS2026/llm_reasoning/world_action_verifier_self_improving_world_models_via_forward_inverse_asymmetry/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.01985](https://arxiv.org/abs/2604.01985)  
 **OpenReview**: [https://openreview.net/forum?id=tWNWfy455E](https://openreview.net/forum?id=tWNWfy455E)  

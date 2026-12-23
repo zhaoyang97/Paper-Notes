@@ -13,8 +13,12 @@ tags:
   - "场景图生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/visual_evidence_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Evidence Prompting Mitigates Hallucinations in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/visual_evidence_prompting/](https://papernotes.org/ACL2025/hallucination/visual_evidence_prompting/)  
 **会议**: ACL 2025 (Long Paper)  
 **代码**: 未公开  
 **领域**: 幻觉检测  

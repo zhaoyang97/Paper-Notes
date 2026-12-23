@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/relation3d_enhancing_relation_modeling_for_point_cloud_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relation3D: Enhancing Relation Modeling for Point Cloud Instance Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/relation3d_enhancing_relation_modeling_for_point_cloud_instance_segmentation/](https://papernotes.org/CVPR2025/3d_understanding/relation3d_enhancing_relation_modeling_for_point_cloud_instance_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.17891](https://arxiv.org/abs/2506.17891)  
 **代码**: [GitHub](https://github.com/)  

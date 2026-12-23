@@ -15,8 +15,12 @@ tags:
   - "参数化复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/shap_meets_tensor_networks_provably_tractable_explanations_with_parallelism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHAP Meets Tensor Networks: Provably Tractable Explanations with Parallelism
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/shap_meets_tensor_networks_provably_tractable_explanations_with_parallelism/](https://papernotes.org/NeurIPS2025/audio_speech/shap_meets_tensor_networks_provably_tractable_explanations_with_parallelism/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21599](https://arxiv.org/abs/2510.21599)  
 **代码**: 待确认  

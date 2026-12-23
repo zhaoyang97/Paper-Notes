@@ -13,8 +13,12 @@ tags:
   - "安全控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/reliable_policy_transfer_for_safety-aware_end-to-end_driving_with_deep_reinforce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Policy Transfer for Safety-Aware End-to-End Driving with Deep Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/reliable_policy_transfer_for_safety-aware_end-to-end_driving_with_deep_reinforce/](https://papernotes.org/CVPR2026/autonomous_driving/reliable_policy_transfer_for_safety-aware_end-to-end_driving_with_deep_reinforce/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Borhan_Reliable_Policy_Transfer_for_Safety-Aware_End-to-End_Driving_with_Deep_Reinforcement_CVPR_2026_paper.html)  
 **代码**: https://github.com/szu-ai/safe-driving-drl/  

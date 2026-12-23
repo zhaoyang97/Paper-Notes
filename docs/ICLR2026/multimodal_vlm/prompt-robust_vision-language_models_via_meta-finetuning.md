@@ -13,8 +13,12 @@ tags:
   - "Token 级学习率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/prompt-robust_vision-language_models_via_meta-finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-Robust Vision-Language Models via Meta-Finetuning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/prompt-robust_vision-language_models_via_meta-finetuning/](https://papernotes.org/ICLR2026/multimodal_vlm/prompt-robust_vision-language_models_via_meta-finetuning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3wZ6IIwPJq](https://openreview.net/forum?id=3wZ6IIwPJq)  
 **代码**: 待确认（作者称代码将开源）  

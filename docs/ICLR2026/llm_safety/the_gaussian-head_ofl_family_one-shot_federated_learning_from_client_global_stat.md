@@ -13,8 +13,12 @@ tags:
   - "数据无关合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Gaussian-Head OFL Family: One-Shot Federated Learning from Client Global Statistics
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/](https://papernotes.org/ICLR2026/llm_safety/the_gaussian-head_ofl_family_one-shot_federated_learning_from_client_global_stat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qqoQKCulZt](https://openreview.net/forum?id=qqoQKCulZt)  
 **代码**: 见论文附录 E（GH-OFL 实现仓库链接）  

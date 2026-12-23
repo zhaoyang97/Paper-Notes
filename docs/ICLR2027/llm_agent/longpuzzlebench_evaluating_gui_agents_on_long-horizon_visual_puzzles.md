@@ -13,8 +13,12 @@ tags:
   - "因果诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongPuzzleBench: Evaluating GUI Agents on Long-Horizon Visual Puzzles
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/](https://papernotes.org/ICLR2027/llm_agent/longpuzzlebench_evaluating_gui_agents_on_long-horizon_visual_puzzles/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34769](https://arxiv.org/abs/2609.34769)  
 **OpenReview**: [https://openreview.net/forum?id=V83SUr7fnZ](https://openreview.net/forum?id=V83SUr7fnZ)  

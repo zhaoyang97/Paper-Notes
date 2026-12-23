@@ -12,8 +12,12 @@ tags:
   - "对抗运动先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/teamhoi_learning_a_unified_policy_for_cooperative_human-object_interactions_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeamHOI: Learning a Unified Policy for Cooperative Human-Object Interactions with Any Team Size
 
+**网页版**: [https://papernotes.org/CVPR2026/others/teamhoi_learning_a_unified_policy_for_cooperative_human-object_interactions_with/](https://papernotes.org/CVPR2026/others/teamhoi_learning_a_unified_policy_for_cooperative_human-object_interactions_with/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.07988](https://arxiv.org/abs/2603.07988)  
 **代码**: [项目主页](https://splionar.github.io/TeamHOI)  

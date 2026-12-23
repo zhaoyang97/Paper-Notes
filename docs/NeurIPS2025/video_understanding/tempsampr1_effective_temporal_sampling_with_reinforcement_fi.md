@@ -14,8 +14,12 @@ tags:
   - "video LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/tempsampr1_effective_temporal_sampling_with_reinforcement_fi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TempSamp-R1: Effective Temporal Sampling with Reinforcement Fine-Tuning for Video LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/tempsampr1_effective_temporal_sampling_with_reinforcement_fi/](https://papernotes.org/NeurIPS2025/video_understanding/tempsampr1_effective_temporal_sampling_with_reinforcement_fi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18056](https://arxiv.org/abs/2509.18056)  
 **代码**: [github.com/HVision-NKU/TempSamp-R1](https://github.com/HVision-NKU/TempSamp-R1)  

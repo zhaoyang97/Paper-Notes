@@ -13,8 +13,12 @@ tags:
   - "推理模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/large_reasoning_models_are_not_yet_multilingual_latent_reasoners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Reasoning Models Are (Not Yet) Multilingual Latent Reasoners
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/large_reasoning_models_are_not_yet_multilingual_latent_reasoners/](https://papernotes.org/ACL2026/llm_reasoning/large_reasoning_models_are_not_yet_multilingual_latent_reasoners/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.02996](https://arxiv.org/abs/2601.02996)  
 **代码**: [https://github.com/cisnlp/multilingual-latent-reasoner](https://github.com/cisnlp/multilingual-latent-reasoner)  

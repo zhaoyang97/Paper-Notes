@@ -13,8 +13,12 @@ tags:
   - "临床AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/reliably_detecting_model_failures_in_deployment_without_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliably Detecting Model Failures in Deployment Without Labels
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/reliably_detecting_model_failures_in_deployment_without_labels/](https://papernotes.org/NeurIPS2025/learning_theory/reliably_detecting_model_failures_in_deployment_without_labels/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05047](https://arxiv.org/abs/2506.05047)  
 **代码**: [GitHub](https://github.com/teivng/d3m)  

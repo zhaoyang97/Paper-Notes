@@ -13,8 +13,12 @@ tags:
   - "Mamba"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/focus-to-perceive_representation_learning_a_cognition-inspired_hierarchical_fram/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focus-to-Perceive Representation Learning: A Cognition-Inspired Hierarchical Framework for Endoscopic Video Analysis
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/focus-to-perceive_representation_learning_a_cognition-inspired_hierarchical_fram/](https://papernotes.org/CVPR2026/medical_imaging/focus-to-perceive_representation_learning_a_cognition-inspired_hierarchical_fram/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25778](https://arxiv.org/abs/2603.25778)  
 **代码**: [有](https://github.com/MLMIP/FPRL)  

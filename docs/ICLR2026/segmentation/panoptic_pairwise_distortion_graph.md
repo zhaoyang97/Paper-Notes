@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/panoptic_pairwise_distortion_graph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Panoptic Pairwise Distortion Graph
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/panoptic_pairwise_distortion_graph/](https://papernotes.org/ICLR2026/segmentation/panoptic_pairwise_distortion_graph/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VDfF7NqJJl](https://openreview.net/forum?id=VDfF7NqJJl)  
 **项目页**: [aismartperception.github.io/distortion-graph](https://aismartperception.github.io/distortion-graph/)  

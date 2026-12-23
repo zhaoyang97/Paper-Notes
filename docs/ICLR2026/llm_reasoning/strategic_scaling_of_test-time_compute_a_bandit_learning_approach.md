@@ -13,8 +13,12 @@ tags:
   - "Best-of-N"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/strategic_scaling_of_test-time_compute_a_bandit_learning_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strategic Scaling of Test-Time Compute: A Bandit Learning Approach
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/strategic_scaling_of_test-time_compute_a_bandit_learning_approach/](https://papernotes.org/ICLR2026/llm_reasoning/strategic_scaling_of_test-time_compute_a_bandit_learning_approach/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0mNnINd2z5](https://openreview.net/forum?id=0mNnINd2z5)  
 **代码**: 无  

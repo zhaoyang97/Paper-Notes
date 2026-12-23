@@ -13,8 +13,12 @@ tags:
   - "Boosting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample-Adaptivity Tradeoff in On-Demand Sampling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/](https://papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.15507](https://arxiv.org/abs/2511.15507)  
 **作者**: Nika Haghtalab (UC Berkeley), Omar Montasser (Yale), Mingda Qiao (UMass Amherst)  

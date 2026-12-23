@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/sage_spuriousness-aware_guided_prompt_exploration_for_mitigating_multimodal_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGE: Spuriousness-Aware Guided Prompt Exploration for Mitigating Multimodal Bias
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/sage_spuriousness-aware_guided_prompt_exploration_for_mitigating_multimodal_bias/](https://papernotes.org/AAAI2026/multimodal_vlm/sage_spuriousness-aware_guided_prompt_exploration_for_mitigating_multimodal_bias/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13005](https://arxiv.org/abs/2511.13005)  
 **代码**: [https://github.com/wenqian-ye/spurious_vlm](https://github.com/wenqian-ye/spurious_vlm)  

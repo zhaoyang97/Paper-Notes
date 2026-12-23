@@ -13,8 +13,12 @@ tags:
   - "behavioral evidence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/multimodal_llm-assisted_evolutionary_search_for_programmatic_control_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal LLM-assisted Evolutionary Search for Programmatic Control Policies
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/multimodal_llm-assisted_evolutionary_search_for_programmatic_control_policies/](https://papernotes.org/ICLR2026/reinforcement_learning/multimodal_llm-assisted_evolutionary_search_for_programmatic_control_policies/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OHFNJoNtjW](https://openreview.net/forum?id=OHFNJoNtjW)  
 **代码**: [https://github.com/QingL2000/MLES](https://github.com/QingL2000/MLES)  

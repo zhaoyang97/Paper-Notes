@@ -13,8 +13,12 @@ tags:
   - "强化学习标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/facecot_cot_reasoning_face_anti_spoofing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaceCoT: Chain-of-Thought Reasoning in MLLMs for Face Anti-Spoofing
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/facecot_cot_reasoning_face_anti_spoofing/](https://papernotes.org/CVPR2026/human_understanding/facecot_cot_reasoning_face_anti_spoofing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.01783](https://arxiv.org/abs/2506.01783)  
 **代码**: 即将开源 (数据集 FaceCoT 将公开)  

@@ -13,8 +13,12 @@ tags:
   - "分布内优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/self-evolving_llm_agents_with_in-distribution_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-evolving LLM agents with in-distribution Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/self-evolving_llm_agents_with_in-distribution_optimization/](https://papernotes.org/ICML2026/llm_agent/self-evolving_llm_agents_with_in-distribution_optimization/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07367](https://arxiv.org/abs/2606.07367)  
 **代码**: [qevolve.github.io](https://qevolve.github.io/)  

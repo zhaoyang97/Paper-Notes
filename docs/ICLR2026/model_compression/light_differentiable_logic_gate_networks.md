@@ -14,8 +14,12 @@ tags:
   - "FPGA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/light_differentiable_logic_gate_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Light Differentiable Logic Gate Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/light_differentiable_logic_gate_networks/](https://papernotes.org/ICLR2026/model_compression/light_differentiable_logic_gate_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EaGQ5luZtf](https://openreview.net/forum?id=EaGQ5luZtf)  
 **代码**: 待确认  

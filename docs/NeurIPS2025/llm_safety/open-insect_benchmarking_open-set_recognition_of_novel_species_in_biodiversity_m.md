@@ -13,8 +13,12 @@ tags:
   - "生物多样性监测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/open-insect_benchmarking_open-set_recognition_of_novel_species_in_biodiversity_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-Insect: Benchmarking Open-Set Recognition of Novel Species in Biodiversity Monitoring
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/open-insect_benchmarking_open-set_recognition_of_novel_species_in_biodiversity_m/](https://papernotes.org/NeurIPS2025/llm_safety/open-insect_benchmarking_open-set_recognition_of_novel_species_in_biodiversity_m/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.01691](https://arxiv.org/abs/2503.01691)  
 **代码**: [GitHub](https://github.com/RolnickLab/Open-Insect)  

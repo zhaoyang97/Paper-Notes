@@ -13,8 +13,12 @@ tags:
   - "代码LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/epicoder_encompassing_diversity_and_complexity_in_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EpiCoder: Encompassing Diversity and Complexity in Code Generation
 
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/epicoder_encompassing_diversity_and_complexity_in_code_generation/](https://papernotes.org/ICML2025/code_intelligence/epicoder_encompassing_diversity_and_complexity_in_code_generation/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.04694](https://arxiv.org/abs/2501.04694)  
 **代码**: [microsoft/EpiCoder](https://github.com/microsoft/EpiCoder)  

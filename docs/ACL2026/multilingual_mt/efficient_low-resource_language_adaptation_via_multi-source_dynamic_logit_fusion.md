@@ -13,8 +13,12 @@ tags:
   - "连续预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/efficient_low-resource_language_adaptation_via_multi-source_dynamic_logit_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Low-Resource Language Adaptation via Multi-Source Dynamic Logit Fusion
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/efficient_low-resource_language_adaptation_via_multi-source_dynamic_logit_fusion/](https://papernotes.org/ACL2026/multilingual_mt/efficient_low-resource_language_adaptation_via_multi-source_dynamic_logit_fusion/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18106](https://arxiv.org/abs/2604.18106)  
 **代码**: https://github.com/luciusssss/TriMix  

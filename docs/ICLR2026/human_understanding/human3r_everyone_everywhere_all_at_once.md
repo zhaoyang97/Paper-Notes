@@ -14,8 +14,12 @@ tags:
   - "在线前馈重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/human3r_everyone_everywhere_all_at_once/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human3R: Everyone Everywhere All at Once
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/human3r_everyone_everywhere_all_at_once/](https://papernotes.org/ICLR2026/human_understanding/human3r_everyone_everywhere_all_at_once/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y7duXr0JXF](https://openreview.net/forum?id=y7duXr0JXF)  
 **代码**: [fanegg.github.io/Human3R](https://fanegg.github.io/Human3R)  

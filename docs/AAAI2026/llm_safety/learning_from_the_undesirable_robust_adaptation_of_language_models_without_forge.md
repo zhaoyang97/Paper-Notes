@@ -13,8 +13,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/learning_from_the_undesirable_robust_adaptation_of_language_models_without_forge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from the Undesirable: Robust Adaptation of Language Models without Forgetting
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/learning_from_the_undesirable_robust_adaptation_of_language_models_without_forge/](https://papernotes.org/AAAI2026/llm_safety/learning_from_the_undesirable_robust_adaptation_of_language_models_without_forge/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13052](https://arxiv.org/abs/2511.13052)  
 **代码**: [yunpal/LfU](https://github.com/yunpal/LfU)  

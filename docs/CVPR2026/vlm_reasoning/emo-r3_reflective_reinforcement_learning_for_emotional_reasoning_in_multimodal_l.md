@@ -13,8 +13,12 @@ tags:
   - "多模态情感理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/emo-r3_reflective_reinforcement_learning_for_emotional_reasoning_in_multimodal_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMO-R3: Reflective Reinforcement Learning for Emotional Reasoning in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/emo-r3_reflective_reinforcement_learning_for_emotional_reasoning_in_multimodal_l/](https://papernotes.org/CVPR2026/vlm_reasoning/emo-r3_reflective_reinforcement_learning_for_emotional_reasoning_in_multimodal_l/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.23802](https://arxiv.org/abs/2602.23802)  
 **代码**: [GitHub](https://github.com/xiaomi-research/emo-r3)  

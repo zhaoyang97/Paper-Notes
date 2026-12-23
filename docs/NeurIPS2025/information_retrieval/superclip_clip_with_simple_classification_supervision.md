@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/superclip_clip_with_simple_classification_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SuperCLIP: CLIP with Simple Classification Supervision
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/superclip_clip_with_simple_classification_supervision/](https://papernotes.org/NeurIPS2025/information_retrieval/superclip_clip_with_simple_classification_supervision/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.14480](https://arxiv.org/abs/2512.14480)  
 **代码**: [GitHub (hustvl/SuperCLIP)](https://github.com/hustvl/SuperCLIP)  

@@ -13,8 +13,12 @@ tags:
   - "多智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/training-free_test-time_contrastive_learning_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Test-Time Contrastive Learning for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/training-free_test-time_contrastive_learning_for_large_language_models/](https://papernotes.org/ACL2026/model_compression/training-free_test-time_contrastive_learning_for_large_language_models/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.13552](https://arxiv.org/abs/2604.13552)  
 **代码**: [https://github.com/KevinSCUTer/TF-TTCL](https://github.com/KevinSCUTer/TF-TTCL)  

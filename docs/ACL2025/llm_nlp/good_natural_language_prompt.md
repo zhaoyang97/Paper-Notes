@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/good_natural_language_prompt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes a Good Natural Language Prompt?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/good_natural_language_prompt/](https://papernotes.org/ACL2025/llm_nlp/good_natural_language_prompt/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.06950](https://arxiv.org/abs/2506.06950)  
 **代码**: 无  

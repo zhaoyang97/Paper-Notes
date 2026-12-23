@@ -13,8 +13,12 @@ tags:
   - "可靠性评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/mavis_a_benchmark_for_multimodal_source_attribution_in_long-form_visual_question/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAVIS: A Benchmark for Multimodal Source Attribution in Long-form Visual Question Answering
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/mavis_a_benchmark_for_multimodal_source_attribution_in_long-form_visual_question/](https://papernotes.org/AAAI2026/multimodal_vlm/mavis_a_benchmark_for_multimodal_source_attribution_in_long-form_visual_question/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12142](https://arxiv.org/abs/2511.12142)  
 **代码**: 有  

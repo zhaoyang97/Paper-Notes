@@ -13,8 +13,12 @@ tags:
   - "神经正切核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/discern_truth_from_falsehood_reducing_over-refusal_via_contrastive_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discern Truth from Falsehood: Reducing Over-Refusal via Contrastive Refinement
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/discern_truth_from_falsehood_reducing_over-refusal_via_contrastive_refinement/](https://papernotes.org/ICLR2026/llm_safety/discern_truth_from_falsehood_reducing_over-refusal_via_contrastive_refinement/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=GXcN0MuN1q](https://openreview.net/forum?id=GXcN0MuN1q)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "专家校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frame In, Frame Out: Measuring Framing Bias in LLM-Generated News Summaries
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries/](https://papernotes.org/ACL2026/aigc_detection/frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries/)  
 **会议**: ACL2026  
 **arXiv**: [2505.05406](https://arxiv.org/abs/2505.05406)  
 **代码**: https://github.com/vpastorino/FIFO  

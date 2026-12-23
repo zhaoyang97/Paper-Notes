@@ -13,8 +13,12 @@ tags:
   - "基准 InteractTrack"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/interactive_tracking_a_human-in-the-loop_paradigm_with_memory-augmented_adaptati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive Tracking: A Human-in-the-Loop Paradigm with Memory-Augmented Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/interactive_tracking_a_human-in-the-loop_paradigm_with_memory-augmented_adaptati/](https://papernotes.org/CVPR2026/video_understanding/interactive_tracking_a_human-in-the-loop_paradigm_with_memory-augmented_adaptati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Interactive_Tracking_A_Human-in-the-Loop_Paradigm_with_Memory-Augmented_Adaptation_CVPR_2026_paper.html)  
 **代码**: 基准/结果/分析在论文页 URL 公开（具体地址⚠️以原文为准）  

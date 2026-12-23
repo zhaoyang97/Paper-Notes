@@ -7,7 +7,12 @@ tags:
   - "音频/语音"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-processing_refined_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeVo: High-Quality Song Generation with Multi-Preference Alignment
+
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-processing_refined_supervision/](https://papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-processing_refined_supervision/)  
 
 ## 基本信息
 

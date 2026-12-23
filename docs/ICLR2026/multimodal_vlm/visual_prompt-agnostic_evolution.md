@@ -14,8 +14,12 @@ tags:
   - "Lyapunov稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/visual_prompt-agnostic_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Prompt-Agnostic Evolution
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/visual_prompt-agnostic_evolution/](https://papernotes.org/ICLR2026/multimodal_vlm/visual_prompt-agnostic_evolution/)  
 **会议**: ICLR2026  
 **arXiv**: [2601.20232](https://arxiv.org/abs/2601.20232)  
 **代码**: [reeive/PAE](https://github.com/reeive/PAE)  

@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/cog-rag_cognitive-inspired_dual-hypergraph_with_theme_alignment_retrieval-augmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cog-RAG: Cognitive-Inspired Dual-Hypergraph with Theme Alignment Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/cog-rag_cognitive-inspired_dual-hypergraph_with_theme_alignment_retrieval-augmen/](https://papernotes.org/AAAI2026/information_retrieval/cog-rag_cognitive-inspired_dual-hypergraph_with_theme_alignment_retrieval-augmen/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13201](https://arxiv.org/abs/2511.13201)  
 **代码**: 无  

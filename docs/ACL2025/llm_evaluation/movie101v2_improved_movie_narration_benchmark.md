@@ -13,8 +13,12 @@ tags:
   - "无障碍技术"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/movie101v2_improved_movie_narration_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Movie101v2: Improved Movie Narration Benchmark
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/movie101v2_improved_movie_narration_benchmark/](https://papernotes.org/ACL2025/llm_evaluation/movie101v2_improved_movie_narration_benchmark/)  
 **会议**: ACL 2025  
 **arXiv**: [2404.13370](https://arxiv.org/abs/2404.13370)  
 **代码**: [Movie101 Project](https://movie101-dataset.github.io)  

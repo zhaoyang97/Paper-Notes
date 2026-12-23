@@ -13,8 +13,12 @@ tags:
   - "Jensen 间隙"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/physics_vs_distributions_pareto_optimal_flow_matching_with_physics_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics vs Distributions: Pareto Optimal Flow Matching with Physics Constraints
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/physics_vs_distributions_pareto_optimal_flow_matching_with_physics_constraints/](https://papernotes.org/ICLR2026/physics/physics_vs_distributions_pareto_optimal_flow_matching_with_physics_constraints/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tAf1KI3d4X](https://openreview.net/forum?id=tAf1KI3d4X)  
 **代码**: https://github.com/tum-pbs/PBFM  

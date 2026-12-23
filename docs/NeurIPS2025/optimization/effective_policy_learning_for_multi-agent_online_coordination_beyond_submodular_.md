@@ -13,8 +13,12 @@ tags:
   - "policy learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/effective_policy_learning_for_multi-agent_online_coordination_beyond_submodular_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Effective Policy Learning for Multi-Agent Online Coordination Beyond Submodular Objectives
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/effective_policy_learning_for_multi-agent_online_coordination_beyond_submodular_/](https://papernotes.org/NeurIPS2025/optimization/effective_policy_learning_for_multi-agent_online_coordination_beyond_submodular_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.22596](https://arxiv.org/abs/2509.22596)  
 **代码**: 无  

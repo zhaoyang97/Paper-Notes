@@ -13,8 +13,12 @@ tags:
   - "数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/precise_object_and_effect_removal_with_adaptive_target-aware_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Precise Object and Effect Removal with Adaptive Target-Aware Attention
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/precise_object_and_effect_removal_with_adaptive_target-aware_attention/](https://papernotes.org/CVPR2026/image_generation/precise_object_and_effect_removal_with_adaptive_target-aware_attention/)  
 **会议**: CVPR 2026  
 **arXiv**: [2505.22636](https://arxiv.org/abs/2505.22636)  
 **代码**: [https://zjx0101.github.io/projects/ObjectClear](https://zjx0101.github.io/projects/ObjectClear)  

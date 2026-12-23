@@ -12,8 +12,12 @@ tags:
   - "协同层防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking and Fixing Defenses Against Control Flow Hijacking in Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/](https://papernotes.org/ICLR2026/llm_agent/breaking_and_fixing_defenses_against_control_flow_hijacking_in_multi-agent_syste/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PNU9Rj5RDQ](https://openreview.net/forum?id=PNU9Rj5RDQ)  
 **代码**: 待确认  

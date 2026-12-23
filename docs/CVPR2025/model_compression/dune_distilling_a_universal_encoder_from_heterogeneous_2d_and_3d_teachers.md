@@ -7,7 +7,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/dune_distilling_a_universal_encoder_from_heterogeneous_2d_and_3d_teachers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DUNE: Distilling a Universal Encoder from Heterogeneous 2D and 3D Teachers
+
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/dune_distilling_a_universal_encoder_from_heterogeneous_2d_and_3d_teachers/](https://papernotes.org/CVPR2025/model_compression/dune_distilling_a_universal_encoder_from_heterogeneous_2d_and_3d_teachers/)  
 
 ## 一句话总结
 

@@ -13,8 +13,12 @@ tags:
   - "Mamba"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/rs-ssm_refining_forgotten_specifics_in_state_space_model_for_video_semantic_segm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RS-SSM: Refining Forgotten Specifics in State Space Model for Video Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/rs-ssm_refining_forgotten_specifics_in_state_space_model_for_video_semantic_segm/](https://papernotes.org/CVPR2026/segmentation/rs-ssm_refining_forgotten_specifics_in_state_space_model_for_video_semantic_segm/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24295](https://arxiv.org/abs/2603.24295)  
 **代码**: [https://github.com/zhoujiahuan1991/CVPR2026-RS-SSM](https://github.com/zhoujiahuan1991/CVPR2026-RS-SSM)  

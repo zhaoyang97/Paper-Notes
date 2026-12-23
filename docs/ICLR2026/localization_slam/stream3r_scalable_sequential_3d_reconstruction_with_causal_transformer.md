@@ -13,8 +13,12 @@ tags:
   - "动态场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/stream3r_scalable_sequential_3d_reconstruction_with_causal_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STream3R: Scalable Sequential 3D Reconstruction with Causal Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/stream3r_scalable_sequential_3d_reconstruction_with_causal_transformer/](https://papernotes.org/ICLR2026/localization_slam/stream3r_scalable_sequential_3d_reconstruction_with_causal_transformer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RTTYGeC2Io](https://openreview.net/forum?id=RTTYGeC2Io)  
 **论文**: [项目主页](https://nirvanalan.github.io/projects/stream3r)  

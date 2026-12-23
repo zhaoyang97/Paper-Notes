@@ -13,8 +13,12 @@ tags:
   - "model security"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/scalable_fingerprinting_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Fingerprinting of Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/scalable_fingerprinting_of_large_language_models/](https://papernotes.org/NeurIPS2025/llm_pretraining/scalable_fingerprinting_of_large_language_models/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.07760](https://arxiv.org/abs/2502.07760)  
 **代码**: [GitHub](https://github.com/SewoongLab/scalable-fingerprinting-of-llms)  

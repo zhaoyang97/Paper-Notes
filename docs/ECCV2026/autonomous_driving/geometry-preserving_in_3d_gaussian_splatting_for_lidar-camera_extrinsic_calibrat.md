@@ -13,8 +13,12 @@ tags:
   - "梯度解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/geometry-preserving_in_3d_gaussian_splatting_for_lidar-camera_extrinsic_calibrat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Preserving in 3D Gaussian Splatting for LiDAR-Camera Extrinsic Calibration
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/geometry-preserving_in_3d_gaussian_splatting_for_lidar-camera_extrinsic_calibrat/](https://papernotes.org/ECCV2026/autonomous_driving/geometry-preserving_in_3d_gaussian_splatting_for_lidar-camera_extrinsic_calibrat/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.20103](https://arxiv.org/abs/2606.20103)  
 **代码**: 无  

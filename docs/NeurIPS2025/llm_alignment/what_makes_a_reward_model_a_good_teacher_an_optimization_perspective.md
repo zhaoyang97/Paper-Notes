@@ -13,8 +13,12 @@ tags:
   - "策略梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/what_makes_a_reward_model_a_good_teacher_an_optimization_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes a Reward Model a Good Teacher? An Optimization Perspective
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/what_makes_a_reward_model_a_good_teacher_an_optimization_perspective/](https://papernotes.org/NeurIPS2025/llm_alignment/what_makes_a_reward_model_a_good_teacher_an_optimization_perspective/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.15477](https://arxiv.org/abs/2503.15477)  
 **代码**: [github](https://github.com/princeton-pli/what-makes-good-rm)  

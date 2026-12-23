@@ -13,8 +13,12 @@ tags:
   - "异构计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/asynchronous_policy_gradient_aggregation_for_efficient_distributed_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asynchronous Policy Gradient Aggregation for Efficient Distributed Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/asynchronous_policy_gradient_aggregation_for_efficient_distributed_reinforcement/](https://papernotes.org/ICLR2026/reinforcement_learning/asynchronous_policy_gradient_aggregation_for_efficient_distributed_reinforcement/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SitVEPYv6W](https://openreview.net/forum?id=SitVEPYv6W)  
 **代码**: 未公开  

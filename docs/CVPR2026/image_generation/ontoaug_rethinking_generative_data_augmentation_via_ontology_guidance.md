@@ -13,8 +13,12 @@ tags:
   - "细粒度分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ontoaug_rethinking_generative_data_augmentation_via_ontology_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OntoAug: Rethinking Generative Data Augmentation via Ontology Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ontoaug_rethinking_generative_data_augmentation_via_ontology_guidance/](https://papernotes.org/CVPR2026/image_generation/ontoaug_rethinking_generative_data_augmentation_via_ontology_guidance/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_OntoAug_Rethinking_Generative_Data_Augmentation_via_Ontology_Guidance_CVPR_2026_paper.html)  
 **关键词**: 生成式数据增强、本体引导、扩散模型、前景背景解耦、细粒度分类

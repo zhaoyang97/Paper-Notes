@@ -13,8 +13,12 @@ tags:
   - "PEFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/igu-lora_adaptive_rank_allocation_via_integrated_gradients_and_uncertainty-aware/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IGU-LoRA: Adaptive Rank Allocation via Integrated Gradients and Uncertainty-Aware Scoring
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/igu-lora_adaptive_rank_allocation_via_integrated_gradients_and_uncertainty-aware/](https://papernotes.org/ICLR2026/model_compression/igu-lora_adaptive_rank_allocation_via_integrated_gradients_and_uncertainty-aware/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MnToYQx9My](https://openreview.net/forum?id=MnToYQx9My)  
 **代码**: https://github.com/withyou12/igulora.git  

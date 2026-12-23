@@ -13,8 +13,12 @@ tags:
   - "激活分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping Faithful Reasoning in Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/](https://papernotes.org/NeurIPS2025/llm_reasoning/mapping_faithful_reasoning_in_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22362](https://arxiv.org/abs/2510.22362)  
 **代码**: 无  

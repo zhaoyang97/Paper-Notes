@@ -13,8 +13,12 @@ tags:
   - "特征解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/interpretability/evaluating_the_interpretability_of_sparse_autoencoders_with_concept_annotations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating the Interpretability of Sparse Autoencoders with Concept Annotations
 
+**网页版**: [https://papernotes.org/ECCV2026/interpretability/evaluating_the_interpretability_of_sparse_autoencoders_with_concept_annotations/](https://papernotes.org/ECCV2026/interpretability/evaluating_the_interpretability_of_sparse_autoencoders_with_concept_annotations/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.24716](https://arxiv.org/abs/2606.24716)  
 **代码**: [https://github.com/JonasKlotz/sae-concept-eval](https://github.com/JonasKlotz/sae-concept-eval) (有)  

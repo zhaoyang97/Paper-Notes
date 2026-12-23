@@ -13,8 +13,12 @@ tags:
   - "状态更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/controlled_memory_interference_in_continual_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controlled Memory Interference in Continual LLM Agents
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_agent/controlled_memory_interference_in_continual_llm_agents/](https://papernotes.org/AAAI2027/llm_agent/controlled_memory_interference_in_continual_llm_agents/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2608.07622](https://arxiv.org/abs/2608.07622)  
 **领域**: LLM Agent  

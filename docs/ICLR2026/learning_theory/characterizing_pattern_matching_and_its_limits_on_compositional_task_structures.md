@@ -14,8 +14,12 @@ tags:
   - "路径歧义"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/characterizing_pattern_matching_and_its_limits_on_compositional_task_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing Pattern Matching and Its Limits on Compositional Task Structures
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/characterizing_pattern_matching_and_its_limits_on_compositional_task_structures/](https://papernotes.org/ICLR2026/learning_theory/characterizing_pattern_matching_and_its_limits_on_compositional_task_structures/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VCjlm003WL](https://openreview.net/forum?id=VCjlm003WL)  
 **代码**: https://github.com/kaistAI/coverage-principle  

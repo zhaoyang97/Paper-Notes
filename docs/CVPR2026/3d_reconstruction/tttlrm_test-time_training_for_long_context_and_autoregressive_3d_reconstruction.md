@@ -13,8 +13,12 @@ tags:
   - "自回归重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/tttlrm_test-time_training_for_long_context_and_autoregressive_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # tttLRM: Test-Time Training for Long Context and Autoregressive 3D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/tttlrm_test-time_training_for_long_context_and_autoregressive_3d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/tttlrm_test-time_training_for_long_context_and_autoregressive_3d_reconstruction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20160](https://arxiv.org/abs/2602.20160)  
 **领域**: 重建与渲染  

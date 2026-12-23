@@ -13,8 +13,12 @@ tags:
   - "拒绝采样微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/adamem_test-time_adaptive_memory_for_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaMEM: Test-Time Adaptive Memory for Language Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/adamem_test-time_adaptive_memory_for_language_agents/](https://papernotes.org/ICML2026/llm_agent/adamem_test-time_adaptive_memory_for_language_agents/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.05684](https://arxiv.org/abs/2606.05684)  
 **代码**: https://github.com/yunx-z/AdaMEM  

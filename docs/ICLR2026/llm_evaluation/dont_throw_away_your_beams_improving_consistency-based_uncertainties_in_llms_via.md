@@ -13,8 +13,12 @@ tags:
   - "Prediction-Rejection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/dont_throw_away_your_beams_improving_consistency-based_uncertainties_in_llms_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Throw Away Your Beams: Improving Consistency-based Uncertainties in LLMs via Beam Search
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/dont_throw_away_your_beams_improving_consistency-based_uncertainties_in_llms_via/](https://papernotes.org/ICLR2026/llm_evaluation/dont_throw_away_your_beams_improving_consistency-based_uncertainties_in_llms_via/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=igcQRiVlgu](https://openreview.net/forum?id=igcQRiVlgu)  
 **代码**: https://github.com/IINemo/lm-polygraph/tree/beam-uncertainty  

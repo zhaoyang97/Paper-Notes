@@ -13,8 +13,12 @@ tags:
   - "LLM Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/recode-h_a_benchmark_for_research_code_development_with_interactive_human_feedba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RECODE-H: A Benchmark for Research Code Development with Interactive Human Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/recode-h_a_benchmark_for_research_code_development_with_interactive_human_feedba/](https://papernotes.org/ICLR2026/code_intelligence/recode-h_a_benchmark_for_research_code_development_with_interactive_human_feedba/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IKnuyyPHCV](https://openreview.net/forum?id=IKnuyyPHCV)  
 **代码**: 论文承诺开源（文中标注将公开 benchmark 与代码，暂未给出固定地址）  

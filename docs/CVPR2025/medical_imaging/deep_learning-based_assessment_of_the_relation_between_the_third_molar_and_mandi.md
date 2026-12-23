@@ -13,8 +13,12 @@ tags:
   - "深度学习分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/deep_learning-based_assessment_of_the_relation_between_the_third_molar_and_mandi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Learning-based Assessment of the Relation Between the Third Molar and Mandibular Canal on Panoramic Radiographs using Local, Centralized, and Federated Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/deep_learning-based_assessment_of_the_relation_between_the_third_molar_and_mandi/](https://papernotes.org/CVPR2025/medical_imaging/deep_learning-based_assessment_of_the_relation_between_the_third_molar_and_mandi/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.11850](https://arxiv.org/abs/2603.11850)  
 **代码**: 无  

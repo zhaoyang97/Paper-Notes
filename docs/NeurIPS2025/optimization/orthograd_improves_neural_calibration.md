@@ -13,8 +13,12 @@ tags:
   - "几何优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/orthograd_improves_neural_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrthoGrad Improves Neural Calibration
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/orthograd_improves_neural_calibration/](https://papernotes.org/NeurIPS2025/optimization/orthograd_improves_neural_calibration/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04487](https://arxiv.org/abs/2506.04487)  
 **代码**: 无  

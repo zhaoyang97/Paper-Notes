@@ -13,8 +13,12 @@ tags:
   - "弱到强泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/model_swarms_collaborative_search_to_adapt_llm_experts_via_swarm_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Swarms: Collaborative Search to Adapt LLM Experts via Swarm Intelligence
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/model_swarms_collaborative_search_to_adapt_llm_experts_via_swarm_intelligence/](https://papernotes.org/ICML2025/llm_alignment/model_swarms_collaborative_search_to_adapt_llm_experts_via_swarm_intelligence/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.11163](https://arxiv.org/abs/2410.11163)  
 **代码**: [BunsenFeng/model_swarm](https://github.com/BunsenFeng/model_swarm)  

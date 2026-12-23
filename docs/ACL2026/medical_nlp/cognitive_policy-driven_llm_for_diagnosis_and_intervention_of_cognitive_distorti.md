@@ -13,8 +13,12 @@ tags:
   - "安全干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/cognitive_policy-driven_llm_for_diagnosis_and_intervention_of_cognitive_distorti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cognitive Policy-Driven LLM for Diagnosis and Intervention of Cognitive Distortions in Emotional Support Conversation
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/cognitive_policy-driven_llm_for_diagnosis_and_intervention_of_cognitive_distorti/](https://papernotes.org/ACL2026/medical_nlp/cognitive_policy-driven_llm_for_diagnosis_and_intervention_of_cognitive_distorti/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17178](https://arxiv.org/abs/2604.17178)  
 **代码**: [https://github.com/Chips98/CoPoLLM-for-ACL-2026](https://github.com/Chips98/CoPoLLM-for-ACL-2026)  

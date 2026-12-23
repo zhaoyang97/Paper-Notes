@@ -13,8 +13,12 @@ tags:
   - "跨分辨率注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/denoise_and_align_towards_source-free_uda_for_robust_panoramic_semantic_segmenta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Denoise and Align: Towards Source-Free UDA for Robust Panoramic Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/denoise_and_align_towards_source-free_uda_for_robust_panoramic_semantic_segmenta/](https://papernotes.org/CVPR2026/segmentation/denoise_and_align_towards_source-free_uda_for_robust_panoramic_semantic_segmenta/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_Denoise_and_Align_Towards_Source-Free_UDA_for_Robust_Panoramic_Semantic_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZZZPhaethon/DAPASS (有)  

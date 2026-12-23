@@ -13,8 +13,12 @@ tags:
   - "零样本真机迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration/](https://papernotes.org/ICLR2027/robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.12470](https://arxiv.org/abs/2610.12470)  
 **OpenReview**: [https://openreview.net/forum?id=mFld0i4oyi](https://openreview.net/forum?id=mFld0i4oyi)  

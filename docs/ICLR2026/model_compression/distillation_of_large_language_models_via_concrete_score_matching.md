@@ -13,8 +13,12 @@ tags:
   - "离散分数匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/distillation_of_large_language_models_via_concrete_score_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distillation of Large Language Models via Concrete Score Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/distillation_of_large_language_models_via_concrete_score_matching/](https://papernotes.org/ICLR2026/model_compression/distillation_of_large_language_models_via_concrete_score_matching/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25837](https://arxiv.org/abs/2509.25837)  
 **代码**: [GitHub](https://github.com/aailab-kaist/CSD)  

@@ -12,8 +12,12 @@ tags:
   - "Multi-view Reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_agent/agent3d-zero_an_agent_for_zero-shot_3d_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent3D-Zero: An Agent for Zero-shot 3D Understanding
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_agent/agent3d-zero_an_agent_for_zero-shot_3d_understanding/](https://papernotes.org/ECCV2024/llm_agent/agent3d-zero_an_agent_for_zero-shot_3d_understanding/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.11835](https://arxiv.org/abs/2403.11835)  
 **代码**: 无  

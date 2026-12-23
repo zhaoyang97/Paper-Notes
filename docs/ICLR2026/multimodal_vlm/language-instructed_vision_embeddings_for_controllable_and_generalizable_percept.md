@@ -13,8 +13,12 @@ tags:
   - "LLM数据蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/language-instructed_vision_embeddings_for_controllable_and_generalizable_percept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-Instructed Vision Embeddings for Controllable and Generalizable Perception
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/language-instructed_vision_embeddings_for_controllable_and_generalizable_percept/](https://papernotes.org/ICLR2026/multimodal_vlm/language-instructed_vision_embeddings_for_controllable_and_generalizable_percept/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r2b0fuf8xb](https://openreview.net/forum?id=r2b0fuf8xb)  
 **论文**: [https://live-embedding.github.io/](https://live-embedding.github.io/)  

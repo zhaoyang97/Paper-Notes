@@ -13,8 +13,12 @@ tags:
   - "经济理性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/look_twice_before_you_leap_a_rational_framework_for_localized_adversarial_anonym/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Look Twice before You Leap: A Rational Framework for Localized Adversarial Anonymization
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/look_twice_before_you_leap_a_rational_framework_for_localized_adversarial_anonym/](https://papernotes.org/ACL2026/llm_safety/look_twice_before_you_leap_a_rational_framework_for_localized_adversarial_anonym/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2512.06713](https://arxiv.org/abs/2512.06713)  
 **代码**: [GitHub](https://github.com/SowingG2333/RLAA)  

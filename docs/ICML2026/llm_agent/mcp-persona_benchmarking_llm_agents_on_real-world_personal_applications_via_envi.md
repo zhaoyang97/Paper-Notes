@@ -13,8 +13,12 @@ tags:
   - "工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/mcp-persona_benchmarking_llm_agents_on_real-world_personal_applications_via_envi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCP-Persona: 用环境模拟评估 LLM agent 在真实个人化应用上的能力
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/mcp-persona_benchmarking_llm_agents_on_real-world_personal_applications_via_envi/](https://papernotes.org/ICML2026/llm_agent/mcp-persona_benchmarking_llm_agents_on_real-world_personal_applications_via_envi/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02470](https://arxiv.org/abs/2606.02470)  
 **代码**: https://github.com/wwh0411/MCP-Persona  

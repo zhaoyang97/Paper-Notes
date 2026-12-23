@@ -13,8 +13,12 @@ tags:
   - "外观参考"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/x-dyna_expressive_dynamic_human_image_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-Dyna: Expressive Dynamic Human Image Animation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/x-dyna_expressive_dynamic_human_image_animation/](https://papernotes.org/CVPR2025/human_understanding/x-dyna_expressive_dynamic_human_image_animation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.10021](https://arxiv.org/abs/2501.10021)  
 **代码**: [GitHub](https://github.com/bytedance/X-Dyna)  

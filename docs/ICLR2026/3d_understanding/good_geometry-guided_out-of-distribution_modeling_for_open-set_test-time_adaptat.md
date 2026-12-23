@@ -14,8 +14,12 @@ tags:
   - "mean-teacher"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/good_geometry-guided_out-of-distribution_modeling_for_open-set_test-time_adaptat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOOD: Geometry-guided Out-of-Distribution Modeling for Open-set Test-time Adaptation in Point Cloud Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/good_geometry-guided_out-of-distribution_modeling_for_open-set_test-time_adaptat/](https://papernotes.org/ICLR2026/3d_understanding/good_geometry-guided_out-of-distribution_modeling_for_open-set_test-time_adaptat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HyNWlZd4iO](https://openreview.net/forum?id=HyNWlZd4iO)  
 **代码**: 待确认  

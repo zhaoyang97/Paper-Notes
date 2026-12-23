@@ -14,8 +14,12 @@ tags:
   - "激活修补"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/information_retrieval/understanding_synthetic_context_extension_via_retrieval_heads/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Synthetic Context Extension via Retrieval Heads
 
+**网页版**: [https://papernotes.org/ICML2025/information_retrieval/understanding_synthetic_context_extension_via_retrieval_heads/](https://papernotes.org/ICML2025/information_retrieval/understanding_synthetic_context_extension_via_retrieval_heads/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.22316](https://arxiv.org/abs/2410.22316)  
 **领域**: 信息检索  

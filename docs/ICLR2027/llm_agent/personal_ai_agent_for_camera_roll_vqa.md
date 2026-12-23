@@ -13,8 +13,12 @@ tags:
   - "个性化基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personal AI Agent for Camera Roll VQA
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/](https://papernotes.org/ICLR2027/llm_agent/personal_ai_agent_for_camera_roll_vqa/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.05275](https://arxiv.org/abs/2606.05275)  
 **论文**: [Project Page](https://thaoshibe.github.io/camroll) | [OpenReview](https://openreview.net/forum?id=m3PkAq9eWP)  

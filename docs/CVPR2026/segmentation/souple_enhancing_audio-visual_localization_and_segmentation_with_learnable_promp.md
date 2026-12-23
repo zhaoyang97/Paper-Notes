@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/souple_enhancing_audio-visual_localization_and_segmentation_with_learnable_promp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SouPLe: Enhancing Audio-Visual Localization and Segmentation with Learnable Prompt Contexts
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/souple_enhancing_audio-visual_localization_and_segmentation_with_learnable_promp/](https://papernotes.org/CVPR2026/segmentation/souple_enhancing_audio-visual_localization_and_segmentation_with_learnable_promp/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22732](https://arxiv.org/abs/2603.22732)  
 **代码**: 无  

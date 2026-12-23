@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/object_detection_using_event_camera_a_moe_heat_conduction_based_detector_and_a_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object Detection using Event Camera: A MoE Heat Conduction based Detector and A New Benchmark Dataset
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/object_detection_using_event_camera_a_moe_heat_conduction_based_detector_and_a_n/](https://papernotes.org/CVPR2025/object_detection/object_detection_using_event_camera_a_moe_heat_conduction_based_detector_and_a_n/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06647](https://arxiv.org/abs/2412.06647)  
 **代码**: [https://github.com/Event-AHU/OpenEvDET](https://github.com/Event-AHU/OpenEvDET)  

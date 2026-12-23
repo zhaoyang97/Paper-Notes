@@ -13,8 +13,12 @@ tags:
   - "动态任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/childrens_intelligence_tests_pose_challenges_for_mllms_kidgym_a_2d_grid-based_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Children's Intelligence Tests Pose Challenges for MLLMs? KidGym: A 2D Grid-Based Reasoning Benchmark for MLLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/childrens_intelligence_tests_pose_challenges_for_mllms_kidgym_a_2d_grid-based_re/](https://papernotes.org/ICLR2026/vlm_reasoning/childrens_intelligence_tests_pose_challenges_for_mllms_kidgym_a_2d_grid-based_re/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Hj8Dc14nk1](https://openreview.net/forum?id=Hj8Dc14nk1)  
 **代码/项目主页**: [https://kidgym.github.io/KidGym-Website/](https://kidgym.github.io/KidGym-Website/)  

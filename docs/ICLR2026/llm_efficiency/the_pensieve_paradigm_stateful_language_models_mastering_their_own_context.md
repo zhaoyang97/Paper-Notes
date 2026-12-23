@@ -13,8 +13,12 @@ tags:
   - "状态化推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/the_pensieve_paradigm_stateful_language_models_mastering_their_own_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Pensieve Paradigm: Stateful Language Models Mastering Their Own Context
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/the_pensieve_paradigm_stateful_language_models_mastering_their_own_context/](https://papernotes.org/ICLR2026/llm_efficiency/the_pensieve_paradigm_stateful_language_models_mastering_their_own_context/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GymjF88oGQ](https://openreview.net/forum?id=GymjF88oGQ)  
 **领域**: LLM效率  

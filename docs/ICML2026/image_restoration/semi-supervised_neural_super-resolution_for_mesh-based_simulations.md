@@ -13,8 +13,12 @@ tags:
   - "偏微分方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/semi-supervised_neural_super-resolution_for_mesh-based_simulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-Supervised Neural Super-Resolution for Mesh-Based Simulations
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/semi-supervised_neural_super-resolution_for_mesh-based_simulations/](https://papernotes.org/ICML2026/image_restoration/semi-supervised_neural_super-resolution_for_mesh-based_simulations/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09284](https://arxiv.org/abs/2605.09284)  
 **代码**: <https://github.com/jykim-git/SuperMeshNet.git>  

@@ -13,8 +13,12 @@ tags:
   - "2D-3D知识迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/geal_generalizable_3d_affordance_learning_with_cross-modal_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEAL: Generalizable 3D Affordance Learning with Cross-Modal Consistency
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/geal_generalizable_3d_affordance_learning_with_cross-modal_consistency/](https://papernotes.org/CVPR2025/3d_understanding/geal_generalizable_3d_affordance_learning_with_cross-modal_consistency/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09511](https://arxiv.org/abs/2412.09511)  
 **代码**: [https://github.com/DylanOrange/geal](https://github.com/DylanOrange/geal)  

@@ -14,8 +14,12 @@ tags:
   - "系统辨识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/learning_linear_state-space_models_with_sparse_system_matrices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Linear State-Space Models with Sparse System Matrices
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/learning_linear_state-space_models_with_sparse_system_matrices/](https://papernotes.org/ICLR2026/time_series/learning_linear_state-space_models_with_sparse_system_matrices/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0lct7PrPgS](https://openreview.net/forum?id=0lct7PrPgS)  
 **代码**: [https://github.com/ArthinYS/Learning-Sparse-LSSM](https://github.com/ArthinYS/Learning-Sparse-LSSM)  

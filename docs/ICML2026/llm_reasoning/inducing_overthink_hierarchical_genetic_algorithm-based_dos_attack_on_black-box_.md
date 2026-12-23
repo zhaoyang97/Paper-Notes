@@ -13,8 +13,12 @@ tags:
   - "黑盒攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/inducing_overthink_hierarchical_genetic_algorithm-based_dos_attack_on_black-box_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inducing Overthink: Hierarchical Genetic Algorithm-based DoS Attack on Black-Box Large Language Reasoning Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/inducing_overthink_hierarchical_genetic_algorithm-based_dos_attack_on_black-box_/](https://papernotes.org/ICML2026/llm_reasoning/inducing_overthink_hierarchical_genetic_algorithm-based_dos_attack_on_black-box_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.13338](https://arxiv.org/abs/2605.13338)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "responsibility gap"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/a_graph-theoretical_perspective_on_law_design_for_multiagent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Graph-Theoretical Perspective on Law Design for Multiagent Systems
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/a_graph-theoretical_perspective_on_law_design_for_multiagent_systems/](https://papernotes.org/AAAI2026/llm_agent/a_graph-theoretical_perspective_on_law_design_for_multiagent_systems/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06361](https://arxiv.org/abs/2511.06361)  
 **代码**: 无  

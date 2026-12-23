@@ -13,8 +13,12 @@ tags:
   - "Navier-Stokes"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/drift-net_a_spectral--coupled_neural_operator_for_pdes_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRIFT-Net: A Spectral--Coupled Neural Operator for PDEs Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/drift-net_a_spectral--coupled_neural_operator_for_pdes_learning/](https://papernotes.org/ICLR2026/physics/drift-net_a_spectral--coupled_neural_operator_for_pdes_learning/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.24868](https://arxiv.org/abs/2509.24868)  
 **代码**: 无  

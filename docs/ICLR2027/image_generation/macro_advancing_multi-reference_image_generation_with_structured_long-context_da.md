@@ -13,8 +13,12 @@ tags:
   - "词元选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MACRO: Advancing Multi-Reference Image Generation with Structured Long-Context Data
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/](https://papernotes.org/ICLR2027/image_generation/macro_advancing_multi-reference_image_generation_with_structured_long-context_da/)  
 **会议**: ICLR 2027  
 **arXiv**: [2603.25319](https://arxiv.org/abs/2603.25319)  
 **OpenReview**: [https://openreview.net/forum?id=7YfXUOMINd](https://openreview.net/forum?id=7YfXUOMINd)  

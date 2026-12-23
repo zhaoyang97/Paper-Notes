@@ -13,8 +13,12 @@ tags:
   - "合成配对"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/audio_speech/see_sniff_learning_visuo-olfactory_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # See & Sniff: Learning Visuo-Olfactory Representations
 
+**网页版**: [https://papernotes.org/ECCV2026/audio_speech/see_sniff_learning_visuo-olfactory_representations/](https://papernotes.org/ECCV2026/audio_speech/see_sniff_learning_visuo-olfactory_representations/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.27307](https://arxiv.org/abs/2606.27307)  
 **项目页**: https://mm.kaist.ac.kr/projects/SeeandSniff  

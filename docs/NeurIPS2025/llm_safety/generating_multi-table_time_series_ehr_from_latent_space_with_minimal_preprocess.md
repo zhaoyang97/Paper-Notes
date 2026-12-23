@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/generating_multi-table_time_series_ehr_from_latent_space_with_minimal_preprocess/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Multi-Table Time Series EHR from Latent Space with Minimal Preprocessing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/generating_multi-table_time_series_ehr_from_latent_space_with_minimal_preprocess/](https://papernotes.org/NeurIPS2025/llm_safety/generating_multi-table_time_series_ehr_from_latent_space_with_minimal_preprocess/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.06996](https://arxiv.org/abs/2507.06996)  
 **代码**: [eunbyeol-cho/RawMed](https://github.com/eunbyeol-cho/RawMed)  

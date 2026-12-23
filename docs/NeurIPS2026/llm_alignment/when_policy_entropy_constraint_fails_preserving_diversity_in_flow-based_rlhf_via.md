@@ -14,8 +14,12 @@ tags:
   - "感知熵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Policy Entropy Constraint Fails: Preserving Diversity in Flow-based RLHF via Perceptual Entropy
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/](https://papernotes.org/NeurIPS2026/llm_alignment/when_policy_entropy_constraint_fails_preserving_diversity_in_flow-based_rlhf_via/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12112](https://arxiv.org/abs/2605.12112)  
 **OpenReview**: [https://openreview.net/forum?id=2TmlUKr7RZ](https://openreview.net/forum?id=2TmlUKr7RZ)  

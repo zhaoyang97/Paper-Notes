@@ -14,8 +14,12 @@ tags:
   - "边缘推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/fastcar_cache_attentive_replay_for_fast_auto-regressive_video_generation_on_the_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastCar: Cache Attentive Replay for Fast Auto-Regressive Video Generation on the Edge
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/fastcar_cache_attentive_replay_for_fast_auto-regressive_video_generation_on_the_/](https://papernotes.org/ICLR2026/video_generation/fastcar_cache_attentive_replay_for_fast_auto-regressive_video_generation_on_the_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9f3Nukn6BA](https://openreview.net/forum?id=9f3Nukn6BA)  
 **代码**: [https://github.com/shawnricecake/fast-car](https://github.com/shawnricecake/fast-car)  

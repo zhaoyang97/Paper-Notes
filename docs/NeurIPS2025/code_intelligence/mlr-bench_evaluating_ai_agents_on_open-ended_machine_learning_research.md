@@ -13,8 +13,12 @@ tags:
   - "实验结果幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/mlr-bench_evaluating_ai_agents_on_open-ended_machine_learning_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/mlr-bench_evaluating_ai_agents_on_open-ended_machine_learning_research/](https://papernotes.org/NeurIPS2025/code_intelligence/mlr-bench_evaluating_ai_agents_on_open-ended_machine_learning_research/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19955](https://arxiv.org/abs/2505.19955)  
 **代码**: [https://github.com/chchenhui/mlrbench](https://github.com/chchenhui/mlrbench)  

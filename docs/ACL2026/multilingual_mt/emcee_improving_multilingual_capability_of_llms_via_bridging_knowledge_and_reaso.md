@@ -13,8 +13,12 @@ tags:
   - "cultural knowledge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/emcee_improving_multilingual_capability_of_llms_via_bridging_knowledge_and_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMCEE: Improving Multilingual Capability of LLMs via Bridging Knowledge and Reasoning with Extracted Synthetic Multilingual Context
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/emcee_improving_multilingual_capability_of_llms_via_bridging_knowledge_and_reaso/](https://papernotes.org/ACL2026/multilingual_mt/emcee_improving_multilingual_capability_of_llms_via_bridging_knowledge_and_reaso/)  
 **会议**: ACL2026  
 **arXiv**: [2503.05846](https://arxiv.org/abs/2503.05846)  
 **代码**: https://github.com/hamin2065/EMCEE  

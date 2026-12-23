@@ -13,8 +13,12 @@ tags:
   - "跨模态深度融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/anyhand_a_large-scale_synthetic_dataset_for_rgb-d_hand_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyHand: A Large-Scale Synthetic Dataset for RGB(-D) Hand Pose Estimation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/anyhand_a_large-scale_synthetic_dataset_for_rgb-d_hand_pose_estimation/](https://papernotes.org/NeurIPS2026/human_understanding/anyhand_a_large-scale_synthetic_dataset_for_rgb-d_hand_pose_estimation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.25726](https://arxiv.org/abs/2603.25726)  
 **论文**: [https://chen-si-cs.github.io/projects/AnyHand](https://chen-si-cs.github.io/projects/AnyHand)  

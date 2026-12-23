@@ -13,8 +13,12 @@ tags:
   - "链式思维"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/functionality_understanding_and_segmentation_in_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functionality Understanding and Segmentation in 3D Scenes
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/functionality_understanding_and_segmentation_in_3d_scenes/](https://papernotes.org/CVPR2025/3d_understanding/functionality_understanding_and_segmentation_in_3d_scenes/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16310](https://arxiv.org/abs/2411.16310)  
 **代码**: [https://tev-fbk.github.io/fun3du/](https://tev-fbk.github.io/fun3du/)  

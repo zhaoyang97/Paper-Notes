@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARVEL-40M+: Multi-Level Visual Elaboration for High-Fidelity Text-to-3D Content Creation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/](https://papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17945](https://arxiv.org/abs/2411.17945)  
 **代码**: [https://sankalpsinha-cmos.github.io/MARVEL/](https://sankalpsinha-cmos.github.io/MARVEL/)  

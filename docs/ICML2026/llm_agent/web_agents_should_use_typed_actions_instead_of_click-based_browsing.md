@@ -13,8 +13,12 @@ tags:
   - "可验证执行"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/web_agents_should_use_typed_actions_instead_of_click-based_browsing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Web Agents Should Use Typed Actions Instead of Click-Based Browsing
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/web_agents_should_use_typed_actions_instead_of_click-based_browsing/](https://papernotes.org/ICML2026/llm_agent/web_agents_should_use_typed_actions_instead_of_click-based_browsing/)  
 **会议**: ICML2026  
 **arXiv**: [2602.17245](https://arxiv.org/abs/2602.17245)  
 **代码**: https://github.com/nlweb-ai/MSR-Web-Verbs  

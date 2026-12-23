@@ -13,8 +13,12 @@ tags:
   - "value generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/deep_value_benchmark_measuring_whether_models_generalize_deep_values_or_shallow_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Value Benchmark: Measuring Whether Models Generalize Deep Values or Shallow Preferences
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/deep_value_benchmark_measuring_whether_models_generalize_deep_values_or_shallow_/](https://papernotes.org/NeurIPS2025/interpretability/deep_value_benchmark_measuring_whether_models_generalize_deep_values_or_shallow_/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.02109](https://arxiv.org/abs/2511.02109)  
 **代码**: [GitHub](https://github.com/josh-ashkinaze/deep-value-benchmark-neurips)  

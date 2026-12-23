@@ -13,8 +13,12 @@ tags:
   - "深度特征崩塌"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/anti-i2v_safeguarding_your_photos_from_malicious_image-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anti-I2V: Safeguarding your photos from malicious image-to-video generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/anti-i2v_safeguarding_your_photos_from_malicious_image-to-video_generation/](https://papernotes.org/CVPR2026/video_generation/anti-i2v_safeguarding_your_photos_from_malicious_image-to-video_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24570](https://arxiv.org/abs/2603.24570)  
 **代码**: 无  

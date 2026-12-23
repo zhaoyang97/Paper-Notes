@@ -13,8 +13,12 @@ tags:
   - "图连通性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/let_me_think_a_long_chainofthought_can_be_worth_exponentiall/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let Me Think! A Long Chain-of-Thought Can Be Worth Exponentially Many Short Ones
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/let_me_think_a_long_chainofthought_can_be_worth_exponentiall/](https://papernotes.org/NeurIPS2025/llm_reasoning/let_me_think_a_long_chainofthought_can_be_worth_exponentiall/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21825](https://arxiv.org/abs/2505.21825)  
 **代码**: [github.com/seyedparsa/let-me-think](https://github.com/seyedparsa/let-me-think)  

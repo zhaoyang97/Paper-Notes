@@ -14,8 +14,12 @@ tags:
   - "鬼态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/advancing_universal_deep_learning_for_electronic-structure_hamiltonian_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Universal Deep Learning for Electronic-Structure Hamiltonian Prediction of Materials
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/advancing_universal_deep_learning_for_electronic-structure_hamiltonian_predictio/](https://papernotes.org/ICLR2026/physics/advancing_universal_deep_learning_for_electronic-structure_hamiltonian_predictio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YvmR4vNai2](https://openreview.net/forum?id=YvmR4vNai2)  
 **代码**: [https://github.com/DavidYin94/NextHAM](https://github.com/DavidYin94/NextHAM)  

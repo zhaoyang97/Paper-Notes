@@ -13,8 +13,12 @@ tags:
   - "版权归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/carlos_retrieval_via_concise_assessment_representation_of_loras_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARLoS: Retrieval via Concise Assessment Representation of LoRAs at Scale
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/carlos_retrieval_via_concise_assessment_representation_of_loras_at_scale/](https://papernotes.org/CVPR2026/model_compression/carlos_retrieval_via_concise_assessment_representation_of_loras_at_scale/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sarfaty_CARLoS_Retrieval_via_Concise_Assessment_Representation_of_LoRAs_at_Scale_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称数据集、prompts、生成图、CARLoS 表征、查询 benchmark 与代码将在录用后开源）  

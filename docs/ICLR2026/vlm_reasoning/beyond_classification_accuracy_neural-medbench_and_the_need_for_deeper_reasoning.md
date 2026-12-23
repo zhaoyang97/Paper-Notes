@@ -13,8 +13,12 @@ tags:
   - "Two-Axis Evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/beyond_classification_accuracy_neural-medbench_and_the_need_for_deeper_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Classification Accuracy: Neural-MedBench and the Need for Deeper Reasoning Benchmarks
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/beyond_classification_accuracy_neural-medbench_and_the_need_for_deeper_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/beyond_classification_accuracy_neural-medbench_and_the_need_for_deeper_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KKA59ai0x6](https://openreview.net/forum?id=KKA59ai0x6)  
 **代码/数据**: [https://neuromedbench.github.io/](https://neuromedbench.github.io/)  

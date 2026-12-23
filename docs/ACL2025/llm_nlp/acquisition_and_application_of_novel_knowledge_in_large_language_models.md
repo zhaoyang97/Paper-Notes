@@ -13,8 +13,12 @@ tags:
   - "自回归模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/acquisition_and_application_of_novel_knowledge_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Acquisition and Application of Novel Knowledge in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/acquisition_and_application_of_novel_knowledge_in_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/acquisition_and_application_of_novel_knowledge_in_large_language_models/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM/NLP  

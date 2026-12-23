@@ -11,7 +11,12 @@ tags:
   - "代码搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/locagent_graph-guided_llm_agents_for_code_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LocAgent: Graph-Guided LLM Agents for Code Localization
+
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/locagent_graph-guided_llm_agents_for_code_localization/](https://papernotes.org/ACL2025/llm_agent/locagent_graph-guided_llm_agents_for_code_localization/)  
 
 | 会议 | 领域 | arXiv | 代码 |
 |------|------|-------|------|

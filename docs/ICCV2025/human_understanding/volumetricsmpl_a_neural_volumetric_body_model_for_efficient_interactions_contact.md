@@ -13,8 +13,12 @@ tags:
   - "人体交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/volumetricsmpl_a_neural_volumetric_body_model_for_efficient_interactions_contact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VolumetricSMPL: A Neural Volumetric Body Model for Efficient Interactions, Contacts, and Collisions
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/volumetricsmpl_a_neural_volumetric_body_model_for_efficient_interactions_contact/](https://papernotes.org/ICCV2025/human_understanding/volumetricsmpl_a_neural_volumetric_body_model_for_efficient_interactions_contact/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23236](https://arxiv.org/abs/2506.23236)  
 **代码**: [项目页面](https://markomih.github.io/VolumetricSMPL)  

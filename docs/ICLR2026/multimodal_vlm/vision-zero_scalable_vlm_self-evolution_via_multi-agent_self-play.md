@@ -13,8 +13,12 @@ tags:
   - "无标注训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/vision-zero_scalable_vlm_self-evolution_via_multi-agent_self-play/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Zero: Scalable VLM Self-Evolution via Multi-Agent Self-Play
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/vision-zero_scalable_vlm_self-evolution_via_multi-agent_self-play/](https://papernotes.org/ICLR2026/multimodal_vlm/vision-zero_scalable_vlm_self-evolution_via_multi-agent_self-play/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=s00SNXREV6](https://openreview.net/forum?id=s00SNXREV6)  
 **代码**: https://github.com/wangqinsi1/Vision-Zero  

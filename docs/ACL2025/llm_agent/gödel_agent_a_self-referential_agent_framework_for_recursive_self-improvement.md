@@ -13,8 +13,12 @@ tags:
   - "Agent设计空间搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement/](https://papernotes.org/ACL2025/llm_agent/gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.04444](https://arxiv.org/abs/2410.04444)  
 **代码**: [https://github.com/Arvid-pku/Godel_Agent](https://github.com/Arvid-pku/Godel_Agent)  

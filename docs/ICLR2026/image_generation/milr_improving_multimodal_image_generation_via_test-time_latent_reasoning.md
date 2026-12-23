@@ -13,8 +13,12 @@ tags:
   - "统一理解与生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/milr_improving_multimodal_image_generation_via_test-time_latent_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MILR: Improving Multimodal Image Generation via Test-Time Latent Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/milr_improving_multimodal_image_generation_via_test-time_latent_reasoning/](https://papernotes.org/ICLR2026/image_generation/milr_improving_multimodal_image_generation_via_test-time_latent_reasoning/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/spatigen/milr](https://github.com/spatigen/milr)  
 **领域**: 图像生成 / 多模态推理  

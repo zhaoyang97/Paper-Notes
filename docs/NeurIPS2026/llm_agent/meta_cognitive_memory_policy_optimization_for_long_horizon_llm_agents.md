@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30159](https://arxiv.org/abs/2605.30159)  
 **OpenReview**: [https://openreview.net/forum?id=26CTl3jZo9](https://openreview.net/forum?id=26CTl3jZo9)  

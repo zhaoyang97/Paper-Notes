@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/dalr_dual-level_alignment_learning_for_multimodal_sentence_representation_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DALR: Dual-level Alignment Learning for Multimodal Sentence Representation Learning
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/dalr_dual-level_alignment_learning_for_multimodal_sentence_representation_learni/](https://papernotes.org/ACL2025/multimodal_vlm/dalr_dual-level_alignment_learning_for_multimodal_sentence_representation_learni/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.21096](https://arxiv.org/abs/2506.21096)  
 **代码**: [GitHub](https://github.com/Hekang001/DALR)  

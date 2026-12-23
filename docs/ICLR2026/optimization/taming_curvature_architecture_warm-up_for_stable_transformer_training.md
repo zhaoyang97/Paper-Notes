@@ -13,8 +13,12 @@ tags:
   - "渐进深度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/taming_curvature_architecture_warm-up_for_stable_transformer_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Curvature: Architecture Warm-up for Stable Transformer Training
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/taming_curvature_architecture_warm-up_for_stable_transformer_training/](https://papernotes.org/ICLR2026/optimization/taming_curvature_architecture_warm-up_for_stable_transformer_training/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DuNf2vPTTK](https://openreview.net/forum?id=DuNf2vPTTK)  
 **领域**: LLM效率 / 训练稳定性 / 优化  

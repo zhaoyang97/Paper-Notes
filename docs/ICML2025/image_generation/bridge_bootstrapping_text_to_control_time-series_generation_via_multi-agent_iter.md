@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/bridge_bootstrapping_text_to_control_time-series_generation_via_multi-agent_iter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BRIDGE: Bootstrapping Text to Control Time-Series Generation via Multi-Agent Iterative Optimization and Diffusion Modeling
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/bridge_bootstrapping_text_to_control_time-series_generation_via_multi-agent_iter/](https://papernotes.org/ICML2025/image_generation/bridge_bootstrapping_text_to_control_time-series_generation_via_multi-agent_iter/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.02445](https://arxiv.org/abs/2503.02445)  
 **代码**: [Microsoft/TimeCraft](https://github.com/Microsoft/TimeCraft)  

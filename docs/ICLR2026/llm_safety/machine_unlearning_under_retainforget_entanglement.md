@@ -13,8 +13,12 @@ tags:
   - "Wasserstein-2 distance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Machine Unlearning under Retain–Forget Entanglement
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/](https://papernotes.org/ICLR2026/llm_safety/machine_unlearning_under_retainforget_entanglement/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4WMBSHHJEr](https://openreview.net/forum?id=4WMBSHHJEr)  
 **代码**: 已开源（论文中提供链接）  

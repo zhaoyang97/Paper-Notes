@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/logiceval_a_systematic_framework_for_evaluating_automated_repair_techniques_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogicEval: A Systematic Framework for Evaluating Automated Repair Techniques for Logical Vulnerabilities in Real-World Software
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/logiceval_a_systematic_framework_for_evaluating_automated_repair_techniques_for_/](https://papernotes.org/ACL2026/code_intelligence/logiceval_a_systematic_framework_for_evaluating_automated_repair_techniques_for_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.12994](https://arxiv.org/abs/2604.12994)  
 **代码**: [GitHub](https://github.com/LogicEval)  

@@ -13,8 +13,12 @@ tags:
   - "Blackwell架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVO: Agentic Variation Operators for Autonomous Evolutionary Search
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/](https://papernotes.org/NeurIPS2026/llm_agent/avo_agentic_variation_operators_for_autonomous_evolutionary_search/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.24517](https://arxiv.org/abs/2603.24517)  
 **OpenReview**: [https://openreview.net/forum?id=MFTuhhh6v1](https://openreview.net/forum?id=MFTuhhh6v1)  

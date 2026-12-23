@@ -13,8 +13,12 @@ tags:
   - "双层优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/distill_on_a_diet_efficient_knowledge_distillation_via_learnable_data_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distill on a Diet: Efficient Knowledge Distillation via Learnable Data Pruning
 
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/distill_on_a_diet_efficient_knowledge_distillation_via_learnable_data_pruning/](https://papernotes.org/ECCV2026/model_compression/distill_on_a_diet_efficient_knowledge_distillation_via_learnable_data_pruning/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.25488](https://arxiv.org/abs/2606.25488)  
 **代码**: [https://github.com/yifanwu-victor/Distill-on-a-Diet](https://github.com/yifanwu-victor/Distill-on-a-Diet) (有)  

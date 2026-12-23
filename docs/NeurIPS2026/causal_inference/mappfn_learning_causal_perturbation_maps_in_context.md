@@ -13,8 +13,12 @@ tags:
   - "条件流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapPFN: Learning Causal Perturbation Maps in Context
 
+**网页版**: [https://papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/](https://papernotes.org/NeurIPS2026/causal_inference/mappfn_learning_causal_perturbation_maps_in_context/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.21092](https://arxiv.org/abs/2601.21092)  
 **OpenReview**: [https://openreview.net/forum?id=skdhOj5NkC](https://openreview.net/forum?id=skdhOj5NkC)  

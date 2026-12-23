@@ -13,8 +13,12 @@ tags:
   - "专家+Agent 协同构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/laobench_a_large-scale_multidimensional_lao_benchmark_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaoBench: A Large-Scale Multidimensional Lao Benchmark for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/laobench_a_large-scale_multidimensional_lao_benchmark_for_large_language_models/](https://papernotes.org/ACL2026/multilingual_mt/laobench_a_large-scale_multidimensional_lao_benchmark_for_large_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2511.11334](https://arxiv.org/abs/2511.11334)  
 **代码**: https://huggingface.co/datasets/BAAI/LaoBench  

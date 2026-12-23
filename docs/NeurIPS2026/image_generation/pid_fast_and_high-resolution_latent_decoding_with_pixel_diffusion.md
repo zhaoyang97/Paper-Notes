@@ -13,8 +13,12 @@ tags:
   - "早期终止解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/pid_fast_and_high-resolution_latent_decoding_with_pixel_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PiD: Fast and High-Resolution Latent Decoding with Pixel Diffusion
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/pid_fast_and_high-resolution_latent_decoding_with_pixel_diffusion/](https://papernotes.org/NeurIPS2026/image_generation/pid_fast_and_high-resolution_latent_decoding_with_pixel_diffusion/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23902](https://arxiv.org/abs/2605.23902)  
 **OpenReview**: [https://openreview.net/forum?id=tkGw4mDy71](https://openreview.net/forum?id=tkGw4mDy71)  

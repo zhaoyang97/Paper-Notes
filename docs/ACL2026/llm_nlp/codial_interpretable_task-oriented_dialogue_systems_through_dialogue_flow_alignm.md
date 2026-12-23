@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/codial_interpretable_task-oriented_dialogue_systems_through_dialogue_flow_alignm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoDial: Interpretable Task-Oriented Dialogue Systems Through Dialogue Flow Alignment
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/codial_interpretable_task-oriented_dialogue_systems_through_dialogue_flow_alignm/](https://papernotes.org/ACL2026/llm_nlp/codial_interpretable_task-oriented_dialogue_systems_through_dialogue_flow_alignm/)  
 **会议**: ACL 2026  
 **arXiv**: [2506.02264](https://arxiv.org/abs/2506.02264)  
 **代码**: [https://github.com/radinshayanfar/CoDial](https://github.com/radinshayanfar/CoDial)  

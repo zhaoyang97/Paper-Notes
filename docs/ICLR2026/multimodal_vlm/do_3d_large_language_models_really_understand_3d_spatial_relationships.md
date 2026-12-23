@@ -13,8 +13,12 @@ tags:
   - "视角旋转"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do 3D Large Language Models Really Understand 3D Spatial Relationships?
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/](https://papernotes.org/ICLR2026/multimodal_vlm/do_3d_large_language_models_really_understand_3d_spatial_relationships/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3vlMiJwo8b](https://openreview.net/forum?id=3vlMiJwo8b)  
 **代码**: https://real-3dqa.github.io/ （Code & Dataset 项目页）  

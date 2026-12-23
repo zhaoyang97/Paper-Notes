@@ -13,8 +13,12 @@ tags:
   - "semi-structured sparsity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/denoiserotator_enhance_pruning_robustness_for_llms_via_importance_concentration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenoiseRotator: Enhance Pruning Robustness for LLMs via Importance Concentration
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/denoiserotator_enhance_pruning_robustness_for_llms_via_importance_concentration/](https://papernotes.org/NeurIPS2025/model_compression/denoiserotator_enhance_pruning_robustness_for_llms_via_importance_concentration/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23049](https://arxiv.org/abs/2505.23049)  
 **代码**: [Axel-gu/DenoiseRotator](https://github.com/Axel-gu/DenoiseRotator)  

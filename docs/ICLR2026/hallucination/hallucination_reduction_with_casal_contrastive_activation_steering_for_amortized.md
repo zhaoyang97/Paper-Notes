@@ -14,8 +14,12 @@ tags:
   - "MoE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/hallucination_reduction_with_casal_contrastive_activation_steering_for_amortized/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucination Reduction with CASAL: Contrastive Activation Steering for Amortized Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/hallucination_reduction_with_casal_contrastive_activation_steering_for_amortized/](https://papernotes.org/ICLR2026/hallucination/hallucination_reduction_with_casal_contrastive_activation_steering_for_amortized/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YM3RcI3q0E](https://openreview.net/forum?id=YM3RcI3q0E)  
 **代码**: [https://github.com/facebookresearch/CASAL](https://github.com/facebookresearch/CASAL)  

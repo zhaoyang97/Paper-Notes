@@ -13,8 +13,12 @@ tags:
   - "K-means聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/tactic_adaptive_sparse_attention_with_clustering_and_distribution_fitting_for_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tactic: Adaptive Sparse Attention with Clustering and Distribution Fitting for Long-Context LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/tactic_adaptive_sparse_attention_with_clustering_and_distribution_fitting_for_lo/](https://papernotes.org/ICLR2026/llm_efficiency/tactic_adaptive_sparse_attention_with_clustering_and_distribution_fitting_for_lo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tJod11fK1A](https://openreview.net/forum?id=tJod11fK1A)  
 **代码**: 无  

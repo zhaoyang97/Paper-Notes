@@ -13,8 +13,12 @@ tags:
   - "VLM 过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/scaling_instruction-based_video_editing_with_a_high-quality_synthetic_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Instruction-Based Video Editing with a High-Quality Synthetic Dataset
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/scaling_instruction-based_video_editing_with_a_high-quality_synthetic_dataset/](https://papernotes.org/CVPR2026/video_generation/scaling_instruction-based_video_editing_with_a_high-quality_synthetic_dataset/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_Scaling_Instruction-Based_Video_Editing_with_a_High-Quality_Synthetic_Dataset_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称数据/模型/代码均在 project page 开源）  

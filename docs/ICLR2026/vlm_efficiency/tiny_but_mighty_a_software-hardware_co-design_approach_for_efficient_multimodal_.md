@@ -13,8 +13,12 @@ tags:
   - "低比特量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/tiny_but_mighty_a_software-hardware_co-design_approach_for_efficient_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tiny but Mighty: A Software-Hardware Co-Design Approach for Efficient Multimodal Inference on Battery-Powered Small Devices
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/tiny_but_mighty_a_software-hardware_co-design_approach_for_efficient_multimodal_/](https://papernotes.org/ICLR2026/vlm_efficiency/tiny_but_mighty_a_software-hardware_co-design_approach_for_efficient_multimodal_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ql30VWGyda](https://openreview.net/forum?id=ql30VWGyda)  
 **领域**: 多模态VLM / 端侧推理效率  

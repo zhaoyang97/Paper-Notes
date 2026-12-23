@@ -13,8 +13,12 @@ tags:
   - "DPM-Solver"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/score_based_error_correcting_code_decoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score-Based Error Correcting Code Decoder
 
+**网页版**: [https://papernotes.org/ICML2026/physics/score_based_error_correcting_code_decoder/](https://papernotes.org/ICML2026/physics/score_based_error_correcting_code_decoder/)  
 **会议**: ICML2026  
 **arXiv**: [2605.28358](https://arxiv.org/abs/2605.28358)  
 **代码**: https://github.com/alonhelvits/SB-ECC  

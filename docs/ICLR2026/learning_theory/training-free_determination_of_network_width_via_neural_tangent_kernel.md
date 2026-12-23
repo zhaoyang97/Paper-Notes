@@ -15,8 +15,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/training-free_determination_of_network_width_via_neural_tangent_kernel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Determination of Network Width via Neural Tangent Kernel
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/training-free_determination_of_network_width_via_neural_tangent_kernel/](https://papernotes.org/ICLR2026/learning_theory/training-free_determination_of_network_width_via_neural_tangent_kernel/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0elvad3gEu](https://openreview.net/forum?id=0elvad3gEu)  
 **代码**: https://github.com/Suna-D/cardinal-width  

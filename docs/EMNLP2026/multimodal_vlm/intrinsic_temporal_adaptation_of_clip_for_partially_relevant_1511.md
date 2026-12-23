@@ -14,8 +14,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/intrinsic_temporal_adaptation_of_clip_for_partially_relevant_1511/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsic Temporal Adaptation of CLIP for Partially Relevant Video Retrieval
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/intrinsic_temporal_adaptation_of_clip_for_partially_relevant_1511/](https://papernotes.org/EMNLP2026/multimodal_vlm/intrinsic_temporal_adaptation_of_clip_for_partially_relevant_1511/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1511/)  
 **代码**: [https://github.com/hynnsk/ITA](https://github.com/hynnsk/ITA)  

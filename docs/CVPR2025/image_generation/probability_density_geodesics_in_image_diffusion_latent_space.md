@@ -13,8 +13,12 @@ tags:
   - "黎曼几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/probability_density_geodesics_in_image_diffusion_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probability Density Geodesics in Image Diffusion Latent Space
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/probability_density_geodesics_in_image_diffusion_latent_space/](https://papernotes.org/CVPR2025/image_generation/probability_density_geodesics_in_image_diffusion_latent_space/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.06675](https://arxiv.org/abs/2504.06675)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "LoRA量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/gsq-tuning_group-shared_exponents_integer_in_fully_quantized_training_for_llms_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GSQ-Tuning: Group-Shared Exponents Integer in Fully Quantized Training for LLMs On-Device Fine-tuning
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/gsq-tuning_group-shared_exponents_integer_in_fully_quantized_training_for_llms_o/](https://papernotes.org/ACL2025/model_compression/gsq-tuning_group-shared_exponents_integer_in_fully_quantized_training_for_llms_o/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2502.12913](https://arxiv.org/abs/2502.12913)  
 **代码**: 无  

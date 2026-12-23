@@ -13,8 +13,12 @@ tags:
   - "注意力调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/pg-vton_single-pass_training-free_virtual_try-on_via_patch-guided_reference_alig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PG-VTON: Single-Pass Training-Free Virtual Try-On via Patch-Guided Reference Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/pg-vton_single-pass_training-free_virtual_try-on_via_patch-guided_reference_alig/](https://papernotes.org/CVPR2026/image_generation/pg-vton_single-pass_training-free_virtual_try-on_via_patch-guided_reference_alig/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_PG-VTON_Single-Pass_Training-Free_Virtual_Try-On_via_Patch-Guided_Reference_Alignment_CVPR_2026_paper.html)  
 **代码**: https://github.com/PKU-ICST-MIPL/PG-VTON  

@@ -12,8 +12,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/attnpo_attention-guided_process_supervision_for_efficient_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AttnPO: Attention-Guided Process Supervision for Efficient Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/attnpo_attention-guided_process_supervision_for_efficient_reasoning/](https://papernotes.org/ACL2026/reinforcement_learning/attnpo_attention-guided_process_supervision_for_efficient_reasoning/)  
 **会议**: ACL 2026  
 **arXiv**: [2602.09953](https://arxiv.org/abs/2602.09953)  
 **代码**: [GitHub](https://github.com/NieSYsc20/AttnPO)  

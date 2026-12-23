@@ -13,8 +13,12 @@ tags:
   - "关系推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/mirror_aligning_semantic_relations_from_language_to_image_via_gromov--wasserstei/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRROR: Aligning Semantic Relations from Language to Image via Gromov-Wasserstein
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/mirror_aligning_semantic_relations_from_language_to_image_via_gromov--wasserstei/](https://papernotes.org/ECCV2026/multimodal_vlm/mirror_aligning_semantic_relations_from_language_to_image_via_gromov--wasserstei/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.29462](https://arxiv.org/abs/2606.29462)  
 **代码**: 暂无  

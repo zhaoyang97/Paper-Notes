@@ -13,8 +13,12 @@ tags:
   - "SFT增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/steering_information_utility_in_key-value_memory_for_language_model_post-trainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Information Utility in Key-Value Memory for Language Model Post-Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/steering_information_utility_in_key-value_memory_for_language_model_post-trainin/](https://papernotes.org/NeurIPS2025/interpretability/steering_information_utility_in_key-value_memory_for_language_model_post-trainin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.05158](https://arxiv.org/abs/2507.05158)  
 **代码**: [GitHub](https://github.com/chili-lab/InfoSteer)  

@@ -15,8 +15,12 @@ tags:
   - "turn-taking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/omniflatten_an_end-to-end_gpt_model_for_seamless_voice_conversation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniFlatten: An End-to-end GPT Model for Seamless Voice Conversation
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/omniflatten_an_end-to-end_gpt_model_for_seamless_voice_conversation/](https://papernotes.org/ACL2025/audio_speech/omniflatten_an_end-to-end_gpt_model_for_seamless_voice_conversation/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.17799](https://arxiv.org/abs/2410.17799)  
 **代码**: 未公开  

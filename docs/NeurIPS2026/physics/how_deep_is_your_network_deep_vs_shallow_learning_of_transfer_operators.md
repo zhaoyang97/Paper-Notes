@@ -13,8 +13,12 @@ tags:
   - "谱分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/how_deep_is_your_network_deep_vs_shallow_learning_of_transfer_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How deep is your network? Deep vs. shallow learning of transfer operators
 
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/how_deep_is_your_network_deep_vs_shallow_learning_of_transfer_operators/](https://papernotes.org/NeurIPS2026/physics/how_deep_is_your_network_deep_vs_shallow_learning_of_transfer_operators/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.19930](https://arxiv.org/abs/2509.19930)  
 **领域**: 物理与科学计算  

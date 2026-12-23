@@ -13,8 +13,12 @@ tags:
   - "帕金森病"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/cascade_conformal_prediction_uncertainty-adaptive_prediction_intervals_for_two-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CASCADE Conformal Prediction: Uncertainty-Adaptive Prediction Intervals for Two-Stage Clinical Decision Support
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/cascade_conformal_prediction_uncertainty-adaptive_prediction_intervals_for_two-s/](https://papernotes.org/ICML2026/medical_imaging/cascade_conformal_prediction_uncertainty-adaptive_prediction_intervals_for_two-s/)  
 **会议**: ICML2026  
 **arXiv**: [2605.20468](https://arxiv.org/abs/2605.20468)  
 **代码**: https://github.com/rdiazrincon/cascade_conformal_pd  

@@ -14,8 +14,12 @@ tags:
   - "收敛性证明"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/convergence_of_an_actor-critic_gradient_flow_for_entropy_regularised_mdps_in_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergence of an actor-critic gradient flow for entropy regularised MDPs in general spaces
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/convergence_of_an_actor-critic_gradient_flow_for_entropy_regularised_mdps_in_gen/](https://papernotes.org/ICLR2026/reinforcement_learning/convergence_of_an_actor-critic_gradient_flow_for_entropy_regularised_mdps_in_gen/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KUlPxDQF3T](https://openreview.net/forum?id=KUlPxDQF3T)  
 **代码**: 无（纯理论）  

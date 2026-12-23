@@ -12,8 +12,12 @@ tags:
   - "语义正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/improving_flexible_image_tokenizers_for_autoregressive_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Flexible Image Tokenizers for Autoregressive Image Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/improving_flexible_image_tokenizers_for_autoregressive_image_generation/](https://papernotes.org/NeurIPS2026/image_generation/improving_flexible_image_tokenizers_for_autoregressive_image_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.01535](https://arxiv.org/abs/2601.01535)  
 **OpenReview**: [https://openreview.net/forum?id=neJJASNqpr](https://openreview.net/forum?id=neJJASNqpr)  

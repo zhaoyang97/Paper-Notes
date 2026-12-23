@@ -13,8 +13,12 @@ tags:
   - "模型崩溃"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_aligning_image_generation_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCPO: Proportionate Credit Policy Optimization for Aligning Image Generation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_aligning_image_generation_mode/](https://papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_aligning_image_generation_mode/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25774](https://arxiv.org/abs/2509.25774)  
 **代码**: [GitHub](https://github.com/jaylee2000/pcpo/)  

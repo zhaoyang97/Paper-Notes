@@ -13,8 +13,12 @@ tags:
   - "奖励黑客"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/consistency_training_can_entrench_misalignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistency Training Can Entrench Misalignment
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/consistency_training_can_entrench_misalignment/](https://papernotes.org/ICML2026/llm_alignment/consistency_training_can_entrench_misalignment/)  
 **会议**: ICML2026  
 **arXiv**: [2606.03810](https://arxiv.org/abs/2606.03810)  
 **代码**: https://github.com/AI-Safety-Institute/consistency-misalignment  

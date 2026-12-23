@@ -13,8 +13,12 @@ tags:
   - "多模态生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/wise_a_world_knowledge-informed_semantic_evaluation_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WISE: A World Knowledge-Informed Semantic Evaluation for Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/wise_a_world_knowledge-informed_semantic_evaluation_for_text-to-image_generation/](https://papernotes.org/ICML2026/image_generation/wise_a_world_knowledge-informed_semantic_evaluation_for_text-to-image_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2503.07265](https://arxiv.org/abs/2503.07265)  
 **代码**: https://github.com/PKU-YuanGroup/WISE  

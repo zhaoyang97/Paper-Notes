@@ -13,8 +13,12 @@ tags:
   - "时序数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Privacy on the Fly: A Predictive Adversarial Transformation Network for Mobile Sensor Data
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/](https://papernotes.org/AAAI2026/llm_safety/privacy_on_the_fly_a_predictive_adversarial_transformation_network_for_mobile_se/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.07242](https://arxiv.org/abs/2511.07242)  
 **代码**: [https://github.com/skysky4/PATN](https://github.com/skysky4/PATN)  

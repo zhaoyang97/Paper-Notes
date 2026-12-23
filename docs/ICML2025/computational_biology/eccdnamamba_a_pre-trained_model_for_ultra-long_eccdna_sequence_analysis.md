@@ -15,8 +15,12 @@ tags:
   - "BPE分词"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/eccdnamamba_a_pre-trained_model_for_ultra-long_eccdna_sequence_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # eccDNAMamba: A Pre-Trained Model for Ultra-Long eccDNA Sequence Analysis
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/eccdnamamba_a_pre-trained_model_for_ultra-long_eccdna_sequence_analysis/](https://papernotes.org/ICML2025/computational_biology/eccdnamamba_a_pre-trained_model_for_ultra-long_eccdna_sequence_analysis/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.18940](https://arxiv.org/abs/2506.18940)  
 **代码**: [https://github.com/zzq1zh/GenAI-Lab](https://github.com/zzq1zh/GenAI-Lab)  

@@ -13,8 +13,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/are_video_reasoning_models_ready_to_go_outside/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROVA: Are Video Reasoning Models Ready to Go Outside?
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/are_video_reasoning_models_ready_to_go_outside/](https://papernotes.org/ECCV2026/vlm_reasoning/are_video_reasoning_models_ready_to_go_outside/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.10652](https://arxiv.org/abs/2603.10652)  
 **项目页**: [https://robust-video-reason.github.io/](https://robust-video-reason.github.io/)  

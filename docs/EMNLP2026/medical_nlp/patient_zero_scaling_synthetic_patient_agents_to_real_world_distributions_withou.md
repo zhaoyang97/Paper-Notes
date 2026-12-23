@@ -13,8 +13,12 @@ tags:
   - "多轮临床问诊交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_distributions_withou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Patient-Zero: Scaling Synthetic Patient Agents to Real-World Distributions without Real Patient Data
 
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_distributions_withou/](https://papernotes.org/EMNLP2026/medical_nlp/patient_zero_scaling_synthetic_patient_agents_to_real_world_distributions_withou/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1149/)  
 **代码**: [https://github.com/thu-unicorn/Patient-Zero](https://github.com/thu-unicorn/Patient-Zero)  

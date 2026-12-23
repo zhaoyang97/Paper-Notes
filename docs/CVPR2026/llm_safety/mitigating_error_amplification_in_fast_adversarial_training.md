@@ -13,8 +13,12 @@ tags:
   - "置信度自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/mitigating_error_amplification_in_fast_adversarial_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Error Amplification in Fast Adversarial Training
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/mitigating_error_amplification_in_fast_adversarial_training/](https://papernotes.org/CVPR2026/llm_safety/mitigating_error_amplification_in_fast_adversarial_training/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Mitigating_Error_Amplification_in_Fast_Adversarial_Training_CVPR_2026_paper.html)  
 **代码**: 无  

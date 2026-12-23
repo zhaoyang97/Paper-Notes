@@ -13,8 +13,12 @@ tags:
   - "域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/segment_anything_with_robust_uncertainty-accuracy_correlation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment Anything with Robust Uncertainty-Accuracy Correlation
 
+**网页版**: [https://papernotes.org/ICML2026/segmentation/segment_anything_with_robust_uncertainty-accuracy_correlation/](https://papernotes.org/ICML2026/segmentation/segment_anything_with_robust_uncertainty-accuracy_correlation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.10603](https://arxiv.org/abs/2605.10603)  
 **代码**: https://github.com/HongyouZhou/ruac.git  

@@ -13,8 +13,12 @@ tags:
   - "视觉接地"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/self-critical_distillation_network_for_video-based_commonsense_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Critical Distillation Network for Video-based Commonsense Captioning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/self-critical_distillation_network_for_video-based_commonsense_captioning/](https://papernotes.org/CVPR2026/vlm_reasoning/self-critical_distillation_network_for_video-based_commonsense_captioning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Self-Critical_Distillation_Network_for_Video-based_Commonsense_Captioning_CVPR_2026_paper.html)  
 **代码**: https://github.com/yuan687198/scdnet  

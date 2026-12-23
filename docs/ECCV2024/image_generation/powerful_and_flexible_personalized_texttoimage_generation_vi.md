@@ -13,8 +13,12 @@ tags:
   - "DINO reward"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Powerful and Flexible: Personalized Text-to-Image Generation via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/](https://papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.06642](https://arxiv.org/abs/2407.06642)  
 **代码**: [GitHub](https://github.com/wfanyue/DPG-T2I-Personalization)  

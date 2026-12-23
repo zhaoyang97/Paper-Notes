@@ -13,8 +13,12 @@ tags:
   - "并行推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/adaptive_capacity_autoregressive_visual_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Capacity Autoregressive Visual Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/adaptive_capacity_autoregressive_visual_tracking/](https://papernotes.org/CVPR2026/video_understanding/adaptive_capacity_autoregressive_visual_tracking/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Adaptive_Capacity_Autoregressive_Visual_Tracking_CVPR_2026_paper.html)  
 **代码**: https://github.com/MIVXJTU/ARTrackAC  

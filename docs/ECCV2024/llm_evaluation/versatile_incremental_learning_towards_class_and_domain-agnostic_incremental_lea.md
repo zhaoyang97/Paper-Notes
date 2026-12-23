@@ -13,8 +13,12 @@ tags:
   - "增量分类器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/versatile_incremental_learning_towards_class_and_domain-agnostic_incremental_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Versatile Incremental Learning: Towards Class and Domain-Agnostic Incremental Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/versatile_incremental_learning_towards_class_and_domain-agnostic_incremental_lea/](https://papernotes.org/ECCV2024/llm_evaluation/versatile_incremental_learning_towards_class_and_domain-agnostic_incremental_lea/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.10956](https://arxiv.org/abs/2409.10956)  
 **代码**: [KHU-AGI/VIL](https://github.com/KHU-AGI/VIL)  

@@ -13,8 +13,12 @@ tags:
   - "闭式解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/single-round_scalable_analytic_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single-Round Scalable Analytic Federated Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/single-round_scalable_analytic_federated_learning/](https://papernotes.org/CVPR2026/optimization/single-round_scalable_analytic_federated_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bacellar_Single-Round_Scalable_Analytic_Federated_Learning_CVPR_2026_paper.html)  
 **代码**: 无  

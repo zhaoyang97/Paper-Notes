@@ -13,8 +13,12 @@ tags:
   - "异构数据统一"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unified_number-free_text-to-motion_generation_via_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Number-Free Text-to-Motion Generation Via Flow Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unified_number-free_text-to-motion_generation_via_flow_matching/](https://papernotes.org/CVPR2026/human_understanding/unified_number-free_text-to-motion_generation_via_flow_matching/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Unified_Number-Free_Text-to-Motion_Generation_Via_Flow_Matching_CVPR_2026_paper.html)  
 **代码**: https://githubhgh.github.io/umf/ （项目页）  

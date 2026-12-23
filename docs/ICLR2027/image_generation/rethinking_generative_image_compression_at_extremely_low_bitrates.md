@@ -13,8 +13,12 @@ tags:
   - "语义坍缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/rethinking_generative_image_compression_at_extremely_low_bitrates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Generative Image Compression at Extremely Low Bitrates
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/rethinking_generative_image_compression_at_extremely_low_bitrates/](https://papernotes.org/ICLR2027/image_generation/rethinking_generative_image_compression_at_extremely_low_bitrates/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39315](https://arxiv.org/abs/2609.39315)  
 **OpenReview**: [https://openreview.net/forum?id=FoWmPowLwj](https://openreview.net/forum?id=FoWmPowLwj)  

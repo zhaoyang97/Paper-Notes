@@ -13,8 +13,12 @@ tags:
   - "少步采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/gas_improving_discretization_of_diffusion_odes_via_generalized_adversarial_solve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAS: Improving Discretization of Diffusion ODEs via Generalized Adversarial Solver
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/gas_improving_discretization_of_diffusion_odes_via_generalized_adversarial_solve/](https://papernotes.org/ICLR2026/image_generation/gas_improving_discretization_of_diffusion_odes_via_generalized_adversarial_solve/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=R1l46h8kyM](https://openreview.net/forum?id=R1l46h8kyM)  
 **代码**: [https://github.com/3145tttt/GAS](https://github.com/3145tttt/GAS)  

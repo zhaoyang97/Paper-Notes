@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/flowdec_temporal_conditional_flow_decorruptor_for_robust_continuous_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowDec: Temporal Conditional Flow Decorruptor for Robust Continuous Vision-Language Navigation
 
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/flowdec_temporal_conditional_flow_decorruptor_for_robust_continuous_vision-langu/](https://papernotes.org/ECCV2026/image_restoration/flowdec_temporal_conditional_flow_decorruptor_for_robust_continuous_vision-langu/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.22424](https://arxiv.org/abs/2606.22424)  
 **代码**: 无  

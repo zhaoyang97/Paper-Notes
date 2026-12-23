@@ -13,8 +13,12 @@ tags:
   - "大规模基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/hallucination/dash_detection_and_assessment_of_systematic_hallucinations_of_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DASH: Detection and Assessment of Systematic Hallucinations of VLMs
 
+**网页版**: [https://papernotes.org/ICCV2025/hallucination/dash_detection_and_assessment_of_systematic_hallucinations_of_vlms/](https://papernotes.org/ICCV2025/hallucination/dash_detection_and_assessment_of_systematic_hallucinations_of_vlms/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.23573](https://arxiv.org/abs/2503.23573)  
 **代码**: [https://YanNeu.github.io/DASH](https://YanNeu.github.io/DASH)  

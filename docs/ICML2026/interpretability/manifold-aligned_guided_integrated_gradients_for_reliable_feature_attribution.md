@@ -13,8 +13,12 @@ tags:
   - "路径方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/manifold-aligned_guided_integrated_gradients_for_reliable_feature_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manifold-Aligned Guided Integrated Gradients for Reliable Feature Attribution
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/manifold-aligned_guided_integrated_gradients_for_reliable_feature_attribution/](https://papernotes.org/ICML2026/interpretability/manifold-aligned_guided_integrated_gradients_for_reliable_feature_attribution/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02167](https://arxiv.org/abs/2605.02167)  
 **代码**: https://github.com/leekwoon/ma-gig (有)  

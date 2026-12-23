@@ -13,8 +13,12 @@ tags:
   - "肝脏超声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/semc_structure-enhanced_mixture-of-experts_contrastive_learning_for_ultrasound_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEMC: Structure-Enhanced Mixture-of-Experts Contrastive Learning for Ultrasound Standard Plane Recognition
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/semc_structure-enhanced_mixture-of-experts_contrastive_learning_for_ultrasound_s/](https://papernotes.org/AAAI2026/medical_imaging/semc_structure-enhanced_mixture-of-experts_contrastive_learning_for_ultrasound_s/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12559](https://arxiv.org/abs/2511.12559)  
 **代码**: [https://github.com/YanGuihao/SEMC](https://github.com/YanGuihao/SEMC)  

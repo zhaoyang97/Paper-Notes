@@ -13,8 +13,12 @@ tags:
   - "图像分类器基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/cns-bench_benchmarking_image_classifier_robustness_under_continuous_nuisance_shi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CNS-Bench: Benchmarking Image Classifier Robustness Under Continuous Nuisance Shifts
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/cns-bench_benchmarking_image_classifier_robustness_under_continuous_nuisance_shi/](https://papernotes.org/ICCV2025/image_generation/cns-bench_benchmarking_image_classifier_robustness_under_continuous_nuisance_shi/)  
 **会议**: ICCV2025  
 **arXiv**: [2507.17651](https://arxiv.org/abs/2507.17651)  
 **代码**: [odunkel/CNS-Bench](https://github.com/odunkel/CNS-Bench)  

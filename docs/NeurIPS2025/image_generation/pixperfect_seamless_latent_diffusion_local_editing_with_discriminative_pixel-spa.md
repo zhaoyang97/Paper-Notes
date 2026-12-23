@@ -13,8 +13,12 @@ tags:
   - "局部编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/pixperfect_seamless_latent_diffusion_local_editing_with_discriminative_pixel-spa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PixPerfect: Seamless Latent Diffusion Local Editing with Discriminative Pixel-Space Refinement
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/pixperfect_seamless_latent_diffusion_local_editing_with_discriminative_pixel-spa/](https://papernotes.org/NeurIPS2025/image_generation/pixperfect_seamless_latent_diffusion_local_editing_with_discriminative_pixel-spa/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.03247](https://arxiv.org/abs/2512.03247)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "注意力头"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/do_different_prompting_methods_yield_a_common_task_representation_in_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Different Prompting Methods Yield a Common Task Representation?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/do_different_prompting_methods_yield_a_common_task_representation_in_language_mo/](https://papernotes.org/NeurIPS2025/interpretability/do_different_prompting_methods_yield_a_common_task_representation_in_language_mo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12075](https://arxiv.org/abs/2505.12075)  
 **代码**: 无  

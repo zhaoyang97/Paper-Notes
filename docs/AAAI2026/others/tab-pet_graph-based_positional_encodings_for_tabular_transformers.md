@@ -12,8 +12,12 @@ tags:
   - "有效秩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/tab-pet_graph-based_positional_encodings_for_tabular_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tab-PET: Graph-Based Positional Encodings for Tabular Transformers
 
+**网页版**: [https://papernotes.org/AAAI2026/others/tab-pet_graph-based_positional_encodings_for_tabular_transformers/](https://papernotes.org/AAAI2026/others/tab-pet_graph-based_positional_encodings_for_tabular_transformers/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13338](https://arxiv.org/abs/2511.13338)  
 **代码**: [https://github.com/kentridgeai/Tab-PET](https://github.com/kentridgeai/Tab-PET)  

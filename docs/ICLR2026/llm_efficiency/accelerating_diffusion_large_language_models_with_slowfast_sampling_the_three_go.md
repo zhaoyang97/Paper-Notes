@@ -13,8 +13,12 @@ tags:
   - "特征缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/accelerating_diffusion_large_language_models_with_slowfast_sampling_the_three_go/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Diffusion Large Language Models with SlowFast Sampling: The Three Golden Principles
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/accelerating_diffusion_large_language_models_with_slowfast_sampling_the_three_go/](https://papernotes.org/ICLR2026/llm_efficiency/accelerating_diffusion_large_language_models_with_slowfast_sampling_the_three_go/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Uh17FiwF4q](https://openreview.net/forum?id=Uh17FiwF4q)  
 **代码**: https://github.com/LiangrunFlora/Slow-Fast-Sampling  

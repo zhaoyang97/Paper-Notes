@@ -15,8 +15,12 @@ tags:
   - "收敛分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/reshaping_reasoning_in_llms_a_theoretical_analysis_of_rl_training_dynamics_throu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reshaping Reasoning in LLMs: A Theoretical Analysis of RL Training Dynamics through Pattern Selection
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/reshaping_reasoning_in_llms_a_theoretical_analysis_of_rl_training_dynamics_throu/](https://papernotes.org/ICLR2026/learning_theory/reshaping_reasoning_in_llms_a_theoretical_analysis_of_rl_training_dynamics_throu/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2OO399hRD6](https://openreview.net/forum?id=2OO399hRD6)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "安全过滤器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/t2i-riskyprompt_a_benchmark_for_safety_evaluation_attack_and_defense_on_text-to-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T2I-RiskyPrompt: A Benchmark for Safety Evaluation, Attack, and Defense on Text-to-Image Model
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/t2i-riskyprompt_a_benchmark_for_safety_evaluation_attack_and_defense_on_text-to-/](https://papernotes.org/AAAI2026/image_generation/t2i-riskyprompt_a_benchmark_for_safety_evaluation_attack_and_defense_on_text-to-/)  
 **会议**: AAAI 2026  
 **arXiv**: [2510.22300](https://arxiv.org/abs/2510.22300)  
 **代码**: [https://github.com/datar001/T2I-RiskyPrompt](https://github.com/datar001/T2I-RiskyPrompt)  

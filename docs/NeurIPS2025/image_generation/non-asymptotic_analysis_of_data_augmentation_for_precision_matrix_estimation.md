@@ -13,8 +13,12 @@ tags:
   - "集中不等式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/non-asymptotic_analysis_of_data_augmentation_for_precision_matrix_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Asymptotic Analysis of Data Augmentation for Precision Matrix Estimation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/non-asymptotic_analysis_of_data_augmentation_for_precision_matrix_estimation/](https://papernotes.org/NeurIPS2025/image_generation/non-asymptotic_analysis_of_data_augmentation_for_precision_matrix_estimation/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2510.02119](https://arxiv.org/abs/2510.02119)  
 **作者**: Lucas Morisset, Adrien Hardy, Alain Durmus

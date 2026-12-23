@@ -13,8 +13,12 @@ tags:
   - "连续度量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/what_expressivity_theory_misses_message_passing_complexity_for_gnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Expressivity Theory Misses: Message Passing Complexity for GNNs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/what_expressivity_theory_misses_message_passing_complexity_for_gnns/](https://papernotes.org/NeurIPS2025/graph_learning/what_expressivity_theory_misses_message_passing_complexity_for_gnns/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.01254](https://arxiv.org/abs/2509.01254)  
 **代码**: [https://www.cs.cit.tum.de/daml/message-passing-complexity/](https://www.cs.cit.tum.de/daml/message-passing-complexity/)  

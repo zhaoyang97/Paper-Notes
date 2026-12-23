@@ -14,8 +14,12 @@ tags:
   - "回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/private_learning_with_public_feature_conditioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Private Learning with Public Feature Conditioning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/private_learning_with_public_feature_conditioning/](https://papernotes.org/ICML2026/llm_safety/private_learning_with_public_feature_conditioning/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.18773](https://arxiv.org/abs/2606.18773)  
 **代码**: 待确认  

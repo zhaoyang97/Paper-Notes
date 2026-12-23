@@ -13,8 +13,12 @@ tags:
   - "Value Inequity Index"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_language_models_reason_about_individualistic_human_values_and_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Language Models Reason about Individualistic Human Values and Preferences?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_language_models_reason_about_individualistic_human_values_and_preferences/](https://papernotes.org/ACL2025/llm_nlp/can_language_models_reason_about_individualistic_human_values_and_preferences/)  
 **会议**: ACL2025  
 **arXiv**: [2410.03868](https://arxiv.org/abs/2410.03868)  
 **代码**: [liweijiang/indievalue](https://github.com/liweijiang/indievalue)  

@@ -13,8 +13,12 @@ tags:
   - "计算效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/communicating_activations_between_language_model_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Communicating Activations Between Language Model Agents
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/communicating_activations_between_language_model_agents/](https://papernotes.org/ICML2025/llm_evaluation/communicating_activations_between_language_model_agents/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.14082](https://arxiv.org/abs/2501.14082)  
 **代码**: 无  

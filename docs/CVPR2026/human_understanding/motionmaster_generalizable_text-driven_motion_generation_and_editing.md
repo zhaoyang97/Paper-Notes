@@ -13,8 +13,12 @@ tags:
   - "多动作组合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/motionmaster_generalizable_text-driven_motion_generation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionMaster: Generalizable Text-Driven Motion Generation and Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/motionmaster_generalizable_text-driven_motion_generation_and_editing/](https://papernotes.org/CVPR2026/human_understanding/motionmaster_generalizable_text-driven_motion_generation_and_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_MotionMaster_Generalizable_Text-Driven_Motion_Generation_and_Editing_CVPR_2026_paper.html)  
 **领域**: 人体理解 / 文本驱动人体动作生成与编辑  

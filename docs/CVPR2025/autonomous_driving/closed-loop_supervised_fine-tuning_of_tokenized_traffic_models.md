@@ -9,7 +9,12 @@ arxiv: "2412.05334"
 code: "https://github.com/NVlabs/catk"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/closed-loop_supervised_fine-tuning_of_tokenized_traffic_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closed-Loop Supervised Fine-Tuning of Tokenized Traffic Models
+
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/closed-loop_supervised_fine-tuning_of_tokenized_traffic_models/](https://papernotes.org/CVPR2025/autonomous_driving/closed-loop_supervised_fine-tuning_of_tokenized_traffic_models/)  
 
 ## 一句话总结
 

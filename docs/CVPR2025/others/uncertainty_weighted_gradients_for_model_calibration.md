@@ -12,8 +12,12 @@ tags:
   - "Focal Loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/uncertainty_weighted_gradients_for_model_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Weighted Gradients for Model Calibration
 
+**网页版**: [https://papernotes.org/CVPR2025/others/uncertainty_weighted_gradients_for_model_calibration/](https://papernotes.org/CVPR2025/others/uncertainty_weighted_gradients_for_model_calibration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.22725](https://arxiv.org/abs/2503.22725)  
 **代码**: [https://github.com/Jinxu-Lin/BSCE-GRA](https://github.com/Jinxu-Lin/BSCE-GRA)  

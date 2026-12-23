@@ -13,8 +13,12 @@ tags:
   - "隐私-效用权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/ci-work_benchmarking_contextual_integrity_in_enterprise_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CI-Work: Benchmarking Contextual Integrity in Enterprise LLM Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/ci-work_benchmarking_contextual_integrity_in_enterprise_llm_agents/](https://papernotes.org/ACL2026/llm_safety/ci-work_benchmarking_contextual_integrity_in_enterprise_llm_agents/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.21308](https://arxiv.org/abs/2604.21308)  
 **代码**: [https://aka.ms/ci-work](https://aka.ms/ci-work)  

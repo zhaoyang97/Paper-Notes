@@ -13,8 +13,12 @@ tags:
   - "医疗安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/hcfd_a_benchmark_for_audio_deepfake_detection_in_healthcare/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HCFD: A Benchmark for Audio Deepfake Detection in Healthcare
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/hcfd_a_benchmark_for_audio_deepfake_detection_in_healthcare/](https://papernotes.org/ACL2026/audio_speech/hcfd_a_benchmark_for_audio_deepfake_detection_in_healthcare/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17642](https://arxiv.org/abs/2604.17642)  
 **代码**: [GitHub](https://helixometry.github.io/HCFD/)  

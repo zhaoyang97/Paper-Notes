@@ -13,8 +13,12 @@ tags:
   - "data leakage"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/stealing_training_data_from_large_language_models_in_decentralized_training_thro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stealing Training Data from Large Language Models in Decentralized Training through Activation Inversion Attack
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/stealing_training_data_from_large_language_models_in_decentralized_training_thro/](https://papernotes.org/ACL2025/llm_pretraining/stealing_training_data_from_large_language_models_in_decentralized_training_thro/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.16086](https://arxiv.org/abs/2502.16086)  
 **代码**: 无  

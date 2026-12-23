@@ -13,8 +13,12 @@ tags:
   - "RL-free 对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/tur-dpo_topology-_and_uncertainty-aware_direct_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TUR-DPO: Topology- and Uncertainty-Aware Direct Preference Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/tur-dpo_topology-_and_uncertainty-aware_direct_preference_optimization/](https://papernotes.org/ICML2026/multimodal_vlm/tur-dpo_topology-_and_uncertainty-aware_direct_preference_optimization/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00224](https://arxiv.org/abs/2605.00224)  
 **代码**: 无  

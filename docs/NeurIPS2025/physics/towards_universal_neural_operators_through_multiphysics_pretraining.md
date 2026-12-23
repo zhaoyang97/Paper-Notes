@@ -13,8 +13,12 @@ tags:
   - "foundation model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/towards_universal_neural_operators_through_multiphysics_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Universal Neural Operators through Multiphysics Pretraining
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/towards_universal_neural_operators_through_multiphysics_pretraining/](https://papernotes.org/NeurIPS2025/physics/towards_universal_neural_operators_through_multiphysics_pretraining/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10829](https://arxiv.org/abs/2511.10829)  
 **代码**: 待确认  

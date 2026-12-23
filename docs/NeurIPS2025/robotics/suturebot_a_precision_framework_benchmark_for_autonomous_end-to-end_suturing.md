@@ -13,8 +13,12 @@ tags:
   - "VLA基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/suturebot_a_precision_framework_benchmark_for_autonomous_end-to-end_suturing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SutureBot: A Precision Framework & Benchmark for Autonomous End-to-End Suturing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/suturebot_a_precision_framework_benchmark_for_autonomous_end-to-end_suturing/](https://papernotes.org/NeurIPS2025/robotics/suturebot_a_precision_framework_benchmark_for_autonomous_end-to-end_suturing/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20965](https://arxiv.org/abs/2510.20965)  
 **代码**: [Hugging Face数据集](https://huggingface.co/)  

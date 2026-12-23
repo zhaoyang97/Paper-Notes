@@ -14,8 +14,12 @@ tags:
   - "稀疏网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/maven_a_mesh-aware_volumetric_encoding_network_for_simulating_3d_flexible_deform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAVEN: A Mesh-Aware Volumetric Encoding Network for Simulating 3D Flexible Deformation
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/maven_a_mesh-aware_volumetric_encoding_network_for_simulating_3d_flexible_deform/](https://papernotes.org/ICLR2026/physics/maven_a_mesh-aware_volumetric_encoding_network_for_simulating_3d_flexible_deform/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XmULVr15E0](https://openreview.net/forum?id=XmULVr15E0)  
 **代码**: [https://github.com/zhe-feng27/MAVEN](https://github.com/zhe-feng27/MAVEN)  

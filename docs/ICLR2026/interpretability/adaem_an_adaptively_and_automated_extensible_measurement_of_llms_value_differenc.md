@@ -13,8 +13,12 @@ tags:
   - "文化差异"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/adaem_an_adaptively_and_automated_extensible_measurement_of_llms_value_differenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdAEM: An Adaptively and Automated Extensible Measurement of LLMs' Value Difference
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/adaem_an_adaptively_and_automated_extensible_measurement_of_llms_value_differenc/](https://papernotes.org/ICLR2026/interpretability/adaem_an_adaptively_and_automated_extensible_measurement_of_llms_value_differenc/)  
 **会议**: ICLR 2026 (Oral)  
 **arXiv**: [2505.13531](https://arxiv.org/abs/2505.13531)  
 **代码**: [https://github.com/ValueCompass/AdAEM](https://github.com/ValueCompass/AdAEM)  

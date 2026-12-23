@@ -14,8 +14,12 @@ tags:
   - "中断处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/d-gara_a_dynamic_benchmarking_framework_for_gui_agent_robust/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-GARA: A Dynamic Benchmarking Framework for GUI Agent Robustness in Real-World Anomalies
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/d-gara_a_dynamic_benchmarking_framework_for_gui_agent_robust/](https://papernotes.org/AAAI2026/llm_agent/d-gara_a_dynamic_benchmarking_framework_for_gui_agent_robust/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16590](https://arxiv.org/abs/2511.16590)  
 **代码**: [sen0609/D-GARA](https://github.com/sen0609/D-GARA)  

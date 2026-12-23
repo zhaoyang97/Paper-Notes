@@ -13,8 +13,12 @@ tags:
   - "高维去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/back_to_basics_let_denoising_generative_models_denoise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Back to Basics: Let Denoising Generative Models Denoise
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/back_to_basics_let_denoising_generative_models_denoise/](https://papernotes.org/CVPR2026/image_generation/back_to_basics_let_denoising_generative_models_denoise/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Back_to_Basics_Let_Denoising_Generative_Models_Denoise_CVPR_2026_paper.html)  
 **代码**: 无  

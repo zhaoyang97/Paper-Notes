@@ -13,8 +13,12 @@ tags:
   - "黑盒微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/stabilizing_feature_geometry_in_noisy_pretrained_models_for_robust_downstream_ta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stabilizing Feature Geometry in Noisy Pretrained Models for Robust Downstream Tasks
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/stabilizing_feature_geometry_in_noisy_pretrained_models_for_robust_downstream_ta/](https://papernotes.org/CVPR2026/self_supervised/stabilizing_feature_geometry_in_noisy_pretrained_models_for_robust_downstream_ta/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Stabilizing_Feature_Geometry_in_Noisy_Pretrained_Models_for_Robust_Downstream_CVPR_2026_paper.html)  
 **代码**: 无  

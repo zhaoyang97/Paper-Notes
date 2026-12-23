@@ -12,8 +12,12 @@ tags:
   - "数据高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/or-r1_automating_modeling_and_solving_of_operations_research_optimization_proble/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OR-R1: Automating Modeling and Solving of Operations Research Optimization Problems
 
+**网页版**: [https://papernotes.org/AAAI2026/others/or-r1_automating_modeling_and_solving_of_operations_research_optimization_proble/](https://papernotes.org/AAAI2026/others/or-r1_automating_modeling_and_solving_of_operations_research_optimization_proble/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09092](https://arxiv.org/abs/2511.09092)  
 **代码**: [GitHub](https://github.com/SCUTE-ZZ/OR-R1)  

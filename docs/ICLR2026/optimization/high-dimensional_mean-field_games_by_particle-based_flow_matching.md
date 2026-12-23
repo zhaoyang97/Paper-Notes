@@ -14,8 +14,12 @@ tags:
   - "Convergence Analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/high-dimensional_mean-field_games_by_particle-based_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-dimensional Mean-Field Games by Particle-based Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/high-dimensional_mean-field_games_by_particle-based_flow_matching/](https://papernotes.org/ICLR2026/optimization/high-dimensional_mean-field_games_by_particle-based_flow_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WA0AYaYAtS](https://openreview.net/forum?id=WA0AYaYAtS)  
 **代码**: [https://github.com/jiajia-yu/mfg_flow_matching](https://github.com/jiajia-yu/mfg_flow_matching)  

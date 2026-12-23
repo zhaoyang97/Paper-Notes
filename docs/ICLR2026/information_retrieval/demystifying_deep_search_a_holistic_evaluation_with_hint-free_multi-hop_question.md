@@ -14,8 +14,12 @@ tags:
   - "拒答校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/demystifying_deep_search_a_holistic_evaluation_with_hint-free_multi-hop_question/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying Deep Search: A Holistic Evaluation with Hint-free Multi-Hop Questions and Factorised Metrics
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/demystifying_deep_search_a_holistic_evaluation_with_hint-free_multi-hop_question/](https://papernotes.org/ICLR2026/information_retrieval/demystifying_deep_search_a_holistic_evaluation_with_hint-free_multi-hop_question/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x4zQDewgHr](https://openreview.net/forum?id=x4zQDewgHr)  
 **代码**: 待确认  

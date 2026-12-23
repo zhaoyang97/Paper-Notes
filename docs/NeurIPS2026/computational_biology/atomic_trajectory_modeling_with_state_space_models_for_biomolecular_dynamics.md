@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/atomic_trajectory_modeling_with_state_space_models_for_biomolecular_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Atomic Trajectory Modeling with State Space Models for Biomolecular Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/atomic_trajectory_modeling_with_state_space_models_for_biomolecular_dynamics/](https://papernotes.org/NeurIPS2026/computational_biology/atomic_trajectory_modeling_with_state_space_models_for_biomolecular_dynamics/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.17633](https://arxiv.org/abs/2603.17633)  
 **OpenReview**: [https://openreview.net/forum?id=L0wTe8olZP](https://openreview.net/forum?id=L0wTe8olZP)  

@@ -15,8 +15,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sft_doesnt_always_hurt_general_capabilities_revisiting_domain-specific_fine-tuni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SFT Doesn't Always Hurt General Capabilities: Revisiting Domain-Specific Fine-Tuning in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/sft_doesnt_always_hurt_general_capabilities_revisiting_domain-specific_fine-tuni/](https://papernotes.org/ICLR2026/model_compression/sft_doesnt_always_hurt_general_capabilities_revisiting_domain-specific_fine-tuni/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.20758](https://arxiv.org/abs/2509.20758)  
 **代码**: 未开源  

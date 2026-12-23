@@ -13,8 +13,12 @@ tags:
   - "LLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/more_capable_less_cooperative_when_llms_fail_at_zero-cost_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Capable, Less Cooperative? When LLMs Fail At Zero-Cost Collaboration
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/more_capable_less_cooperative_when_llms_fail_at_zero-cost_collaboration/](https://papernotes.org/ICML2026/llm_agent/more_capable_less_cooperative_when_llms_fail_at_zero-cost_collaboration/)  
 **会议**: ICML2026  
 **arXiv**: [2604.07821](https://arxiv.org/abs/2604.07821)  
 **代码**: 待确认  

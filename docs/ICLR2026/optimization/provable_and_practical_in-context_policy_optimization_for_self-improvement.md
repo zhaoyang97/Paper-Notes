@@ -13,8 +13,12 @@ tags:
   - "mathematical reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/provable_and_practical_in-context_policy_optimization_for_self-improvement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable and Practical In-Context Policy Optimization for Self-Improvement
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/provable_and_practical_in-context_policy_optimization_for_self-improvement/](https://papernotes.org/ICLR2026/optimization/provable_and_practical_in-context_policy_optimization_for_self-improvement/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01335](https://arxiv.org/abs/2603.01335)  
 **代码**: [https://github.com/UNCSciML/ICPO](https://github.com/UNCSciML/ICPO)  

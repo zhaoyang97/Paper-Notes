@@ -13,8 +13,12 @@ tags:
   - "diversity-quality tradeoff"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/on_the_entropy_calibration_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Entropy Calibration of Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/on_the_entropy_calibration_of_language_models/](https://papernotes.org/NeurIPS2025/llm_evaluation/on_the_entropy_calibration_of_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.11966](https://arxiv.org/abs/2511.11966)  
 **代码**: [GitHub](https://github.com/stevenxcao/entropy-calibration)  

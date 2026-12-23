@@ -13,8 +13,12 @@ tags:
   - "测试时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/reasonfluxprm_trajectoryaware_prms_for_long_chainofthought_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReasonFlux-PRM: Trajectory-Aware PRMs for Long Chain-of-Thought Reasoning in LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/reasonfluxprm_trajectoryaware_prms_for_long_chainofthought_r/](https://papernotes.org/NeurIPS2025/llm_reasoning/reasonfluxprm_trajectoryaware_prms_for_long_chainofthought_r/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.18896](https://arxiv.org/abs/2506.18896)  
 **代码**: [github.com/Gen-Verse/ReasonFlux](https://github.com/Gen-Verse/ReasonFlux)  

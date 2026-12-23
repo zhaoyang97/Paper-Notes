@@ -13,8 +13,12 @@ tags:
   - "双目标优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dualedit_mitigating_safety_fallback_in_llm_backdoor_editing_via_affirmation-refu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualEdit: Mitigating Safety Fallback in LLM Backdoor Editing via Affirmation-Refusal Regulation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dualedit_mitigating_safety_fallback_in_llm_backdoor_editing_via_affirmation-refu/](https://papernotes.org/ICLR2026/llm_safety/dualedit_mitigating_safety_fallback_in_llm_backdoor_editing_via_affirmation-refu/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dLcwLG5axg](https://openreview.net/forum?id=dLcwLG5axg)  
 **代码**: https://github.com/zhaozetong/DualEdit  

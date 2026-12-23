@@ -13,8 +13,12 @@ tags:
   - "多视角3D"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/urope_universal_relative_position_embedding_across_geometric_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URoPE: Universal Relative Position Embedding across Geometric Spaces
 
+**网页版**: [https://papernotes.org/ECCV2026/others/urope_universal_relative_position_embedding_across_geometric_spaces/](https://papernotes.org/ECCV2026/others/urope_universal_relative_position_embedding_across_geometric_spaces/)  
 **会议**: ECCV2026  
 **arXiv**: [2604.18747](https://arxiv.org/abs/2604.18747)  
 **代码**: [https://urope-pe.github.io/](https://urope-pe.github.io/)  

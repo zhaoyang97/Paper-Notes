@@ -13,8 +13,12 @@ tags:
   - "训练感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language models recognize dropout and Gaussian noise applied to their activations
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation/](https://papernotes.org/ICLR2027/interpretability/language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2604.17465](https://arxiv.org/abs/2604.17465)  
 **OpenReview**: [https://openreview.net/forum?id=uiDb5HXVfi](https://openreview.net/forum?id=uiDb5HXVfi)  

@@ -14,8 +14,12 @@ tags:
   - "差分隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/regret-based_federated_causal_discovery_with_unknown_interventions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regret-Based Federated Causal Discovery with Unknown Interventions
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/regret-based_federated_causal_discovery_with_unknown_interventions/](https://papernotes.org/ICML2026/llm_safety/regret-based_federated_causal_discovery_with_unknown_interventions/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.23626](https://arxiv.org/abs/2512.23626)  
 **代码**: https://github.com/CIPHOD/pyCIPHOD (有)  

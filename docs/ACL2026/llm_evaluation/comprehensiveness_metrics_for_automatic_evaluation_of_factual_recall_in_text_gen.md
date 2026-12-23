@@ -13,8 +13,12 @@ tags:
   - "端到端 LLM 评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/comprehensiveness_metrics_for_automatic_evaluation_of_factual_recall_in_text_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comprehensiveness Metrics for Automatic Evaluation of Factual Recall in Text Generation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/comprehensiveness_metrics_for_automatic_evaluation_of_factual_recall_in_text_gen/](https://papernotes.org/ACL2026/llm_evaluation/comprehensiveness_metrics_for_automatic_evaluation_of_factual_recall_in_text_gen/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.07926](https://arxiv.org/abs/2510.07926)  
 **代码**: 论文未提供（无）  

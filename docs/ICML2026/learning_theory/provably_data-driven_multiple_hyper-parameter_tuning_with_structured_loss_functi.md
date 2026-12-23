@@ -13,8 +13,12 @@ tags:
   - "semi-algebraic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/provably_data-driven_multiple_hyper-parameter_tuning_with_structured_loss_functi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Data-driven Multiple Hyper-parameter Tuning with Structured Loss Function
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/provably_data-driven_multiple_hyper-parameter_tuning_with_structured_loss_functi/](https://papernotes.org/ICML2026/learning_theory/provably_data-driven_multiple_hyper-parameter_tuning_with_structured_loss_functi/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02406](https://arxiv.org/abs/2602.02406)  
 **代码**: 无  

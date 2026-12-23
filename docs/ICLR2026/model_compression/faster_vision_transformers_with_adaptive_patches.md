@@ -14,8 +14,12 @@ tags:
   - "零初始化 MLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/faster_vision_transformers_with_adaptive_patches/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faster Vision Transformers with Adaptive Patches
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/faster_vision_transformers_with_adaptive_patches/](https://papernotes.org/ICLR2026/model_compression/faster_vision_transformers_with_adaptive_patches/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SzoowJtd14](https://openreview.net/forum?id=SzoowJtd14)  
 **代码**: 有项目主页（论文 abstract 注明 project page，未给具体仓库）  

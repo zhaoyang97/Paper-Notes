@@ -13,8 +13,12 @@ tags:
   - "行为审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/](https://papernotes.org/ICML2026/llm_evaluation/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.12730](https://arxiv.org/abs/2606.12730)  
 **代码**: 待确认  

@@ -15,8 +15,12 @@ tags:
   - "药物发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/cp-agent_contextaware_multimodal_reasoning_for_cellular_morphological_profiling_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CP-Agent: Context-Aware Multimodal Reasoning for Cellular Morphological Profiling under Chemical Perturbations
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/cp-agent_contextaware_multimodal_reasoning_for_cellular_morphological_profiling_/](https://papernotes.org/ICLR2026/computational_biology/cp-agent_contextaware_multimodal_reasoning_for_cellular_morphological_profiling_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7BLnSeWuei](https://openreview.net/forum?id=7BLnSeWuei)  
 **代码**: [https://github.com/letitia-zhang/CP-Agent](https://github.com/letitia-zhang/CP-Agent)  

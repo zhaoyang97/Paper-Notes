@@ -12,8 +12,12 @@ tags:
   - "高斯乘子Bootstrap"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reliable LLM Evaluation: Correcting the Winner’s Curse in Adaptive Benchmarking
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/](https://papernotes.org/NeurIPS2026/llm_evaluation/towards_reliable_llm_evaluation_correcting_the_winners_curse_in_adaptive_benc/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05973](https://arxiv.org/abs/2605.05973)  
 **代码**: [https://github.com/jznmsl/siren](https://github.com/jznmsl/siren)  

@@ -12,8 +12,12 @@ tags:
   - "graphical models"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/score_matching_with_missing_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score Matching with Missing Data
 
+**网页版**: [https://papernotes.org/ICML2025/others/score_matching_with_missing_data/](https://papernotes.org/ICML2025/others/score_matching_with_missing_data/)  
 **会议**: ICML 2025 (Spotlight)  
 **arXiv**: [2506.00557](https://arxiv.org/abs/2506.00557)  
 **代码**: 无  

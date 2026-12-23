@@ -14,8 +14,12 @@ tags:
   - "MoE 教师策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/from_language_to_locomotion_retargeting-free_humanoid_control_via_motion_latent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Language to Locomotion: Retargeting-free Humanoid Control via Motion Latent Guidance
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/from_language_to_locomotion_retargeting-free_humanoid_control_via_motion_latent_/](https://papernotes.org/ICLR2026/robotics/from_language_to_locomotion_retargeting-free_humanoid_control_via_motion_latent_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=k3Cyx3Uets](https://openreview.net/forum?id=k3Cyx3Uets)  
 **代码**: 项目主页（论文中提及 Project Page，未给开源仓库）  

@@ -13,8 +13,12 @@ tags:
   - "score gradient"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/revisiting_unbiased_implicit_variational_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Unbiased Implicit Variational Inference
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/revisiting_unbiased_implicit_variational_inference/](https://papernotes.org/ICML2025/optimization/revisiting_unbiased_implicit_variational_inference/)  
 **会议**: ICML2025  
 **arXiv**: [2506.03839](https://arxiv.org/abs/2506.03839)  
 **代码**: 待确认  

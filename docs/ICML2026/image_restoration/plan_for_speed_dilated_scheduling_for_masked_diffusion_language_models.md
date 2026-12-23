@@ -13,8 +13,12 @@ tags:
   - "Inference-only"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plan for Speed: Dilated Scheduling for Masked Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models/](https://papernotes.org/ICML2026/image_restoration/plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.19037](https://arxiv.org/abs/2506.19037)  
 **代码**: [github.com/omerlux/DUS](https://github.com/omerlux/DUS)  

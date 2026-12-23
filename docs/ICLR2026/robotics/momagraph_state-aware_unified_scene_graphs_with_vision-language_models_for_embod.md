@@ -14,8 +14,12 @@ tags:
   - "Graph-then-Plan"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/momagraph_state-aware_unified_scene_graphs_with_vision-language_models_for_embod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Models for Embodied Task Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/momagraph_state-aware_unified_scene_graphs_with_vision-language_models_for_embod/](https://papernotes.org/ICLR2026/robotics/momagraph_state-aware_unified_scene_graphs_with_vision-language_models_for_embod/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3eTr9dGwJv](https://openreview.net/forum?id=3eTr9dGwJv)  
 **项目主页**: [https://HybridRobotics.github.io/MomaGraph/](https://HybridRobotics.github.io/MomaGraph/)  

@@ -13,8 +13,12 @@ tags:
   - "RALA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/breaking_the_low-rank_dilemma_of_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Low-Rank Dilemma of Linear Attention
 
+**网页版**: [https://papernotes.org/CVPR2025/physics/breaking_the_low-rank_dilemma_of_linear_attention/](https://papernotes.org/CVPR2025/physics/breaking_the_low-rank_dilemma_of_linear_attention/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.07635](https://arxiv.org/abs/2411.07635)  
 **代码**: [https://github.com/qhfan/RALA](https://github.com/qhfan/RALA)  

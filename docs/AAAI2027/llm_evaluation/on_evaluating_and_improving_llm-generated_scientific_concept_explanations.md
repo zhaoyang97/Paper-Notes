@@ -11,8 +11,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_evaluation/on_evaluating_and_improving_llm-generated_scientific_concept_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Evaluating and Improving LLM-generated Scientific Concept Explanations
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_evaluation/on_evaluating_and_improving_llm-generated_scientific_concept_explanations/](https://papernotes.org/AAAI2027/llm_evaluation/on_evaluating_and_improving_llm-generated_scientific_concept_explanations/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2508.03990](https://arxiv.org/abs/2508.03990)  
 **领域**: LLM评测  

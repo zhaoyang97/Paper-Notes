@@ -13,8 +13,12 @@ tags:
   - "相对字母表"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/cross-tokenizer_likelihood_scoring_algorithms_for_language_model_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Tokenizer Likelihood Scoring Algorithms for Language Model Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/cross-tokenizer_likelihood_scoring_algorithms_for_language_model_distillation/](https://papernotes.org/ICLR2026/model_compression/cross-tokenizer_likelihood_scoring_algorithms_for_language_model_distillation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hD69qj15Os](https://openreview.net/forum?id=hD69qj15Os)  
 **代码**: https://github.com/truongbuu/cross-tokenizer-scoring  

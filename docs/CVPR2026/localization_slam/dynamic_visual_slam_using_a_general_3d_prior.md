@@ -13,8 +13,12 @@ tags:
   - "尺度对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/dynamic_visual_slam_using_a_general_3d_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Visual SLAM using a General 3D Prior
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/dynamic_visual_slam_using_a_general_3d_prior/](https://papernotes.org/CVPR2026/localization_slam/dynamic_visual_slam_using_a_general_3d_prior/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_Dynamic_Visual_SLAM_using_a_General_3D_Prior_CVPR_2026_paper.html)  
 **代码**: https://github.com/PRBonn/Pi3MOS-SLAM  

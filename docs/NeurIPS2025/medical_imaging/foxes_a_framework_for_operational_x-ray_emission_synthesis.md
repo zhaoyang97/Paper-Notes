@@ -14,8 +14,12 @@ tags:
   - "耀斑分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/foxes_a_framework_for_operational_x-ray_emission_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOXES: A Framework For Operational X-ray Emission Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/foxes_a_framework_for_operational_x-ray_emission_synthesis/](https://papernotes.org/NeurIPS2025/medical_imaging/foxes_a_framework_for_operational_x-ray_emission_synthesis/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22801](https://arxiv.org/abs/2510.22801)  
 **代码**: 未提供  

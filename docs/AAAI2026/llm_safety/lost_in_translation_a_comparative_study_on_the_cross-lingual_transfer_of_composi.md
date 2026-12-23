@@ -12,8 +12,12 @@ tags:
   - "印度语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/lost_in_translation_a_comparative_study_on_the_cross-lingual_transfer_of_composi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Translation? A Comparative Study on the Cross-Lingual Transfer of Composite Harms
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/lost_in_translation_a_comparative_study_on_the_cross-lingual_transfer_of_composi/](https://papernotes.org/AAAI2026/llm_safety/lost_in_translation_a_comparative_study_on_the_cross-lingual_transfer_of_composi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.07963](https://arxiv.org/abs/2602.07963)  
 **代码**: 无（数据集可联系通讯作者获取）  

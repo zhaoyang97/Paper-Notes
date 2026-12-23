@@ -13,8 +13,12 @@ tags:
   - "语义补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/bayesian_decomposition_and_semantic_completion_for_few-shot_semantic_segmentatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Decomposition and Semantic Completion for Few-shot Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/bayesian_decomposition_and_semantic_completion_for_few-shot_semantic_segmentatio/](https://papernotes.org/CVPR2026/segmentation/bayesian_decomposition_and_semantic_completion_for_few-shot_semantic_segmentatio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Bayesian_Decomposition_and_Semantic_Completion_for_Few-shot_Semantic_Segmentation_CVPR_2026_paper.html)  
 **代码**: 无  

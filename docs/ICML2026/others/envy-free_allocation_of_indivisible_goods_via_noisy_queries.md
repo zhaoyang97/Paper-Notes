@@ -12,8 +12,12 @@ tags:
   - "样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/envy-free_allocation_of_indivisible_goods_via_noisy_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Envy-Free Allocation of Indivisible Goods via Noisy Queries
 
+**网页版**: [https://papernotes.org/ICML2026/others/envy-free_allocation_of_indivisible_goods_via_noisy_queries/](https://papernotes.org/ICML2026/others/envy-free_allocation_of_indivisible_goods_via_noisy_queries/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.06361](https://arxiv.org/abs/2602.06361)  
 **代码**: 无  

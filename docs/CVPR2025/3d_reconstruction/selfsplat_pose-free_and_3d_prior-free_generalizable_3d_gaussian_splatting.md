@@ -13,8 +13,12 @@ tags:
   - "新视图合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/selfsplat_pose-free_and_3d_prior-free_generalizable_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SelfSplat: Pose-Free and 3D Prior-Free Generalizable 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/selfsplat_pose-free_and_3d_prior-free_generalizable_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/selfsplat_pose-free_and_3d_prior-free_generalizable_3d_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17190](https://arxiv.org/abs/2411.17190)  
 **代码**: [https://gynjn.github.io/selfsplat/](https://gynjn.github.io/selfsplat/)  

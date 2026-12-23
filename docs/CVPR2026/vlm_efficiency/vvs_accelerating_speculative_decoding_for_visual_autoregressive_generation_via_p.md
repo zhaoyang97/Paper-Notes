@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/vvs_accelerating_speculative_decoding_for_visual_autoregressive_generation_via_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VVS: Accelerating Speculative Decoding for Visual Autoregressive Generation via Partial Verification Skipping
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/vvs_accelerating_speculative_decoding_for_visual_autoregressive_generation_via_p/](https://papernotes.org/CVPR2026/vlm_efficiency/vvs_accelerating_speculative_decoding_for_visual_autoregressive_generation_via_p/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.13587](https://arxiv.org/abs/2511.13587)  
 **代码**: https://github.com/HyattDD/VVS （有）  

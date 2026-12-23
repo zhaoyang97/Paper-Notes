@@ -13,8 +13,12 @@ tags:
   - "Token Mixer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/smixer_rethinking_efficient-training_and_event-driven_snns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMixer: Rethinking Efficient-Training and Event-Driven SNNs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/smixer_rethinking_efficient-training_and_event-driven_snns/](https://papernotes.org/ICLR2026/model_compression/smixer_rethinking_efficient-training_and_event-driven_snns/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=78glEsQB0v](https://openreview.net/forum?id=78glEsQB0v)  
 **领域**: 模型压缩 / 脉冲神经网络  

@@ -13,8 +13,12 @@ tags:
   - "监督预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/space_your_genomic_profile_predictor_is_a_powerful_dna_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPACE: Your Genomic Profile Predictor is a Powerful DNA Foundation Model
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/space_your_genomic_profile_predictor_is_a_powerful_dna_foundation_model/](https://papernotes.org/ICML2025/computational_biology/space_your_genomic_profile_predictor_is_a_powerful_dna_foundation_model/)  
 **会议**: ICML2025  
 **arXiv**: [2506.01833](https://arxiv.org/abs/2506.01833)  
 **代码**: [ZhuJiwei111/SPACE](https://github.com/ZhuJiwei111/SPACE)  

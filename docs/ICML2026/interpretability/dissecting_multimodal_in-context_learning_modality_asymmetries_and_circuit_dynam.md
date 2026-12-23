@@ -13,8 +13,12 @@ tags:
   - "电路动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/dissecting_multimodal_in-context_learning_modality_asymmetries_and_circuit_dynam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dissecting Multimodal In-Context Learning: Modality Asymmetries and Circuit Dynamics in modern Transformers
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/dissecting_multimodal_in-context_learning_modality_asymmetries_and_circuit_dynam/](https://papernotes.org/ICML2026/interpretability/dissecting_multimodal_in-context_learning_modality_asymmetries_and_circuit_dynam/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2601.20796](https://arxiv.org/abs/2601.20796)  
 **代码**: https://github.com/YiranHuangIrene/multimodal-icl (有)  

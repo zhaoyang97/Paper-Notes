@@ -13,8 +13,12 @@ tags:
   - "LLM Evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_language_models_replace_programmers_for_coding_repocod_says_not_yet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Language Models Replace Programmers for Coding? RepoCod Says 'Not Yet'
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_language_models_replace_programmers_for_coding_repocod_says_not_yet/](https://papernotes.org/ACL2025/llm_nlp/can_language_models_replace_programmers_for_coding_repocod_says_not_yet/)  
 **会议**: ACL2025  
 **arXiv**: [2410.21647](https://arxiv.org/abs/2410.21647)  
 **代码**: 有（论文中提到）  

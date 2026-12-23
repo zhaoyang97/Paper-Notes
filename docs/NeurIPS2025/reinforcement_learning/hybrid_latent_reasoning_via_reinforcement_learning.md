@@ -12,8 +12,12 @@ tags:
   - "连续表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/hybrid_latent_reasoning_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Latent Reasoning via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/hybrid_latent_reasoning_via_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/hybrid_latent_reasoning_via_reinforcement_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18454](https://arxiv.org/abs/2505.18454)  
 **代码**: 无  

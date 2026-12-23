@@ -13,8 +13,12 @@ tags:
   - "可变形注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/learning_and_aligning_click-aware_shape_prior_for_interactive_amodal_instance_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning and Aligning Click-Aware Shape Prior for Interactive Amodal Instance Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/learning_and_aligning_click-aware_shape_prior_for_interactive_amodal_instance_se/](https://papernotes.org/CVPR2026/segmentation/learning_and_aligning_click-aware_shape_prior_for_interactive_amodal_instance_se/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_and_Aligning_Click-Aware_Shape_Prior_for_Interactive_Amodal_Instance_CVPR_2026_paper.html)  
 **代码**: https://github.com/chenbys/ClickPriorNet （有）  

@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/advancing_compositional_awareness_in_clip_with_efficient_fin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Compositional Awareness in CLIP with Efficient Fine-Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/advancing_compositional_awareness_in_clip_with_efficient_fin/](https://papernotes.org/NeurIPS2025/multimodal_vlm/advancing_compositional_awareness_in_clip_with_efficient_fin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24424](https://arxiv.org/abs/2505.24424)  
 **代码**: [https://clic-compositional-clip.github.io/](https://clic-compositional-clip.github.io/)  

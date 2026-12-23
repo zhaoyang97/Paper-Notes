@@ -13,8 +13,12 @@ tags:
   - "镜像下降"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/can_you_trust_your_preference_models_stackelberg_games_for_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can You Trust Your Preference Models? Stackelberg Games for Alignment
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/can_you_trust_your_preference_models_stackelberg_games_for_alignment/](https://papernotes.org/ICLR2027/llm_alignment/can_you_trust_your_preference_models_stackelberg_games_for_alignment/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.15008](https://arxiv.org/abs/2610.15008)  
 **OpenReview**: [https://openreview.net/forum?id=S2DezbHPhP](https://openreview.net/forum?id=S2DezbHPhP)  

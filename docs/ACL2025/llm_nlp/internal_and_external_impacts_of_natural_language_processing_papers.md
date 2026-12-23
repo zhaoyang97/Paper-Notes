@@ -13,8 +13,12 @@ tags:
   - "external impact"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/internal_and_external_impacts_of_natural_language_processing_papers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Internal and External Impacts of Natural Language Processing Papers
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/internal_and_external_impacts_of_natural_language_processing_papers/](https://papernotes.org/ACL2025/llm_nlp/internal_and_external_impacts_of_natural_language_processing_papers/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.16061](https://arxiv.org/abs/2505.16061)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "策略即代码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/policy-as-prompt_turning_ai_governance_rules_into_guardrails_for_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Policy-as-Prompt: Turning AI Governance Rules into Guardrails for AI Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/policy-as-prompt_turning_ai_governance_rules_into_guardrails_for_ai_agents/](https://papernotes.org/NeurIPS2025/social_computing/policy-as-prompt_turning_ai_governance_rules_into_guardrails_for_ai_agents/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23994](https://arxiv.org/abs/2509.23994)  
 **代码**: 无  

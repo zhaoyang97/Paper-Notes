@@ -13,8 +13,12 @@ tags:
   - "深度分离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/most_relu_networks_admit_identifiable_parameters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Most ReLU Networks Admit Identifiable Parameters
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/most_relu_networks_admit_identifiable_parameters/](https://papernotes.org/NeurIPS2026/optimization/most_relu_networks_admit_identifiable_parameters/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.03601](https://arxiv.org/abs/2605.03601)  
 **OpenReview**: [https://openreview.net/forum?id=K82GYaldLY](https://openreview.net/forum?id=K82GYaldLY)  

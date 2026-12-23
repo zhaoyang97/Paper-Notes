@@ -13,8 +13,12 @@ tags:
   - "QMIX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_decision-focused_learning_via_value-aware_sequential_communication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Decision-Focused Learning via Value-Aware Sequential Communication
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_decision-focused_learning_via_value-aware_sequential_communication/](https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_decision-focused_learning_via_value-aware_sequential_communication/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.08944](https://arxiv.org/abs/2604.08944)  
 **代码**: 无  

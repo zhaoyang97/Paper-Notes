@@ -13,8 +13,12 @@ tags:
   - "CLIP 预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/scaling_parallel_sequence_models_to_vision_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Parallel Sequence Models to Vision Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/scaling_parallel_sequence_models_to_vision_foundation_models/](https://papernotes.org/CVPR2026/self_supervised/scaling_parallel_sequence_models_to_vision_foundation_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Scaling_Parallel_Sequence_Models_to_Vision_Foundation_Models_CVPR_2026_paper.html)  
 **代码**: 无  

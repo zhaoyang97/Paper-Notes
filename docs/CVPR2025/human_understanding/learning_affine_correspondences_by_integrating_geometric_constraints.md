@@ -13,8 +13,12 @@ tags:
   - "位姿估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/learning_affine_correspondences_by_integrating_geometric_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Affine Correspondences by Integrating Geometric Constraints
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/learning_affine_correspondences_by_integrating_geometric_constraints/](https://papernotes.org/CVPR2025/human_understanding/learning_affine_correspondences_by_integrating_geometric_constraints/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.04834](https://arxiv.org/abs/2504.04834)  
 **代码**: [GitHub](https://github.com/stilcrad/DenseAffine)  

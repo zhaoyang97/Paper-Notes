@@ -13,8 +13,12 @@ tags:
   - "感知与推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/mmsu_a_massive_multi-task_spoken_language_understanding_and_reasoning_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMSU: A Massive Multi-task Spoken Language Understanding and Reasoning Benchmark
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/mmsu_a_massive_multi-task_spoken_language_understanding_and_reasoning_benchmark/](https://papernotes.org/ICLR2026/audio_speech/mmsu_a_massive_multi-task_spoken_language_understanding_and_reasoning_benchmark/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.04779](https://arxiv.org/abs/2506.04779)  
 **代码**: [https://huggingface.co/datasets/ddwang2000/MMSU](https://huggingface.co/datasets/ddwang2000/MMSU)  

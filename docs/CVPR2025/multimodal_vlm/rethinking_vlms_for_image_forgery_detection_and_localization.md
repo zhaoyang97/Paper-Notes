@@ -14,8 +14,12 @@ tags:
   - "篡改检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/rethinking_vlms_for_image_forgery_detection_and_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking VLMs for Image Forgery Detection and Localization
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/rethinking_vlms_for_image_forgery_detection_and_localization/](https://papernotes.org/CVPR2025/multimodal_vlm/rethinking_vlms_for_image_forgery_detection_and_localization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12930](https://arxiv.org/abs/2603.12930)  
 **代码**: 待确认  

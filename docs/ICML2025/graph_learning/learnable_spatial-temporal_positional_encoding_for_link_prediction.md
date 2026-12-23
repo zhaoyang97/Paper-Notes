@@ -13,8 +13,12 @@ tags:
   - "轻量级架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/learnable_spatial-temporal_positional_encoding_for_link_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L-STEP: Learnable Spatial-Temporal Positional Encoding for Link Prediction
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/learnable_spatial-temporal_positional_encoding_for_link_prediction/](https://papernotes.org/ICML2025/graph_learning/learnable_spatial-temporal_positional_encoding_for_link_prediction/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.08309](https://arxiv.org/abs/2506.08309)  
 **代码**: [https://github.com/kthrn22/L-STEP](https://github.com/kthrn22/L-STEP)  

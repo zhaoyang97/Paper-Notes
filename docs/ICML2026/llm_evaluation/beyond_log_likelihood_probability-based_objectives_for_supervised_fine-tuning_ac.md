@@ -13,8 +13,12 @@ tags:
   - "先验倾向"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/beyond_log_likelihood_probability-based_objectives_for_supervised_fine-tuning_ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Log Likelihood: Probability-Based Objectives for Supervised Fine-Tuning across the Model Capability Continuum
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/beyond_log_likelihood_probability-based_objectives_for_supervised_fine-tuning_ac/](https://papernotes.org/ICML2026/llm_evaluation/beyond_log_likelihood_probability-based_objectives_for_supervised_fine-tuning_ac/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.00526](https://arxiv.org/abs/2510.00526)  
 **代码**: https://github.com/GaotangLi/Beyond-Log-Likelihood  

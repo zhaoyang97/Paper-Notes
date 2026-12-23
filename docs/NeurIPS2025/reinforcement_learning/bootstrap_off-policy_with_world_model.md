@@ -14,8 +14,12 @@ tags:
   - "behavior alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/bootstrap_off-policy_with_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrap Off-policy with World Model (BOOM)
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/bootstrap_off-policy_with_world_model/](https://papernotes.org/NeurIPS2025/reinforcement_learning/bootstrap_off-policy_with_world_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00423](https://arxiv.org/abs/2511.00423)  
 **代码**: [molumitu/BOOM_MBRL](https://github.com/molumitu/BOOM_MBRL)  

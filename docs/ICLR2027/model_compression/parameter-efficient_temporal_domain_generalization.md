@@ -13,8 +13,12 @@ tags:
   - "低秩分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-Efficient Temporal Domain Generalization
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/](https://papernotes.org/ICLR2027/model_compression/parameter-efficient_temporal_domain_generalization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.11965](https://arxiv.org/abs/2602.11965)  
 **OpenReview**: [https://openreview.net/forum?id=kByjN4RT5F](https://openreview.net/forum?id=kByjN4RT5F)  

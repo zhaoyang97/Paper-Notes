@@ -13,8 +13,12 @@ tags:
   - "错误纠正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/stop_wasting_your_tokens_towards_efficient_runtime_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Wasting Your Tokens: Towards Efficient Runtime Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/stop_wasting_your_tokens_towards_efficient_runtime_multi-agent_systems/](https://papernotes.org/ICLR2026/llm_agent/stop_wasting_your_tokens_towards_efficient_runtime_multi-agent_systems/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.26585](https://arxiv.org/abs/2510.26585)  
 **代码**: 无  

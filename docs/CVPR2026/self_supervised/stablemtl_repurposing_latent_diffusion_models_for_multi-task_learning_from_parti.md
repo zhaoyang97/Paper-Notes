@@ -13,8 +13,12 @@ tags:
   - "任务注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StableMTL: Repurposing Latent Diffusion Models for Multi-Task Learning from Partially Annotated Synthetic Datasets
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/](https://papernotes.org/CVPR2026/self_supervised/stablemtl_repurposing_latent_diffusion_models_for_multi-task_learning_from_parti/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.08013](https://arxiv.org/abs/2506.08013)  
 **代码**: https://github.com/astra-vision/StableMTL （有）  

@@ -13,8 +13,12 @@ tags:
   - "损失函数设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_classification_via_total_correlation_maximization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Classification via Total Correlation Maximization
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_classification_via_total_correlation_maximization/](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_classification_via_total_correlation_maximization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.13015](https://arxiv.org/abs/2602.13015)  
 **代码**: [https://github.com/hubaak/TCMax](https://github.com/hubaak/TCMax)  

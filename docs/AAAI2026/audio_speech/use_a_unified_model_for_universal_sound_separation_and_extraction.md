@@ -13,8 +13,12 @@ tags:
   - "跨任务对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/use_a_unified_model_for_universal_sound_separation_and_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # USE: A Unified Model for Universal Sound Separation and Extraction
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/use_a_unified_model_for_universal_sound_separation_and_extraction/](https://papernotes.org/AAAI2026/audio_speech/use_a_unified_model_for_universal_sound_separation_and_extraction/)  
 **会议**: AAAI2026 Oral  
 **arXiv**: [2512.21215](https://arxiv.org/abs/2512.21215)  
 **代码**: [https://hongyuwang414.github.io/USE-demo/](https://hongyuwang414.github.io/USE-demo/)  

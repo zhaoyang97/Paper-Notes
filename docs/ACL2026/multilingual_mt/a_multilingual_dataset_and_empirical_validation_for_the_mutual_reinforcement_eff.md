@@ -13,8 +13,12 @@ tags:
   - "LLM辅助翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/a_multilingual_dataset_and_empirical_validation_for_the_mutual_reinforcement_eff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Multilingual Dataset and Empirical Validation for the Mutual Reinforcement Effect in Information Extraction
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/a_multilingual_dataset_and_empirical_validation_for_the_mutual_reinforcement_eff/](https://papernotes.org/ACL2026/multilingual_mt/a_multilingual_dataset_and_empirical_validation_for_the_mutual_reinforcement_eff/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2407.10953](https://arxiv.org/abs/2407.10953)  
 **代码**: [GitHub/HuggingFace](https://ganchengguang.github.io/MRE/)  

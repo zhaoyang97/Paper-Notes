@@ -13,8 +13,12 @@ tags:
   - "3D-to-2D"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/3d_prior_is_all_you_need_cross-task_few-shot_2d_gaze_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Prior is All You Need: Cross-Task Few-shot 2D Gaze Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/3d_prior_is_all_you_need_cross-task_few-shot_2d_gaze_estimation/](https://papernotes.org/CVPR2025/human_understanding/3d_prior_is_all_you_need_cross-task_few-shot_2d_gaze_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.04074](https://arxiv.org/abs/2502.04074)  
 **代码**: www.yihua.zone/work/gaze322  

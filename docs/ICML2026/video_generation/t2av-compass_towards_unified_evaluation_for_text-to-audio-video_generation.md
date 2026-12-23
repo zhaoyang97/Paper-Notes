@@ -13,8 +13,12 @@ tags:
   - "视听失衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/t2av-compass_towards_unified_evaluation_for_text-to-audio-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T2AV-Compass: Towards Unified Evaluation for Text-to-Audio-Video Generation
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/t2av-compass_towards_unified_evaluation_for_text-to-audio-video_generation/](https://papernotes.org/ICML2026/video_generation/t2av-compass_towards_unified_evaluation_for_text-to-audio-video_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.21094](https://arxiv.org/abs/2512.21094)  
 **代码**: 待确认  

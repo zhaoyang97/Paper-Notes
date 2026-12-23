@@ -15,8 +15,12 @@ tags:
   - "自回放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/robust_long-term_test-time_adaptation_for_3d_human_pose_estimation_through_motio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Long-term Test-Time Adaptation for 3D Human Pose Estimation through Motion Discretization
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/robust_long-term_test-time_adaptation_for_3d_human_pose_estimation_through_motio/](https://papernotes.org/AAAI2026/human_understanding/robust_long-term_test-time_adaptation_for_3d_human_pose_estimation_through_motio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18851](https://arxiv.org/abs/2511.18851)  
 **代码**: 待确认  

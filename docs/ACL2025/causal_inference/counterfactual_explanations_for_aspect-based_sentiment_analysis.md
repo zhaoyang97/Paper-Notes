@@ -12,8 +12,12 @@ tags:
   - "情感极性翻转"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/counterfactual_explanations_for_aspect-based_sentiment_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Explanations for Aspect-Based Sentiment Analysis
 
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/counterfactual_explanations_for_aspect-based_sentiment_analysis/](https://papernotes.org/ACL2025/causal_inference/counterfactual_explanations_for_aspect-based_sentiment_analysis/)  
 **会议**: ACL 2025  
 **领域**: 因果推理  
 **关键词**: 反事实解释、方面情感分析、可解释AI、因果推理、情感极性翻转

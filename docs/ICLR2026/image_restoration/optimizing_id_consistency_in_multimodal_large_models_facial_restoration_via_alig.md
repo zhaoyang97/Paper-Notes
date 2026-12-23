@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/optimizing_id_consistency_in_multimodal_large_models_facial_restoration_via_alig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing ID Consistency in Multimodal Large Models: Facial Restoration via Alignment, Entanglement, and Disentanglement
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/optimizing_id_consistency_in_multimodal_large_models_facial_restoration_via_alig/](https://papernotes.org/ICLR2026/image_restoration/optimizing_id_consistency_in_multimodal_large_models_facial_restoration_via_alig/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ohpsnceMSb](https://openreview.net/forum?id=ohpsnceMSb)  
 **代码**: https://github.com/NDYBSNDY/EditedID  

@@ -13,8 +13,12 @@ tags:
   - "轻量解码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/gaze-lle_gaze_target_estimation_via_large-scale_learned_encoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaze-LLE: Gaze Target Estimation via Large-Scale Learned Encoders
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/gaze-lle_gaze_target_estimation_via_large-scale_learned_encoders/](https://papernotes.org/CVPR2025/model_compression/gaze-lle_gaze_target_estimation_via_large-scale_learned_encoders/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09586](https://arxiv.org/abs/2412.09586)  
 **代码**: [github.com/fkryan/gazelle](https://github.com/fkryan/gazelle)  

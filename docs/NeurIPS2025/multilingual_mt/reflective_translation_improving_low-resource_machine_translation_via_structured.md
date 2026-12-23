@@ -15,8 +15,12 @@ tags:
   - "RAKE遮蔽"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/reflective_translation_improving_low-resource_machine_translation_via_structured/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reflective Translation: Improving Low-Resource Machine Translation via Structured Self-Reflection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/reflective_translation_improving_low-resource_machine_translation_via_structured/](https://papernotes.org/NeurIPS2025/multilingual_mt/reflective_translation_improving_low-resource_machine_translation_via_structured/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.19871](https://arxiv.org/abs/2601.19871)  
 **代码**: [GitHub](https://github.com/Nickcheng123/reflective-translation-mt)  

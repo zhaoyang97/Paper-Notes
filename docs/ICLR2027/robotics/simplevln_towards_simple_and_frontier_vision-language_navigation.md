@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/simplevln_towards_simple_and_frontier_vision-language_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimpleVLN: Towards Simple and Frontier Vision-Language Navigation
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/simplevln_towards_simple_and_frontier_vision-language_navigation/](https://papernotes.org/ICLR2027/robotics/simplevln_towards_simple_and_frontier_vision-language_navigation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.23203](https://arxiv.org/abs/2610.23203)  
 **OpenReview**: [https://openreview.net/forum?id=ROX7Rm99uU](https://openreview.net/forum?id=ROX7Rm99uU)  

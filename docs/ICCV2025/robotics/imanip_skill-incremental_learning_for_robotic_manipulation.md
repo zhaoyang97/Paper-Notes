@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/imanip_skill-incremental_learning_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iManip: Skill-Incremental Learning for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/imanip_skill-incremental_learning_for_robotic_manipulation/](https://papernotes.org/ICCV2025/robotics/imanip_skill-incremental_learning_for_robotic_manipulation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07087](https://arxiv.org/abs/2503.07087)  
 **代码**: 即将开源  

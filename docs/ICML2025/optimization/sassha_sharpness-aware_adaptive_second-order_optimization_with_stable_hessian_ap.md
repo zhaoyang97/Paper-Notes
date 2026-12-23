@@ -13,8 +13,12 @@ tags:
   - "损失景观"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/sassha_sharpness-aware_adaptive_second-order_optimization_with_stable_hessian_ap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sassha: Sharpness-aware Adaptive Second-order Optimization with Stable Hessian Approximation
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/sassha_sharpness-aware_adaptive_second-order_optimization_with_stable_hessian_ap/](https://papernotes.org/ICML2025/optimization/sassha_sharpness-aware_adaptive_second-order_optimization_with_stable_hessian_ap/)  
 **会议**: ICML2025  
 **arXiv**: [2502.18153](https://arxiv.org/abs/2502.18153)  
 **代码**: [GitHub](https://github.com/LOG-postech/Sassha)  

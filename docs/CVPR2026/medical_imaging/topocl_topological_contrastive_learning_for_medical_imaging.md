@@ -13,8 +13,12 @@ tags:
   - "医学图像分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/topocl_topological_contrastive_learning_for_medical_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoCL: Topological Contrastive Learning for Medical Imaging
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/topocl_topological_contrastive_learning_for_medical_imaging/](https://papernotes.org/CVPR2026/medical_imaging/topocl_topological_contrastive_learning_for_medical_imaging/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_TopoCL_Topological_Contrastive_Learning_for_Medical_Imaging_CVPR_2026_paper.html)  
 **代码**: https://github.com/gm3g11/TopoCL  

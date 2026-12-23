@@ -13,8 +13,12 @@ tags:
   - "树搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/symphony_synergistic_multi-agent_planning_with_heterogeneous_language_model_asse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SYMPHONY: Synergistic Multi-agent Planning with Heterogeneous Language Model Assemblies
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/symphony_synergistic_multi-agent_planning_with_heterogeneous_language_model_asse/](https://papernotes.org/NeurIPS2025/llm_nlp/symphony_synergistic_multi-agent_planning_with_heterogeneous_language_model_asse/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.22623](https://arxiv.org/abs/2601.22623)  
 **代码**: [https://github.com/ZHUWEI-hub/SYMPHONY](https://github.com/ZHUWEI-hub/SYMPHONY)  

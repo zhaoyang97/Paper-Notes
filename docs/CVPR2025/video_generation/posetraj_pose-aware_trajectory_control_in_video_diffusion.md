@@ -13,8 +13,12 @@ tags:
   - "3D包围盒监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/posetraj_pose-aware_trajectory_control_in_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseTraj: Pose-Aware Trajectory Control in Video Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/posetraj_pose-aware_trajectory_control_in_video_diffusion/](https://papernotes.org/CVPR2025/video_generation/posetraj_pose-aware_trajectory_control_in_video_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16068](https://arxiv.org/abs/2503.16068)  
 **代码**: [项目主页](https://robingg1.github.io/Pose-Traj/)  

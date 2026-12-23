@@ -13,8 +13,12 @@ tags:
   - "安全对冲偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/orgaccess_a_benchmark_for_role_based_access_control_in_organization_scale_llms_1700/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrgAccess: A Benchmark for Role-Based Access Control in Organization Scale LLMs
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/orgaccess_a_benchmark_for_role_based_access_control_in_organization_scale_llms_1700/](https://papernotes.org/EMNLP2026/llm_reasoning/orgaccess_a_benchmark_for_role_based_access_control_in_organization_scale_llms_1700/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1700/)  
 **领域**: LLM推理  

@@ -13,8 +13,12 @@ tags:
   - "依赖建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/arecho_autoregressive_evaluation_via_chain-based_hypothesis_optimization_for_spe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARECHO: Autoregressive Evaluation via Chain-Based Hypothesis Optimization for Speech Multi-Metric Estimation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/arecho_autoregressive_evaluation_via_chain-based_hypothesis_optimization_for_spe/](https://papernotes.org/NeurIPS2025/interpretability/arecho_autoregressive_evaluation_via_chain-based_hypothesis_optimization_for_spe/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.24518](https://arxiv.org/abs/2505.24518)  
 **代码**: [https://github.com/ftshijt/espnet/tree/universa_plus](https://github.com/ftshijt/espnet/tree/universa_plus)  

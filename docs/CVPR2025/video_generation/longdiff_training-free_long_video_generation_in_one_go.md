@@ -13,8 +13,12 @@ tags:
   - "时序注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/longdiff_training-free_long_video_generation_in_one_go/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongDiff: Training-Free Long Video Generation in One Go
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/longdiff_training-free_long_video_generation_in_one_go/](https://papernotes.org/CVPR2025/video_generation/longdiff_training-free_long_video_generation_in_one_go/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18150](https://arxiv.org/abs/2503.18150)  
 **代码**: 无  

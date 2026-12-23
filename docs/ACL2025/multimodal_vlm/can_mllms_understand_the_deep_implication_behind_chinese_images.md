@@ -13,8 +13,12 @@ tags:
   - "高阶感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/can_mllms_understand_the_deep_implication_behind_chinese_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can MLLMs Understand the Deep Implication Behind Chinese Images?
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/can_mllms_understand_the_deep_implication_behind_chinese_images/](https://papernotes.org/ACL2025/multimodal_vlm/can_mllms_understand_the_deep_implication_behind_chinese_images/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.13854](https://arxiv.org/abs/2410.13854)  
 **代码**: [https://cii-bench.github.io/](https://cii-bench.github.io/)  

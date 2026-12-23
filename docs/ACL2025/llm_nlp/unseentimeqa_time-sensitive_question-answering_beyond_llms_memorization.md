@@ -13,8 +13,12 @@ tags:
   - "基准评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/unseentimeqa_time-sensitive_question-answering_beyond_llms_memorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnSeenTimeQA: Time-Sensitive Question-Answering Beyond LLMs' Memorization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/unseentimeqa_time-sensitive_question-answering_beyond_llms_memorization/](https://papernotes.org/ACL2025/llm_nlp/unseentimeqa_time-sensitive_question-answering_beyond_llms_memorization/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.03525](https://arxiv.org/abs/2407.03525)  
 **代码**: 无（数据集在HuggingFace: nurakib/UnSeenTimeQA）  

@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SfM-Free 3D Gaussian Splatting via Hierarchical Training
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/](https://papernotes.org/CVPR2025/3d_reconstruction/sfm-free_3d_gaussian_splatting_via_hierarchical_training/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01553](https://arxiv.org/abs/2412.01553)  
 **代码**: [GitHub](https://github.com/jibo27/3DGS_Hierarchical_Training)  

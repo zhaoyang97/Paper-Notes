@@ -13,8 +13,12 @@ tags:
   - "ARCJ"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/tmcht_contagious_jailbreak_multiagent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Troublemaker with Contagious Jailbreak Makes Chaos in Honest Towns
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/tmcht_contagious_jailbreak_multiagent/](https://papernotes.org/ACL2025/llm_alignment/tmcht_contagious_jailbreak_multiagent/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.16155](https://arxiv.org/abs/2410.16155)  
 **代码**: 无  

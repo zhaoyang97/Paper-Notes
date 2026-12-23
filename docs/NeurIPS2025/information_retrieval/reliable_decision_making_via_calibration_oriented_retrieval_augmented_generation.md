@@ -13,8 +13,12 @@ tags:
   - "confidence estimation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/reliable_decision_making_via_calibration_oriented_retrieval_augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/reliable_decision_making_via_calibration_oriented_retrieval_augmented_generation/](https://papernotes.org/NeurIPS2025/information_retrieval/reliable_decision_making_via_calibration_oriented_retrieval_augmented_generation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.08891](https://arxiv.org/abs/2411.08891)  
 **代码**: 待确认  

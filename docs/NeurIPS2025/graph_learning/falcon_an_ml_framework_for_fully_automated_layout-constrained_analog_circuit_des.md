@@ -13,8 +13,12 @@ tags:
   - "毫米波电路"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/falcon_an_ml_framework_for_fully_automated_layout-constrained_analog_circuit_des/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALCON: An ML Framework for Fully Automated Layout-Constrained Analog Circuit Design
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/falcon_an_ml_framework_for_fully_automated_layout-constrained_analog_circuit_des/](https://papernotes.org/NeurIPS2025/graph_learning/falcon_an_ml_framework_for_fully_automated_layout-constrained_analog_circuit_des/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21923](https://arxiv.org/abs/2505.21923)  
 **代码**: [https://github.com/AsalMehradfar/FALCON](https://github.com/AsalMehradfar/FALCON)  

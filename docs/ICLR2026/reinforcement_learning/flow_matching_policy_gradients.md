@@ -13,8 +13,12 @@ tags:
   - "多模态动作分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/flow_matching_policy_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Matching Policy Gradients
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/flow_matching_policy_gradients/](https://papernotes.org/ICLR2026/reinforcement_learning/flow_matching_policy_gradients/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eoEmoKoQpJ](https://openreview.net/forum?id=eoEmoKoQpJ)  
 **代码**: 论文承诺开源（待确认）  

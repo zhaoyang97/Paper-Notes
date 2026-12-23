@@ -13,8 +13,12 @@ tags:
   - "上下文影响"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/llm_causal_discovery_reliability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Reliability of Large Language Models for Causal Discovery
 
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/llm_causal_discovery_reliability/](https://papernotes.org/ACL2025/causal_inference/llm_causal_discovery_reliability/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.19638](https://arxiv.org/abs/2407.19638)  
 **代码**: [https://github.com/WilliamsToTo/causality_llm](https://github.com/WilliamsToTo/causality_llm)  

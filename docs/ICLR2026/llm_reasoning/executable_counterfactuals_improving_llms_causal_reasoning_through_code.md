@@ -14,8 +14,12 @@ tags:
   - "分布外泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/executable_counterfactuals_improving_llms_causal_reasoning_through_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Executable Counterfactuals: Improving LLMs' Causal Reasoning Through Code
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/executable_counterfactuals_improving_llms_causal_reasoning_through_code/](https://papernotes.org/ICLR2026/llm_reasoning/executable_counterfactuals_improving_llms_causal_reasoning_through_code/)  
 **会议**: ICLR 2026  
 **代码**: [AniketVashishtha/Executable_Counterfactuals](https://github.com/AniketVashishtha/Executable_Counterfactuals)  
 **领域**: LLM 推理 / 因果推理 / 后训练  

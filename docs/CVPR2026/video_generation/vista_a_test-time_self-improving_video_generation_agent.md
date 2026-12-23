@@ -13,8 +13,12 @@ tags:
   - "自改进"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vista_a_test-time_self-improving_video_generation_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VISTA: A Test-Time Self-Improving Video Generation Agent
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vista_a_test-time_self-improving_video_generation_agent/](https://papernotes.org/CVPR2026/video_generation/vista_a_test-time_self-improving_video_generation_agent/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Long_VISTA_A_Test-Time_Self-Improving_Video_Generation_Agent_CVPR_2026_paper.html)  
 **领域**: 视频生成 / Agent  

@@ -13,8 +13,12 @@ tags:
   - "零样本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/sceneforge_enhancing_3d-text_alignment_with_structured_scene_compositions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneForge: Enhancing 3D-text alignment with Structured Scene Compositions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/sceneforge_enhancing_3d-text_alignment_with_structured_scene_compositions/](https://papernotes.org/NeurIPS2025/3d_understanding/sceneforge_enhancing_3d-text_alignment_with_structured_scene_compositions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15693](https://arxiv.org/abs/2509.15693)  
 **代码**: 暂无  

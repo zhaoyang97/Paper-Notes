@@ -13,8 +13,12 @@ tags:
   - "理由监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refuse without Refusal: A Structural Analysis of Safety-Tuning Responses for Reducing False Refusals in Language Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/](https://papernotes.org/EMNLP2026/llm_reasoning/refuse_without_refusal_a_structural_analysis_of_safety-tuning_responses_for_redu/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1326/)  
 **代码**: [https://github.com/mz-kim/RwR](https://github.com/mz-kim/RwR)  

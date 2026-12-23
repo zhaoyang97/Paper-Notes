@@ -13,8 +13,12 @@ tags:
   - "直推式学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/dual-level_confidence_based_implicit_self-refinement_for_medical_visual_question/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Level Confidence based Implicit Self-Refinement for Medical Visual Question Answering
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/dual-level_confidence_based_implicit_self-refinement_for_medical_visual_question/](https://papernotes.org/CVPR2026/medical_imaging/dual-level_confidence_based_implicit_self-refinement_for_medical_visual_question/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Dual-Level_Confidence_based_Implicit_Self-Refinement_for_Medical_Visual_Question_Answering_CVPR_2026_paper.html)  
 **代码**: https://github.com/pmhDL/DuCoR.git  

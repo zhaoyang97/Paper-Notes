@@ -13,8 +13,12 @@ tags:
   - "谄媚偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/learning_to_deny_action_denial_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Deny: Action Denial in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/learning_to_deny_action_denial_in_multimodal_large_language_models/](https://papernotes.org/ECCV2026/multimodal_vlm/learning_to_deny_action_denial_in_multimodal_large_language_models/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.31187](https://arxiv.org/abs/2606.31187)   
 **论文**: [项目主页 raiyaan-abdullah.github.io/Learn-to-Deny-webpage](https://raiyaan-abdullah.github.io/Learn-to-Deny-webpage)  

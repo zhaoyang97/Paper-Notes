@@ -13,8 +13,12 @@ tags:
   - "Gherkin"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/llm-as-a-judge_for_scalable_test_coverage_evaluation_accuracy_operational_reliab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-as-a-Judge for Scalable Test Coverage Evaluation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/llm-as-a-judge_for_scalable_test_coverage_evaluation_accuracy_operational_reliab/](https://papernotes.org/AAAI2026/llm_evaluation/llm-as-a-judge_for_scalable_test_coverage_evaluation_accuracy_operational_reliab/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.01232](https://arxiv.org/abs/2512.01232)  
 **代码**: 无  

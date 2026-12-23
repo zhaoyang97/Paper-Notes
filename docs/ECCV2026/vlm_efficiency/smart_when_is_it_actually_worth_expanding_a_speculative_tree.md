@@ -13,8 +13,12 @@ tags:
   - "端到端加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/smart_when_is_it_actually_worth_expanding_a_speculative_tree/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMART: When is it Actually Worth Expanding a Speculative Tree?
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/smart_when_is_it_actually_worth_expanding_a_speculative_tree/](https://papernotes.org/ECCV2026/vlm_efficiency/smart_when_is_it_actually_worth_expanding_a_speculative_tree/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.09731](https://arxiv.org/abs/2604.09731)  
 **代码**: 待确认  

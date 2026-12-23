@@ -13,8 +13,12 @@ tags:
   - "homophily"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/beyond_fixed_depth_adaptive_graph_neural_networks_for_node_classification_under_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Fixed Depth: Adaptive Graph Neural Networks for Node Classification Under Varying Homophily
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/beyond_fixed_depth_adaptive_graph_neural_networks_for_node_classification_under_/](https://papernotes.org/AAAI2026/graph_learning/beyond_fixed_depth_adaptive_graph_neural_networks_for_node_classification_under_/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.06608](https://arxiv.org/abs/2511.06608)  
 **代码**: 待确认  

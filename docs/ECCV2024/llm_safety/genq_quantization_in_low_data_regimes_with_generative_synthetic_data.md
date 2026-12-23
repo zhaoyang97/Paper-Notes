@@ -14,8 +14,12 @@ tags:
   - "AI safety"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event Trojan: Asynchronous Event-based Backdoor Attacks
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/](https://papernotes.org/ECCV2024/llm_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.06838](https://arxiv.org/abs/2407.06838)  
 **代码**: 待确认  

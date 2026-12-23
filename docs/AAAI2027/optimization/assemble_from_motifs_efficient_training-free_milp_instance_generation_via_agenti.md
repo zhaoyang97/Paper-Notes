@@ -12,8 +12,12 @@ tags:
   - "智能体修订"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/assemble_from_motifs_efficient_training-free_milp_instance_generation_via_agenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/assemble_from_motifs_efficient_training-free_milp_instance_generation_via_agenti/](https://papernotes.org/AAAI2027/optimization/assemble_from_motifs_efficient_training-free_milp_instance_generation_via_agenti/)  
 **会议**: AAAI 2027（录用据作者声明）  
 **arXiv**: [2612.10684](https://arxiv.org/abs/2612.10684)  
 **代码**: [https://github.com/thuiar/MIGAR](https://github.com/thuiar/MIGAR)  

@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/reward_modeling_from_natural_language_human_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Modeling from Natural Language Human Feedback
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/reward_modeling_from_natural_language_human_feedback/](https://papernotes.org/ICML2026/llm_reasoning/reward_modeling_from_natural_language_human_feedback/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.07349](https://arxiv.org/abs/2601.07349)  
 **代码**: 未公开  

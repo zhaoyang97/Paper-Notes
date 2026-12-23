@@ -13,8 +13,12 @@ tags:
   - "Flux"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flashin_fast_and_accurate_image_inversion_for_real-time_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashIn: Fast and Accurate Image Inversion for Real-time Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flashin_fast_and_accurate_image_inversion_for_real-time_image_editing/](https://papernotes.org/CVPR2026/image_generation/flashin_fast_and_accurate_image_inversion_for_real-time_image_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FlashIn_Fast_and_Accurate_Image_Inversion_for_Real-time_Image_Editing_CVPR_2026_paper.html)  
 **代码**: 待确认  

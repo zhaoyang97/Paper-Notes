@@ -15,8 +15,12 @@ tags:
   - "Recursive Feature Machines"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/emergence_in_non-neural_models_grokking_modular_arithmetic_via_average_gradient_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergence in Non-Neural Models: Grokking Modular Arithmetic via Average Gradient Outer Product
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/emergence_in_non-neural_models_grokking_modular_arithmetic_via_average_gradient_/](https://papernotes.org/ICML2025/optimization/emergence_in_non-neural_models_grokking_modular_arithmetic_via_average_gradient_/)  
 **会议**: ICML2025 Oral Spotlight  
 **arXiv**: [2407.20199](https://arxiv.org/abs/2407.20199)  
 **代码**: [nmallinar/rfm-grokking](https://github.com/nmallinar/rfm-grokking)  

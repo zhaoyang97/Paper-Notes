@@ -12,8 +12,12 @@ tags:
   - "Randomized Numerical Linear Algebra"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/a_unified_framework_for_provably_efficient_algorithms_to_estimate_shapley_values/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Framework for Provably Efficient Algorithms to Estimate Shapley Values
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/a_unified_framework_for_provably_efficient_algorithms_to_estimate_shapley_values/](https://papernotes.org/NeurIPS2025/others/a_unified_framework_for_provably_efficient_algorithms_to_estimate_shapley_values/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2506.05216](https://arxiv.org/abs/2506.05216)  
 **代码**: 待确认  

@@ -14,8 +14,12 @@ tags:
   - "sports analytics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/unified_uncertainty-aware_diffusion_for_multi-agent_trajectory_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Uncertainty-Aware Diffusion for Multi-Agent Trajectory Modeling
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/unified_uncertainty-aware_diffusion_for_multi-agent_trajectory_modeling/](https://papernotes.org/CVPR2025/image_generation/unified_uncertainty-aware_diffusion_for_multi-agent_trajectory_modeling/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18589](https://arxiv.org/abs/2503.18589)  
 **代码**: 无  

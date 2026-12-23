@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/complementary_prototype_mapping_for_efficient_multimodal_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complementary Prototype Mapping for Efficient Multimodal Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/complementary_prototype_mapping_for_efficient_multimodal_anomaly_detection/](https://papernotes.org/CVPR2026/object_detection/complementary_prototype_mapping_for_efficient_multimodal_anomaly_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Complementary_Prototype_Mapping_for_Efficient_Multimodal_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/yuanzhao-CVLAB/CPMAD  

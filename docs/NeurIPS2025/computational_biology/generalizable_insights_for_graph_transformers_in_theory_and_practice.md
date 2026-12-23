@@ -13,8 +13,12 @@ tags:
   - "大规模评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/generalizable_insights_for_graph_transformers_in_theory_and_practice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Insights for Graph Transformers in Theory and Practice
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/generalizable_insights_for_graph_transformers_in_theory_and_practice/](https://papernotes.org/NeurIPS2025/computational_biology/generalizable_insights_for_graph_transformers_in_theory_and_practice/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.08028](https://arxiv.org/abs/2511.08028)  
 **代码**: 有  

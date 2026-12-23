@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/vimorag_video-based_retrieval-augmented_3d_motion_generation_for_motion_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VimoRAG: Video-based Retrieval-augmented 3D Motion Generation for Motion Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/vimorag_video-based_retrieval-augmented_3d_motion_generation_for_motion_language/](https://papernotes.org/NeurIPS2025/human_understanding/vimorag_video-based_retrieval-augmented_3d_motion_generation_for_motion_language/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.12081](https://arxiv.org/abs/2508.12081)  
 **代码**: [GitHub](https://walkermitty.github.io/VimoRAG/)  

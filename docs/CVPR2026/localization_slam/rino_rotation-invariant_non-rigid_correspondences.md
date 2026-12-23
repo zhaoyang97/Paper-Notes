@@ -13,8 +13,12 @@ tags:
   - "无监督匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/rino_rotation-invariant_non-rigid_correspondences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RINO: Rotation-Invariant Non-Rigid Correspondences
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/rino_rotation-invariant_non-rigid_correspondences/](https://papernotes.org/CVPR2026/localization_slam/rino_rotation-invariant_non-rigid_correspondences/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_RINO_Rotation-Invariant_Non-Rigid_Correspondences_CVPR_2026_paper.html)  
 **代码**: 无  

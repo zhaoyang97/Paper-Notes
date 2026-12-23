@@ -13,8 +13,12 @@ tags:
   - "全模态模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/livibench_an_omnimodal_benchmark_for_interactive_livestream_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiViBench: An Omnimodal Benchmark for Interactive Livestream Video Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/livibench_an_omnimodal_benchmark_for_interactive_livestream_video_understanding/](https://papernotes.org/AAAI2026/video_understanding/livibench_an_omnimodal_benchmark_for_interactive_livestream_video_understanding/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.15016](https://arxiv.org/abs/2601.15016)  
 **代码**: [github](https://github.com/Wang-Xiaodong1899/LiViBench)  

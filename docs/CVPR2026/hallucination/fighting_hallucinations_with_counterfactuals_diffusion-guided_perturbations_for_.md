@@ -14,7 +14,12 @@ tags:
   - "训练免调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/fighting_hallucinations_with_counterfactuals_diffusion-guided_perturbations_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fighting Hallucinations with Counterfactuals: Diffusion-Guided Perturbations for LVLM Hallucination Suppression
+
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/fighting_hallucinations_with_counterfactuals_diffusion-guided_perturbations_for_/](https://papernotes.org/CVPR2026/hallucination/fighting_hallucinations_with_counterfactuals_diffusion-guided_perturbations_for_/)  
 
 ## 基本信息
 

@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/skrull_towards_efficient_long_context_fine-tuning_through_dynamic_data_schedulin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skrull: Towards Efficient Long Context Fine-tuning through Dynamic Data Scheduling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/skrull_towards_efficient_long_context_fine-tuning_through_dynamic_data_schedulin/](https://papernotes.org/NeurIPS2025/model_compression/skrull_towards_efficient_long_context_fine-tuning_through_dynamic_data_schedulin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19609](https://arxiv.org/abs/2505.19609)  
 **代码**: 暂无  

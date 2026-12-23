@@ -13,8 +13,12 @@ tags:
   - "3D人体姿态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/clep_contrastive_language-pose_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLEP: Contrastive Language-Pose Pretraining
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/clep_contrastive_language-pose_pretraining/](https://papernotes.org/CVPR2026/multimodal_vlm/clep_contrastive_language-pose_pretraining/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_CLEP_Contrastive_Language-Pose_Pretraining_CVPR_2026_paper.html)  
 **代码**: 未公开（原文未给出仓库链接）  

@@ -13,8 +13,12 @@ tags:
   - "单模态编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/to_align_or_not_to_align_strategic_multimodal_representation_alignment_for_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Align or Not to Align: Strategic Multimodal Representation Alignment for Optimal Performance
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/to_align_or_not_to_align_strategic_multimodal_representation_alignment_for_optim/](https://papernotes.org/AAAI2026/multimodal_vlm/to_align_or_not_to_align_strategic_multimodal_representation_alignment_for_optim/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.12121](https://arxiv.org/abs/2511.12121)  
 **代码**: 无  

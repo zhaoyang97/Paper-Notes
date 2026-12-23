@@ -13,8 +13,12 @@ tags:
   - "多任务部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/breaking_the_compression_ceiling_data-free_pipeline_for_ultra-efficient_delta_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Compression Ceiling: Data-Free Pipeline for Ultra-Efficient Delta Compression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/breaking_the_compression_ceiling_data-free_pipeline_for_ultra-efficient_delta_co/](https://papernotes.org/NeurIPS2025/multimodal_vlm/breaking_the_compression_ceiling_data-free_pipeline_for_ultra-efficient_delta_co/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13563](https://arxiv.org/abs/2505.13563)  
 **代码**: [xiaohuiwang000/UltraDelta](https://github.com/xiaohuiwang000/UltraDelta)  

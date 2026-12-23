@@ -13,8 +13,12 @@ tags:
   - "LibHalluBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Library Hallucinations in LLM-Generated Code: A Risk Analysis Grounded in Developer Queries
 
+**网页版**: [https://papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/](https://papernotes.org/EMNLP2026/hallucination/library_hallucinations_in_llm_generated_code_a_risk_analysis_grounded_in_develop/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.78/)  
 **代码**: [https://github.com/itsluketwist/realistic-library-hallucinations](https://github.com/itsluketwist/realistic-library-hallucinations)  

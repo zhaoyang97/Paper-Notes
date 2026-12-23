@@ -13,8 +13,12 @@ tags:
   - "标注融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/translation_and_fusion_improves_cross-lingual_information_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Translation and Fusion Improves Zero-shot Cross-lingual Information Extraction
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/translation_and_fusion_improves_cross-lingual_information_extraction/](https://papernotes.org/ACL2025/multilingual_mt/translation_and_fusion_improves_cross-lingual_information_extraction/)  
 **会议**: ACL 2025  
 **arXiv**: [2305.13582](https://arxiv.org/abs/2305.13582)  
 **代码**: [https://github.com/edchengg/gollie-transfusion](https://github.com/edchengg/gollie-transfusion)  

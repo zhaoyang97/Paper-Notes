@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/mvgbench_a_comprehensive_benchmark_for_multi-view_generation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVGBench: a Comprehensive Benchmark for Multi-view Generation Models
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/mvgbench_a_comprehensive_benchmark_for_multi-view_generation_models/](https://papernotes.org/ICCV2025/image_generation/mvgbench_a_comprehensive_benchmark_for_multi-view_generation_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.00006](https://arxiv.org/abs/2507.00006)  
 **代码**: [项目页面](https://virtualhumans.mpi-inf.mpg.de/MVGBench/)  

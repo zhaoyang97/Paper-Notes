@@ -13,8 +13,12 @@ tags:
   - "无信息丢失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/focusllm_precise_understanding_of_long_context_by_dynamic_condensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FocusLLM: Precise Understanding of Long Context by Dynamic Condensing
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/focusllm_precise_understanding_of_long_context_by_dynamic_condensing/](https://papernotes.org/ACL2025/llm_efficiency/focusllm_precise_understanding_of_long_context_by_dynamic_condensing/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.11745](https://arxiv.org/abs/2408.11745)  
 **代码**: [https://github.com/leezythu/focusllm](https://github.com/leezythu/focusllm)  

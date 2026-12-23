@@ -13,8 +13,12 @@ tags:
   - "频域分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/rethinking_model_calibration_through_spectral_entropy_regularization_in_medical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Model Calibration through Spectral Entropy Regularization in Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/rethinking_model_calibration_through_spectral_entropy_regularization_in_medical_/](https://papernotes.org/ICLR2026/medical_imaging/rethinking_model_calibration_through_spectral_entropy_regularization_in_medical_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=SOFSVaZXSj](https://openreview.net/forum?id=SOFSVaZXSj)  
 **代码**: 无  

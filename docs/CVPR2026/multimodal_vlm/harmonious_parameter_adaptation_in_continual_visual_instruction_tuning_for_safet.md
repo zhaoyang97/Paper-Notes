@@ -13,8 +13,12 @@ tags:
   - "安全-能力权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/harmonious_parameter_adaptation_in_continual_visual_instruction_tuning_for_safet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harmonious Parameter Adaptation in Continual Visual Instruction Tuning for Safety-Aligned MLLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/harmonious_parameter_adaptation_in_continual_visual_instruction_tuning_for_safet/](https://papernotes.org/CVPR2026/multimodal_vlm/harmonious_parameter_adaptation_in_continual_visual_instruction_tuning_for_safet/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Harmonious_Parameter_Adaptation_in_Continual_Visual_Instruction_Tuning_for_Safety-Aligned_CVPR_2026_paper.html)  
 **代码**: https://github.com/Minato-Zackie/HPA  

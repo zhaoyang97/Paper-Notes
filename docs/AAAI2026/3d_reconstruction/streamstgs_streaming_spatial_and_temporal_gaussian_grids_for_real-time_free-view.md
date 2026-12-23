@@ -13,8 +13,12 @@ tags:
   - "自适应码率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamSTGS: Streaming Spatial and Temporal Gaussian Grids for Real-Time Free-Viewpoint Video
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/](https://papernotes.org/AAAI2026/3d_reconstruction/streamstgs_streaming_spatial_and_temporal_gaussian_grids_for_real-time_free-view/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06046](https://arxiv.org/abs/2511.06046)  
 **代码**: 无  

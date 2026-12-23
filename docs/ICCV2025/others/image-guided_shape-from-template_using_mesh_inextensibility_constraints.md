@@ -14,8 +14,12 @@ tags:
   - "变形建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/image-guided_shape-from-template_using_mesh_inextensibility_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image-Guided Shape-from-Template Using Mesh Inextensibility Constraints
 
+**网页版**: [https://papernotes.org/ICCV2025/others/image-guided_shape-from-template_using_mesh_inextensibility_constraints/](https://papernotes.org/ICCV2025/others/image-guided_shape-from-template_using_mesh_inextensibility_constraints/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22699](https://arxiv.org/abs/2507.22699)  
 **领域**: 其他  

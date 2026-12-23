@@ -12,8 +12,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/what_makes_synthetic_data_effective_in_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes Synthetic Data Effective in Image Segmentation
 
+**网页版**: [https://papernotes.org/ICML2026/segmentation/what_makes_synthetic_data_effective_in_image_segmentation/](https://papernotes.org/ICML2026/segmentation/what_makes_synthetic_data_effective_in_image_segmentation/)  
 **会议**: ICML2026  
 **arXiv**: [2605.19289](https://arxiv.org/abs/2605.19289)  
 **代码**: https://github.com/zhang0jhon/SENSE  

@@ -13,8 +13,12 @@ tags:
   - "柏拉图表征假说"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Topology to Retrieval: Decoding Embedding Spaces with Unified Signatures
 
+**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/](https://papernotes.org/NeurIPS2026/information_retrieval/from_topology_to_retrieval_decoding_embedding_spaces_with_unified_signatures/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.22150](https://arxiv.org/abs/2511.22150)  
 **代码**: [https://github.com/Boehringer-Ingelheim/unified-topological-signatures](https://github.com/Boehringer-Ingelheim/unified-topological-signatures)  

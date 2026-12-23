@@ -12,8 +12,12 @@ tags:
   - "surprisal"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/subword_models_struggle_with_word_learning_but_surprisal_hides_it/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subword Models Struggle with Word Learning, but Surprisal Hides It
 
+**网页版**: [https://papernotes.org/ACL2025/others/subword_models_struggle_with_word_learning_but_surprisal_hides_it/](https://papernotes.org/ACL2025/others/subword_models_struggle_with_word_learning_but_surprisal_hides_it/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12835](https://arxiv.org/abs/2502.12835)  
 **代码**: 有  

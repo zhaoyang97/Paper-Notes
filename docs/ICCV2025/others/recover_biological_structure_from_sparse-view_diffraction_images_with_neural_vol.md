@@ -12,8 +12,12 @@ tags:
   - "荧光衍射断层扫描"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/recover_biological_structure_from_sparse-view_diffraction_images_with_neural_vol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recover Biological Structure from Sparse-View Diffraction Images with Neural Volumetric Prior
 
+**网页版**: [https://papernotes.org/ICCV2025/others/recover_biological_structure_from_sparse-view_diffraction_images_with_neural_vol/](https://papernotes.org/ICCV2025/others/recover_biological_structure_from_sparse-view_diffraction_images_with_neural_vol/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.16391](https://arxiv.org/abs/2510.16391)  
 **代码**: 无  

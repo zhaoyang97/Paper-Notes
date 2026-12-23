@@ -13,8 +13,12 @@ tags:
   - "几何重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/how_much_3d_do_video_foundation_models_encode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Much 3D Do Video Foundation Models Encode?
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/how_much_3d_do_video_foundation_models_encode/](https://papernotes.org/CVPR2026/self_supervised/how_much_3d_do_video_foundation_models_encode/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_How_Much_3D_Do_Video_Foundation_Models_Encode_CVPR_2026_paper.html)  
 **代码**: https://vidfm-3d-probe.github.io/ (项目页)  

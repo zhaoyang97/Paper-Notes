@@ -13,8 +13,12 @@ tags:
   - "危险能力代理工具"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/propensitybench_evaluating_latent_safety_risks_in_large_language_models_via_an_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PropensityBench: Evaluating Latent Safety Risks in Large Language Models via an Agentic Approach
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/propensitybench_evaluating_latent_safety_risks_in_large_language_models_via_an_a/](https://papernotes.org/ICLR2026/llm_safety/propensitybench_evaluating_latent_safety_risks_in_large_language_models_via_an_a/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jOTQupHx7q](https://openreview.net/forum?id=jOTQupHx7q)  
 **代码**: https://github.com/scaleapi/propensity-evaluation  

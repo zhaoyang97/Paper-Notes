@@ -14,8 +14,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/separating_knowledge_and_perception_with_procedural_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Separating Knowledge and Perception with Procedural Data
 
+**网页版**: [https://papernotes.org/ICML2025/segmentation/separating_knowledge_and_perception_with_procedural_data/](https://papernotes.org/ICML2025/segmentation/separating_knowledge_and_perception_with_procedural_data/)  
 **会议**: ICML2025  
 **arXiv**: [2508.11697](https://arxiv.org/abs/2508.11697)  
 **代码**: 待确认  

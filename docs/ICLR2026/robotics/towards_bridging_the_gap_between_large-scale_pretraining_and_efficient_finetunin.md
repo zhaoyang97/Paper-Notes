@@ -14,8 +14,12 @@ tags:
   - "仿真到现实"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/towards_bridging_the_gap_between_large-scale_pretraining_and_efficient_finetunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Bridging the Gap between Large-Scale Pretraining and Efficient Finetuning for Humanoid Control
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/towards_bridging_the_gap_between_large-scale_pretraining_and_efficient_finetunin/](https://papernotes.org/ICLR2026/robotics/towards_bridging_the_gap_between_large-scale_pretraining_and_efficient_finetunin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.21363](https://arxiv.org/abs/2601.21363)  
 **代码**: [https://lift-humanoid.github.io](https://lift-humanoid.github.io)  

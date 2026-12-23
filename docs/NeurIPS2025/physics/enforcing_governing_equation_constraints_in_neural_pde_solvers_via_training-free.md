@@ -13,8 +13,12 @@ tags:
   - "后处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/enforcing_governing_equation_constraints_in_neural_pde_solvers_via_training-free/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enforcing Governing Equation Constraints in Neural PDE Solvers via Training-free Projections
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/enforcing_governing_equation_constraints_in_neural_pde_solvers_via_training-free/](https://papernotes.org/NeurIPS2025/physics/enforcing_governing_equation_constraints_in_neural_pde_solvers_via_training-free/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.17258](https://arxiv.org/abs/2511.17258)  
 **代码**: 无  

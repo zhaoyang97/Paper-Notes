@@ -13,8 +13,12 @@ tags:
   - "时空建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/convt3_structured_state_kernels_for_convolutional_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConvT3: Structured State Kernels for Convolutional State Space Models
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/convt3_structured_state_kernels_for_convolutional_state_space_models/](https://papernotes.org/ICLR2026/time_series/convt3_structured_state_kernels_for_convolutional_state_space_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=w7csRoB5CO](https://openreview.net/forum?id=w7csRoB5CO)  
 **代码**: https://github.com/voltwin-dev/ConvT3 （有）  

@@ -14,8 +14,12 @@ tags:
   - "dynamic parameter scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/one_model_for_all_tasks_leveraging_efficient_world_models_in_multi-task_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Model for All Tasks: Leveraging Efficient World Models in Multi-Task Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/one_model_for_all_tasks_leveraging_efficient_world_models_in_multi-task_planning/](https://papernotes.org/ICLR2026/reinforcement_learning/one_model_for_all_tasks_leveraging_efficient_world_models_in_multi-task_planning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.07945](https://arxiv.org/abs/2509.07945)  
 **代码**: [https://github.com/opendilab/LightZero](https://github.com/opendilab/LightZero)  

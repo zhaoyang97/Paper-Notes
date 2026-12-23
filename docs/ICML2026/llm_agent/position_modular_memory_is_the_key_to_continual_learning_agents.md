@@ -13,8 +13,12 @@ tags:
   - "巩固"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/position_modular_memory_is_the_key_to_continual_learning_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Modular Memory is the Key to Continual Learning Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/position_modular_memory_is_the_key_to_continual_learning_agents/](https://papernotes.org/ICML2026/llm_agent/position_modular_memory_is_the_key_to_continual_learning_agents/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.01761](https://arxiv.org/abs/2603.01761)  
 **代码**: 无（立场/路线图论文）  

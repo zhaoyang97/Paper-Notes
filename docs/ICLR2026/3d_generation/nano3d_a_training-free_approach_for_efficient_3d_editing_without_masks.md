@@ -15,8 +15,12 @@ tags:
   - "Dataset Construction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/nano3d_a_training-free_approach_for_efficient_3d_editing_without_masks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nano3D: A Training-Free Approach for Efficient 3D Editing Without Masks
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/nano3d_a_training-free_approach_for_efficient_3d_editing_without_masks/](https://papernotes.org/ICLR2026/3d_generation/nano3d_a_training-free_approach_for_efficient_3d_editing_without_masks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jov79sMFHn](https://openreview.net/forum?id=jov79sMFHn)  
 **代码**: 待确认  

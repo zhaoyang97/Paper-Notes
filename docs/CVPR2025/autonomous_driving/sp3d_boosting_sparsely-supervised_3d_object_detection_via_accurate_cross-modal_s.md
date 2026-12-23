@@ -13,8 +13,12 @@ tags:
   - "大多模态模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/sp3d_boosting_sparsely-supervised_3d_object_detection_via_accurate_cross-modal_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SP3D: Boosting Sparsely-Supervised 3D Object Detection via Accurate Cross-Modal Semantic Prompts
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/sp3d_boosting_sparsely-supervised_3d_object_detection_via_accurate_cross-modal_s/](https://papernotes.org/CVPR2025/autonomous_driving/sp3d_boosting_sparsely-supervised_3d_object_detection_via_accurate_cross-modal_s/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.06467](https://arxiv.org/abs/2503.06467)  
 **代码**: [GitHub](https://github.com/xmuqimingxia/SP3D)  

@@ -13,8 +13,12 @@ tags:
   - "分类器行空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/the_golden_subspace_where_efficiency_meets_generalization_in_continual_test-time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Golden Subspace: Where Efficiency Meets Generalization in Continual Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/the_golden_subspace_where_efficiency_meets_generalization_in_continual_test-time/](https://papernotes.org/CVPR2026/segmentation/the_golden_subspace_where_efficiency_meets_generalization_in_continual_test-time/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21928](https://arxiv.org/abs/2603.21928)  
 **代码**: [https://github.com/AIGNLAI/GOLD](https://github.com/AIGNLAI/GOLD)  

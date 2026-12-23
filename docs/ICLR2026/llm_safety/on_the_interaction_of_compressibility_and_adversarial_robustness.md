@@ -13,8 +13,12 @@ tags:
   - "低秩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Interaction of Compressibility and Adversarial Robustness
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/](https://papernotes.org/ICLR2026/llm_safety/on_the_interaction_of_compressibility_and_adversarial_robustness/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zSsNzxjWP4](https://openreview.net/forum?id=zSsNzxjWP4)  
 **代码**: https://github.com/mbarsbey/advcomp  

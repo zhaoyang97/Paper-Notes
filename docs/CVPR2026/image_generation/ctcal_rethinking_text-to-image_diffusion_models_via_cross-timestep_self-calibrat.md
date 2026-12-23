@@ -13,8 +13,12 @@ tags:
   - "组合生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ctcal_rethinking_text-to-image_diffusion_models_via_cross-timestep_self-calibrat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CTCal: Rethinking Text-to-Image Diffusion Models via Cross-Timestep Self-Calibration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ctcal_rethinking_text-to-image_diffusion_models_via_cross-timestep_self-calibrat/](https://papernotes.org/CVPR2026/image_generation/ctcal_rethinking_text-to-image_diffusion_models_via_cross-timestep_self-calibrat/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.20741](https://arxiv.org/abs/2603.20741)  
 **代码**: [https://github.com/xiefan-guo/ctcal](https://github.com/xiefan-guo/ctcal)  

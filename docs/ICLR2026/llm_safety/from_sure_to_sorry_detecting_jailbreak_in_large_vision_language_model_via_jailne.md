@@ -13,8 +13,12 @@ tags:
   - "泛化检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/from_sure_to_sorry_detecting_jailbreak_in_large_vision_language_model_via_jailne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From "Sure" to "Sorry": Detecting Jailbreak in Large Vision Language Model via JailNeurons
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/from_sure_to_sorry_detecting_jailbreak_in_large_vision_language_model_via_jailne/](https://papernotes.org/ICLR2026/llm_safety/from_sure_to_sorry_detecting_jailbreak_in_large_vision_language_model_via_jailne/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ofJaimOZBF](https://openreview.net/forum?id=ofJaimOZBF)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "聚类表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/collapse-proof_non-contrastive_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collapse-Proof Non-Contrastive Self-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/collapse-proof_non-contrastive_self-supervised_learning/](https://papernotes.org/ICML2025/self_supervised/collapse-proof_non-contrastive_self-supervised_learning/)  
 **会议**: ICML 2025
 
 **arXiv**: [2410.04959](https://arxiv.org/abs/2410.04959)

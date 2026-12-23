@@ -13,8 +13,12 @@ tags:
   - "低NFE推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/efficient_zero-shot_inpainting_with_decoupled_diffusion_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Zero-shot Inpainting with Decoupled Diffusion Guidance
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/efficient_zero-shot_inpainting_with_decoupled_diffusion_guidance/](https://papernotes.org/ICLR2026/image_generation/efficient_zero-shot_inpainting_with_decoupled_diffusion_guidance/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5F93RfQ12T](https://openreview.net/forum?id=5F93RfQ12T)  
 **代码**: https://github.com/YazidJanati/ding （有）  

@@ -13,8 +13,12 @@ tags:
   - "位姿对齐条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/cupid_generative_3d_reconstruction_via_joint_object_and_pose_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CUPID: Generative 3D Reconstruction via Joint Object and Pose Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/cupid_generative_3d_reconstruction_via_joint_object_and_pose_modeling/](https://papernotes.org/CVPR2026/3d_reconstruction/cupid_generative_3d_reconstruction_via_joint_object_and_pose_modeling/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_CUPID_Generative_3D_Reconstruction_via_Joint_Object_and_Pose_Modeling_CVPR_2026_paper.html)  
 **代码**: https://cupid3d.github.io （项目页）  

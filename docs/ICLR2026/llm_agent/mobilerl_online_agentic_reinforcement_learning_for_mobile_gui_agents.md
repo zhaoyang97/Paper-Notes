@@ -15,8 +15,12 @@ tags:
   - "奖励重塑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mobilerl_online_agentic_reinforcement_learning_for_mobile_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileRL: Online Agentic Reinforcement Learning for Mobile GUI Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mobilerl_online_agentic_reinforcement_learning_for_mobile_gui_agents/](https://papernotes.org/ICLR2026/llm_agent/mobilerl_online_agentic_reinforcement_learning_for_mobile_gui_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=C3F0G9nXhl](https://openreview.net/forum?id=C3F0G9nXhl)  
 **代码**: [https://github.com/THUDM/MobileRL](https://github.com/THUDM/MobileRL)  

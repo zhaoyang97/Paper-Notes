@@ -14,8 +14,12 @@ tags:
   - "生成式解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/planning_in_8_tokens_a_compact_discrete_tokenizer_for_latent_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Planning in 8 Tokens: A Compact Discrete Tokenizer for Latent World Model
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/planning_in_8_tokens_a_compact_discrete_tokenizer_for_latent_world_model/](https://papernotes.org/CVPR2026/model_compression/planning_in_8_tokens_a_compact_discrete_tokenizer_for_latent_world_model/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.05438](https://arxiv.org/abs/2603.05438)  
 **代码**: [kdwonn/CompACT](https://kdwonn.github.io/CompACT)  

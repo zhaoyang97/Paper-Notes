@@ -13,8 +13,12 @@ tags:
   - "persona-conditional fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/meeplelm_a_virtual_playtester_simulating_diverse_subjective_experiences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeepleLM: A Virtual Playtester Simulating Diverse Subjective Experiences
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/meeplelm_a_virtual_playtester_simulating_diverse_subjective_experiences/](https://papernotes.org/ACL2026/model_compression/meeplelm_a_virtual_playtester_simulating_diverse_subjective_experiences/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.07251](https://arxiv.org/abs/2601.07251)  
 **代码**: https://github.com/leroy9472/MeepleLM  

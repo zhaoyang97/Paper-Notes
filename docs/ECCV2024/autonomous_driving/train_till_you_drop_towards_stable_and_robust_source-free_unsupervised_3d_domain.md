@@ -13,8 +13,12 @@ tags:
   - "超参数选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/train_till_you_drop_towards_stable_and_robust_source-free_unsupervised_3d_domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Train Till You Drop: Towards Stable and Robust Source-free Unsupervised 3D Domain Adaptation
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/train_till_you_drop_towards_stable_and_robust_source-free_unsupervised_3d_domain/](https://papernotes.org/ECCV2024/autonomous_driving/train_till_you_drop_towards_stable_and_robust_source-free_unsupervised_3d_domain/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.04409](https://arxiv.org/abs/2409.04409)  
 **代码**: 有  

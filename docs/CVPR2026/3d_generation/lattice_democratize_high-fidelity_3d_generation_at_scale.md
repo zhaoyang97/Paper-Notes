@@ -13,8 +13,12 @@ tags:
   - "test-time scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/lattice_democratize_high-fidelity_3d_generation_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LATTICE: Democratize High-Fidelity 3D Generation at Scale
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/lattice_democratize_high-fidelity_3d_generation_at_scale/](https://papernotes.org/CVPR2026/3d_generation/lattice_democratize_high-fidelity_3d_generation_at_scale/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_LATTICE_Democratize_High-Fidelity_3D_Generation_at_Scale_CVPR_2026_paper.html)  
 **代码**: https://lattice3d.github.io （项目页）  

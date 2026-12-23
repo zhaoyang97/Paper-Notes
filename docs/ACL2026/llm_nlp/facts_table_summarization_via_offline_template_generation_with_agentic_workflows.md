@@ -13,8 +13,12 @@ tags:
   - "隐私合规"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/facts_table_summarization_via_offline_template_generation_with_agentic_workflows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FACTS: Table Summarization via Offline Template Generation with Agentic Workflows
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/facts_table_summarization_via_offline_template_generation_with_agentic_workflows/](https://papernotes.org/ACL2026/llm_nlp/facts_table_summarization_via_offline_template_generation_with_agentic_workflows/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.13920](https://arxiv.org/abs/2510.13920)  
 **代码**: [GitHub](https://github.com/BorealisAI/FACTS)  

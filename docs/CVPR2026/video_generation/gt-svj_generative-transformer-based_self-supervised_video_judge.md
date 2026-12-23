@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/gt-svj_generative-transformer-based_self-supervised_video_judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GT-SVJ: Generative-Transformer-Based Self-Supervised Video Judge For Efficient Video Reward Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/gt-svj_generative-transformer-based_self-supervised_video_judge/](https://papernotes.org/CVPR2026/video_generation/gt-svj_generative-transformer-based_self-supervised_video_judge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Shekhar_GT-SVJ_Generative-Transformer-Based_Self-Supervised_Video_Judge_For_Efficient_Video_Reward_Modeling_CVPR_2026_paper.html)  
 **代码**: https://huggingface.co/sasuke-ss1/GT-SVJ (有)  

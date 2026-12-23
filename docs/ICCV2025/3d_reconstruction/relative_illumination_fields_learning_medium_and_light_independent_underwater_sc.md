@@ -7,7 +7,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/relative_illumination_fields_learning_medium_and_light_independent_underwater_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relative Illumination Fields: Learning Medium and Light Independent Underwater Scenes
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/relative_illumination_fields_learning_medium_and_light_independent_underwater_sc/](https://papernotes.org/ICCV2025/3d_reconstruction/relative_illumination_fields_learning_medium_and_light_independent_underwater_sc/)  
 
 ## 元信息
 - **会议**: ICCV 2025

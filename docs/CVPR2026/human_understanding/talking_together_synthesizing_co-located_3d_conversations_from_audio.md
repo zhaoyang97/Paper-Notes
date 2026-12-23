@@ -13,8 +13,12 @@ tags:
   - "眼神交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/talking_together_synthesizing_co-located_3d_conversations_from_audio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Talking Together: Synthesizing Co-Located 3D Conversations from Audio
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/talking_together_synthesizing_co-located_3d_conversations_from_audio/](https://papernotes.org/CVPR2026/human_understanding/talking_together_synthesizing_co-located_3d_conversations_from_audio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.08674](https://arxiv.org/abs/2603.08674)  
 **代码**: 无  

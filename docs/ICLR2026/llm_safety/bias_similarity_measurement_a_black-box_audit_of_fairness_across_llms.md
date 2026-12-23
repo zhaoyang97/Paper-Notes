@@ -13,8 +13,12 @@ tags:
   - "CKA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/bias_similarity_measurement_a_black-box_audit_of_fairness_across_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bias Similarity Measurement: A Black-Box Audit of Fairness Across LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/bias_similarity_measurement_a_black-box_audit_of_fairness_across_llms/](https://papernotes.org/ICLR2026/llm_safety/bias_similarity_measurement_a_black-box_audit_of_fairness_across_llms/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EveruzAsGI](https://openreview.net/forum?id=EveruzAsGI)
 **代码**: https://github.com/HyejunJeong/bias_llm  

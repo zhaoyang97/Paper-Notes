@@ -13,8 +13,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval Heads Meet Vision: Uncovering How VLMs Locate and Extract Visual Information
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/](https://papernotes.org/NeurIPS2026/interpretability/retrieval_heads_meet_vision_uncovering_how_vlms_locate_and_extract_visual_inform/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.27417](https://arxiv.org/abs/2608.27417)  
 **领域**: 可解释性  

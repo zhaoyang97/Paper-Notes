@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/u-bench_a_comprehensive_understanding_of_u-net_through_100-variant_benchmarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U-Bench: A Comprehensive Understanding of U-Net through 100-Variant Benchmarking
 
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/u-bench_a_comprehensive_understanding_of_u-net_through_100-variant_benchmarking/](https://papernotes.org/NeurIPS2026/medical_imaging/u-bench_a_comprehensive_understanding_of_u-net_through_100-variant_benchmarking/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.07041](https://arxiv.org/abs/2510.07041)  
 **代码**: [https://github.com/FengheTan9/U-Bench](https://github.com/FengheTan9/U-Bench)  

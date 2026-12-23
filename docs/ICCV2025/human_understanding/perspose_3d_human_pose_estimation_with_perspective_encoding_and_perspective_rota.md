@@ -13,8 +13,12 @@ tags:
   - "单目"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/perspose_3d_human_pose_estimation_with_perspective_encoding_and_perspective_rota/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PersPose: 3D Human Pose Estimation with Perspective Encoding and Perspective Rotation
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/perspose_3d_human_pose_estimation_with_perspective_encoding_and_perspective_rota/](https://papernotes.org/ICCV2025/human_understanding/perspose_3d_human_pose_estimation_with_perspective_encoding_and_perspective_rota/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.17239](https://arxiv.org/abs/2508.17239)  
 **代码**: [GitHub](https://github.com/KenAdamsJoseph/PersPose)  

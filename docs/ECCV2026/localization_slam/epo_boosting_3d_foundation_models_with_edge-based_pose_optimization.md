@@ -13,8 +13,12 @@ tags:
   - "3D基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/epo_boosting_3d_foundation_models_with_edge-based_pose_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EPO: Boosting 3D Foundation Models with Edge-based Pose Optimization
 
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/epo_boosting_3d_foundation_models_with_edge-based_pose_optimization/](https://papernotes.org/ECCV2026/localization_slam/epo_boosting_3d_foundation_models_with_edge-based_pose_optimization/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00579](https://arxiv.org/abs/2607.00579)  
 **代码**: [https://github.com/mattiadurso/EPO](https://github.com/mattiadurso/EPO)  

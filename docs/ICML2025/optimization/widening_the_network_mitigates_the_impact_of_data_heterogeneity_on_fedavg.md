@@ -7,8 +7,12 @@ tags:
   - "优化/理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/widening_the_network_mitigates_the_impact_of_data_heterogeneity_on_fedavg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Widening the Network Mitigates the Impact of Data Heterogeneity on FedAvg
 
+- **网页版**: [https://papernotes.org/ICML2025/optimization/widening_the_network_mitigates_the_impact_of_data_heterogeneity_on_fedavg/](https://papernotes.org/ICML2025/optimization/widening_the_network_mitigates_the_impact_of_data_heterogeneity_on_fedavg/)
 - **会议**: ICML 2025
 - **arXiv**: [2508.12576](https://arxiv.org/abs/2508.12576)
 - **代码**: [kkhuge/ICML2025](https://github.com/kkhuge/ICML2025)

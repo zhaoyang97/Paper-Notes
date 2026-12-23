@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/babyvlm_data-efficient_pretraining_of_vlms_inspired_by_infant_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BabyVLM: Data-Efficient Pretraining of VLMs Inspired by Infant Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/babyvlm_data-efficient_pretraining_of_vlms_inspired_by_infant_learning/](https://papernotes.org/ICCV2025/multimodal_vlm/babyvlm_data-efficient_pretraining_of_vlms_inspired_by_infant_learning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.09426](https://arxiv.org/abs/2504.09426)  
 **代码**: [https://github.com/shawnking98/BabyVLM](https://github.com/shawnking98/BabyVLM) (项目主页: shawnking98.github.io/BabyVLM)  

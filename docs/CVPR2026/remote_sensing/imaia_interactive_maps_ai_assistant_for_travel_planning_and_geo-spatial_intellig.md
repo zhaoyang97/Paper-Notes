@@ -13,8 +13,12 @@ tags:
   - "模型蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/imaia_interactive_maps_ai_assistant_for_travel_planning_and_geo-spatial_intellig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMAIA: Interactive Maps AI Assistant for Travel Planning and Geo-Spatial Intelligence
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/imaia_interactive_maps_ai_assistant_for_travel_planning_and_geo-spatial_intellig/](https://papernotes.org/CVPR2026/remote_sensing/imaia_interactive_maps_ai_assistant_for_travel_planning_and_geo-spatial_intellig/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_IMAIA_Interactive_Maps_AI_Assistant_for_Travel_Planning_and_Geo-Spatial_CVPR_2026_paper.html)  
 **代码**: 无  

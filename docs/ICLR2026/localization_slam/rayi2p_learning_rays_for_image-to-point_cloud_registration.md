@@ -13,8 +13,12 @@ tags:
   - "可微位姿回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RayI2P: Learning Rays for Image-to-Point Cloud Registration
 
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/](https://papernotes.org/ICLR2026/localization_slam/rayi2p_learning_rays_for_image-to-point_cloud_registration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=arfeGsDWoq](https://openreview.net/forum?id=arfeGsDWoq)  
 **代码**: 待确认（作者承诺录用后开源）  

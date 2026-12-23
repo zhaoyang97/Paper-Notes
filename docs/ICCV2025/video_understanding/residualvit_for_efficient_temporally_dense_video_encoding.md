@@ -13,8 +13,12 @@ tags:
   - "时间密集特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/residualvit_for_efficient_temporally_dense_video_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResidualViT for Efficient Temporally Dense Video Encoding
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/residualvit_for_efficient_temporally_dense_video_encoding/](https://papernotes.org/ICCV2025/video_understanding/residualvit_for_efficient_temporally_dense_video_encoding/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.13255](https://arxiv.org/abs/2509.13255)  
 **代码**: 无  

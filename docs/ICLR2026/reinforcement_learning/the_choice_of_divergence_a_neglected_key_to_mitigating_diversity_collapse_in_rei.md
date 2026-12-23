@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/the_choice_of_divergence_a_neglected_key_to_mitigating_diversity_collapse_in_rei/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Choice of Divergence: A Neglected Key to Mitigating Diversity Collapse in Reinforcement Learning with Verifiable Reward
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/the_choice_of_divergence_a_neglected_key_to_mitigating_diversity_collapse_in_rei/](https://papernotes.org/ICLR2026/reinforcement_learning/the_choice_of_divergence_a_neglected_key_to_mitigating_diversity_collapse_in_rei/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xPEsxcO7F7](https://openreview.net/forum?id=xPEsxcO7F7)  
 **代码**: https://github.com/seamoke/DPH-RL (有)  

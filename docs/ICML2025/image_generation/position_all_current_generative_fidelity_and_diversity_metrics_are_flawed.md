@@ -13,8 +13,12 @@ tags:
   - "sanity check"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/position_all_current_generative_fidelity_and_diversity_metrics_are_flawed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: All Current Generative Fidelity and Diversity Metrics are Flawed
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/position_all_current_generative_fidelity_and_diversity_metrics_are_flawed/](https://papernotes.org/ICML2025/image_generation/position_all_current_generative_fidelity_and_diversity_metrics_are_flawed/)  
 **会议**: ICML2025  
 **arXiv**: [2505.22450](https://arxiv.org/abs/2505.22450)  
 **代码**: [vanderschaarlab/position-fidelity-diversity-metrics-flawed](https://github.com/vanderschaarlab/position-fidelity-diversity-metrics-flawed)  

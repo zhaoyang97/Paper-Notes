@@ -13,8 +13,12 @@ tags:
   - "混合专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/phased_dmd_few-step_distribution_matching_distillation_via_score_matching_within/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phased DMD: Few-step Distribution Matching Distillation via Score Matching within Subintervals
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/phased_dmd_few-step_distribution_matching_distillation_via_score_matching_within/](https://papernotes.org/CVPR2026/model_compression/phased_dmd_few-step_distribution_matching_distillation_via_score_matching_within/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Phased_DMD_Few-step_Distribution_Matching_Distillation_via_Score_Matching_within_CVPR_2026_paper.html)  
 **代码**: https://x-niper.github.io/projects/Phased-DMD/  

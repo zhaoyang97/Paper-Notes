@@ -12,8 +12,12 @@ tags:
   - "数据整理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/metarater_a_multidimensional_data_selection_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-rater: A Multi-dimensional Data Selection Method for Pre-training Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/metarater_a_multidimensional_data_selection_method/](https://papernotes.org/ACL2025/llm_pretraining/metarater_a_multidimensional_data_selection_method/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.14194](https://arxiv.org/abs/2504.14194)  
 **代码**: [https://github.com/opendatalab/Meta-rater](https://github.com/opendatalab/Meta-rater)  

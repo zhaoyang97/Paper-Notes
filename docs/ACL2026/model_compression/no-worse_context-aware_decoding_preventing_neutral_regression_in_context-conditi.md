@@ -13,8 +13,12 @@ tags:
   - "解码时适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/no-worse_context-aware_decoding_preventing_neutral_regression_in_context-conditi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No-Worse Context-Aware Decoding: Preventing Neutral Regression in Context-Conditioned Generation
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/no-worse_context-aware_decoding_preventing_neutral_regression_in_context-conditi/](https://papernotes.org/ACL2026/model_compression/no-worse_context-aware_decoding_preventing_neutral_regression_in_context-conditi/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.16686](https://arxiv.org/abs/2604.16686)  
 **代码**: [GitHub](https://github.com/CastGryff/NWCAD)  

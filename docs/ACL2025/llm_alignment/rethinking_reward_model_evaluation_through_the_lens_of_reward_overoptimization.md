@@ -13,8 +13,12 @@ tags:
   - "人类偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/rethinking_reward_model_evaluation_through_the_lens_of_reward_overoptimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Reward Model Evaluation Through the Lens of Reward Overoptimization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/rethinking_reward_model_evaluation_through_the_lens_of_reward_overoptimization/](https://papernotes.org/ACL2025/llm_alignment/rethinking_reward_model_evaluation_through_the_lens_of_reward_overoptimization/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.12763](https://arxiv.org/abs/2505.12763)  
 **代码**: 无  

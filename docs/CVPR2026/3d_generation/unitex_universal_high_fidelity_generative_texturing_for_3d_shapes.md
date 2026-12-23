@@ -13,8 +13,12 @@ tags:
   - "LoRA微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniTEX: Universal High Fidelity Generative Texturing for 3D Shapes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/](https://papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_UniTEX_Universal_High_Fidelity_Generative_Texturing_for_3D_Shapes_CVPR_2026_paper.html)  
 **代码**: https://github.com/HKUST-SAIL/UniTEX  

@@ -13,8 +13,12 @@ tags:
   - "Causal Discovery"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/exploring_neural_granger_causality_with_xlstms_unveiling_temporal_dependencies_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Neural Granger Causality with xLSTMs: Unveiling Temporal Dependencies in Complex Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/exploring_neural_granger_causality_with_xlstms_unveiling_temporal_dependencies_i/](https://papernotes.org/NeurIPS2025/time_series/exploring_neural_granger_causality_with_xlstms_unveiling_temporal_dependencies_i/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2502.09981](https://arxiv.org/abs/2502.09981)  
 **代码**: [github.com/harpoonix/GC-xLSTM](https://github.com/harpoonix/GC-xLSTM)  

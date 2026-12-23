@@ -15,8 +15,12 @@ tags:
   - "多轮精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/metaspatial_reinforcing_3d_spatial_reasoning_in_vlms_for_the_metaverse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaSpatial: Reinforcing 3D Spatial Reasoning in VLMs for the Metaverse
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/metaspatial_reinforcing_3d_spatial_reasoning_in_vlms_for_the_metaverse/](https://papernotes.org/ICLR2026/vlm_reasoning/metaspatial_reinforcing_3d_spatial_reasoning_in_vlms_for_the_metaverse/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EdQzLC0Zra](https://openreview.net/forum?id=EdQzLC0Zra)  
 **代码**: 待确认  

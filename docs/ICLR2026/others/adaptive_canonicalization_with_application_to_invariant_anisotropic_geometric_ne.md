@@ -12,8 +12,12 @@ tags:
   - "点云分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/adaptive_canonicalization_with_application_to_invariant_anisotropic_geometric_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Canonicalization with Application to Invariant Anisotropic Geometric Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/others/adaptive_canonicalization_with_application_to_invariant_anisotropic_geometric_ne/](https://papernotes.org/ICLR2026/others/adaptive_canonicalization_with_application_to_invariant_anisotropic_geometric_ne/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j2DHdrsRXI](https://openreview.net/forum?id=j2DHdrsRXI)  
 **代码**: https://github.com/ywelld/_ac  

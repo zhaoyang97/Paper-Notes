@@ -13,8 +13,12 @@ tags:
   - "Human-in-the-loop 门控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/searching_for_synergy_in_shared_workspace_human-ai_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Searching for Synergy in Shared Workspace Human-AI Collaboration
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/searching_for_synergy_in_shared_workspace_human-ai_collaboration/](https://papernotes.org/ICML2026/llm_agent/searching_for_synergy_in_shared_workspace_human-ai_collaboration/)  
 **会议**: ICML 2026 (Workshop on Human-AI Co-Creativity)  
 **arXiv**: [2606.18413](https://arxiv.org/abs/2606.18413)  
 **代码**: 论文称随 reference workflow graph 一同发布（见原文 Appendix B）  

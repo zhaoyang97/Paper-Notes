@@ -14,8 +14,12 @@ tags:
   - "embedding geometry"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/less_is_more_local_intrinsic_dimensions_of_contextual_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less is More: Local Intrinsic Dimensions of Contextual Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/less_is_more_local_intrinsic_dimensions_of_contextual_language_models/](https://papernotes.org/NeurIPS2025/llm_nlp/less_is_more_local_intrinsic_dimensions_of_contextual_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01034](https://arxiv.org/abs/2506.01034)  
 **代码**: [GitHub](https://github.com/aidos-lab/Topo_LLM_public)  

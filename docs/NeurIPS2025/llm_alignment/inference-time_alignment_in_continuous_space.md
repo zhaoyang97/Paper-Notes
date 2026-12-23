@@ -14,8 +14,12 @@ tags:
   - "reward model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/inference-time_alignment_in_continuous_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-time Alignment in Continuous Space
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/inference-time_alignment_in_continuous_space/](https://papernotes.org/NeurIPS2025/llm_alignment/inference-time_alignment_in_continuous_space/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20081](https://arxiv.org/abs/2505.20081)  
 **代码**: [GitHub](https://github.com/YigeYuan/SEA)  

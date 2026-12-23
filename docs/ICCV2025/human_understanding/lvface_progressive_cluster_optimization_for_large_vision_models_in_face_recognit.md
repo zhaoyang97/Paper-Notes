@@ -13,8 +13,12 @@ tags:
   - "margin-based loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/lvface_progressive_cluster_optimization_for_large_vision_models_in_face_recognit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LVFace: Progressive Cluster Optimization for Large Vision Models in Face Recognition
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/lvface_progressive_cluster_optimization_for_large_vision_models_in_face_recognit/](https://papernotes.org/ICCV2025/human_understanding/lvface_progressive_cluster_optimization_for_large_vision_models_in_face_recognit/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.13420](https://arxiv.org/abs/2501.13420)  
 **代码**: [https://github.com/bytedance/LVFace](https://github.com/bytedance/LVFace)  

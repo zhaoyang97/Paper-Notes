@@ -13,8 +13,12 @@ tags:
   - "robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/i-raven-x_benchmarking_generalization_and_robustness_of_analogical_and_mathemati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I-RAVEN-X: Benchmarking Generalization and Robustness of Analogical and Mathematical Reasoning in Large Language and Reasoning Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/i-raven-x_benchmarking_generalization_and_robustness_of_analogical_and_mathemati/](https://papernotes.org/NeurIPS2025/llm_reasoning/i-raven-x_benchmarking_generalization_and_robustness_of_analogical_and_mathemati/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17496](https://arxiv.org/abs/2510.17496)  
 **代码**: [GitHub](https://github.com/IBM/raven-large-language-models)  

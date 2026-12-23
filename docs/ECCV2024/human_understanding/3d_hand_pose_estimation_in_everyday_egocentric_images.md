@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Hand Pose Estimation in Everyday Egocentric Images
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/](https://papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.06583](https://arxiv.org/abs/2312.06583)  
 **代码**: [https://github.com/ap229997/wild-hands](https://github.com/ap229997/wild-hands)  

@@ -13,8 +13,12 @@ tags:
   - "几何一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/flashmesh_faster_and_better_autoregressive_mesh_synthesis_via_structured_specula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashMesh: Faster and Better Autoregressive Mesh Synthesis via Structured Speculation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/flashmesh_faster_and_better_autoregressive_mesh_synthesis_via_structured_specula/](https://papernotes.org/CVPR2026/3d_generation/flashmesh_faster_and_better_autoregressive_mesh_synthesis_via_structured_specula/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_FlashMesh_Faster_and_Better_Autoregressive_Mesh_Synthesis_via_Structured_Speculation_CVPR_2026_paper.html)  
 **代码**: 未开源（论文未给出仓库链接）  

@@ -13,8 +13,12 @@ tags:
   - "T2I"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/restoring_initial_noise_sensitivity_in_text-to-image_distillation_via_geometric_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Restoring Initial Noise Sensitivity in Text-to-Image Distillation via Geometric Alignment
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/restoring_initial_noise_sensitivity_in_text-to-image_distillation_via_geometric_/](https://papernotes.org/ICML2026/image_generation/restoring_initial_noise_sensitivity_in_text-to-image_distillation_via_geometric_/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01651](https://arxiv.org/abs/2606.01651)  
 **代码**: https://github.com/Hannah1102/GAD (有)  

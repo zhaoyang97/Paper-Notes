@@ -13,8 +13,12 @@ tags:
   - "XGBoost 条件生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/hierarchical_synthetic_tabular_data_generation_a_hybrid_top-down_and_bottom-up_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Synthetic Tabular Data Generation: A Hybrid Top-Down and Bottom-Up Framework
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/hierarchical_synthetic_tabular_data_generation_a_hybrid_top-down_and_bottom-up_f/](https://papernotes.org/ICML2026/multimodal_vlm/hierarchical_synthetic_tabular_data_generation_a_hybrid_top-down_and_bottom-up_f/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28198](https://arxiv.org/abs/2605.28198)  
 **代码**: 无  

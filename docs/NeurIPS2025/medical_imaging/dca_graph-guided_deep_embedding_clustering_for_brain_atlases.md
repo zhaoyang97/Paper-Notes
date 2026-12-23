@@ -13,8 +13,12 @@ tags:
   - "个性化分区"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/dca_graph-guided_deep_embedding_clustering_for_brain_atlases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCA: Graph-Guided Deep Embedding Clustering for Brain Atlases
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/dca_graph-guided_deep_embedding_clustering_for_brain_atlases/](https://papernotes.org/NeurIPS2025/medical_imaging/dca_graph-guided_deep_embedding_clustering_for_brain_atlases/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.01426](https://arxiv.org/abs/2509.01426)  
 **代码**: [https://github.com/ncclab-sustech/DCA](https://github.com/ncclab-sustech/DCA)  

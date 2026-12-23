@@ -13,8 +13,12 @@ tags:
   - "Bayesian loss decomposition"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/optimal_look-back_horizon_for_time_series_forecasting_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Look-back Horizon for Time Series Forecasting in Federated Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/optimal_look-back_horizon_for_time_series_forecasting_in_federated_learning/](https://papernotes.org/AAAI2026/time_series/optimal_look-back_horizon_for_time_series_forecasting_in_federated_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12791](https://arxiv.org/abs/2511.12791)  
 **代码**: 无  

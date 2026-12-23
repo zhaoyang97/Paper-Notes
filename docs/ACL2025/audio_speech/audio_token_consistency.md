@@ -13,8 +13,12 @@ tags:
   - "神经编解码语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/audio_token_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing and Mitigating Inconsistency in Discrete Audio Tokens for Neural Codec Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/audio_token_consistency/](https://papernotes.org/ACL2025/audio_speech/audio_token_consistency/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.19283](https://arxiv.org/abs/2409.19283)  
 **代码**: [https://consistencyinneuralcodec.github.io](https://consistencyinneuralcodec.github.io)  

@@ -14,8 +14,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/integration_of_deep_generative_anomaly_detection_algorithm_in_high-speed_industr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Integration of deep generative Anomaly Detection algorithm in high-speed industrial line
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/integration_of_deep_generative_anomaly_detection_algorithm_in_high-speed_industr/](https://papernotes.org/CVPR2025/object_detection/integration_of_deep_generative_anomaly_detection_algorithm_in_high-speed_industr/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.07577](https://arxiv.org/abs/2603.07577)  
 **代码**: 无（工业闭源）  

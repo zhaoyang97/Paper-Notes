@@ -13,8 +13,12 @@ tags:
   - "无穷内存优化器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/corner_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Corner Gradient Descent
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/corner_gradient_descent/](https://papernotes.org/ICLR2026/optimization/corner_gradient_descent/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nOXCfIdhD9](https://openreview.net/forum?id=nOXCfIdhD9)  
 **代码**: 论文随补充材料附 Jupyter notebook（无独立仓库）  

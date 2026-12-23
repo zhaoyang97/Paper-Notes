@@ -13,8 +13,12 @@ tags:
   - "Token合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/quept_quantized_elastic_precision_transformers_with_one-shot_calibration_for_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuEPT: Quantized Elastic Precision Transformers with One-Shot Calibration for Multi-Bit Switching
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/quept_quantized_elastic_precision_transformers_with_one-shot_calibration_for_mul/](https://papernotes.org/AAAI2026/model_compression/quept_quantized_elastic_precision_transformers_with_one-shot_calibration_for_mul/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.12609](https://arxiv.org/abs/2602.12609)  
 **代码**: [https://github.com/xuke225/QuEPT](https://github.com/xuke225/QuEPT)  

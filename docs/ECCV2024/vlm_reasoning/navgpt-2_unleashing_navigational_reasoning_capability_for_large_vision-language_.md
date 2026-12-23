@@ -13,8 +13,12 @@ tags:
   - "InstructBLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/vlm_reasoning/navgpt-2_unleashing_navigational_reasoning_capability_for_large_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NavGPT-2: Unleashing Navigational Reasoning Capability for Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ECCV2024/vlm_reasoning/navgpt-2_unleashing_navigational_reasoning_capability_for_large_vision-language_/](https://papernotes.org/ECCV2024/vlm_reasoning/navgpt-2_unleashing_navigational_reasoning_capability_for_large_vision-language_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12366](https://arxiv.org/abs/2407.12366)  
 **代码**: [GitHub](https://github.com/GengzeZhou/NavGPT-2)  

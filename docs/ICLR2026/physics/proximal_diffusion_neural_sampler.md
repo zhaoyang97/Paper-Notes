@@ -13,8 +13,12 @@ tags:
   - "路径测度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/proximal_diffusion_neural_sampler/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proximal Diffusion Neural Sampler
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/proximal_diffusion_neural_sampler/](https://papernotes.org/ICLR2026/physics/proximal_diffusion_neural_sampler/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XTHQqS7ObC](https://openreview.net/forum?id=XTHQqS7ObC)  
 **代码**: https://github.com/AlexandreGUO2001/PDNS  

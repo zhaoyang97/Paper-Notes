@@ -12,8 +12,12 @@ tags:
   - "信息论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/deconstructing_the_failure_of_ideal_noise_correction_a_three-pillar_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deconstructing the Failure of Ideal Noise Correction: A Three-Pillar Diagnosis
 
+**网页版**: [https://papernotes.org/CVPR2026/others/deconstructing_the_failure_of_ideal_noise_correction_a_three-pillar_diagnosis/](https://papernotes.org/CVPR2026/others/deconstructing_the_failure_of_ideal_noise_correction_a_three-pillar_diagnosis/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.12997](https://arxiv.org/abs/2603.12997)  
 **代码**: 待确认  

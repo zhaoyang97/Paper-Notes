@@ -13,8 +13,12 @@ tags:
   - "高性能计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/qimeng-kernel_macro-thinking_micro-coding_paradigm_for_llm-based_high-performanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QiMeng-Kernel: Macro-Thinking Micro-Coding Paradigm for LLM-Based High-Performance GPU Kernel Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/qimeng-kernel_macro-thinking_micro-coding_paradigm_for_llm-based_high-performanc/](https://papernotes.org/AAAI2026/reinforcement_learning/qimeng-kernel_macro-thinking_micro-coding_paradigm_for_llm-based_high-performanc/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.20100](https://arxiv.org/abs/2511.20100)  
 **代码**: 无（论文称模型和数据集将公开）  

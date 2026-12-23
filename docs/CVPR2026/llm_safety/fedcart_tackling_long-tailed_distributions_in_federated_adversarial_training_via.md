@@ -13,8 +13,12 @@ tags:
   - "对比特征对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fedcart_tackling_long-tailed_distributions_in_federated_adversarial_training_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedCART: Tackling Long-Tailed Distributions in Federated Adversarial Training via Classifier Refinement
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fedcart_tackling_long-tailed_distributions_in_federated_adversarial_training_via/](https://papernotes.org/CVPR2026/llm_safety/fedcart_tackling_long-tailed_distributions_in_federated_adversarial_training_via/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_FedCART_Tackling_Long-Tailed_Distributions_in_Federated_Adversarial_Training_via_Classifier_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/culture_in_a_frame_c3b_as_a_comic-based_benchmark_for_multimodal_culturally_awar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Culture In a Frame: C$^3$B as a Comic-Based Benchmark for Multimodal Culturally Awareness
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/culture_in_a_frame_c3b_as_a_comic-based_benchmark_for_multimodal_culturally_awar/](https://papernotes.org/ICLR2026/llm_evaluation/culture_in_a_frame_c3b_as_a_comic-based_benchmark_for_multimodal_culturally_awar/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jvPdTOSTVl](https://openreview.net/forum?id=jvPdTOSTVl)  
 **代码**: https://c3b-benchmark.github.io/  

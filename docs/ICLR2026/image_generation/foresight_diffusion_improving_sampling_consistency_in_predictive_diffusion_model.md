@@ -13,8 +13,12 @@ tags:
   - "视频预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/foresight_diffusion_improving_sampling_consistency_in_predictive_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foresight Diffusion: Improving Sampling Consistency in Predictive Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/foresight_diffusion_improving_sampling_consistency_in_predictive_diffusion_model/](https://papernotes.org/ICLR2026/image_generation/foresight_diffusion_improving_sampling_consistency_in_predictive_diffusion_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9WJoD0iDig](https://openreview.net/forum?id=9WJoD0iDig)  
 **领域**: 扩散模型  

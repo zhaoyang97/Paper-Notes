@@ -14,8 +14,12 @@ tags:
   - "μP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/dont_be_lazy_completep_enables_compute-efficient_deep_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Be Lazy: CompleteP Enables Compute-Efficient Deep Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/dont_be_lazy_completep_enables_compute-efficient_deep_transformers/](https://papernotes.org/NeurIPS2025/llm_nlp/dont_be_lazy_completep_enables_compute-efficient_deep_transformers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.01618](https://arxiv.org/abs/2505.01618)  
 **代码**: [https://github.com/EleutherAI/nanoGPT-mup/tree/completep](https://github.com/EleutherAI/nanoGPT-mup/tree/completep)  

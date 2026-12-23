@@ -13,8 +13,12 @@ tags:
   - "两阶段 SFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/fusar-gpt_a_spatiotemporal_feature-embedded_and_two-stage_decoupled_visual_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FUSAR-GPT: A Spatiotemporal Feature-Embedded and Two-Stage Decoupled Visual Language Model for SAR Imagery
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/fusar-gpt_a_spatiotemporal_feature-embedded_and_two-stage_decoupled_visual_langu/](https://papernotes.org/CVPR2026/remote_sensing/fusar-gpt_a_spatiotemporal_feature-embedded_and_two-stage_decoupled_visual_langu/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_FUSAR-GPT_A_Spatiotemporal_Feature-Embedded_and_Two-Stage_Decoupled_Visual_Language_Model_CVPR_2026_paper.html)  
 **代码**: 无  

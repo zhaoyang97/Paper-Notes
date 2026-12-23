@@ -12,8 +12,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/a_debiased_reconstruction-based_framework_for_training-free_detection_of_ai-gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Debiased Reconstruction-based Framework for Training-Free Detection of AI-Generated Images
 
+**网页版**: [https://papernotes.org/CVPR2026/others/a_debiased_reconstruction-based_framework_for_training-free_detection_of_ai-gene/](https://papernotes.org/CVPR2026/others/a_debiased_reconstruction-based_framework_for_training-free_detection_of_ai-gene/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_A_Debiased_Reconstruction-based_Framework_for_Training-Free_Detection_of_AI-Generated_Images_CVPR_2026_paper.html)  
 **代码**: 待确认  

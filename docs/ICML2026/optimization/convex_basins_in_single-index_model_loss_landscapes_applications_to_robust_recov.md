@@ -14,8 +14,12 @@ tags:
   - "谱初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/convex_basins_in_single-index_model_loss_landscapes_applications_to_robust_recov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convex Basins in Single-Index Model Loss Landscapes: Applications to Robust Recovery under Strong Adversarial Corruption
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/convex_basins_in_single-index_model_loss_landscapes_applications_to_robust_recov/](https://papernotes.org/ICML2026/optimization/convex_basins_in_single-index_model_loss_landscapes_applications_to_robust_recov/)  
 **会议**: ICML2026  
 **arXiv**: [2605.29497](https://arxiv.org/abs/2605.29497)  
 **代码**: 无  

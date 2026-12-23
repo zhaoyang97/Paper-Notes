@@ -14,8 +14,12 @@ tags:
   - "Cayley 参数化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/efficient_orthogonal_fine-tuning_with_principal_subspace_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Orthogonal Fine-Tuning with Principal Subspace Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/efficient_orthogonal_fine-tuning_with_principal_subspace_adaptation/](https://papernotes.org/ICLR2026/model_compression/efficient_orthogonal_fine-tuning_with_principal_subspace_adaptation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FSHrinMArK](https://openreview.net/forum?id=FSHrinMArK)  
 **代码**: [https://github.com/fei407/PSOFT](https://github.com/fei407/PSOFT)  

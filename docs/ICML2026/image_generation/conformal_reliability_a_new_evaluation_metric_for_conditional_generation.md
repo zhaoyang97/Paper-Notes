@@ -13,8 +13,12 @@ tags:
   - "不确定性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/conformal_reliability_a_new_evaluation_metric_for_conditional_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Reliability: A New Evaluation Metric for Conditional Generation
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/conformal_reliability_a_new_evaluation_metric_for_conditional_generation/](https://papernotes.org/ICML2026/image_generation/conformal_reliability_a_new_evaluation_metric_for_conditional_generation/)  
 **会议**: ICML2026  
 **arXiv**: [2605.30807](https://arxiv.org/abs/2605.30807)  
 **代码**: https://ggc29.github.io/CReL/ (有)  

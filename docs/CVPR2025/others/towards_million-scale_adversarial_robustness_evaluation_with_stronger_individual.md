@@ -12,8 +12,12 @@ tags:
   - "损失函数设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/towards_million-scale_adversarial_robustness_evaluation_with_stronger_individual/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Million-Scale Adversarial Robustness Evaluation With Stronger Individual Attacks
 
+**网页版**: [https://papernotes.org/CVPR2025/others/towards_million-scale_adversarial_robustness_evaluation_with_stronger_individual/](https://papernotes.org/CVPR2025/others/towards_million-scale_adversarial_robustness_evaluation_with_stronger_individual/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15210](https://arxiv.org/abs/2411.15210)  
 **代码**: 无  

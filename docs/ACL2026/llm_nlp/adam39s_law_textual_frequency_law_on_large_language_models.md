@@ -13,8 +13,12 @@ tags:
   - "微调策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/adam39s_law_textual_frequency_law_on_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adam's Law: Textual Frequency Law on Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/adam39s_law_textual_frequency_law_on_large_language_models/](https://papernotes.org/ACL2026/llm_nlp/adam39s_law_textual_frequency_law_on_large_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.02176](https://arxiv.org/abs/2604.02176)  
 **代码**: [https://github.com/HongyuanLuke/frequencylaw](https://github.com/HongyuanLuke/frequencylaw)  

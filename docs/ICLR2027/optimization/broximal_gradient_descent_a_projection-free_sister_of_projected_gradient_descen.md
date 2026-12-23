@@ -13,8 +13,12 @@ tags:
   - "收敛性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Broximal Gradient Descent: A Projection-Free Sister of Projected Gradient Descent
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/](https://papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.08850](https://arxiv.org/abs/2605.08850)  
 **OpenReview**: [https://openreview.net/forum?id=qcR1vctbGZ](https://openreview.net/forum?id=qcR1vctbGZ)  

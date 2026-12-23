@@ -14,8 +14,12 @@ tags:
   - "预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/dynarend_learning_3d_dynamics_via_masked_future_rendering_for_robotic_manipulati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynaRend: Learning 3D Dynamics via Masked Future Rendering for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/dynarend_learning_3d_dynamics_via_masked_future_rendering_for_robotic_manipulati/](https://papernotes.org/NeurIPS2025/robotics/dynarend_learning_3d_dynamics_via_masked_future_rendering_for_robotic_manipulati/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24261](https://arxiv.org/abs/2510.24261)  
 **代码**: 未开源  

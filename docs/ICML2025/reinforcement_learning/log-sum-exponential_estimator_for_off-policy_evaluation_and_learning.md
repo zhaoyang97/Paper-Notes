@@ -14,8 +14,12 @@ tags:
   - "log-sum-exponential"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/log-sum-exponential_estimator_for_off-policy_evaluation_and_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Log-Sum-Exponential Estimator for Off-Policy Evaluation and Learning
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/log-sum-exponential_estimator_for_off-policy_evaluation_and_learning/](https://papernotes.org/ICML2025/reinforcement_learning/log-sum-exponential_estimator_for_off-policy_evaluation_and_learning/)  
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2506.06873](https://arxiv.org/abs/2506.06873)  
 **代码**: [GitHub](https://github.com/armin-behnamnia/lse-offpolicy-learning)  

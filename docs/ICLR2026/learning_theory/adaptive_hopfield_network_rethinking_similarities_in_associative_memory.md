@@ -13,8 +13,12 @@ tags:
   - "正确检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/adaptive_hopfield_network_rethinking_similarities_in_associative_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Hopfield Network: Rethinking Similarities in Associative Memory
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/adaptive_hopfield_network_rethinking_similarities_in_associative_memory/](https://papernotes.org/ICLR2026/learning_theory/adaptive_hopfield_network_rethinking_similarities_in_associative_memory/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HKSp4U69dy](https://openreview.net/forum?id=HKSp4U69dy)  
 **代码**: https://anonymous.4open.science/r/Adaptive-Hopfield-Network-C137/  

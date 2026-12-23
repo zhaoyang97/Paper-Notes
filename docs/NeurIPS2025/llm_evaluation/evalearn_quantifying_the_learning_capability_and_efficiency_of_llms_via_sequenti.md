@@ -13,8 +13,12 @@ tags:
   - "dynamic evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/evalearn_quantifying_the_learning_capability_and_efficiency_of_llms_via_sequenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvaLearn: Quantifying the Learning Capability and Efficiency of LLMs via Sequential Problem Solving
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/evalearn_quantifying_the_learning_capability_and_efficiency_of_llms_via_sequenti/](https://papernotes.org/NeurIPS2025/llm_evaluation/evalearn_quantifying_the_learning_capability_and_efficiency_of_llms_via_sequenti/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.02672](https://arxiv.org/abs/2506.02672)  
 **代码**: [github.com/ByteDance-Seed/EvaLearn](https://github.com/ByteDance-Seed/EvaLearn)  

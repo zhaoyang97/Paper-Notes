@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/latent_reasoning_vla_latent_thinking_and_prediction_for_vision-language-action_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Reasoning VLA: Latent Thinking and Prediction for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/latent_reasoning_vla_latent_thinking_and_prediction_for_vision-language-action_m/](https://papernotes.org/ICML2026/robotics/latent_reasoning_vla_latent_thinking_and_prediction_for_vision-language-action_m/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.01166](https://arxiv.org/abs/2602.01166)  
 **代码**: 公开 (Project Page)  

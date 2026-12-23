@@ -14,8 +14,12 @@ tags:
   - "Object-Goal"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/compassnav_steering_from_path_imitation_to_decision_understanding_in_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompassNav: Steering From Path Imitation to Decision Understanding In Navigation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/compassnav_steering_from_path_imitation_to_decision_understanding_in_navigation/](https://papernotes.org/ICLR2026/robotics/compassnav_steering_from_path_imitation_to_decision_understanding_in_navigation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eqcDckWHik](https://openreview.net/forum?id=eqcDckWHik)  
 **代码**: [https://linengcs.github.io/CompassNav](https://linengcs.github.io/CompassNav)  

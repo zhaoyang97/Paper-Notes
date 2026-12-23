@@ -13,8 +13,12 @@ tags:
   - "通用智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/vintix_ii_decision_pre-trained_transformer_is_a_scalable_in-context_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vintix II: Decision Pre-Trained Transformer is a Scalable In-Context Reinforcement Learner
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/vintix_ii_decision_pre-trained_transformer_is_a_scalable_in-context_reinforcemen/](https://papernotes.org/ICLR2026/reinforcement_learning/vintix_ii_decision_pre-trained_transformer_is_a_scalable_in-context_reinforcemen/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t6roJiPN6Y](https://openreview.net/forum?id=t6roJiPN6Y)  
 **代码**: 待开源（论文承诺 rebuttal 阶段向审稿人提供，并最终开源数据与代码）  

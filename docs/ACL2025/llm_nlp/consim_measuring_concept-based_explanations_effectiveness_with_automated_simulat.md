@@ -13,8 +13,12 @@ tags:
   - "解释质量度量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/consim_measuring_concept-based_explanations_effectiveness_with_automated_simulat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConSim: Measuring Concept-Based Explanations' Effectiveness with Automated Simulatability
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/consim_measuring_concept-based_explanations_effectiveness_with_automated_simulat/](https://papernotes.org/ACL2025/llm_nlp/consim_measuring_concept-based_explanations_effectiveness_with_automated_simulat/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.05855](https://arxiv.org/abs/2501.05855)  
 **代码**: [https://github.com/AnonymousConSim/ConSim](https://github.com/AnonymousConSim/ConSim)  

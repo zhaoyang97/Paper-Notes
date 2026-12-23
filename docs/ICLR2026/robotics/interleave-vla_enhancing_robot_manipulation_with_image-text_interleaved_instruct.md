@@ -13,8 +13,12 @@ tags:
   - "Open X-Embodiment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/interleave-vla_enhancing_robot_manipulation_with_image-text_interleaved_instruct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interleave-VLA: Enhancing Robot Manipulation with Image-Text Interleaved Instructions
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/interleave-vla_enhancing_robot_manipulation_with_image-text_interleaved_instruct/](https://papernotes.org/ICLR2026/robotics/interleave-vla_enhancing_robot_manipulation_with_image-text_interleaved_instruct/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ULTWUuGhC3](https://openreview.net/forum?id=ULTWUuGhC3)  
 **代码**: 项目主页开源（210k episodes 数据集 + 代码）  

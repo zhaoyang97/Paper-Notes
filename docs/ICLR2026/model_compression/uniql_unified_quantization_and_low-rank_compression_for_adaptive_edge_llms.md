@@ -13,8 +13,12 @@ tags:
   - "状态空间模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/uniql_unified_quantization_and_low-rank_compression_for_adaptive_edge_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniQL: Unified Quantization and Low-Rank Compression for Adaptive Edge LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/uniql_unified_quantization_and_low-rank_compression_for_adaptive_edge_llms/](https://papernotes.org/ICLR2026/model_compression/uniql_unified_quantization_and_low-rank_compression_for_adaptive_edge_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iOGu4wtDTF](https://openreview.net/forum?id=iOGu4wtDTF)  
 **代码**: https://github.com/enyac-group/UniQL (待开源)  

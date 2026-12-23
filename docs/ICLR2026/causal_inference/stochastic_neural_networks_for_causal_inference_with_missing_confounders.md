@@ -13,8 +13,12 @@ tags:
   - "模型可识别性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/stochastic_neural_networks_for_causal_inference_with_missing_confounders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Neural Networks for Causal Inference with Missing Confounders
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/stochastic_neural_networks_for_causal_inference_with_missing_confounders/](https://papernotes.org/ICLR2026/causal_inference/stochastic_neural_networks_for_causal_inference_with_missing_confounders/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1tTs2gZAJN](https://openreview.net/forum?id=1tTs2gZAJN)  
 **代码**: https://github.com/nixay/Stochastic-Neural-Networks-for-Causal-Inference-with-Missing-Confounders  

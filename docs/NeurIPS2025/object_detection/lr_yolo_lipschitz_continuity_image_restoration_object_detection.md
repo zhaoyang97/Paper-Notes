@@ -13,8 +13,12 @@ tags:
   - "正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/lr_yolo_lipschitz_continuity_image_restoration_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delving into Cascaded Instability: A Lipschitz Continuity View on Image Restoration and Object Detection Synergy
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/lr_yolo_lipschitz_continuity_image_restoration_object_detection/](https://papernotes.org/NeurIPS2025/object_detection/lr_yolo_lipschitz_continuity_image_restoration_object_detection/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24232](https://arxiv.org/abs/2510.24232)  
 **代码**: [https://github.com/diasuki/LR-YOLO](https://github.com/diasuki/LR-YOLO)  

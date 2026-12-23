@@ -12,8 +12,12 @@ tags:
   - "重参数化采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/negative_binomial_variational_autoencoders_for_overdispersed_latent_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Negative Binomial Variational Autoencoders for Overdispersed Latent Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/others/negative_binomial_variational_autoencoders_for_overdispersed_latent_modeling/](https://papernotes.org/CVPR2026/others/negative_binomial_variational_autoencoders_for_overdispersed_latent_modeling/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Negative_Binomial_Variational_Autoencoders_for_Overdispersed_Latent_Modeling_CVPR_2026_paper.html)  
 **代码**: https://github.com/co234/NegBio-VAE  

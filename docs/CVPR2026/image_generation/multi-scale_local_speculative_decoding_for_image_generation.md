@@ -13,8 +13,12 @@ tags:
   - "并行解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/multi-scale_local_speculative_decoding_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Scale Local Speculative Decoding for Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/multi-scale_local_speculative_decoding_for_image_generation/](https://papernotes.org/CVPR2026/image_generation/multi-scale_local_speculative_decoding_for_image_generation/)  
 **会议**: CVPR2026  
 **arXiv**: [2601.05149](https://arxiv.org/abs/2601.05149)  
 **代码**: https://qualcomm-ai-research.github.io/mulo-sd-webpage/ (项目页)  

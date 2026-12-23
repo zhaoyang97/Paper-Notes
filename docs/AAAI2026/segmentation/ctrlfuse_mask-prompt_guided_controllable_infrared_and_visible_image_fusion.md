@@ -13,8 +13,12 @@ tags:
   - "图像分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/ctrlfuse_mask-prompt_guided_controllable_infrared_and_visible_image_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CtrlFuse: Mask-Prompt Guided Controllable Infrared and Visible Image Fusion
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/ctrlfuse_mask-prompt_guided_controllable_infrared_and_visible_image_fusion/](https://papernotes.org/AAAI2026/segmentation/ctrlfuse_mask-prompt_guided_controllable_infrared_and_visible_image_fusion/)  
 **会议**: AAAI2026  
 **arXiv**: [2601.08619](https://arxiv.org/abs/2601.08619)  
 **代码**: [Sevryy/CtrlFuse](https://github.com/Sevryy/CtrlFuse)  

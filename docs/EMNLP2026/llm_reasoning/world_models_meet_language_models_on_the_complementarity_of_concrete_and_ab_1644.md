@@ -13,8 +13,12 @@ tags:
   - "特权信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/world_models_meet_language_models_on_the_complementarity_of_concrete_and_ab_1644/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World Models Meet Language Models: On the Complementarity of Concrete and Abstract Reasoning
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/world_models_meet_language_models_on_the_complementarity_of_concrete_and_ab_1644/](https://papernotes.org/EMNLP2026/llm_reasoning/world_models_meet_language_models_on_the_complementarity_of_concrete_and_ab_1644/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1644/)  
 **代码**: [https://github.com/yczhou001/PF-OPSD](https://github.com/yczhou001/PF-OPSD)  

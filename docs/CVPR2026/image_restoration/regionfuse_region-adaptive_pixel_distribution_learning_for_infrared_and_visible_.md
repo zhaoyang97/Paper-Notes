@@ -13,8 +13,12 @@ tags:
   - "动态融合权重"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/regionfuse_region-adaptive_pixel_distribution_learning_for_infrared_and_visible_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RegionFuse: Region-Adaptive Pixel Distribution Learning for Infrared and Visible Image Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/regionfuse_region-adaptive_pixel_distribution_learning_for_infrared_and_visible_/](https://papernotes.org/CVPR2026/image_restoration/regionfuse_region-adaptive_pixel_distribution_learning_for_infrared_and_visible_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_RegionFuse_Region-Adaptive_Pixel_Distribution_Learning_for_Infrared_and_Visible_Image_CVPR_2026_paper.html)  
 **代码**: https://github.com/DarkIceField/RegionFuse （有）  

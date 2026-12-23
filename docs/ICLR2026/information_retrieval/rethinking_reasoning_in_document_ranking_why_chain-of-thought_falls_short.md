@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/rethinking_reasoning_in_document_ranking_why_chain-of-thought_falls_short/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Reasoning in Document Ranking: Why Chain-of-Thought Falls Short
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/rethinking_reasoning_in_document_ranking_why_chain-of-thought_falls_short/](https://papernotes.org/ICLR2026/information_retrieval/rethinking_reasoning_in_document_ranking_why_chain-of-thought_falls_short/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=txmqENuRcc](https://openreview.net/forum?id=txmqENuRcc)  
 **代码**: https://github.com/EIT-NLP/Direct-Rank  

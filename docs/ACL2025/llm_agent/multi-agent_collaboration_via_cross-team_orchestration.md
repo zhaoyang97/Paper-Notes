@@ -13,8 +13,12 @@ tags:
   - "故事生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Collaboration via Cross-Team Orchestration
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/](https://papernotes.org/ACL2025/llm_agent/multi-agent_collaboration_via_cross-team_orchestration/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.08979](https://arxiv.org/abs/2406.08979)  
 **代码**: [GitHub](https://github.com/OpenBMB/ChatDev/tree/macnet)  

@@ -13,8 +13,12 @@ tags:
   - "自适应攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/keep_it_real_challenges_in_attacking_compression-based_adversarial_purification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Keep It Real: Challenges in Attacking Compression-Based Adversarial Purification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/keep_it_real_challenges_in_attacking_compression-based_adversarial_purification/](https://papernotes.org/NeurIPS2025/llm_safety/keep_it_real_challenges_in_attacking_compression-based_adversarial_purification/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.05489](https://arxiv.org/abs/2508.05489)  
 **代码**: 无  

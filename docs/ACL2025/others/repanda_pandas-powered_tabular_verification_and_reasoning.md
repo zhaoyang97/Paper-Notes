@@ -13,8 +13,12 @@ tags:
   - "OOD泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/repanda_pandas-powered_tabular_verification_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RePanda: Pandas-powered Tabular Verification and Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/others/repanda_pandas-powered_tabular_verification_and_reasoning/](https://papernotes.org/ACL2025/others/repanda_pandas-powered_tabular_verification_and_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.11921](https://arxiv.org/abs/2503.11921)  
 **代码**: [datasets/AtoosaChegini/PanTabFact](https://huggingface.co/datasets/AtoosaChegini/PanTabFact)  

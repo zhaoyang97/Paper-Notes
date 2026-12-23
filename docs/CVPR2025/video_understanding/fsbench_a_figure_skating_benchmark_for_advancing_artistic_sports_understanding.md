@@ -13,8 +13,12 @@ tags:
   - "动作质量评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/fsbench_a_figure_skating_benchmark_for_advancing_artistic_sports_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSBench: A Figure Skating Benchmark for Advancing Artistic Sports Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/fsbench_a_figure_skating_benchmark_for_advancing_artistic_sports_understanding/](https://papernotes.org/CVPR2025/video_understanding/fsbench_a_figure_skating_benchmark_for_advancing_artistic_sports_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.19514](https://arxiv.org/abs/2504.19514)  
 **代码**: 无（数据集可获取）  

@@ -13,8 +13,12 @@ tags:
   - "AI for Science"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/geo-expert_towards_expert-level_geological_reasoning_via_parameter-efficient_fin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geo-Expert: 用 LoRA 把 8B 模型微调成专家级地质推理 LLM
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/geo-expert_towards_expert-level_geological_reasoning_via_parameter-efficient_fin/](https://papernotes.org/ICML2026/model_compression/geo-expert_towards_expert-level_geological_reasoning_via_parameter-efficient_fin/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24844](https://arxiv.org/abs/2605.24844)  
 **代码**: 论文未提供  

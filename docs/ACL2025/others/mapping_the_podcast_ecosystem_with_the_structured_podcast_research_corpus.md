@@ -13,8 +13,12 @@ tags:
   - "集体注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/mapping_the_podcast_ecosystem_with_the_structured_podcast_research_corpus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping the Podcast Ecosystem with the Structured Podcast Research Corpus
 
+**网页版**: [https://papernotes.org/ACL2025/others/mapping_the_podcast_ecosystem_with_the_structured_podcast_research_corpus/](https://papernotes.org/ACL2025/others/mapping_the_podcast_ecosystem_with_the_structured_podcast_research_corpus/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.07892](https://arxiv.org/abs/2411.07892)  
 **代码**: [https://github.com/blitt2018/SPoRC_data](https://github.com/blitt2018/SPoRC_data)  

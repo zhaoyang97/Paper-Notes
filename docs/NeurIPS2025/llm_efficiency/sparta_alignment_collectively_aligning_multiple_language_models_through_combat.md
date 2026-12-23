@@ -13,8 +13,12 @@ tags:
   - "自我对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/sparta_alignment_collectively_aligning_multiple_language_models_through_combat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPARTA Alignment: Collectively Aligning Multiple Language Models through Combat
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/sparta_alignment_collectively_aligning_multiple_language_models_through_combat/](https://papernotes.org/NeurIPS2025/llm_efficiency/sparta_alignment_collectively_aligning_multiple_language_models_through_combat/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04721](https://arxiv.org/abs/2506.04721)  
 **代码**: [https://github.com/yurujiang2003/sparta](https://github.com/yurujiang2003/sparta)  

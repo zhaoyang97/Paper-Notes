@@ -13,8 +13,12 @@ tags:
   - "深监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_3d_vqas_injecting_3d_spatial_priors_into_vision-language_models_for_enhan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond 3D VQAs: Injecting 3D Spatial Priors into Vision-Language Models for Enhanced Geometric Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/beyond_3d_vqas_injecting_3d_spatial_priors_into_vision-language_models_for_enhan/](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_3d_vqas_injecting_3d_spatial_priors_into_vision-language_models_for_enhan/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.30231](https://arxiv.org/abs/2605.30231)  
 **代码**: https://danielchyeh.github.io/GASP/ (项目主页)  

@@ -13,8 +13,12 @@ tags:
   - "时间序列预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/eliciting_numerical_predictive_distributions_of_llms_without_auto-regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eliciting Numerical Predictive Distributions of LLMs Without Auto-Regression
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/eliciting_numerical_predictive_distributions_of_llms_without_auto-regression/](https://papernotes.org/ICLR2026/llm_nlp/eliciting_numerical_predictive_distributions_of_llms_without_auto-regression/)  
 **会议**: ICLR 2026  
 **代码**: https://github.com/kasia-kobalczyk/guess_llm  
 **领域**: LLM 数值预测 / 内部表示探测  

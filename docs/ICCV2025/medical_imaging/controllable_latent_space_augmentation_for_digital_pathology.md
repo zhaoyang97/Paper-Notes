@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/controllable_latent_space_augmentation_for_digital_pathology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Latent Space Augmentation for Digital Pathology
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/controllable_latent_space_augmentation_for_digital_pathology/](https://papernotes.org/ICCV2025/medical_imaging/controllable_latent_space_augmentation_for_digital_pathology/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.14588](https://arxiv.org/abs/2508.14588)  
 **代码**: [github.com/MICS-Lab/HistAug](https://github.com/MICS-Lab/HistAug)  

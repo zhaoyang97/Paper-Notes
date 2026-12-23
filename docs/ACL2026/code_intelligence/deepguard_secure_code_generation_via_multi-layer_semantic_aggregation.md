@@ -13,8 +13,12 @@ tags:
   - "推理引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/deepguard_secure_code_generation_via_multi-layer_semantic_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepGuard: Secure Code Generation via Multi-Layer Semantic Aggregation
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/deepguard_secure_code_generation_via_multi-layer_semantic_aggregation/](https://papernotes.org/ACL2026/code_intelligence/deepguard_secure_code_generation_via_multi-layer_semantic_aggregation/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.09089](https://arxiv.org/abs/2604.09089)  
 **代码**: [https://github.com/unknownhl/DeepGuard](https://github.com/unknownhl/DeepGuard)  

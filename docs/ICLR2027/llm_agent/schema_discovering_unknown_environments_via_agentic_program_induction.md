@@ -13,8 +13,12 @@ tags:
   - "模型预测验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/schema_discovering_unknown_environments_via_agentic_program_induction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Schema: Discovering Unknown Environments via Agentic Program Induction
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/schema_discovering_unknown_environments_via_agentic_program_induction/](https://papernotes.org/ICLR2027/llm_agent/schema_discovering_unknown_environments_via_agentic_program_induction/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39140](https://arxiv.org/abs/2609.39140)  
 **OpenReview**: [https://openreview.net/forum?id=3IWnGo30Hq](https://openreview.net/forum?id=3IWnGo30Hq)  

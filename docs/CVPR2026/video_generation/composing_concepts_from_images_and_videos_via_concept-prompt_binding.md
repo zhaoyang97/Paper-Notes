@@ -13,8 +13,12 @@ tags:
   - "时序解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/composing_concepts_from_images_and_videos_via_concept-prompt_binding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composing Concepts from Images and Videos via Concept-prompt Binding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/composing_concepts_from_images_and_videos_via_concept-prompt_binding/](https://papernotes.org/CVPR2026/video_generation/composing_concepts_from_images_and_videos_via_concept-prompt_binding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.09824](https://arxiv.org/abs/2512.09824)  
 **代码**: [项目页面](https://refkxh.github.io/BiCo_Webpage)  

@@ -13,8 +13,12 @@ tags:
   - "关系算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/learning_to_extrapolate_to_new_tasks_a_relational_approach_to_task_extrapolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Extrapolate to New Tasks: A Relational Approach to Task Extrapolation
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/learning_to_extrapolate_to_new_tasks_a_relational_approach_to_task_extrapolation/](https://papernotes.org/ICML2026/self_supervised/learning_to_extrapolate_to_new_tasks_a_relational_approach_to_task_extrapolation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30132](https://arxiv.org/abs/2605.30132)  
 **代码**: 论文提及 GitHub repository（具体链接未在正文给出）  

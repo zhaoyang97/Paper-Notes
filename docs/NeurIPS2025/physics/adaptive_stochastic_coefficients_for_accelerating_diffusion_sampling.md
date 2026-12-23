@@ -13,8 +13,12 @@ tags:
   - "few-step generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/adaptive_stochastic_coefficients_for_accelerating_diffusion_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Stochastic Coefficients for Accelerating Diffusion Sampling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/adaptive_stochastic_coefficients_for_accelerating_diffusion_sampling/](https://papernotes.org/NeurIPS2025/physics/adaptive_stochastic_coefficients_for_accelerating_diffusion_sampling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23285](https://arxiv.org/abs/2510.23285)  
 **代码**: [GitHub](https://github.com/WLU-wry02/AdaSDE)  

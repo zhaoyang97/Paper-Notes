@@ -13,8 +13,12 @@ tags:
   - "Post-processing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/demystifying_the_optimal_fair_classifier_in_multi-class_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying the Optimal Fair Classifier in Multi-Class Classification
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/demystifying_the_optimal_fair_classifier_in_multi-class_classification/](https://papernotes.org/ICML2026/llm_safety/demystifying_the_optimal_fair_classifier_in_multi-class_classification/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00656](https://arxiv.org/abs/2606.00656)  
 **代码**: 无  

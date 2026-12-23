@@ -14,8 +14,12 @@ tags:
   - "噪声鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/listen_like_a_teacher_mitigating_whisper_hallucinations_using_adaptive_layer_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Listen Like a Teacher: Mitigating Whisper Hallucinations using Adaptive Layer Attention and Knowledge Distillation
 
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/listen_like_a_teacher_mitigating_whisper_hallucinations_using_adaptive_layer_att/](https://papernotes.org/AAAI2026/hallucination/listen_like_a_teacher_mitigating_whisper_hallucinations_using_adaptive_layer_att/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.14219](https://arxiv.org/abs/2511.14219)  
 **作者**: Kumud Tripathi, Aditya Srinivas Menon, Aman Gaurav, Raj Prakash Gohil, Pankaj Wasnik  

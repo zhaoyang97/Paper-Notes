@@ -13,8 +13,12 @@ tags:
   - "LLM guardrail"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/finreporting_an_agentic_workflow_for_localized_reporting_of_cross-jurisdiction_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinReporting: An Agentic Workflow for Localized Reporting of Cross-Jurisdiction Financial Disclosures
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/finreporting_an_agentic_workflow_for_localized_reporting_of_cross-jurisdiction_f/](https://papernotes.org/ACL2026/llm_reasoning/finreporting_an_agentic_workflow_for_localized_reporting_of_cross-jurisdiction_f/)  
 **会议**: ACL2026  
 **arXiv**: [2604.05966](https://arxiv.org/abs/2604.05966)  
 **代码**: Demo: https://huggingface.co/spaces/BoomQ/FinReporting-Demo  

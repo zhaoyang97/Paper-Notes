@@ -13,8 +13,12 @@ tags:
   - "动画时间嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/spacetimepilot_generative_rendering_of_dynamic_scenes_across_space_and_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaceTimePilot: Generative Rendering of Dynamic Scenes Across Space and Time
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/spacetimepilot_generative_rendering_of_dynamic_scenes_across_space_and_time/](https://papernotes.org/CVPR2026/video_generation/spacetimepilot_generative_rendering_of_dynamic_scenes_across_space_and_time/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SpaceTimePilot_Generative_Rendering_of_Dynamic_Scenes_Across_Space_and_Time_CVPR_2026_paper.html)  
 **代码**: [项目页](https://zheninghuang.github.io/Space-Time-Pilot/)  

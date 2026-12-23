@@ -13,8 +13,12 @@ tags:
   - "拓扑感知状态管理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/graphflow_a_graph-based_workflow_management_for_efficient_llm-agent_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphFlow: A Graph-Based Workflow Management for Efficient LLM-Agent Serving
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/graphflow_a_graph-based_workflow_management_for_efficient_llm-agent_serving/](https://papernotes.org/ICML2026/llm_efficiency/graphflow_a_graph-based_workflow_management_for_efficient_llm-agent_serving/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.22566](https://arxiv.org/abs/2605.22566)  
 **代码**: 待确认  

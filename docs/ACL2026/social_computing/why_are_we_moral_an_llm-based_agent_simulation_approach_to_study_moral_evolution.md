@@ -13,8 +13,12 @@ tags:
   - "认知架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/why_are_we_moral_an_llm-based_agent_simulation_approach_to_study_moral_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Are We Moral? An LLM-based Agent Simulation Approach to Study Moral Evolution
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/why_are_we_moral_an_llm-based_agent_simulation_approach_to_study_moral_evolution/](https://papernotes.org/ACL2026/social_computing/why_are_we_moral_an_llm-based_agent_simulation_approach_to_study_moral_evolution/)  
 **会议**: ACL2026  
 **arXiv**: [2509.17703](https://arxiv.org/abs/2509.17703)  
 **代码**: https://github.com/MoralAgentSim/Simulation-Engine  

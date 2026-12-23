@@ -13,8 +13,12 @@ tags:
   - "trajectory inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/scpilot_large_language_model_reasoning_toward_automated_single-cell_analysis_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # scPilot: Large Language Model Reasoning Toward Automated Single-Cell Analysis and Discovery
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/scpilot_large_language_model_reasoning_toward_automated_single-cell_analysis_and/](https://papernotes.org/NeurIPS2025/computational_biology/scpilot_large_language_model_reasoning_toward_automated_single-cell_analysis_and/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.11609](https://arxiv.org/abs/2602.11609)  
 **代码**: [https://github.com/maitrix-org/scPilot](https://github.com/maitrix-org/scPilot)  

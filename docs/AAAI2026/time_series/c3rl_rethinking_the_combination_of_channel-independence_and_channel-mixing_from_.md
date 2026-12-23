@@ -13,8 +13,12 @@ tags:
   - "SimSiam"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/c3rl_rethinking_the_combination_of_channel-independence_and_channel-mixing_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C3RL: Rethinking the Combination of Channel-independence and Channel-mixing from Representation Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/c3rl_rethinking_the_combination_of_channel-independence_and_channel-mixing_from_/](https://papernotes.org/AAAI2026/time_series/c3rl_rethinking_the_combination_of_channel-independence_and_channel-mixing_from_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.17454](https://arxiv.org/abs/2507.17454)  
 **代码**: [https://github.com/SSMa913/NICLab-C3RL](https://github.com/SSMa913/NICLab-C3RL)  

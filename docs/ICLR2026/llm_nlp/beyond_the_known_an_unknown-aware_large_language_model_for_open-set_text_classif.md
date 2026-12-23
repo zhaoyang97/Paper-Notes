@@ -13,8 +13,12 @@ tags:
   - "自反思推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/beyond_the_known_an_unknown-aware_large_language_model_for_open-set_text_classif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Known: An Unknown-Aware Large Language Model for Open-Set Text Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/beyond_the_known_an_unknown-aware_large_language_model_for_open-set_text_classif/](https://papernotes.org/ICLR2026/llm_nlp/beyond_the_known_an_unknown-aware_large_language_model_for_open-set_text_classif/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BqLGlQF46f](https://openreview.net/forum?id=BqLGlQF46f)  
 **代码**: https://github.com/cx9941/UnLLM  

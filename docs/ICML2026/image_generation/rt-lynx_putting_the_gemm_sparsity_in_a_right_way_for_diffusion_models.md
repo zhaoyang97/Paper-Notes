@@ -13,8 +13,12 @@ tags:
   - "Sparse Tensor Core"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/rt-lynx_putting_the_gemm_sparsity_in_a_right_way_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RT-Lynx: Putting the GEMM Sparsity In a Right Way for Diffusion Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/rt-lynx_putting_the_gemm_sparsity_in_a_right_way_for_diffusion_models/](https://papernotes.org/ICML2026/image_generation/rt-lynx_putting_the_gemm_sparsity_in_a_right_way_for_diffusion_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26632](https://arxiv.org/abs/2605.26632)  
 **代码**: 待确认  

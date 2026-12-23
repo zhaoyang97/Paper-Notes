@@ -13,8 +13,12 @@ tags:
   - "细粒度保真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/interleaving_reasoning_for_better_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interleaving Reasoning for Better Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/interleaving_reasoning_for_better_text-to-image_generation/](https://papernotes.org/ICLR2026/image_generation/interleaving_reasoning_for_better_text-to-image_generation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lLNNzBQPas](https://openreview.net/forum?id=lLNNzBQPas)  
 **代码**: https://github.com/Osilly/Interleaving-Reasoning-Generation  

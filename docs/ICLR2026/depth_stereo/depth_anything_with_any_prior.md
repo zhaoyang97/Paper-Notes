@@ -13,8 +13,12 @@ tags:
   - "深度先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth Anything with Any Prior
 
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/](https://papernotes.org/ICLR2026/depth_stereo/depth_anything_with_any_prior/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IROtFft9Q4](https://openreview.net/forum?id=IROtFft9Q4)  
 **项目页**: https://prior-depth-anything.github.io/  

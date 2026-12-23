@@ -13,8 +13,12 @@ tags:
   - "Model Selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/ad-llm_benchmarking_large_language_models_for_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AD-LLM: Benchmarking Large Language Models for Anomaly Detection
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/ad-llm_benchmarking_large_language_models_for_anomaly_detection/](https://papernotes.org/ACL2025/llm_evaluation/ad-llm_benchmarking_large_language_models_for_anomaly_detection/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.11142](https://arxiv.org/abs/2412.11142)  
 **代码**: [GitHub](https://github.com/USC-FORTIS/AD-LLM)  

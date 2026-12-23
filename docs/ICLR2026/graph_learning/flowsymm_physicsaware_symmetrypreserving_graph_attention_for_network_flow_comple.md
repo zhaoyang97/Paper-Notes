@@ -14,8 +14,12 @@ tags:
   - "Tikhonov 正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/flowsymm_physicsaware_symmetrypreserving_graph_attention_for_network_flow_comple/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowSymm: Physics–Aware, Symmetry–Preserving Graph Attention for Network Flow Completion
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/flowsymm_physicsaware_symmetrypreserving_graph_attention_for_network_flow_comple/](https://papernotes.org/ICLR2026/graph_learning/flowsymm_physicsaware_symmetrypreserving_graph_attention_for_network_flow_comple/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vu1IEpdUQh](https://openreview.net/forum?id=vu1IEpdUQh)  
 **代码**: 待确认  

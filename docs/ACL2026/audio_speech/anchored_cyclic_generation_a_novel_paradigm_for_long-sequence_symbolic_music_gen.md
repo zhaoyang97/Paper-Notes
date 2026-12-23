@@ -13,8 +13,12 @@ tags:
   - "钢琴Token"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/anchored_cyclic_generation_a_novel_paradigm_for_long-sequence_symbolic_music_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchored Cyclic Generation: A Novel Paradigm for Long-Sequence Symbolic Music Generation
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/anchored_cyclic_generation_a_novel_paradigm_for_long-sequence_symbolic_music_gen/](https://papernotes.org/ACL2026/audio_speech/anchored_cyclic_generation_a_novel_paradigm_for_long-sequence_symbolic_music_gen/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05343](https://arxiv.org/abs/2604.05343)  
 **代码**: 无  

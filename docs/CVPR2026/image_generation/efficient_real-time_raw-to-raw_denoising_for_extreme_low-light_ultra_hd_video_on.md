@@ -13,8 +13,12 @@ tags:
   - "实时ISP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/efficient_real-time_raw-to-raw_denoising_for_extreme_low-light_ultra_hd_video_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Real-Time Raw-to-Raw Denoising for Extreme Low-Light Ultra HD Video on Mobile Devices
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/efficient_real-time_raw-to-raw_denoising_for_extreme_low-light_ultra_hd_video_on/](https://papernotes.org/CVPR2026/image_generation/efficient_real-time_raw-to-raw_denoising_for_extreme_low-light_ultra_hd_video_on/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pochimireddy_Efficient_Real-Time_Raw-to-Raw_Denoising_for_Extreme_Low-Light_Ultra_HD_Video_CVPR_2026_paper.html)  
 **代码**: 无（项目页见论文，未公开代码）  

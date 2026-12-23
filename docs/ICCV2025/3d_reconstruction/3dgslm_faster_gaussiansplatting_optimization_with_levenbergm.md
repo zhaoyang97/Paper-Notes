@@ -13,8 +13,12 @@ tags:
   - "二阶优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DGS-LM: Faster Gaussian-Splatting Optimization with Levenberg-Marquardt
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/](https://papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/)  
 **会议**: ICCV 2025  
 **arXiv**: [2409.12892](https://arxiv.org/abs/2409.12892)  
 **代码**: [GitHub](https://github.com/lukasHoel/3DGS-LM)  

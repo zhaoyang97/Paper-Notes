@@ -13,8 +13,12 @@ tags:
   - "MRFO 特征优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/deep_learning_based_estimation_of_blood_glucose_levels_from_multidirectional_scl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Learning Based Estimation of Blood Glucose Levels from Multidirectional Scleral Blood Vessel Imaging
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/deep_learning_based_estimation_of_blood_glucose_levels_from_multidirectional_scl/](https://papernotes.org/CVPR2025/medical_imaging/deep_learning_based_estimation_of_blood_glucose_levels_from_multidirectional_scl/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12715](https://arxiv.org/abs/2603.12715)  
 **代码**: 未开源  

@@ -13,8 +13,12 @@ tags:
   - "社交网络干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/online_minimization_of_polarization_and_disagreement_via_low-rank_matrix_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Minimization of Polarization and Disagreement via Low-Rank Matrix Bandits
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/online_minimization_of_polarization_and_disagreement_via_low-rank_matrix_bandits/](https://papernotes.org/ICLR2026/reinforcement_learning/online_minimization_of_polarization_and_disagreement_via_low-rank_matrix_bandits/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00803](https://arxiv.org/abs/2510.00803)  
 **代码**: [GitHub](https://github.com/FedericoCinus/online-min-pol)  

@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/certified_robustness_under_heterogeneous_perturbations_via_hybrid_randomized_smo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Certified Robustness under Heterogeneous Perturbations via Hybrid Randomized Smoothing
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/certified_robustness_under_heterogeneous_perturbations_via_hybrid_randomized_smo/](https://papernotes.org/ICML2026/multimodal_vlm/certified_robustness_under_heterogeneous_perturbations_via_hybrid_randomized_smo/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.12876](https://arxiv.org/abs/2605.12876)  
 **代码**: 论文未明确公开  

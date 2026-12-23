@@ -12,8 +12,12 @@ tags:
   - "Lyapunov 方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/inference_of_online_newton_methods_with_nesterovs_accelerated_sketching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference of Online Newton Methods with Nesterov's Accelerated Sketching
 
+**网页版**: [https://papernotes.org/ICML2026/others/inference_of_online_newton_methods_with_nesterovs_accelerated_sketching/](https://papernotes.org/ICML2026/others/inference_of_online_newton_methods_with_nesterovs_accelerated_sketching/)  
 **会议**: ICML2026  
 **arXiv**: [2604.23436](https://arxiv.org/abs/2604.23436)  
 **代码**: 暂无公开  

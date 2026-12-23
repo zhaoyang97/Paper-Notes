@@ -13,8 +13,12 @@ tags:
   - "朝向定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/pursuing_minimal_sufficiency_in_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pursuing Minimal Sufficiency in Spatial Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/pursuing_minimal_sufficiency_in_spatial_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/pursuing_minimal_sufficiency_in_spatial_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bZAKJwyn1n](https://openreview.net/forum?id=bZAKJwyn1n)  
 **代码**: https://github.com/gyj155/mssr  

@@ -13,8 +13,12 @@ tags:
   - "classifier-free guidance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/flow-based_conformal_prediction_for_multi-dimensional_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow-based Conformal Prediction for Multi-dimensional Time Series
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/flow-based_conformal_prediction_for_multi-dimensional_time_series/](https://papernotes.org/ICLR2026/time_series/flow-based_conformal_prediction_for_multi-dimensional_time_series/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Uv3efQiPBZ](https://openreview.net/forum?id=Uv3efQiPBZ)  
 **论文**: [OpenReview](https://openreview.net/forum?id=Uv3efQiPBZ)  

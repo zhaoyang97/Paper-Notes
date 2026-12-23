@@ -13,8 +13,12 @@ tags:
   - "BEV 检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/c-lav_conditional_latent_velocity_field_denoising_for_weather-robust_lidar_place/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-LaV: Conditional Latent Velocity Field Denoising for Weather-Robust LiDAR Place Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/c-lav_conditional_latent_velocity_field_denoising_for_weather-robust_lidar_place/](https://papernotes.org/CVPR2026/autonomous_driving/c-lav_conditional_latent_velocity_field_denoising_for_weather-robust_lidar_place/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_C-LaV_Conditional_Latent_Velocity_Field_Denoising_for_Weather-Robust_LiDAR_Place_CVPR_2026_paper.html)  
 **代码**: 未公开（论文未提供链接）  

@@ -13,8 +13,12 @@ tags:
   - "隐式消息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/cap_evaluation_of_persuasive_and_creative_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAP: Evaluation of Persuasive and Creative Image Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/cap_evaluation_of_persuasive_and_creative_image_generation/](https://papernotes.org/ICCV2025/image_generation/cap_evaluation_of_persuasive_and_creative_image_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.10426](https://arxiv.org/abs/2412.10426)  
 **代码**: [https://aysanaghazadeh.github.io/CAP/](https://aysanaghazadeh.github.io/CAP/)  

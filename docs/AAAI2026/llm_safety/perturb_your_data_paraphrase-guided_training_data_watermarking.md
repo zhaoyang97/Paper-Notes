@@ -14,8 +14,12 @@ tags:
   - "Min-K%++"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/perturb_your_data_paraphrase-guided_training_data_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perturb Your Data: Paraphrase-Guided Training Data Watermarking
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/perturb_your_data_paraphrase-guided_training_data_watermarking/](https://papernotes.org/AAAI2026/llm_safety/perturb_your_data_paraphrase-guided_training_data_watermarking/)  
 **会议**: AAAI2026  
 **arXiv**: [2512.17075](https://arxiv.org/abs/2512.17075)  
 **作者**: Pranav Shetty, Mirazul Haque, Petr Babkin, Zhiqiang Ma, Xiaomo Liu, Manuela Veloso (JPMorgan AI Research)  

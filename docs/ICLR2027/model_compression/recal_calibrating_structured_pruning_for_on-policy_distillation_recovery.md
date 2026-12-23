@@ -13,8 +13,12 @@ tags:
   - "推理模型恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCal: Calibrating Structured Pruning for On-Policy Distillation Recovery
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/](https://papernotes.org/ICLR2027/model_compression/recal_calibrating_structured_pruning_for_on-policy_distillation_recovery/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.11332](https://arxiv.org/abs/2610.11332)  
 **OpenReview**: [https://openreview.net/forum?id=zoxktKfA83](https://openreview.net/forum?id=zoxktKfA83)  

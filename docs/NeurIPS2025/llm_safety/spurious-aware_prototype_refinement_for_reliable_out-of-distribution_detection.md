@@ -13,8 +13,12 @@ tags:
   - "K-means"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/spurious-aware_prototype_refinement_for_reliable_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPROD: Spurious-Aware Prototype Refinement for Reliable Out-of-Distribution Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/spurious-aware_prototype_refinement_for_reliable_out-of-distribution_detection/](https://papernotes.org/NeurIPS2025/llm_safety/spurious-aware_prototype_refinement_for_reliable_out-of-distribution_detection/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.23881](https://arxiv.org/abs/2506.23881)  
 **代码**: 待确认  

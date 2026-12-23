@@ -13,8 +13,12 @@ tags:
   - "Textual Inversion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AID-AppEAL: Automatic Image Dataset and Algorithm for Content Appeal Enhancement and Assessment Labeling
 
+**网页版**: [https://papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/](https://papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.05546](https://arxiv.org/abs/2407.05546)  
 **代码**: [https://github.com/SherryXTChen/AID-Appeal](https://github.com/SherryXTChen/AID-Appeal)  

@@ -13,8 +13,12 @@ tags:
   - "位姿估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/geometry-aware_4d_video_generation_for_robot_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-aware 4D Video Generation for Robot Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/geometry-aware_4d_video_generation_for_robot_manipulation/](https://papernotes.org/ICLR2026/video_generation/geometry-aware_4d_video_generation_for_robot_manipulation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.01099](https://arxiv.org/abs/2507.01099)  
 **代码**: [项目主页](https://robot4dgen.github.io/)  

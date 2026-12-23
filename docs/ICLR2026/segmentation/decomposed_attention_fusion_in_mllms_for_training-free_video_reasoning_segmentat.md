@@ -14,8 +14,12 @@ tags:
   - "referring VOS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/decomposed_attention_fusion_in_mllms_for_training-free_video_reasoning_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposed Attention Fusion in MLLMs for Training-free Video Reasoning Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/decomposed_attention_fusion_in_mllms_for_training-free_video_reasoning_segmentat/](https://papernotes.org/ICLR2026/segmentation/decomposed_attention_fusion_in_mllms_for_training-free_video_reasoning_segmentat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=79SSF3ppjS](https://openreview.net/forum?id=79SSF3ppjS)  
 **代码**: [https://github.com/HYUNJS/DecAF](https://github.com/HYUNJS/DecAF)  

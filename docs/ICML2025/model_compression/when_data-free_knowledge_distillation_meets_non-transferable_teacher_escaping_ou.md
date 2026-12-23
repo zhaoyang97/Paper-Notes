@@ -12,8 +12,12 @@ tags:
   - "数据隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/when_data-free_knowledge_distillation_meets_non-transferable_teacher_escaping_ou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Data-Free Knowledge Distillation Meets Non-Transferable Teacher: Escaping Out-of-Distribution
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/when_data-free_knowledge_distillation_meets_non-transferable_teacher_escaping_ou/](https://papernotes.org/ICML2025/model_compression/when_data-free_knowledge_distillation_meets_non-transferable_teacher_escaping_ou/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.04119](https://arxiv.org/abs/2507.04119)  
 **代码**: 无  

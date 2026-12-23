@@ -13,8 +13,12 @@ tags:
   - "U-shaped架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/dico_revitalizing_convnets_for_scalable_and_efficient_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiCo: Revitalizing ConvNets for Scalable and Efficient Diffusion Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/dico_revitalizing_convnets_for_scalable_and_efficient_diffus/](https://papernotes.org/NeurIPS2025/image_generation/dico_revitalizing_convnets_for_scalable_and_efficient_diffus/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2505.11196](https://arxiv.org/abs/2505.11196)  
 **代码**: [https://github.com/shallowdream204/DiCo](https://github.com/shallowdream204/DiCo)  

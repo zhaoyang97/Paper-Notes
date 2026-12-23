@@ -13,8 +13,12 @@ tags:
   - "并行采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/learning_theory/finite-round_theory_of_discrete_diffusion_dependency_depth_and_space-time_inform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds
 
+**网页版**: [https://papernotes.org/AAAI2027/learning_theory/finite-round_theory_of_discrete_diffusion_dependency_depth_and_space-time_inform/](https://papernotes.org/AAAI2027/learning_theory/finite-round_theory_of_discrete_diffusion_dependency_depth_and_space-time_inform/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.09773](https://arxiv.org/abs/2612.09773)  
 **领域**: 学习理论  

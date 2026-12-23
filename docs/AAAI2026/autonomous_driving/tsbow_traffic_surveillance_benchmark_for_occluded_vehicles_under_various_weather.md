@@ -14,8 +14,12 @@ tags:
   - "CCTV"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/tsbow_traffic_surveillance_benchmark_for_occluded_vehicles_under_various_weather/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TSBOW: Traffic Surveillance Benchmark for Occluded Vehicles Under Various Weather Conditions
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/tsbow_traffic_surveillance_benchmark_for_occluded_vehicles_under_various_weather/](https://papernotes.org/AAAI2026/autonomous_driving/tsbow_traffic_surveillance_benchmark_for_occluded_vehicles_under_various_weather/)  
 **会议**: AAAI2026  
 **arXiv**: [2602.05414](https://arxiv.org/abs/2602.05414)  
 **代码**: [SKKUAutoLab/TSBOW](https://github.com/SKKUAutoLab/TSBOW)  

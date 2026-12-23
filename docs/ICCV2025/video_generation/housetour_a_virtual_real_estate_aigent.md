@@ -13,8 +13,12 @@ tags:
   - "3D Gaussian Splatting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HouseTour: A Virtual Real Estate A(I)gent
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/](https://papernotes.org/ICCV2025/video_generation/housetour_a_virtual_real_estate_aigent/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.18054](https://arxiv.org/abs/2510.18054)  
 **代码**: [https://house-tour.github.io/](https://house-tour.github.io/)  

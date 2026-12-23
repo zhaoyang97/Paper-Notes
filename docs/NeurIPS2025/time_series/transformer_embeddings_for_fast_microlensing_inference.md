@@ -13,8 +13,12 @@ tags:
   - "自由漂浮行星"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/transformer_embeddings_for_fast_microlensing_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformer Embeddings for Fast Microlensing Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/transformer_embeddings_for_fast_microlensing_inference/](https://papernotes.org/NeurIPS2025/time_series/transformer_embeddings_for_fast_microlensing_inference/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.11687](https://arxiv.org/abs/2512.11687)  
 **代码**: [GitHub](https://github.com/NolanSmyth/sbi_microlensing_transformers)  

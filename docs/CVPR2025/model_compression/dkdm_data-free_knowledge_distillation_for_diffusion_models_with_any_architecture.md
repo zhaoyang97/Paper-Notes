@@ -13,8 +13,12 @@ tags:
   - "生成模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/dkdm_data-free_knowledge_distillation_for_diffusion_models_with_any_architecture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DKDM: Data-Free Knowledge Distillation for Diffusion Models with Any Architecture
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/dkdm_data-free_knowledge_distillation_for_diffusion_models_with_any_architecture/](https://papernotes.org/CVPR2025/model_compression/dkdm_data-free_knowledge_distillation_for_diffusion_models_with_any_architecture/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.03550](https://arxiv.org/abs/2409.03550)  
 **代码**: [https://github.com/qianlong0502/DKDM](https://github.com/qianlong0502/DKDM)  

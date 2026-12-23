@@ -13,8 +13,12 @@ tags:
   - "RLVR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/single-stream_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single-stream Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/single-stream_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/single-stream_policy_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=b61UW62K7W](https://openreview.net/forum?id=b61UW62K7W)  
 **代码**: https://github.com/verl-project/verl-recipe/tree/main/spo  

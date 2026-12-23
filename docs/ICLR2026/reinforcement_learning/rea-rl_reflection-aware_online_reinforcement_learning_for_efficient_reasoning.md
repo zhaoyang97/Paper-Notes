@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rea-rl_reflection-aware_online_reinforcement_learning_for_efficient_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REA-RL: Reflection-Aware Online Reinforcement Learning for Efficient Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rea-rl_reflection-aware_online_reinforcement_learning_for_efficient_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/rea-rl_reflection-aware_online_reinforcement_learning_for_efficient_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.19862](https://arxiv.org/abs/2505.19862)  
 **代码**: [GitHub](https://github.com/hexuandeng/REA-RL)  

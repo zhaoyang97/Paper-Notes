@@ -13,8 +13,12 @@ tags:
   - "multi-objective optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/from_parameter_to_representation_a_closed-form_approach_for_controllable_model_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Parameter to Representation: A Closed-Form Approach for Controllable Model Merging
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/from_parameter_to_representation_a_closed-form_approach_for_controllable_model_m/](https://papernotes.org/AAAI2026/model_compression/from_parameter_to_representation_a_closed-form_approach_for_controllable_model_m/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10943](https://arxiv.org/abs/2511.10943)  
 **代码**: 无  

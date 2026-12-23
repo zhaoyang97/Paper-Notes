@@ -13,8 +13,12 @@ tags:
   - "信息泄露防护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/access_denied_inc_the_first_benchmark_environment_for_sensitivity_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Access Denied Inc: The First Benchmark Environment for Sensitivity Awareness
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/access_denied_inc_the_first_benchmark_environment_for_sensitivity_awareness/](https://papernotes.org/ACL2025/llm_evaluation/access_denied_inc_the_first_benchmark_environment_for_sensitivity_awareness/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00964](https://arxiv.org/abs/2506.00964)  
 **代码**: [GitHub](https://github.com/DrenFazlija/AccessDeniedInc)  

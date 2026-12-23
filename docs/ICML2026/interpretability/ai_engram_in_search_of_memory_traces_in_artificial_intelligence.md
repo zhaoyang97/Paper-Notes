@@ -13,8 +13,12 @@ tags:
   - "组合式遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/ai_engram_in_search_of_memory_traces_in_artificial_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI Engram: In Search of Memory Traces in Artificial Intelligence
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/ai_engram_in_search_of_memory_traces_in_artificial_intelligence/](https://papernotes.org/ICML2026/interpretability/ai_engram_in_search_of_memory_traces_in_artificial_intelligence/)  
 **会议**: ICML2026  
 **arXiv**: [2606.14997](https://arxiv.org/abs/2606.14997)  
 **代码**: https://github.com/jeakwon/ai-engram  

@@ -15,8 +15,12 @@ tags:
   - "SDXL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/k-lora_unlocking_training-free_fusion_of_any_subject_and_style_loras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # K-LoRA: Unlocking Training-Free Fusion of Any Subject and Style LoRAs
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/k-lora_unlocking_training-free_fusion_of_any_subject_and_style_loras/](https://papernotes.org/CVPR2025/image_generation/k-lora_unlocking_training-free_fusion_of_any_subject_and_style_loras/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.18461](https://arxiv.org/abs/2502.18461)  
 **代码**: [项目页](https://k-lora.github.io/K-LoRA.io/)  

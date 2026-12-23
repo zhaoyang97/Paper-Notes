@@ -13,8 +13,12 @@ tags:
   - "损失景观平滑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/mind_the_gap_removing_the_discretization_gap_in_differentiable_logic_gate_networ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: Removing the Discretization Gap in Differentiable Logic Gate Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/mind_the_gap_removing_the_discretization_gap_in_differentiable_logic_gate_networ/](https://papernotes.org/NeurIPS2025/llm_nlp/mind_the_gap_removing_the_discretization_gap_in_differentiable_logic_gate_networ/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07500](https://arxiv.org/abs/2506.07500)  
 **代码**: 待确认  

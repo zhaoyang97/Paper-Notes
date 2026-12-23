@@ -13,8 +13,12 @@ tags:
   - "两阶段剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/nüwa_mending_the_spatial_integrity_torn_by_vlm_token_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nüwa: Mending the Spatial Integrity Torn by VLM Token Pruning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/nüwa_mending_the_spatial_integrity_torn_by_vlm_token_pruning/](https://papernotes.org/ICLR2026/vlm_efficiency/nüwa_mending_the_spatial_integrity_torn_by_vlm_token_pruning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=C9yclwdquU](https://openreview.net/forum?id=C9yclwdquU)  
 **代码**: https://github.com/Man-PaperRejected/Nuwa  

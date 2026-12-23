@@ -13,8 +13,12 @@ tags:
   - "超点"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open Vocabulary 3D Scene Understanding via Geometry Guided Self-Distillation
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/](https://papernotes.org/ECCV2024/3d_understanding/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13362](https://arxiv.org/abs/2407.13362)  
 **代码**: [GitHub](https://github.com/Wang-pengfei/GGSD)  

@@ -13,8 +13,12 @@ tags:
   - "多模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llm_meets_scene_graph_can_large_language_models_understand_and_generate_scene_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Meets Scene Graph: Can Large Language Models Understand and Generate Scene Graphs?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llm_meets_scene_graph_can_large_language_models_understand_and_generate_scene_gr/](https://papernotes.org/ACL2025/llm_nlp/llm_meets_scene_graph_can_large_language_models_understand_and_generate_scene_gr/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19510](https://arxiv.org/abs/2505.19510)  
 **代码**: [GitHub](https://github.com/docworlds/tsg-bench)  

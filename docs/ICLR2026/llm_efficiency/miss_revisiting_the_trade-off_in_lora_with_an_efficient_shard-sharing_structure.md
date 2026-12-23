@@ -14,8 +14,12 @@ tags:
   - "Pareto 前沿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/miss_revisiting_the_trade-off_in_lora_with_an_efficient_shard-sharing_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MiSS: Revisiting the Trade-off in LoRA with an Efficient Shard-Sharing Structure
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/miss_revisiting_the_trade-off_in_lora_with_an_efficient_shard-sharing_structure/](https://papernotes.org/ICLR2026/llm_efficiency/miss_revisiting_the_trade-off_in_lora_with_an_efficient_shard-sharing_structure/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gohmWoUSoS](https://openreview.net/forum?id=gohmWoUSoS)  
 **代码**: [https://github.com/Joluck/MiSS](https://github.com/Joluck/MiSS)  

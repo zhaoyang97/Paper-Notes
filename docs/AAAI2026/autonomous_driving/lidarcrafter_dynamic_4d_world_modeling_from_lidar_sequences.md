@@ -12,8 +12,12 @@ tags:
   - "scene graph"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/lidarcrafter_dynamic_4d_world_modeling_from_lidar_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiDARCrafter: Dynamic 4D World Modeling from LiDAR Sequences
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/lidarcrafter_dynamic_4d_world_modeling_from_lidar_sequences/](https://papernotes.org/AAAI2026/autonomous_driving/lidarcrafter_dynamic_4d_world_modeling_from_lidar_sequences/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.03692](https://arxiv.org/abs/2508.03692)  
 **代码**: [https://github.com/worldbench/lidarcrafter](https://github.com/worldbench/lidarcrafter)  

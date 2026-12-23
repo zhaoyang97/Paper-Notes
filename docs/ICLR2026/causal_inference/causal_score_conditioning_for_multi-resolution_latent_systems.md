@@ -14,8 +14,12 @@ tags:
   - "disaster modeling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/causal_score_conditioning_for_multi-resolution_latent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Score Conditioning for Multi-Resolution Latent Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/causal_score_conditioning_for_multi-resolution_latent_systems/](https://papernotes.org/ICLR2026/causal_inference/causal_score_conditioning_for_multi-resolution_latent_systems/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=M4Z2A1jYpU](https://openreview.net/forum?id=M4Z2A1jYpU)  
 **代码**: [https://github.com/PaperSubmissionFinal/ICLR2026](https://github.com/PaperSubmissionFinal/ICLR2026)  

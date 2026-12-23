@@ -13,8 +13,12 @@ tags:
   - "MLLM 评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/iv-bench_a_benchmark_for_image-grounded_video_perception_and_reasoning_in_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IV-Bench: A Benchmark for Image-Grounded Video Perception and Reasoning in Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/iv-bench_a_benchmark_for_image-grounded_video_perception_and_reasoning_in_multim/](https://papernotes.org/ICLR2026/vlm_reasoning/iv-bench_a_benchmark_for_image-grounded_video_perception_and_reasoning_in_multim/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3di7ct0iOJ](https://openreview.net/forum?id=3di7ct0iOJ)  
 **代码**: [https://github.com/multimodal-art-projection/IV-Bench](https://github.com/multimodal-art-projection/IV-Bench)  

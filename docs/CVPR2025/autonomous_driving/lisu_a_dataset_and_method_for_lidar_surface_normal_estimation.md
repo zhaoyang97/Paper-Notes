@@ -13,8 +13,12 @@ tags:
   - "域自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/lisu_a_dataset_and_method_for_lidar_surface_normal_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiSu: A Dataset and Method for LiDAR Surface Normal Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/lisu_a_dataset_and_method_for_lidar_surface_normal_estimation/](https://papernotes.org/CVPR2025/autonomous_driving/lisu_a_dataset_and_method_for_lidar_surface_normal_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08601](https://arxiv.org/abs/2503.08601)  
 **代码**: 无  

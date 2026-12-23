@@ -13,8 +13,12 @@ tags:
   - "embodied intelligence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/grounding_3d_object_affordance_with_language_instructions_visual_observations_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding 3D Object Affordance with Language Instructions, Visual Observations and Interactions
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/grounding_3d_object_affordance_with_language_instructions_visual_observations_an/](https://papernotes.org/CVPR2025/3d_understanding/grounding_3d_object_affordance_with_language_instructions_visual_observations_an/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.04744](https://arxiv.org/abs/2504.04744)  
 **代码**: [项目页面](https://sites.google.com/view/lmaffordance3d)  

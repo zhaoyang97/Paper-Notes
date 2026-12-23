@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/time_series/va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VA-MoE: Variables-Adaptive Mixture of Experts for Incremental Weather Forecasting
 
+**网页版**: [https://papernotes.org/ICCV2025/time_series/va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting/](https://papernotes.org/ICCV2025/time_series/va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.02503](https://arxiv.org/abs/2412.02503)  
 **代码**: [https://github.com/chenhao-zju/VAMoE](https://github.com/chenhao-zju/VAMoE)  

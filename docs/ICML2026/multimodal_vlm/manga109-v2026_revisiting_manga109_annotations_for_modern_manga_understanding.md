@@ -13,8 +13,12 @@ tags:
   - "语音气泡分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/manga109-v2026_revisiting_manga109_annotations_for_modern_manga_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manga109-v2026: Revisiting Manga109 Annotations for Modern Manga Understanding
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/manga109-v2026_revisiting_manga109_annotations_for_modern_manga_understanding/](https://papernotes.org/ICML2026/multimodal_vlm/manga109-v2026_revisiting_manga109_annotations_for_modern_manga_understanding/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21182](https://arxiv.org/abs/2605.21182)  
 **代码**: 无（项目页：https://manga109.github.io/manga109-project-website/en/ ）  

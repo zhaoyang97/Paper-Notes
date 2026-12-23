@@ -13,8 +13,12 @@ tags:
   - "Camera Pose Optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/bad-gaussians_bundle_adjusted_deblur_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAD-Gaussians: Bundle Adjusted Deblur Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/bad-gaussians_bundle_adjusted_deblur_gaussian_splatting/](https://papernotes.org/ECCV2024/3d_reconstruction/bad-gaussians_bundle_adjusted_deblur_gaussian_splatting/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.11831](https://arxiv.org/abs/2403.11831)  
 **代码**: [lingzhezhao/BAD-Gaussians](https://github.com/WU-CVGL/BAD-Gaussians)  

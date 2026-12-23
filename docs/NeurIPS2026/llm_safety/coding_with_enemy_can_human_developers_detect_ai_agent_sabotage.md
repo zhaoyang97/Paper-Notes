@@ -13,8 +13,12 @@ tags:
   - "人机协同编程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coding with "Enemy": Can Human Developers Detect AI Agent Sabotage?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/](https://papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.05647](https://arxiv.org/abs/2606.05647)  
 **OpenReview**: [https://openreview.net/forum?id=4ip9zQaFI7](https://openreview.net/forum?id=4ip9zQaFI7)  

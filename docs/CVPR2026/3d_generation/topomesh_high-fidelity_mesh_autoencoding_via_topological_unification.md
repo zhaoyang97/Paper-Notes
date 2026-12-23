@@ -13,8 +13,12 @@ tags:
   - "锐利特征保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoMesh: High-Fidelity Mesh Autoencoding via Topological Unification
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/](https://papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24278](https://arxiv.org/abs/2603.24278)  
 **代码**: [项目页面](https://logan0601.github.io/projects/topomesh/index.html)  

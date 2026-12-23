@@ -14,8 +14,12 @@ tags:
   - "近端方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/gpu-friendly_and_linearly_convergent_first-order_methods_for_certifying_optimal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPU-friendly and Linearly Convergent First-order Methods for Certifying Optimal $k$-sparse GLMs
 
+**网页版**: [https://papernotes.org/ICML2025/others/gpu-friendly_and_linearly_convergent_first-order_methods_for_certifying_optimal_/](https://papernotes.org/ICML2025/others/gpu-friendly_and_linearly_convergent_first-order_methods_for_certifying_optimal_/)  
 **会议**: ICML2025  
 **arXiv**: [2603.01306](https://arxiv.org/abs/2603.01306)  
 **代码**: 待确认  

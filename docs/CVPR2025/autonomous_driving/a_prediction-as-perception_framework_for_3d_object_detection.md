@@ -14,8 +14,12 @@ tags:
   - "端到端感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/a_prediction-as-perception_framework_for_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAP: A Prediction-as-Perception Framework for 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/a_prediction-as-perception_framework_for_3d_object_detection/](https://papernotes.org/CVPR2025/autonomous_driving/a_prediction-as-perception_framework_for_3d_object_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12599](https://arxiv.org/abs/2603.12599)  
 **代码**: 无  

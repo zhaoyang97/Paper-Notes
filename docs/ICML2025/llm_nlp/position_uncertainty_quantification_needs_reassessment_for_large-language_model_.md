@@ -13,8 +13,12 @@ tags:
   - "position paper"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/position_uncertainty_quantification_needs_reassessment_for_large-language_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Uncertainty Quantification Needs Reassessment for Large-language Model Agents
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/position_uncertainty_quantification_needs_reassessment_for_large-language_model_/](https://papernotes.org/ICML2025/llm_nlp/position_uncertainty_quantification_needs_reassessment_for_large-language_model_/)  
 **会议**: ICML 2025  
 **作者**: Michael Kirchhof, Gjergji Kasneci, Enkelejda Kasneci  
 **arXiv**: [2505.22655](https://arxiv.org/abs/2505.22655)  

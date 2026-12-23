@@ -12,8 +12,12 @@ tags:
   - "AI对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/the_hot_mess_of_ai_how_does_misalignment_scale_with_model_intelligence_and_task_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Hot Mess of AI: How Does Misalignment Scale With Model Intelligence and Task Complexity?
 
+**网页版**: [https://papernotes.org/ICLR2026/others/the_hot_mess_of_ai_how_does_misalignment_scale_with_model_intelligence_and_task_/](https://papernotes.org/ICLR2026/others/the_hot_mess_of_ai_how_does_misalignment_scale_with_model_intelligence_and_task_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.23045](https://arxiv.org/abs/2601.23045)  
 **代码**: 有  

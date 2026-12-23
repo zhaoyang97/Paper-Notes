@@ -13,8 +13,12 @@ tags:
   - "MILP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/a_data-driven_model_predictive_control_framework_for_multi-aircraft_tma_routing_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Data-Driven Model Predictive Control Framework for Multi-Aircraft TMA Routing Under Travel Time Uncertainty
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/a_data-driven_model_predictive_control_framework_for_multi-aircraft_tma_routing_/](https://papernotes.org/AAAI2026/autonomous_driving/a_data-driven_model_predictive_control_framework_for_multi-aircraft_tma_routing_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.19452](https://arxiv.org/abs/2511.19452)  
 **领域**: 空中交通管理 / 终端区路径规划  

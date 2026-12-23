@@ -14,8 +14,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/floss_free_lunch_in_openvocabulary_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLOSS: Free Lunch in Open-vocabulary Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/floss_free_lunch_in_openvocabulary_semantic_segmentation/](https://papernotes.org/ICCV2025/segmentation/floss_free_lunch_in_openvocabulary_semantic_segmentation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.10487](https://arxiv.org/abs/2504.10487)  
 **代码**: [https://github.com/yasserben/FLOSS](https://github.com/yasserben/FLOSS)  

@@ -14,8 +14,12 @@ tags:
   - "长期域漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/when_and_where_to_reset_matters_for_long-term_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When and Where to Reset Matters for Long-Term Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/when_and_where_to_reset_matters_for_long-term_test-time_adaptation/](https://papernotes.org/ICLR2026/audio_speech/when_and_where_to_reset_matters_for_long-term_test-time_adaptation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.03796](https://arxiv.org/abs/2603.03796)  
 **代码**: [https://github.com/YonseiML/asr](https://github.com/YonseiML/asr)  

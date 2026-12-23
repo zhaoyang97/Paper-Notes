@@ -13,8 +13,12 @@ tags:
   - "端侧学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/study_of_training_dynamics_for_memory-constrained_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Study of Training Dynamics for Memory-Constrained Fine-Tuning (TraDy)
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/study_of_training_dynamics_for_memory-constrained_fine-tuning/](https://papernotes.org/ICLR2026/model_compression/study_of_training_dynamics_for_memory-constrained_fine-tuning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BhfIg0tuti](https://openreview.net/forum?id=BhfIg0tuti)  
 **代码**: 论文提供匿名仓库（含 training_metrics 与复现脚本）  

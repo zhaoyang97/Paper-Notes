@@ -13,8 +13,12 @@ tags:
   - "合成数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/smarteraser_remove_anything_from_images_using_masked-region_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SmartEraser: Remove Anything from Images using Masked-Region Guidance
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/smarteraser_remove_anything_from_images_using_masked-region_guidance/](https://papernotes.org/CVPR2025/segmentation/smarteraser_remove_anything_from_images_using_masked-region_guidance/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.08279](https://arxiv.org/abs/2501.08279)  
 **代码**: [项目页面](https://longtaojiang.github.io/smarteraser.github.io/)  

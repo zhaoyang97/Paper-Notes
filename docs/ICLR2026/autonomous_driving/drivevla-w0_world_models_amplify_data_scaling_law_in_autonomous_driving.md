@@ -13,8 +13,12 @@ tags:
   - "NAVSIM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/drivevla-w0_world_models_amplify_data_scaling_law_in_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveVLA-W0: World Models Amplify Data Scaling Law in Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/drivevla-w0_world_models_amplify_data_scaling_law_in_autonomous_driving/](https://papernotes.org/ICLR2026/autonomous_driving/drivevla-w0_world_models_amplify_data_scaling_law_in_autonomous_driving/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/BraveGroup/DriveVLA-W0](https://github.com/BraveGroup/DriveVLA-W0)  
 **领域**: 自动驾驶 / 端到端规划 / VLA  

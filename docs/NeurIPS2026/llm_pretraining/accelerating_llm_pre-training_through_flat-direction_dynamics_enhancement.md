@@ -13,8 +13,12 @@ tags:
   - "Hessian阻尼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating LLM Pre-Training through Flat-Direction Dynamics Enhancement
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/](https://papernotes.org/NeurIPS2026/llm_pretraining/accelerating_llm_pre-training_through_flat-direction_dynamics_enhancement/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.22681](https://arxiv.org/abs/2602.22681)  
 **OpenReview**: [https://openreview.net/forum?id=lKebtNgu8P](https://openreview.net/forum?id=lKebtNgu8P)  

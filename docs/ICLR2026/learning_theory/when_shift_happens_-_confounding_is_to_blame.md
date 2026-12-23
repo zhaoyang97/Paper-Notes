@@ -14,8 +14,12 @@ tags:
   - "协变量选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/when_shift_happens_-_confounding_is_to_blame/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Shift Happens - Confounding is to Blame
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/when_shift_happens_-_confounding_is_to_blame/](https://papernotes.org/ICLR2026/learning_theory/when_shift_happens_-_confounding_is_to_blame/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sFjxg8cyJS](https://openreview.net/forum?id=sFjxg8cyJS)  
 **代码**: https://github.com/gautam0707/Confounding_is_to_Blame  

@@ -13,8 +13,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/cognitive-uncertainty_guided_knowledge_distillation_for_accurate_classification_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cognitive-Uncertainty Guided Knowledge Distillation for Accurate Classification of Student Misconceptions
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/cognitive-uncertainty_guided_knowledge_distillation_for_accurate_classification_/](https://papernotes.org/ACL2026/model_compression/cognitive-uncertainty_guided_knowledge_distillation_for_accurate_classification_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.14752](https://arxiv.org/abs/2605.14752)  
 **代码**: https://github.com/RoschildRui/acl2026_map (有)  

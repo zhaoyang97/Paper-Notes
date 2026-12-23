@@ -13,8 +13,12 @@ tags:
   - "数据高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/twinvla_data-efficient_bimanual_manipulation_with_twin_single-arm_vision-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TwinVLA: Data-Efficient Bimanual Manipulation with Twin Single-Arm Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/twinvla_data-efficient_bimanual_manipulation_with_twin_single-arm_vision-languag/](https://papernotes.org/ICLR2026/robotics/twinvla_data-efficient_bimanual_manipulation_with_twin_single-arm_vision-languag/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.05275](https://arxiv.org/abs/2511.05275)  
 **代码**: [项目页面](https://jellyho.github.io/TwinVLA/)  

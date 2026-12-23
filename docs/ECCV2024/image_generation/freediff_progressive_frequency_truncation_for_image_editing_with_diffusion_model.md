@@ -13,8 +13,12 @@ tags:
   - "免调优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/freediff_progressive_frequency_truncation_for_image_editing_with_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeDiff: Progressive Frequency Truncation for Image Editing with Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/freediff_progressive_frequency_truncation_for_image_editing_with_diffusion_model/](https://papernotes.org/ECCV2024/image_generation/freediff_progressive_frequency_truncation_for_image_editing_with_diffusion_model/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.11895](https://arxiv.org/abs/2404.11895)  
 **代码**: [GitHub](https://github.com/Thermal-Dynamics/FreeDiff)  

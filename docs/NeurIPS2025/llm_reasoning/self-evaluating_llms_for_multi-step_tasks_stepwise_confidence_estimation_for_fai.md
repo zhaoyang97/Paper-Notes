@@ -13,8 +13,12 @@ tags:
   - "思考长度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/self-evaluating_llms_for_multi-step_tasks_stepwise_confidence_estimation_for_fai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Evaluating LLMs for Multi-Step Tasks: Stepwise Confidence Estimation for Failure Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/self-evaluating_llms_for_multi-step_tasks_stepwise_confidence_estimation_for_fai/](https://papernotes.org/NeurIPS2025/llm_reasoning/self-evaluating_llms_for_multi-step_tasks_stepwise_confidence_estimation_for_fai/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.07364](https://arxiv.org/abs/2511.07364)  
 **代码**: [GitHub](https://github.com/QwenLM/PolyMath)  

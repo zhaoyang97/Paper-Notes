@@ -13,8 +13,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Token-Level Cross-Entropy: Fréchet Distributional Post-Training for Autoregressive Image Generation
 
+**网页版**: [https://papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/](https://papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/)  
 **会议**: AAAI2027（作者自报录用）  
 **arXiv**: [2608.00562](https://arxiv.org/abs/2608.00562)  
 **代码**: [https://github.com/CVL-UESTC/FDPT-AR](https://github.com/CVL-UESTC/FDPT-AR)  

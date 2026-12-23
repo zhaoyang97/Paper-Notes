@@ -13,8 +13,12 @@ tags:
   - "扰动集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/active_view_selection_with_perturbed_gaussian_ensemble_for_tomographic_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 基于扰动高斯集合的层析成像主动视角选择
 
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/active_view_selection_with_perturbed_gaussian_ensemble_for_tomographic_reconstru/](https://papernotes.org/ECCV2026/medical_imaging/active_view_selection_with_perturbed_gaussian_ensemble_for_tomographic_reconstru/)  
 **会议**: ECCV2026  
 **arXiv**: [2603.06852](https://arxiv.org/abs/2603.06852)  
 **项目页**: [perturbed-gaussian-ensemble.cvmlgroup.web.illinois.edu](https://perturbed-gaussian-ensemble.cvmlgroup.web.illinois.edu)  

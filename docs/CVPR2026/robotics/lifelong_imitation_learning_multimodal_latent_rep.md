@@ -13,8 +13,12 @@ tags:
   - "LIBERO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/lifelong_imitation_learning_multimodal_latent_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/lifelong_imitation_learning_multimodal_latent_rep/](https://papernotes.org/CVPR2026/robotics/lifelong_imitation_learning_multimodal_latent_rep/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.10929](https://arxiv.org/abs/2603.10929)  
 **代码**: [https://github.com/yfqi/lifelong_mlr_ifa](https://github.com/yfqi/lifelong_mlr_ifa)  

@@ -13,8 +13,12 @@ tags:
   - "时空建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/video_understanding/moma_modulating_mamba_for_adapting_image_foundation_models_to_video_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoMa: Modulating Mamba for Adapting Image Foundation Models to Video Recognition
 
+**网页版**: [https://papernotes.org/ICML2025/video_understanding/moma_modulating_mamba_for_adapting_image_foundation_models_to_video_recognition/](https://papernotes.org/ICML2025/video_understanding/moma_modulating_mamba_for_adapting_image_foundation_models_to_video_recognition/)  
 **会议**: ICML2025  
 **arXiv**: [2506.23283](https://arxiv.org/abs/2506.23283)  
 **作者**: Yuhuan Yang, Chaofan Ma, Zhenjie Mao, Jiangchao Yao, Ya Zhang, Yanfeng Wang

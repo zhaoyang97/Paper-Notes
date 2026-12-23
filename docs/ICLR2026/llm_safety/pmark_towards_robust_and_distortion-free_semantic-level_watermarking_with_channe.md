@@ -13,8 +13,12 @@ tags:
   - "鲁棒性理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/pmark_towards_robust_and_distortion-free_semantic-level_watermarking_with_channe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PMark: Towards Robust and Distortion-free Semantic-level Watermarking with Channel Constraints
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/pmark_towards_robust_and_distortion-free_semantic-level_watermarking_with_channe/](https://papernotes.org/ICLR2026/llm_safety/pmark_towards_robust_and_distortion-free_semantic-level_watermarking_with_channe/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21057](https://arxiv.org/abs/2509.21057)  
 **代码**: 即将发布  

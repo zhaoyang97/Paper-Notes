@@ -13,8 +13,12 @@ tags:
   - "策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/equilibrium_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Equilibrium Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/equilibrium_language_models/](https://papernotes.org/ICLR2026/llm_efficiency/equilibrium_language_models/)  
 **会议**: ICLR 2026  
 **代码**: [Jyk-122/ELM](https://github.com/Jyk-122/ELM)  
 **领域**: LLM 高效化 / 模型压缩  

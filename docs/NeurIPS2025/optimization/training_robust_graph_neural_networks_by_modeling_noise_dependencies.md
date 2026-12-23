@@ -13,8 +13,12 @@ tags:
   - "数据生成过程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/training_robust_graph_neural_networks_by_modeling_noise_dependencies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Robust Graph Neural Networks by Modeling Noise Dependencies
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/training_robust_graph_neural_networks_by_modeling_noise_dependencies/](https://papernotes.org/NeurIPS2025/optimization/training_robust_graph_neural_networks_by_modeling_noise_dependencies/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.19670](https://arxiv.org/abs/2502.19670)  
 **代码**: [GitHub](https://github.com/yeonjun-in/torch-DA-GNN)  

@@ -13,8 +13,12 @@ tags:
   - "无标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/bootstrapping_video_semantic_segmentation_model_via_distillation-assisted_test-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrapping Video Semantic Segmentation Model via Distillation-assisted Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/bootstrapping_video_semantic_segmentation_model_via_distillation-assisted_test-t/](https://papernotes.org/CVPR2026/video_understanding/bootstrapping_video_semantic_segmentation_model_via_distillation-assisted_test-t/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.10950](https://arxiv.org/abs/2604.10950)  
 **代码**: https://github.com/jihun1998/DiTTA (有)  

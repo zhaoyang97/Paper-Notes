@@ -13,8 +13,12 @@ tags:
   - "区域级评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/picabench_how_far_are_we_from_physical_realistic_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PICABench: How Far are We from Physically Realistic Image Editing?
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/picabench_how_far_are_we_from_physical_realistic_image_editing/](https://papernotes.org/ICLR2026/image_generation/picabench_how_far_are_we_from_physical_realistic_image_editing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AWxI5xnuZB](https://openreview.net/forum?id=AWxI5xnuZB)  
 **项目页**: [https://pica-research.github.io](https://pica-research.github.io)  

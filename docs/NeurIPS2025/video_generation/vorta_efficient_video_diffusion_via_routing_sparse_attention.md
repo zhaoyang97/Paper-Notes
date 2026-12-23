@@ -12,8 +12,12 @@ tags:
   - "核心集选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/vorta_efficient_video_diffusion_via_routing_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VORTA: Efficient Video Diffusion via Routing Sparse Attention
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/vorta_efficient_video_diffusion_via_routing_sparse_attention/](https://papernotes.org/NeurIPS2025/video_generation/vorta_efficient_video_diffusion_via_routing_sparse_attention/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18809](https://arxiv.org/abs/2505.18809)  
 **代码**: [GitHub](https://github.com/wenhao728/VORTA)  

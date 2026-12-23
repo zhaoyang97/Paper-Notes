@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/probabilistic_prompt_distribution_learning_for_animal_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Prompt Distribution Learning for Animal Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/probabilistic_prompt_distribution_learning_for_animal_pose_estimation/](https://papernotes.org/CVPR2025/human_understanding/probabilistic_prompt_distribution_learning_for_animal_pose_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16120](https://arxiv.org/abs/2503.16120)  
 **代码**: [GitHub](https://github.com/Raojiyong/PPAP)  

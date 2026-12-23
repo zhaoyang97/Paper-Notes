@@ -14,8 +14,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/real-time_robot_execution_with_masked_action_chunking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Robot Execution with Masked Action Chunking
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/real-time_robot_execution_with_masked_action_chunking/](https://papernotes.org/ICLR2026/robotics/real-time_robot_execution_with_masked_action_chunking/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.20130](https://arxiv.org/abs/2601.20130)  
 **代码**: [项目页面](https://remac-robot.github.io)  

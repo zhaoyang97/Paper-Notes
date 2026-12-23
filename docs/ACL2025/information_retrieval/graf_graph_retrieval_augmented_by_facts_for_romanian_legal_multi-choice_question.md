@@ -13,8 +13,12 @@ tags:
   - "低资源NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/graf_graph_retrieval_augmented_by_facts_for_romanian_legal_multi-choice_question/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRAF: Graph Retrieval Augmented by Facts for Romanian Legal Multi-Choice Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/graf_graph_retrieval_augmented_by_facts_for_romanian_legal_multi-choice_question/](https://papernotes.org/ACL2025/information_retrieval/graf_graph_retrieval_augmented_by_facts_for_romanian_legal_multi-choice_question/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.04119](https://arxiv.org/abs/2412.04119)  
 **代码**: [github.com/craciuncg/GRAF](https://github.com/craciuncg/GRAF)  

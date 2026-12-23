@@ -13,8 +13,12 @@ tags:
   - "文本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/fast_solvers_for_discrete_diffusion_models_theory_and_applications_of_high-order/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Solvers for Discrete Diffusion Models: Theory and Applications of High-Order Algorithms
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/fast_solvers_for_discrete_diffusion_models_theory_and_applications_of_high-order/](https://papernotes.org/NeurIPS2025/image_generation/fast_solvers_for_discrete_diffusion_models_theory_and_applications_of_high-order/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.00234](https://arxiv.org/abs/2502.00234)  
 **代码**: [DiscreteFastSolver](https://github.com/yuchen-zhu-zyc/DiscreteFastSolver)  

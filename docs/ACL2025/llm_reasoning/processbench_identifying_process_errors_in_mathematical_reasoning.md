@@ -13,8 +13,12 @@ tags:
   - "可扩展监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/processbench_identifying_process_errors_in_mathematical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProcessBench: Identifying Process Errors in Mathematical Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/processbench_identifying_process_errors_in_mathematical_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/processbench_identifying_process_errors_in_mathematical_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.06559](https://arxiv.org/abs/2412.06559)  
 **代码**: [ProcessBench](https://github.com/QwenLM/ProcessBench)  

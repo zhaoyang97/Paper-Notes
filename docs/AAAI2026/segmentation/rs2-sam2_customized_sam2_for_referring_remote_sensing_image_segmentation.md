@@ -13,8 +13,12 @@ tags:
   - "密集提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/rs2-sam2_customized_sam2_for_referring_remote_sensing_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RS2-SAM2: Customized SAM2 for Referring Remote Sensing Image Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/rs2-sam2_customized_sam2_for_referring_remote_sensing_image_segmentation/](https://papernotes.org/AAAI2026/segmentation/rs2-sam2_customized_sam2_for_referring_remote_sensing_image_segmentation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.07266](https://arxiv.org/abs/2503.07266)  
 **代码**: [https://github.com/rongfu-dsb/RS2-SAM2](https://github.com/rongfu-dsb/RS2-SAM2)  

@@ -13,8 +13,12 @@ tags:
   - "跨语言分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/probing_for_reading_times/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing for Reading Times
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/probing_for_reading_times/](https://papernotes.org/ACL2026/interpretability/probing_for_reading_times/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18712](https://arxiv.org/abs/2604.18712)  
 **代码**: [GitHub](https://github.com/rycolab/llm-representations-rt)  

@@ -12,8 +12,12 @@ tags:
   - "CKA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/representational_similarity_and_model_behavior_in_multi-agent_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representational Similarity and Model Behavior in Multi-Agent Interaction
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/representational_similarity_and_model_behavior_in_multi-agent_interaction/](https://papernotes.org/ICML2026/llm_agent/representational_similarity_and_model_behavior_in_multi-agent_interaction/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07818](https://arxiv.org/abs/2606.07818)  
 **代码**: 待确认  

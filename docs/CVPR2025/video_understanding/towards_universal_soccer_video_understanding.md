@@ -13,8 +13,12 @@ tags:
   - "评论生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/towards_universal_soccer_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Universal Soccer Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/towards_universal_soccer_video_understanding/](https://papernotes.org/CVPR2025/video_understanding/towards_universal_soccer_video_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01820](https://arxiv.org/abs/2412.01820)  
 **代码**: [https://jyrao.github.io/UniSoccer/](https://jyrao.github.io/UniSoccer/)  

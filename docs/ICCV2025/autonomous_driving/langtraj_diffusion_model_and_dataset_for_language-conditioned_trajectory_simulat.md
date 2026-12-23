@@ -12,8 +12,12 @@ tags:
   - "trajectory generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/langtraj_diffusion_model_and_dataset_for_language-conditioned_trajectory_simulat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangTraj: Diffusion Model and Dataset for Language-Conditioned Trajectory Simulation
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/langtraj_diffusion_model_and_dataset_for_language-conditioned_trajectory_simulat/](https://papernotes.org/ICCV2025/autonomous_driving/langtraj_diffusion_model_and_dataset_for_language-conditioned_trajectory_simulat/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.11521](https://arxiv.org/abs/2504.11521)  
 **代码**: [项目主页](https://langtraj.github.io/)  

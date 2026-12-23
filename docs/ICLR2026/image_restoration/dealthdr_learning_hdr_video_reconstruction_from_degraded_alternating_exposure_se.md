@@ -13,8 +13,12 @@ tags:
   - "退化建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/dealthdr_learning_hdr_video_reconstruction_from_degraded_alternating_exposure_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeAltHDR: Learning HDR Video Reconstruction from Degraded Alternating Exposure Sequences
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/dealthdr_learning_hdr_video_reconstruction_from_degraded_alternating_exposure_se/](https://papernotes.org/ICLR2026/image_restoration/dealthdr_learning_hdr_video_reconstruction_from_degraded_alternating_exposure_se/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=buzIPnGxA8](https://openreview.net/forum?id=buzIPnGxA8)  
 **代码**: https://zhang-shuohao.github.io/DeAltHDR/ （有）  

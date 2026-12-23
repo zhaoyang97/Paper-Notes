@@ -12,8 +12,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/fine-grained_spatiotemporal_grounding_on_egocentric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-grained Spatiotemporal Grounding on Egocentric Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/fine-grained_spatiotemporal_grounding_on_egocentric_videos/](https://papernotes.org/ICCV2025/video_understanding/fine-grained_spatiotemporal_grounding_on_egocentric_videos/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00518](https://arxiv.org/abs/2508.00518)  
 **代码**: [https://github.com/LaVi-Lab/EgoMask](https://github.com/LaVi-Lab/EgoMask)  

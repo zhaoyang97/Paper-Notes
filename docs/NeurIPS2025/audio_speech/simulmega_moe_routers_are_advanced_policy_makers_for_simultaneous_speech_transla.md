@@ -13,8 +13,12 @@ tags:
   - "多语言翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/simulmega_moe_routers_are_advanced_policy_makers_for_simultaneous_speech_transla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimulMEGA: MoE Routers are Advanced Policy Makers for Simultaneous Speech Translation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/simulmega_moe_routers_are_advanced_policy_makers_for_simultaneous_speech_transla/](https://papernotes.org/NeurIPS2025/audio_speech/simulmega_moe_routers_are_advanced_policy_makers_for_simultaneous_speech_transla/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.01200](https://arxiv.org/abs/2509.01200)  
 **代码**: [GitHub](https://github.com/nethermanpro/simulmega)  

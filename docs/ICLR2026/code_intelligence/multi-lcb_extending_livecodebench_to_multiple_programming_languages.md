@@ -14,8 +14,12 @@ tags:
   - "Python 过拟合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/multi-lcb_extending_livecodebench_to_multiple_programming_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-LCB: Extending LiveCodeBench to Multiple Programming Languages
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/multi-lcb_extending_livecodebench_to_multiple_programming_languages/](https://papernotes.org/ICLR2026/code_intelligence/multi-lcb_extending_livecodebench_to_multiple_programming_languages/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Multi-LCB/Multi-LCB](https://github.com/Multi-LCB/Multi-LCB)  
 **领域**: 代码智能 / 代码生成评测基准  

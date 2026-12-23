@@ -13,8 +13,12 @@ tags:
   - "拓扑保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/from_reconstruction_to_decision_a_post-encoder_plug-in_adapter_for_curvilinear_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Reconstruction to Decision: A Post-Encoder Plug-in Adapter for Curvilinear Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/from_reconstruction_to_decision_a_post-encoder_plug-in_adapter_for_curvilinear_s/](https://papernotes.org/ECCV2026/medical_imaging/from_reconstruction_to_decision_a_post-encoder_plug-in_adapter_for_curvilinear_s/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.23486](https://arxiv.org/abs/2606.23486)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "hidden state"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/from_backward_spreading_to_forward_replay_revisiting_target_construction_in_llm_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Backward Spreading to Forward Replay: Revisiting Target Construction in LLM Parameter Editing
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/from_backward_spreading_to_forward_replay_revisiting_target_construction_in_llm_/](https://papernotes.org/ICML2026/llm_nlp/from_backward_spreading_to_forward_replay_revisiting_target_construction_in_llm_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00358](https://arxiv.org/abs/2605.00358)  
 **代码**: https://github.com/jugechengzi/FE (有)  

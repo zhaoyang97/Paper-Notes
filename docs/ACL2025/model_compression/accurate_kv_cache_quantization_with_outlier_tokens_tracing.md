@@ -13,8 +13,12 @@ tags:
   - "Memory Efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/accurate_kv_cache_quantization_with_outlier_tokens_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accurate KV Cache Quantization with Outlier Tokens Tracing
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/accurate_kv_cache_quantization_with_outlier_tokens_tracing/](https://papernotes.org/ACL2025/model_compression/accurate_kv_cache_quantization_with_outlier_tokens_tracing/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10938](https://arxiv.org/abs/2505.10938)  
 **代码**: [https://github.com/yisunlp/OTT](https://github.com/yisunlp/OTT)  

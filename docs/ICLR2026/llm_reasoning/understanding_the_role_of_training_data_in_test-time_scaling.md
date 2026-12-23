@@ -14,8 +14,12 @@ tags:
   - "training data selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/understanding_the_role_of_training_data_in_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Role of Training Data in Test-Time Scaling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/understanding_the_role_of_training_data_in_test-time_scaling/](https://papernotes.org/ICLR2026/llm_reasoning/understanding_the_role_of_training_data_in_test-time_scaling/)  
 **会议**: ICLR2026  
 **arXiv**: [2510.03605](https://arxiv.org/abs/2510.03605)  
 **代码**: 无  

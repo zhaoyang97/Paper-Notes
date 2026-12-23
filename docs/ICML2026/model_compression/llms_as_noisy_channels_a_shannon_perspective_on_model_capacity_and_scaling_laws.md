@@ -13,8 +13,12 @@ tags:
   - "量化退化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/llms_as_noisy_channels_a_shannon_perspective_on_model_capacity_and_scaling_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs as Noisy Channels: A Shannon Perspective on Model Capacity and Scaling Laws
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/llms_as_noisy_channels_a_shannon_perspective_on_model_capacity_and_scaling_laws/](https://papernotes.org/ICML2026/model_compression/llms_as_noisy_channels_a_shannon_perspective_on_model_capacity_and_scaling_laws/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.23901](https://arxiv.org/abs/2605.23901)  
 **代码**: 待确认  

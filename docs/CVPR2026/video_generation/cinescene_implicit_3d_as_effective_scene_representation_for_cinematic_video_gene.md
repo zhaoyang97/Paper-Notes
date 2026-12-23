@@ -13,8 +13,12 @@ tags:
   - "场景一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/cinescene_implicit_3d_as_effective_scene_representation_for_cinematic_video_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CineScene: Implicit 3D as Effective Scene Representation for Cinematic Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/cinescene_implicit_3d_as_effective_scene_representation_for_cinematic_video_gene/](https://papernotes.org/CVPR2026/video_generation/cinescene_implicit_3d_as_effective_scene_representation_for_cinematic_video_gene/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_CineScene_Implicit_3D_as_Effective_Scene_Representation_for_Cinematic_Video_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页，未开源）  

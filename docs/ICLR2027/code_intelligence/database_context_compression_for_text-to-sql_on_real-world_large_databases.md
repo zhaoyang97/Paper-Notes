@@ -13,8 +13,12 @@ tags:
   - "支持度-增益分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/database_context_compression_for_text-to-sql_on_real-world_large_databases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Database Context Compression for Text-to-SQL on Real-World Large Databases
 
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/database_context_compression_for_text-to-sql_on_real-world_large_databases/](https://papernotes.org/ICLR2027/code_intelligence/database_context_compression_for_text-to-sql_on_real-world_large_databases/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.28601](https://arxiv.org/abs/2606.28601)  
 **代码**: [https://github.com/MrBlankness/SchemaCompression](https://github.com/MrBlankness/SchemaCompression)  

@@ -13,8 +13,12 @@ tags:
   - "跨层依赖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/boa_attention-aware_post-training_quantization_without_backpropagation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoA: Attention-aware Post-training Quantization without Backpropagation
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/boa_attention-aware_post-training_quantization_without_backpropagation/](https://papernotes.org/ICML2025/model_compression/boa_attention-aware_post-training_quantization_without_backpropagation/)  
 **会议**: ICML 2025  
 **arXiv**: [2406.13474](https://arxiv.org/abs/2406.13474)  
 **代码**: [https://github.com/SamsungLabs/BoA](https://github.com/SamsungLabs/BoA)  

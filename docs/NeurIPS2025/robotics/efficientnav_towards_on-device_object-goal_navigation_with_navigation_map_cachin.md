@@ -13,8 +13,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/efficientnav_towards_on-device_object-goal_navigation_with_navigation_map_cachin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EfficientNav: Towards On-Device Object-Goal Navigation with Navigation Map Caching and Retrieval
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/efficientnav_towards_on-device_object-goal_navigation_with_navigation_map_cachin/](https://papernotes.org/NeurIPS2025/robotics/efficientnav_towards_on-device_object-goal_navigation_with_navigation_map_cachin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18546](https://arxiv.org/abs/2510.18546)  
 **代码**: [GitHub](https://github.com/PKU-SEC-Lab/EfficientNav)  

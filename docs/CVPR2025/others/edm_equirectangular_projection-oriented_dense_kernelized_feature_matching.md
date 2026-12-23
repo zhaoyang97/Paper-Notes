@@ -12,8 +12,12 @@ tags:
   - "测地线细化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/edm_equirectangular_projection-oriented_dense_kernelized_feature_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDM: Equirectangular Projection-Oriented Dense Kernelized Feature Matching
 
+**网页版**: [https://papernotes.org/CVPR2025/others/edm_equirectangular_projection-oriented_dense_kernelized_feature_matching/](https://papernotes.org/CVPR2025/others/edm_equirectangular_projection-oriented_dense_kernelized_feature_matching/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.20685](https://arxiv.org/abs/2502.20685)  
 **代码**: [https://jdk9405.github.io/EDM](https://jdk9405.github.io/EDM)  

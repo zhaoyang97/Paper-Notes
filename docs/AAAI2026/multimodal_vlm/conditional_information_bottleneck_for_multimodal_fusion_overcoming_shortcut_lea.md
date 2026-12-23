@@ -13,8 +13,12 @@ tags:
   - "条件互信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/conditional_information_bottleneck_for_multimodal_fusion_overcoming_shortcut_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional Information Bottleneck for Multimodal Fusion: Overcoming Shortcut Learning in Sarcasm Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/conditional_information_bottleneck_for_multimodal_fusion_overcoming_shortcut_lea/](https://papernotes.org/AAAI2026/multimodal_vlm/conditional_information_bottleneck_for_multimodal_fusion_overcoming_shortcut_lea/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.10644](https://arxiv.org/abs/2508.10644)  
 **代码**: [GitHub](https://github.com/sljgkjhwe/MCIB.git)  

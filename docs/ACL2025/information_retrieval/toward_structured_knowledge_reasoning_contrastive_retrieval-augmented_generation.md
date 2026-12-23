@@ -13,8 +13,12 @@ tags:
   - "Text-to-SQL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/toward_structured_knowledge_reasoning_contrastive_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Structured Knowledge Reasoning: Contrastive Retrieval-Augmented Generation on Experience
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/toward_structured_knowledge_reasoning_contrastive_retrieval-augmented_generation/](https://papernotes.org/ACL2025/information_retrieval/toward_structured_knowledge_reasoning_contrastive_retrieval-augmented_generation/)  
 **会议**: ACL 2025 Findings  
 **arXiv**: [2506.00842](https://arxiv.org/abs/2506.00842)  
 **代码**: [GitHub](https://github.com/Kuvvius/CoRE)  

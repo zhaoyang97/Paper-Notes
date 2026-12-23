@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Sparse-View 3D Reconstruction from Unconstrained Images
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/](https://papernotes.org/CVPR2026/3d_reconstruction/generalizable_sparse-view_3d_reconstruction_from_unconstrained_images/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gupta_Generalizable_Sparse-View_3D_Reconstruction_from_Unconstrained_Images_CVPR_2026_paper.html)  
 **代码**: https://genwildsplat.github.io/ （项目页）  

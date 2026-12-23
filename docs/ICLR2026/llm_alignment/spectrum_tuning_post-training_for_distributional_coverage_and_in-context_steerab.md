@@ -13,8 +13,12 @@ tags:
   - "语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/spectrum_tuning_post-training_for_distributional_coverage_and_in-context_steerab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectrum Tuning: Post-Training for Distributional Coverage and In-Context Steerability
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/spectrum_tuning_post-training_for_distributional_coverage_and_in-context_steerab/](https://papernotes.org/ICLR2026/llm_alignment/spectrum_tuning_post-training_for_distributional_coverage_and_in-context_steerab/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.06084](https://arxiv.org/abs/2510.06084)  
 **代码**: [GitHub](https://github.com/tsor13/spectrum)  

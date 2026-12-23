@@ -12,8 +12,12 @@ tags:
   - "策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/others/on_the_meta_design_of_allocation_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Meta-Design of Allocation Problems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/others/on_the_meta_design_of_allocation_problems/](https://papernotes.org/NeurIPS2026/others/on_the_meta_design_of_allocation_problems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08786](https://arxiv.org/abs/2602.08786)  
 **代码**: [https://github.com/unai-fa/relative-value-of-prediction](https://github.com/unai-fa/relative-value-of-prediction)  

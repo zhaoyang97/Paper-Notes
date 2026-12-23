@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/from_misleading_queries_to_accurate_answers_a_three-stage_fine-tuning_method_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Misleading Queries to Accurate Answers: A Three-Stage Fine-Tuning Method for LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/from_misleading_queries_to_accurate_answers_a_three-stage_fine-tuning_method_for/](https://papernotes.org/ACL2025/llm_safety/from_misleading_queries_to_accurate_answers_a_three-stage_fine-tuning_method_for/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.11277](https://arxiv.org/abs/2504.11277)  
 **代码**: [https://github.com/cong03/FMQAA](https://github.com/cong03/FMQAA)  

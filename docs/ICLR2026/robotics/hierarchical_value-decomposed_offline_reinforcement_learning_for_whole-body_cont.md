@@ -15,8 +15,12 @@ tags:
   - "不完美数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/hierarchical_value-decomposed_offline_reinforcement_learning_for_whole-body_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Value-Decomposed Offline Reinforcement Learning for Whole-Body Control
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/hierarchical_value-decomposed_offline_reinforcement_learning_for_whole-body_cont/](https://papernotes.org/ICLR2026/robotics/hierarchical_value-decomposed_offline_reinforcement_learning_for_whole-body_cont/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eSkDNIGbcd](https://openreview.net/forum?id=eSkDNIGbcd)  
 **代码**: [https://github.com/LAMDA-RL/HVD](https://github.com/LAMDA-RL/HVD)  

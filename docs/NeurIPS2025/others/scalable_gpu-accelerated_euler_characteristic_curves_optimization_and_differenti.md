@@ -12,8 +12,12 @@ tags:
   - "拓扑数据分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/scalable_gpu-accelerated_euler_characteristic_curves_optimization_and_differenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable GPU-Accelerated Euler Characteristic Curves: Optimization and Differentiable Learning for PyTorch
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/scalable_gpu-accelerated_euler_characteristic_curves_optimization_and_differenti/](https://papernotes.org/NeurIPS2025/others/scalable_gpu-accelerated_euler_characteristic_curves_optimization_and_differenti/)  
 **会议**: NeurIPS 2025 (NeurReps Workshop)  
 **arXiv**: [2510.20271](https://arxiv.org/abs/2510.20271)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "逆辐射场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Instance Gaussian Splatting Registration via Geometry-Aware Feature-Guided Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/](https://papernotes.org/CVPR2026/localization_slam/cross-instance_gaussian_splatting_registration_via_geometry-aware_feature-guided/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21936](https://arxiv.org/abs/2603.21936)  
 **代码**: [https://bgu-cs-vil.github.io/GSA-project](https://bgu-cs-vil.github.io/GSA-project)  

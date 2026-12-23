@@ -13,8 +13,12 @@ tags:
   - "动态规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/pipesd_an_efficient_cloud-edge_collaborative_pipeline_inference_framework_with_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PipeSD: An Efficient Cloud-Edge Collaborative Pipeline Inference Framework with Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/pipesd_an_efficient_cloud-edge_collaborative_pipeline_inference_framework_with_s/](https://papernotes.org/ICML2026/llm_safety/pipesd_an_efficient_cloud-edge_collaborative_pipeline_inference_framework_with_s/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.13319](https://arxiv.org/abs/2605.13319)  
 **代码**: [anonymous.4open.science/r/PipeSD](https://anonymous.4open.science/r/PipeSD)  

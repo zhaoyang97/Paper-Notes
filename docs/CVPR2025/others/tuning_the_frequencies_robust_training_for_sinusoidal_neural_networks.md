@@ -12,8 +12,12 @@ tags:
   - "傅里叶级数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/tuning_the_frequencies_robust_training_for_sinusoidal_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tuning the Frequencies: Robust Training for Sinusoidal Neural Networks
 
+**网页版**: [https://papernotes.org/CVPR2025/others/tuning_the_frequencies_robust_training_for_sinusoidal_neural_networks/](https://papernotes.org/CVPR2025/others/tuning_the_frequencies_robust_training_for_sinusoidal_neural_networks/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.21121](https://arxiv.org/abs/2407.21121)  
 **代码**: 无  

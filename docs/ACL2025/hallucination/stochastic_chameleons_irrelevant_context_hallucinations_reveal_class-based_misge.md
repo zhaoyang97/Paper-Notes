@@ -13,8 +13,12 @@ tags:
   - "competing circuits"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/stochastic_chameleons_irrelevant_context_hallucinations_reveal_class-based_misge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Chameleons: Irrelevant Context Hallucinations Reveal Class-Based (Mis)Generalization in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/stochastic_chameleons_irrelevant_context_hallucinations_reveal_class-based_misge/](https://papernotes.org/ACL2025/hallucination/stochastic_chameleons_irrelevant_context_hallucinations_reveal_class-based_misge/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.22630](https://arxiv.org/abs/2505.22630)  
 **代码**: [GitHub](https://github.com/ziling-cheng/Irrelevant-Context-Hallucination)  

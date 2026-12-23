@@ -13,8 +13,12 @@ tags:
   - "Poly-Fourier 轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOSAIC-GS: Monocular Scene Reconstruction via Advanced Initialization for Complex Dynamic Environments
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/](https://papernotes.org/CVPR2026/3d_reconstruction/mosaic-gs_monocular_scene_reconstruction_via_advanced_initialization_for_complex/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Morkva_MOSAIC-GS_Monocular_Scene_Reconstruction_via_Advanced_Initialization_for_Complex_Dynamic_CVPR_2026_paper.html)  
 **代码**: 待确认  

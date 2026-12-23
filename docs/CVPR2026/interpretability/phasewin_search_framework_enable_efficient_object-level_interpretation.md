@@ -13,8 +13,12 @@ tags:
   - "多模态基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/phasewin_search_framework_enable_efficient_object-level_interpretation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhaseWin: 让目标级归因从二次复杂度降到近线性的相位窗口搜索
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/phasewin_search_framework_enable_efficient_object-level_interpretation/](https://papernotes.org/CVPR2026/interpretability/phasewin_search_framework_enable_efficient_object-level_interpretation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_PhaseWin_Search_Framework_Enable_Efficient_Object-Level_Interpretation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Qihuai27/phasewin-search  

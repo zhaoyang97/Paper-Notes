@@ -13,8 +13,12 @@ tags:
   - "BatchNorm正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/dataset_distillation_via_the_wasserstein_metric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Distillation via the Wasserstein Metric
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/dataset_distillation_via_the_wasserstein_metric/](https://papernotes.org/ICCV2025/model_compression/dataset_distillation_via_the_wasserstein_metric/)  
 **会议**: ICCV 2025  
 **arXiv**: [2311.18531](https://arxiv.org/abs/2311.18531)  
 **代码**: [https://github.com/Liu-Hy/WMDD](https://github.com/Liu-Hy/WMDD)  

@@ -13,8 +13,12 @@ tags:
   - "多属性奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/holofair_unified_t2i_fairness_evaluation_and_fair-grpo_debiasing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoloFair: Unified T2I Fairness Evaluation and Fair-GRPO Debiasing
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/holofair_unified_t2i_fairness_evaluation_and_fair-grpo_debiasing/](https://papernotes.org/ICML2026/image_generation/holofair_unified_t2i_fairness_evaluation_and_fair-grpo_debiasing/)  
 **会议**: ICML2026  
 **arXiv**: [2605.24687](https://arxiv.org/abs/2605.24687)  
 **代码**: https://github.com/1059684669/HoloFair (有)  

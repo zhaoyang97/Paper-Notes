@@ -13,8 +13,12 @@ tags:
   - "数字人文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/from_traditional_taggers_to_llms_a_comparative_study_of_pos_tagging_for_medieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Traditional Taggers to LLMs: A Comparative Study of POS Tagging for Medieval Romance Languages
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/from_traditional_taggers_to_llms_a_comparative_study_of_pos_tagging_for_medieval/](https://papernotes.org/ACL2026/multilingual_mt/from_traditional_taggers_to_llms_a_comparative_study_of_pos_tagging_for_medieval/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.09147](https://arxiv.org/abs/2605.09147)  
 **代码**: <https://github.com/msch38/medieval-romance-pos>  

@@ -13,8 +13,12 @@ tags:
   - "动态规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/knapspec_self-speculative_decoding_via_adaptive_layer_selection_as_a_knapsack_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KnapSpec: Self-Speculative Decoding via Adaptive Layer Selection as a Knapsack Problem
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/knapspec_self-speculative_decoding_via_adaptive_layer_selection_as_a_knapsack_pr/](https://papernotes.org/ICML2026/llm_efficiency/knapspec_self-speculative_decoding_via_adaptive_layer_selection_as_a_knapsack_pr/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.20217](https://arxiv.org/abs/2602.20217)  
 **代码**: https://github.com/kaist-flexml-lab/knapspec (有)  

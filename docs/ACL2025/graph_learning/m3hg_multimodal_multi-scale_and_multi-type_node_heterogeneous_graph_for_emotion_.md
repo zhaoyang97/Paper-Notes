@@ -13,8 +13,12 @@ tags:
   - "对话情感分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/m3hg_multimodal_multi-scale_and_multi-type_node_heterogeneous_graph_for_emotion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M3HG: Multimodal, Multi-scale, and Multi-type Node Heterogeneous Graph for Emotion Cause Triplet Extraction in Conversations
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/m3hg_multimodal_multi-scale_and_multi-type_node_heterogeneous_graph_for_emotion_/](https://papernotes.org/ACL2025/graph_learning/m3hg_multimodal_multi-scale_and_multi-type_node_heterogeneous_graph_for_emotion_/)  
 **会议**: ACL 2025  
 **arXiv**: [2508.18740](https://arxiv.org/abs/2508.18740)  
 **代码**: [https://github.com/redifinition/M3HG](https://github.com/redifinition/M3HG)  

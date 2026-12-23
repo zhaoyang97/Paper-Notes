@@ -13,8 +13,12 @@ tags:
   - "过分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/long-tail_temporal_action_segmentation_with_group-wise_temporal_logit_adjustment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Tail Temporal Action Segmentation with Group-wise Temporal Logit Adjustment
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/long-tail_temporal_action_segmentation_with_group-wise_temporal_logit_adjustment/](https://papernotes.org/ECCV2024/segmentation/long-tail_temporal_action_segmentation_with_group-wise_temporal_logit_adjustment/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.09919](https://arxiv.org/abs/2408.09919)  
 **代码**: [pangzhan27/GTLA](https://github.com/pangzhan27/GTLA)  

@@ -12,8 +12,12 @@ tags:
   - "稳定模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/others/answer_set_programs_with_intensional_functions_and_aggregates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Answer Set Programs with Intensional Functions and Aggregates
 
+**网页版**: [https://papernotes.org/AAAI2027/others/answer_set_programs_with_intensional_functions_and_aggregates/](https://papernotes.org/AAAI2027/others/answer_set_programs_with_intensional_functions_and_aggregates/)  
 **会议**: AAAI2027（录用仅据作者自报）  
 **arXiv**: [2612.08207](https://arxiv.org/abs/2612.08207)  
 **代码**: [https://github.com/krr-uno/funasp](https://github.com/krr-uno/funasp)  

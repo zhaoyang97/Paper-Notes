@@ -14,8 +14,12 @@ tags:
   - "Drug Discovery"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/a_standardized_benchmark_for_multilabel_antimicrobial_peptide_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Standardized Benchmark for Multilabel Antimicrobial Peptide Classification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/a_standardized_benchmark_for_multilabel_antimicrobial_peptide_classification/](https://papernotes.org/NeurIPS2025/computational_biology/a_standardized_benchmark_for_multilabel_antimicrobial_peptide_classification/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04814](https://arxiv.org/abs/2511.04814)  
 **作者**: Sebastian Ojeda, Rafael Velasquez, Nicolás Aparicio, Juanita Puentes, Paula Cárdenas, Nicolás Andrade, Gabriel González, Sergio Rincón, Carolina Muñoz-Camargo, Pablo Arbeláez (Universidad de los Andes, Colombia)  

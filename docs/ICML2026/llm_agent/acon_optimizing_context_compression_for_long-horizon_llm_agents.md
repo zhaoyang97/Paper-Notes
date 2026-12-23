@@ -12,8 +12,12 @@ tags:
   - "压缩蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/acon_optimizing_context_compression_for_long-horizon_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACON: Optimizing Context Compression for Long-horizon LLM Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/acon_optimizing_context_compression_for_long-horizon_llm_agents/](https://papernotes.org/ICML2026/llm_agent/acon_optimizing_context_compression_for_long-horizon_llm_agents/)  
 **会议**: ICML2026  
 **arXiv**: [2510.00615](https://arxiv.org/abs/2510.00615)  
 **代码**: https://github.com/microsoft/acon  

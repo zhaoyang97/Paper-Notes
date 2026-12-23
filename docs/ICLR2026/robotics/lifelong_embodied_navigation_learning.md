@@ -13,8 +13,12 @@ tags:
   - "导航推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/lifelong_embodied_navigation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lifelong Embodied Navigation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/lifelong_embodied_navigation_learning/](https://papernotes.org/ICLR2026/robotics/lifelong_embodied_navigation_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PaYo96rjij](https://openreview.net/forum?id=PaYo96rjij)  
 **代码**: https://github.com/WangXudongSIA/Uni-Walker  

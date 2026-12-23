@@ -13,8 +13,12 @@ tags:
   - "选择性恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/glowq_group-shared_low-rank_approximation_for_quantized_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GlowQ: Group-Shared Low-Rank Approximation for Quantized LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/glowq_group-shared_low-rank_approximation_for_quantized_llms/](https://papernotes.org/ICLR2026/model_compression/glowq_group-shared_low-rank_approximation_for_quantized_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kVojSLUcvS](https://openreview.net/forum?id=kVojSLUcvS)  
 **代码**: [https://github.com/ahnselim/GlowQ](https://github.com/ahnselim/GlowQ)  

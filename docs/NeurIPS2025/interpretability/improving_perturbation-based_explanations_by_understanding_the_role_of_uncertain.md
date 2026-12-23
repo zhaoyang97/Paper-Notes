@@ -14,8 +14,12 @@ tags:
   - "温度缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/improving_perturbation-based_explanations_by_understanding_the_role_of_uncertain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Perturbation-based Explanations by Understanding the Role of Uncertainty Calibration
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/improving_perturbation-based_explanations_by_understanding_the_role_of_uncertain/](https://papernotes.org/NeurIPS2025/interpretability/improving_perturbation-based_explanations_by_understanding_the_role_of_uncertain/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10439](https://arxiv.org/abs/2511.10439)  
 **代码**: [GitHub](https://github.com/thomdeck/recalx)  

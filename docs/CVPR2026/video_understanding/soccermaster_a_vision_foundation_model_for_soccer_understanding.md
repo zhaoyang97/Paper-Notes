@@ -13,8 +13,12 @@ tags:
   - "自动数据标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/soccermaster_a_vision_foundation_model_for_soccer_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoccerMaster: A Vision Foundation Model for Soccer Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/soccermaster_a_vision_foundation_model_for_soccer_understanding/](https://papernotes.org/CVPR2026/video_understanding/soccermaster_a_vision_foundation_model_for_soccer_understanding/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.11016](https://arxiv.org/abs/2512.11016)  
 **代码**: https://haolinyang-hlyang.github.io/SoccerMaster (项目主页，数据/代码/模型承诺开源)  

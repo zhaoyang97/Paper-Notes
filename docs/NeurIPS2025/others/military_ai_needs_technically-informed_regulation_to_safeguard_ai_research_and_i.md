@@ -13,8 +13,12 @@ tags:
   - "AI 研究自由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/military_ai_needs_technically-informed_regulation_to_safeguard_ai_research_and_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Military AI Needs Technically-Informed Regulation to Safeguard AI Research and its Applications
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/military_ai_needs_technically-informed_regulation_to_safeguard_ai_research_and_i/](https://papernotes.org/NeurIPS2025/others/military_ai_needs_technically-informed_regulation_to_safeguard_ai_research_and_i/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18371](https://arxiv.org/abs/2505.18371)  
 **代码**: 无  

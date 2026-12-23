@@ -13,8 +13,12 @@ tags:
   - "语义接触"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/interactvlm_3d_interaction_reasoning_from_2d_foundational_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InteractVLM: 3D Interaction Reasoning from 2D Foundational Models
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/interactvlm_3d_interaction_reasoning_from_2d_foundational_models/](https://papernotes.org/CVPR2025/human_understanding/interactvlm_3d_interaction_reasoning_from_2d_foundational_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.05303](https://arxiv.org/abs/2504.05303)  
 **代码**: [https://interactvlm.is.tue.mpg.de](https://interactvlm.is.tue.mpg.de)  

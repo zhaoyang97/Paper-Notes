@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/event-driven_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-Driven Video Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/event-driven_video_generation/](https://papernotes.org/ECCV2026/video_generation/event-driven_video_generation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.13402](https://arxiv.org/abs/2603.13402)  
 **代码**: 未公开；项目页: [https://evd-project-website.pages.dev](https://evd-project-website.pages.dev)  

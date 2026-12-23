@@ -13,8 +13,12 @@ tags:
   - "多物体场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REPARO: Compositional 3D Assets Generation with Differentiable 3D Layout Alignment
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/](https://papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/)  
 **会议**: ICCV 2025  
 **arXiv**: [2405.18525](https://arxiv.org/abs/2405.18525)  
 **代码**: [项目页](https://reparo-3d.github.io/)  

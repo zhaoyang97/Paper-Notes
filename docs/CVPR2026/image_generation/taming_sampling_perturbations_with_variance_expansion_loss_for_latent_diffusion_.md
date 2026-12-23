@@ -13,8 +13,12 @@ tags:
   - "VAE tokenizer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/taming_sampling_perturbations_with_variance_expansion_loss_for_latent_diffusion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Sampling Perturbations with Variance Expansion Loss for Latent Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/taming_sampling_perturbations_with_variance_expansion_loss_for_latent_diffusion_/](https://papernotes.org/CVPR2026/image_generation/taming_sampling_perturbations_with_variance_expansion_loss_for_latent_diffusion_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21085](https://arxiv.org/abs/2603.21085)  
 **代码**: [https://github.com/CVL-UESTC/VE-Loss](https://github.com/CVL-UESTC/VE-Loss)  

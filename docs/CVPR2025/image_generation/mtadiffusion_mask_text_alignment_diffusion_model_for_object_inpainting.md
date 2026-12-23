@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mtadiffusion_mask_text_alignment_diffusion_model_for_object_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTADiffusion: Mask Text Alignment Diffusion Model for Object Inpainting
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mtadiffusion_mask_text_alignment_diffusion_model_for_object_inpainting/](https://papernotes.org/CVPR2025/image_generation/mtadiffusion_mask_text_alignment_diffusion_model_for_object_inpainting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.23482](https://arxiv.org/abs/2506.23482)  
 **代码**: 无  

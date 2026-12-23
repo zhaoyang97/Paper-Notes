@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking and Learning Multi-Dimensional Quality Evaluator for Text-to-3D Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/](https://papernotes.org/ICCV2025/3d_generation/benchmarking_and_learning_multi-dimensional_quality_evaluator_for_text-to-3d_gen/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.11170](https://arxiv.org/abs/2412.11170)  
 **代码**: [https://mate-3d.github.io/](https://mate-3d.github.io/)  

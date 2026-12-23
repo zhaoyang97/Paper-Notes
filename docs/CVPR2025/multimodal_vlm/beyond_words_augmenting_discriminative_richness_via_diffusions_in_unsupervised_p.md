@@ -13,8 +13,12 @@ tags:
   - "auxiliary classifier"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/beyond_words_augmenting_discriminative_richness_via_diffusions_in_unsupervised_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Words: Augmenting Discriminative Richness via Diffusions in Unsupervised Prompt Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/beyond_words_augmenting_discriminative_richness_via_diffusions_in_unsupervised_p/](https://papernotes.org/CVPR2025/multimodal_vlm/beyond_words_augmenting_discriminative_richness_via_diffusions_in_unsupervised_p/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.11930](https://arxiv.org/abs/2504.11930)  
 **作者**: Hairui Ren, Fan Tang, He Zhao, et al.

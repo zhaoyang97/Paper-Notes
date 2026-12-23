@@ -13,8 +13,12 @@ tags:
   - "图像伪造定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/detecting_ai-generated_forgeries_via_iterative_manifold_deviation_amplification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting AI-Generated Forgeries via Iterative Manifold Deviation Amplification
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/detecting_ai-generated_forgeries_via_iterative_manifold_deviation_amplification/](https://papernotes.org/CVPR2026/segmentation/detecting_ai-generated_forgeries_via_iterative_manifold_deviation_amplification/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.18842](https://arxiv.org/abs/2602.18842)  
 **代码**: 待确认  

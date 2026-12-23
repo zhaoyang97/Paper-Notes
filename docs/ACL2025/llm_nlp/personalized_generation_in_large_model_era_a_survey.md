@@ -14,8 +14,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/personalized_generation_in_large_model_era_a_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Generation In Large Model Era: A Survey
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/personalized_generation_in_large_model_era_a_survey/](https://papernotes.org/ACL2025/llm_nlp/personalized_generation_in_large_model_era_a_survey/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2503.02614](https://arxiv.org/abs/2503.02614)  
 **代码**: 未公开  

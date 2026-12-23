@@ -13,8 +13,12 @@ tags:
   - "自动驾驶感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/tars_traffic-aware_radar_scene_flow_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TARS: Traffic-Aware Radar Scene Flow Estimation
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/tars_traffic-aware_radar_scene_flow_estimation/](https://papernotes.org/ICCV2025/autonomous_driving/tars_traffic-aware_radar_scene_flow_estimation/)  
 **会议**: ICCV2025  
 **arXiv**: [2503.10210](https://arxiv.org/abs/2503.10210)  
 **代码**: 待确认  

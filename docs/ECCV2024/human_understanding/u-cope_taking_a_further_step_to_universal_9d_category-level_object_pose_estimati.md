@@ -13,8 +13,12 @@ tags:
   - "点对特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U-COPE: Taking a Further Step to Universal 9D Category-Level Object Pose Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/](https://papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 人体/物体姿态理解  

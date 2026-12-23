@@ -12,8 +12,12 @@ tags:
   - "KV cache"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/jet-nemotron_efficient_language_model_with_post_neural_architecture_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jet-Nemotron: Efficient Language Model with Post Neural Architecture Search
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/jet-nemotron_efficient_language_model_with_post_neural_architecture_search/](https://papernotes.org/NeurIPS2025/llm_efficiency/jet-nemotron_efficient_language_model_with_post_neural_architecture_search/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.15884](https://arxiv.org/abs/2508.15884)  
 **代码**: [https://github.com/NVlabs/Jet-Nemotron](https://github.com/NVlabs/Jet-Nemotron)  

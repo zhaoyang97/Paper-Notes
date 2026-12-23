@@ -13,8 +13,12 @@ tags:
   - "Kronecker 分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/foam_frequency_and_operator_error-based_adaptive_damping_method_for_reducing_sta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOAM: Frequency and Operator Error-Based Adaptive Damping Method for Reducing Staleness-Oriented Error for Shampoo
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/foam_frequency_and_operator_error-based_adaptive_damping_method_for_reducing_sta/](https://papernotes.org/ICML2026/optimization/foam_frequency_and_operator_error-based_adaptive_damping_method_for_reducing_sta/)  
 **会议**: ICML2026  
 **arXiv**: [2606.02365](https://arxiv.org/abs/2606.02365)  
 **代码**: https://github.com/REAL-KENTECH/FOAM.git (有)  

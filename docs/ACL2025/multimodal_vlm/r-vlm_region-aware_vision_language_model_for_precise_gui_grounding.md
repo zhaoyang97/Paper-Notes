@@ -14,8 +14,12 @@ tags:
   - "GUI自动化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/r-vlm_region-aware_vision_language_model_for_precise_gui_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R-VLM: Region-Aware Vision Language Model for Precise GUI Grounding
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/r-vlm_region-aware_vision_language_model_for_precise_gui_grounding/](https://papernotes.org/ACL2025/multimodal_vlm/r-vlm_region-aware_vision_language_model_for_precise_gui_grounding/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.05673](https://arxiv.org/abs/2507.05673)  
 **作者**: Joonhyung Park (KAIST), Peng Tang, Sagnik Das, Srikar Appalaraju, Kunwar Yashraj Singh, R. Manmatha, Shabnam Ghadar (AWS AI Labs)  

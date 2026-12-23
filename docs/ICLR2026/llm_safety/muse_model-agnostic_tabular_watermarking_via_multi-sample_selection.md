@@ -13,8 +13,12 @@ tags:
   - "模型无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/muse_model-agnostic_tabular_watermarking_via_multi-sample_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUSE: Model-Agnostic Tabular Watermarking via Multi-Sample Selection
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/muse_model-agnostic_tabular_watermarking_via_multi-sample_selection/](https://papernotes.org/ICLR2026/llm_safety/muse_model-agnostic_tabular_watermarking_via_multi-sample_selection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=R1QuNKyVOw](https://openreview.net/forum?id=R1QuNKyVOw)  
 **代码**: 已开源（论文中提供链接）  

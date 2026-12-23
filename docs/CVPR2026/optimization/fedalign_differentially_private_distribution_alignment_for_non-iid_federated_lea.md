@@ -12,8 +12,12 @@ tags:
   - "统计矩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/fedalign_differentially_private_distribution_alignment_for_non-iid_federated_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedAlign: Differentially Private Distribution Alignment for Non-IID Federated Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/fedalign_differentially_private_distribution_alignment_for_non-iid_federated_lea/](https://papernotes.org/CVPR2026/optimization/fedalign_differentially_private_distribution_alignment_for_non-iid_federated_lea/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_FedAlign_Differentially_Private_Distribution_Alignment_for_Non-IID_Federated_Learning_CVPR_2026_paper.html)  
 **代码**: 未公开  

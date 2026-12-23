@@ -13,8 +13,12 @@ tags:
   - "linear model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Samples to Scenarios: A New Paradigm for Probabilistic Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting/](https://papernotes.org/ICLR2026/time_series/from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.19975](https://arxiv.org/abs/2509.19975)  
 **代码**: [GitHub](https://github.com/Fifthky/TimePrism)  

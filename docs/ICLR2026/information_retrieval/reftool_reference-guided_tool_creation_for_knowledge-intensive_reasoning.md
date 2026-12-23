@@ -13,8 +13,12 @@ tags:
   - "hierarchical toolbox"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/reftool_reference-guided_tool_creation_for_knowledge-intensive_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefTool: Reference-Guided Tool Creation for Knowledge-Intensive Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/reftool_reference-guided_tool_creation_for_knowledge-intensive_reasoning/](https://papernotes.org/ICLR2026/information_retrieval/reftool_reference-guided_tool_creation_for_knowledge-intensive_reasoning/)  
 **会议**: ICLR 2026  
 
 **arXiv**: [2505.21413](https://arxiv.org/abs/2505.21413)  

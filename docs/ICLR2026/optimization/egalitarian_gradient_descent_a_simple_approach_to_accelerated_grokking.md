@@ -13,8 +13,12 @@ tags:
   - "泛化延迟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/egalitarian_gradient_descent_a_simple_approach_to_accelerated_grokking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Egalitarian Gradient Descent: A Simple Approach to Accelerated Grokking
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/egalitarian_gradient_descent_a_simple_approach_to_accelerated_grokking/](https://papernotes.org/ICLR2026/optimization/egalitarian_gradient_descent_a_simple_approach_to_accelerated_grokking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wCnHeql3ow](https://openreview.net/forum?id=wCnHeql3ow)  
 **代码**: https://github.com/asahebpa/Egalitarian-Gradient-Descent (官方)  

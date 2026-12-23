@@ -13,8 +13,12 @@ tags:
   - "后验均值估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/affinetok_semantic_affine_consistency_for_diffusion-friendly_visual_tokenizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AffineTok: Semantic Affine Consistency for Diffusion-Friendly Visual Tokenizer
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/affinetok_semantic_affine_consistency_for_diffusion-friendly_visual_tokenizer/](https://papernotes.org/ICLR2027/image_generation/affinetok_semantic_affine_consistency_for_diffusion-friendly_visual_tokenizer/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.23864](https://arxiv.org/abs/2608.23864)  
 **OpenReview**: [https://openreview.net/forum?id=Z61ILDDhQ1](https://openreview.net/forum?id=Z61ILDDhQ1)  

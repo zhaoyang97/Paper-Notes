@@ -13,8 +13,12 @@ tags:
   - "对极几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/teso_online_tracking_of_essential_matrix_by_stochastic_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TESO: Online Tracking of Essential Matrix by Stochastic Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/teso_online_tracking_of_essential_matrix_by_stochastic_optimization/](https://papernotes.org/CVPR2026/localization_slam/teso_online_tracking_of_essential_matrix_by_stochastic_optimization/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.19420](https://arxiv.org/abs/2604.19420)  
 **代码**: https://github.com/moravecj/teso （有）  

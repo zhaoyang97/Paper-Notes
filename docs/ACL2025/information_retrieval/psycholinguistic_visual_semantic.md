@@ -7,7 +7,12 @@ tags:
   - "信息检索/RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/psycholinguistic_visual_semantic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Visual-Semantic Psycholinguistic Properties from the Distributional Structure of Text Embedding Space
+
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/psycholinguistic_visual_semantic/](https://papernotes.org/ACL2025/information_retrieval/psycholinguistic_visual_semantic/)  
 
 ## 论文信息
 

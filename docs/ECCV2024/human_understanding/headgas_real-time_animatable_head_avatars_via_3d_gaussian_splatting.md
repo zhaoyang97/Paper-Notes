@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/headgas_real-time_animatable_head_avatars_via_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeadGaS: Real-Time Animatable Head Avatars via 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/headgas_real-time_animatable_head_avatars_via_3d_gaussian_splatting/](https://papernotes.org/ECCV2024/human_understanding/headgas_real-time_animatable_head_avatars_via_3d_gaussian_splatting/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.02902](https://arxiv.org/abs/2312.02902)  
 **代码**: 无公开代码  

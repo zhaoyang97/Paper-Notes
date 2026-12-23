@@ -13,8 +13,12 @@ tags:
   - "强化学习触发器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/red-teaming_retrieval-augmented_diffusion_models_via_poisoning_knowledge_bases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Red-teaming Retrieval-Augmented Diffusion Models via Poisoning Knowledge Bases
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/red-teaming_retrieval-augmented_diffusion_models_via_poisoning_knowledge_bases/](https://papernotes.org/CVPR2026/llm_safety/red-teaming_retrieval-augmented_diffusion_models_via_poisoning_knowledge_bases/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Red-teaming_Retrieval-Augmented_Diffusion_Models_via_Poisoning_Knowledge_Bases_CVPR_2026_paper.html)  
 **代码**: 无  

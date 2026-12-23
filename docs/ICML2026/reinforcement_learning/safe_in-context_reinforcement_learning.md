@@ -13,8 +13,12 @@ tags:
   - "cost-to-go"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/safe_in-context_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe In-Context Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/safe_in-context_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/safe_in-context_reinforcement_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.25582](https://arxiv.org/abs/2509.25582)  
 **代码**: 暂未公开  

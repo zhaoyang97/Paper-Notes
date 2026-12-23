@@ -13,8 +13,12 @@ tags:
   - "稠密奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/med-scout_curing_mllms_geometric_blindness_in_medical_perception_via_geometry-aw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Med-Scout: Curing MLLMs' Geometric Blindness in Medical Perception via Geometry-Aware RL Post-Training
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/med-scout_curing_mllms_geometric_blindness_in_medical_perception_via_geometry-aw/](https://papernotes.org/ICML2026/multimodal_vlm/med-scout_curing_mllms_geometric_blindness_in_medical_perception_via_geometry-aw/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.23220](https://arxiv.org/abs/2601.23220)  
 **代码**: https://github.com/HKUSTGZ-ML4Health-Lab/Med-Scout  

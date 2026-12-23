@@ -14,8 +14,12 @@ tags:
   - "VQ-VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/spectral_image_tokenizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Image Tokenizer
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/spectral_image_tokenizer/](https://papernotes.org/ICCV2025/image_generation/spectral_image_tokenizer/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.09607](https://arxiv.org/abs/2412.09607)  
 **作者**: Carlos Esteves, Mohammed Suhail, Ameesh Makadia (Google Research)

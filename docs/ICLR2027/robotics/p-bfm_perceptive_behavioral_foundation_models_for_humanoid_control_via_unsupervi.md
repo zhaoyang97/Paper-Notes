@@ -13,8 +13,12 @@ tags:
   - "前向-后向表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P-BFM: Perceptive Behavioral Foundation Models for Humanoid Control via Unsupervised Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/](https://papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.15833](https://arxiv.org/abs/2610.15833)  
 **OpenReview**: [https://openreview.net/forum?id=mWownvQcph](https://openreview.net/forum?id=mWownvQcph)  

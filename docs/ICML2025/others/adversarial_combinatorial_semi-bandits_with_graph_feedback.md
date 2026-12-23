@@ -12,8 +12,12 @@ tags:
   - "负相关采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/adversarial_combinatorial_semi-bandits_with_graph_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Combinatorial Semi-bandits with Graph Feedback
 
+**网页版**: [https://papernotes.org/ICML2025/others/adversarial_combinatorial_semi-bandits_with_graph_feedback/](https://papernotes.org/ICML2025/others/adversarial_combinatorial_semi-bandits_with_graph_feedback/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.18826](https://arxiv.org/abs/2502.18826)  
 **代码**: 无  

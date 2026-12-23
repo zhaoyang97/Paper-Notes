@@ -13,8 +13,12 @@ tags:
   - "行列式点过程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Far Should a VLM Rely on the Query? Calibrating the Reliability of Query Relevance for Visual Token Pruning
 
+**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/](https://papernotes.org/AAAI2027/vlm_efficiency/how_far_should_a_vlm_rely_on_the_query_calibrating_the_reliability_of_query_rele/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.10361](https://arxiv.org/abs/2612.10361)  
 **代码**: [https://github.com/jayaylee/ReCaP](https://github.com/jayaylee/ReCaP)  

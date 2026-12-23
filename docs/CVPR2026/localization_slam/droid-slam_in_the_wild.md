@@ -13,8 +13,12 @@ tags:
   - "DINOv2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/droid-slam_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DROID-W: DROID-SLAM in the Wild
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/droid-slam_in_the_wild/](https://papernotes.org/CVPR2026/localization_slam/droid-slam_in_the_wild/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.19076](https://arxiv.org/abs/2603.19076)  
 **代码**: [MoyangLi00/DROID-W](https://github.com/MoyangLi00/DROID-W.git)  

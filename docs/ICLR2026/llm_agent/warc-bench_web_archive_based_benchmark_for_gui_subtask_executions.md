@@ -13,8 +13,12 @@ tags:
   - "RLVR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/warc-bench_web_archive_based_benchmark_for_gui_subtask_executions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WARC-Bench: Web Archive based Benchmark for GUI Subtask Executions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/warc-bench_web_archive_based_benchmark_for_gui_subtask_executions/](https://papernotes.org/ICLR2026/llm_agent/warc-bench_web_archive_based_benchmark_for_gui_subtask_executions/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Hgw56DUFzD](https://openreview.net/forum?id=Hgw56DUFzD)  
 **代码**: https://sanjari-orb.github.io/warc-bench/ (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "TIR Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/enhancing_infrared_vision_progressive_prompt_fusion_network_and_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Infrared Vision: Progressive Prompt Fusion Network and Benchmark
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/enhancing_infrared_vision_progressive_prompt_fusion_network_and_benchmark/](https://papernotes.org/NeurIPS2025/image_restoration/enhancing_infrared_vision_progressive_prompt_fusion_network_and_benchmark/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09343](https://arxiv.org/abs/2510.09343)  
 **代码**: [https://github.com/Zihang-Chen/HM-TIR](https://github.com/Zihang-Chen/HM-TIR)  

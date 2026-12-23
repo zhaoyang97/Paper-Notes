@@ -13,8 +13,12 @@ tags:
   - "跨平台迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/3eed_ground_everything_everywhere_in_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3EED: Ground Everything Everywhere in 3D
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/3eed_ground_everything_everywhere_in_3d/](https://papernotes.org/NeurIPS2025/autonomous_driving/3eed_ground_everything_everywhere_in_3d/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01755](https://arxiv.org/abs/2511.01755)  
 **代码**: [https://github.com/worldbench/3EED](https://github.com/worldbench/3EED)  

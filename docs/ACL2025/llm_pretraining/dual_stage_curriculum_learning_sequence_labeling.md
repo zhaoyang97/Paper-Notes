@@ -13,8 +13,12 @@ tags:
   - "命名实体识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/dual_stage_curriculum_learning_sequence_labeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Effective Incorporating Heterogeneous Knowledge Curriculum Learning for Sequence Labeling
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/dual_stage_curriculum_learning_sequence_labeling/](https://papernotes.org/ACL2025/llm_pretraining/dual_stage_curriculum_learning_sequence_labeling/)  
 **会议**: ACL 2025  
 **arXiv**: [2402.13534](https://arxiv.org/abs/2402.13534)  
 **代码**: [GitHub](https://github.com/tangxuemei1995/DCL4SeqLabeling)  

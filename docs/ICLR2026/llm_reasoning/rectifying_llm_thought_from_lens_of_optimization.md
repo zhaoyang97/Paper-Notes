@@ -13,8 +13,12 @@ tags:
   - "优化视角"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/rectifying_llm_thought_from_lens_of_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectifying LLM Thought from Lens of Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/rectifying_llm_thought_from_lens_of_optimization/](https://papernotes.org/ICLR2026/llm_reasoning/rectifying_llm_thought_from_lens_of_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bOMQmyR492](https://openreview.net/forum?id=bOMQmyR492)  
 **代码**: https://github.com/open-compass/RePro  

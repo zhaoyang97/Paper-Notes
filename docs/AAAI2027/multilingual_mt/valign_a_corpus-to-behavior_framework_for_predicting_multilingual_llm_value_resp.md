@@ -13,8 +13,12 @@ tags:
   - "行为预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/multilingual_mt/valign_a_corpus-to-behavior_framework_for_predicting_multilingual_llm_value_resp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses
 
+**网页版**: [https://papernotes.org/AAAI2027/multilingual_mt/valign_a_corpus-to-behavior_framework_for_predicting_multilingual_llm_value_resp/](https://papernotes.org/AAAI2027/multilingual_mt/valign_a_corpus-to-behavior_framework_for_predicting_multilingual_llm_value_resp/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.03227](https://arxiv.org/abs/2612.03227)  
 **代码**: [https://github.com/KongLongGeFDU/VALIGN](https://github.com/KongLongGeFDU/VALIGN)  

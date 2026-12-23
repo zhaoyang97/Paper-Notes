@@ -13,8 +13,12 @@ tags:
   - "NSFW过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/mitigating_sexual_content_generation_via_embedding_distortion_in_text-conditione/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Sexual Content Generation via Embedding Distortion in Text-conditioned Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/mitigating_sexual_content_generation_via_embedding_distortion_in_text-conditione/](https://papernotes.org/NeurIPS2025/image_generation/mitigating_sexual_content_generation_via_embedding_distortion_in_text-conditione/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.18877](https://arxiv.org/abs/2501.18877)  
 **代码**: 暂无  

@@ -12,8 +12,12 @@ tags:
   - "成本核算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/practical_principles_for_ai_cost_and_compute_accounting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Practical Principles for AI Cost and Compute Accounting
 
+**网页版**: [https://papernotes.org/ICML2025/others/practical_principles_for_ai_cost_and_compute_accounting/](https://papernotes.org/ICML2025/others/practical_principles_for_ai_cost_and_compute_accounting/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.15873](https://arxiv.org/abs/2502.15873)  
 **代码**: 无  

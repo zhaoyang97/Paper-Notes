@@ -13,8 +13,12 @@ tags:
   - "Evaluation Sampling Bias"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doubly-Robust LLM-as-a-Judge: Externally Valid Estimation with Imperfect Personas
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas/](https://papernotes.org/ICLR2026/llm_evaluation/doubly-robust_llm-as-a-judge_externally_valid_estimation_with_imperfect_personas/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.22957](https://arxiv.org/abs/2509.22957)  
 **代码**: [lguerdan/doubly-robust-llm-judge](https://github.com/lguerdan/doubly-robust-llm-judge)  

@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/stresstest_can_your_speech_lm_handle_the_stress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StressTest: Can YOUR Speech LM Handle the Stress?
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/stresstest_can_your_speech_lm_handle_the_stress/](https://papernotes.org/ACL2026/audio_speech/stresstest_can_your_speech_lm_handle_the_stress/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.22765](https://arxiv.org/abs/2505.22765)  
 **代码**: [项目主页](https://pages.cs.huji.ac.il/adiyoss-lab/stresstest)  

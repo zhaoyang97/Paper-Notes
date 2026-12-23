@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/cellduality_unlocking_biological_reasoning_in_llms_with_self-supervised_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CellDuality: Unlocking Biological Reasoning in LLMs with Self-Supervised RLVR
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/cellduality_unlocking_biological_reasoning_in_llms_with_self-supervised_rlvr/](https://papernotes.org/ICLR2026/computational_biology/cellduality_unlocking_biological_reasoning_in_llms_with_self-supervised_rlvr/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I4meJN28Ol](https://openreview.net/forum?id=I4meJN28Ol)  
 **代码**: 待确认  

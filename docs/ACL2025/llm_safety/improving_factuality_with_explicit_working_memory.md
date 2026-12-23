@@ -14,8 +14,12 @@ tags:
   - "KV cache"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/improving_factuality_with_explicit_working_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ewe: Improving Factuality with Explicit Working Memory
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/improving_factuality_with_explicit_working_memory/](https://papernotes.org/ACL2025/llm_safety/improving_factuality_with_explicit_working_memory/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.18069](https://arxiv.org/abs/2412.18069)  
 **代码**: 无（Meta FAIR）  

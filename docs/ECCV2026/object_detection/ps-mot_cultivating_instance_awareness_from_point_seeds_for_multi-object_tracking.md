@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/ps-mot_cultivating_instance_awareness_from_point_seeds_for_multi-object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PS-MOT: Cultivating Instance Awareness from Point Seeds for Multi-Object Tracking
 
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/ps-mot_cultivating_instance_awareness_from_point_seeds_for_multi-object_tracking/](https://papernotes.org/ECCV2026/object_detection/ps-mot_cultivating_instance_awareness_from_point_seeds_for_multi-object_tracking/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30476](https://arxiv.org/abs/2606.30476)  ⚠️ 疑似占位/未来日期（2026-06），以原文为准  
 **代码**: [https://github.com/xifen523/PS-MOT](https://github.com/xifen523/PS-MOT)  

@@ -13,8 +13,12 @@ tags:
   - "Delta重要性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/dtp_delta-guided_two_stage_pruning_for_mamba-based_multimodal_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DTP: Delta-Guided Two Stage Pruning for Mamba-based Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/dtp_delta-guided_two_stage_pruning_for_mamba-based_multimodal_large_language_mod/](https://papernotes.org/ICLR2026/model_compression/dtp_delta-guided_two_stage_pruning_for_mamba-based_multimodal_large_language_mod/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=uqT7TAhwrm](https://openreview.net/forum?id=uqT7TAhwrm)  
 **代码**: 待确认  

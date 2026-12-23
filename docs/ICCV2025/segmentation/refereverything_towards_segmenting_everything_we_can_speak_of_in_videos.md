@@ -13,8 +13,12 @@ tags:
   - "生成式预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/refereverything_towards_segmenting_everything_we_can_speak_of_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReferEverything: Towards Segmenting Everything We Can Speak of in Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/refereverything_towards_segmenting_everything_we_can_speak_of_in_videos/](https://papernotes.org/ICCV2025/segmentation/refereverything_towards_segmenting_everything_we_can_speak_of_in_videos/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.23287](https://arxiv.org/abs/2410.23287)  
 **代码**: [项目主页](https://refereverything.github.io/)  

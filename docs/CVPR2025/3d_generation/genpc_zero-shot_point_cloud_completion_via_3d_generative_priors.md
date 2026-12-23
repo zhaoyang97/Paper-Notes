@@ -13,8 +13,12 @@ tags:
   - "几何保持融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/genpc_zero-shot_point_cloud_completion_via_3d_generative_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenPC: Zero-shot Point Cloud Completion via 3D Generative Priors
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/genpc_zero-shot_point_cloud_completion_via_3d_generative_priors/](https://papernotes.org/CVPR2025/3d_generation/genpc_zero-shot_point_cloud_completion_via_3d_generative_priors/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.19896](https://arxiv.org/abs/2502.19896)  
 **代码**: 无  

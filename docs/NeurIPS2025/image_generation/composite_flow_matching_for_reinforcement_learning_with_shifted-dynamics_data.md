@@ -14,8 +14,12 @@ tags:
   - "离线数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/composite_flow_matching_for_reinforcement_learning_with_shifted-dynamics_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composite Flow Matching for Reinforcement Learning with Shifted-Dynamics Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/composite_flow_matching_for_reinforcement_learning_with_shifted-dynamics_data/](https://papernotes.org/NeurIPS2025/image_generation/composite_flow_matching_for_reinforcement_learning_with_shifted-dynamics_data/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.23062](https://arxiv.org/abs/2505.23062)  
 **代码**: [GitHub](https://github.com/Haichuan23/CompositeFlow)  

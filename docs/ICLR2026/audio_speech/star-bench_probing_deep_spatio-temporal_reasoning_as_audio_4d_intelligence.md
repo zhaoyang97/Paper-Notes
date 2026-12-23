@@ -13,8 +13,12 @@ tags:
   - "LALM 评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/star-bench_probing_deep_spatio-temporal_reasoning_as_audio_4d_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAR-Bench: Probing Deep Spatio-Temporal Reasoning as Audio 4D Intelligence
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/star-bench_probing_deep_spatio-temporal_reasoning_as_audio_4d_intelligence/](https://papernotes.org/ICLR2026/audio_speech/star-bench_probing_deep_spatio-temporal_reasoning_as_audio_4d_intelligence/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ts6j3GoZDE](https://openreview.net/forum?id=Ts6j3GoZDE)  
 **代码**: https://github.com/InternLM/StarBench  

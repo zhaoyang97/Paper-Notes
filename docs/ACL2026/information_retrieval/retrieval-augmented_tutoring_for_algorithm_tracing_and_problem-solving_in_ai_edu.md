@@ -13,8 +13,12 @@ tags:
   - "模拟学生评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/retrieval-augmented_tutoring_for_algorithm_tracing_and_problem-solving_in_ai_edu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval-Augmented Tutoring for Algorithm Tracing and Problem-Solving in AI Education
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/retrieval-augmented_tutoring_for_algorithm_tracing_and_problem-solving_in_ai_edu/](https://papernotes.org/ACL2026/information_retrieval/retrieval-augmented_tutoring_for_algorithm_tracing_and_problem-solving_in_ai_edu/)  
 **会议**: ACL2026  
 **arXiv**: [2605.12988](https://arxiv.org/abs/2605.12988)  
 **代码**: 无公开代码  

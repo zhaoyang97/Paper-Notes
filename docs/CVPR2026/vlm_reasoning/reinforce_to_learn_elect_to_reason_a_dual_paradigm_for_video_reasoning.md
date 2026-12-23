@@ -13,8 +13,12 @@ tags:
   - "测试时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/reinforce_to_learn_elect_to_reason_a_dual_paradigm_for_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforce to Learn, Elect to Reason: A Dual Paradigm for Video Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/reinforce_to_learn_elect_to_reason_a_dual_paradigm_for_video_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/reinforce_to_learn_elect_to_reason_a_dual_paradigm_for_video_reasoning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04379](https://arxiv.org/abs/2604.04379)  
 **代码**: 无  

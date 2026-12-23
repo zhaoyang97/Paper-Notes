@@ -13,8 +13,12 @@ tags:
   - "词典序极大极小"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Epistemic Pairwise Maximin Share
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/](https://papernotes.org/NeurIPS2026/learning_theory/epistemic_pairwise_maximin_share/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.18921](https://arxiv.org/abs/2606.18921)  
 **OpenReview**: [https://openreview.net/forum?id=6pVA0fm67W](https://openreview.net/forum?id=6pVA0fm67W)  

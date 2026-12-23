@@ -7,7 +7,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/longsplat_robust_unposed_3d_gaussian_splatting_for_casual_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongSplat: Robust Unposed 3D Gaussian Splatting for Casual Long Videos
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/longsplat_robust_unposed_3d_gaussian_splatting_for_casual_long_videos/](https://papernotes.org/ICCV2025/3d_reconstruction/longsplat_robust_unposed_3d_gaussian_splatting_for_casual_long_videos/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

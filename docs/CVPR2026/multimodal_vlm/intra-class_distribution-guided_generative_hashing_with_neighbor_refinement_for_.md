@@ -13,8 +13,12 @@ tags:
   - "协方差精修"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/intra-class_distribution-guided_generative_hashing_with_neighbor_refinement_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intra-class Distribution-guided Generative Hashing with Neighbor Refinement for Cross-modal Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/intra-class_distribution-guided_generative_hashing_with_neighbor_refinement_for_/](https://papernotes.org/CVPR2026/multimodal_vlm/intra-class_distribution-guided_generative_hashing_with_neighbor_refinement_for_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Intra-class_Distribution-guided_Generative_Hashing_with_Neighbor_Refinement_for_Cross-modal_Retrieval_CVPR_2026_paper.html)  
 **代码**: https://github.com/QinLab-WFU/IDGH  

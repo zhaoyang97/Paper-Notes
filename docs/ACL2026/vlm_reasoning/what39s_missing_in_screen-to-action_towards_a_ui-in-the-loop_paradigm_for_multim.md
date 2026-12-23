@@ -13,8 +13,12 @@ tags:
   - "UI元素定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/what39s_missing_in_screen-to-action_towards_a_ui-in-the-loop_paradigm_for_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What's Missing in Screen-to-Action? Towards a UI-in-the-Loop Paradigm for Multimodal GUI Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/what39s_missing_in_screen-to-action_towards_a_ui-in-the-loop_paradigm_for_multim/](https://papernotes.org/ACL2026/vlm_reasoning/what39s_missing_in_screen-to-action_towards_a_ui-in-the-loop_paradigm_for_multim/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.06995](https://arxiv.org/abs/2604.06995)  
 **代码**: 无  

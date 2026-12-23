@@ -13,8 +13,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/sci-verifier_scientific_verifier_with_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCI-Verifier: Scientific Verifier with Thinking
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/sci-verifier_scientific_verifier_with_thinking/](https://papernotes.org/ICLR2026/llm_reasoning/sci-verifier_scientific_verifier_with_thinking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kBzqPE8FTE](https://openreview.net/forum?id=kBzqPE8FTE)  
 **代码**: 无（项目页 SCI-Verifier）  

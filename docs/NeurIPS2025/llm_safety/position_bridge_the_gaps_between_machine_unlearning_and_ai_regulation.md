@@ -13,8 +13,12 @@ tags:
   - "合规"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/position_bridge_the_gaps_between_machine_unlearning_and_ai_regulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Bridge the Gaps between Machine Unlearning and AI Regulation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/position_bridge_the_gaps_between_machine_unlearning_and_ai_regulation/](https://papernotes.org/NeurIPS2025/llm_safety/position_bridge_the_gaps_between_machine_unlearning_and_ai_regulation/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2502.12430](https://arxiv.org/abs/2502.12430)  
 **代码**: 暂无  

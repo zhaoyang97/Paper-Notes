@@ -13,8 +13,12 @@ tags:
   - "偏移回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/hierarchical_point-patch_fusion_with_adaptive_patch_codebook_for_3d_shape_anomal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Point-Patch Fusion with Adaptive Patch Codebook for 3D Shape Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/hierarchical_point-patch_fusion_with_adaptive_patch_codebook_for_3d_shape_anomal/](https://papernotes.org/CVPR2026/3d_understanding/hierarchical_point-patch_fusion_with_adaptive_patch_codebook_for_3d_shape_anomal/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_Hierarchical_Point-Patch_Fusion_with_Adaptive_Patch_Codebook_for_3D_Shape_CVPR_2026_paper.html)  
 **代码**: https://github.com/Shape-AnomalyCodebook （论文给出 github.com/Shape-AnomalyCodebook.git，⚠️ 完整仓库路径以原文为准）  

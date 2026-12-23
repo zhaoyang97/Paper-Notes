@@ -12,8 +12,12 @@ tags:
   - "Total Variation Mixing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/local_and_mixing-based_algorithms_for_gaussian_graphical_model_selection_from_gl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local and Mixing-Based Algorithms for Gaussian Graphical Model Selection from Glauber Dynamics
 
+**网页版**: [https://papernotes.org/ICML2026/others/local_and_mixing-based_algorithms_for_gaussian_graphical_model_selection_from_gl/](https://papernotes.org/ICML2026/others/local_and_mixing-based_algorithms_for_gaussian_graphical_model_selection_from_gl/)  
 **会议**: ICML 2026  
 **arXiv**: [2412.18594](https://arxiv.org/abs/2412.18594)  
 **代码**: 暂未公开  

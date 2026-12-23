@@ -13,8 +13,12 @@ tags:
   - "性能估计编程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/on_the_o1t_convergence_of_alternating_gradient_descent-ascent_in_bilinear_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the $O(1/T)$ Convergence of Alternating Gradient Descent-Ascent in Bilinear Games
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/on_the_o1t_convergence_of_alternating_gradient_descent-ascent_in_bilinear_games/](https://papernotes.org/ICLR2026/reinforcement_learning/on_the_o1t_convergence_of_alternating_gradient_descent-ascent_in_bilinear_games/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.03855](https://arxiv.org/abs/2510.03855)  
 **代码**: 无  

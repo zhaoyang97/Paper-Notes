@@ -13,8 +13,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/prore_a_proactive_reward_system_for_gui_agents_via_reasoneractor_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProRe: A Proactive Reward System for GUI Agents via Reasoner–Actor Collaboration
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/prore_a_proactive_reward_system_for_gui_agents_via_reasoneractor_collaboration/](https://papernotes.org/ICLR2026/llm_agent/prore_a_proactive_reward_system_for_gui_agents_via_reasoneractor_collaboration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xtysskccFc](https://openreview.net/forum?id=xtysskccFc)  
 **代码**: https://github.com/V-Droid-Agent/ProRe  

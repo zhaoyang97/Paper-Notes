@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/where_are_we_evaluating_llm_performance_on_african_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Are We? Evaluating LLM Performance on African Languages
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/where_are_we_evaluating_llm_performance_on_african_languages/](https://papernotes.org/ACL2025/llm_evaluation/where_are_we_evaluating_llm_performance_on_african_languages/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.19582](https://arxiv.org/abs/2502.19582)  
 **代码**: [GitHub](https://github.com/UBC-NLP/sahara)  

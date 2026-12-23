@@ -13,8 +13,12 @@ tags:
   - "商业App界面"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/ui-lens_assessing_general_mllms_potential_to_automate_ui_display_quality_assuran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UI-Lens: Assessing General MLLMs' Potential to Automate UI Display Quality Assurance
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/ui-lens_assessing_general_mllms_potential_to_automate_ui_display_quality_assuran/](https://papernotes.org/CVPR2026/multimodal_vlm/ui-lens_assessing_general_mllms_potential_to_automate_ui_display_quality_assuran/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiang_UI-Lens_Assessing_General_MLLMs_Potential_to_Automate_UI_Display_Quality_CVPR_2026_paper.html)  
 **代码**: 数据集公开（论文称将开源中/英文版，链接以原文为准）  

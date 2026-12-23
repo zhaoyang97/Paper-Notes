@@ -13,8 +13,12 @@ tags:
   - "竞争比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/robustifying_learning-augmented_caching_efficiently_without_compromising_1-consi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustifying Learning-Augmented Caching Efficiently without Compromising 1-Consistency
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/robustifying_learning-augmented_caching_efficiently_without_compromising_1-consi/](https://papernotes.org/NeurIPS2025/model_compression/robustifying_learning-augmented_caching_efficiently_without_compromising_1-consi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.16242](https://arxiv.org/abs/2507.16242)  
 **代码**: 有  

@@ -14,8 +14,12 @@ tags:
   - "MobileCLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/lightweight_spatio-temporal_modeling_via_temporally_shifted_distillation_for_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lightweight Spatio-Temporal Modeling via Temporally Shifted Distillation for Real-Time Accident Anticipation
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/lightweight_spatio-temporal_modeling_via_temporally_shifted_distillation_for_rea/](https://papernotes.org/ICLR2026/vlm_efficiency/lightweight_spatio-temporal_modeling_via_temporally_shifted_distillation_for_rea/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8zzfTSVds2](https://openreview.net/forum?id=8zzfTSVds2)  
 **代码**: 待确认  

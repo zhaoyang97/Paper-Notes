@@ -13,8 +13,12 @@ tags:
   - "稀疏深度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/depth_stereo/gaussian_belief_propagation_network_for_depth_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Belief Propagation Network for Depth Completion
 
+**网页版**: [https://papernotes.org/ECCV2026/depth_stereo/gaussian_belief_propagation_network_for_depth_completion/](https://papernotes.org/ECCV2026/depth_stereo/gaussian_belief_propagation_network_for_depth_completion/)  
 **会议**: ECCV 2026  
 **arXiv**: [2601.21291](https://arxiv.org/abs/2601.21291)  
 **代码**: [https://github.com/kakaxi314/GBPN](https://github.com/kakaxi314/GBPN)  

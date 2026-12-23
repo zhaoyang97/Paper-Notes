@@ -13,8 +13,12 @@ tags:
   - "高效提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/scalable_in-context_q-learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable In-Context Q-Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/scalable_in-context_q-learning/](https://papernotes.org/ICLR2026/reinforcement_learning/scalable_in-context_q-learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.01299](https://arxiv.org/abs/2506.01299)  
 **代码**: [GitHub](https://github.com/NJU-RL/SICQL)  

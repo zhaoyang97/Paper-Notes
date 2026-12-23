@@ -13,8 +13,12 @@ tags:
   - "分布外泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/unveiling_the_visual_counting_bottleneck_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 揭示视觉-语言模型中的视觉计数瓶颈
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/unveiling_the_visual_counting_bottleneck_in_vision-language_models/](https://papernotes.org/ICML2026/multimodal_vlm/unveiling_the_visual_counting_bottleneck_in_vision-language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30170](https://arxiv.org/abs/2605.30170)  
 **代码**: https://github.com/Russellpang/semproj  

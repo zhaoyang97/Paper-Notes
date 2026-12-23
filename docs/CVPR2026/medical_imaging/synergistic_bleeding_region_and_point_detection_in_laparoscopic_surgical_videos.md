@@ -13,8 +13,12 @@ tags:
   - "光流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/synergistic_bleeding_region_and_point_detection_in_laparoscopic_surgical_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synergistic Bleeding Region and Point Detection in Laparoscopic Surgical Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/synergistic_bleeding_region_and_point_detection_in_laparoscopic_surgical_videos/](https://papernotes.org/CVPR2026/medical_imaging/synergistic_bleeding_region_and_point_detection_in_laparoscopic_surgical_videos/)  
 **会议**: CVPR 2026  
 **arXiv**: [2503.22174](https://arxiv.org/abs/2503.22174)  
 **代码**: [GitHub](https://github.com/PJLallen/SurgBlood)  

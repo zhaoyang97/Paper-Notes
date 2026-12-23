@@ -13,8 +13,12 @@ tags:
   - "高维 latent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffusion_transformers_with_representation_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Transformers with Representation Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffusion_transformers_with_representation_autoencoders/](https://papernotes.org/ICLR2026/image_generation/diffusion_transformers_with_representation_autoencoders/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0u1LigJaab](https://openreview.net/forum?id=0u1LigJaab)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "训练效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/improving_autoregressive_visual_generation_with_cluster-oriented_token_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Autoregressive Visual Generation with Cluster-Oriented Token Prediction
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/improving_autoregressive_visual_generation_with_cluster-oriented_token_predictio/](https://papernotes.org/CVPR2025/llm_pretraining/improving_autoregressive_visual_generation_with_cluster-oriented_token_predictio/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.00880](https://arxiv.org/abs/2501.00880)  
 **代码**: [https://github.com/sjtuplayer/IAR](https://github.com/sjtuplayer/IAR)  

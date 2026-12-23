@@ -13,8 +13,12 @@ tags:
   - "前瞻性推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/towards_evaluating_proactive_risk_awareness_of_multimodal_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Evaluating Proactive Risk Awareness of Multimodal Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/towards_evaluating_proactive_risk_awareness_of_multimodal_language_models/](https://papernotes.org/NeurIPS2025/multimodal_vlm/towards_evaluating_proactive_risk_awareness_of_multimodal_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17455](https://arxiv.org/abs/2505.17455)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/Youliang/PaSBench)  

@@ -13,8 +13,12 @@ tags:
   - "SelectiveMAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/harnessing_massive_satellite_imagery_with_efficient_masked_image_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Massive Satellite Imagery with Efficient Masked Image Modeling
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/harnessing_massive_satellite_imagery_with_efficient_masked_image_modeling/](https://papernotes.org/ICCV2025/segmentation/harnessing_massive_satellite_imagery_with_efficient_masked_image_modeling/)  
 **会议**: ICCV 2025  
 **arXiv**: [2406.11933](https://arxiv.org/abs/2406.11933)  
 **代码**: [SelectiveMAE](https://github.com/fengxiangwang/SelectiveMAE)  

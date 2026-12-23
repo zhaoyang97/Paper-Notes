@@ -13,8 +13,12 @@ tags:
   - "序列决策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/enhancing_decision-making_of_large_language_models_via_actor-critic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Decision-Making of Large Language Models via Actor-Critic
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/enhancing_decision-making_of_large_language_models_via_actor-critic/](https://papernotes.org/ICML2025/reinforcement_learning/enhancing_decision-making_of_large_language_models_via_actor-critic/)  
 **会议**: ICML2025  
 **arXiv**: [2506.06376](https://arxiv.org/abs/2506.06376)  
 **代码**: [GitHub](https://github.com/drdh/LAC)  

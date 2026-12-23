@@ -13,8 +13,12 @@ tags:
   - "数字人文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/critical_confabulation_can_llms_hallucinate_for_social_good/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critical Confabulation: Can LLMs Hallucinate for Social Good?
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/critical_confabulation_can_llms_hallucinate_for_social_good/](https://papernotes.org/ICLR2026/hallucination/critical_confabulation_can_llms_hallucinate_for_social_good/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wGFD7ITicm](https://openreview.net/forum?id=wGFD7ITicm)  
 **代码**: 待确认（camera-ready 随论文发布，BWTC 数据需 ARTFL 授权）  

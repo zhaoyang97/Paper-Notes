@@ -12,8 +12,12 @@ tags:
   - "查询机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/racformer_towards_high-quality_3d_object_detection_via_query-based_radar-camera_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RaCFormer: Towards High-Quality 3D Object Detection via Query-based Radar-Camera Fusion
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/racformer_towards_high-quality_3d_object_detection_via_query-based_radar-camera_/](https://papernotes.org/CVPR2025/autonomous_driving/racformer_towards_high-quality_3d_object_detection_via_query-based_radar-camera_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.12725](https://arxiv.org/abs/2412.12725)  
 **代码**: [GitHub](https://github.com/cxmomo/RaCFormer)  

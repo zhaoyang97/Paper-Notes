@@ -13,8 +13,12 @@ tags:
   - "知识增强推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/etva_evaluation_of_text-to-video_alignment_via_fine-grained_question_generation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETVA: Evaluation of Text-to-Video Alignment via Fine-Grained Question Generation and Answering
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/etva_evaluation_of_text-to-video_alignment_via_fine-grained_question_generation_/](https://papernotes.org/ICCV2025/video_generation/etva_evaluation_of_text-to-video_alignment_via_fine-grained_question_generation_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.16867](https://arxiv.org/abs/2503.16867)  
 **代码**: [eftv-eval.github.io/etva-eval](https://eftv-eval.github.io/etva-eval)  

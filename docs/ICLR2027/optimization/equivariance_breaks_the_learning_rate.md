@@ -13,8 +13,12 @@ tags:
   - "矩阵优化器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Equivariance Breaks the Learning Rate
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/](https://papernotes.org/ICLR2027/optimization/equivariance_breaks_the_learning_rate/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.08381](https://arxiv.org/abs/2609.08381)  
 **OpenReview**: [https://openreview.net/forum?id=nWCmIrlhFN](https://openreview.net/forum?id=nWCmIrlhFN)  

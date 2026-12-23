@@ -13,8 +13,12 @@ tags:
   - "知识图谱补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/finding_the_minimal_parameter_budget_for_implicit_reasoning_a_data_complexity_dr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding the Minimal Parameter Budget for Implicit Reasoning: A Data Complexity Driven Scaling Law for Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/finding_the_minimal_parameter_budget_for_implicit_reasoning_a_data_complexity_dr/](https://papernotes.org/ICML2026/graph_learning/finding_the_minimal_parameter_budget_for_implicit_reasoning_a_data_complexity_dr/)  
 **会议**: ICML 2026  
 **arXiv**: [2504.03635](https://arxiv.org/abs/2504.03635)  
 **代码**: https://github.com/WANGXinyiLinda/reasoning-scaling-law (有)  

@@ -13,8 +13,12 @@ tags:
   - "高阶相关性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/graph_learning/dvhgnn_multi-scale_dilated_vision_hgnn_for_efficient_vision_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DVHGNN: Multi-Scale Dilated Vision HGNN for Efficient Vision Recognition
 
+**网页版**: [https://papernotes.org/CVPR2025/graph_learning/dvhgnn_multi-scale_dilated_vision_hgnn_for_efficient_vision_recognition/](https://papernotes.org/CVPR2025/graph_learning/dvhgnn_multi-scale_dilated_vision_hgnn_for_efficient_vision_recognition/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14867](https://arxiv.org/abs/2503.14867)  
 **代码**: 无（论文未提供）  

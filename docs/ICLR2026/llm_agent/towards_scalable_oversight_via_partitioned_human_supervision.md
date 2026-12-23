@@ -13,8 +13,12 @@ tags:
   - "Agent训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/towards_scalable_oversight_via_partitioned_human_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Scalable Oversight via Partitioned Human Supervision
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/towards_scalable_oversight_via_partitioned_human_supervision/](https://papernotes.org/ICLR2026/llm_agent/towards_scalable_oversight_via_partitioned_human_supervision/)  
 **会议**: ICLR2026  
 **arXiv**: [2510.22500](https://arxiv.org/abs/2510.22500)  
 **代码**: 已开源  

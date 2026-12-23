@@ -12,8 +12,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/tined_gnns-to-mlps_by_teacher_injection_and_dirichlet_energy_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TINED: GNNs-to-MLPs by Teacher Injection and Dirichlet Energy Distillation
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/tined_gnns-to-mlps_by_teacher_injection_and_dirichlet_energy_distillation/](https://papernotes.org/ICML2025/graph_learning/tined_gnns-to-mlps_by_teacher_injection_and_dirichlet_energy_distillation/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.11180](https://arxiv.org/abs/2412.11180)  
 **代码**: [https://github.com/scottjiao/TINED_ICML25/](https://github.com/scottjiao/TINED_ICML25/)  

@@ -13,8 +13,12 @@ tags:
   - "图文检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_via_phased_teacher_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Dataset Distillation via Phased Teacher Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_via_phased_teacher_models/](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_via_phased_teacher_models/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Previsior/PTM-ST](https://github.com/Previsior/PTM-ST)  
 **领域**: 多模态 / 数据集蒸馏  

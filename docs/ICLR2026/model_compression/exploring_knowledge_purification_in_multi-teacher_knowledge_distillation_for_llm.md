@@ -13,8 +13,12 @@ tags:
   - "知识冲突"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/exploring_knowledge_purification_in_multi-teacher_knowledge_distillation_for_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Knowledge Purification in Multi-Teacher Knowledge Distillation for LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/exploring_knowledge_purification_in_multi-teacher_knowledge_distillation_for_llm/](https://papernotes.org/ICLR2026/model_compression/exploring_knowledge_purification_in_multi-teacher_knowledge_distillation_for_llm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7pvJoB4aKO](https://openreview.net/forum?id=7pvJoB4aKO)  
 **代码**: 待确认  

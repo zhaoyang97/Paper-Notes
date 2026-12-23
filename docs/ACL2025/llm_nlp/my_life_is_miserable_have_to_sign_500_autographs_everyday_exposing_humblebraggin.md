@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/my_life_is_miserable_have_to_sign_500_autographs_everyday_exposing_humblebraggin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "My life is miserable, have to sign 500 autographs everyday": Exposing Humblebragging, the Brags in Disguise
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/my_life_is_miserable_have_to_sign_500_autographs_everyday_exposing_humblebraggin/](https://papernotes.org/ACL2025/llm_nlp/my_life_is_miserable_have_to_sign_500_autographs_everyday_exposing_humblebraggin/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.20057](https://arxiv.org/abs/2412.20057)  
 **代码**: [有 (GitHub)](https://github.com/SharathHN/HB-24)  

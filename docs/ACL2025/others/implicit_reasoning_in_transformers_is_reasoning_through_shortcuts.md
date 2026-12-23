@@ -12,8 +12,12 @@ tags:
   - "泛化能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/implicit_reasoning_in_transformers_is_reasoning_through_shortcuts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Reasoning in Transformers is Reasoning through Shortcuts
 
+**网页版**: [https://papernotes.org/ACL2025/others/implicit_reasoning_in_transformers_is_reasoning_through_shortcuts/](https://papernotes.org/ACL2025/others/implicit_reasoning_in_transformers_is_reasoning_through_shortcuts/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2503.07604](https://arxiv.org/abs/2503.07604)  
 **代码**: [GitHub](https://github.com/TianheL/LM-Implicit-Reasoning)  

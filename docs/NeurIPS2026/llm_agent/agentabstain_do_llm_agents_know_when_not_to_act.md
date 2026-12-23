@@ -14,8 +14,12 @@ tags:
   - "不可逆动作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentAbstain: Do LLM Agents Know When Not to Act?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/](https://papernotes.org/NeurIPS2026/llm_agent/agentabstain_do_llm_agents_know_when_not_to_act/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.10059](https://arxiv.org/abs/2607.10059)  
 **论文**: [https://arxiv.org/abs/2607.10059](https://arxiv.org/abs/2607.10059)  

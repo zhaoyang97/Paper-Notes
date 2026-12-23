@@ -15,8 +15,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowHOI: Flow-based Semantics-Grounded Generation of Hand-Object Interactions for Dexterous Robot Manipulation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/](https://papernotes.org/NeurIPS2026/robotics/flowhoi_flow_based_semantics_grounded_generation_of_hand_object_interactions_for/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.13444](https://arxiv.org/abs/2602.13444)  
 **代码**: [https://huajian-zeng.github.io/projects/flowhoi](https://huajian-zeng.github.io/projects/flowhoi)  

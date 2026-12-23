@@ -13,8 +13,12 @@ tags:
   - "多臂老虎机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_bandits_regret_lower_bounds_and_optimal_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Bandits: Regret Lower Bounds and Optimal Algorithms
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_bandits_regret_lower_bounds_and_optimal_algorithms/](https://papernotes.org/NeurIPS2025/multimodal_vlm/multimodal_bandits_regret_lower_bounds_and_optimal_algorithms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25811](https://arxiv.org/abs/2510.25811)  
 **代码**: [GitHub](https://github.com/wilrev/MultimodalBandits)  

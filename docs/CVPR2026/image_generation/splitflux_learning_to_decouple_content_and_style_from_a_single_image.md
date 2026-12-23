@@ -13,8 +13,12 @@ tags:
   - "重上下文化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/splitflux_learning_to_decouple_content_and_style_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplitFlux: Learning to Decouple Content and Style from a Single Image
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/splitflux_learning_to_decouple_content_and_style_from_a_single_image/](https://papernotes.org/CVPR2026/image_generation/splitflux_learning_to_decouple_content_and_style_from_a_single_image/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SplitFlux_Learning_to_Decouple_Content_and_Style_from_a_Single_CVPR_2026_paper.html)  
 **代码**: https://github.com/yangyt46/SplitFlux  

@@ -13,8 +13,12 @@ tags:
   - "奖励设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/id-crafter_vlm-grounded_online_rl_for_compositional_multi-subject_video_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ID-Crafter: VLM-Grounded Online RL for Compositional Multi-Subject Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/id-crafter_vlm-grounded_online_rl_for_compositional_multi-subject_video_generati/](https://papernotes.org/CVPR2026/video_generation/id-crafter_vlm-grounded_online_rl_for_compositional_multi-subject_video_generati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_ID-Crafter_VLM-Grounded_Online_RL_for_Compositional_Multi-Subject_Video_Generation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://angericky.github.io/ID-Crafter)  

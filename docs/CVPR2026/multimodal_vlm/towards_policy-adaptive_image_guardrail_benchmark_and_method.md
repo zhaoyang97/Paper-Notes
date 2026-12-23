@@ -13,8 +13,12 @@ tags:
   - "安全基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/towards_policy-adaptive_image_guardrail_benchmark_and_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Policy-Adaptive Image Guardrail: Benchmark and Method
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/towards_policy-adaptive_image_guardrail_benchmark_and_method/](https://papernotes.org/CVPR2026/multimodal_vlm/towards_policy-adaptive_image_guardrail_benchmark_and_method/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Piao_Towards_Policy-Adaptive_Image_Guardrail_Benchmark_and_Method_CVPR_2026_paper.html)  
 **代码**: 有（论文称 release code & data at GitHub，具体仓库地址未给，⚠️ 以原文为准）  

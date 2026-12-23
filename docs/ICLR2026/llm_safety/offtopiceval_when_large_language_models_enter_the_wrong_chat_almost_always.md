@@ -13,8 +13,12 @@ tags:
   - "多语言评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/offtopiceval_when_large_language_models_enter_the_wrong_chat_almost_always/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OffTopicEval: When Large Language Models Enter the Wrong Chat, Almost Always!
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/offtopiceval_when_large_language_models_enter_the_wrong_chat_almost_always/](https://papernotes.org/ICLR2026/llm_safety/offtopiceval_when_large_language_models_enter_the_wrong_chat_almost_always/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EcIyiJrajc](https://openreview.net/forum?id=EcIyiJrajc)  
 **代码**: https://github.com/declare-lab/OffTopicEval  

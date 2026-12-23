@@ -13,8 +13,12 @@ tags:
   - "极端条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/re-coding_for_uncertainties_edge-awareness_semantic_concordance_for_resilient_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-coding for Uncertainties: Edge-awareness Semantic Concordance for Resilient Event-RGB Segmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/re-coding_for_uncertainties_edge-awareness_semantic_concordance_for_resilient_ev/](https://papernotes.org/NeurIPS2025/segmentation/re-coding_for_uncertainties_edge-awareness_semantic_concordance_for_resilient_ev/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08269](https://arxiv.org/abs/2511.08269)  
 **代码**: [https://github.com/iCVTEAM/ESC](https://github.com/iCVTEAM/ESC)  

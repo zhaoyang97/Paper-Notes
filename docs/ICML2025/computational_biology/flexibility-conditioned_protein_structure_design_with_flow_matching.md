@@ -13,8 +13,12 @@ tags:
   - "分子动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/flexibility-conditioned_protein_structure_design_with_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flexibility-conditioned Protein Structure Design with Flow Matching
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/flexibility-conditioned_protein_structure_design_with_flow_matching/](https://papernotes.org/ICML2025/computational_biology/flexibility-conditioned_protein_structure_design_with_flow_matching/)  
 **会议**: ICML 2025  
 **arXiv**: [2508.18211](https://arxiv.org/abs/2508.18211)  
 **代码**: [graeter-group/flips](https://github.com/graeter-group/flips)  

@@ -13,8 +13,12 @@ tags:
   - "VR/AR交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/omg-bench_a_new_challenging_benchmark_for_skeleton-based_online_micro_hand_gestu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMG-Bench: A New Challenging Benchmark for Skeleton-based Online Micro Hand Gesture Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/omg-bench_a_new_challenging_benchmark_for_skeleton-based_online_micro_hand_gestu/](https://papernotes.org/CVPR2026/human_understanding/omg-bench_a_new_challenging_benchmark_for_skeleton-based_online_micro_hand_gestu/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.16727](https://arxiv.org/abs/2512.16727)  
 **代码**: [项目页面](https://omg-bench.github.io/)  

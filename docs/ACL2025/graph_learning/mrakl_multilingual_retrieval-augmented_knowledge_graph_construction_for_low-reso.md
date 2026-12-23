@@ -13,8 +13,12 @@ tags:
   - "知识图谱补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/mrakl_multilingual_retrieval-augmented_knowledge_graph_construction_for_low-reso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mRAKL: Multilingual Retrieval-Augmented Knowledge Graph Construction for Low-Resourced Languages
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/mrakl_multilingual_retrieval-augmented_knowledge_graph_construction_for_low-reso/](https://papernotes.org/ACL2025/graph_learning/mrakl_multilingual_retrieval-augmented_knowledge_graph_construction_for_low-reso/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.16011](https://arxiv.org/abs/2507.16011)  
 **代码**: 即将发布  

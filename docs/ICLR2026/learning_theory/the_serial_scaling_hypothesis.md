@@ -15,8 +15,12 @@ tags:
   - "Scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_serial_scaling_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Serial Scaling Hypothesis
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_serial_scaling_hypothesis/](https://papernotes.org/ICLR2026/learning_theory/the_serial_scaling_hypothesis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ObXB7KJn0B](https://openreview.net/forum?id=ObXB7KJn0B)  
 **项目页**: [serial-scaling-hypothesis.github.io](https://serial-scaling-hypothesis.github.io)  

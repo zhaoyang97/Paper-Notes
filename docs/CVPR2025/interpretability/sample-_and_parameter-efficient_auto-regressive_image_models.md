@@ -13,8 +13,12 @@ tags:
   - "视觉表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/sample-_and_parameter-efficient_auto-regressive_image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample- and Parameter-Efficient Auto-Regressive Image Models
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/sample-_and_parameter-efficient_auto-regressive_image_models/](https://papernotes.org/CVPR2025/interpretability/sample-_and_parameter-efficient_auto-regressive_image_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15648](https://arxiv.org/abs/2411.15648)  
 **代码**: [github.com/elad-amrani/xtra](https://github.com/elad-amrani/xtra)  

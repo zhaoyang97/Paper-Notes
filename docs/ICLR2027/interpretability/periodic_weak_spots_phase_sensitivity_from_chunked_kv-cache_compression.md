@@ -13,8 +13,12 @@ tags:
   - "长上下文检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/](https://papernotes.org/ICLR2027/interpretability/periodic_weak_spots_phase_sensitivity_from_chunked_kv-cache_compression/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36322](https://arxiv.org/abs/2609.36322)  
 **OpenReview**: [https://openreview.net/forum?id=2dhoYgHiC2](https://openreview.net/forum?id=2dhoYgHiC2)  

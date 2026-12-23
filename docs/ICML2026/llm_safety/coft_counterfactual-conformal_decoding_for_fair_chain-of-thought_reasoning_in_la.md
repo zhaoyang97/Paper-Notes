@@ -13,8 +13,12 @@ tags:
   - "无训练去偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/coft_counterfactual-conformal_decoding_for_fair_chain-of-thought_reasoning_in_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COFT: Counterfactual-Conformal Decoding for Fair Chain-of-Thought Reasoning in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/coft_counterfactual-conformal_decoding_for_fair_chain-of-thought_reasoning_in_la/](https://papernotes.org/ICML2026/llm_safety/coft_counterfactual-conformal_decoding_for_fair_chain-of-thought_reasoning_in_la/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30641](https://arxiv.org/abs/2605.30641)  
 **代码**: 无  

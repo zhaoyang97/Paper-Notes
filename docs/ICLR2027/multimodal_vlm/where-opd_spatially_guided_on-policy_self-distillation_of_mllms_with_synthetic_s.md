@@ -13,8 +13,12 @@ tags:
   - "视觉感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where-OPD: Spatially Guided On-Policy Self-Distillation of MLLMs with Synthetic Scenes
 
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s/](https://papernotes.org/ICLR2027/multimodal_vlm/where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02117](https://arxiv.org/abs/2610.02117)  
 **OpenReview**: [https://openreview.net/forum?id=FYCUwYTT6g](https://openreview.net/forum?id=FYCUwYTT6g)  

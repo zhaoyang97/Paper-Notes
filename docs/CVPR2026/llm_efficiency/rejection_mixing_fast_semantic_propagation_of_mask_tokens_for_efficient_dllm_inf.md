@@ -13,8 +13,12 @@ tags:
   - "免训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_efficiency/rejection_mixing_fast_semantic_propagation_of_mask_tokens_for_efficient_dllm_inf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rejection Mixing: Fast Semantic Propagation of Mask Tokens for Efficient DLLM Inference
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_efficiency/rejection_mixing_fast_semantic_propagation_of_mask_tokens_for_efficient_dllm_inf/](https://papernotes.org/CVPR2026/llm_efficiency/rejection_mixing_fast_semantic_propagation_of_mask_tokens_for_efficient_dllm_inf/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Rejection_Mixing_Fast_Semantic_Propagation_of_Mask_Tokens_for_Efficient_CVPR_2026_paper.html)  
 **代码**: https://github.com/Serpientw/ReMix-DLLM  

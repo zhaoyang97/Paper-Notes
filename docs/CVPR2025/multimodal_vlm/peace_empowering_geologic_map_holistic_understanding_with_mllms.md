@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/peace_empowering_geologic_map_holistic_understanding_with_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PEACE: Empowering Geologic Map Holistic Understanding with MLLMs
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/peace_empowering_geologic_map_holistic_understanding_with_mllms/](https://papernotes.org/CVPR2025/multimodal_vlm/peace_empowering_geologic_map_holistic_understanding_with_mllms/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.06184](https://arxiv.org/abs/2501.06184)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "HoD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/trokens_semantic-aware_relational_trajectory_tokens_for_few-shot_action_recognit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trokens: Semantic-Aware Relational Trajectory Tokens for Few-Shot Action Recognition
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/trokens_semantic-aware_relational_trajectory_tokens_for_few-shot_action_recognit/](https://papernotes.org/ICCV2025/video_understanding/trokens_semantic-aware_relational_trajectory_tokens_for_few-shot_action_recognit/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.03695](https://arxiv.org/abs/2508.03695)  
 **代码**: [项目页面](https://pulkitkumar95.github.io/trokens)  

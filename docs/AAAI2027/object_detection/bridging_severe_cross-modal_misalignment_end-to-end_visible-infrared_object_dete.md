@@ -12,8 +12,12 @@ tags:
   - "光照引导融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Severe Cross-Modal Misalignment: End-to-End Visible-Infrared Object Detection via Explicit Feature-Domain Affine Registration
 
+**网页版**: [https://papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/](https://papernotes.org/AAAI2027/object_detection/bridging_severe_cross-modal_misalignment_end-to-end_visible-infrared_object_dete/)  
 **会议**: AAAI2027（录用为作者自报，未独立核实）  
 **arXiv**: [2608.10680](https://arxiv.org/abs/2608.10680)  
 **领域**: 目标检测  

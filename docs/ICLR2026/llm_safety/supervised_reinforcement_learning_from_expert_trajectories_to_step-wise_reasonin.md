@@ -13,8 +13,12 @@ tags:
   - "难题学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/supervised_reinforcement_learning_from_expert_trajectories_to_step-wise_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supervised Reinforcement Learning: From Expert Trajectories to Step-wise Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/supervised_reinforcement_learning_from_expert_trajectories_to_step-wise_reasonin/](https://papernotes.org/ICLR2026/llm_safety/supervised_reinforcement_learning_from_expert_trajectories_to_step-wise_reasonin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.25992](https://arxiv.org/abs/2510.25992)  
 **代码**: 无  

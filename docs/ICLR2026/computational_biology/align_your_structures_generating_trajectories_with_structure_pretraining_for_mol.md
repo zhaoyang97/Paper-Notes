@@ -13,8 +13,12 @@ tags:
   - "构象生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/align_your_structures_generating_trajectories_with_structure_pretraining_for_mol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align Your Structures: Generating Trajectories with Structure Pretraining for Molecular Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/align_your_structures_generating_trajectories_with_structure_pretraining_for_mol/](https://papernotes.org/ICLR2026/computational_biology/align_your_structures_generating_trajectories_with_structure_pretraining_for_mol/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OKQYMeWlGa](https://openreview.net/forum?id=OKQYMeWlGa)  
 **代码**: https://github.com/ani11452/Align_Your_Structures  

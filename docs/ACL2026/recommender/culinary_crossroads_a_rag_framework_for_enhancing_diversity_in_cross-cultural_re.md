@@ -14,8 +14,12 @@ tags:
   - "CultureScore"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Culinary Crossroads: A RAG Framework for Enhancing Diversity in Cross-Cultural Recipe Adaptation
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re/](https://papernotes.org/ACL2026/recommender/culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re/)  
 **会议**: ACL 2026  
 **arXiv**: [2507.21934](https://arxiv.org/abs/2507.21934)  
 **代码**: <https://github.com/TenneyHu/CARRIAGE>  

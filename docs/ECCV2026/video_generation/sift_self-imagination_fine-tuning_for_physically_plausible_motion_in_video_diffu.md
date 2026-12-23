@@ -13,8 +13,12 @@ tags:
   - "运动纠缠"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/sift_self-imagination_fine-tuning_for_physically_plausible_motion_in_video_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIFT: Self-Imagination Fine-Tuning for Physically Plausible Motion in Video Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/sift_self-imagination_fine-tuning_for_physically_plausible_motion_in_video_diffu/](https://papernotes.org/ECCV2026/video_generation/sift_self-imagination_fine-tuning_for_physically_plausible_motion_in_video_diffu/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.27741](https://arxiv.org/abs/2606.27741)  
 **代码**: 无  

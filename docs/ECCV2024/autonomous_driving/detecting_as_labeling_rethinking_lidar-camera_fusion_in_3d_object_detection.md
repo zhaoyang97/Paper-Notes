@@ -13,8 +13,12 @@ tags:
   - "速度精度权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/detecting_as_labeling_rethinking_lidar-camera_fusion_in_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting As Labeling: Rethinking LiDAR-camera Fusion in 3D Object Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/detecting_as_labeling_rethinking_lidar-camera_fusion_in_3d_object_detection/](https://papernotes.org/ECCV2024/autonomous_driving/detecting_as_labeling_rethinking_lidar-camera_fusion_in_3d_object_detection/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.07152](https://arxiv.org/abs/2311.07152)  
 **代码**: [https://github.com/HuangJunJie2017/BEVDet](https://github.com/HuangJunJie2017/BEVDet)  

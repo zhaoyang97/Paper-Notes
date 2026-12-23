@@ -14,8 +14,12 @@ tags:
   - "gist extraction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/remem_reasoning_with_episodic_memory_in_language_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REMem: Reasoning with Episodic Memory in Language Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/remem_reasoning_with_episodic_memory_in_language_agent/](https://papernotes.org/ICLR2026/llm_agent/remem_reasoning_with_episodic_memory_in_language_agent/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.13530](https://arxiv.org/abs/2602.13530)  
 **代码**: [intuit-ai-research/REMem](https://github.com/intuit-ai-research/REMem)  

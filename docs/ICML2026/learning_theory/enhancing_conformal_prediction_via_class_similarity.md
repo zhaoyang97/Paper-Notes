@@ -14,8 +14,12 @@ tags:
   - "神经坍缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/enhancing_conformal_prediction_via_class_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Conformal Prediction via Class Similarity
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/enhancing_conformal_prediction_via_class_similarity/](https://papernotes.org/ICML2026/learning_theory/enhancing_conformal_prediction_via_class_similarity/)  
 **会议**: ICML2026  
 **arXiv**: [2511.19359](https://arxiv.org/abs/2511.19359)  
 **代码**: 论文未给出公开仓库链接  

@@ -13,8 +13,12 @@ tags:
   - "近距离交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstructing Close Human Interaction with Appearance and Proxemics Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/](https://papernotes.org/CVPR2025/human_understanding/reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2507.02565](https://arxiv.org/abs/2507.02565)  
 **代码**: [https://www.buzhenhuang.com/works/CloseApp.html](https://www.buzhenhuang.com/works/CloseApp.html)  

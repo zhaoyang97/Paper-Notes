@@ -13,8 +13,12 @@ tags:
   - "涌现能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/panda_a_pretrained_forecast_model_for_chaotic_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Panda: A Pretrained Forecast Model for Chaotic Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/panda_a_pretrained_forecast_model_for_chaotic_dynamics/](https://papernotes.org/ICLR2026/time_series/panda_a_pretrained_forecast_model_for_chaotic_dynamics/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DgnsohAUMn](https://openreview.net/forum?id=DgnsohAUMn)  
 **代码**: https://github.com/abao1999/panda  

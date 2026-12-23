@@ -13,8 +13,12 @@ tags:
   - "分布偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpertMuon-Compass: Alignment-Guided Step Sizes for Mixture-of-Experts Training
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/](https://papernotes.org/ICLR2027/optimization/expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04140](https://arxiv.org/abs/2610.04140)  
 **OpenReview**: [https://openreview.net/forum?id=TZhaKP3ihm](https://openreview.net/forum?id=TZhaKP3ihm)  

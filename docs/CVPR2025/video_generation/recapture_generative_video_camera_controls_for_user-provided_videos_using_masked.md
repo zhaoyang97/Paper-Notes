@@ -13,8 +13,12 @@ tags:
   - "点云渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/recapture_generative_video_camera_controls_for_user-provided_videos_using_masked/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCapture: Generative Video Camera Controls for User-Provided Videos Using Masked Video Fine-Tuning
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/recapture_generative_video_camera_controls_for_user-provided_videos_using_masked/](https://papernotes.org/CVPR2025/video_generation/recapture_generative_video_camera_controls_for_user-provided_videos_using_masked/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.05003](https://arxiv.org/abs/2411.05003)  
 **代码**: [https://generative-video-camera-controls.github.io](https://generative-video-camera-controls.github.io)  

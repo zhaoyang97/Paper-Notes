@@ -13,8 +13,12 @@ tags:
   - "GPU 内核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/trainable_log-linear_sparse_attention_for_efficient_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trainable Log-linear Sparse Attention for Efficient Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/trainable_log-linear_sparse_attention_for_efficient_diffusion_transformers/](https://papernotes.org/CVPR2026/model_compression/trainable_log-linear_sparse_attention_for_efficient_diffusion_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Trainable_Log-linear_Sparse_Attention_for_Efficient_Diffusion_Transformers_CVPR_2026_paper.html)  
 **领域**: 模型压缩 / 高效注意力 / 扩散Transformer  

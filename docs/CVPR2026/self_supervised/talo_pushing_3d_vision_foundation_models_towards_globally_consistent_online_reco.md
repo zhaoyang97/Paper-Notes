@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/talo_pushing_3d_vision_foundation_models_towards_globally_consistent_online_reco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TALO: Pushing 3D Vision Foundation Models Towards Globally Consistent Online Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/talo_pushing_3d_vision_foundation_models_towards_globally_consistent_online_reco/](https://papernotes.org/CVPR2026/self_supervised/talo_pushing_3d_vision_foundation_models_towards_globally_consistent_online_reco/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.02341](https://arxiv.org/abs/2512.02341)  
 **代码**: [GitHub](https://github.com/Xian-Bei/TALO)  

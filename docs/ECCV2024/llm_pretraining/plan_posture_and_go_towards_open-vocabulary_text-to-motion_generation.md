@@ -13,8 +13,12 @@ tags:
   - "人体运动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plan, Posture and Go: Towards Open-Vocabulary Text-to-Motion Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/](https://papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.14828](https://arxiv.org/abs/2312.14828)  
 **代码**: [https://moonsliu.github.io/Pro-Motion](https://moonsliu.github.io/Pro-Motion)  

@@ -13,8 +13,12 @@ tags:
   - "重要性加权回放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/reinforced_sequential_monte_carlo_for_amortised_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforced Sequential Monte Carlo for Amortised Sampling
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/reinforced_sequential_monte_carlo_for_amortised_sampling/](https://papernotes.org/ICML2026/reinforcement_learning/reinforced_sequential_monte_carlo_for_amortised_sampling/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.11711](https://arxiv.org/abs/2510.11711)  
 **代码**: https://github.com/hyeok9855/ReinforcedSMC (有)  

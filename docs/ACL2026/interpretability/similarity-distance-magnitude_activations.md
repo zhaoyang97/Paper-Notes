@@ -13,8 +13,12 @@ tags:
   - "预测不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/similarity-distance-magnitude_activations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Similarity-Distance-Magnitude Activations
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/similarity-distance-magnitude_activations/](https://papernotes.org/ACL2026/interpretability/similarity-distance-magnitude_activations/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.12760](https://arxiv.org/abs/2509.12760)  
 **代码**: 无  

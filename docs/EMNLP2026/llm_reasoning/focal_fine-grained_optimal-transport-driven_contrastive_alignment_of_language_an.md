@@ -13,8 +13,12 @@ tags:
   - "跨模态表征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/focal_fine-grained_optimal-transport-driven_contrastive_alignment_of_language_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOCAL: Fine-Grained Optimal-Transport-Driven Contrastive Alignment of Language and ECGs with Waveform Enhancement
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/focal_fine-grained_optimal-transport-driven_contrastive_alignment_of_language_an/](https://papernotes.org/EMNLP2026/llm_reasoning/focal_fine-grained_optimal-transport-driven_contrastive_alignment_of_language_an/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1244/)  
 **代码**: [https://github.com/CuCl-2/FOCAL](https://github.com/CuCl-2/FOCAL)  

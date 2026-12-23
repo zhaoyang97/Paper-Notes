@@ -13,8 +13,12 @@ tags:
   - "性格塑造"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/maps_multi-agent_personality_shaping_for_collaborative_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAPS: Multi-Agent Personality Shaping for Collaborative Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/maps_multi-agent_personality_shaping_for_collaborative_reaso/](https://papernotes.org/AAAI2026/llm_agent/maps_multi-agent_personality_shaping_for_collaborative_reaso/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.16905](https://arxiv.org/abs/2503.16905)  
 **代码**: [https://github.com/exoskeletonzj/MAPS](https://github.com/exoskeletonzj/MAPS)  

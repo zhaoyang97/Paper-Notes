@@ -13,8 +13,12 @@ tags:
   - "组合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/pathwise_planning_through_world_model_for_automated_heuristic_design_via_self-ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PathWise: Planning through World Model for Automated Heuristic Design via Self-Evolving LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/pathwise_planning_through_world_model_for_automated_heuristic_design_via_self-ev/](https://papernotes.org/ICML2026/optimization/pathwise_planning_through_world_model_for_automated_heuristic_design_via_self-ev/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.20539](https://arxiv.org/abs/2601.20539)  
 **代码**: 待确认  

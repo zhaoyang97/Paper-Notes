@@ -15,8 +15,12 @@ tags:
   - "linear programming"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/multi-environment_pomdps_discrete_model_uncertainty_under_partial_observability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Environment POMDPs: Discrete Model Uncertainty Under Partial Observability
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/multi-environment_pomdps_discrete_model_uncertainty_under_partial_observability/](https://papernotes.org/NeurIPS2025/llm_alignment/multi-environment_pomdps_discrete_model_uncertainty_under_partial_observability/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23744](https://arxiv.org/abs/2510.23744)  
 **代码**: GitHub（https://github.com/ ，见论文引用 [6]）  

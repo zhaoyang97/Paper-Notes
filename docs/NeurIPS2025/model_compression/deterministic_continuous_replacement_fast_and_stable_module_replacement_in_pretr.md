@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/deterministic_continuous_replacement_fast_and_stable_module_replacement_in_pretr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deterministic Continuous Replacement: Fast and Stable Module Replacement in Pretrained Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/deterministic_continuous_replacement_fast_and_stable_module_replacement_in_pretr/](https://papernotes.org/NeurIPS2025/model_compression/deterministic_continuous_replacement_fast_and_stable_module_replacement_in_pretr/)  
 **会议**: NeurIPS 2025 (ScaleOPT Workshop)  
 **arXiv**: [2511.18670](https://arxiv.org/abs/2511.18670)  
 **代码**: 暂未公开（作者称将在扩展版本中发布）  

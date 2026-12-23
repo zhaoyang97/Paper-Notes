@@ -14,8 +14,12 @@ tags:
   - "有限总体推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/integer_programming_for_generalized_causal_bootstrap_designs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Integer Programming for Generalized Causal Bootstrap Designs
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/integer_programming_for_generalized_causal_bootstrap_designs/](https://papernotes.org/ICML2025/optimization/integer_programming_for_generalized_causal_bootstrap_designs/)  
 **会议**: ICML2025  
 **arXiv**: [2410.21464](https://arxiv.org/abs/2410.21464)  
 **代码**: 未公开（文中提及开源求解器）  

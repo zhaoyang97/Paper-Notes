@@ -13,8 +13,12 @@ tags:
   - "虚拟介入仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Diffusion Model for Simulation Ready Coronary Anatomy with Morpho-skeletal Control
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/](https://papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.15631](https://arxiv.org/abs/2407.15631)  
 **代码**: 无  

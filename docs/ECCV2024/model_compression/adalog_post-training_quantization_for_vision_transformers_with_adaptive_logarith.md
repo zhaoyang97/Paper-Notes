@@ -13,8 +13,12 @@ tags:
   - "ViT量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaLog: Post-Training Quantization for Vision Transformers with Adaptive Logarithm Quantizer
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/](https://papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12951](https://arxiv.org/abs/2407.12951)  
 **代码**: [https://github.com/GoatWu/AdaLog](https://github.com/GoatWu/AdaLog)  

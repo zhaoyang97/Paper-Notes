@@ -13,8 +13,12 @@ tags:
   - "神经场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/superf_neural_implicit_fields_for_multi-image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SuperF: Neural Implicit Fields for Multi-Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/superf_neural_implicit_fields_for_multi-image_super-resolution/](https://papernotes.org/ICLR2026/image_restoration/superf_neural_implicit_fields_for_multi-image_super-resolution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FiiItlSqqL](https://openreview.net/forum?id=FiiItlSqqL)  
 **代码**: https://sjyhne.github.io/superf (项目页 + demo + 数据集)  

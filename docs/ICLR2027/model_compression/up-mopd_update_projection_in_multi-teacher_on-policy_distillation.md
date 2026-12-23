@@ -13,8 +13,12 @@ tags:
   - "能力整合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UP-MOPD: Update Projection in Multi-Teacher On-Policy Distillation
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/](https://papernotes.org/ICLR2027/model_compression/up-mopd_update_projection_in_multi-teacher_on-policy_distillation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.08398](https://arxiv.org/abs/2610.08398)  
 **OpenReview**: [https://openreview.net/forum?id=LZxfSX1Oqu](https://openreview.net/forum?id=LZxfSX1Oqu)  

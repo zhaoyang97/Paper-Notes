@@ -13,8 +13,12 @@ tags:
   - "开放集时序检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/impact_influence_modeling_for_open-set_time_series_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMPACT: Influence Modeling for Open-Set Time Series Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/impact_influence_modeling_for_open-set_time_series_anomaly_detection/](https://papernotes.org/ICML2026/time_series/impact_influence_modeling_for_open-set_time_series_anomaly_detection/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.29183](https://arxiv.org/abs/2603.29183)  
 **代码**: https://github.com/mala-lab/IMPACT  

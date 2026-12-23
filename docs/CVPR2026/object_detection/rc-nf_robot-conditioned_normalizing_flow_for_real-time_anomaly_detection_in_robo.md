@@ -13,8 +13,12 @@ tags:
   - "分布外"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/rc-nf_robot-conditioned_normalizing_flow_for_real-time_anomaly_detection_in_robo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RC-NF: Robot-Conditioned Normalizing Flow for Real-Time Anomaly Detection in Robotic Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/rc-nf_robot-conditioned_normalizing_flow_for_real-time_anomaly_detection_in_robo/](https://papernotes.org/CVPR2026/object_detection/rc-nf_robot-conditioned_normalizing_flow_for_real-time_anomaly_detection_in_robo/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.11106](https://arxiv.org/abs/2603.11106)  
 **代码**: 无  

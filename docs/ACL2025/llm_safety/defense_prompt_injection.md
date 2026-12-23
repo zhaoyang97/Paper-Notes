@@ -13,8 +13,12 @@ tags:
   - "LLM safety"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/defense_prompt_injection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Defense Against Prompt Injection Attack by Leveraging Attack Techniques
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/defense_prompt_injection/](https://papernotes.org/ACL2025/llm_safety/defense_prompt_injection/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.00459](https://arxiv.org/abs/2411.00459)  
 **代码**: [GitHub](https://github.com/LukeChen-go/pia-defense-by-attack)  

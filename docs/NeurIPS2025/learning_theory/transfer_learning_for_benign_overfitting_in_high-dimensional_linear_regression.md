@@ -13,8 +13,12 @@ tags:
   - "模型偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/transfer_learning_for_benign_overfitting_in_high-dimensional_linear_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transfer Learning for Benign Overfitting in High-Dimensional Linear Regression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/transfer_learning_for_benign_overfitting_in_high-dimensional_linear_regression/](https://papernotes.org/NeurIPS2025/learning_theory/transfer_learning_for_benign_overfitting_in_high-dimensional_linear_regression/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.15337](https://arxiv.org/abs/2510.15337)  
 **作者**: Yeichan Kim (Yonsei University), Ilmun Kim (KAIST), Seyoung Park (Yonsei University)  

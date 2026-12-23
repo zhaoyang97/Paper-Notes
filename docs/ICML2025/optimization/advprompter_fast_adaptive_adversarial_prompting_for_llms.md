@@ -13,8 +13,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/advprompter_fast_adaptive_adversarial_prompting_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdvPrompter: Fast Adaptive Adversarial Prompting for LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/advprompter_fast_adaptive_adversarial_prompting_for_llms/](https://papernotes.org/ICML2025/optimization/advprompter_fast_adaptive_adversarial_prompting_for_llms/)  
 **会议**: ICML 2025  
 **arXiv**: [2404.16873](https://arxiv.org/abs/2404.16873)  
 **代码**: [https://github.com/facebookresearch/advprompter](https://github.com/facebookresearch/advprompter)  

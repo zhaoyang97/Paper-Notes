@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/improving_chain-of-thought_reasoning_via_quasi-symbolic_abstractions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Chain-of-Thought Reasoning via Quasi-Symbolic Abstractions
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/improving_chain-of-thought_reasoning_via_quasi-symbolic_abstractions/](https://papernotes.org/ACL2025/llm_reasoning/improving_chain-of-thought_reasoning_via_quasi-symbolic_abstractions/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12616](https://arxiv.org/abs/2502.12616)  
 **代码**: 无  

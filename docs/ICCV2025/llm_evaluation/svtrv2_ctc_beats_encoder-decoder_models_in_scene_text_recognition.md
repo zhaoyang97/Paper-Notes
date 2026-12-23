@@ -13,8 +13,12 @@ tags:
   - "多尺寸resize"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/svtrv2_ctc_beats_encoder-decoder_models_in_scene_text_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVTRv2: CTC Beats Encoder-Decoder Models in Scene Text Recognition
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/svtrv2_ctc_beats_encoder-decoder_models_in_scene_text_recognition/](https://papernotes.org/ICCV2025/llm_evaluation/svtrv2_ctc_beats_encoder-decoder_models_in_scene_text_recognition/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.15858](https://arxiv.org/abs/2411.15858)  
 **代码**: [https://github.com/Topdu/OpenOCR](https://github.com/Topdu/OpenOCR)  

@@ -13,8 +13,12 @@ tags:
   - "双层注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/custany_customizing_anything_from_a_single_example/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CustAny: Customizing Anything from A Single Example
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/custany_customizing_anything_from_a_single_example/](https://papernotes.org/CVPR2025/image_generation/custany_customizing_anything_from_a_single_example/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.11643](https://arxiv.org/abs/2406.11643)  
 **代码**: [https://github.com/LingjieKong-fdu/CustAny](https://github.com/LingjieKong-fdu/CustAny)  

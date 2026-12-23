@@ -13,8 +13,12 @@ tags:
   - "拒答能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/towards_reliable_large_audio_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reliable Large Audio Language Model
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/towards_reliable_large_audio_language_model/](https://papernotes.org/ACL2025/audio_speech/towards_reliable_large_audio_language_model/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19294](https://arxiv.org/abs/2505.19294)  
 **代码**: 无  

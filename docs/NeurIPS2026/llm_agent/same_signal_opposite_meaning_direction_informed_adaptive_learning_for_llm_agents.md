@@ -12,8 +12,12 @@ tags:
   - "辛普森悖论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/same_signal_opposite_meaning_direction_informed_adaptive_learning_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Same Signal, Opposite Meaning: Direction-Informed Adaptive Learning for LLM Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/same_signal_opposite_meaning_direction_informed_adaptive_learning_for_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/same_signal_opposite_meaning_direction_informed_adaptive_learning_for_llm_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06908](https://arxiv.org/abs/2605.06908)  
 **OpenReview**: [https://openreview.net/forum?id=QfZi417XB9](https://openreview.net/forum?id=QfZi417XB9)  

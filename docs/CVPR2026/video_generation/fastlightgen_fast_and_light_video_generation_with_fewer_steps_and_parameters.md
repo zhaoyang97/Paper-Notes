@@ -13,8 +13,12 @@ tags:
   - "DiT压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/fastlightgen_fast_and_light_video_generation_with_fewer_steps_and_parameters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastLightGen: Fast and Light Video Generation with Fewer Steps and Parameters
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/fastlightgen_fast_and_light_video_generation_with_fewer_steps_and_parameters/](https://papernotes.org/CVPR2026/video_generation/fastlightgen_fast_and_light_video_generation_with_fewer_steps_and_parameters/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01685](https://arxiv.org/abs/2603.01685)  
 **代码**: 无  

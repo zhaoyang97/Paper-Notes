@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/posesyn_synthesizing_diverse_3d_pose_data_from_in-the-wild_2d_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseSyn: Synthesizing Diverse 3D Pose Data from In-the-Wild 2D Data
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/posesyn_synthesizing_diverse_3d_pose_data_from_in-the-wild_2d_data/](https://papernotes.org/ICCV2025/human_understanding/posesyn_synthesizing_diverse_3d_pose_data_from_in-the-wild_2d_data/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.13025](https://arxiv.org/abs/2503.13025)  
 **代码**: 无  

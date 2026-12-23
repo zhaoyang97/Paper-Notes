@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/omnistvg_toward_spatio-temporal_omni-object_video_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSTVG: Toward Spatio-Temporal Omni-Object Video Grounding
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/omnistvg_toward_spatio-temporal_omni-object_video_grounding/](https://papernotes.org/ICLR2026/video_understanding/omnistvg_toward_spatio-temporal_omni-object_video_grounding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=azcQJtcYTE](https://openreview.net/forum?id=azcQJtcYTE)  
 **代码**: https://jellyyao3000.github.io/OmniSTVG/ (项目页)  

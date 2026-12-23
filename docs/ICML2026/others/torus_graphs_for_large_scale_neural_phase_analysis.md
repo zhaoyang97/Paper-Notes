@@ -12,8 +12,12 @@ tags:
   - "transfer entropy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/torus_graphs_for_large_scale_neural_phase_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Torus Graphs for Large-Scale Neural Phase Analysis
 
+**网页版**: [https://papernotes.org/ICML2026/others/torus_graphs_for_large_scale_neural_phase_analysis/](https://papernotes.org/ICML2026/others/torus_graphs_for_large_scale_neural_phase_analysis/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00496](https://arxiv.org/abs/2606.00496)  
 **代码**: https://github.com/jackgoffinet/torus-graphs  

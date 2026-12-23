@@ -12,8 +12,12 @@ tags:
   - "KKT 分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/ai_cap-and-trade_efficiency_incentives_for_accessibility_and_sustainability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI Cap-and-Trade: Efficiency Incentives for Accessibility and Sustainability
 
+**网页版**: [https://papernotes.org/ICML2026/others/ai_cap-and-trade_efficiency_incentives_for_accessibility_and_sustainability/](https://papernotes.org/ICML2026/others/ai_cap-and-trade_efficiency_incentives_for_accessibility_and_sustainability/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.19886](https://arxiv.org/abs/2601.19886)  
 **代码**: 无（立场+理论分析论文）  

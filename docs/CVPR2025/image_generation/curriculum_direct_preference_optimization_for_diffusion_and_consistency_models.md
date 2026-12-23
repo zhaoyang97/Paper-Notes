@@ -13,8 +13,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/curriculum_direct_preference_optimization_for_diffusion_and_consistency_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curriculum Direct Preference Optimization for Diffusion and Consistency Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/curriculum_direct_preference_optimization_for_diffusion_and_consistency_models/](https://papernotes.org/CVPR2025/image_generation/curriculum_direct_preference_optimization_for_diffusion_and_consistency_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.13637](https://arxiv.org/abs/2405.13637)  
 **代码**: [https://github.com/CroitoruAlin/Curriculum-DPO](https://github.com/CroitoruAlin/Curriculum-DPO)  

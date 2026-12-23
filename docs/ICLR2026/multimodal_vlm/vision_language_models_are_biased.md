@@ -13,8 +13,12 @@ tags:
   - "VLMBias"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/vision_language_models_are_biased/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision Language Models are Biased
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/vision_language_models_are_biased/](https://papernotes.org/ICLR2026/multimodal_vlm/vision_language_models_are_biased/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DG4S2OlGQA](https://openreview.net/forum?id=DG4S2OlGQA)  
 **论文**: [项目页](https://vlmsarebiased.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "多模态翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/exploring_in-image_machine_translation_with_real-world_background/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring In-Image Machine Translation with Real-World Background
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/exploring_in-image_machine_translation_with_real-world_background/](https://papernotes.org/ACL2025/multilingual_mt/exploring_in-image_machine_translation_with_real-world_background/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.15282](https://arxiv.org/abs/2505.15282)  
 **代码**: [GitHub](https://github.com/BITHLP/DebackX)  

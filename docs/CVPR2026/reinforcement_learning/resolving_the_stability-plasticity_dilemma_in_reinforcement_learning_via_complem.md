@@ -13,8 +13,12 @@ tags:
   - "跨注意力融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/resolving_the_stability-plasticity_dilemma_in_reinforcement_learning_via_complem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resolving the Stability-Plasticity Dilemma in Reinforcement Learning via Complementary Continual Critics
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/resolving_the_stability-plasticity_dilemma_in_reinforcement_learning_via_complem/](https://papernotes.org/CVPR2026/reinforcement_learning/resolving_the_stability-plasticity_dilemma_in_reinforcement_learning_via_complem/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Resolving_the_Stability-Plasticity_Dilemma_in_Reinforcement_Learning_via_Complementary_Continual_CVPR_2026_paper.html)  
 **代码**: https://github.com/sunbo5202/CD-CCA  

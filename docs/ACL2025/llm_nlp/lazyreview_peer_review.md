@@ -13,8 +13,12 @@ tags:
   - "数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/lazyreview_peer_review/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LazyReview: A Dataset for Uncovering Lazy Thinking in NLP Peer Reviews
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/lazyreview_peer_review/](https://papernotes.org/ACL2025/llm_nlp/lazyreview_peer_review/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.11042](https://arxiv.org/abs/2504.11042)  
 **代码**: [UKPLab/acl2025-lazy-review](https://github.com/UKPLab/acl2025-lazy-review)  

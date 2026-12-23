@@ -13,8 +13,12 @@ tags:
   - "扩散模型后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/motionedit_benchmarking_and_learning_motion-centric_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionEdit: Benchmarking and Learning Motion-Centric Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/motionedit_benchmarking_and_learning_motion-centric_image_editing/](https://papernotes.org/CVPR2026/image_generation/motionedit_benchmarking_and_learning_motion-centric_image_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wan_MotionEdit_Benchmarking_and_Learning_Motion-Centric_Image_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/elainew728/motion-edit  

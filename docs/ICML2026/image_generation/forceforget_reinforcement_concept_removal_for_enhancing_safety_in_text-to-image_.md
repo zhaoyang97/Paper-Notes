@@ -13,8 +13,12 @@ tags:
   - "NSFW 防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/forceforget_reinforcement_concept_removal_for_enhancing_safety_in_text-to-image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForceForget: Reinforcement Concept Removal for Enhancing Safety in Text-to-Image Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/forceforget_reinforcement_concept_removal_for_enhancing_safety_in_text-to-image_/](https://papernotes.org/ICML2026/image_generation/forceforget_reinforcement_concept_removal_for_enhancing_safety_in_text-to-image_/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.14351](https://arxiv.org/abs/2606.14351)  
 **代码**: 待确认  

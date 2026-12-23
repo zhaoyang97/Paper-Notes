@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/multishotmaster_a_controllable_multi-shot_video_generation_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiShotMaster: A Controllable Multi-Shot Video Generation Framework
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/multishotmaster_a_controllable_multi-shot_video_generation_framework/](https://papernotes.org/CVPR2026/video_generation/multishotmaster_a_controllable_multi-shot_video_generation_framework/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MultiShotMaster_A_Controllable_Multi-Shot_Video_Generation_Framework_CVPR_2026_paper.html)  
 **代码**: 项目页 https://qinghew.github.io/MultiShotMaster （代码待确认）  

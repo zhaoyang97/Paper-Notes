@@ -13,8 +13,12 @@ tags:
   - "Khatri-Rao分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/abba-adapters_efficient_and_expressive_fine-tuning_of_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ABBA-Adapters: Efficient and Expressive Fine-Tuning of Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/abba-adapters_efficient_and_expressive_fine-tuning_of_foundation_models/](https://papernotes.org/ICLR2026/model_compression/abba-adapters_efficient_and_expressive_fine-tuning_of_foundation_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.14238](https://arxiv.org/abs/2505.14238)  
 **代码**: [https://github.com/CERT-Lab/abba](https://github.com/CERT-Lab/abba)  

@@ -13,8 +13,12 @@ tags:
   - "大规模扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/memory_mosaics_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory Mosaics at Scale
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/memory_mosaics_at_scale/](https://papernotes.org/NeurIPS2025/llm_pretraining/memory_mosaics_at_scale/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2507.03285](https://arxiv.org/abs/2507.03285)  
 **代码**: [https://github.com/facebookresearch/MemoryMosaics](https://github.com/facebookresearch/MemoryMosaics)  

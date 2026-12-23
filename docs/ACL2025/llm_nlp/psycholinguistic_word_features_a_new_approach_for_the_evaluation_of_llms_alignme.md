@@ -13,8 +13,12 @@ tags:
   - "具身认知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/psycholinguistic_word_features_a_new_approach_for_the_evaluation_of_llms_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Psycholinguistic Word Features: A New Approach for the Evaluation of LLMs Alignment with Humans
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/psycholinguistic_word_features_a_new_approach_for_the_evaluation_of_llms_alignme/](https://papernotes.org/ACL2025/llm_nlp/psycholinguistic_word_features_a_new_approach_for_the_evaluation_of_llms_alignme/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.22439](https://arxiv.org/abs/2506.22439)  
 **代码**: [https://zenodo.org/records/14866800](https://zenodo.org/records/14866800)  

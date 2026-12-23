@@ -13,8 +13,12 @@ tags:
   - "极线几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Moving Object Segmentation with Atmospheric Turbulence
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/](https://papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.03572](https://arxiv.org/abs/2311.03572)  
 **代码**: 无（数据集页面：[https://turb-research.github.io/DOST/](https://turb-research.github.io/DOST/)）  

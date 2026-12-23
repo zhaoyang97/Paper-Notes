@@ -13,8 +13,12 @@ tags:
   - "准确率-简洁性权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/dynamicgtr_leveraging_graph_topology_representation_preferences_to_boost_vlm_cap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynamicGTR: Leveraging Graph Topology Representation Preferences to Boost VLM Capabilities on Graph QAs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/dynamicgtr_leveraging_graph_topology_representation_preferences_to_boost_vlm_cap/](https://papernotes.org/CVPR2026/multimodal_vlm/dynamicgtr_leveraging_graph_topology_representation_preferences_to_boost_vlm_cap/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21864](https://arxiv.org/abs/2602.21864)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/understanding_in-context_machine_translation_for_low-resource_languages_a_case_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding In-Context Machine Translation for Low-Resource Languages: A Case Study on Manchu
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/understanding_in-context_machine_translation_for_low-resource_languages_a_case_s/](https://papernotes.org/ACL2025/multilingual_mt/understanding_in-context_machine_translation_for_low-resource_languages_a_case_s/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11862](https://arxiv.org/abs/2502.11862)  
 **代码**: 无  

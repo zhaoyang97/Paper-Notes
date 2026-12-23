@@ -13,8 +13,12 @@ tags:
   - "抽象视觉推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/context_informs_pragmatic_interpretation_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context Informs Pragmatic Interpretation in Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/context_informs_pragmatic_interpretation_in_vision-language_models/](https://papernotes.org/NeurIPS2025/multimodal_vlm/context_informs_pragmatic_interpretation_in_vision-language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03908](https://arxiv.org/abs/2511.03908)  
 **代码**: [GitHub](https://github.com/benpry/vlm-tg-context/tree/coginterp)  

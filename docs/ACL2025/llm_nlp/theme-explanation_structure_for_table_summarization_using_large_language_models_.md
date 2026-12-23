@@ -13,8 +13,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theme-Explanation Structure for Table Summarization Using Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/](https://papernotes.org/ACL2025/llm_nlp/theme-explanation_structure_for_table_summarization_using_large_language_models_/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.10487](https://arxiv.org/abs/2501.10487)  
 **代码**: 无  

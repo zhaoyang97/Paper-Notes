@@ -13,8 +13,12 @@ tags:
   - "生成式纠错"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/speech-hands_a_self-reflection_voice_agentic_approach_to_speech_recognition_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speech-Hands: A Self-Reflection Voice Agentic Approach to Speech Recognition and Audio Reasoning with Omni Perception
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/speech-hands_a_self-reflection_voice_agentic_approach_to_speech_recognition_and_/](https://papernotes.org/ACL2026/audio_speech/speech-hands_a_self-reflection_voice_agentic_approach_to_speech_recognition_and_/)  
 **会议**: ACL2026 Oral  
 **arXiv**: [2601.09413](https://arxiv.org/abs/2601.09413)  
 **代码**: [GitHub](https://YukinoWan.github.io/Speech-Hands/)  

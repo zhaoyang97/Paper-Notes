@@ -13,8 +13,12 @@ tags:
   - "accelerated sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/linearly_constrained_diffusion_implicit_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linearly Constrained Diffusion Implicit Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/linearly_constrained_diffusion_implicit_models/](https://papernotes.org/NeurIPS2025/image_restoration/linearly_constrained_diffusion_implicit_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.00359](https://arxiv.org/abs/2411.00359)  
 **代码**: [https://grail.cs.washington.edu/projects/cdim/](https://grail.cs.washington.edu/projects/cdim/)  

@@ -13,8 +13,12 @@ tags:
   - "推理路径"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/agent_steerable_search_for_knowledge_graph_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent Steerable Search for Knowledge Graph Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/agent_steerable_search_for_knowledge_graph_question_answering/](https://papernotes.org/ACL2025/graph_learning/agent_steerable_search_for_knowledge_graph_question_answering/)  
 **会议**: ACL 2025  
 **领域**: 图学习  
 **关键词**: 知识图谱问答、可控搜索、智能体、图搜索策略、推理路径

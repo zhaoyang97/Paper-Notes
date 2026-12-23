@@ -12,8 +12,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/scalelsd_scalable_deep_line_segment_detection_streamlined/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleLSD: Scalable Deep Line Segment Detection Streamlined
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/scalelsd_scalable_deep_line_segment_detection_streamlined/](https://papernotes.org/CVPR2025/self_supervised/scalelsd_scalable_deep_line_segment_detection_streamlined/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.09369](https://arxiv.org/abs/2506.09369)  
 **代码**: [https://github.com/ant-research/scalelsd](https://github.com/ant-research/scalelsd)  

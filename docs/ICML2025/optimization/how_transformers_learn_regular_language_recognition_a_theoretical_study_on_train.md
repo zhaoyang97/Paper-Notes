@@ -14,8 +14,12 @@ tags:
   - "最大间隔"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/how_transformers_learn_regular_language_recognition_a_theoretical_study_on_train/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Transformers Learn Regular Language Recognition: A Theoretical Study on Training Dynamics and Implicit Bias
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/how_transformers_learn_regular_language_recognition_a_theoretical_study_on_train/](https://papernotes.org/ICML2025/optimization/how_transformers_learn_regular_language_recognition_a_theoretical_study_on_train/)  
 **会议**: ICML2025  
 **arXiv**: [2505.00926](https://arxiv.org/abs/2505.00926)  
 **代码**: 无  

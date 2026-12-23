@@ -12,8 +12,12 @@ tags:
   - "冷启动微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/open_vision_reasoner_transferring_linguistic_cognitive_behavior_for_visual_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open Vision Reasoner: Transferring Linguistic Cognitive Behavior for Visual Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/open_vision_reasoner_transferring_linguistic_cognitive_behavior_for_visual_reaso/](https://papernotes.org/NeurIPS2025/reinforcement_learning/open_vision_reasoner_transferring_linguistic_cognitive_behavior_for_visual_reaso/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.05255](https://arxiv.org/abs/2507.05255)  
 **代码**: 已开源（模型、数据、训练动态）  

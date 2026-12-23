@@ -13,8 +13,12 @@ tags:
   - "姿态不变评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze
 
+**网页版**: [https://papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/](https://papernotes.org/AAAI2027/video_generation/dynamite_an_audio-driven_talking_head_dataset_with_natural_head_pose_and_gaze/)  
 **会议**: AAAI 2027  
 **arXiv**: [2612.07516](https://arxiv.org/abs/2612.07516)  
 **领域**: 视频生成  

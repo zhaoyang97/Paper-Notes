@@ -12,8 +12,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reasoning_as_representation_rethinking_visual_reinforcement_learning_in_image_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning as Representation: Rethinking Visual Reinforcement Learning in Image Quality Assessment
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reasoning_as_representation_rethinking_visual_reinforcement_learning_in_image_qu/](https://papernotes.org/ICLR2026/reinforcement_learning/reasoning_as_representation_rethinking_visual_reinforcement_learning_in_image_qu/)  
 **会议**: ICLR 2026 (Oral)  
 **arXiv**: [2510.11369](https://arxiv.org/abs/2510.11369)  
 **代码**: 无  

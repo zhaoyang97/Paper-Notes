@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneTok: A Compressed, Diffusable Token Space for 3D Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/](https://papernotes.org/CVPR2026/3d_generation/scenetok_a_compressed_diffusable_token_space_for_3d_scenes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Asim_SceneTok_A_Compressed_Diffusable_Token_Space_for_3D_Scenes_CVPR_2026_paper.html)  
 **代码**: geometric-rl.mpi-inf.mpg.de/scenetok/（项目页）  

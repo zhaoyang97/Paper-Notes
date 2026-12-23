@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/more_a_mixture_of_low-rank_experts_for_adaptive_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRE: A Mixture of Low-Rank Experts for Adaptive Multi-Task Learning
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/more_a_mixture_of_low-rank_experts_for_adaptive_multi-task_learning/](https://papernotes.org/ACL2025/model_compression/more_a_mixture_of_low-rank_experts_for_adaptive_multi-task_learning/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.22694](https://arxiv.org/abs/2505.22694)  
 **代码**: [GitHub](https://github.com/NLPfreshman0/MoRE)  

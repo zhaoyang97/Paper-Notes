@@ -13,8 +13,12 @@ tags:
   - "时间序列预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/customizing_the_inductive_biases_of_softmax_attention_using_structured_matrices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Customizing the Inductive Biases of Softmax Attention using Structured Matrices
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/customizing_the_inductive_biases_of_softmax_attention_using_structured_matrices/](https://papernotes.org/ICML2025/time_series/customizing_the_inductive_biases_of_softmax_attention_using_structured_matrices/)  
 **会议**: ICML 2025  
 **arXiv**: [2509.07963](https://arxiv.org/abs/2509.07963)  
 **代码**: [YilunKuang/structured-attention](https://github.com/YilunKuang/structured-attention)  

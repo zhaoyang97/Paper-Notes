@@ -13,8 +13,12 @@ tags:
   - "边界与骨架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/representing_topological_self-similarity_using_fractal_feature_maps_for_accurate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representing Topological Self-Similarity Using Fractal Feature Maps for Accurate Segmentation of Tubular Structures
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/representing_topological_self-similarity_using_fractal_feature_maps_for_accurate/](https://papernotes.org/ECCV2024/segmentation/representing_topological_self-similarity_using_fractal_feature_maps_for_accurate/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.14754](https://arxiv.org/abs/2407.14754)  
 **代码**: 有 ([https://github.com/cbmi-group/FFM-Multi-Decoder-Network](https://github.com/cbmi-group/FFM-Multi-Decoder-Network))  

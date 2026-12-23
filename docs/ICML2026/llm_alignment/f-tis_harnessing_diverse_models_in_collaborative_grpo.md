@@ -13,8 +13,12 @@ tags:
   - "截断 + 过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/f-tis_harnessing_diverse_models_in_collaborative_grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # F-TIS: Harnessing Diverse Models in Collaborative GRPO
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/f-tis_harnessing_diverse_models_in_collaborative_grpo/](https://papernotes.org/ICML2026/llm_alignment/f-tis_harnessing_diverse_models_in_collaborative_grpo/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.22537](https://arxiv.org/abs/2605.22537)  
 **代码**: 无  

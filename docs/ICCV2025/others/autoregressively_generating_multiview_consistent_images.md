@@ -12,8 +12,12 @@ tags:
   - "统一多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/autoregressively_generating_multiview_consistent_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-Regressively Generating Multi-View Consistent Images (MV-AR)
 
+**网页版**: [https://papernotes.org/ICCV2025/others/autoregressively_generating_multiview_consistent_images/](https://papernotes.org/ICCV2025/others/autoregressively_generating_multiview_consistent_images/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.18527](https://arxiv.org/abs/2506.18527)  
 **代码**: [https://github.com/MILab-PKU/MVAR](https://github.com/MILab-PKU/MVAR)  

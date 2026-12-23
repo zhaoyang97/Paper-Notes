@@ -15,8 +15,12 @@ tags:
   - "music generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/ethics_statements_in_ai_music_papers_the_effective_and_the_ineffective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ethics Statements in AI Music Papers: The Effective and the Ineffective
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/ethics_statements_in_ai_music_papers_the_effective_and_the_ineffective/](https://papernotes.org/NeurIPS2025/audio_speech/ethics_statements_in_ai_music_papers_the_effective_and_the_ineffective/)  
 **会议**: NeurIPS 2025 (AI for Music Workshop)  
 **arXiv**: [2509.25496](https://arxiv.org/abs/2509.25496)  
 **代码**: 无  

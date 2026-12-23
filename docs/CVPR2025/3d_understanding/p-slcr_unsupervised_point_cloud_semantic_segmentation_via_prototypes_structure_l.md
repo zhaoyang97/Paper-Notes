@@ -13,8 +13,12 @@ tags:
   - "结构学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P-SLCR: Unsupervised Point Cloud Semantic Segmentation via Prototypes Structure Learning and Consistent Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/](https://papernotes.org/CVPR2025/3d_understanding/p-slcr_unsupervised_point_cloud_semantic_segmentation_via_prototypes_structure_l/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.06321](https://arxiv.org/abs/2603.06321)  
 **代码**: [https://github.com/lixinzhan98/P-SLCR](https://github.com/lixinzhan98/P-SLCR)  

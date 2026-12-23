@@ -13,8 +13,12 @@ tags:
   - "攻击成功率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/capability-based_scaling_trends_for_llm-based_red-teaming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capability-Based Scaling Trends for LLM-Based Red-Teaming
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/capability-based_scaling_trends_for_llm-based_red-teaming/](https://papernotes.org/ICLR2026/llm_alignment/capability-based_scaling_trends_for_llm-based_red-teaming/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.20162](https://arxiv.org/abs/2505.20162)  
 **代码**: [https://github.com/kotekjedi/capability-based-scaling](https://github.com/kotekjedi/capability-based-scaling)  

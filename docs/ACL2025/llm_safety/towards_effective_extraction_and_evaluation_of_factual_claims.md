@@ -13,8 +13,12 @@ tags:
   - "LLM生成内容验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/towards_effective_extraction_and_evaluation_of_factual_claims/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Effective Extraction and Evaluation of Factual Claims
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/towards_effective_extraction_and_evaluation_of_factual_claims/](https://papernotes.org/ACL2025/llm_safety/towards_effective_extraction_and_evaluation_of_factual_claims/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.10855](https://arxiv.org/abs/2502.10855)  
 **代码**: 无  

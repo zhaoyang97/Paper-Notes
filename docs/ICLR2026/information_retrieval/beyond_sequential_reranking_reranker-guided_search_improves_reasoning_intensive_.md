@@ -13,8 +13,12 @@ tags:
   - "reranker 预算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/beyond_sequential_reranking_reranker-guided_search_improves_reasoning_intensive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Sequential Reranking: Reranker-Guided Search Improves Reasoning Intensive Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/beyond_sequential_reranking_reranker-guided_search_improves_reasoning_intensive_/](https://papernotes.org/ICLR2026/information_retrieval/beyond_sequential_reranking_reranker-guided_search_improves_reasoning_intensive_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Fjw3OqdjTj](https://openreview.net/forum?id=Fjw3OqdjTj)  
 **代码**: https://github.com/xuhaike/Reranker-Guided-Search  

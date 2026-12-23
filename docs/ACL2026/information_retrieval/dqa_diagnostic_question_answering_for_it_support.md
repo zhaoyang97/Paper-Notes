@@ -13,8 +13,12 @@ tags:
   - "诊断状态跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/dqa_diagnostic_question_answering_for_it_support/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DQA: Diagnostic Question Answering for IT Support
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/dqa_diagnostic_question_answering_for_it_support/](https://papernotes.org/ACL2026/information_retrieval/dqa_diagnostic_question_answering_for_it_support/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05350](https://arxiv.org/abs/2604.05350)  
 **代码**: 无  

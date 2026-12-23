@@ -13,8 +13,12 @@ tags:
   - "cost-aware scheduling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/agent_jit_compilation_for_latency-optimizing_web_agent_planning_and_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent JIT Compilation for Latency-Optimizing Web Agent Planning and Scheduling
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/agent_jit_compilation_for_latency-optimizing_web_agent_planning_and_scheduling/](https://papernotes.org/ICML2026/llm_agent/agent_jit_compilation_for_latency-optimizing_web_agent_planning_and_scheduling/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21470](https://arxiv.org/abs/2605.21470)  
 **代码**: 无公开代码  

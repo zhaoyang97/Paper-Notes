@@ -13,8 +13,12 @@ tags:
   - "目标检测验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/hallucination/mitigating_object_hallucinations_via_sentence-level_early_intervention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Object Hallucinations via Sentence-Level Early Intervention
 
+**网页版**: [https://papernotes.org/ICCV2025/hallucination/mitigating_object_hallucinations_via_sentence-level_early_intervention/](https://papernotes.org/ICCV2025/hallucination/mitigating_object_hallucinations_via_sentence-level_early_intervention/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.12455](https://arxiv.org/abs/2507.12455)  
 **代码**: [GitHub](https://github.com/pspdada/SENTINEL)  

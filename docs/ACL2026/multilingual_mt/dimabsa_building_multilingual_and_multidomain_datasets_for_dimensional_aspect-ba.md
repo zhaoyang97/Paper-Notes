@@ -13,8 +13,12 @@ tags:
   - "cF1"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DimABSA: Building Multilingual and Multidomain Datasets for Dimensional Aspect-Based Sentiment Analysis
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/](https://papernotes.org/ACL2026/multilingual_mt/dimabsa_building_multilingual_and_multidomain_datasets_for_dimensional_aspect-ba/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.23022](https://arxiv.org/abs/2601.23022)  
 **代码**: https://github.com/DimABSA/DimABSA2026 (有)  

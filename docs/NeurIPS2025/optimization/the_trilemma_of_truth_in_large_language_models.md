@@ -13,8 +13,12 @@ tags:
   - "LLM internals"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/the_trilemma_of_truth_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Trilemma of Truth in Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/the_trilemma_of_truth_in_large_language_models/](https://papernotes.org/NeurIPS2025/optimization/the_trilemma_of_truth_in_large_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.23921](https://arxiv.org/abs/2506.23921)  
 **代码**: [GitHub](https://github.com/carlomarxdk/trilemma-of-truth)  

@@ -14,8 +14,12 @@ tags:
   - "科研文化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/stop_ddos_attacking_the_research_community_with_ai-generated_survey_papers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop DDoS Attacking the Research Community with AI-Generated Survey Papers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/stop_ddos_attacking_the_research_community_with_ai-generated_survey_papers/](https://papernotes.org/NeurIPS2025/llm_safety/stop_ddos_attacking_the_research_community_with_ai-generated_survey_papers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09686](https://arxiv.org/abs/2510.09686)  
 **作者**: Jianghao Lin, Rong Shan, Jiachen Zhu, Yunjia Xi, Yong Yu, Weinan Zhang (上海交通大学)  

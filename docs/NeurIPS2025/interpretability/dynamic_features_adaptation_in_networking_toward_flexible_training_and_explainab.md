@@ -16,8 +16,12 @@ tags:
   - "MDI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/dynamic_features_adaptation_in_networking_toward_flexible_training_and_explainab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Features Adaptation in Networking: Toward Flexible Training and Explainable Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/dynamic_features_adaptation_in_networking_toward_flexible_training_and_explainab/](https://papernotes.org/NeurIPS2025/interpretability/dynamic_features_adaptation_in_networking_toward_flexible_training_and_explainab/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08303](https://arxiv.org/abs/2510.08303)  
 **代码**: 未公开  

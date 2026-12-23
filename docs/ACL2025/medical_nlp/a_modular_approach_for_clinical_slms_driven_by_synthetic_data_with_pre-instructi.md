@@ -13,8 +13,12 @@ tags:
   - "临床任务对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/a_modular_approach_for_clinical_slms_driven_by_synthetic_data_with_pre-instructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Modular Approach for Clinical SLMs Driven by Synthetic Data with Pre-Instruction Tuning, Model Merging, and Clinical-Tasks Alignment
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/a_modular_approach_for_clinical_slms_driven_by_synthetic_data_with_pre-instructi/](https://papernotes.org/ACL2025/medical_nlp/a_modular_approach_for_clinical_slms_driven_by_synthetic_data_with_pre-instructi/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10717](https://arxiv.org/abs/2505.10717)  
 **代码**: 无  

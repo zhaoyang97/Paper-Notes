@@ -13,8 +13,12 @@ tags:
   - "虚拟试衣"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TELA: Text to Layer-wise 3D Clothed Human Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/](https://papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.16748](https://arxiv.org/abs/2404.16748)  
 **代码**: [http://jtdong.com/tela_layer/](http://jtdong.com/tela_layer/)  

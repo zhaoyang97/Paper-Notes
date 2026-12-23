@@ -13,8 +13,12 @@ tags:
   - "行为巩固"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/lifelong_learning_with_behavior_consolidation_for_vehicle_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lifelong Learning with Behavior Consolidation for Vehicle Routing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/lifelong_learning_with_behavior_consolidation_for_vehicle_routing/](https://papernotes.org/ICLR2026/llm_safety/lifelong_learning_with_behavior_consolidation_for_vehicle_routing/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21765](https://arxiv.org/abs/2509.21765)  
 **代码**: [github](https://github.com/PeiJY/LLR-BC)  

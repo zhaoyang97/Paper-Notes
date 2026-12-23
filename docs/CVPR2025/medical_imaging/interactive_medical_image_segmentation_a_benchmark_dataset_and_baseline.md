@@ -13,8 +13,12 @@ tags:
   - "多模态医学影像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_segmentation_a_benchmark_dataset_and_baseline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive Medical Image Segmentation: A Benchmark Dataset and Baseline
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_segmentation_a_benchmark_dataset_and_baseline/](https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_segmentation_a_benchmark_dataset_and_baseline/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.12814](https://arxiv.org/abs/2411.12814)  
 **代码**: [https://github.com/uni-medical/IMIS-Bench](https://github.com/uni-medical/IMIS-Bench)  

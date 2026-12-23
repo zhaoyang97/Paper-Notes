@@ -13,8 +13,12 @@ tags:
   - "条件流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SupraTITO: Transferable Generative Molecular Dynamics for Supramolecular Systems
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/](https://papernotes.org/ICLR2027/computational_biology/supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01381](https://arxiv.org/abs/2610.01381)  
 **OpenReview**: [https://openreview.net/forum?id=k8ijbuQ0VT](https://openreview.net/forum?id=k8ijbuQ0VT)  

@@ -13,8 +13,12 @@ tags:
   - "无标记捕捉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/gigahands_a_massive_annotated_dataset_of_bimanual_hand_activities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GigaHands: A Massive Annotated Dataset of Bimanual Hand Activities
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/gigahands_a_massive_annotated_dataset_of_bimanual_hand_activities/](https://papernotes.org/CVPR2025/robotics/gigahands_a_massive_annotated_dataset_of_bimanual_hand_activities/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04244](https://arxiv.org/abs/2412.04244)  
 **代码**: [https://ivl.cs.brown.edu/research/gigahands.html](https://ivl.cs.brown.edu/research/gigahands.html)  

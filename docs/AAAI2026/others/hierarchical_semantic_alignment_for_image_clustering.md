@@ -12,8 +12,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/hierarchical_semantic_alignment_for_image_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAE: Hierarchical Semantic Alignment for Image Clustering
 
+**网页版**: [https://papernotes.org/AAAI2026/others/hierarchical_semantic_alignment_for_image_clustering/](https://papernotes.org/AAAI2026/others/hierarchical_semantic_alignment_for_image_clustering/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.00904](https://arxiv.org/abs/2512.00904)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "发明同质化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/measuring_combinatorial_creativity_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Combinatorial Creativity in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/measuring_combinatorial_creativity_in_llms/](https://papernotes.org/ICLR2027/llm_evaluation/measuring_combinatorial_creativity_in_llms/)  
 **会议**: ICLR 2027  
 **arXiv**: [2509.21043](https://arxiv.org/abs/2509.21043)  
 **OpenReview**: [https://openreview.net/forum?id=pO7UlTVbOI](https://openreview.net/forum?id=pO7UlTVbOI)  

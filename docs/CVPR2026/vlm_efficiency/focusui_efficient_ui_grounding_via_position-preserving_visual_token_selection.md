@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/focusui_efficient_ui_grounding_via_position-preserving_visual_token_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FocusUI: Efficient UI Grounding via Position-Preserving Visual Token Selection
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/focusui_efficient_ui_grounding_via_position-preserving_visual_token_selection/](https://papernotes.org/CVPR2026/vlm_efficiency/focusui_efficient_ui_grounding_via_position-preserving_visual_token_selection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://showlab.github.io/FocusUI)  
 **代码**: https://showlab.github.io/FocusUI (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "神经符号分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/seizure-semiology-suite_s3_a_clinically_multimodal_dataset_benchmark_and_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seizure-Semiology-Suite (S³): A Clinically Multimodal Dataset, Benchmark, and Models for Seizure Semiology Understanding
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/seizure-semiology-suite_s3_a_clinically_multimodal_dataset_benchmark_and_models_/](https://papernotes.org/ICML2026/medical_imaging/seizure-semiology-suite_s3_a_clinically_multimodal_dataset_benchmark_and_models_/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.21852](https://arxiv.org/abs/2605.21852)  
 **代码**: 有（GitHub: SeizureSemiologySuite）  

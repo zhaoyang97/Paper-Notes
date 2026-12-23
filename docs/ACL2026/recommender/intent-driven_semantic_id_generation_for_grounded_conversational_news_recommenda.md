@@ -13,8 +13,12 @@ tags:
   - "RQ-VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intent-Driven Semantic ID Generation for Grounded Conversational News Recommendation
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda/](https://papernotes.org/ACL2026/recommender/intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda/)  
 **会议**: ACL 2026 Oral  
 **arXiv**: [2605.07613](https://arxiv.org/abs/2605.07613)  
 **代码**: 待确认  

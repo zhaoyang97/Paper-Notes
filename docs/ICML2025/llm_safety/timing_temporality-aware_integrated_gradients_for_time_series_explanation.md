@@ -13,8 +13,12 @@ tags:
   - "时序掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIMING: Temporality-Aware Integrated Gradients for Time Series Explanation
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/](https://papernotes.org/ICML2025/llm_safety/timing_temporality-aware_integrated_gradients_for_time_series_explanation/)  
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2506.05035](https://arxiv.org/abs/2506.05035)  
 **代码**: [drumpt/TIMING](https://github.com/drumpt/TIMING)  

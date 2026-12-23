@@ -13,8 +13,12 @@ tags:
   - "环视感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/exploring_surround-view_fisheye_camera_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Surround-View Fisheye Camera 3D Object Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/exploring_surround-view_fisheye_camera_3d_object_detection/](https://papernotes.org/AAAI2026/autonomous_driving/exploring_surround-view_fisheye_camera_3d_object_detection/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18695](https://arxiv.org/abs/2511.18695)  
 **代码**: [https://github.com/weiyangdaren/Fisheye3DOD](https://github.com/weiyangdaren/Fisheye3DOD)  

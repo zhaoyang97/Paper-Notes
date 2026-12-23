@@ -14,8 +14,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/the_intricate_dance_of_prompt_complexity_quality_diversity_and_consistency_in_t2/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Intricate Dance of Prompt Complexity, Quality, Diversity, and Consistency in T2I Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/the_intricate_dance_of_prompt_complexity_quality_diversity_and_consistency_in_t2/](https://papernotes.org/ICLR2026/image_generation/the_intricate_dance_of_prompt_complexity_quality_diversity_and_consistency_in_t2/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.19557](https://arxiv.org/abs/2510.19557)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/branchgrpo_stable_and_efficient_grpo_with_structured_branching_in_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BranchGRPO: Stable and Efficient GRPO with Structured Branching in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/branchgrpo_stable_and_efficient_grpo_with_structured_branching_in_diffusion_mode/](https://papernotes.org/ICLR2026/reinforcement_learning/branchgrpo_stable_and_efficient_grpo_with_structured_branching_in_diffusion_mode/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=T2nP2IQasd](https://openreview.net/forum?id=T2nP2IQasd)  
 **代码**: 未公开（论文未给出链接）  

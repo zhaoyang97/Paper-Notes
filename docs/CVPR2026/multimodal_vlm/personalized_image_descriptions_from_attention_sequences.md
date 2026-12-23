@@ -13,8 +13,12 @@ tags:
   - "冻结VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/personalized_image_descriptions_from_attention_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Image Descriptions from Attention Sequences
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/personalized_image_descriptions_from_attention_sequences/](https://papernotes.org/CVPR2026/multimodal_vlm/personalized_image_descriptions_from_attention_sequences/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Personalized_Image_Descriptions_from_Attention_Sequences_CVPR_2026_paper.html)  
 **代码**: https://github.com/cvlab-stonybrook/Personalized-Image-Description  

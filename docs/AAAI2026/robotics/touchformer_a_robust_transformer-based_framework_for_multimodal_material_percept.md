@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/touchformer_a_robust_transformer-based_framework_for_multimodal_material_percept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TouchFormer: A Robust Transformer-based Framework for Multimodal Material Perception
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/touchformer_a_robust_transformer-based_framework_for_multimodal_material_percept/](https://papernotes.org/AAAI2026/robotics/touchformer_a_robust_transformer-based_framework_for_multimodal_material_percept/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.19509](https://arxiv.org/abs/2511.19509)  
 **代码**: [https://touchformer.github.io/TouchFormer/](https://touchformer.github.io/TouchFormer/)  

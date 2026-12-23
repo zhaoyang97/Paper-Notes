@@ -13,8 +13,12 @@ tags:
   - "低资源NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/skmteb_slovak_massive_text_embedding_benchmark_and_model_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkMTEB: Slovak Massive Text Embedding Benchmark and Model Adaptation
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/skmteb_slovak_massive_text_embedding_benchmark_and_model_adaptation/](https://papernotes.org/ACL2026/information_retrieval/skmteb_slovak_massive_text_embedding_benchmark_and_model_adaptation/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.13647](https://arxiv.org/abs/2606.13647)  
 **代码**: https://github.com/slovak-nlp/skmteb （含模型与数据集 HuggingFace 合集）  

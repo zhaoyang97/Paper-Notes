@@ -13,8 +13,12 @@ tags:
   - "空间一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial-SAM: Spatially Consistent 3D Electron Microscopy Segmentation with SDF Memory and Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/](https://papernotes.org/CVPR2026/3d_understanding/spatial-sam_spatially_consistent_3d_electron_microscopy_segmentation_with_sdf_me/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Spatial-SAM_Spatially_Consistent_3D_Electron_Microscopy_Segmentation_with_SDF_Memory_CVPR_2026_paper.html)  
 **代码**: https://github.com/Giluir/Spatial-SAM  

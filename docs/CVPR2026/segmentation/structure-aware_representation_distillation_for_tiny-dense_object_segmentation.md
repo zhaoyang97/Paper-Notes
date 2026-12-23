@@ -13,8 +13,12 @@ tags:
   - "特征空间对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/structure-aware_representation_distillation_for_tiny-dense_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Aware Representation Distillation for Tiny-Dense Object Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/structure-aware_representation_distillation_for_tiny-dense_object_segmentation/](https://papernotes.org/CVPR2026/segmentation/structure-aware_representation_distillation_for_tiny-dense_object_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Structure-Aware_Representation_Distillation_for_Tiny-Dense_Object_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/liuuuuuuxuesong/SARD  

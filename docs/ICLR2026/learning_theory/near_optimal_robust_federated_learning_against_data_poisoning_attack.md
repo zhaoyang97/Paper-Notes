@@ -15,8 +15,12 @@ tags:
   - "VC 维"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/near_optimal_robust_federated_learning_against_data_poisoning_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Near Optimal Robust Federated Learning Against Data Poisoning Attack
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/near_optimal_robust_federated_learning_against_data_poisoning_attack/](https://papernotes.org/ICLR2026/learning_theory/near_optimal_robust_federated_learning_against_data_poisoning_attack/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gs6zKwv1gL](https://openreview.net/forum?id=gs6zKwv1gL)  
 **代码**: 待确认  

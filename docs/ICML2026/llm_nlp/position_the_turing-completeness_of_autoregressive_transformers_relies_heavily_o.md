@@ -13,8 +13,12 @@ tags:
   - "position paper"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/position_the_turing-completeness_of_autoregressive_transformers_relies_heavily_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: The Turing-Completeness of Autoregressive Transformers Relies Heavily on Context Management
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/position_the_turing-completeness_of_autoregressive_transformers_relies_heavily_o/](https://papernotes.org/ICML2026/llm_nlp/position_the_turing-completeness_of_autoregressive_transformers_relies_heavily_o/)  
 **会议**: ICML2026  
 **arXiv**: [2605.19514](https://arxiv.org/abs/2605.19514)  
 **代码**: 无  

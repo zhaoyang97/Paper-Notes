@@ -13,8 +13,12 @@ tags:
   - "直方图匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/through_the_frequency_lens_cross-domain_generalisable_gaze_estimation_with_adapt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Through the Frequency Lens: Cross-Domain Generalisable Gaze Estimation with Adaptive Modulation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/through_the_frequency_lens_cross-domain_generalisable_gaze_estimation_with_adapt/](https://papernotes.org/CVPR2026/human_understanding/through_the_frequency_lens_cross-domain_generalisable_gaze_estimation_with_adapt/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Through_the_Frequency_Lens_Cross-Domain_Generalisable_Gaze_Estimation_with_Adaptive_CVPR_2026_paper.html)  
 **代码**: 无  

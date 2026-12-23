@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCLIP: Rethinking Self-Attention for Dense Vision-Language Inference
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/](https://papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.01597](https://arxiv.org/abs/2312.01597)  
 **代码**: [https://github.com/wangf3014/SCLIP](https://github.com/wangf3014/SCLIP)  

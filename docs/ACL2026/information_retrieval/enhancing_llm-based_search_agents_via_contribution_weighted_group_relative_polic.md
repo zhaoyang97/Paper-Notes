@@ -13,8 +13,12 @@ tags:
   - "信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/enhancing_llm-based_search_agents_via_contribution_weighted_group_relative_polic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing LLM-based Search Agents via Contribution Weighted Group Relative Policy Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/enhancing_llm-based_search_agents_via_contribution_weighted_group_relative_polic/](https://papernotes.org/ACL2026/information_retrieval/enhancing_llm-based_search_agents_via_contribution_weighted_group_relative_polic/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.14267](https://arxiv.org/abs/2604.14267)  
 **代码**: [GitHub](https://github.com/zsxmwjz/CW-GRPO)  

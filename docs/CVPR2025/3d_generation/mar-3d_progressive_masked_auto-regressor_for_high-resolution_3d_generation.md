@@ -13,8 +13,12 @@ tags:
   - "condition augmentation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/mar-3d_progressive_masked_auto-regressor_for_high-resolution_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAR-3D: Progressive Masked Auto-regressor for High-Resolution 3D Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/mar-3d_progressive_masked_auto-regressor_for_high-resolution_3d_generation/](https://papernotes.org/CVPR2025/3d_generation/mar-3d_progressive_masked_auto-regressor_for_high-resolution_3d_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20519](https://arxiv.org/abs/2503.20519)  
 **代码**: [项目页面](https://jinnan-chen.github.io/projects/MAR-3D/)  

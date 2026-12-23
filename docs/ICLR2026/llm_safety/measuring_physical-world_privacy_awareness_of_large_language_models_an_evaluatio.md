@@ -14,8 +14,12 @@ tags:
   - "PDDL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/measuring_physical-world_privacy_awareness_of_large_language_models_an_evaluatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Physical-World Privacy Awareness of Large Language Models: An Evaluation Benchmark
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/measuring_physical-world_privacy_awareness_of_large_language_models_an_evaluatio/](https://papernotes.org/ICLR2026/llm_safety/measuring_physical-world_privacy_awareness_of_large_language_models_an_evaluatio/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.02356](https://arxiv.org/abs/2510.02356)  
 **代码**: [GitHub](https://github.com/Graph-COM/EAPrivacy)  

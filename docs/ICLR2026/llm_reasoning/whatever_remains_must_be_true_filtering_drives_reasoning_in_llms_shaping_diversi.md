@@ -13,8 +13,12 @@ tags:
   - "定理证明"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/whatever_remains_must_be_true_filtering_drives_reasoning_in_llms_shaping_diversi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Whatever Remains Must Be True: Filtering Drives Reasoning in LLMs, Shaping Diversity
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/whatever_remains_must_be_true_filtering_drives_reasoning_in_llms_shaping_diversi/](https://papernotes.org/ICLR2026/llm_reasoning/whatever_remains_must_be_true_filtering_drives_reasoning_in_llms_shaping_diversi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.05962](https://arxiv.org/abs/2512.05962)  
 **代码**: [https://github.com/naver/alpha-dpg](https://github.com/naver/alpha-dpg)  

@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_efficiency/em-kd_distilling_efficient_multimodal_large_language_model_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EM-KD: Distilling Efficient Multimodal Large Language Model with Unbalanced Vision Tokens
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_efficiency/em-kd_distilling_efficient_multimodal_large_language_model_w/](https://papernotes.org/AAAI2026/vlm_efficiency/em-kd_distilling_efficient_multimodal_large_language_model_w/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.21106](https://arxiv.org/abs/2511.21106)  
 **代码**: 无  

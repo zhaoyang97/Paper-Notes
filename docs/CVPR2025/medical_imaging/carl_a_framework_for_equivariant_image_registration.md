@@ -13,8 +13,12 @@ tags:
   - "微分同胚"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/carl_a_framework_for_equivariant_image_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARL: A Framework for Equivariant Image Registration
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/carl_a_framework_for_equivariant_image_registration/](https://papernotes.org/CVPR2025/medical_imaging/carl_a_framework_for_equivariant_image_registration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.16738](https://arxiv.org/abs/2405.16738)  
 **代码**: 无  

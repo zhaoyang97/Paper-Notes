@@ -13,8 +13,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/understanding_structured_financial_data_with_llms_a_case_study_on_fraud_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Structured Financial Data with LLMs: A Case Study on Fraud Detection
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/understanding_structured_financial_data_with_llms_a_case_study_on_fraud_detectio/](https://papernotes.org/ACL2026/llm_nlp/understanding_structured_financial_data_with_llms_a_case_study_on_fraud_detectio/)  
 **会议**: ACL 2026  
 **arXiv**: [2512.13040](https://arxiv.org/abs/2512.13040)  
 **代码**: 无  

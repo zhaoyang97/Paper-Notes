@@ -13,8 +13,12 @@ tags:
   - "双轴设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/bizcompass_benchmarking_the_reasoning_capabilities_of_llms_in_business_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BizCompass: Benchmarking the Reasoning Capabilities of LLMs in Business Knowledge and Applications
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/bizcompass_benchmarking_the_reasoning_capabilities_of_llms_in_business_knowledge/](https://papernotes.org/ACL2026/llm_evaluation/bizcompass_benchmarking_the_reasoning_capabilities_of_llms_in_business_knowledge/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17305](https://arxiv.org/abs/2604.17305)  
 **代码**: [https://bizcompass.dev.ypemc.com/](https://bizcompass.dev.ypemc.com/)  

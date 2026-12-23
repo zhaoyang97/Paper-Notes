@@ -13,8 +13,12 @@ tags:
   - "参数高效自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/ladderedit_edit-level_residual_compression_for_memory-efficient_lifelong_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LadderEdit: Edit-Level Residual Compression for Memory-Efficient Lifelong Editing of LLMs
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/ladderedit_edit-level_residual_compression_for_memory-efficient_lifelong_editing/](https://papernotes.org/EMNLP2026/llm_reasoning/ladderedit_edit-level_residual_compression_for_memory-efficient_lifelong_editing/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1261/)  
 **代码**: [https://github.com/VisualReasoner/EasyEdit](https://github.com/VisualReasoner/EasyEdit)  

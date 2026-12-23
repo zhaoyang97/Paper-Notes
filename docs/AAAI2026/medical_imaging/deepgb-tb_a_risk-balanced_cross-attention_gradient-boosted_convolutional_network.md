@@ -13,8 +13,12 @@ tags:
   - "不平衡损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/deepgb-tb_a_risk-balanced_cross-attention_gradient-boosted_convolutional_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepGB-TB: A Risk-Balanced Cross-Attention Gradient-Boosted Convolutional Network for Rapid, Interpretable Tuberculosis Screening
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/deepgb-tb_a_risk-balanced_cross-attention_gradient-boosted_convolutional_network/](https://papernotes.org/AAAI2026/medical_imaging/deepgb-tb_a_risk-balanced_cross-attention_gradient-boosted_convolutional_network/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.02741](https://arxiv.org/abs/2508.02741)  
 **代码**: 无  

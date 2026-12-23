@@ -13,8 +13,12 @@ tags:
   - "跨模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/q-fsru_quantum-augmented_frequency-spectral_fusion_for_medical_visual_question_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-FSRU: Quantum-Augmented Frequency-Spectral Fusion for Medical Visual Question Answering
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/q-fsru_quantum-augmented_frequency-spectral_fusion_for_medical_visual_question_a/](https://papernotes.org/AAAI2026/medical_imaging/q-fsru_quantum-augmented_frequency-spectral_fusion_for_medical_visual_question_a/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.12036](https://arxiv.org/abs/2508.12036)  
 **代码**: 无  

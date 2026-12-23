@@ -13,8 +13,12 @@ tags:
   - "Euro NCAP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/neuroncap_photorealistic_closed-loop_safety_testing_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuroNCAP: Photorealistic Closed-Loop Safety Testing for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/neuroncap_photorealistic_closed-loop_safety_testing_for_autonomous_driving/](https://papernotes.org/ECCV2024/autonomous_driving/neuroncap_photorealistic_closed-loop_safety_testing_for_autonomous_driving/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.07762](https://arxiv.org/abs/2404.07762)  
 **代码**: [https://github.com/atonderski/neuro-ncap](https://github.com/atonderski/neuro-ncap)  

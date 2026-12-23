@@ -13,8 +13,12 @@ tags:
   - "联想记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/consistency-driven_calibration_and_matching_for_few-shot_class_incremental_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistency-Driven Calibration and Matching for Few-Shot Class Incremental Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/others/consistency-driven_calibration_and_matching_for_few-shot_class_incremental_learn/](https://papernotes.org/ICLR2026/others/consistency-driven_calibration_and_matching_for_few-shot_class_incremental_learn/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LxO83jNZKk](https://openreview.net/forum?id=LxO83jNZKk)  
 **代码**: [https://github.com/wire-wqz/ConCM](https://github.com/wire-wqz/ConCM)  

@@ -13,8 +13,12 @@ tags:
   - "运动能量引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/exploring_adaptive_masked_reconstruction_for_self-supervised_skeleton-based_acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Adaptive Masked Reconstruction for Self-Supervised Skeleton-Based Action Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/exploring_adaptive_masked_reconstruction_for_self-supervised_skeleton-based_acti/](https://papernotes.org/CVPR2026/video_understanding/exploring_adaptive_masked_reconstruction_for_self-supervised_skeleton-based_acti/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Exploring_Adaptive_Masked_Reconstruction_for_Self-Supervised_Skeleton-Based_Action_Recognition_CVPR_2026_paper.html)  
 **代码**: https://github.com/AshenOne1005/AMR  

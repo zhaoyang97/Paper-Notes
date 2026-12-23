@@ -13,8 +13,12 @@ tags:
   - "数学推理评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/treecut_a_synthetic_unanswerable_math_word_problem_dataset_for_llm_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TreeCut: A Synthetic Unanswerable Math Word Problem Dataset for LLM Hallucination Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/treecut_a_synthetic_unanswerable_math_word_problem_dataset_for_llm_hallucination/](https://papernotes.org/ACL2025/hallucination/treecut_a_synthetic_unanswerable_math_word_problem_dataset_for_llm_hallucination/)  
 **会议**: ACL2025  
 **arXiv**: [2502.13442](https://arxiv.org/abs/2502.13442)  
 **代码**: [j-bagel/treecut-math](https://github.com/j-bagel/treecut-math)  

@@ -13,8 +13,12 @@ tags:
   - "宽松偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/](https://papernotes.org/ICLR2027/llm_agent/osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.28609](https://arxiv.org/abs/2607.28609)  
 **OpenReview**: [https://openreview.net/forum?id=eQAELNKt4a](https://openreview.net/forum?id=eQAELNKt4a)  

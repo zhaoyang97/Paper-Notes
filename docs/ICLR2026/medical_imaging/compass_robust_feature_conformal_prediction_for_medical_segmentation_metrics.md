@@ -7,8 +7,12 @@ tags:
   - "医学图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/compass_robust_feature_conformal_prediction_for_medical_segmentation_metrics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COMPASS: Robust Feature Conformal Prediction for Medical Segmentation Metrics
 
+- **网页版**: [https://papernotes.org/ICLR2026/medical_imaging/compass_robust_feature_conformal_prediction_for_medical_segmentation_metrics/](https://papernotes.org/ICLR2026/medical_imaging/compass_robust_feature_conformal_prediction_for_medical_segmentation_metrics/)
 - **会议**: ICLR2026
 - **arXiv**: [2509.22240](https://arxiv.org/abs/2509.22240)
 - **代码**: [GitHub](https://github.com/matthewyccheung/compass)

@@ -13,8 +13,12 @@ tags:
   - "跨生成器泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relative Patch Response Learning for Generalizable AI-Generated Image Detection
 
+**网页版**: [https://papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/](https://papernotes.org/ICLR2027/aigc_detection/relative_patch_response_learning_for_generalizable_ai-generated_image_detection/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.11876](https://arxiv.org/abs/2610.11876)  
 **OpenReview**: [https://openreview.net/forum?id=N1PhdtojjK](https://openreview.net/forum?id=N1PhdtojjK)  

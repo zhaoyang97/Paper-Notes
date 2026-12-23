@@ -13,8 +13,12 @@ tags:
   - "逆合成可及性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/computational_biology/hrflownet_hierarchical_reaction-driven_gflownet_for_million-scale_building-block/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HRFlowNet: Hierarchical Reaction-Driven GFlowNet for Million-Scale Building-Block Libraries
 
+**网页版**: [https://papernotes.org/AAAI2027/computational_biology/hrflownet_hierarchical_reaction-driven_gflownet_for_million-scale_building-block/](https://papernotes.org/AAAI2027/computational_biology/hrflownet_hierarchical_reaction-driven_gflownet_for_million-scale_building-block/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.10833](https://arxiv.org/abs/2612.10833)  
 **代码**: [https://github.com/KaiZhao-bjut/HRFlowNet](https://github.com/KaiZhao-bjut/HRFlowNet)  

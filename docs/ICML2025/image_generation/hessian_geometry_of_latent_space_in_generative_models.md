@@ -14,8 +14,12 @@ tags:
   - "测地线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/hessian_geometry_of_latent_space_in_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hessian Geometry of Latent Space in Generative Models
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/hessian_geometry_of_latent_space_in_generative_models/](https://papernotes.org/ICML2025/image_generation/hessian_geometry_of_latent_space_in_generative_models/)  
 **会议**: ICML2025  
 **arXiv**: [2506.10632](https://arxiv.org/abs/2506.10632)  
 **代码**: [GitHub](https://github.com/alobashev/hessian-geometry-of-diffusion-models)  

@@ -16,8 +16,12 @@ tags:
   - "precision medicine"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/survhte-bench_a_benchmark_for_heterogeneous_treatment_effect_estimation_in_survi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SurvHTE-Bench: A Benchmark for Heterogeneous Treatment Effect Estimation in Survival Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/survhte-bench_a_benchmark_for_heterogeneous_treatment_effect_estimation_in_survi/](https://papernotes.org/ICLR2026/medical_nlp/survhte-bench_a_benchmark_for_heterogeneous_treatment_effect_estimation_in_survi/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.05483](https://arxiv.org/abs/2603.05483)  
 **代码**: [GitHub](https://github.com/Shahriarnz14/SurvHTE-Bench)  

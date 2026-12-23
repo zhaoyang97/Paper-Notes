@@ -13,8 +13,12 @@ tags:
   - "无创筛查"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/abdctbench_learning_clinical_biomarker_representations_from_abdominal_surface_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AbdCTBench: Learning Clinical Biomarker Representations from Abdominal Surface Geometry
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/abdctbench_learning_clinical_biomarker_representations_from_abdominal_surface_ge/](https://papernotes.org/ICLR2026/medical_imaging/abdctbench_learning_clinical_biomarker_representations_from_abdominal_surface_ge/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dKRAo0a9Gm](https://openreview.net/forum?id=dKRAo0a9Gm)  
 **论文**: [项目主页](https://stair-lab.github.io/AbdCTBench/)  

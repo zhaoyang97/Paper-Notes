@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/scan_self-denoising_monte_carlo_annotation_for_robust_process_reward_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCAN: Self-Denoising Monte Carlo Annotation for Robust Process Reward Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/scan_self-denoising_monte_carlo_annotation_for_robust_process_reward_learning/](https://papernotes.org/NeurIPS2025/model_compression/scan_self-denoising_monte_carlo_annotation_for_robust_process_reward_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16548](https://arxiv.org/abs/2509.16548)  
 **代码**: [有](https://scan-prm.github.io)  

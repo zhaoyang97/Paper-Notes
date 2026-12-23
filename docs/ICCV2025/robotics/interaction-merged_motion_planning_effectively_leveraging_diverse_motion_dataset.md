@@ -13,8 +13,12 @@ tags:
   - "任务向量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/interaction-merged_motion_planning_effectively_leveraging_diverse_motion_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interaction-Merged Motion Planning: Effectively Leveraging Diverse Motion Datasets for Robust Planning
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/interaction-merged_motion_planning_effectively_leveraging_diverse_motion_dataset/](https://papernotes.org/ICCV2025/robotics/interaction-merged_motion_planning_effectively_leveraging_diverse_motion_dataset/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04790](https://arxiv.org/abs/2507.04790)  
 **代码**: [GitHub](https://github.com/wooseong97/IMMP)  

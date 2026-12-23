@@ -13,8 +13,12 @@ tags:
   - "联合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/invertible_neural_warp_for_nerf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Invertible Neural Warp for NeRF
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/invertible_neural_warp_for_nerf/](https://papernotes.org/ECCV2024/3d_reconstruction/invertible_neural_warp_for_nerf/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12354](https://arxiv.org/abs/2407.12354)  
 **代码**: [项目主页](https://sfchng.github.io/ineurowarping-github.io/)  

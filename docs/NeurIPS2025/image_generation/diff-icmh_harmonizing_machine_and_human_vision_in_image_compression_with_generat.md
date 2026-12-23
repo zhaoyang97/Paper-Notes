@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/diff-icmh_harmonizing_machine_and_human_vision_in_image_compression_with_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diff-ICMH: Harmonizing Machine and Human Vision in Image Compression with Generative Prior
+
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/diff-icmh_harmonizing_machine_and_human_vision_in_image_compression_with_generat/](https://papernotes.org/NeurIPS2025/image_generation/diff-icmh_harmonizing_machine_and_human_vision_in_image_compression_with_generat/)  
 
 ## 基本信息
 - **arXiv**: 2511.22549

@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/rescp_reservoir_conformal_prediction_for_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResCP: Reservoir Conformal Prediction for Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/rescp_reservoir_conformal_prediction_for_time_series_forecasting/](https://papernotes.org/ICLR2026/time_series/rescp_reservoir_conformal_prediction_for_time_series_forecasting/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.05060](https://arxiv.org/abs/2510.05060)  
 **代码**: 无  

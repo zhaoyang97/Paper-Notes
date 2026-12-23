@@ -13,8 +13,12 @@ tags:
   - "防御接种"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Training Defenses Against Emergent Misalignment in Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/](https://papernotes.org/ICML2026/llm_safety/in-training_defenses_against_emergent_misalignment_in_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2508.06249](https://arxiv.org/abs/2508.06249)  
 **代码**: https://github.com/davidkaczer/emergent-misalignment/  

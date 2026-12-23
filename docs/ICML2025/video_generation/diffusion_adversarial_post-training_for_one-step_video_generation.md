@@ -12,8 +12,12 @@ tags:
   - "扩散模型蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/video_generation/diffusion_adversarial_post-training_for_one-step_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Adversarial Post-Training for One-Step Video Generation
 
+**网页版**: [https://papernotes.org/ICML2025/video_generation/diffusion_adversarial_post-training_for_one-step_video_generation/](https://papernotes.org/ICML2025/video_generation/diffusion_adversarial_post-training_for_one-step_video_generation/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.08316](https://arxiv.org/abs/2501.08316)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Nesterov加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/a_tale_of_two_geometries_adaptive_optimizers_and_non-euclidean_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Tale of Two Geometries: Adaptive Optimizers and Non-Euclidean Descent
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/a_tale_of_two_geometries_adaptive_optimizers_and_non-euclidean_descent/](https://papernotes.org/ICLR2026/optimization/a_tale_of_two_geometries_adaptive_optimizers_and_non-euclidean_descent/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iaoAKDRAJQ](https://openreview.net/forum?id=iaoAKDRAJQ)  
 **代码**: 无（纯理论论文）  

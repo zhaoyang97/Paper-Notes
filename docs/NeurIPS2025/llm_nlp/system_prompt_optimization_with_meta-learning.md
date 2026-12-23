@@ -13,8 +13,12 @@ tags:
   - "跨任务泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/system_prompt_optimization_with_meta-learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # System Prompt Optimization with Meta-Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/system_prompt_optimization_with_meta-learning/](https://papernotes.org/NeurIPS2025/llm_nlp/system_prompt_optimization_with_meta-learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.09666](https://arxiv.org/abs/2505.09666)  
 **代码**: [GitHub](https://github.com/Dozi01/MetaSPO)  

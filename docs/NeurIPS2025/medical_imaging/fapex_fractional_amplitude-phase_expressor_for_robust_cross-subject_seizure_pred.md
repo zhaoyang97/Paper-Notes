@@ -13,8 +13,12 @@ tags:
   - "phase-amplitude coupling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/fapex_fractional_amplitude-phase_expressor_for_robust_cross-subject_seizure_pred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAPEX: Fractional Amplitude-Phase Expressor for Robust Cross-Subject Seizure Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/fapex_fractional_amplitude-phase_expressor_for_robust_cross-subject_seizure_pred/](https://papernotes.org/NeurIPS2025/medical_imaging/fapex_fractional_amplitude-phase_expressor_for_robust_cross-subject_seizure_pred/)  
 **会议**: NEURIPS2025 Spotlight  
 **arXiv**: [2511.03263](https://arxiv.org/abs/2511.03263)  
 **代码**: 待确认  

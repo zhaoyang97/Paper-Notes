@@ -13,8 +13,12 @@ tags:
   - "logSNR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/improved_noise_schedule_for_diffusion_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Noise Schedule for Diffusion Training
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/improved_noise_schedule_for_diffusion_training/](https://papernotes.org/ICCV2025/image_generation/improved_noise_schedule_for_diffusion_training/)  
 **会议**: ICCV 2025  
 **arXiv**: [2407.03297](https://arxiv.org/abs/2407.03297)  
 **代码**: 无  

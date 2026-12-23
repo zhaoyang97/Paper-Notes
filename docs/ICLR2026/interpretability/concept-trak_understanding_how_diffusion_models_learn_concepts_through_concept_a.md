@@ -13,8 +13,12 @@ tags:
   - "切空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/concept-trak_understanding_how_diffusion_models_learn_concepts_through_concept_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-TRAK: Understanding how diffusion models learn concepts through concept attribution
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/concept-trak_understanding_how_diffusion_models_learn_concepts_through_concept_a/](https://papernotes.org/ICLR2026/interpretability/concept-trak_understanding_how_diffusion_models_learn_concepts_through_concept_a/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TRmIcgMe8I](https://openreview.net/forum?id=TRmIcgMe8I)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "熵编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/4dgcpro_efficient_hierarchical_4d_gaussian_compression_for_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DGCPro: Efficient Hierarchical 4D Gaussian Compression for Progressive Volumetric Video Streaming
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/4dgcpro_efficient_hierarchical_4d_gaussian_compression_for_p/](https://papernotes.org/NeurIPS2025/model_compression/4dgcpro_efficient_hierarchical_4d_gaussian_compression_for_p/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17513](https://arxiv.org/abs/2509.17513)  
 **代码**: [项目页](https://mediax-sjtu.github.io/4DGCPro)（代码将开源）  

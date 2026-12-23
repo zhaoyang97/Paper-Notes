@@ -13,8 +13,12 @@ tags:
   - "视频行人重识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/disenq_disentangling_q-former_for_activity-biometrics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisenQ: Disentangling Q-Former for Activity-Biometrics
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/disenq_disentangling_q-former_for_activity-biometrics/](https://papernotes.org/ICCV2025/multimodal_vlm/disenq_disentangling_q-former_for_activity-biometrics/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.07262](https://arxiv.org/abs/2507.07262)  
 **代码**: 无（有 Project Page）  

@@ -13,8 +13,12 @@ tags:
   - "通用异常检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/mmrad_multimodal_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMR-AD: A Large-Scale Multimodal Dataset for Benchmarking General Anomaly Detection with MLLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/mmrad_multimodal_anomaly_detection/](https://papernotes.org/CVPR2026/object_detection/mmrad_multimodal_anomaly_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.10971](https://arxiv.org/abs/2604.10971)  
 **代码**: [https://xcyao00.github.io/MMR-AD](https://xcyao00.github.io/MMR-AD)  

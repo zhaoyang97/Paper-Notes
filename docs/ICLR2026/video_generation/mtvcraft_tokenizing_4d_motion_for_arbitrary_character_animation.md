@@ -14,8 +14,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/mtvcraft_tokenizing_4d_motion_for_arbitrary_character_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTVCraft: Tokenizing 4D Motion for Arbitrary Character Animation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/mtvcraft_tokenizing_4d_motion_for_arbitrary_character_animation/](https://papernotes.org/ICLR2026/video_generation/mtvcraft_tokenizing_4d_motion_for_arbitrary_character_animation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m7AQM9H6wa](https://openreview.net/forum?id=m7AQM9H6wa)  
 **代码**: [https://github.com/DINGYANB/MTVCrafter](https://github.com/DINGYANB/MTVCrafter)  

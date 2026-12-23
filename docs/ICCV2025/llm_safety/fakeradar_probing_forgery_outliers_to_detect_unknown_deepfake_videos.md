@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/fakeradar_probing_forgery_outliers_to_detect_unknown_deepfake_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FakeRadar: Probing Forgery Outliers to Detect Unknown Deepfake Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/fakeradar_probing_forgery_outliers_to_detect_unknown_deepfake_videos/](https://papernotes.org/ICCV2025/llm_safety/fakeradar_probing_forgery_outliers_to_detect_unknown_deepfake_videos/)  
 **会议**: ICCV 2025  
 **arXiv**: [2512.14601](https://arxiv.org/abs/2512.14601)  
 **代码**: 无  

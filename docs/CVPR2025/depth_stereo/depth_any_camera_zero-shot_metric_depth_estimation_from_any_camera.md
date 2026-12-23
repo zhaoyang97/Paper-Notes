@@ -13,8 +13,12 @@ tags:
   - "等距矩形投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth Any Camera: Zero-Shot Metric Depth Estimation from Any Camera
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/](https://papernotes.org/CVPR2025/depth_stereo/depth_any_camera_zero-shot_metric_depth_estimation_from_any_camera/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.02464](https://arxiv.org/abs/2501.02464)  
 **代码**: [https://yuliangguo.github.io/depth-any-camera](https://yuliangguo.github.io/depth-any-camera)  

@@ -13,8 +13,12 @@ tags:
   - "通用实例感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/object-generalized_re-identification_a_step_towards_universal_instance_perceptio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-Generalized Re-Identification: A Step Towards Universal Instance Perception
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/object-generalized_re-identification_a_step_towards_universal_instance_perceptio/](https://papernotes.org/CVPR2026/object_detection/object-generalized_re-identification_a_step_towards_universal_instance_perceptio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Object-Generalized_Re-Identification_A_Step_Towards_Universal_Instance_Perception_CVPR_2026_paper.html)  
 **代码**: https://github.com/whucsy/OG-ReID  

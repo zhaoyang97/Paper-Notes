@@ -13,8 +13,12 @@ tags:
   - "消息传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/using_powerful_prior_knowledge_of_diffusion_model_in_deep_unfolding_networks_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Using Powerful Prior Knowledge of Diffusion Model in Deep Unfolding Networks for Image Compressive Sensing
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/using_powerful_prior_knowledge_of_diffusion_model_in_deep_unfolding_networks_for/](https://papernotes.org/CVPR2025/image_generation/using_powerful_prior_knowledge_of_diffusion_model_in_deep_unfolding_networks_for/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08429](https://arxiv.org/abs/2503.08429)  
 **代码**: [GitHub](https://github.com/FengodChen/DMP-DUN-CVPR2025)  

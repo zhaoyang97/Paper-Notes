@@ -13,8 +13,12 @@ tags:
   - "数据集稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/certified_circuits_stability_guarantees_for_mechanistic_circuits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Certified Circuits: Stability Guarantees for Mechanistic Circuits
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/certified_circuits_stability_guarantees_for_mechanistic_circuits/](https://papernotes.org/ICML2026/interpretability/certified_circuits_stability_guarantees_for_mechanistic_circuits/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.22968](https://arxiv.org/abs/2602.22968)  
 **代码**: https://github.com/AlaaAnani/certified-circuits  

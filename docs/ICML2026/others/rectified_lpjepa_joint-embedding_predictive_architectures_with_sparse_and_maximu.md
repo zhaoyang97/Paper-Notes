@@ -12,8 +12,12 @@ tags:
   - "切片 Wasserstein"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/rectified_lpjepa_joint-embedding_predictive_architectures_with_sparse_and_maximu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectified LpJEPA: Joint-Embedding Predictive Architectures with Sparse and Maximum-Entropy Representations
 
+**网页版**: [https://papernotes.org/ICML2026/others/rectified_lpjepa_joint-embedding_predictive_architectures_with_sparse_and_maximu/](https://papernotes.org/ICML2026/others/rectified_lpjepa_joint-embedding_predictive_architectures_with_sparse_and_maximu/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.01456](https://arxiv.org/abs/2602.01456)  
 **代码**: https://github.com (作者主页链接，仓库未直接给出)  

@@ -13,8 +13,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/proving_the_limited_scalability_of_centralized_distributed_optimization_via_a_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proving the Limited Scalability of Centralized Distributed Optimization via a New Lower Bound Construction
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/proving_the_limited_scalability_of_centralized_distributed_optimization_via_a_ne/](https://papernotes.org/ICLR2026/optimization/proving_the_limited_scalability_of_centralized_distributed_optimization_via_a_ne/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0KXI6lDM9C](https://openreview.net/forum?id=0KXI6lDM9C)  
 **代码**: 待确认（理论论文，无代码）  

@@ -13,8 +13,12 @@ tags:
   - "参数选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Adaptive Parameter-Efficient Fine-Tuning for Weather Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/](https://papernotes.org/ICLR2026/physics/task-adaptive_parameter-efficient_fine-tuning_for_weather_foundation_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eFExhM3tKr](https://openreview.net/forum?id=eFExhM3tKr)  
 **代码**: https://github.com/ShileiCao/WeatherPEFT  

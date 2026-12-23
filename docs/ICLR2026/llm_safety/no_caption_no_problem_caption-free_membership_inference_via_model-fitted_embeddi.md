@@ -13,8 +13,12 @@ tags:
   - "隐私审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/no_caption_no_problem_caption-free_membership_inference_via_model-fitted_embeddi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Caption, No Problem: Caption-Free Membership Inference via Model-Fitted Embeddings
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/no_caption_no_problem_caption-free_membership_inference_via_model-fitted_embeddi/](https://papernotes.org/ICLR2026/llm_safety/no_caption_no_problem_caption-free_membership_inference_via_model-fitted_embeddi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.22689](https://arxiv.org/abs/2602.22689)  
 **代码**: [GitHub](https://github.com/JoonsungJeon/MoFit)  

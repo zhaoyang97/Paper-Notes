@@ -12,8 +12,12 @@ tags:
   - "图像分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Partially Shared Concept Bottleneck Models
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/](https://papernotes.org/AAAI2026/interpretability/partially_shared_concept_bottleneck_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.22170](https://arxiv.org/abs/2511.22170)  
 **代码**: [github.com/7494zdl/PS-CBM](https://github.com/7494zdl/PS-CBM)  

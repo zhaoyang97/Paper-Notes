@@ -12,8 +12,12 @@ tags:
   - "人-AI 协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/node-based_editing_for_multimodal_generation_of_text_audio_image_and_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Node-Based Editing for Multimodal Generation of Text, Audio, Image, and Video
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/node-based_editing_for_multimodal_generation_of_text_audio_image_and_video/](https://papernotes.org/NeurIPS2025/audio_speech/node-based_editing_for_multimodal_generation_of_text_audio_image_and_video/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03227](https://arxiv.org/abs/2511.03227)  
 **代码**: 预计公开  

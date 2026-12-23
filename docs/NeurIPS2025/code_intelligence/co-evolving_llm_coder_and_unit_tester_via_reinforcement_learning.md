@@ -14,8 +14,12 @@ tags:
   - "奖励精度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/co-evolving_llm_coder_and_unit_tester_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-Evolving LLM Coder and Unit Tester via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/co-evolving_llm_coder_and_unit_tester_via_reinforcement_learning/](https://papernotes.org/NeurIPS2025/code_intelligence/co-evolving_llm_coder_and_unit_tester_via_reinforcement_learning/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.03136](https://arxiv.org/abs/2506.03136)  
 **代码**: [GitHub](https://github.com/Gen-Verse/CURE)  

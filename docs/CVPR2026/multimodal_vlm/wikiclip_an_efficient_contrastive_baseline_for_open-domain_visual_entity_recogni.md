@@ -13,8 +13,12 @@ tags:
   - "难负样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/wikiclip_an_efficient_contrastive_baseline_for_open-domain_visual_entity_recogni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WikiCLIP: An Efficient Contrastive Baseline for Open-domain Visual Entity Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/wikiclip_an_efficient_contrastive_baseline_for_open-domain_visual_entity_recogni/](https://papernotes.org/CVPR2026/multimodal_vlm/wikiclip_an_efficient_contrastive_baseline_for_open-domain_visual_entity_recogni/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ning_WikiCLIP_An_Efficient_Contrastive_Baseline_for_Open-domain_Visual_Entity_Recognition_CVPR_2026_paper.html)  
 **代码**: https://github.com/WikiCLIP (项目主页，有)  

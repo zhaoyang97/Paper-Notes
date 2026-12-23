@@ -13,8 +13,12 @@ tags:
   - "边缘端量化加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-WAM: Scaling the Context of World-Action Models
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/](https://papernotes.org/ICLR2027/robotics/long-wam_scaling_the_context_of_world-action_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.10528](https://arxiv.org/abs/2610.10528)  
 **OpenReview**: [https://openreview.net/forum?id=woSV2K2ZBG](https://openreview.net/forum?id=woSV2K2ZBG)  

@@ -13,8 +13,12 @@ tags:
   - "知识库污染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/social_computing/fact2fiction_targeted_poisoning_attack_to_agentic_fact-check/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fact2Fiction: Targeted Poisoning Attack to Agentic Fact-checking System
 
+**网页版**: [https://papernotes.org/AAAI2026/social_computing/fact2fiction_targeted_poisoning_attack_to_agentic_fact-check/](https://papernotes.org/AAAI2026/social_computing/fact2fiction_targeted_poisoning_attack_to_agentic_fact-check/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.06059](https://arxiv.org/abs/2508.06059)  
 **代码**: [https://trustworthycomp.github.io/Fact2Fiction/](https://trustworthycomp.github.io/Fact2Fiction/)  

@@ -12,8 +12,12 @@ tags:
   - "捷径学习诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/patronus_interpretable_diffusion_models_with_prototypes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Patronus: Interpretable Diffusion Models with Prototypes
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/patronus_interpretable_diffusion_models_with_prototypes/](https://papernotes.org/ICLR2026/interpretability/patronus_interpretable_diffusion_models_with_prototypes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1bz8CA8gPo](https://openreview.net/forum?id=1bz8CA8gPo)  
 **代码**: https://nina-weng.github.io/patronus.github.io  

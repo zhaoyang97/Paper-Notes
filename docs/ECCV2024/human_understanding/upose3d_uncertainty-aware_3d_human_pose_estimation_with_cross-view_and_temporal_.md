@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UPose3D: Uncertainty-Aware 3D Human Pose Estimation with Cross-View and Temporal Cues
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/](https://papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.14634](https://arxiv.org/abs/2404.14634)  
 **代码**: 无  

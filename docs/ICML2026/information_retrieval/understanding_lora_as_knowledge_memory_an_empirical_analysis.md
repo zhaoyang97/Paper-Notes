@@ -13,8 +13,12 @@ tags:
   - "RAG/ICL 对比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/understanding_lora_as_knowledge_memory_an_empirical_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding LoRA as Knowledge Memory: An Empirical Analysis
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/understanding_lora_as_knowledge_memory_an_empirical_analysis/](https://papernotes.org/ICML2026/information_retrieval/understanding_lora_as_knowledge_memory_an_empirical_analysis/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.01097](https://arxiv.org/abs/2603.01097)  
 **代码**: 无  

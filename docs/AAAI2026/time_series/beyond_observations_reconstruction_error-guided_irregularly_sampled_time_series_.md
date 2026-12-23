@@ -13,8 +13,12 @@ tags:
   - "伪观测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/beyond_observations_reconstruction_error-guided_irregularly_sampled_time_series_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iTimER: Reconstruction Error-Guided Irregularly Sampled Time Series Representation Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/beyond_observations_reconstruction_error-guided_irregularly_sampled_time_series_/](https://papernotes.org/AAAI2026/time_series/beyond_observations_reconstruction_error-guided_irregularly_sampled_time_series_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06854](https://arxiv.org/abs/2511.06854)  
 **代码**: 无  

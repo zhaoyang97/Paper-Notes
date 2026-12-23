@@ -13,8 +13,12 @@ tags:
   - "偏微分方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-informed Reduced Order Modeling of Time-dependent PDEs via Differentiable Solvers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/](https://papernotes.org/NeurIPS2025/time_series/physics-informed_reduced_order_modeling_of_time-dependent_pdes_via_differentiabl/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14595](https://arxiv.org/abs/2505.14595)  
 **作者**: Nima Hosseini Dashtbayaz (UWO), Hesam Salehipour (Autodesk Research), Adrian Butscher (Autodesk Research), Nigel Morris (Autodesk Research)  

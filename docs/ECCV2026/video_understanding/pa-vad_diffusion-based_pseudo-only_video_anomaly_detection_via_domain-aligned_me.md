@@ -13,8 +13,12 @@ tags:
   - "记忆模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/pa-vad_diffusion-based_pseudo-only_video_anomaly_detection_via_domain-aligned_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PA-VAD: 基于扩散模型的纯伪异常视频异常检测
 
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/pa-vad_diffusion-based_pseudo-only_video_anomaly_detection_via_domain-aligned_me/](https://papernotes.org/ECCV2026/video_understanding/pa-vad_diffusion-based_pseudo-only_video_anomaly_detection_via_domain-aligned_me/)  
 **会议**: ECCV2026  
 **arXiv**: [2512.06845](https://arxiv.org/abs/2512.06845)  
 **代码**: 无  

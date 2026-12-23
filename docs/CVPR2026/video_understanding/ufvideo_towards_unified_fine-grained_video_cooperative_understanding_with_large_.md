@@ -13,8 +13,12 @@ tags:
   - "Video LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/ufvideo_towards_unified_fine-grained_video_cooperative_understanding_with_large_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UFVideo: Towards Unified Fine-Grained Video Cooperative Understanding with Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/ufvideo_towards_unified_fine-grained_video_cooperative_understanding_with_large_/](https://papernotes.org/CVPR2026/video_understanding/ufvideo_towards_unified_fine-grained_video_cooperative_understanding_with_large_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.11336](https://arxiv.org/abs/2512.11336)  
 **代码**: [https://github.com/Heven-Pan/UFVideo](https://github.com/Heven-Pan/UFVideo)  

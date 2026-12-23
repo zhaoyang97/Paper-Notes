@@ -13,8 +13,12 @@ tags:
   - "对偶上升"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/dual_ascent_diffusion_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Ascent Diffusion for Inverse Problems
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/dual_ascent_diffusion_for_inverse_problems/](https://papernotes.org/CVPR2026/image_restoration/dual_ascent_diffusion_for_inverse_problems/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Dual_Ascent_Diffusion_for_Inverse_Problems_CVPR_2026_paper.html)  
 **代码**: 无  

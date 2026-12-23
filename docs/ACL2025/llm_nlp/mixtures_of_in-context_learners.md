@@ -13,8 +13,12 @@ tags:
   - "robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mixtures_of_in-context_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixtures of In-Context Learners
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mixtures_of_in-context_learners/](https://papernotes.org/ACL2025/llm_nlp/mixtures_of_in-context_learners/)  
 **会议**: ACL2025  
 **arXiv**: [2411.02830](https://arxiv.org/abs/2411.02830)  
 **代码**: -  

@@ -8,8 +8,12 @@ tags:
   - "Reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/rise_reasoning_enhancement_via_iterative_self-exploration_in_multi-hop_question_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RISE: Reasoning Enhancement via Iterative Self-Exploration in Multi-hop Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/rise_reasoning_enhancement_via_iterative_self-exploration_in_multi-hop_question_/](https://papernotes.org/ACL2025/llm_reasoning/rise_reasoning_enhancement_via_iterative_self-exploration_in_multi-hop_question_/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21940](https://arxiv.org/abs/2505.21940)  
 **代码**: 无  

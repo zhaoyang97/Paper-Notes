@@ -13,8 +13,12 @@ tags:
   - "上下文老虎机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/reward_model_routing_in_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Model Routing in Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/reward_model_routing_in_alignment/](https://papernotes.org/ICLR2026/llm_alignment/reward_model_routing_in_alignment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i3OKIHSsHC](https://openreview.net/forum?id=i3OKIHSsHC)  
 **代码**: https://github.com/XinleWu/BayesianRouter  

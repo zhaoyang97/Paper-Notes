@@ -13,8 +13,12 @@ tags:
   - "负迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/optimization/son_goku_graph_coloring_mtl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SON-GOKU：图着色实现多任务学习的无冲突调度
 
+**网页版**: [https://papernotes.org/ECCV2026/optimization/son_goku_graph_coloring_mtl/](https://papernotes.org/ECCV2026/optimization/son_goku_graph_coloring_mtl/)  
 **会议**: ECCV 2026  
 **arXiv**: [2509.16959](https://arxiv.org/abs/2509.16959)  
 **代码**: [https://anonymous.4open.science/r/SON-GOKU-Impl/](https://anonymous.4open.science/r/SON-GOKU-Impl/)  

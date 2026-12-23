@@ -14,8 +14,12 @@ tags:
   - "预测头"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/beyond_accuracy_are_time_series_foundation_models_well-calibrated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Accuracy: Are Time Series Foundation Models Well-Calibrated?
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/beyond_accuracy_are_time_series_foundation_models_well-calibrated/](https://papernotes.org/ICLR2026/time_series/beyond_accuracy_are_time_series_foundation_models_well-calibrated/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nGBN7UjHcy](https://openreview.net/forum?id=nGBN7UjHcy)  
 **代码**: [https://github.com/Coaster41/Beyond-Accuracy-TSFM-Calibration](https://github.com/Coaster41/Beyond-Accuracy-TSFM-Calibration)  

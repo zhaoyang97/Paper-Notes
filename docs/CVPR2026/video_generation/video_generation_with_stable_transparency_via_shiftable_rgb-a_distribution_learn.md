@@ -13,8 +13,12 @@ tags:
   - "Rectified Flow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/video_generation_with_stable_transparency_via_shiftable_rgb-a_distribution_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Generation with Stable Transparency via Shiftable RGB-A Distribution Learner
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/video_generation_with_stable_transparency_via_shiftable_rgb-a_distribution_learn/](https://papernotes.org/CVPR2026/video_generation/video_generation_with_stable_transparency_via_shiftable_rgb-a_distribution_learn/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_Video_Generation_with_Stable_Transparency_via_Shiftable_RGB-A_Distribution_Learner_CVPR_2026_paper.html)  
 **代码**: https://donghaotian123.github.io/Wan-Alpha/ (项目页，承诺开源)  

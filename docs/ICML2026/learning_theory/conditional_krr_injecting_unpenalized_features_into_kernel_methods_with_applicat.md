@@ -13,8 +13,12 @@ tags:
   - "非惩罚特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/conditional_krr_injecting_unpenalized_features_into_kernel_methods_with_applicat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional KRR: Injecting Unpenalized Features into Kernel Methods with Applications to Kernel Thresholding
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/conditional_krr_injecting_unpenalized_features_into_kernel_methods_with_applicat/](https://papernotes.org/ICML2026/learning_theory/conditional_krr_injecting_unpenalized_features_into_kernel_methods_with_applicat/)  
 **会议**: ICML2026  
 **arXiv**: [2605.26067](https://arxiv.org/abs/2605.26067)  
 **代码**: 无  

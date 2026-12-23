@@ -14,8 +14,12 @@ tags:
   - "码本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/no_outlier_channels_but_with_outlier_blocks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Outlier Channels but with Outlier Blocks
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/no_outlier_channels_but_with_outlier_blocks/](https://papernotes.org/ICLR2026/model_compression/no_outlier_channels_but_with_outlier_blocks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qVQVVZMRVT](https://openreview.net/forum?id=qVQVVZMRVT)  
 **代码**: [https://github.com/maoshanwen/NuBitQ-OCP](https://github.com/maoshanwen/NuBitQ-OCP)  

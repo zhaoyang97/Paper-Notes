@@ -14,8 +14,12 @@ tags:
   - "执行反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/qlcoder_a_query_synthesizer_for_static_analysis_of_security_vulnerabilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QLCoder: A Query Synthesizer For Static Analysis of Security Vulnerabilities
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/qlcoder_a_query_synthesizer_for_static_analysis_of_security_vulnerabilities/](https://papernotes.org/ICLR2026/code_intelligence/qlcoder_a_query_synthesizer_for_static_analysis_of_security_vulnerabilities/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=J91IKwJrqv](https://openreview.net/forum?id=J91IKwJrqv)  
 **代码**: https://github.com/neuralprogram/qlcoder  

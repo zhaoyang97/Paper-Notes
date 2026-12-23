@@ -13,8 +13,12 @@ tags:
   - "任务描述"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/text-to-lora_instant_transformer_adaption/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-to-LoRA: Instant Transformer Adaption
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/text-to-lora_instant_transformer_adaption/](https://papernotes.org/ICML2025/model_compression/text-to-lora_instant_transformer_adaption/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.06105](https://arxiv.org/abs/2506.06105)  
 **代码**: [https://github.com/SakanaAI/text-to-lora](https://github.com/SakanaAI/text-to-lora)  

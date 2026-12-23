@@ -13,8 +13,12 @@ tags:
   - "各向异性滤波"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/fabric_image_demoiréing_benchmark_from_synthesis_to_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fabric Image Demoiréing Benchmark from Synthesis to Restoration
 
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/fabric_image_demoiréing_benchmark_from_synthesis_to_restoration/](https://papernotes.org/ECCV2026/image_restoration/fabric_image_demoiréing_benchmark_from_synthesis_to_restoration/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.24072](https://arxiv.org/abs/2606.24072)  
 **项目页**: https://weipengchao.top/PRISM-page  

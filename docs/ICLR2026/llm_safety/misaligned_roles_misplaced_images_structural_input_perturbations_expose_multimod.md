@@ -14,8 +14,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/misaligned_roles_misplaced_images_structural_input_perturbations_expose_multimod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Misaligned Roles, Misplaced Images: Structural Input Perturbations Expose Multimodal Alignment Blind Spots
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/misaligned_roles_misplaced_images_structural_input_perturbations_expose_multimod/](https://papernotes.org/ICLR2026/llm_safety/misaligned_roles_misplaced_images_structural_input_perturbations_expose_multimod/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HRkrWi3FWP](https://openreview.net/forum?id=HRkrWi3FWP)  
 **代码**: [https://github.com/erfanshayegani/Multimodal-Alignment-BlindSpots](https://github.com/erfanshayegani/Multimodal-Alignment-BlindSpots)  

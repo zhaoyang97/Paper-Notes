@@ -13,8 +13,12 @@ tags:
   - "Structure-from-Motion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/amb3r_accurate_feed-forward_metric-scale_3d_reconstruction_with_backend/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMB3R: Accurate Feed-forward Metric-scale 3D Reconstruction with Backend
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/amb3r_accurate_feed-forward_metric-scale_3d_reconstruction_with_backend/](https://papernotes.org/CVPR2026/3d_reconstruction/amb3r_accurate_feed-forward_metric-scale_3d_reconstruction_with_backend/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_AMB3R_Accurate_Feed-forward_Metric-scale_3D_Reconstruction_with_Backend_CVPR_2026_paper.html)  
 **代码**: https://hengyiwang.github.io/projects/amber （开源代码/权重/评测工具）  

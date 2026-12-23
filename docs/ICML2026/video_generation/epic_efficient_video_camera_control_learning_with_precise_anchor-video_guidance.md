@@ -13,8 +13,12 @@ tags:
   - "轻量化适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/epic_efficient_video_camera_control_learning_with_precise_anchor-video_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EPiC: Efficient Video Camera Control Learning with Precise Anchor-Video Guidance
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/epic_efficient_video_camera_control_learning_with_precise_anchor-video_guidance/](https://papernotes.org/ICML2026/video_generation/epic_efficient_video_camera_control_learning_with_precise_anchor-video_guidance/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.21876](https://arxiv.org/abs/2505.21876)  
 **代码**: https://zunwang1.github.io/Epic (项目主页)  

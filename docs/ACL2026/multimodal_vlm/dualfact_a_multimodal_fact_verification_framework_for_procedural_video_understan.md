@@ -13,8 +13,12 @@ tags:
   - "Hallucination/Saliency/Omission"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/dualfact_a_multimodal_fact_verification_framework_for_procedural_video_understan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualFact: A Multimodal Fact Verification Framework for Procedural Video Understanding
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/dualfact_a_multimodal_fact_verification_framework_for_procedural_video_understan/](https://papernotes.org/ACL2026/multimodal_vlm/dualfact_a_multimodal_fact_verification_framework_for_procedural_video_understan/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.25584](https://arxiv.org/abs/2604.25584)  
 **代码**: https://github.com/OguzCennet/DualFact （有）  

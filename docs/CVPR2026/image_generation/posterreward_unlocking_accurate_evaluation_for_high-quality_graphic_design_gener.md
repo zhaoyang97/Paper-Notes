@@ -13,8 +13,12 @@ tags:
   - "级联训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/posterreward_unlocking_accurate_evaluation_for_high-quality_graphic_design_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PosterReward: Unlocking Accurate Evaluation for High-Quality Graphic Design Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/posterreward_unlocking_accurate_evaluation_for_high-quality_graphic_design_gener/](https://papernotes.org/CVPR2026/image_generation/posterreward_unlocking_accurate_evaluation_for_high-quality_graphic_design_gener/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_PosterReward_Unlocking_Accurate_Evaluation_for_High-Quality_Graphic_Design_Generation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://alexlai2860.github.io/PosterReward/)  

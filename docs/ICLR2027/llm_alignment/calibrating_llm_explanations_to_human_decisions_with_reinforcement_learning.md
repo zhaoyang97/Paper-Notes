@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibrating LLM Explanations to Human Decisions with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/](https://papernotes.org/ICLR2027/llm_alignment/calibrating_llm_explanations_to_human_decisions_with_reinforcement_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17306](https://arxiv.org/abs/2610.17306)  
 **OpenReview**: [https://openreview.net/forum?id=m9ha86BKg6](https://openreview.net/forum?id=m9ha86BKg6)  

@@ -14,8 +14,12 @@ tags:
   - "梯度消失/爆炸"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/when_bias_meets_trainability_connecting_theories_of_initialization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Bias Meets Trainability: Connecting Theories of Initialization
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/when_bias_meets_trainability_connecting_theories_of_initialization/](https://papernotes.org/ICLR2026/learning_theory/when_bias_meets_trainability_connecting_theories_of_initialization/)  
 **会议**: ICLR 2026  
 **论文**: When Bias Meets Trainability: Connecting Theories of Initialization  
 **代码**: https://github.com/abassi98/igb_and_trainability  

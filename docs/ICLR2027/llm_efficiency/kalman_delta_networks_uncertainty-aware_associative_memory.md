@@ -13,8 +13,12 @@ tags:
   - "不确定性估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kalman Delta Networks: Uncertainty-aware Associative Memory
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/](https://papernotes.org/ICLR2027/llm_efficiency/kalman_delta_networks_uncertainty-aware_associative_memory/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.07816](https://arxiv.org/abs/2609.07816)  
 **代码**: [https://github.com/ngocbh/kalman-delta-networks](https://github.com/ngocbh/kalman-delta-networks)  

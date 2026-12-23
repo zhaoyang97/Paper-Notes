@@ -13,8 +13,12 @@ tags:
   - "源free域适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/degradation-consistent_test-time_adaptation_for_all-in-one_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Degradation-Consistent Test-Time Adaptation for All-in-One Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/degradation-consistent_test-time_adaptation_for_all-in-one_image_restoration/](https://papernotes.org/CVPR2026/image_restoration/degradation-consistent_test-time_adaptation_for_all-in-one_image_restoration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Degradation-Consistent_Test-Time_Adaptation_for_All-in-One_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: https://github.com/tonia86/DCTTA  

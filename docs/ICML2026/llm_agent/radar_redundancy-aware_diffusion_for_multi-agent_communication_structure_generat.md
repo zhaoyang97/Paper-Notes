@@ -13,8 +13,12 @@ tags:
   - "冗余感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RADAR: Redundancy-Aware Diffusion for Multi-Agent Communication Structure Generation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/](https://papernotes.org/ICML2026/llm_agent/radar_redundancy-aware_diffusion_for_multi-agent_communication_structure_generat/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09907](https://arxiv.org/abs/2605.09907)  
 **代码**: https://github.com/cszhangzhen/RADAR  

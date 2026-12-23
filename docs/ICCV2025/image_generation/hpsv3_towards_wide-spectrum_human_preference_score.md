@@ -13,8 +13,12 @@ tags:
   - "图像生成评价指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/hpsv3_towards_wide-spectrum_human_preference_score/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HPSv3: Towards Wide-Spectrum Human Preference Score
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/hpsv3_towards_wide-spectrum_human_preference_score/](https://papernotes.org/ICCV2025/image_generation/hpsv3_towards_wide-spectrum_human_preference_score/)  
 **会议**: ICCV 2025
 
 **arXiv**: [2508.03789](https://arxiv.org/abs/2508.03789)

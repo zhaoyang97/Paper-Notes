@@ -13,8 +13,12 @@ tags:
   - "quantity awareness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/boosting_quantitive_and_spatial_awareness_for_zero-shot_object_counting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Quantitive and Spatial Awareness for Zero-Shot Object Counting
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/boosting_quantitive_and_spatial_awareness_for_zero-shot_object_counting/](https://papernotes.org/CVPR2026/object_detection/boosting_quantitive_and_spatial_awareness_for_zero-shot_object_counting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.16129](https://arxiv.org/abs/2603.16129)  
 **代码**: 即将开源  

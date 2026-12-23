@@ -13,8 +13,12 @@ tags:
   - "批大小"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/prompt_curriculum_learning_for_efficient_llm_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt Curriculum Learning for Efficient LLM Post-Training
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/prompt_curriculum_learning_for_efficient_llm_post-training/](https://papernotes.org/ICLR2026/reinforcement_learning/prompt_curriculum_learning_for_efficient_llm_post-training/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zqOCacBD3P](https://openreview.net/forum?id=zqOCacBD3P)  
 **代码**: 待确认  

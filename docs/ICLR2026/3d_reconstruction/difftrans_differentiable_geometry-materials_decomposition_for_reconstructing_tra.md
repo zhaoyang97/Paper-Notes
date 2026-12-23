@@ -13,8 +13,12 @@ tags:
   - "多视角重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/difftrans_differentiable_geometry-materials_decomposition_for_reconstructing_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffTrans: Differentiable Geometry-Materials Decomposition for Reconstructing Transparent Objects
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/difftrans_differentiable_geometry-materials_decomposition_for_reconstructing_tra/](https://papernotes.org/ICLR2026/3d_reconstruction/difftrans_differentiable_geometry-materials_decomposition_for_reconstructing_tra/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=H4VySIfvZE](https://openreview.net/forum?id=H4VySIfvZE)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "纹理重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/good_cheap_and_fast_overfitted_image_compression_with_wasserstein_distortion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Good, Cheap, and Fast: Overfitted Image Compression with Wasserstein Distortion
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/good_cheap_and_fast_overfitted_image_compression_with_wasserstein_distortion/](https://papernotes.org/CVPR2025/model_compression/good_cheap_and_fast_overfitted_image_compression_with_wasserstein_distortion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00505](https://arxiv.org/abs/2412.00505)  
 **代码**: 无（提供了重建结果数据下载）  

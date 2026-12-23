@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/spdebench_an_extensive_benchmark_for_learning_stochastic_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPDEBench: An Extensive Benchmark for Learning Stochastic PDEs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/spdebench_an_extensive_benchmark_for_learning_stochastic_pdes/](https://papernotes.org/NeurIPS2026/physics/spdebench_an_extensive_benchmark_for_learning_stochastic_pdes/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.18511](https://arxiv.org/abs/2505.18511)  
 **领域**: 物理驱动与仿真  

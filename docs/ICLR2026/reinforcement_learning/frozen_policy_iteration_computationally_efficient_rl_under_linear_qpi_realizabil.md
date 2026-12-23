@@ -13,8 +13,12 @@ tags:
   - "deterministic dynamics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/frozen_policy_iteration_computationally_efficient_rl_under_linear_qpi_realizabil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frozen Policy Iteration: Computationally Efficient RL under Linear $Q^{\pi}$ Realizability for Deterministic Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/frozen_policy_iteration_computationally_efficient_rl_under_linear_qpi_realizabil/](https://papernotes.org/ICLR2026/reinforcement_learning/frozen_policy_iteration_computationally_efficient_rl_under_linear_qpi_realizabil/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kW0SudrQEQ](https://openreview.net/forum?id=kW0SudrQEQ)  
 **代码**: 待确认  

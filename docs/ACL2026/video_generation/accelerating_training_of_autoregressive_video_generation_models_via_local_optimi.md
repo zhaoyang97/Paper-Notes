@@ -13,8 +13,12 @@ tags:
   - "Lipschitz连续"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/video_generation/accelerating_training_of_autoregressive_video_generation_models_via_local_optimi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Training of Autoregressive Video Generation Models via Local Optimization with Representation Continuity
 
+**网页版**: [https://papernotes.org/ACL2026/video_generation/accelerating_training_of_autoregressive_video_generation_models_via_local_optimi/](https://papernotes.org/ACL2026/video_generation/accelerating_training_of_autoregressive_video_generation_models_via_local_optimi/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.07402](https://arxiv.org/abs/2604.07402)  
 **代码**: 无  

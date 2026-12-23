@@ -13,8 +13,12 @@ tags:
   - "单目3D重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/monocular_normal_estimation_via_shading_sequence_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monocular Normal Estimation via Shading Sequence Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/monocular_normal_estimation_via_shading_sequence_estimation/](https://papernotes.org/ICLR2026/image_generation/monocular_normal_estimation_via_shading_sequence_estimation/)  
 **会议**: ICLR 2026 (Oral)  
 **arXiv**: [2602.09929](https://arxiv.org/abs/2602.09929)  
 **代码**: [GitHub](https://github.com/LMozart/ICLR2026-RoSE)  

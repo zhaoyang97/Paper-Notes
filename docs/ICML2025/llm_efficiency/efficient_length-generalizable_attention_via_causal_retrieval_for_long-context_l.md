@@ -13,8 +13,12 @@ tags:
   - "可微分检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/efficient_length-generalizable_attention_via_causal_retrieval_for_long-context_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Length-Generalizable Attention via Causal Retrieval for Long-Context Language Modeling
 
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/efficient_length-generalizable_attention_via_causal_retrieval_for_long-context_l/](https://papernotes.org/ICML2025/llm_efficiency/efficient_length-generalizable_attention_via_causal_retrieval_for_long-context_l/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.01651](https://arxiv.org/abs/2410.01651)  
 **代码**: [https://github.com/ant-research/long-context-modeling](https://github.com/ant-research/long-context-modeling)  

@@ -12,8 +12,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/recover_to_predict_progressive_retrospective_learning_for_variable-length_trajec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recover to Predict: Progressive Retrospective Learning for Variable-Length Trajectory Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/recover_to_predict_progressive_retrospective_learning_for_variable-length_trajec/](https://papernotes.org/CVPR2026/autonomous_driving/recover_to_predict_progressive_retrospective_learning_for_variable-length_trajec/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.10597](https://arxiv.org/abs/2603.10597)  
 **代码**: [zhouhao94/PRF](https://github.com/zhouhao94/PRF)  

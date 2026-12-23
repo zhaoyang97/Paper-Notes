@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/beyond_message_passing_neural_graph_pattern_machine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Message Passing: Neural Graph Pattern Machine
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/beyond_message_passing_neural_graph_pattern_machine/](https://papernotes.org/ICML2025/graph_learning/beyond_message_passing_neural_graph_pattern_machine/)  
 **会议**: ICML2025  
 **arXiv**: [2501.18739](https://arxiv.org/abs/2501.18739)  
 **代码**: [GitHub - GPM](https://github.com/Zehong-Wang/GPM)  

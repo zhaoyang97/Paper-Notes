@@ -12,8 +12,12 @@ tags:
   - "自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/enhancing_train-free_infinite-frame_generation_for_consistent_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Train-Free Infinite-Frame Generation for Consistent Long Videos
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/enhancing_train-free_infinite-frame_generation_for_consistent_long_videos/](https://papernotes.org/ICML2026/video_generation/enhancing_train-free_infinite-frame_generation_for_consistent_long_videos/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.18233](https://arxiv.org/abs/2605.18233)  
 **代码**: 待确认  

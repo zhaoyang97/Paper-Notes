@@ -12,8 +12,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/language_guided_concept_bottleneck_models_for_interpretable_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Guided Concept Bottleneck Models for Interpretable Continual Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/language_guided_concept_bottleneck_models_for_interpretable_continual_learning/](https://papernotes.org/CVPR2025/interpretability/language_guided_concept_bottleneck_models_for_interpretable_continual_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23283](https://arxiv.org/abs/2503.23283)  
 **代码**: [https://github.com/FisherCats/CLG-CBM](https://github.com/FisherCats/CLG-CBM)  

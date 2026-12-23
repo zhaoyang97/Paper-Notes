@@ -14,8 +14,12 @@ tags:
   - "光照体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/illumination-consistent_human-scene_reconstruction_from_monocular_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Illumination-Consistent Human-Scene Reconstruction from Monocular Video
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/illumination-consistent_human-scene_reconstruction_from_monocular_video/](https://papernotes.org/CVPR2026/human_understanding/illumination-consistent_human-scene_reconstruction_from_monocular_video/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_Illumination-Consistent_Human-Scene_Reconstruction_from_Monocular_Video_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "writing system"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/execute_a_multilingual_benchmark_for_llm_token_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EXECUTE: A Multilingual Benchmark for LLM Token Understanding
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/execute_a_multilingual_benchmark_for_llm_token_understanding/](https://papernotes.org/ACL2025/multilingual_mt/execute_a_multilingual_benchmark_for_llm_token_understanding/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.17784](https://arxiv.org/abs/2505.17784)  
 **代码**: [https://github.com/Leukas/EXECUTE](https://github.com/Leukas/EXECUTE)  

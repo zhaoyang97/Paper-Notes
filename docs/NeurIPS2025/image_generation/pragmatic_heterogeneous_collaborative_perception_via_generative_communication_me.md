@@ -13,8 +13,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/pragmatic_heterogeneous_collaborative_perception_via_generative_communication_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pragmatic Heterogeneous Collaborative Perception via Generative Communication Mechanism
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/pragmatic_heterogeneous_collaborative_perception_via_generative_communication_me/](https://papernotes.org/NeurIPS2025/image_generation/pragmatic_heterogeneous_collaborative_perception_via_generative_communication_me/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19618](https://arxiv.org/abs/2510.19618)  
 **代码**: [有](https://github.com/jeffreychou777/GenComm)  

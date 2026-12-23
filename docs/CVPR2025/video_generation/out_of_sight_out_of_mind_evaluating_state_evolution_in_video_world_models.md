@@ -12,8 +12,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/out_of_sight_out_of_mind_evaluating_state_evolution_in_video_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/out_of_sight_out_of_mind_evaluating_state_evolution_in_video_world_models/](https://papernotes.org/CVPR2025/video_generation/out_of_sight_out_of_mind_evaluating_state_evolution_in_video_world_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13215](https://arxiv.org/abs/2603.13215)  
 **代码**: 待确认  

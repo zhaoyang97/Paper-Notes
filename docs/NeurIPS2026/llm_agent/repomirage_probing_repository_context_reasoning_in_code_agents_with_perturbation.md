@@ -13,8 +13,12 @@ tags:
   - "结构脚手架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RepoMirage: Probing Repository Context Reasoning in Code Agents with Perturbations
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/](https://papernotes.org/NeurIPS2026/llm_agent/repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26177](https://arxiv.org/abs/2605.26177)  
 **代码**: [https://anonymous.4open.science/r/RepoMirage](https://anonymous.4open.science/r/RepoMirage)  

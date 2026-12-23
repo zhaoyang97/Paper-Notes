@@ -12,8 +12,12 @@ tags:
   - "可证明界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/verified_shap_provable_bounds_for_exact_shapley_values_of_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verified SHAP: 神经网络精确 Shapley 值的可证明界
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/verified_shap_provable_bounds_for_exact_shapley_values_of_neural_networks/](https://papernotes.org/ICML2026/interpretability/verified_shap_provable_bounds_for_exact_shapley_values_of_neural_networks/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24084](https://arxiv.org/abs/2605.24084)  
 **代码**: https://github.com/sen-uni-kn/verishap  

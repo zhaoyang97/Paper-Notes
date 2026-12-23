@@ -13,8 +13,12 @@ tags:
   - "硬注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/discrete_neural_algorithmic_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Neural Algorithmic Reasoning
 
+**网页版**: [https://papernotes.org/ICML2025/others/discrete_neural_algorithmic_reasoning/](https://papernotes.org/ICML2025/others/discrete_neural_algorithmic_reasoning/)  
 **会议**: ICML2025  
 **arXiv**: [2402.11628](https://arxiv.org/abs/2402.11628)  
 **代码**: [yandex-research/dnar](https://github.com/yandex-research/dnar)  

@@ -13,8 +13,12 @@ tags:
   - "解耦学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/phatnet_a_physics-guided_haze_transfer_network_for_domain-adaptive_real-world_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PHATNet: A Physics-guided Haze Transfer Network for Domain-adaptive Real-world Image Dehazing
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/phatnet_a_physics-guided_haze_transfer_network_for_domain-adaptive_real-world_im/](https://papernotes.org/ICCV2025/llm_evaluation/phatnet_a_physics-guided_haze_transfer_network_for_domain-adaptive_real-world_im/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.14826](https://arxiv.org/abs/2507.14826)  
 **代码**: [GitHub](https://github.com/pp00704831/PHATNet)  

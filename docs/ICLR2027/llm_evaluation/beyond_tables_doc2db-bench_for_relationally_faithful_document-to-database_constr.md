@@ -13,8 +13,12 @@ tags:
   - "长文档评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/beyond_tables_doc2db-bench_for_relationally_faithful_document-to-database_constr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Tables: Doc2DB-Bench for Relationally Faithful Document-to-Database Construction
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/beyond_tables_doc2db-bench_for_relationally_faithful_document-to-database_constr/](https://papernotes.org/ICLR2027/llm_evaluation/beyond_tables_doc2db-bench_for_relationally_faithful_document-to-database_constr/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.08459](https://arxiv.org/abs/2608.08459)  
 **OpenReview**: [https://openreview.net/forum?id=XOELT3GRtB](https://openreview.net/forum?id=XOELT3GRtB)  

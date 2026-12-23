@@ -13,8 +13,12 @@ tags:
   - "教育评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/educators_perceptions_of_large_language_models_as_tutors_comparing_human_and_ai_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Educators' Perceptions of Large Language Models as Tutors: Comparing Human and AI Tutors in a Blind Text-only Setting
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/educators_perceptions_of_large_language_models_as_tutors_comparing_human_and_ai_/](https://papernotes.org/ACL2025/llm_nlp/educators_perceptions_of_large_language_models_as_tutors_comparing_human_and_ai_/)  
 **会议**: ACL 2025 (BEA Workshop)  
 **arXiv**: [2506.08702](https://arxiv.org/abs/2506.08702)  
 **代码**: 无  

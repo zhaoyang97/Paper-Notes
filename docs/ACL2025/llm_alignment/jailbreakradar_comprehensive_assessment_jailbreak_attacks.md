@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/jailbreakradar_comprehensive_assessment_jailbreak_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JailbreakRadar: Comprehensive Assessment of Jailbreak Attacks Against LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/jailbreakradar_comprehensive_assessment_jailbreak_attacks/](https://papernotes.org/ACL2025/llm_alignment/jailbreakradar_comprehensive_assessment_jailbreak_attacks/)  
 **会议**: ACL 2025  
 **arXiv**: [2402.05668](https://arxiv.org/abs/2402.05668)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "工业/医疗缺陷检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/invad_inversion-based_reconstruction-free_anomaly_detection_with_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InvAD: Inversion-based Reconstruction-Free Anomaly Detection with Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/invad_inversion-based_reconstruction-free_anomaly_detection_with_diffusion_model/](https://papernotes.org/CVPR2026/object_detection/invad_inversion-based_reconstruction-free_anomaly_detection_with_diffusion_model/)  
 **会议**: CVPR 2026  
 **arXiv**: [2504.05662](https://arxiv.org/abs/2504.05662)  
 **代码**: [项目页面](https://invad-project.com)  

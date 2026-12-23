@@ -13,8 +13,12 @@ tags:
   - "图像分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/simmlm_a_simple_framework_for_multi-modal_learning_with_missing_modality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimMLM: A Simple Framework for Multi-modal Learning with Missing Modality
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/simmlm_a_simple_framework_for_multi-modal_learning_with_missing_modality/](https://papernotes.org/ICCV2025/medical_imaging/simmlm_a_simple_framework_for_multi-modal_learning_with_missing_modality/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.19264](https://arxiv.org/abs/2507.19264)  
 **代码**: [https://github.com/LezJ/SimMLM](https://github.com/LezJ/SimMLM)  

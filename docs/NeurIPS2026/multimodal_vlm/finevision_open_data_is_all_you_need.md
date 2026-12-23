@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineVision: Open Data Is All You Need
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/](https://papernotes.org/NeurIPS2026/multimodal_vlm/finevision_open_data_is_all_you_need/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.17269](https://arxiv.org/abs/2510.17269)  
 **代码**: [https://github.com/huggingface/large-scale-image-deduplication](https://github.com/huggingface/large-scale-image-deduplication)  

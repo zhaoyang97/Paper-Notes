@@ -13,8 +13,12 @@ tags:
   - "单参考视图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/coordar_one-reference_6d_pose_estimation_of_novel_objects_via_autoregressive_coo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoordAR: One-Reference 6D Pose Estimation of Novel Objects via Autoregressive Coordinate Map Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/coordar_one-reference_6d_pose_estimation_of_novel_objects_via_autoregressive_coo/](https://papernotes.org/AAAI2026/human_understanding/coordar_one-reference_6d_pose_estimation_of_novel_objects_via_autoregressive_coo/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.12919](https://arxiv.org/abs/2511.12919)  
 **代码**: [项目页面](https://sjtu-visys-team.github.io/CoordAR)  

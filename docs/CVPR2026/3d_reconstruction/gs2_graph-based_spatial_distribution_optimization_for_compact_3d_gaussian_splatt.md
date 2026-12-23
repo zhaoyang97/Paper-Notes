@@ -13,8 +13,12 @@ tags:
   - "空间一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gs2_graph-based_spatial_distribution_optimization_for_compact_3d_gaussian_splatt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GS²: Graph-based Spatial Distribution Optimization for Compact 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gs2_graph-based_spatial_distribution_optimization_for_compact_3d_gaussian_splatt/](https://papernotes.org/CVPR2026/3d_reconstruction/gs2_graph-based_spatial_distribution_optimization_for_compact_3d_gaussian_splatt/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_GS2_Graph-based_Spatial_Distribution_Optimization_for_Compact_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: https://github.com/BJTU-KD3D/GS-2  

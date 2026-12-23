@@ -13,8 +13,12 @@ tags:
   - "记忆库"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/visage_video_instance_segmentation_with_appearance-guided_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VISAGE: Video Instance Segmentation with Appearance-Guided Enhancement
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/visage_video_instance_segmentation_with_appearance-guided_enhancement/](https://papernotes.org/ECCV2024/segmentation/visage_video_instance_segmentation_with_appearance-guided_enhancement/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.04885](https://arxiv.org/abs/2312.04885)  
 **代码**: [https://github.com/KimHanjung/VISAGE](https://github.com/KimHanjung/VISAGE)  

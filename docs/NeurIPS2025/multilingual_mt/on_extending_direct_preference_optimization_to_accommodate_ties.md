@@ -14,8 +14,12 @@ tags:
   - "Davidson model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/on_extending_direct_preference_optimization_to_accommodate_ties/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Extending Direct Preference Optimization to Accommodate Ties
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/on_extending_direct_preference_optimization_to_accommodate_ties/](https://papernotes.org/NeurIPS2025/multilingual_mt/on_extending_direct_preference_optimization_to_accommodate_ties/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2409.17431](https://arxiv.org/abs/2409.17431)  
 **代码**: 无  

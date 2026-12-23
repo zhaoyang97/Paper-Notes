@@ -13,8 +13,12 @@ tags:
   - "DETR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/heuristic-inspired_reasoning_priors_facilitate_data-efficient_referring_object_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heuristic-inspired Reasoning Priors Facilitate Data-Efficient Referring Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/heuristic-inspired_reasoning_priors_facilitate_data-efficient_referring_object_d/](https://papernotes.org/CVPR2026/object_detection/heuristic-inspired_reasoning_priors_facilitate_data-efficient_referring_object_d/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Heuristic-inspired_Reasoning_Priors_Facilitate_Data-Efficient_Referring_Object_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/xuzhang1199/HeROD  

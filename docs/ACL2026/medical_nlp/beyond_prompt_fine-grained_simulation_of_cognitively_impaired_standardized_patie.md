@@ -13,8 +13,12 @@ tags:
   - "临床训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/beyond_prompt_fine-grained_simulation_of_cognitively_impaired_standardized_patie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Prompt: Fine-grained Simulation of Cognitively Impaired Standardized Patients via Stochastic Steering
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/beyond_prompt_fine-grained_simulation_of_cognitively_impaired_standardized_patie/](https://papernotes.org/ACL2026/medical_nlp/beyond_prompt_fine-grained_simulation_of_cognitively_impaired_standardized_patie/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12210](https://arxiv.org/abs/2604.12210)  
 **代码**: 无  

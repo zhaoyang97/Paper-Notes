@@ -13,8 +13,12 @@ tags:
   - "自适应加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/conflict-aware_adaptive_cross-reconstruction_for_multimodal_sentiment_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conflict-Aware Adaptive Cross-Reconstruction for Multimodal Sentiment Analysis
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/conflict-aware_adaptive_cross-reconstruction_for_multimodal_sentiment_analysis/](https://papernotes.org/CVPR2026/multimodal_vlm/conflict-aware_adaptive_cross-reconstruction_for_multimodal_sentiment_analysis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Conflict-Aware_Adaptive_Cross-Reconstruction_for_Multimodal_Sentiment_Analysis_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开仓库）  

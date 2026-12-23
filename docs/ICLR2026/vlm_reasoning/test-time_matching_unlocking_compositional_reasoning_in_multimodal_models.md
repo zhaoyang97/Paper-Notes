@@ -13,8 +13,12 @@ tags:
   - "GroupMatch"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/test-time_matching_unlocking_compositional_reasoning_in_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Matching: Unlocking Compositional Reasoning in Multimodal Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/test-time_matching_unlocking_compositional_reasoning_in_multimodal_models/](https://papernotes.org/ICLR2026/vlm_reasoning/test-time_matching_unlocking_compositional_reasoning_in_multimodal_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wWxdT6LB2D](https://openreview.net/forum?id=wWxdT6LB2D)  
 **代码**: https://github.com/yinglunz/test-time-matching （有）  

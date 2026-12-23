@@ -13,8 +13,12 @@ tags:
   - "语义聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/self-supervised_learning_of_echocardiographic_video_representations_via_online_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-supervised Learning of Echocardiographic Video Representations via Online Cluster Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/self-supervised_learning_of_echocardiographic_video_representations_via_online_c/](https://papernotes.org/NeurIPS2025/medical_imaging/self-supervised_learning_of_echocardiographic_video_representations_via_online_c/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.11777](https://arxiv.org/abs/2506.11777)  
 **代码**: [GitHub](https://github.com/mdivyanshu97/DISCOVR)  

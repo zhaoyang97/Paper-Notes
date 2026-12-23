@@ -12,8 +12,12 @@ tags:
   - "残差自相关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/reconstruction-based_sobolev_supervision_for_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstruction-Based Sobolev Supervision for Time Series Forecasting
 
+**网页版**: [https://papernotes.org/AAAI2027/time_series/reconstruction-based_sobolev_supervision_for_time_series_forecasting/](https://papernotes.org/AAAI2027/time_series/reconstruction-based_sobolev_supervision_for_time_series_forecasting/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.05039](https://arxiv.org/abs/2612.05039)  
 **代码**: [https://github.com/ChongERxhc/SobolevLoss](https://github.com/ChongERxhc/SobolevLoss)  

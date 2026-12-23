@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/self-supervised_controlnet_with_spatio-temporal_mamba_for_real-world_video_super/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised ControlNet with Spatio-Temporal Mamba for Real-World Video Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/self-supervised_controlnet_with_spatio-temporal_mamba_for_real-world_video_super/](https://papernotes.org/CVPR2025/image_generation/self-supervised_controlnet_with_spatio-temporal_mamba_for_real-world_video_super/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.01037](https://arxiv.org/abs/2506.01037)  
 **代码**: [https://ssj9596.github.io/scst-project/](https://ssj9596.github.io/scst-project/)  

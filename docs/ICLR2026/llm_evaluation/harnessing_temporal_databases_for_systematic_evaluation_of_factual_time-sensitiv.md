@@ -13,8 +13,12 @@ tags:
   - "时间幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/harnessing_temporal_databases_for_systematic_evaluation_of_factual_time-sensitiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Temporal Databases for Systematic Evaluation of Factual Time-Sensitive Question-Answering in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/harnessing_temporal_databases_for_systematic_evaluation_of_factual_time-sensitiv/](https://papernotes.org/ICLR2026/llm_evaluation/harnessing_temporal_databases_for_systematic_evaluation_of_factual_time-sensitiv/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/ssoy0701/tdbench](https://github.com/ssoy0701/tdbench)  
 **领域**: LLM 评测 / 时间敏感问答 (TSQA)  

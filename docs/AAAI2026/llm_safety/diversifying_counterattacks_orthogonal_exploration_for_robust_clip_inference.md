@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/diversifying_counterattacks_orthogonal_exploration_for_robust_clip_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversifying Counterattacks: Orthogonal Exploration for Robust CLIP Inference
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/diversifying_counterattacks_orthogonal_exploration_for_robust_clip_inference/](https://papernotes.org/AAAI2026/llm_safety/diversifying_counterattacks_orthogonal_exploration_for_robust_clip_inference/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.09064](https://arxiv.org/abs/2511.09064)  
 **代码**: [有](https://github.com/bookman233/DOC)  

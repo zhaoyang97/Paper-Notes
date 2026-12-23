@@ -13,8 +13,12 @@ tags:
   - "无样本回放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/expandable_and_differentiable_dual_memories_with_orthogonal_regularization_for_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expandable and Differentiable Dual Memories with Orthogonal Regularization for Exemplar-free Continual Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/expandable_and_differentiable_dual_memories_with_orthogonal_regularization_for_e/](https://papernotes.org/AAAI2026/self_supervised/expandable_and_differentiable_dual_memories_with_orthogonal_regularization_for_e/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09871](https://arxiv.org/abs/2511.09871)  
 **代码**: [https://github.com/axtabio/EDD](https://github.com/axtabio/EDD)  

@@ -13,8 +13,12 @@ tags:
   - "jailbreaking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/embracing_anisotropy_turning_massive_activations_into_interpretable_control_knob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embracing Anisotropy: Turning Massive Activations into Interpretable Control Knobs for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/embracing_anisotropy_turning_massive_activations_into_interpretable_control_knob/](https://papernotes.org/ACL2026/interpretability/embracing_anisotropy_turning_massive_activations_into_interpretable_control_knob/)  
 **会议**: ACL2026  
 **arXiv**: [2603.00029](https://arxiv.org/abs/2603.00029)  
 **代码**: https://github.com/nyancat0222/dimension-analyzer  

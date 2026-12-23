@@ -13,8 +13,12 @@ tags:
   - "域适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/ortholoc_uav_6-dof_localization_and_calibration_using_orthographic_geodata/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrthoLoC: UAV 6-DoF Localization and Calibration Using Orthographic Geodata
 
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/ortholoc_uav_6-dof_localization_and_calibration_using_orthographic_geodata/](https://papernotes.org/NeurIPS2025/remote_sensing/ortholoc_uav_6-dof_localization_and_calibration_using_orthographic_geodata/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18350](https://arxiv.org/abs/2509.18350)  
 **代码**: [项目页](https://deepscenario.github.io/OrthoLoC)  

@@ -13,8 +13,12 @@ tags:
   - "实时规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/diffusiondrive_truncated_diffusion_model_for_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffusionDrive: Truncated Diffusion Model for End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/diffusiondrive_truncated_diffusion_model_for_end-to-end_autonomous_driving/](https://papernotes.org/CVPR2025/autonomous_driving/diffusiondrive_truncated_diffusion_model_for_end-to-end_autonomous_driving/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15139](https://arxiv.org/abs/2411.15139)  
 **代码**: [hustvl/DiffusionDrive](https://github.com/hustvl/DiffusionDrive)  

@@ -14,8 +14,12 @@ tags:
   - "RAIG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/imagesentinel_protecting_visual_datasets_from_unauthorized_retrieval-augmented_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImageSentinel: Protecting Visual Datasets from Unauthorized Retrieval-Augmented Image Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/imagesentinel_protecting_visual_datasets_from_unauthorized_retrieval-augmented_i/](https://papernotes.org/NeurIPS2025/llm_safety/imagesentinel_protecting_visual_datasets_from_unauthorized_retrieval-augmented_i/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12119](https://arxiv.org/abs/2510.12119)  
 **代码**: [GitHub](https://github.com/luo-ziyuan/ImageSentinel)  

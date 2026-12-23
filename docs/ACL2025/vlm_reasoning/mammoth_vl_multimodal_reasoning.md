@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/mammoth_vl_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAmmoTH-VL: Eliciting Multimodal Reasoning with Instruction Tuning at Scale
+
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/mammoth_vl_multimodal_reasoning/](https://papernotes.org/ACL2025/vlm_reasoning/mammoth_vl_multimodal_reasoning/)  
 
 | 会议 | arXiv | 代码 | 领域 | 关键词 |
 |------|-------|------|------|--------|

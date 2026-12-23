@@ -13,8 +13,12 @@ tags:
   - "合成图像检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Editprint: General Digital Image Forensics via Editing Fingerprint with Self-Augmentation Training
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/](https://papernotes.org/CVPR2026/llm_safety/editprint_general_digital_image_forensics_via_editing_fingerprint_with_self-augm/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Editprint_General_Digital_Image_Forensics_via_Editing_Fingerprint_with_Self-Augmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/HighwayWu/Editprint (有)  

@@ -14,8 +14,12 @@ tags:
   - "DETR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/interactionmap_improving_online_vectorized_hdmap_construction_with_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InteractionMap: Improving Online Vectorized HDMap Construction with Interaction
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/interactionmap_improving_online_vectorized_hdmap_construction_with_interaction/](https://papernotes.org/CVPR2025/autonomous_driving/interactionmap_improving_online_vectorized_hdmap_construction_with_interaction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21659](https://arxiv.org/abs/2503.21659)  
 **代码**: 暂无  

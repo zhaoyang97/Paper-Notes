@@ -12,8 +12,12 @@ tags:
   - "Video Conferencing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/visual_cues_enhance_predictive_turn-taking_for_two-party_human_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Cues Enhance Predictive Turn-Taking for Two-Party Human Interaction
 
+**网页版**: [https://papernotes.org/ACL2025/others/visual_cues_enhance_predictive_turn-taking_for_two-party_human_interaction/](https://papernotes.org/ACL2025/others/visual_cues_enhance_predictive_turn-taking_for_two-party_human_interaction/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21043](https://arxiv.org/abs/2505.21043)  
 **代码**: [github.com/russelsa/mm-vap](https://github.com/russelsa/mm-vap)  

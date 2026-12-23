@@ -13,8 +13,12 @@ tags:
   - "教师-学生反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/towards_robust_multi-modal_semantic_segmentation_with_teacher-student_framework_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Multi-Modal Semantic Segmentation with Teacher-Student Framework and Hybrid Prototype Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/towards_robust_multi-modal_semantic_segmentation_with_teacher-student_framework_/](https://papernotes.org/CVPR2026/segmentation/towards_robust_multi-modal_semantic_segmentation_with_teacher-student_framework_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Towards_Robust_Multi-Modal_Semantic_Segmentation_with_Teacher-Student_Framework_and_Hybrid_CVPR_2026_paper.html)  
 **关键词**: 多模态语义分割, 缺失模态鲁棒性, 自蒸馏, 原型蒸馏, 教师-学生反馈

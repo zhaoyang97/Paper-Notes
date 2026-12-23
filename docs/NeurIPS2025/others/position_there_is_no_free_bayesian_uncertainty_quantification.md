@@ -12,8 +12,12 @@ tags:
   - "预测区间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/position_there_is_no_free_bayesian_uncertainty_quantification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: There Is No Free Bayesian Uncertainty Quantification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/position_there_is_no_free_bayesian_uncertainty_quantification/](https://papernotes.org/NeurIPS2025/others/position_there_is_no_free_bayesian_uncertainty_quantification/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03670](https://arxiv.org/abs/2506.03670)  
 **代码**: 无  

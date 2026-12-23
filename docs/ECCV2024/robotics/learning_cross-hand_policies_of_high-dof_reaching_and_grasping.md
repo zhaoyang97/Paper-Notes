@@ -13,8 +13,12 @@ tags:
   - "交互等分面"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Cross-Hand Policies of High-DOF Reaching and Grasping
 
+**网页版**: [https://papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/](https://papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.09150](https://arxiv.org/abs/2404.09150)  
 **代码**: 无  

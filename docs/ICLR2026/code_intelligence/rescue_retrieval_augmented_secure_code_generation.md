@@ -13,8 +13,12 @@ tags:
   - "CWE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/rescue_retrieval_augmented_secure_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESCUE: Retrieval Augmented Secure Code Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/rescue_retrieval_augmented_secure_code_generation/](https://papernotes.org/ICLR2026/code_intelligence/rescue_retrieval_augmented_secure_code_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gbxhesw4UH](https://openreview.net/forum?id=gbxhesw4UH)  
 **代码**: https://github.com/steven1518/RESCUE  

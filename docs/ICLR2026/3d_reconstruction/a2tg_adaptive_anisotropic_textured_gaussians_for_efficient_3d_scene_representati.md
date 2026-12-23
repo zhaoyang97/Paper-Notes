@@ -13,8 +13,12 @@ tags:
   - "内存效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A²TG: Adaptive Anisotropic Textured Gaussians for Efficient 3D Scene Representation
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/](https://papernotes.org/ICLR2026/3d_reconstruction/a2tg_adaptive_anisotropic_textured_gaussians_for_efficient_3d_scene_representati/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EPN5MU4liR](https://openreview.net/forum?id=EPN5MU4liR)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Llama"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/causal_head_gating_a_framework_for_interpreting_roles_of_attention_heads_in_tran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Head Gating: A Framework for Interpreting Roles of Attention Heads in Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/causal_head_gating_a_framework_for_interpreting_roles_of_attention_heads_in_tran/](https://papernotes.org/NeurIPS2025/interpretability/causal_head_gating_a_framework_for_interpreting_roles_of_attention_heads_in_tran/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13737](https://arxiv.org/abs/2505.13737)  
 **代码**: [https://github.com/andrewnam/causal_head_gating](https://github.com/andrewnam/causal_head_gating)  

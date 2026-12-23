@@ -13,8 +13,12 @@ tags:
   - "语音视觉对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/humanvbench_probing_human_centric_video_understanding_in_mllms_with_automatica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanVBench: Probing Human-Centric Video Understanding in MLLMs with Automatically Synthesized Benchmarks
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/humanvbench_probing_human_centric_video_understanding_in_mllms_with_automatica/](https://papernotes.org/CVPR2026/multimodal_vlm/humanvbench_probing_human_centric_video_understanding_in_mllms_with_automatica/)  
 **会议**: CVPR 2026  
 **arXiv**: [2412.17574](https://arxiv.org/abs/2412.17574)  
 **代码**: [https://github.com/datajuicer/data-juicer/tree/HumanVBench](https://github.com/datajuicer/data-juicer/tree/HumanVBench)  

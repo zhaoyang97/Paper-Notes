@@ -14,8 +14,12 @@ tags:
   - "严格适当损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/robust_amortized_bayesian_inference_with_self-consistency_losses_on_unlabeled_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Amortized Bayesian Inference with Self-Consistency Losses on Unlabeled Data
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/robust_amortized_bayesian_inference_with_self-consistency_losses_on_unlabeled_da/](https://papernotes.org/ICLR2026/learning_theory/robust_amortized_bayesian_inference_with_self-consistency_losses_on_unlabeled_da/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E1dANKwo4I](https://openreview.net/forum?id=E1dANKwo4I)  
 **代码**: https://github.com/bayesflow-org/self-consistency-real  

@@ -13,8 +13,12 @@ tags:
   - "Clock 算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/the_discrete-log_clock_how_a_transformer_learns_modular_multiplication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Discrete-Log Clock: How a Transformer Learns Modular Multiplication
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/the_discrete-log_clock_how_a_transformer_learns_modular_multiplication/](https://papernotes.org/ICML2026/interpretability/the_discrete-log_clock_how_a_transformer_learns_modular_multiplication/)  
 **会议**: ICML 2026 (Mechanistic Interpretability Workshop)  
 **arXiv**: [2606.17399](https://arxiv.org/abs/2606.17399)  
 **代码**: https://github.com/danny-cpp/Discrete-Log-Clock (有)  

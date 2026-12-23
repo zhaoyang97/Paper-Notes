@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/atrie_legal_interpretation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATRIE: Automating Legal Interpretation with LLMs: Retrieval, Generation, and Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/atrie_legal_interpretation/](https://papernotes.org/ACL2025/llm_nlp/atrie_legal_interpretation/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.01743](https://arxiv.org/abs/2501.01743)  
 **代码**: [GitHub](https://github.com/lkc233/ATRIE)  

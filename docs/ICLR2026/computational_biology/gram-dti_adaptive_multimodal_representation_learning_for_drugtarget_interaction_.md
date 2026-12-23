@@ -13,8 +13,12 @@ tags:
   - "IC50 弱监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/gram-dti_adaptive_multimodal_representation_learning_for_drugtarget_interaction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRAM-DTI: Adaptive Multimodal Representation Learning for Drug-Target Interaction Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/gram-dti_adaptive_multimodal_representation_learning_for_drugtarget_interaction_/](https://papernotes.org/ICLR2026/computational_biology/gram-dti_adaptive_multimodal_representation_learning_for_drugtarget_interaction_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dbZeLxOCIs](https://openreview.net/forum?id=dbZeLxOCIs)  
 **代码**: https://github.com/uta-smile/GRAM-DTI  

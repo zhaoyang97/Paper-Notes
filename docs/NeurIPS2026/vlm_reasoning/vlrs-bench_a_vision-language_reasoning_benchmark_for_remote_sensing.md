@@ -13,8 +13,12 @@ tags:
   - "认知决策预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/vlrs-bench_a_vision-language_reasoning_benchmark_for_remote_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLRS-Bench: A Vision-Language Reasoning Benchmark for Remote Sensing
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/vlrs-bench_a_vision-language_reasoning_benchmark_for_remote_sensing/](https://papernotes.org/NeurIPS2026/vlm_reasoning/vlrs-bench_a_vision-language_reasoning_benchmark_for_remote_sensing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.07045](https://arxiv.org/abs/2602.07045)  
 **OpenReview**: [https://openreview.net/forum?id=2gu0vq1mXX](https://openreview.net/forum?id=2gu0vq1mXX)  

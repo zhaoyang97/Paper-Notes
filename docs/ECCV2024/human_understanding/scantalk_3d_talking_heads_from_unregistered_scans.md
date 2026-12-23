@@ -13,8 +13,12 @@ tags:
   - "3D 人脸动画"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/scantalk_3d_talking_heads_from_unregistered_scans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScanTalk: 3D Talking Heads from Unregistered Scans
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/scantalk_3d_talking_heads_from_unregistered_scans/](https://papernotes.org/ECCV2024/human_understanding/scantalk_3d_talking_heads_from_unregistered_scans/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.10942](https://arxiv.org/abs/2403.10942)  
 **代码**: [https://github.com/miccunifi/ScanTalk](https://github.com/miccunifi/ScanTalk)  

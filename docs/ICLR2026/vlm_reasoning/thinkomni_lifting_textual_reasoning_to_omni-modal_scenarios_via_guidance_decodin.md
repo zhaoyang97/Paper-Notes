@@ -13,8 +13,12 @@ tags:
   - "对比缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkOmni: Lifting Textual Reasoning to Omni-modal Scenarios via Guidance Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin/](https://papernotes.org/ICLR2026/vlm_reasoning/thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.23306](https://arxiv.org/abs/2602.23306)  
 **代码**: [https://1ranguan.github.io/thinkomni](https://1ranguan.github.io/thinkomni)  

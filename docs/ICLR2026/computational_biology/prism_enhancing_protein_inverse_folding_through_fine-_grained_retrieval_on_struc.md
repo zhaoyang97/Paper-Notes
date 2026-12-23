@@ -13,8 +13,12 @@ tags:
   - "蛋白质 motif"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/prism_enhancing_protein_inverse_folding_through_fine-_grained_retrieval_on_struc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Enhancing Protein Inverse Folding through Fine-Grained Retrieval on Structure-Sequence Multimodal Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/prism_enhancing_protein_inverse_folding_through_fine-_grained_retrieval_on_struc/](https://papernotes.org/ICLR2026/computational_biology/prism_enhancing_protein_inverse_folding_through_fine-_grained_retrieval_on_struc/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qsthLLlCtl](https://openreview.net/forum?id=qsthLLlCtl)  
 **代码**: 无  

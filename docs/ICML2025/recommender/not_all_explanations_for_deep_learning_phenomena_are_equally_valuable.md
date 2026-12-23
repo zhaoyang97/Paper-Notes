@@ -13,8 +13,12 @@ tags:
   - "Lottery Ticket Hypothesis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/not_all_explanations_for_deep_learning_phenomena_are_equally_valuable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Explanations for Deep Learning Phenomena Are Equally Valuable
 
+**网页版**: [https://papernotes.org/ICML2025/recommender/not_all_explanations_for_deep_learning_phenomena_are_equally_valuable/](https://papernotes.org/ICML2025/recommender/not_all_explanations_for_deep_learning_phenomena_are_equally_valuable/)  
 **会议**: ICML 2025 Oral  
 **arXiv**: [2506.23286](https://arxiv.org/abs/2506.23286)  
 **代码**: 无  

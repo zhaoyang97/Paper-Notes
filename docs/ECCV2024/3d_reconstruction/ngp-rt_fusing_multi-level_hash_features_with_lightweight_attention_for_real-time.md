@@ -13,8 +13,12 @@ tags:
   - "占用距离网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/ngp-rt_fusing_multi-level_hash_features_with_lightweight_attention_for_real-time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NGP-RT: Fusing Multi-Level Hash Features with Lightweight Attention for Real-Time Novel View Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/ngp-rt_fusing_multi-level_hash_features_with_lightweight_attention_for_real-time/](https://papernotes.org/ECCV2024/3d_reconstruction/ngp-rt_fusing_multi-level_hash_features_with_lightweight_attention_for_real-time/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10482](https://arxiv.org/abs/2407.10482)  
 **代码**: 无  

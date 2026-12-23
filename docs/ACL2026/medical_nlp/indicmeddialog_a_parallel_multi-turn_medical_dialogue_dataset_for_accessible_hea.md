@@ -13,8 +13,12 @@ tags:
   - "Asha 翻译质量保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/indicmeddialog_a_parallel_multi-turn_medical_dialogue_dataset_for_accessible_hea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IndicMedDialog: A Parallel Multi-Turn Medical Dialogue Dataset for Accessible Healthcare in Indic Languages
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/indicmeddialog_a_parallel_multi-turn_medical_dialogue_dataset_for_accessible_hea/](https://papernotes.org/ACL2026/medical_nlp/indicmeddialog_a_parallel_multi-turn_medical_dialogue_dataset_for_accessible_hea/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.13292](https://arxiv.org/abs/2605.13292)  
 **代码**: https://github.com/ShubhamKumarNigam/IndicMedDialog (有)  

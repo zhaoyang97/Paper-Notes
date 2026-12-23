@@ -13,8 +13,12 @@ tags:
   - "neural vocoder"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/gompsnr_reflourish_the_signal-to-noise_ratio_metric_for_audio_generation_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOMPSNR: Reflourish the Signal-to-Noise Ratio Metric for Audio Generation Tasks
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/gompsnr_reflourish_the_signal-to-noise_ratio_metric_for_audio_generation_tasks/](https://papernotes.org/AAAI2026/audio_speech/gompsnr_reflourish_the_signal-to-noise_ratio_metric_for_audio_generation_tasks/)  
 **会议**: AAAI2026  
 **arXiv**: [2601.13758](https://arxiv.org/abs/2601.13758)  
 **代码**: [lingling-dai/GOMPSNR](https://github.com/lingling-dai/GOMPSNR)  

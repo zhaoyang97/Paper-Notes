@@ -13,8 +13,12 @@ tags:
   - "costly signaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/the_burden_of_interactive_alignment_with_inconsistent_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Burden of Interactive Alignment with Inconsistent Preferences
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/the_burden_of_interactive_alignment_with_inconsistent_preferences/](https://papernotes.org/NeurIPS2025/reinforcement_learning/the_burden_of_interactive_alignment_with_inconsistent_preferences/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16368](https://arxiv.org/abs/2510.16368)  
 **作者**: Ali Shirali (UC Berkeley)

@@ -13,8 +13,12 @@ tags:
   - "推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/social_computing/when_bad_data_leads_to_good_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Bad Data Leads to Good Models
 
+**网页版**: [https://papernotes.org/ICML2025/social_computing/when_bad_data_leads_to_good_models/](https://papernotes.org/ICML2025/social_computing/when_bad_data_leads_to_good_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.04741](https://arxiv.org/abs/2505.04741)  
 **代码**: 无  

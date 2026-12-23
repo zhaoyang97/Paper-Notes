@@ -14,8 +14,12 @@ tags:
   - "图分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/grokformer_graph_fourier_kolmogorov-arnold_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GrokFormer: Graph Fourier Kolmogorov-Arnold Transformers
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/grokformer_graph_fourier_kolmogorov-arnold_transformers/](https://papernotes.org/ICML2025/graph_learning/grokformer_graph_fourier_kolmogorov-arnold_transformers/)  
 **会议**: ICML2025  
 **arXiv**: [2411.17296](https://arxiv.org/abs/2411.17296)  
 **代码**: [https://github.com/GGA23/GrokFormer](https://github.com/GGA23/GrokFormer)  

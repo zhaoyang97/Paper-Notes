@@ -12,8 +12,12 @@ tags:
   - "对比学习嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/et_the_exceptional_trajectories_text-to-camera-trajectory_generation_with_charac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ET: The Exceptional Trajectories - Text-to-Camera-Trajectory Generation with Character Awareness
 
+**网页版**: [https://papernotes.org/ECCV2024/others/et_the_exceptional_trajectories_text-to-camera-trajectory_generation_with_charac/](https://papernotes.org/ECCV2024/others/et_the_exceptional_trajectories_text-to-camera-trajectory_generation_with_charac/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.01516](https://arxiv.org/abs/2407.01516)  
 **代码**: [项目页面](https://www.lix.polytechnique.fr/vista/projects/2024_et_courant)  

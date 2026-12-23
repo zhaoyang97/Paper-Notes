@@ -13,8 +13,12 @@ tags:
   - "表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/some_neural_networks_inherently_preserve_subspace_clustering_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Some Neural Networks Inherently Preserve Subspace Clustering Structure
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/some_neural_networks_inherently_preserve_subspace_clustering_structure/](https://papernotes.org/ICLR2026/learning_theory/some_neural_networks_inherently_preserve_subspace_clustering_structure/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Pjcz6ik78E](https://openreview.net/forum?id=Pjcz6ik78E)  
 **领域**: 学习理论  

@@ -14,8 +14,12 @@ tags:
   - "deep ensemble"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BA-MCTS: Bayes Adaptive Monte Carlo Tree Search for Offline Model-based RL
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea/](https://papernotes.org/ICLR2026/reinforcement_learning/bayes_adaptive_monte_carlo_tree_search_for_offline_model-based_reinforcement_lea/)  
 **会议**: ICLR 2026  
 **arXiv**: [2410.11234](https://arxiv.org/abs/2410.11234)  
 **代码**: 无  

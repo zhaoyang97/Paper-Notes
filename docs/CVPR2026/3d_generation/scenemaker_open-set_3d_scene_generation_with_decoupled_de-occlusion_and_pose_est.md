@@ -13,8 +13,12 @@ tags:
   - "解耦框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/scenemaker_open-set_3d_scene_generation_with_decoupled_de-occlusion_and_pose_est/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneMaker: Open-set 3D Scene Generation with Decoupled De-occlusion and Pose Estimation Model
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/scenemaker_open-set_3d_scene_generation_with_decoupled_de-occlusion_and_pose_est/](https://papernotes.org/CVPR2026/3d_generation/scenemaker_open-set_3d_scene_generation_with_decoupled_de-occlusion_and_pose_est/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_SceneMaker_Open-set_3D_Scene_Generation_with_Decoupled_De-occlusion_and_Pose_CVPR_2026_paper.html)  
 **代码**: https://idea-research.github.io/SceneMaker/  

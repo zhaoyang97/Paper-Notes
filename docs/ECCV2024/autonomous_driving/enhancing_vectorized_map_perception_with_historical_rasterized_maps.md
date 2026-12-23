@@ -13,8 +13,12 @@ tags:
   - "HD map"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/enhancing_vectorized_map_perception_with_historical_rasterized_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Vectorized Map Perception with Historical Rasterized Maps
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/enhancing_vectorized_map_perception_with_historical_rasterized_maps/](https://papernotes.org/ECCV2024/autonomous_driving/enhancing_vectorized_map_perception_with_historical_rasterized_maps/)  
 **会议**: ECCV2024  
 **arXiv**: [2409.00620](https://arxiv.org/abs/2409.00620)  
 **代码**: [HXMap/HRMapNet](https://github.com/HXMap/HRMapNet)  

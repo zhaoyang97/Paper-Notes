@@ -13,8 +13,12 @@ tags:
   - "Roofline模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/asap_an_agentic_solution_to_auto-optimize_performance_of_large-scale_llm_trainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASAP: An Agentic Solution to Auto-Optimize Performance of Large-Scale LLM Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/asap_an_agentic_solution_to_auto-optimize_performance_of_large-scale_llm_trainin/](https://papernotes.org/NeurIPS2025/recommender/asap_an_agentic_solution_to_auto-optimize_performance_of_large-scale_llm_trainin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03844](https://arxiv.org/abs/2511.03844)  
 **代码**: 未公开（Google 内部 ADK）  

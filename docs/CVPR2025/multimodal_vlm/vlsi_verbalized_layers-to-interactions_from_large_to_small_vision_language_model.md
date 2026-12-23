@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/vlsi_verbalized_layers-to-interactions_from_large_to_small_vision_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLsI: Verbalized Layers-to-Interactions from Large to Small Vision Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/vlsi_verbalized_layers-to-interactions_from_large_to_small_vision_language_model/](https://papernotes.org/CVPR2025/multimodal_vlm/vlsi_verbalized_layers-to-interactions_from_large_to_small_vision_language_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01822](https://arxiv.org/abs/2412.01822)  
 **代码**: [https://github.com/byungkwanlee/VLsI](https://github.com/byungkwanlee/VLsI)  

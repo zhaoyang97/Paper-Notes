@@ -13,8 +13,12 @@ tags:
   - "引导向量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/flexac_towards_flexible_control_of_associative_reasoning_in_multimodal_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexAC: Towards Flexible Control of Associative Reasoning in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/flexac_towards_flexible_control_of_associative_reasoning_in_multimodal_large_lan/](https://papernotes.org/NeurIPS2025/vlm_reasoning/flexac_towards_flexible_control_of_associative_reasoning_in_multimodal_large_lan/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11190](https://arxiv.org/abs/2510.11190)  
 **代码**: [github.com/ylhz/FlexAC](https://github.com/ylhz/FlexAC)  

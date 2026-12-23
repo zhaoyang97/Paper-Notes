@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/seeing_the_arrow_of_time_in_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing the Arrow of Time in Large Multimodal Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/seeing_the_arrow_of_time_in_large_multimodal_models/](https://papernotes.org/NeurIPS2025/video_understanding/seeing_the_arrow_of_time_in_large_multimodal_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03340](https://arxiv.org/abs/2506.03340)  
 **代码**: [项目主页](https://vision.cs.utexas.edu/projects/SeeAoT)  

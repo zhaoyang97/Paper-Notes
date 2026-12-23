@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/instruction-based_image_manipulation_by_watching_how_things_move/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instruction-based Image Manipulation by Watching How Things Move
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/instruction-based_image_manipulation_by_watching_how_things_move/](https://papernotes.org/CVPR2025/multimodal_vlm/instruction-based_image_manipulation_by_watching_how_things_move/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.12087](https://arxiv.org/abs/2412.12087)  
 **代码**: [https://github.com/mingdeng-cao/InstructMove](https://github.com/mingdeng-cao/InstructMove)  

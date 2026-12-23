@@ -7,7 +7,12 @@ tags:
   - "医学图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/scalable_diffusion_transformer_for_conditional_4d_fmri_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Diffusion Transformer for Conditional 4D fMRI Synthesis
+
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/scalable_diffusion_transformer_for_conditional_4d_fmri_synthesis/](https://papernotes.org/NeurIPS2025/medical_imaging/scalable_diffusion_transformer_for_conditional_4d_fmri_synthesis/)  
 
 ## 元信息
 - **会议**: NeurIPS 2025

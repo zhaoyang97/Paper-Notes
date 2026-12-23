@@ -13,8 +13,12 @@ tags:
   - "推理模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/sprint_enabling_interleaved_planning_and_parallelized_execution_in_reasoning_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPRINT: Enabling Interleaved Planning and Parallelized Execution in Reasoning Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/sprint_enabling_interleaved_planning_and_parallelized_execution_in_reasoning_mod/](https://papernotes.org/NeurIPS2025/llm_reasoning/sprint_enabling_interleaved_planning_and_parallelized_execution_in_reasoning_mod/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05745](https://arxiv.org/abs/2506.05745)  
 **代码**: [https://github.com/stanford-futuredata/Sprint](https://github.com/stanford-futuredata/Sprint)  

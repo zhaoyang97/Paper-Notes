@@ -12,8 +12,12 @@ tags:
   - "联合学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/unifying_masked_diffusion_models_with_various_generation_orders_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 统一不同生成顺序的掩码扩散模型
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/unifying_masked_diffusion_models_with_various_generation_orders_and_beyond/](https://papernotes.org/ICML2026/image_generation/unifying_masked_diffusion_models_with_various_generation_orders_and_beyond/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02112](https://arxiv.org/abs/2602.02112)  
 **代码**: 待确认  

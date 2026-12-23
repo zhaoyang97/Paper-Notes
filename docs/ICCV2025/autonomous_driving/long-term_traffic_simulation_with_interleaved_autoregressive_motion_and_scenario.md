@@ -13,8 +13,12 @@ tags:
   - "Next-Token Prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/long-term_traffic_simulation_with_interleaved_autoregressive_motion_and_scenario/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-term Traffic Simulation with Interleaved Autoregressive Motion and Scenario Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/long-term_traffic_simulation_with_interleaved_autoregressive_motion_and_scenario/](https://papernotes.org/ICCV2025/autonomous_driving/long-term_traffic_simulation_with_interleaved_autoregressive_motion_and_scenario/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.17213](https://arxiv.org/abs/2506.17213)  
 **代码**: [orangesodahub.github.io/InfGen](https://orangesodahub.github.io/InfGen)  

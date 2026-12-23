@@ -13,8 +13,12 @@ tags:
   - "单目视觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildGS-SLAM: Monocular Gaussian Splatting SLAM in Dynamic Environments
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/](https://papernotes.org/CVPR2025/localization_slam/wildgs-slam_monocular_gaussian_splatting_slam_in_dynamic_environments/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.03886](https://arxiv.org/abs/2504.03886)  
 **代码**: [https://wildgs-slam.github.io](https://wildgs-slam.github.io)  

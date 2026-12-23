@@ -13,8 +13,12 @@ tags:
   - "说话人无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/sicage_speaker-independent_culture-aware_gesture_generation_using_ted4c-l_datase/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SICAGE: Speaker-Independent Culture-Aware Gesture Generation using TED4C-L Dataset
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/sicage_speaker-independent_culture-aware_gesture_generation_using_ted4c-l_datase/](https://papernotes.org/ECCV2026/human_understanding/sicage_speaker-independent_culture-aware_gesture_generation_using_ted4c-l_datase/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30001](https://arxiv.org/abs/2606.30001)  
 **论文**: [Project Page](https://arielgjaci.com/sicage)  

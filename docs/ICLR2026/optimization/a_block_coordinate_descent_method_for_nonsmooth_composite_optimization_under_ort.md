@@ -13,8 +13,12 @@ tags:
   - "稀疏PCA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/a_block_coordinate_descent_method_for_nonsmooth_composite_optimization_under_ort/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Block Coordinate Descent Method for Nonsmooth Composite Optimization under Orthogonality Constraints
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/a_block_coordinate_descent_method_for_nonsmooth_composite_optimization_under_ort/](https://papernotes.org/ICLR2026/optimization/a_block_coordinate_descent_method_for_nonsmooth_composite_optimization_under_ort/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=L3Or2mhuCH](https://openreview.net/forum?id=L3Or2mhuCH)  
 **代码**: 待确认  

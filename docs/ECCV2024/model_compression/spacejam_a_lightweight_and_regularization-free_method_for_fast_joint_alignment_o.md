@@ -13,8 +13,12 @@ tags:
   - "轻量级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/spacejam_a_lightweight_and_regularization-free_method_for_fast_joint_alignment_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaceJAM: a Lightweight and Regularization-free Method for Fast Joint Alignment of Images
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/spacejam_a_lightweight_and_regularization-free_method_for_fast_joint_alignment_o/](https://papernotes.org/ECCV2024/model_compression/spacejam_a_lightweight_and_regularization-free_method_for_fast_joint_alignment_o/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.11850](https://arxiv.org/abs/2407.11850)  
 **代码**: [有](https://bgu-cs-vil.github.io/SpaceJAM/)  

@@ -12,8 +12,12 @@ tags:
   - "受约束重排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/recommender/base-preserving_boundary_calibration_for_llm-enhanced_sequential_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Base-Preserving Boundary Calibration for LLM-Enhanced Sequential Recommendation
 
+**网页版**: [https://papernotes.org/AAAI2027/recommender/base-preserving_boundary_calibration_for_llm-enhanced_sequential_recommendation/](https://papernotes.org/AAAI2027/recommender/base-preserving_boundary_calibration_for_llm-enhanced_sequential_recommendation/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.08653](https://arxiv.org/abs/2612.08653)  
 **代码**: [https://github.com/Jinfeng-Xu/BPBC](https://github.com/Jinfeng-Xu/BPBC)  

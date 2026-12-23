@@ -13,8 +13,12 @@ tags:
   - "thinking-adjusted accuracy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/optimalthinkingbench_evaluating_over_and_underthinking_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OptimalThinkingBench: Evaluating Over and Underthinking in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/optimalthinkingbench_evaluating_over_and_underthinking_in_llms/](https://papernotes.org/ICLR2026/llm_reasoning/optimalthinkingbench_evaluating_over_and_underthinking_in_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N5kWa3sRJt](https://openreview.net/forum?id=N5kWa3sRJt)  
 **代码**: https://github.com/facebookresearch/RAM/tree/main/projects/otb (有)  

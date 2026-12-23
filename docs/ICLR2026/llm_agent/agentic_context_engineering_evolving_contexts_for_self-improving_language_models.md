@@ -13,8 +13,12 @@ tags:
   - "playbook"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/agentic_context_engineering_evolving_contexts_for_self-improving_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/agentic_context_engineering_evolving_contexts_for_self-improving_language_models/](https://papernotes.org/ICLR2026/llm_agent/agentic_context_engineering_evolving_contexts_for_self-improving_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.04618](https://arxiv.org/abs/2510.04618)  
 **代码**: [https://github.com/ace-agent/ace](https://github.com/ace-agent/ace)  

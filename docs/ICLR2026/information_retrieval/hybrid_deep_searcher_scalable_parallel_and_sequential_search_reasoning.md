@@ -13,8 +13,12 @@ tags:
   - "测试时搜索扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/hybrid_deep_searcher_scalable_parallel_and_sequential_search_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Deep Searcher: Scalable Parallel and Sequential Search Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/hybrid_deep_searcher_scalable_parallel_and_sequential_search_reasoning/](https://papernotes.org/ICLR2026/information_retrieval/hybrid_deep_searcher_scalable_parallel_and_sequential_search_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.19113](https://arxiv.org/abs/2508.19113)  
 **代码**: 无  

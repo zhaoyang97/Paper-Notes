@@ -7,8 +7,12 @@ tags:
   - "计算生物"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/scalable_non-equivariant_3d_molecule_generation_via_rotational_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Non-Equivariant 3D Molecule Generation via Rotational Alignment
 
+> **网页版**: [https://papernotes.org/ICML2025/computational_biology/scalable_non-equivariant_3d_molecule_generation_via_rotational_alignment/](https://papernotes.org/ICML2025/computational_biology/scalable_non-equivariant_3d_molecule_generation_via_rotational_alignment/)  
 > **会议**: ICML 2025
 > **arXiv**: [2506.10186](https://arxiv.org/abs/2506.10186)
 > **代码**: [GitHub](https://github.com/skeletondyh/RADM)

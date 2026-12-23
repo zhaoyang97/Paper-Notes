@@ -14,8 +14,12 @@ tags:
   - "优化理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/dual_perspectives_on_non-contrastive_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Perspectives on Non-Contrastive Self-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/dual_perspectives_on_non-contrastive_self-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/dual_perspectives_on_non-contrastive_self-supervised_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=f5MC1G6XhB](https://openreview.net/forum?id=f5MC1G6XhB)  
 **代码**: 未公开  

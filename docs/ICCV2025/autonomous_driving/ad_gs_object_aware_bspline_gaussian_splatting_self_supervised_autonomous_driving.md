@@ -13,8 +13,12 @@ tags:
   - "动态场景重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/ad_gs_object_aware_bspline_gaussian_splatting_self_supervised_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AD-GS: Object-Aware B-Spline Gaussian Splatting for Self-Supervised Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/ad_gs_object_aware_bspline_gaussian_splatting_self_supervised_autonomous_driving/](https://papernotes.org/ICCV2025/autonomous_driving/ad_gs_object_aware_bspline_gaussian_splatting_self_supervised_autonomous_driving/)  
 **会议**: ICCV 2025  
 **代码**: [https://jiaweixu8.github.io/AD-GS-web/](https://jiaweixu8.github.io/AD-GS-web/)  
 **领域**: 自动驾驶  

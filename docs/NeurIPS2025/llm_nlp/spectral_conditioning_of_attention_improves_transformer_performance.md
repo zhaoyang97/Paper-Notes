@@ -13,8 +13,12 @@ tags:
   - "Jacobian"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/spectral_conditioning_of_attention_improves_transformer_performance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Conditioning of Attention Improves Transformer Performance
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/spectral_conditioning_of_attention_improves_transformer_performance/](https://papernotes.org/NeurIPS2025/llm_nlp/spectral_conditioning_of_attention_improves_transformer_performance/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2603.07162](https://arxiv.org/abs/2603.07162)  
 **代码**: 未公开  

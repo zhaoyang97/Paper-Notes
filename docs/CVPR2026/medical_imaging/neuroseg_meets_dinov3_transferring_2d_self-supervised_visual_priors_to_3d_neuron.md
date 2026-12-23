@@ -13,8 +13,12 @@ tags:
   - "数据高效学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/neuroseg_meets_dinov3_transferring_2d_self-supervised_visual_priors_to_3d_neuron/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuroSeg Meets DINOv3: Transferring 2D Self-Supervised Visual Priors to 3D Neuron Segmentation via DINOv3 Initialization
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/neuroseg_meets_dinov3_transferring_2d_self-supervised_visual_priors_to_3d_neuron/](https://papernotes.org/CVPR2026/medical_imaging/neuroseg_meets_dinov3_transferring_2d_self-supervised_visual_priors_to_3d_neuron/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.23104](https://arxiv.org/abs/2603.23104)  
 **代码**: [https://github.com/yy0007/NeurINO](https://github.com/yy0007/NeurINO)  

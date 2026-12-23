@@ -13,8 +13,12 @@ tags:
   - "端到端学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/optimal_transport_unlocks_end-to-end_learning_for_single-molecule_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Transport Unlocks End-to-End Learning for Single-Molecule Localization
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/optimal_transport_unlocks_end-to-end_learning_for_single-molecule_localization/](https://papernotes.org/ICLR2026/computational_biology/optimal_transport_unlocks_end-to-end_learning_for_single-molecule_localization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V1i58pZmp3](https://openreview.net/forum?id=V1i58pZmp3)  
 **代码**: https://github.com/RSLLES/SHOT  

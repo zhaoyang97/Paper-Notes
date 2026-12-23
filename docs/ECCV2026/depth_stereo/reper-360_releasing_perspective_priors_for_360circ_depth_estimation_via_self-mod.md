@@ -13,8 +13,12 @@ tags:
   - "互补投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/depth_stereo/reper-360_releasing_perspective_priors_for_360circ_depth_estimation_via_self-mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RePer-360: Releasing Perspective Priors for 360$^\circ$ Depth Estimation via Self-Modulation
 
+**网页版**: [https://papernotes.org/ECCV2026/depth_stereo/reper-360_releasing_perspective_priors_for_360circ_depth_estimation_via_self-mod/](https://papernotes.org/ECCV2026/depth_stereo/reper-360_releasing_perspective_priors_for_360circ_depth_estimation_via_self-mod/)  
 **会议**: ECCV2026  
 **arXiv**: [2603.05999](https://arxiv.org/abs/2603.05999)  
 **代码**: [https://github.com/munimo/RePer360](https://github.com/munimo/RePer360)  

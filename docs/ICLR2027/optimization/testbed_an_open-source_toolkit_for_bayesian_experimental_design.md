@@ -13,8 +13,12 @@ tags:
   - "基准评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TestBED: An Open-Source Toolkit for Bayesian Experimental Design
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/](https://papernotes.org/ICLR2027/optimization/testbed_an_open-source_toolkit_for_bayesian_experimental_design/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.06633](https://arxiv.org/abs/2611.06633)  
 **代码**: [https://github.com/testbed-benchmark/testbed](https://github.com/testbed-benchmark/testbed)  

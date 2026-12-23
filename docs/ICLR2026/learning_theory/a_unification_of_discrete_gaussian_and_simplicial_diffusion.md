@@ -14,8 +14,12 @@ tags:
   - "序列生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_unification_of_discrete_gaussian_and_simplicial_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unification of Discrete, Gaussian, and Simplicial Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_unification_of_discrete_gaussian_and_simplicial_diffusion/](https://papernotes.org/ICLR2026/learning_theory/a_unification_of_discrete_gaussian_and_simplicial_diffusion/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1taAXRcm21](https://openreview.net/forum?id=1taAXRcm21)  
 **代码**: https://github.com/yucenli/unify-diffusion （有）  

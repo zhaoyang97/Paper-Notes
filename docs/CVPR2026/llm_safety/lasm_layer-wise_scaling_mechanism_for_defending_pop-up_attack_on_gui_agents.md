@@ -13,8 +13,12 @@ tags:
   - "免训练防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/lasm_layer-wise_scaling_mechanism_for_defending_pop-up_attack_on_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaSM: Layer-wise Scaling Mechanism for Defending Pop-up Attack on GUI Agents
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/lasm_layer-wise_scaling_mechanism_for_defending_pop-up_attack_on_gui_agents/](https://papernotes.org/CVPR2026/llm_safety/lasm_layer-wise_scaling_mechanism_for_defending_pop-up_attack_on_gui_agents/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_LaSM_Layer-wise_Scaling_Mechanism_for_Defending_Pop-up_Attack_on_GUI_CVPR_2026_paper.html)  
 **代码**: https://github.com/YANGTUOMAO/LaSM  

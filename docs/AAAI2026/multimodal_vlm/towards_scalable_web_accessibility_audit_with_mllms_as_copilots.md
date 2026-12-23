@@ -13,8 +13,12 @@ tags:
   - "page sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/towards_scalable_web_accessibility_audit_with_mllms_as_copilots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Scalable Web Accessibility Audit with MLLMs as Copilots
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/towards_scalable_web_accessibility_audit_with_mllms_as_copilots/](https://papernotes.org/AAAI2026/multimodal_vlm/towards_scalable_web_accessibility_audit_with_mllms_as_copilots/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.03471](https://arxiv.org/abs/2511.03471)  
 **代码**: [eaglelab-zju/AAA](https://github.com/eaglelab-zju/AAA)  

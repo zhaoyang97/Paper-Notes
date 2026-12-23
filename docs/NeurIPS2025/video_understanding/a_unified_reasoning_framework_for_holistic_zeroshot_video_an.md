@@ -13,8 +13,12 @@ tags:
   - "异常定位与理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/a_unified_reasoning_framework_for_holistic_zeroshot_video_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Reasoning Framework for Holistic Zero-Shot Video Anomaly Analysis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/a_unified_reasoning_framework_for_holistic_zeroshot_video_an/](https://papernotes.org/NeurIPS2025/video_understanding/a_unified_reasoning_framework_for_holistic_zeroshot_video_an/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00962](https://arxiv.org/abs/2511.00962)  
 **代码**: [https://rathgrith.github.io/Unified_Frame_VAA/](https://rathgrith.github.io/Unified_Frame_VAA/)  

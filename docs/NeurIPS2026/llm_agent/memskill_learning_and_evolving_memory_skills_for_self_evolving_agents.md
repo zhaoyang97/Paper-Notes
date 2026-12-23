@@ -13,8 +13,12 @@ tags:
   - "技能进化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/memskill_learning_and_evolving_memory_skills_for_self_evolving_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/memskill_learning_and_evolving_memory_skills_for_self_evolving_agents/](https://papernotes.org/NeurIPS2026/llm_agent/memskill_learning_and_evolving_memory_skills_for_self_evolving_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.02474](https://arxiv.org/abs/2602.02474)  
 **OpenReview**: [https://openreview.net/forum?id=3R1dZaZmxU](https://openreview.net/forum?id=3R1dZaZmxU)  

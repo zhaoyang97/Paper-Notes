@@ -13,8 +13,12 @@ tags:
   - "集体推理失败"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/systematic_failures_in_collective_reasoning_under_distributed_information_in_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Systematic Failures in Collective Reasoning under Distributed Information in Multi-Agent LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/systematic_failures_in_collective_reasoning_under_distributed_information_in_mul/](https://papernotes.org/ICML2026/llm_agent/systematic_failures_in_collective_reasoning_under_distributed_information_in_mul/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.11556](https://arxiv.org/abs/2505.11556)  
 **代码**: HuggingFace + GitHub (有)  

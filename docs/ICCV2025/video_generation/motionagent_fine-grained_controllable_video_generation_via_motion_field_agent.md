@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/motionagent_fine-grained_controllable_video_generation_via_motion_field_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionAgent: Fine-grained Controllable Video Generation via Motion Field Agent
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/motionagent_fine-grained_controllable_video_generation_via_motion_field_agent/](https://papernotes.org/ICCV2025/video_generation/motionagent_fine-grained_controllable_video_generation_via_motion_field_agent/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.03207](https://arxiv.org/abs/2502.03207)  
 **代码**: [GitHub](https://github.com/leoisufa/MotionAgent)  

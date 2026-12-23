@@ -13,8 +13,12 @@ tags:
   - "AI研究者责任"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: AI Researchers Must Help Lead Arms Control to Mitigate Military AI Risks
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/](https://papernotes.org/ICML2026/llm_safety/ai_researchers_must_help_lead_arms_control_to_mitigate_military_ai_risks/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.11533](https://arxiv.org/abs/2606.11533)  
 **代码**: 无（立场文 / position paper）  

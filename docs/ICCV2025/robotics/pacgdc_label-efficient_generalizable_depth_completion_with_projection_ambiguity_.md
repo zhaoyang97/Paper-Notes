@@ -13,8 +13,12 @@ tags:
   - "泛化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/pacgdc_label-efficient_generalizable_depth_completion_with_projection_ambiguity_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PacGDC: Label-Efficient Generalizable Depth Completion with Projection Ambiguity and Consistency
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/pacgdc_label-efficient_generalizable_depth_completion_with_projection_ambiguity_/](https://papernotes.org/ICCV2025/robotics/pacgdc_label-efficient_generalizable_depth_completion_with_projection_ambiguity_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.07374](https://arxiv.org/abs/2507.07374)  
 **代码**: [https://github.com/Wang-xjtu/PacGDC](https://github.com/Wang-xjtu/PacGDC)  

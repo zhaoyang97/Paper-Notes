@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/facial_affective_behavior_analysis_with_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Facial Affective Behavior Analysis with Instruction Tuning
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/facial_affective_behavior_analysis_with_instruction_tuning/](https://papernotes.org/ECCV2024/human_understanding/facial_affective_behavior_analysis_with_instruction_tuning/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.05052](https://arxiv.org/abs/2404.05052)  
 **代码**: [有](https://johnx69.github.io/FABA/)  

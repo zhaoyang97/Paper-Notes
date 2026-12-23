@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/unlocking_zero-shot_geospatial_reasoning_via_indirect_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Zero-Shot Geospatial Reasoning via Indirect Rewards
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/unlocking_zero-shot_geospatial_reasoning_via_indirect_rewards/](https://papernotes.org/ICML2026/reinforcement_learning/unlocking_zero-shot_geospatial_reasoning_via_indirect_rewards/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.00072](https://arxiv.org/abs/2510.00072)  
 **代码**: https://github.com/miniHuiHui/Geo-R1  

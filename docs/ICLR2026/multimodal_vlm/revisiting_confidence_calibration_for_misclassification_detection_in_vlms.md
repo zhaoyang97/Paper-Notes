@@ -13,8 +13,12 @@ tags:
   - "温度缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_confidence_calibration_for_misclassification_detection_in_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Confidence Calibration for Misclassification Detection in VLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_confidence_calibration_for_misclassification_detection_in_vlms/](https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_confidence_calibration_for_misclassification_detection_in_vlms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d8WMoi571f](https://openreview.net/forum?id=d8WMoi571f)  
 **代码**: Code Link（论文补充材料匿名链接）  

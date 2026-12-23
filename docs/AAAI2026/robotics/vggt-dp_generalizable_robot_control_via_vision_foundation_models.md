@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/vggt-dp_generalizable_robot_control_via_vision_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGGT-DP: Generalizable Robot Control via Vision Foundation Models
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/vggt-dp_generalizable_robot_control_via_vision_foundation_models/](https://papernotes.org/AAAI2026/robotics/vggt-dp_generalizable_robot_control_via_vision_foundation_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.18778](https://arxiv.org/abs/2509.18778)  
 **代码**: 无  

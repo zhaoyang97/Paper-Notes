@@ -14,8 +14,12 @@ tags:
   - "GPT-4V"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeMotion: MoCap-Free Human Motion Synthesis with Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/](https://papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/)  
 **会议**: ECCV2024  
 **arXiv**: [2406.10740](https://arxiv.org/abs/2406.10740)  
 **代码**: 未开源  

@@ -13,8 +13,12 @@ tags:
   - "扩散特征匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/omniportrait_fine-grained_personalized_portrait_synthesis_via_pivotal_optimizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniPortrait: Fine-Grained Personalized Portrait Synthesis via Pivotal Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/omniportrait_fine-grained_personalized_portrait_synthesis_via_pivotal_optimizati/](https://papernotes.org/ICLR2026/image_generation/omniportrait_fine-grained_personalized_portrait_synthesis_via_pivotal_optimizati/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DVmR3Ij0ap](https://openreview.net/forum?id=DVmR3Ij0ap)  
 **代码**: 待确认  

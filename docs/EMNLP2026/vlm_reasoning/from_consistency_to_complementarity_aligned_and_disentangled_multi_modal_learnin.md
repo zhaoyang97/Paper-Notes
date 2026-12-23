@@ -13,8 +13,12 @@ tags:
   - "关键 Token 突出"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/vlm_reasoning/from_consistency_to_complementarity_aligned_and_disentangled_multi_modal_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Consistency to Complementarity: Aligned and Disentangled Multi-Modal Learning for Time Series Understanding and Reasoning
 
+**网页版**: [https://papernotes.org/EMNLP2026/vlm_reasoning/from_consistency_to_complementarity_aligned_and_disentangled_multi_modal_learnin/](https://papernotes.org/EMNLP2026/vlm_reasoning/from_consistency_to_complementarity_aligned_and_disentangled_multi_modal_learnin/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.713/)  
 **代码**: [https://github.com/usail-hkust/MADI](https://github.com/usail-hkust/MADI)  

@@ -13,8 +13,12 @@ tags:
   - "几何-强度联合压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/low-latency_neural_lidar_compression_with_2d_context_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Latency Neural LiDAR Compression with 2D Context Models
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/low-latency_neural_lidar_compression_with_2d_context_models/](https://papernotes.org/ICLR2026/autonomous_driving/low-latency_neural_lidar_compression_with_2d_context_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y1REtB4olw](https://openreview.net/forum?id=y1REtB4olw)  
 **代码**: [https://github.com/rrui-song/RangeCM](https://github.com/rrui-song/RangeCM)  

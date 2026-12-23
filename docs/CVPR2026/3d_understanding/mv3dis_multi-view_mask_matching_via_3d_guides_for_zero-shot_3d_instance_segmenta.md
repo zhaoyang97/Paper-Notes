@@ -13,8 +13,12 @@ tags:
   - "深度一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/mv3dis_multi-view_mask_matching_via_3d_guides_for_zero-shot_3d_instance_segmenta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MV3DIS: Multi-View Mask Matching via 3D Guides for Zero-Shot 3D Instance Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/mv3dis_multi-view_mask_matching_via_3d_guides_for_zero-shot_3d_instance_segmenta/](https://papernotes.org/CVPR2026/3d_understanding/mv3dis_multi-view_mask_matching_via_3d_guides_for_zero-shot_3d_instance_segmenta/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_MV3DIS_Multi-View_Mask_Matching_via_3D_Guides_for_Zero-Shot_3D_CVPR_2026_paper.html)  
 **代码**: https://github.com/zybjn/MV3DIS  

@@ -13,8 +13,12 @@ tags:
   - "cross-task generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/unifusion_a_unified_image_fusion_framework_with_robust_representation_and_source/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniFusion: A Unified Image Fusion Framework with Robust Representation and Source-Aware Preservation
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/unifusion_a_unified_image_fusion_framework_with_robust_representation_and_source/](https://papernotes.org/CVPR2026/optimization/unifusion_a_unified_image_fusion_framework_with_robust_representation_and_source/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.14214](https://arxiv.org/abs/2603.14214)  
 **代码**: [dusongcheng/UniFusion](https://github.com/dusongcheng/UniFusion)  

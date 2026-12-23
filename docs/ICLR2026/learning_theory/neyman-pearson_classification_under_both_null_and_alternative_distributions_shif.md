@@ -15,8 +15,12 @@ tags:
   - "凸规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/neyman-pearson_classification_under_both_null_and_alternative_distributions_shif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neyman-Pearson Classification under Both Null and Alternative Distributions Shift
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/neyman-pearson_classification_under_both_null_and_alternative_distributions_shif/](https://papernotes.org/ICLR2026/learning_theory/neyman-pearson_classification_under_both_null_and_alternative_distributions_shif/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pHckxhmBlI](https://openreview.net/forum?id=pHckxhmBlI)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "损失景观"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/taming_the_loss_landscape_of_pinns_with_noisy_feynman-kac_supervision_operator_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming the Loss Landscape of PINNs with Noisy Feynman-Kac Supervision: Operator Preconditioning and Non-Asymptotic Error Bounds
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/taming_the_loss_landscape_of_pinns_with_noisy_feynman-kac_supervision_operator_p/](https://papernotes.org/ICML2026/optimization/taming_the_loss_landscape_of_pinns_with_noisy_feynman-kac_supervision_operator_p/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00643](https://arxiv.org/abs/2606.00643)  
 **代码**: 无  

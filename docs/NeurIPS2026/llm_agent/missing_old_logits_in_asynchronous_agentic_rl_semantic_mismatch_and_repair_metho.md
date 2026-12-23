@@ -16,8 +16,12 @@ tags:
   - "Old Logits Mismatch"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/missing_old_logits_in_asynchronous_agentic_rl_semantic_mismatch_and_repair_metho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Missing Old Logits in Asynchronous Agentic RL: Semantic Mismatch and Repair Methods for Off-Policy Correction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/missing_old_logits_in_asynchronous_agentic_rl_semantic_mismatch_and_repair_metho/](https://papernotes.org/NeurIPS2026/llm_agent/missing_old_logits_in_asynchronous_agentic_rl_semantic_mismatch_and_repair_metho/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12070](https://arxiv.org/abs/2605.12070)  
 **论文**: [https://arxiv.org/abs/2605.12070](https://arxiv.org/abs/2605.12070) [https://openreview.net/forum?id=xJMTeTnYj4](https://openreview.net/forum?id=xJMTeTnYj4)  

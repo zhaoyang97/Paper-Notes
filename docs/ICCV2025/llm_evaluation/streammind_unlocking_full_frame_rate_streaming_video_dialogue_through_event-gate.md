@@ -14,8 +14,12 @@ tags:
   - "实时视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamMind: Unlocking Full Frame Rate Streaming Video Dialogue through Event-Gated Cognition
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate/](https://papernotes.org/ICCV2025/llm_evaluation/streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.06220](https://arxiv.org/abs/2503.06220)  
 **代码**: [https://aka.ms/StreamMind](https://aka.ms/StreamMind)  

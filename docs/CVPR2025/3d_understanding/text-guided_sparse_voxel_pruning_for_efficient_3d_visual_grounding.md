@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/text-guided_sparse_voxel_pruning_for_efficient_3d_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Guided Sparse Voxel Pruning for Efficient 3D Visual Grounding
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/text-guided_sparse_voxel_pruning_for_efficient_3d_visual_grounding/](https://papernotes.org/CVPR2025/3d_understanding/text-guided_sparse_voxel_pruning_for_efficient_3d_visual_grounding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.10392](https://arxiv.org/abs/2502.10392)  
 **代码**: [https://github.com/GWxuan/TSP3D](https://github.com/GWxuan/TSP3D)  

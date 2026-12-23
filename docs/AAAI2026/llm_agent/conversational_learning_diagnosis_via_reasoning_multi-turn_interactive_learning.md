@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/conversational_learning_diagnosis_via_reasoning_multi-turn_interactive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conversational Learning Diagnosis via Reasoning Multi-Turn Interactive Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/conversational_learning_diagnosis_via_reasoning_multi-turn_interactive_learning/](https://papernotes.org/AAAI2026/llm_agent/conversational_learning_diagnosis_via_reasoning_multi-turn_interactive_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.03236](https://arxiv.org/abs/2603.03236)  
 **代码**: [https://github.com/fannazya/ParLD](https://github.com/fannazya/ParLD)  

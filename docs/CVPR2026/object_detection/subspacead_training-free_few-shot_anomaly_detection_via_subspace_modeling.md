@@ -13,8 +13,12 @@ tags:
   - "子空间建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/subspacead_training-free_few-shot_anomaly_detection_via_subspace_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SubspaceAD: Training-Free Few-Shot Anomaly Detection via Subspace Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/subspacead_training-free_few-shot_anomaly_detection_via_subspace_modeling/](https://papernotes.org/CVPR2026/object_detection/subspacead_training-free_few-shot_anomaly_detection_via_subspace_modeling/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.23013](https://arxiv.org/abs/2602.23013)  
 **代码**: [https://github.com/CLendering/SubspaceAD](https://github.com/CLendering/SubspaceAD)  

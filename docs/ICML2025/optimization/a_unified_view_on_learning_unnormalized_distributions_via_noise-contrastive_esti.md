@@ -13,8 +13,12 @@ tags:
   - "收敛率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/a_unified_view_on_learning_unnormalized_distributions_via_noise-contrastive_esti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified View on Learning Unnormalized Distributions via Noise-Contrastive Estimation
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/a_unified_view_on_learning_unnormalized_distributions_via_noise-contrastive_esti/](https://papernotes.org/ICML2025/optimization/a_unified_view_on_learning_unnormalized_distributions_via_noise-contrastive_esti/)  
 **会议**: ICML 2025  
 **arXiv**: [2409.18209](https://arxiv.org/abs/2409.18209)  
 **代码**: 无  

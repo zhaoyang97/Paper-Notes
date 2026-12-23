@@ -14,8 +14,12 @@ tags:
   - "稳定-可塑性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/dimensionality_controls_when_modularity_helps_in_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dimensionality Controls When Modularity Helps in Continual Learning
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/dimensionality_controls_when_modularity_helps_in_continual_learning/](https://papernotes.org/ICML2026/interpretability/dimensionality_controls_when_modularity_helps_in_continual_learning/)  
 **会议**: ICML2026  
 **arXiv**: [2606.17889](https://arxiv.org/abs/2606.17889)  
 **代码**: 待确认  

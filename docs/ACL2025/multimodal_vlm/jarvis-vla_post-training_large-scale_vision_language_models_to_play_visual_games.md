@@ -14,8 +14,12 @@ tags:
   - "空间定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/jarvis-vla_post-training_large-scale_vision_language_models_to_play_visual_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JARVIS-VLA: Post-Training Large-Scale Vision Language Models to Play Visual Games
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/jarvis-vla_post-training_large-scale_vision_language_models_to_play_visual_games/](https://papernotes.org/ACL2025/multimodal_vlm/jarvis-vla_post-training_large-scale_vision_language_models_to_play_visual_games/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.16365](https://arxiv.org/abs/2503.16365)  
 **作者**: Muyao Li, Zihao Wang, Kaichen He (Peking University), Xiaojian Ma (BIGAI), Yitao Liang  

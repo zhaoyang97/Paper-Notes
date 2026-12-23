@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/stable-worldmodel_a_platform_for_reproducible_world_modeling_research_and_evalua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable-WorldModel: A Platform for Reproducible World Modeling Research and Evaluation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/stable-worldmodel_a_platform_for_reproducible_world_modeling_research_and_evalua/](https://papernotes.org/NeurIPS2026/reinforcement_learning/stable-worldmodel_a_platform_for_reproducible_world_modeling_research_and_evalua/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21800](https://arxiv.org/abs/2605.21800)  
 **OpenReview**: [https://openreview.net/forum?id=ApzyaGdg38](https://openreview.net/forum?id=ApzyaGdg38)  

@@ -13,8 +13,12 @@ tags:
   - "样本选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instance-dependent Noisy-label Learning with Graphical Model Based Noise-rate Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/](https://papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/)  
 **会议**: ECCV 2024  
 **arXiv**: [2305.19486](https://arxiv.org/abs/2305.19486)  
 **代码**: 无  

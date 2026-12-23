@@ -13,8 +13,12 @@ tags:
   - "低比特量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PQ-SAM: Post-training Quantization for Segment Anything Model
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/](https://papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 模型压缩 / 量化  

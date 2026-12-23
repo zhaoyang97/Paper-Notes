@@ -13,8 +13,12 @@ tags:
   - "I2V生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/let_your_image_move_with_your_motion_--_implicit_multi-object_multi-motion_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let Your Image Move with Your Motion! – Implicit Multi-Object Multi-Motion Transfer
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/let_your_image_move_with_your_motion_--_implicit_multi-object_multi-motion_trans/](https://papernotes.org/CVPR2026/video_generation/let_your_image_move_with_your_motion_--_implicit_multi-object_multi-motion_trans/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01000](https://arxiv.org/abs/2603.01000)  
 **代码**: [项目页](https://ethan-li123.github.io/FlexiMMT_page/)  

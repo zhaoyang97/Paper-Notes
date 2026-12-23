@@ -13,8 +13,12 @@ tags:
   - "NeRF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Multiview Relighting for 3D Reconstruction under Extreme Illumination Variation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/](https://papernotes.org/CVPR2025/3d_reconstruction/generative_multiview_relighting_for_3d_reconstruction_under_extreme_illumination/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.15211](https://arxiv.org/abs/2412.15211)  
 **代码**: [https://relight-to-reconstruct.github.io/](https://relight-to-reconstruct.github.io/) (项目页)  

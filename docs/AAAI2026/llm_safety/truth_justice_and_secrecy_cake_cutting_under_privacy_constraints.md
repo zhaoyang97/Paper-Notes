@@ -13,8 +13,12 @@ tags:
   - "策略防操纵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/truth_justice_and_secrecy_cake_cutting_under_privacy_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Truth, Justice, and Secrecy: Cake Cutting Under Privacy Constraints
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/truth_justice_and_secrecy_cake_cutting_under_privacy_constraints/](https://papernotes.org/AAAI2026/llm_safety/truth_justice_and_secrecy_cake_cutting_under_privacy_constraints/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09882](https://arxiv.org/abs/2511.09882)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "验证纠错"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/smarter_saboteurs_better_fixers_scaling_security_in_linear_multi-agent_workflows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smarter Saboteurs, Better Fixers: Scaling & Security in Linear Multi-Agent Workflows
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/smarter_saboteurs_better_fixers_scaling_security_in_linear_multi-agent_workflows/](https://papernotes.org/ICML2026/llm_agent/smarter_saboteurs_better_fixers_scaling_security_in_linear_multi-agent_workflows/)  
 **会议**: ICML2026  
 **arXiv**: [2606.12709](https://arxiv.org/abs/2606.12709)  
 **代码**: 待确认  

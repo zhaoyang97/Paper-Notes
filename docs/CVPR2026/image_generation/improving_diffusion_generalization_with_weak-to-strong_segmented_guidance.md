@@ -13,8 +13,12 @@ tags:
   - "分段引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/improving_diffusion_generalization_with_weak-to-strong_segmented_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Diffusion Generalization with Weak-to-Strong Segmented Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/improving_diffusion_generalization_with_weak-to-strong_segmented_guidance/](https://papernotes.org/CVPR2026/image_generation/improving_diffusion_generalization_with_weak-to-strong_segmented_guidance/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Improving_Diffusion_Generalization_with_Weak-to-Strong_Segmented_Guidance_CVPR_2026_paper.html)  
 **代码**: https://github.com/Westlake-AGI-Lab/SGG  

@@ -13,8 +13,12 @@ tags:
   - "自适应学习率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/on_the_convergence_rate_of_lora_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Convergence Rate of LoRA Gradient Descent
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/on_the_convergence_rate_of_lora_gradient_descent/](https://papernotes.org/ICML2026/optimization/on_the_convergence_rate_of_lora_gradient_descent/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.18248](https://arxiv.org/abs/2512.18248)  
 **代码**: https://github.com/siqiaomu/lora  

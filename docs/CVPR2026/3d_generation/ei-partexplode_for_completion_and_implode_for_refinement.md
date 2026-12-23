@@ -13,8 +13,12 @@ tags:
   - "结构一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/ei-partexplode_for_completion_and_implode_for_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EI-Part: Explode for Completion and Implode for Refinement
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/ei-partexplode_for_completion_and_implode_for_refinement/](https://papernotes.org/CVPR2026/3d_generation/ei-partexplode_for_completion_and_implode_for_refinement/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_EI-PartExplode_for_Completion_and_Implode_for_Refinement_CVPR_2026_paper.html)  
 **代码**: 无开源（项目页 https://cvhadessun.github.io/EI-Part/）  

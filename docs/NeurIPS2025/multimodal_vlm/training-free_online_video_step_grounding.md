@@ -13,8 +13,12 @@ tags:
   - "无训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/training-free_online_video_step_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-free Online Video Step Grounding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/training-free_online_video_step_grounding/](https://papernotes.org/NeurIPS2025/multimodal_vlm/training-free_online_video_step_grounding/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16989](https://arxiv.org/abs/2510.16989)  
 **代码**: [GitHub](https://lucazanella.github.io/baglm/)  

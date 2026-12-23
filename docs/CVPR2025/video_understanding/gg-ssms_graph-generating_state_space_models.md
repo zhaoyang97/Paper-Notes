@@ -13,8 +13,12 @@ tags:
   - "时间序列预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/gg-ssms_graph-generating_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GG-SSMs: Graph-Generating State Space Models
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/gg-ssms_graph-generating_state_space_models/](https://papernotes.org/CVPR2025/video_understanding/gg-ssms_graph-generating_state_space_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.12423](https://arxiv.org/abs/2412.12423)  
 **代码**: [https://github.com/uzh-rpg/gg_ssms](https://github.com/uzh-rpg/gg_ssms)  

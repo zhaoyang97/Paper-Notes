@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/transfer_learning_beyond_the_standard_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transfer Learning Beyond the Standard Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/transfer_learning_beyond_the_standard_model/](https://papernotes.org/NeurIPS2025/physics/transfer_learning_beyond_the_standard_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19168](https://arxiv.org/abs/2510.19168)  
 **代码**: 无（使用Quijote模拟数据集，公开）  

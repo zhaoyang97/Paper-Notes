@@ -14,8 +14,12 @@ tags:
   - "自动形式化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/gar_generative_adversarial_reinforcement_learning_for_formal_theorem_proving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAR: Generative Adversarial Reinforcement Learning for Formal Theorem Proving
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/gar_generative_adversarial_reinforcement_learning_for_formal_theorem_proving/](https://papernotes.org/ICLR2026/reinforcement_learning/gar_generative_adversarial_reinforcement_learning_for_formal_theorem_proving/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1MUZsrJxi9](https://openreview.net/forum?id=1MUZsrJxi9)  
 **代码**: [https://github.com/RickySkywalker/GAR-Official](https://github.com/RickySkywalker/GAR-Official)  

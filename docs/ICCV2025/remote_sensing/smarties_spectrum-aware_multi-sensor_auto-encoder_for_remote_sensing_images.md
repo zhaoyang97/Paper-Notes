@@ -13,8 +13,12 @@ tags:
   - "传感器无关表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/smarties_spectrum-aware_multi-sensor_auto-encoder_for_remote_sensing_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMARTIES: Spectrum-Aware Multi-Sensor Auto-Encoder for Remote Sensing Images
 
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/smarties_spectrum-aware_multi-sensor_auto-encoder_for_remote_sensing_images/](https://papernotes.org/ICCV2025/remote_sensing/smarties_spectrum-aware_multi-sensor_auto-encoder_for_remote_sensing_images/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.19585](https://arxiv.org/abs/2506.19585)  
 **代码**: [https://gsumbul.github.io/SMARTIES](https://gsumbul.github.io/SMARTIES)  

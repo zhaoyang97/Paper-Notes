@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/perla_perceptive_3d_language_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PerLA: Perceptive 3D Language Assistant
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/perla_perceptive_3d_language_assistant/](https://papernotes.org/CVPR2025/3d_understanding/perla_perceptive_3d_language_assistant/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19774](https://arxiv.org/abs/2411.19774)  
 **代码**: [项目主页](https://gfmei.github.io/PerLA)  

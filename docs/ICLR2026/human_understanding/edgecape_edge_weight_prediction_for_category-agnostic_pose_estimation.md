@@ -12,8 +12,12 @@ tags:
   - "图变换器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/edgecape_edge_weight_prediction_for_category-agnostic_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EdgeCAPE：边权预测用于类别无关姿态估计
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/edgecape_edge_weight_prediction_for_category-agnostic_pose_estimation/](https://papernotes.org/ICLR2026/human_understanding/edgecape_edge_weight_prediction_for_category-agnostic_pose_estimation/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=f0iKV3cKFE)  
 **代码**: https://github.com/orhir/edge_cape  

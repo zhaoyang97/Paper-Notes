@@ -13,8 +13,12 @@ tags:
   - "数据精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRIDE-ED: A Strategy-Grounded Stepwise Reasoning Framework for Empathetic Dialogue Systems
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/](https://papernotes.org/ACL2026/llm_nlp/stride-ed_a_strategy-grounded_stepwise_reasoning_framework_for_empathetic_dialog/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.07100](https://arxiv.org/abs/2604.07100)  
 **代码**: [https://github.com/jicoder-nwpu/STRIDE-ED](https://github.com/jicoder-nwpu/STRIDE-ED)  

@@ -13,8 +13,12 @@ tags:
   - "伴随灵敏度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/differentiable_nonlinear_model_predictive_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Nonlinear Model Predictive Control
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/differentiable_nonlinear_model_predictive_control/](https://papernotes.org/NeurIPS2026/robotics/differentiable_nonlinear_model_predictive_control/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.01353](https://arxiv.org/abs/2505.01353)  
 **代码**: [https://github.com/acados/acados](https://github.com/acados/acados)  

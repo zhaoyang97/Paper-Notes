@@ -13,8 +13,12 @@ tags:
   - "大规模3D生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleDreamer: Scalable Text-to-3D Synthesis with Asynchronous Score Distillation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/](https://papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.02040](https://arxiv.org/abs/2407.02040)  
 **代码**: [https://github.com/theEricMa/ScaleDreamer](https://github.com/theEricMa/ScaleDreamer)  

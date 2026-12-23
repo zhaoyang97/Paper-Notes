@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/buffer_layers_for_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Buffer Layers for Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/buffer_layers_for_test-time_adaptation/](https://papernotes.org/NeurIPS2025/llm_safety/buffer_layers_for_test-time_adaptation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21271](https://arxiv.org/abs/2510.21271)  
 **代码**: [hyeongyu-kim/Buffer_TTA](https://github.com/hyeongyu-kim/Buffer_TTA)  

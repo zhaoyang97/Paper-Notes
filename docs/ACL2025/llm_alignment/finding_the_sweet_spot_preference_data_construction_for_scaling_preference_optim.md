@@ -14,8 +14,12 @@ tags:
   - "on-policy sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/finding_the_sweet_spot_preference_data_construction_for_scaling_preference_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding the Sweet Spot: Preference Data Construction for Scaling Preference Optimization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/finding_the_sweet_spot_preference_data_construction_for_scaling_preference_optim/](https://papernotes.org/ACL2025/llm_alignment/finding_the_sweet_spot_preference_data_construction_for_scaling_preference_optim/)  
 **会议**: ACL2025  
 **arXiv**: [2502.16825](https://arxiv.org/abs/2502.16825)  
 **代码**: [XYaoooo/DPO_Pair](https://github.com/XYaoooo/DPO_Pair)  

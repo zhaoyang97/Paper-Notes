@@ -13,8 +13,12 @@ tags:
   - "embodied AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/rf-matid_dataset_and_benchmark_for_radio_frequency_material_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RF-MatID: Dataset and Benchmark for Radio Frequency Material Identification
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/rf-matid_dataset_and_benchmark_for_radio_frequency_material_identification/](https://papernotes.org/ICLR2026/robotics/rf-matid_dataset_and_benchmark_for_radio_frequency_material_identification/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.20377](https://arxiv.org/abs/2601.20377)  
 **代码**: 有（项目页面提供）  

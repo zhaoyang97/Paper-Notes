@@ -13,8 +13,12 @@ tags:
   - "奖励作弊"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/training_on_documents_about_monitoring_leads_to_cot_obf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training on Documents About Monitoring Leads to CoT Obfuscation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/training_on_documents_about_monitoring_leads_to_cot_obf/](https://papernotes.org/NeurIPS2026/llm_safety/training_on_documents_about_monitoring_leads_to_cot_obf/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15257](https://arxiv.org/abs/2605.15257)  
 **代码**: [https://github.com/Reih02/cot_obfuscation_code](https://github.com/Reih02/cot_obfuscation_code)  

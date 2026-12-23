@@ -13,8 +13,12 @@ tags:
   - "少样本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_graph_model_reliable_vlm_fine-tuning_via_random_graph_adapter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Graph Model: Reliable VLM Fine-Tuning via Random Graph Adapter
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/beyond_graph_model_reliable_vlm_fine-tuning_via_random_graph_adapter/](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_graph_model_reliable_vlm_fine-tuning_via_random_graph_adapter/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Beyond_Graph_Model_Reliable_VLM_Fine-Tuning_via_Random_Graph_Adapter_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  

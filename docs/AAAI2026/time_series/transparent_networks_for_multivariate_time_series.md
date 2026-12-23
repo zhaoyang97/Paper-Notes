@@ -12,8 +12,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/transparent_networks_for_multivariate_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transparent Networks for Multivariate Time Series
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/transparent_networks_for_multivariate_time_series/](https://papernotes.org/AAAI2026/time_series/transparent_networks_for_multivariate_time_series/)  
 **会议**: AAAI 2026  
 **arXiv**: [2410.10535](https://arxiv.org/abs/2410.10535)  
 **代码**: [https://github.com/gim4855744/GATSM](https://github.com/gim4855744/GATSM)  

@@ -12,8 +12,12 @@ tags:
   - "鲁棒指纹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/social_computing/flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLIPS: Instance-Fingerprinting for LLMs via Pseudo-Random Sequences
 
+**网页版**: [https://papernotes.org/ICML2026/social_computing/flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences/](https://papernotes.org/ICML2026/social_computing/flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29110](https://arxiv.org/abs/2605.29110)  
 **代码**: 待确认  

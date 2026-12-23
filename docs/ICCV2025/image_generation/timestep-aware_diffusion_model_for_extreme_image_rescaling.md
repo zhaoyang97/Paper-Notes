@@ -7,8 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/timestep-aware_diffusion_model_for_extreme_image_rescaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Timestep-Aware Diffusion Model for Extreme Image Rescaling
 
+> **网页版**: [https://papernotes.org/ICCV2025/image_generation/timestep-aware_diffusion_model_for_extreme_image_rescaling/](https://papernotes.org/ICCV2025/image_generation/timestep-aware_diffusion_model_for_extreme_image_rescaling/)  
 > **会议**: ICCV 2025
 > **arXiv**: [2408.09151](https://arxiv.org/abs/2408.09151)
 > **领域**: 图像生成

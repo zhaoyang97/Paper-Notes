@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/edit_once_update_everywhere_a_simple_framework_for_cross-lingual_knowledge_synch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit Once, Update Everywhere: A Simple Framework for Cross-Lingual Knowledge Synchronization in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/edit_once_update_everywhere_a_simple_framework_for_cross-lingual_knowledge_synch/](https://papernotes.org/ACL2025/multilingual_mt/edit_once_update_everywhere_a_simple_framework_for_cross-lingual_knowledge_synch/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14645](https://arxiv.org/abs/2502.14645)  
 **代码**: [https://github.com/YukinoshitaKaren/X_KDE](https://github.com/YukinoshitaKaren/X_KDE)  

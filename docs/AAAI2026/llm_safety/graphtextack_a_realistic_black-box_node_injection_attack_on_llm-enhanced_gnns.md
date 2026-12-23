@@ -15,8 +15,12 @@ tags:
   - "多模态攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/graphtextack_a_realistic_black-box_node_injection_attack_on_llm-enhanced_gnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphTextack: A Realistic Black-Box Node Injection Attack on LLM-Enhanced GNNs
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/graphtextack_a_realistic_black-box_node_injection_attack_on_llm-enhanced_gnns/](https://papernotes.org/AAAI2026/llm_safety/graphtextack_a_realistic_black-box_node_injection_attack_on_llm-enhanced_gnns/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12423](https://arxiv.org/abs/2511.12423)  
 **代码**: 待确认  

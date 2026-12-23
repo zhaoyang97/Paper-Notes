@@ -13,8 +13,12 @@ tags:
   - "交替优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/dreamtext_high_fidelity_scene_text_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamText: High Fidelity Scene Text Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/dreamtext_high_fidelity_scene_text_synthesis/](https://papernotes.org/CVPR2025/llm_pretraining/dreamtext_high_fidelity_scene_text_synthesis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.14701](https://arxiv.org/abs/2405.14701)  
 **代码**: [https://github.com/OpenBMB/DreamText](https://github.com/OpenBMB/DreamText)  

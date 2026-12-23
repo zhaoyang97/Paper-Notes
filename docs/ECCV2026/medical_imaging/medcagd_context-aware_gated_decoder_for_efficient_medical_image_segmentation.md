@@ -13,8 +13,12 @@ tags:
   - "通道注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/medcagd_context-aware_gated_decoder_for_efficient_medical_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedCAGD: Context-Aware Gated Decoder for Efficient Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/medcagd_context-aware_gated_decoder_for_efficient_medical_image_segmentation/](https://papernotes.org/ECCV2026/medical_imaging/medcagd_context-aware_gated_decoder_for_efficient_medical_image_segmentation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00409](https://arxiv.org/abs/2607.00409)  
 **代码**: [https://github.com/saadwazir/MedCAGD](https://github.com/saadwazir/MedCAGD)  

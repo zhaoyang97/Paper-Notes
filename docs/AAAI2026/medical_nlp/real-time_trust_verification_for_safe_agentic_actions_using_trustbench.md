@@ -12,8 +12,12 @@ tags:
   - "实时监控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/real-time_trust_verification_for_safe_agentic_actions_using_trustbench/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Trust Verification for Safe Agentic Actions Using TrustBench
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/real-time_trust_verification_for_safe_agentic_actions_using_trustbench/](https://papernotes.org/AAAI2026/medical_nlp/real-time_trust_verification_for_safe_agentic_actions_using_trustbench/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.09157](https://arxiv.org/abs/2603.09157)  
 **代码**: 无  

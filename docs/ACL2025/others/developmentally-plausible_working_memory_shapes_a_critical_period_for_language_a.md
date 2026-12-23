@@ -11,7 +11,12 @@ tags:
   - "认知可信语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/developmentally-plausible_working_memory_shapes_a_critical_period_for_language_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Developmentally-plausible Working Memory Shapes a Critical Period for Language Acquisition
+
+**网页版**: [https://papernotes.org/ACL2025/others/developmentally-plausible_working_memory_shapes_a_critical_period_for_language_a/](https://papernotes.org/ACL2025/others/developmentally-plausible_working_memory_shapes_a_critical_period_for_language_a/)  
 
 | 会议 | 领域 | arXiv | 代码 |
 |------|------|-------|------|

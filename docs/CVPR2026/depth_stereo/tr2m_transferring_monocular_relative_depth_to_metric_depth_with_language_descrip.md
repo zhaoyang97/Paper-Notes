@@ -14,8 +14,12 @@ tags:
   - "像素级缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/tr2m_transferring_monocular_relative_depth_to_metric_depth_with_language_descrip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TR2M: Transferring Monocular Relative Depth to Metric Depth with Language Descriptions and Dual-Level Scale-Oriented Contrast
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/tr2m_transferring_monocular_relative_depth_to_metric_depth_with_language_descrip/](https://papernotes.org/CVPR2026/depth_stereo/tr2m_transferring_monocular_relative_depth_to_metric_depth_with_language_descrip/)  
 **会议**: CVPR2026  
 **arXiv**: [2506.13387](https://arxiv.org/abs/2506.13387)  
 **代码**: [GitHub](https://github.com/BeileiCui/TR2M)  

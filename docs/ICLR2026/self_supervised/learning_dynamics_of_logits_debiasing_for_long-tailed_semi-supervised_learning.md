@@ -14,8 +14,12 @@ tags:
   - "eNTK"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/learning_dynamics_of_logits_debiasing_for_long-tailed_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Dynamics of Logits Debiasing for Long-Tailed Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/learning_dynamics_of_logits_debiasing_for_long-tailed_semi-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/learning_dynamics_of_logits_debiasing_for_long-tailed_semi-supervised_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e15SYMcsTs](https://openreview.net/forum?id=e15SYMcsTs)  
 **代码**: [https://jiajun0425.github.io/DyTrim](https://jiajun0425.github.io/DyTrim)  

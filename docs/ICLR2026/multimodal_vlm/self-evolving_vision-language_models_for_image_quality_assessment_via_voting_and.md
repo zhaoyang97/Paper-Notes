@@ -13,8 +13,12 @@ tags:
   - "投票排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/self-evolving_vision-language_models_for_image_quality_assessment_via_voting_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Evolving Vision-Language Models for Image Quality Assessment via Voting and Ranking
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/self-evolving_vision-language_models_for_image_quality_assessment_via_voting_and/](https://papernotes.org/ICLR2026/multimodal_vlm/self-evolving_vision-language_models_for_image_quality_assessment_via_voting_and/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25787](https://arxiv.org/abs/2509.25787)  
 **代码**: 无  

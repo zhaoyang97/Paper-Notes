@@ -14,8 +14,12 @@ tags:
   - "探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/graph-theoretic_intrinsic_reward_guiding_rl_with_effective_resistance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-Theoretic Intrinsic Reward: Guiding RL with Effective Resistance
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/graph-theoretic_intrinsic_reward_guiding_rl_with_effective_resistance/](https://papernotes.org/ICLR2026/reinforcement_learning/graph-theoretic_intrinsic_reward_guiding_rl_with_effective_resistance/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W8bKDPf1Ko](https://openreview.net/forum?id=W8bKDPf1Ko)  
 **代码**: 待确认  

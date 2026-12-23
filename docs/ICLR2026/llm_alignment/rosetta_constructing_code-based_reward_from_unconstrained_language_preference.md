@@ -13,8 +13,12 @@ tags:
   - "人类反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/rosetta_constructing_code-based_reward_from_unconstrained_language_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROSETTA: Constructing Code-Based Reward from Unconstrained Language Preference
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/rosetta_constructing_code-based_reward_from_unconstrained_language_preference/](https://papernotes.org/ICLR2026/llm_alignment/rosetta_constructing_code-based_reward_from_unconstrained_language_preference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ig6goVdtjb](https://openreview.net/forum?id=Ig6goVdtjb)  
 **论文**: [OpenReview](https://openreview.net/forum?id=Ig6goVdtjb)  

@@ -13,8 +13,12 @@ tags:
   - "时序检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/banz-fs_banzsl_fingerspelling_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BANZ-FS: BANZSL Fingerspelling Dataset
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/banz-fs_banzsl_fingerspelling_dataset/](https://papernotes.org/ICLR2026/human_understanding/banz-fs_banzsl_fingerspelling_dataset/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GMR9BUsPbq](https://openreview.net/forum?id=GMR9BUsPbq)  
 **代码/数据**: [BANZ-FS（CC BY-NC-SA 4.0）](https://openreview.net/forum?id=GMR9BUsPbq)  

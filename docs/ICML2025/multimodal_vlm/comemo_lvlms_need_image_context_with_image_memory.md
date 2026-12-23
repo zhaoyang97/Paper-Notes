@@ -14,8 +14,12 @@ tags:
   - "Lost in the Middle"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/comemo_lvlms_need_image_context_with_image_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMemo: LVLMs Need Image Context with Image Memory
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/comemo_lvlms_need_image_context_with_image_memory/](https://papernotes.org/ICML2025/multimodal_vlm/comemo_lvlms_need_image_context_with_image_memory/)  
 **会议**: ICML2025  
 **arXiv**: [2506.06279](https://arxiv.org/abs/2506.06279)  
 **代码**: [项目页](https://lalbj.github.io/projects/CoMemo/)  

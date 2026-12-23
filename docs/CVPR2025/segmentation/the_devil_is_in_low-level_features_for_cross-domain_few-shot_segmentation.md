@@ -13,8 +13,12 @@ tags:
   - "锐度感知最小化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/the_devil_is_in_low-level_features_for_cross-domain_few-shot_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil is in Low-Level Features for Cross-Domain Few-Shot Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/the_devil_is_in_low-level_features_for_cross-domain_few-shot_segmentation/](https://papernotes.org/CVPR2025/segmentation/the_devil_is_in_low-level_features_for_cross-domain_few-shot_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21150](https://arxiv.org/abs/2503.21150)  
 **代码**: 无  

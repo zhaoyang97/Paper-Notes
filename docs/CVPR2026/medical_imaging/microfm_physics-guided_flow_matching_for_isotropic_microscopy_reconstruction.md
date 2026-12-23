@@ -13,8 +13,12 @@ tags:
   - "隐式神经表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/microfm_physics-guided_flow_matching_for_isotropic_microscopy_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MicroFM: Physics-guided Flow Matching for Isotropic Microscopy Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/microfm_physics-guided_flow_matching_for_isotropic_microscopy_reconstruction/](https://papernotes.org/CVPR2026/medical_imaging/microfm_physics-guided_flow_matching_for_isotropic_microscopy_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhan_MicroFM_Physics-guided_Flow_Matching_for_Isotropic_Microscopy_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 无  

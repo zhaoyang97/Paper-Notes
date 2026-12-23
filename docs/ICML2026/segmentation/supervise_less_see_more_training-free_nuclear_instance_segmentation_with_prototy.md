@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/supervise_less_see_more_training-free_nuclear_instance_segmentation_with_prototy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPROUT: Supervise Less, See More — Training-free Nuclear Instance Segmentation with Prototype-Guided Prompting
 
+**网页版**: [https://papernotes.org/ICML2026/segmentation/supervise_less_see_more_training-free_nuclear_instance_segmentation_with_prototy/](https://papernotes.org/ICML2026/segmentation/supervise_less_see_more_training-free_nuclear_instance_segmentation_with_prototy/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.19953](https://arxiv.org/abs/2511.19953)  
 **代码**: https://github.com/Y-Research-SBU/SPROUT  

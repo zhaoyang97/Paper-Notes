@@ -13,8 +13,12 @@ tags:
   - "YOLOv10"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/lead-m3d_leveraging_asymmetric_distillation_for_real-time_monocular_3d_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeAD-M3D: Leveraging Asymmetric Distillation for Real-Time Monocular 3D Detection
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/lead-m3d_leveraging_asymmetric_distillation_for_real-time_monocular_3d_detection/](https://papernotes.org/ECCV2026/autonomous_driving/lead-m3d_leveraging_asymmetric_distillation_for_real-time_monocular_3d_detection/)  
 **会议**: ECCV 2026  
 **arXiv**: [2512.05663](https://arxiv.org/abs/2512.05663)  
 **代码**: [https://deepscenario.github.io/LeAD-M3D/](https://deepscenario.github.io/LeAD-M3D/)  

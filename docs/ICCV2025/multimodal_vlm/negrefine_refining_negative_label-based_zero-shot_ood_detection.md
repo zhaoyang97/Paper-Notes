@@ -13,8 +13,12 @@ tags:
   - "多标签匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/negrefine_refining_negative_label-based_zero-shot_ood_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NegRefine: Refining Negative Label-Based Zero-Shot OOD Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/negrefine_refining_negative_label-based_zero-shot_ood_detection/](https://papernotes.org/ICCV2025/multimodal_vlm/negrefine_refining_negative_label-based_zero-shot_ood_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.09795](https://arxiv.org/abs/2507.09795)  
 **代码**: [https://github.com/ah-ansari/NegRefine](https://github.com/ah-ansari/NegRefine)  

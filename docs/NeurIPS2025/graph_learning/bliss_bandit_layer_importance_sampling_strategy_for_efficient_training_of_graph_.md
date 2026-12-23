@@ -13,8 +13,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/bliss_bandit_layer_importance_sampling_strategy_for_efficient_training_of_graph_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BLISS: Bandit Layer Importance Sampling Strategy for Efficient Training of Graph Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/bliss_bandit_layer_importance_sampling_strategy_for_efficient_training_of_graph_/](https://papernotes.org/NeurIPS2025/graph_learning/bliss_bandit_layer_importance_sampling_strategy_for_efficient_training_of_graph_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.22388](https://arxiv.org/abs/2512.22388)  
 **代码**: [https://github.com/linhthi/BLISS-GNN](https://github.com/linhthi/BLISS-GNN)  

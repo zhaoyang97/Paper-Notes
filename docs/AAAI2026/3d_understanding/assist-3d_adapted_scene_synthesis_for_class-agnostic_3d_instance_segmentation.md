@@ -13,8 +13,12 @@ tags:
   - "LLM-guided layout"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/assist-3d_adapted_scene_synthesis_for_class-agnostic_3d_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASSIST-3D: Adapted Scene Synthesis for Class-Agnostic 3D Instance Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/assist-3d_adapted_scene_synthesis_for_class-agnostic_3d_instance_segmentation/](https://papernotes.org/AAAI2026/3d_understanding/assist-3d_adapted_scene_synthesis_for_class-agnostic_3d_instance_segmentation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.09364](https://arxiv.org/abs/2512.09364)  
 **代码**: 未开源  

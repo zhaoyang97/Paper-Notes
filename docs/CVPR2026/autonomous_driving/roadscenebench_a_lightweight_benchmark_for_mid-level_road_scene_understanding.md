@@ -13,8 +13,12 @@ tags:
   - "强化学习奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/roadscenebench_a_lightweight_benchmark_for_mid-level_road_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoadSceneBench: A Lightweight Benchmark for Mid-Level Road Scene Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/roadscenebench_a_lightweight_benchmark_for_mid-level_road_scene_understanding/](https://papernotes.org/CVPR2026/autonomous_driving/roadscenebench_a_lightweight_benchmark_for_mid-level_road_scene_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RoadSceneBench_A_Lightweight_Benchmark_for_Mid-Level_Road_Scene_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/XiyanLiu/RoadSceneBench  

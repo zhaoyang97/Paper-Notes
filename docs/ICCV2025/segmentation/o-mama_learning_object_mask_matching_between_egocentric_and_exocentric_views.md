@@ -13,8 +13,12 @@ tags:
   - "DINOv2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/o-mama_learning_object_mask_matching_between_egocentric_and_exocentric_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # O-MaMa: Learning Object Mask Matching between Egocentric and Exocentric Views
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/o-mama_learning_object_mask_matching_between_egocentric_and_exocentric_views/](https://papernotes.org/ICCV2025/segmentation/o-mama_learning_object_mask_matching_between_egocentric_and_exocentric_views/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.06026](https://arxiv.org/abs/2506.06026)  
 **代码**: [Maria-SanVil/O-MaMa](https://github.com/Maria-SanVil/O-MaMa)  

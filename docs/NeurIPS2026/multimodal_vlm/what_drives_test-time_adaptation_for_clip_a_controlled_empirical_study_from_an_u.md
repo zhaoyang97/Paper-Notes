@@ -12,8 +12,12 @@ tags:
   - "无监督代理信号"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Drives Test-Time Adaptation for CLIP? A Controlled Empirical Study from an Update Perspective
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/](https://papernotes.org/NeurIPS2026/multimodal_vlm/what_drives_test-time_adaptation_for_clip_a_controlled_empirical_study_from_an_u/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.14299](https://arxiv.org/abs/2606.14299)  
 **OpenReview**: [https://openreview.net/forum?id=jUrzOPgzZq](https://openreview.net/forum?id=jUrzOPgzZq)  

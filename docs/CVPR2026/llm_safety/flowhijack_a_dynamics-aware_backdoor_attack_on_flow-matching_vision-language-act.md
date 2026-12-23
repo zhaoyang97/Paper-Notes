@@ -13,8 +13,12 @@ tags:
   - "具身智能安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowHijack: A Dynamics-Aware Backdoor Attack on Flow-Matching Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/](https://papernotes.org/CVPR2026/llm_safety/flowhijack_a_dynamics-aware_backdoor_attack_on_flow-matching_vision-language-act/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_FlowHijack_A_Dynamics-Aware_Backdoor_Attack_on_Flow-Matching_Vision-Language-Action_Models_CVPR_2026_paper.html)  
 **代码**: 无  

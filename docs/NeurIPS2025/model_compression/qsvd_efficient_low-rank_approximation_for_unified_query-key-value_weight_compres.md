@@ -13,8 +13,12 @@ tags:
   - "低秩近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/qsvd_efficient_low-rank_approximation_for_unified_query-key-value_weight_compres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QSVD: Efficient Low-Rank Approximation for Unified Query-Key-Value Weight Compression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/qsvd_efficient_low-rank_approximation_for_unified_query-key-value_weight_compres/](https://papernotes.org/NeurIPS2025/model_compression/qsvd_efficient_low-rank_approximation_for_unified_query-key-value_weight_compres/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.16292](https://arxiv.org/abs/2510.16292)  
 **代码**: [https://github.com/SAI-Lab-NYU/QSVD](https://github.com/SAI-Lab-NYU/QSVD)  

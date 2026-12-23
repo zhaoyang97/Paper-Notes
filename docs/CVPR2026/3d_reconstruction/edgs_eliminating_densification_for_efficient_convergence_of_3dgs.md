@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/edgs_eliminating_densification_for_efficient_convergence_of_3dgs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDGS: Eliminating Densification for Efficient Convergence of 3DGS
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/edgs_eliminating_densification_for_efficient_convergence_of_3dgs/](https://papernotes.org/CVPR2026/3d_reconstruction/edgs_eliminating_densification_for_efficient_convergence_of_3dgs/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kotovenko_EDGS_Eliminating_Densification_for_Efficient_Convergence_of_3DGS_CVPR_2026_paper.html)  
 **代码**: https://compvis.github.io/EDGS （项目页）  

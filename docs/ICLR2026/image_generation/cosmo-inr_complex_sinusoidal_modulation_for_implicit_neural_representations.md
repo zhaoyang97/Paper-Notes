@@ -13,8 +13,12 @@ tags:
   - "复正弦调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/cosmo-inr_complex_sinusoidal_modulation_for_implicit_neural_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COSMO-INR: Complex Sinusoidal Modulation for Implicit Neural Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/cosmo-inr_complex_sinusoidal_modulation_for_implicit_neural_representations/](https://papernotes.org/ICLR2026/image_generation/cosmo-inr_complex_sinusoidal_modulation_for_implicit_neural_representations/)  
 **会议**: ICLR2026  
 **arXiv**: [2505.11640](https://arxiv.org/abs/2505.11640)  
 **代码**: 待确认  

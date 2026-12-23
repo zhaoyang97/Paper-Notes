@@ -13,8 +13,12 @@ tags:
   - "分类器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 机器遗忘的两个盲点：过度遗忘与原型重学习攻击
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/](https://papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.01318](https://arxiv.org/abs/2506.01318)  
 **代码**: 待确认  

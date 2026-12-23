@@ -13,8 +13,12 @@ tags:
   - "代码理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/coir_a_comprehensive_benchmark_for_code_information_retrieval_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoIR: A Comprehensive Benchmark for Code Information Retrieval Models
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/coir_a_comprehensive_benchmark_for_code_information_retrieval_models/](https://papernotes.org/ACL2025/information_retrieval/coir_a_comprehensive_benchmark_for_code_information_retrieval_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.02883](https://arxiv.org/abs/2407.02883)  
 **代码**: [https://github.com/CoIR-team/coir](https://github.com/CoIR-team/coir)  

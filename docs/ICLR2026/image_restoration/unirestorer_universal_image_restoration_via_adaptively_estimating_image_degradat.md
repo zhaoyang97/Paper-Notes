@@ -13,8 +13,12 @@ tags:
   - "鲁棒路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/unirestorer_universal_image_restoration_via_adaptively_estimating_image_degradat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniRestorer: Universal Image Restoration via Adaptively Estimating Image Degradation at Proper Granularity
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/unirestorer_universal_image_restoration_via_adaptively_estimating_image_degradat/](https://papernotes.org/ICLR2026/image_restoration/unirestorer_universal_image_restoration_via_adaptively_estimating_image_degradat/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nDrZow7fCF](https://openreview.net/forum?id=nDrZow7fCF)  
 **代码**: https://github.com/mrluin/UniRestorer  

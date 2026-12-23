@@ -13,8 +13,12 @@ tags:
   - "触觉数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/anytouch_2_general_optical_tactile_representation_learning_for_dynamic_tactile_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyTouch 2: General Optical Tactile Representation Learning For Dynamic Tactile Perception
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/anytouch_2_general_optical_tactile_representation_learning_for_dynamic_tactile_p/](https://papernotes.org/ICLR2026/robotics/anytouch_2_general_optical_tactile_representation_learning_for_dynamic_tactile_p/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.09617](https://arxiv.org/abs/2602.09617)  
 **代码**: [https://github.com/GeWu-Lab/AnyTouch2](https://github.com/GeWu-Lab/AnyTouch2)  

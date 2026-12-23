@@ -13,8 +13,12 @@ tags:
   - "文本到图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/layout-conditioned_autoregressive_text-to-image_generation_via_structured_maskin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layout-Conditioned Autoregressive Text-to-Image Generation via Structured Masking
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/layout-conditioned_autoregressive_text-to-image_generation_via_structured_maskin/](https://papernotes.org/ECCV2026/image_generation/layout-conditioned_autoregressive_text-to-image_generation_via_structured_maskin/)  
 **会议**: ECCV 2026  
 **arXiv**: [2509.12046](https://arxiv.org/abs/2509.12046)  
 **代码**: 无  

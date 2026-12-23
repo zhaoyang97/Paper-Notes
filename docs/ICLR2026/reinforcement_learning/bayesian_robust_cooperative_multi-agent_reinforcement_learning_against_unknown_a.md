@@ -13,8 +13,12 @@ tags:
   - "信念估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_robust_cooperative_multi-agent_reinforcement_learning_against_unknown_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Robust Cooperative Multi-Agent Reinforcement Learning Against Unknown Adversaries
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_robust_cooperative_multi-agent_reinforcement_learning_against_unknown_a/](https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_robust_cooperative_multi-agent_reinforcement_learning_against_unknown_a/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G3gm7QBeMc](https://openreview.net/forum?id=G3gm7QBeMc)  
 **代码**: https://github.com/kiarashkaz/BATPAL  

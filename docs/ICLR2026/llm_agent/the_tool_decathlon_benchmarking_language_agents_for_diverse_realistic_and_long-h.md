@@ -15,8 +15,12 @@ tags:
   - "执行式评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h/](https://papernotes.org/ICLR2026/llm_agent/the_tool_decathlon_benchmarking_language_agents_for_diverse_realistic_and_long-h/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.25726](https://arxiv.org/abs/2510.25726)  
 **代码**: 待确认 (基于 MCP 服务器)  

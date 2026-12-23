@@ -13,8 +13,12 @@ tags:
   - "控制变量梯度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eulerian Gaussian Splatting using Hashed Probability Pyramids
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/](https://papernotes.org/CVPR2026/3d_reconstruction/eulerian_gaussian_splatting_using_hashed_probability_pyramids/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.29136](https://arxiv.org/abs/2605.29136)  
 **代码**: 无（论文未提供）  

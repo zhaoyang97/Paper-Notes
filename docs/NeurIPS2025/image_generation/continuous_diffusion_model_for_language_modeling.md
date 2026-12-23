@@ -13,8 +13,12 @@ tags:
   - "language model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/continuous_diffusion_model_for_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Diffusion Model for Language Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/continuous_diffusion_model_for_language_modeling/](https://papernotes.org/NeurIPS2025/image_generation/continuous_diffusion_model_for_language_modeling/)  
 **会议**: NeurIPS2025  
 **arXiv**: [2502.11564](https://arxiv.org/abs/2502.11564)  
 **代码**: [GitHub](https://github.com/harryjo97/RDLM)  

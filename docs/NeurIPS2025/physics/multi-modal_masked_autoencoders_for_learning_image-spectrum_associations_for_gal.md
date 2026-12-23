@@ -13,8 +13,12 @@ tags:
   - "缺失模态学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/multi-modal_masked_autoencoders_for_learning_image-spectrum_associations_for_gal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Modal Masked Autoencoders for Learning Image-Spectrum Associations for Galaxy Evolution and Cosmology
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/multi-modal_masked_autoencoders_for_learning_image-spectrum_associations_for_gal/](https://papernotes.org/NeurIPS2025/physics/multi-modal_masked_autoencoders_for_learning_image-spectrum_associations_for_gal/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22527](https://arxiv.org/abs/2510.22527)  
 **代码**: 有（GitHub + 数据集 Zenodo）  

@@ -13,8 +13,12 @@ tags:
   - "Non-Dominant Language"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/shifcon_nondominant_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShifCon: Enhancing Non-Dominant Language Capabilities with a Shift-based Multilingual Contrastive Framework
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/shifcon_nondominant_language/](https://papernotes.org/ACL2025/multilingual_mt/shifcon_nondominant_language/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.19453](https://arxiv.org/abs/2410.19453)  
 **代码**: 无  

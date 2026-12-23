@@ -14,8 +14,12 @@ tags:
   - "特征图表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/generative_human_geometry_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Human Geometry Distribution
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/generative_human_geometry_distribution/](https://papernotes.org/ICLR2026/3d_generation/generative_human_geometry_distribution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YsQM7sQl0j](https://openreview.net/forum?id=YsQM7sQl0j)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "混淆策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/the_obfuscation_atlas_mapping_where_honesty_emerges_in_rlvr_with_deception_probe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/the_obfuscation_atlas_mapping_where_honesty_emerges_in_rlvr_with_deception_probe/](https://papernotes.org/ICML2026/reinforcement_learning/the_obfuscation_atlas_mapping_where_honesty_emerges_in_rlvr_with_deception_probe/)  
 **会议**: ICML 2026 Oral  
 **arXiv**: [2602.15515](https://arxiv.org/abs/2602.15515)  
 **代码**: 待确认 (作者声明 MBPP-Honeypot 环境与训练模型分别会在 GitHub / HuggingFace 上)  

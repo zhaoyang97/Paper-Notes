@@ -13,8 +13,12 @@ tags:
   - "自校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/antidote_a_unified_framework_for_mitigating_lvlm_hallucinations_in_counterfactua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Antidote: A Unified Framework for Mitigating LVLM Hallucinations in Counterfactual Presupposition and Object Perception
 
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/antidote_a_unified_framework_for_mitigating_lvlm_hallucinations_in_counterfactua/](https://papernotes.org/CVPR2025/hallucination/antidote_a_unified_framework_for_mitigating_lvlm_hallucinations_in_counterfactua/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.20468](https://arxiv.org/abs/2504.20468)  
 **代码**: 无  

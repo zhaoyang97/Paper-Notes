@@ -13,8 +13,12 @@ tags:
   - "表征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/echoworld_learning_motion-aware_world_models_for_echocardiography_probe_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoWorld: Learning Motion-Aware World Models for Echocardiography Probe Guidance
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/echoworld_learning_motion-aware_world_models_for_echocardiography_probe_guidance/](https://papernotes.org/CVPR2025/medical_imaging/echoworld_learning_motion-aware_world_models_for_echocardiography_probe_guidance/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.13065](https://arxiv.org/abs/2504.13065)  
 **代码**: [https://github.com/LeapLabTHU/EchoWorld](https://github.com/LeapLabTHU/EchoWorld)  

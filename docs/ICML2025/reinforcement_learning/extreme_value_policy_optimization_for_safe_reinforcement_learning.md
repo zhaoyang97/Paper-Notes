@@ -13,8 +13,12 @@ tags:
   - "经验回放优先级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/extreme_value_policy_optimization_for_safe_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extreme Value Policy Optimization for Safe Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/extreme_value_policy_optimization_for_safe_reinforcement_learning/](https://papernotes.org/ICML2025/reinforcement_learning/extreme_value_policy_optimization_for_safe_reinforcement_learning/)  
 **会议**: ICML2025  
 **arXiv**: [2601.12008](https://arxiv.org/abs/2601.12008)  
 **代码**: [ShiqingGao/EVO](https://github.com/ShiqingGao/EVO)  

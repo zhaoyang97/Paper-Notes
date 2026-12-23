@@ -13,8 +13,12 @@ tags:
   - "电影语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/stage_storyboard-anchored_generation_for_cinematic_multi-shot_narrative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAGE: Storyboard-Anchored Generation for Cinematic Multi-shot Narrative
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/stage_storyboard-anchored_generation_for_cinematic_multi-shot_narrative/](https://papernotes.org/CVPR2026/video_generation/stage_storyboard-anchored_generation_for_cinematic_multi-shot_narrative/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_STAGE_Storyboard-Anchored_Generation_for_Cinematic_Multi-shot_Narrative_CVPR_2026_paper.html)  
 **代码**: 待开源（论文称 code/dataset 将在录用后公开）  

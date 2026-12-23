@@ -13,8 +13,12 @@ tags:
   - "扩散模型反转"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/aicomposer_any_style_and_content_image_composition_via_feature_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIComposer: Any Style and Content Image Composition via Feature Integration
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/aicomposer_any_style_and_content_image_composition_via_feature_integration/](https://papernotes.org/ICCV2025/image_generation/aicomposer_any_style_and_content_image_composition_via_feature_integration/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.20721](https://arxiv.org/abs/2507.20721)  
 **代码**: [https://github.com/sherlhw/AIComposer](https://github.com/sherlhw/AIComposer)  

@@ -13,8 +13,12 @@ tags:
   - "幻觉抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/paying_more_attention_to_visual_tokens_in_self-evolving_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Paying More Attention to Visual Tokens in Self-Evolving Large Multimodal Models
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/paying_more_attention_to_visual_tokens_in_self-evolving_large_multimodal_models/](https://papernotes.org/ECCV2026/vlm_efficiency/paying_more_attention_to_visual_tokens_in_self-evolving_large_multimodal_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.27373](https://arxiv.org/abs/2606.27373)  
 **代码**: [github.com/mbzuai-oryx/VISE](https://github.com/mbzuai-oryx/VISE)  

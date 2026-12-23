@@ -13,8 +13,12 @@ tags:
   - "动态权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/dto-kd_dynamic_trade-off_optimization_for_effective_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DTO-KD: Dynamic Trade-off Optimization for Effective Knowledge Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/dto-kd_dynamic_trade-off_optimization_for_effective_knowledge_distillation/](https://papernotes.org/ICLR2026/model_compression/dto-kd_dynamic_trade-off_optimization_for_effective_knowledge_distillation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QMItTyQW92](https://openreview.net/forum?id=QMItTyQW92)  
 **代码**: 待确认  

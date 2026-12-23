@@ -13,8 +13,12 @@ tags:
   - "Bezier曲线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/3drawagent_teaching_llm_to_draw_in_3d_with_early_contrastive_experience/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DrawAgent: Teaching LLM to Draw in 3D with Early Contrastive Experience
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/3drawagent_teaching_llm_to_draw_in_3d_with_early_contrastive_experience/](https://papernotes.org/CVPR2026/3d_generation/3drawagent_teaching_llm_to_draw_in_3d_with_early_contrastive_experience/)  
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2604.08042](https://arxiv.org/abs/2604.08042)  
 **代码**: 无（基于LLM API）  

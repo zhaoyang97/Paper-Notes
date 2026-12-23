@@ -14,8 +14,12 @@ tags:
   - "lossless compression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mmar_towards_lossless_multi-modal_auto-regressive_probabilistic_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMAR: Towards Lossless Multi-Modal Auto-Regressive Probabilistic Modeling
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mmar_towards_lossless_multi-modal_auto-regressive_probabilistic_modeling/](https://papernotes.org/CVPR2025/image_generation/mmar_towards_lossless_multi-modal_auto-regressive_probabilistic_modeling/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.10798](https://arxiv.org/abs/2410.10798)  
 **代码**: [GitHub](https://github.com/ydcUstc/MMAR)  

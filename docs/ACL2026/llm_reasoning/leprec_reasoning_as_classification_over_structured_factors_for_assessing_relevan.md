@@ -13,8 +13,12 @@ tags:
   - "结构化因子分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/leprec_reasoning_as_classification_over_structured_factors_for_assessing_relevan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LePREC: Reasoning as Classification over Structured Factors for Assessing Relevance of Legal Issues
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/leprec_reasoning_as_classification_over_structured_factors_for_assessing_relevan/](https://papernotes.org/ACL2026/llm_reasoning/leprec_reasoning_as_classification_over_structured_factors_for_assessing_relevan/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.19464](https://arxiv.org/abs/2604.19464)  
 **代码**: 无  

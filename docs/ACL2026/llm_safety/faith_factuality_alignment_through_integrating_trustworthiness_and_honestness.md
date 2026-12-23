@@ -13,8 +13,12 @@ tags:
   - "检索增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/faith_factuality_alignment_through_integrating_trustworthiness_and_honestness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAITH: Factuality Alignment through Integrating Trustworthiness and Honestness
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/faith_factuality_alignment_through_integrating_trustworthiness_and_honestness/](https://papernotes.org/ACL2026/llm_safety/faith_factuality_alignment_through_integrating_trustworthiness_and_honestness/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.10189](https://arxiv.org/abs/2604.10189)  
 **代码**: [https://github.com/xndong/FAITH](https://github.com/xndong/FAITH)  

@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/forge_continual_learning_for_fmri_based_brain_disorder_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Learning for fMRI-Based Brain Disorder Diagnosis via Functional Connectivity Matrices Generative Replay
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/forge_continual_learning_for_fmri_based_brain_disorder_diagnosis/](https://papernotes.org/CVPR2026/medical_imaging/forge_continual_learning_for_fmri_based_brain_disorder_diagnosis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.14259](https://arxiv.org/abs/2604.14259)  
 **代码**: [github.com/4me808/FORGE](https://github.com/4me808/FORGE)  

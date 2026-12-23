@@ -13,8 +13,12 @@ tags:
   - "宏块级控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/rl-rc-dot_a_block-level_rl_agent_for_task-aware_video_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL-RC-DoT: A Block-level RL Agent for Task-Aware Video Compression
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/rl-rc-dot_a_block-level_rl_agent_for_task-aware_video_compression/](https://papernotes.org/CVPR2025/llm_agent/rl-rc-dot_a_block-level_rl_agent_for_task-aware_video_compression/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.12216](https://arxiv.org/abs/2501.12216)  
 **代码**: 待确认  

@@ -14,8 +14,12 @@ tags:
   - "任务无关表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/beyond_hearing_learning_task-agnostic_exg_representations_from_earphones_via_phy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Hearing: Learning Task-Agnostic ExG Representations from Earphones via Physiology-Informed Tokenization
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/beyond_hearing_learning_task-agnostic_exg_representations_from_earphones_via_phy/](https://papernotes.org/ICLR2026/self_supervised/beyond_hearing_learning_task-agnostic_exg_representations_from_earphones_via_phy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=s79tJrxDmt](https://openreview.net/forum?id=s79tJrxDmt)  
 **代码**: 待确认  

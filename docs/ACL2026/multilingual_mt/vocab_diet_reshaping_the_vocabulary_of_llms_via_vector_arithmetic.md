@@ -13,8 +13,12 @@ tags:
   - "多语言覆盖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/vocab_diet_reshaping_the_vocabulary_of_llms_via_vector_arithmetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vocab Diet: Reshaping the Vocabulary of LLMs via Vector Arithmetic
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/vocab_diet_reshaping_the_vocabulary_of_llms_via_vector_arithmetic/](https://papernotes.org/ACL2026/multilingual_mt/vocab_diet_reshaping_the_vocabulary_of_llms_via_vector_arithmetic/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.17001](https://arxiv.org/abs/2510.17001)  
 **代码**: [GitHub](https://vocabdiet.github.io)  

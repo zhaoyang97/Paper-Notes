@@ -13,8 +13,12 @@ tags:
   - "文本到图像扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/verbdiff_text-only_diffusion_models_with_enhanced_interaction_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VerbDiff: Text-Only Diffusion Models with Enhanced Interaction Awareness
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/verbdiff_text-only_diffusion_models_with_enhanced_interaction_awareness/](https://papernotes.org/CVPR2025/image_generation/verbdiff_text-only_diffusion_models_with_enhanced_interaction_awareness/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16406](https://arxiv.org/abs/2503.16406)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/foundry_distilling_3d_foundation_models_for_the_edge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundry: Distilling 3D Foundation Models for the Edge
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/foundry_distilling_3d_foundation_models_for_the_edge/](https://papernotes.org/CVPR2026/model_compression/foundry_distilling_3d_foundation_models_for_the_edge/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.20721](https://arxiv.org/abs/2511.20721)  
 **代码**: 无  

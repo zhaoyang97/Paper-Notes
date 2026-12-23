@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/geometric_constraints_for_small_language_models_to_understand_and_expand_scienti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Constraints for Small Language Models to Understand and Expand Scientific Taxonomies
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/geometric_constraints_for_small_language_models_to_understand_and_expand_scienti/](https://papernotes.org/ICLR2026/graph_learning/geometric_constraints_for_small_language_models_to_understand_and_expand_scienti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FI075FwAnb](https://openreview.net/forum?id=FI075FwAnb)  
 **代码**: [https://github.com/LiriFang/SS-Mono](https://github.com/LiriFang/SS-Mono)  

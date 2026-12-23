@@ -13,8 +13,12 @@ tags:
   - "自我改进"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/improving_model_alignment_through_collective_intelligence_of_open-source_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Model Alignment through Collective Intelligence of Open-Source LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/improving_model_alignment_through_collective_intelligence_of_open-source_llms/](https://papernotes.org/ICML2025/llm_alignment/improving_model_alignment_through_collective_intelligence_of_open-source_llms/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.03059](https://arxiv.org/abs/2505.03059)  
 **代码**: 即将发布  

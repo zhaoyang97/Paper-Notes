@@ -13,8 +13,12 @@ tags:
   - "knowledge boundary"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/thinker_training_llms_in_hierarchical_thinking_for_deep_search_via_multi-turn_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinker: Training LLMs in Hierarchical Thinking for Deep Search via Multi-Turn Interaction
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/thinker_training_llms_in_hierarchical_thinking_for_deep_search_via_multi-turn_in/](https://papernotes.org/AAAI2026/reinforcement_learning/thinker_training_llms_in_hierarchical_thinking_for_deep_search_via_multi-turn_in/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.07943](https://arxiv.org/abs/2511.07943)  
 **代码**: [OpenSPG/KAG-Thinker](https://github.com/OpenSPG/KAG-Thinker)  

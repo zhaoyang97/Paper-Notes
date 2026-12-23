@@ -13,8 +13,12 @@ tags:
   - "即插即用模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/interactive_episodic_memory_with_user_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive Episodic Memory with User Feedback
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/interactive_episodic_memory_with_user_feedback/](https://papernotes.org/CVPR2026/multimodal_vlm/interactive_episodic_memory_with_user_feedback/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.24893](https://arxiv.org/abs/2604.24893)  
 **代码**: https://nsubedi11.github.io/refocus (项目主页)  

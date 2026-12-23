@@ -13,8 +13,12 @@ tags:
   - "残差预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/arche_autoregressive_residual_compression_with_hyperprior_and_excitation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARCHE: Autoregressive Residual Compression with Hyperprior and Excitation
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/arche_autoregressive_residual_compression_with_hyperprior_and_excitation/](https://papernotes.org/CVPR2025/model_compression/arche_autoregressive_residual_compression_with_hyperprior_and_excitation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.10188](https://arxiv.org/abs/2603.10188)  
 **代码**: [sof-il/ARCHE](https://github.com/sof-il/ARCHE)  

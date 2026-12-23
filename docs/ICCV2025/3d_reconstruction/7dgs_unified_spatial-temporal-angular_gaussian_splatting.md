@@ -13,8 +13,12 @@ tags:
   - "新视图合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/7dgs_unified_spatial-temporal-angular_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 7DGS: Unified Spatial-Temporal-Angular Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/7dgs_unified_spatial-temporal-angular_gaussian_splatting/](https://papernotes.org/ICCV2025/3d_reconstruction/7dgs_unified_spatial-temporal-angular_gaussian_splatting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07946](https://arxiv.org/abs/2503.07946)  
 **代码**: [https://gaozhongpai.github.io/7dgs/](https://gaozhongpai.github.io/7dgs/) (项目页)  

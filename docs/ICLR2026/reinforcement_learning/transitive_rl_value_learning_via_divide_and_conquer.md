@@ -13,8 +13,12 @@ tags:
   - "三角不等式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/transitive_rl_value_learning_via_divide_and_conquer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transitive RL: Value Learning via Divide and Conquer
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/transitive_rl_value_learning_via_divide_and_conquer/](https://papernotes.org/ICLR2026/reinforcement_learning/transitive_rl_value_learning_via_divide_and_conquer/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.22512](https://arxiv.org/abs/2510.22512)  
 **代码**: 无  

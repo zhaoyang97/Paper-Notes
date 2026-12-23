@@ -12,8 +12,12 @@ tags:
   - "角色一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/locot2v-bench_benchmarking_long-form_and_complex_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LocoT2V-Bench: Benchmarking Long-form and Complex Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/locot2v-bench_benchmarking_long-form_and_complex_text-to-video_generation/](https://papernotes.org/ICML2026/video_generation/locot2v-bench_benchmarking_long-form_and_complex_text-to-video_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.26412](https://arxiv.org/abs/2510.26412)  
 **代码**: 待确认  

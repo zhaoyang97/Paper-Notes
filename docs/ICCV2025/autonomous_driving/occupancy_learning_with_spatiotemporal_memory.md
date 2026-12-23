@@ -12,8 +12,12 @@ tags:
   - "uncertainty awareness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/occupancy_learning_with_spatiotemporal_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Occupancy Learning with Spatiotemporal Memory
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/occupancy_learning_with_spatiotemporal_memory/](https://papernotes.org/ICCV2025/autonomous_driving/occupancy_learning_with_spatiotemporal_memory/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.04705](https://arxiv.org/abs/2508.04705)  
 **代码**: [https://github.com/matthew-leng/ST-Occ](https://github.com/matthew-leng/ST-Occ)  

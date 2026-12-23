@@ -13,8 +13,12 @@ tags:
   - "指代分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/patch-as-decodable-token_towards_unified_multi-modal_vision_tasks_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Patch-as-Decodable-Token: Towards Unified Multi-Modal Vision Tasks in MLLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/patch-as-decodable-token_towards_unified_multi-modal_vision_tasks_in_mllms/](https://papernotes.org/ICLR2026/multimodal_vlm/patch-as-decodable-token_towards_unified_multi-modal_vision_tasks_in_mllms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xF0Dcmvsl0](https://openreview.net/forum?id=xF0Dcmvsl0)  
 **代码**: https://github.com/Gorilla-Lab-SCUT/PaDT  

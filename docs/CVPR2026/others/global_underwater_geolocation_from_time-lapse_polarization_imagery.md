@@ -12,8 +12,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/global_underwater_geolocation_from_time-lapse_polarization_imagery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Underwater Geolocation from Time-Lapse Polarization Imagery
 
+**网页版**: [https://papernotes.org/CVPR2026/others/global_underwater_geolocation_from_time-lapse_polarization_imagery/](https://papernotes.org/CVPR2026/others/global_underwater_geolocation_from_time-lapse_polarization_imagery/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Aghajanzadeh_Global_Underwater_Geolocation_from_Time-Lapse_Polarization_Imagery_CVPR_2026_paper.html)  
 **代码**: 无（论文称将释出新基准数据集）  

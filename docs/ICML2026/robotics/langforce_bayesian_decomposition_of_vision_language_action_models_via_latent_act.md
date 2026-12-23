@@ -13,8 +13,12 @@ tags:
   - "点互信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/langforce_bayesian_decomposition_of_vision_language_action_models_via_latent_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangForce: Bayesian Decomposition of Vision-Language-Action Models via Latent Action Queries
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/langforce_bayesian_decomposition_of_vision_language_action_models_via_latent_act/](https://papernotes.org/ICML2026/robotics/langforce_bayesian_decomposition_of_vision_language_action_models_via_latent_act/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.15197](https://arxiv.org/abs/2601.15197)  
 **代码**: 论文末尾标注 "Code and videos are available"，实际仓库未给出 URL  

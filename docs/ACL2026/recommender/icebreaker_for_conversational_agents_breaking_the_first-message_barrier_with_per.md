@@ -13,8 +13,12 @@ tags:
   - "冷启动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IceBreaker for Conversational Agents: Breaking the First-Message Barrier with Personalized Starters
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per/](https://papernotes.org/ACL2026/recommender/icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18375](https://arxiv.org/abs/2604.18375)  
 **代码**: 无（工业部署系统）  

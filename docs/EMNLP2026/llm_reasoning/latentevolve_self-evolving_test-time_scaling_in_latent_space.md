@@ -13,8 +13,12 @@ tags:
   - "经验回放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LatentEvolve: Self-Evolving Test-Time Scaling in Latent Space
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/](https://papernotes.org/EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1263/)  
 **代码**: [https://github.com/jins7/LatentEvolve](https://github.com/jins7/LatentEvolve)  

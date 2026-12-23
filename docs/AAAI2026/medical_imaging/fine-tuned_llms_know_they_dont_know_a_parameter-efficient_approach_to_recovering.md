@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/fine-tuned_llms_know_they_dont_know_a_parameter-efficient_approach_to_recovering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Tuned LLMs Know They Don't Know: A Parameter-Efficient Approach to Recovering Honesty
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/fine-tuned_llms_know_they_dont_know_a_parameter-efficient_approach_to_recovering/](https://papernotes.org/AAAI2026/medical_imaging/fine-tuned_llms_know_they_dont_know_a_parameter-efficient_approach_to_recovering/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12991](https://arxiv.org/abs/2511.12991)  
 **代码**: 无  

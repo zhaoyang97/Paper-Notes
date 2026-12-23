@@ -13,8 +13,12 @@ tags:
   - "高斯混合模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/graph_learning/pasta_part-aware_sketch-to-3d_shape_generation_with_text-aligned_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PASTA: Part-Aware Sketch-to-3D Shape Generation with Text-Aligned Prior
 
+**网页版**: [https://papernotes.org/ICCV2025/graph_learning/pasta_part-aware_sketch-to-3d_shape_generation_with_text-aligned_prior/](https://papernotes.org/ICCV2025/graph_learning/pasta_part-aware_sketch-to-3d_shape_generation_with_text-aligned_prior/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.12834](https://arxiv.org/abs/2503.12834)  
 **代码**: 无  

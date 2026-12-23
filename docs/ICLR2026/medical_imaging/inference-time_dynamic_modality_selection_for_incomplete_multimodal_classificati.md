@@ -13,8 +13,12 @@ tags:
   - "discarding-imputation dilemma"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/inference-time_dynamic_modality_selection_for_incomplete_multimodal_classificati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Dynamic Modality Selection for Incomplete Multimodal Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/inference-time_dynamic_modality_selection_for_incomplete_multimodal_classificati/](https://papernotes.org/ICLR2026/medical_imaging/inference-time_dynamic_modality_selection_for_incomplete_multimodal_classificati/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.22853](https://arxiv.org/abs/2601.22853)  
 **代码**: [GitHub](https://github.com/siyi-wind/DyMo)  

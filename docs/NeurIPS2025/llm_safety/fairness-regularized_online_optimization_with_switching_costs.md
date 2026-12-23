@@ -13,8 +13,12 @@ tags:
   - "Mirror Descent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fairness-Regularized Online Optimization with Switching Costs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/](https://papernotes.org/NeurIPS2025/llm_safety/fairness-regularized_online_optimization_with_switching_costs/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.11131](https://arxiv.org/abs/2512.11131)  
 **代码**: 无  

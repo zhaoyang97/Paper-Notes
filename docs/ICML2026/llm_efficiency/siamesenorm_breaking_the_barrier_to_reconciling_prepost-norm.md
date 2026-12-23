@@ -13,8 +13,12 @@ tags:
   - "训练稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/siamesenorm_breaking_the_barrier_to_reconciling_prepost-norm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SiameseNorm: Breaking the Barrier to Reconciling Pre/Post-Norm
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/siamesenorm_breaking_the_barrier_to_reconciling_prepost-norm/](https://papernotes.org/ICML2026/llm_efficiency/siamesenorm_breaking_the_barrier_to_reconciling_prepost-norm/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.08064](https://arxiv.org/abs/2602.08064)  
 **代码**: https://github.com/Qwen-Applications/SiameseNorm  

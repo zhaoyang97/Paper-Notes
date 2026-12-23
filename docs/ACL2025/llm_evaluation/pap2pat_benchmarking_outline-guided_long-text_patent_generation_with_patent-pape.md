@@ -13,8 +13,12 @@ tags:
   - "分块生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/pap2pat_benchmarking_outline-guided_long-text_patent_generation_with_patent-pape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pap2Pat: Benchmarking Outline-Guided Long-Text Patent Generation with Patent-Paper Pairs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/pap2pat_benchmarking_outline-guided_long-text_patent_generation_with_patent-pape/](https://papernotes.org/ACL2025/llm_evaluation/pap2pat_benchmarking_outline-guided_long-text_patent_generation_with_patent-pape/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.07009](https://arxiv.org/abs/2410.07009)  
 **代码**: [有](https://github.com/boschresearch/Pap2Pat)  

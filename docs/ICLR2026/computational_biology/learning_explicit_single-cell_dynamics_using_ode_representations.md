@@ -14,8 +14,12 @@ tags:
   - "机制神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/learning_explicit_single-cell_dynamics_using_ode_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Explicit Single-Cell Dynamics Using ODE Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/learning_explicit_single-cell_dynamics_using_ode_representations/](https://papernotes.org/ICLR2026/computational_biology/learning_explicit_single-cell_dynamics_using_ode_representations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DzSNH5APPl](https://openreview.net/forum?id=DzSNH5APPl)  
 **代码**: [github.com/czi-ai/cell-mnn](https://github.com/czi-ai/cell-mnn)  

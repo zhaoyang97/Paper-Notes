@@ -13,8 +13,12 @@ tags:
   - "区域识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/wow-seg_a_word-free_open_world_segmentation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WOW-Seg: A Word-Free Open World Segmentation Model
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/wow-seg_a_word-free_open_world_segmentation_model/](https://papernotes.org/ICLR2026/segmentation/wow-seg_a_word-free_open_world_segmentation_model/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/)（ICLR 2026 录用论文，arXiv 号待补，⚠️ 以原文为准）  
 **代码**: https://github.com/AAwcAA/WOW-Seg-Meta  

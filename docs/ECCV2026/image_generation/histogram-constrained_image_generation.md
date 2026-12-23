@@ -13,8 +13,12 @@ tags:
   - "信息嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/histogram-constrained_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Histogram-constrained Image Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/histogram-constrained_image_generation/](https://papernotes.org/ECCV2026/image_generation/histogram-constrained_image_generation/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.31683](https://arxiv.org/abs/2606.31683)  
 **代码**: 无（项目页面 [https://maps-research.github.io/hig/](https://maps-research.github.io/hig/)）  

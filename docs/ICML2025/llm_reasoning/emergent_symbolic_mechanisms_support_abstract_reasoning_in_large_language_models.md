@@ -13,8 +13,12 @@ tags:
   - "LLM内部机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/emergent_symbolic_mechanisms_support_abstract_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent Symbolic Mechanisms Support Abstract Reasoning in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/emergent_symbolic_mechanisms_support_abstract_reasoning_in_large_language_models/](https://papernotes.org/ICML2025/llm_reasoning/emergent_symbolic_mechanisms_support_abstract_reasoning_in_large_language_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.20332](https://arxiv.org/abs/2502.20332)  
 **代码**: 无  

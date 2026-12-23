@@ -13,8 +13,12 @@ tags:
   - "公平性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/synthia_scalable_grounded_persona_generation_from_social_media_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthia: Scalable Grounded Persona Generation from Social Media Data
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/synthia_scalable_grounded_persona_generation_from_social_media_data/](https://papernotes.org/ACL2026/social_computing/synthia_scalable_grounded_persona_generation_from_social_media_data/)  
 **会议**: ACL 2026  
 **arXiv**: [2507.14922](https://arxiv.org/abs/2507.14922)  
 **代码**: 无  

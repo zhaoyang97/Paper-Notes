@@ -12,8 +12,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/from_biased_chatbots_to_biased_agents_examining_role_assignment_effects_on_llm_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Biased Chatbots to Biased Agents: Examining Role Assignment Effects on LLM Agent Robustness
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/from_biased_chatbots_to_biased_agents_examining_role_assignment_effects_on_llm_a/](https://papernotes.org/AAAI2026/llm_agent/from_biased_chatbots_to_biased_agents_examining_role_assignment_effects_on_llm_a/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.12285](https://arxiv.org/abs/2602.12285)  
 **代码**: 无  

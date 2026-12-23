@@ -13,8 +13,12 @@ tags:
   - "幻觉缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/purging_the_gray_zone_latent-geometric_denoising_for_precise_knowledge_boundary_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Purging the Gray Zone: Latent-Geometric Denoising for Precise Knowledge Boundary Awareness
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/purging_the_gray_zone_latent-geometric_denoising_for_precise_knowledge_boundary_/](https://papernotes.org/ACL2026/llm_safety/purging_the_gray_zone_latent-geometric_denoising_for_precise_knowledge_boundary_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.14324](https://arxiv.org/abs/2604.14324)  
 **代码**: [GitHub](https://github.com/Notbesidemoon/GeoDe)  

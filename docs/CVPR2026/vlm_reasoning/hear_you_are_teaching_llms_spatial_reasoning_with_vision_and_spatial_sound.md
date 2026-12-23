@@ -13,8 +13,12 @@ tags:
   - "声源定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/hear_you_are_teaching_llms_spatial_reasoning_with_vision_and_spatial_sound/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hear you are: Teaching LLMs Spatial Reasoning with Vision and Spatial Sound
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/hear_you_are_teaching_llms_spatial_reasoning_with_vision_and_spatial_sound/](https://papernotes.org/CVPR2026/vlm_reasoning/hear_you_are_teaching_llms_spatial_reasoning_with_vision_and_spatial_sound/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ryu_Hear_you_are_Teaching_LLMs_Spatial_Reasoning_with_Vision_and_CVPR_2026_paper.html)  
 **代码**: 无（作者称将开源数据集与训练代码）  

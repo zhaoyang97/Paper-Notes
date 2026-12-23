@@ -13,8 +13,12 @@ tags:
   - "位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/relational_graph_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relational Graph Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/relational_graph_transformer/](https://papernotes.org/ICLR2026/graph_learning/relational_graph_transformer/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.10960](https://arxiv.org/abs/2505.10960)  
 **代码**: [GitHub](https://github.com/snap-stanford/relgt)  

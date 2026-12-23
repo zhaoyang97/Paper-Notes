@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/forget-it-all_multi-concept_machine_unlearning_via_concept-aware_neuron_masking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forget-It-All: Multi-Concept Machine Unlearning via Concept-Aware Neuron Masking
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/forget-it-all_multi-concept_machine_unlearning_via_concept-aware_neuron_masking/](https://papernotes.org/ICML2026/image_generation/forget-it-all_multi-concept_machine_unlearning_via_concept-aware_neuron_masking/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.06163](https://arxiv.org/abs/2601.06163)  
 **代码**: https://github.com/kaiyuan02415/Forget-It-All (有)  

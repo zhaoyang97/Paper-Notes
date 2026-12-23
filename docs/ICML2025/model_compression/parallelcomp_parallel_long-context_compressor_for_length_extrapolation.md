@@ -12,8 +12,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/parallelcomp_parallel_long-context_compressor_for_length_extrapolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParallelComp: Parallel Long-Context Compressor for Length Extrapolation
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/parallelcomp_parallel_long-context_compressor_for_length_extrapolation/](https://papernotes.org/ICML2025/model_compression/parallelcomp_parallel_long-context_compressor_for_length_extrapolation/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.14317](https://arxiv.org/abs/2502.14317)  
 **代码**: [GitHub](https://github.com/menik1126/ParallelComp)  

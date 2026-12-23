@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/more-stem_long-short_memory_recall_and_spatio-temporal_consistency_model_for_que/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MORE-STEM: Long-Short MemOry REcall and Spatio-TEmporal Consistency Model for Query-Driven 3D/4D Point Cloud Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/more-stem_long-short_memory_recall_and_spatio-temporal_consistency_model_for_que/](https://papernotes.org/CVPR2026/3d_understanding/more-stem_long-short_memory_recall_and_spatio-temporal_consistency_model_for_que/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MORE-STEM_Long-Short_MemOry_REcall_and_Spatio-TEmporal_Consistency_Model_for_Query-Driven_CVPR_2026_paper.html)  
 **代码**: 无（未公开）  

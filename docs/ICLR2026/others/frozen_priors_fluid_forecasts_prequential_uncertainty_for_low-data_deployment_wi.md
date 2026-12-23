@@ -13,8 +13,12 @@ tags:
   - "Dirichlet 收缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/frozen_priors_fluid_forecasts_prequential_uncertainty_for_low-data_deployment_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frozen Priors, Fluid Forecasts: Prequential Uncertainty for Low-Data Deployment with Pretrained Generative Models
 
+**网页版**: [https://papernotes.org/ICLR2026/others/frozen_priors_fluid_forecasts_prequential_uncertainty_for_low-data_deployment_wi/](https://papernotes.org/ICLR2026/others/frozen_priors_fluid_forecasts_prequential_uncertainty_for_low-data_deployment_wi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3FCHmUPmhe](https://openreview.net/forum?id=3FCHmUPmhe)  
 **代码**: [https://github.com/Aalto-QuML/Prequential](https://github.com/Aalto-QuML/Prequential)  

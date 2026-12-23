@@ -13,8 +13,12 @@ tags:
   - "DUSt3R"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/d2ust3r_enhancing_3d_reconstruction_for_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D$^2$USt3R: Enhancing 3D Reconstruction for Dynamic Scenes
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/d2ust3r_enhancing_3d_reconstruction_for_dynamic_scenes/](https://papernotes.org/NeurIPS2025/3d_reconstruction/d2ust3r_enhancing_3d_reconstruction_for_dynamic_scenes/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2504.06264](https://arxiv.org/abs/2504.06264)  
 **代码**: [cvlab-kaist/DDUSt3R](https://cvlab-kaist.github.io/DDUSt3R)  

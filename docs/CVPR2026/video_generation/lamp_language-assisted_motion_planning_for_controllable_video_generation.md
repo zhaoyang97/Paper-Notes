@@ -12,8 +12,12 @@ tags:
   - "电影摄影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/lamp_language-assisted_motion_planning_for_controllable_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LAMP: Language-Assisted Motion Planning for Controllable Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/lamp_language-assisted_motion_planning_for_controllable_video_generation/](https://papernotes.org/CVPR2026/video_generation/lamp_language-assisted_motion_planning_for_controllable_video_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.03619](https://arxiv.org/abs/2512.03619)  
 **代码**: [项目主页](https://cyberiada.github.io/LAMP/)  

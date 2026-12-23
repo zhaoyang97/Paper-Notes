@@ -13,8 +13,12 @@ tags:
   - "通信效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/multiplayer_federated_learning_reaching_equilibrium_with_less_communication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiplayer Federated Learning: Reaching Equilibrium with Less Communication
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/multiplayer_federated_learning_reaching_equilibrium_with_less_communication/](https://papernotes.org/NeurIPS2025/optimization/multiplayer_federated_learning_reaching_equilibrium_with_less_communication/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.08263](https://arxiv.org/abs/2501.08263)  
 **代码**: 无  

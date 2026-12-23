@@ -12,8 +12,12 @@ tags:
   - "density-connectivity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/internal_evaluation_of_density-based_clusterings_with_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Internal Evaluation of Density-Based Clusterings with Noise
 
+**网页版**: [https://papernotes.org/ICLR2026/others/internal_evaluation_of_density-based_clusterings_with_noise/](https://papernotes.org/ICLR2026/others/internal_evaluation_of_density-based_clusterings_with_noise/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=izbBFuHtAX](https://openreview.net/forum?id=izbBFuHtAX)  
 **代码**: https://github.com/pasiweber/DISCO  

@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/cmi-rewardbench_evaluating_music_reward_models_with_compositional_multimodal_ins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMI-RewardBench: Evaluating Music Reward Models with Compositional Multimodal Instruction
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/cmi-rewardbench_evaluating_music_reward_models_with_compositional_multimodal_ins/](https://papernotes.org/ICML2026/audio_speech/cmi-rewardbench_evaluating_music_reward_models_with_compositional_multimodal_ins/)  
 **会议**: ICML2026  
 **arXiv**: [2603.00610](https://arxiv.org/abs/2603.00610)  
 **代码**: 有（GitHub，论文称 Code is available；模型权重 CMI-RM、数据集 CMI-Pref / CMI-Pref-Pseudo 均开源）  

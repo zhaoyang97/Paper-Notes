@@ -13,8 +13,12 @@ tags:
   - "反例引导合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Structurally Terminating Indexical Policies with LLMs
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/](https://papernotes.org/AAAI2027/llm_reasoning/learning_structurally_terminating_indexical_policies_with_llms/)  
 **会议**: AAAI 2027（作者自报，未独立核实）  
 **arXiv**: [2612.08894](https://arxiv.org/abs/2612.08894)  
 **代码**: [https://doi.org/10.5281/zenodo.24784529](https://doi.org/10.5281/zenodo.24784529)  

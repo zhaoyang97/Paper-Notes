@@ -13,8 +13,12 @@ tags:
   - "跨分支监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/fantasyworld_geometry-consistent_world_modeling_via_unified_video_and_3d_predict/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FantasyWorld: Geometry-Consistent World Modeling via Unified Video and 3D Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/fantasyworld_geometry-consistent_world_modeling_via_unified_video_and_3d_predict/](https://papernotes.org/ICLR2026/video_generation/fantasyworld_geometry-consistent_world_modeling_via_unified_video_and_3d_predict/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3q9vHEqsNx](https://openreview.net/forum?id=3q9vHEqsNx)  
 **论文**: [Project Page](https://fantasy-amap.github.io/fantasy-world/)  

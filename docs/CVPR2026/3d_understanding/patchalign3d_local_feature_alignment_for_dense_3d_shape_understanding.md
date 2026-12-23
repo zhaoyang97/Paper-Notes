@@ -13,8 +13,12 @@ tags:
   - "多正样本对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PatchAlign3D: Local Feature Alignment for Dense 3D Shape Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/](https://papernotes.org/CVPR2026/3d_understanding/patchalign3d_local_feature_alignment_for_dense_3d_shape_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hadgi_PatchAlign3D_Local_Feature_Alignment_for_Dense_3D_Shape_Understanding_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 souhail-hadgi.github.io/patchalign3dsite）  

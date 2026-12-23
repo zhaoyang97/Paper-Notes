@@ -12,8 +12,12 @@ tags:
   - "双路评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/chunkingvdr_bridging_page-level_and_token-level_visual_document_retrieval_with_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks
 
+**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/chunkingvdr_bridging_page-level_and_token-level_visual_document_retrieval_with_s/](https://papernotes.org/AAAI2027/information_retrieval/chunkingvdr_bridging_page-level_and_token-level_visual_document_retrieval_with_s/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.07150](https://arxiv.org/abs/2612.07150)  
 **代码**: [https://github.com/zellee1998/ChunkingVDR.git](https://github.com/zellee1998/ChunkingVDR.git)  

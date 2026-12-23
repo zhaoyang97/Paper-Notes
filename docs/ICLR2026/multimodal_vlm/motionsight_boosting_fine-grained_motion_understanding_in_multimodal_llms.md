@@ -14,8 +14,12 @@ tags:
   - "MotionVid-QA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/motionsight_boosting_fine-grained_motion_understanding_in_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionSight: Boosting Fine-Grained Motion Understanding in Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/motionsight_boosting_fine-grained_motion_understanding_in_multimodal_llms/](https://papernotes.org/ICLR2026/multimodal_vlm/motionsight_boosting_fine-grained_motion_understanding_in_multimodal_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ISZPRsh5YV](https://openreview.net/forum?id=ISZPRsh5YV)  
 **代码**: [https://nju-pcalab.github.io/projects/MotionSight](https://nju-pcalab.github.io/projects/MotionSight)  

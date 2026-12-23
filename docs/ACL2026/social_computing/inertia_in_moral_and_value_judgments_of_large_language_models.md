@@ -13,8 +13,12 @@ tags:
   - "道德基础"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/inertia_in_moral_and_value_judgments_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inertia in Moral and Value Judgments of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/inertia_in_moral_and_value_judgments_of_large_language_models/](https://papernotes.org/ACL2026/social_computing/inertia_in_moral_and_value_judgments_of_large_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2408.09049](https://arxiv.org/abs/2408.09049)  
 **代码**: 待确认（论文称 camera-ready 时公开）  

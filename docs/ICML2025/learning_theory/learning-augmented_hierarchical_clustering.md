@@ -13,8 +13,12 @@ tags:
   - "approximation algorithms"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/learning-augmented_hierarchical_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-Augmented Hierarchical Clustering
 
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/learning-augmented_hierarchical_clustering/](https://papernotes.org/ICML2025/learning_theory/learning-augmented_hierarchical_clustering/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.05495](https://arxiv.org/abs/2506.05495)  
 **代码**: 无  

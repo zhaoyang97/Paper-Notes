@@ -13,8 +13,12 @@ tags:
   - "可持续AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/video_killed_the_energy_budget_characterizing_the_latency_and_power_regimes_of_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Killed the Energy Budget: Characterizing the Latency and Power Regimes of Open Text-to-Video Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/video_killed_the_energy_budget_characterizing_the_latency_and_power_regimes_of_o/](https://papernotes.org/NeurIPS2025/video_generation/video_killed_the_energy_budget_characterizing_the_latency_and_power_regimes_of_o/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19222](https://arxiv.org/abs/2509.19222)  
 **代码**: [GitHub](https://github.com/anonymized)  

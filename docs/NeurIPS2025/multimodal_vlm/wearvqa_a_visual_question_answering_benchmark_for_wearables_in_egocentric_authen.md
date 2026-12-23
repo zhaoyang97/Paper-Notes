@@ -14,8 +14,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/wearvqa_a_visual_question_answering_benchmark_for_wearables_in_egocentric_authen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WearVQA: A Visual Question Answering Benchmark for Wearables in Egocentric Authentic Real-world scenarios
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/wearvqa_a_visual_question_answering_benchmark_for_wearables_in_egocentric_authen/](https://papernotes.org/NeurIPS2025/multimodal_vlm/wearvqa_a_visual_question_answering_benchmark_for_wearables_in_egocentric_authen/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.22154](https://arxiv.org/abs/2511.22154)  
 **代码**: [HuggingFace Dataset](https://huggingface.co/datasets/tonyliao-meta/WearVQA)  

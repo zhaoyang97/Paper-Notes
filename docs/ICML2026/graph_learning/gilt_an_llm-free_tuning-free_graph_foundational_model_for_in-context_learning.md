@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/gilt_an_llm-free_tuning-free_graph_foundational_model_for_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GILT: An LLM-Free, Tuning-Free Graph Foundational Model for In-Context Learning
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/gilt_an_llm-free_tuning-free_graph_foundational_model_for_in-context_learning/](https://papernotes.org/ICML2026/graph_learning/gilt_an_llm-free_tuning-free_graph_foundational_model_for_in-context_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.04567](https://arxiv.org/abs/2510.04567)  
 **代码**: https://github.com/yiming421/inductnode/ (有)  

@@ -13,8 +13,12 @@ tags:
   - "一步生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/one-step_flow_q-learning_addressing_the_diffusion_policy_bottleneck_in_offline_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Flow Q-Learning: Addressing the Diffusion Policy Bottleneck in Offline RL
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/one-step_flow_q-learning_addressing_the_diffusion_policy_bottleneck_in_offline_r/](https://papernotes.org/ICLR2026/reinforcement_learning/one-step_flow_q-learning_addressing_the_diffusion_policy_bottleneck_in_offline_r/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=60VgwdzxDM](https://openreview.net/forum?id=60VgwdzxDM)  
 **代码**: 无  

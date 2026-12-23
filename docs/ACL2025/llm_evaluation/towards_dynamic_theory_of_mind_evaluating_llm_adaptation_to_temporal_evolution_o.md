@@ -13,8 +13,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/towards_dynamic_theory_of_mind_evaluating_llm_adaptation_to_temporal_evolution_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Dynamic Theory of Mind: Evaluating LLM Adaptation to Temporal Evolution of Human States
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/towards_dynamic_theory_of_mind_evaluating_llm_adaptation_to_temporal_evolution_o/](https://papernotes.org/ACL2025/llm_evaluation/towards_dynamic_theory_of_mind_evaluating_llm_adaptation_to_temporal_evolution_o/)  
 **会议**: ACL2025  
 **arXiv**: [2505.17663](https://arxiv.org/abs/2505.17663)  
 **代码**: [GitHub & HuggingFace](https://github.com/)  

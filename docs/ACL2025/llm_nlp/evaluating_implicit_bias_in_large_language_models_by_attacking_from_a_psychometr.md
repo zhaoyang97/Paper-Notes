@@ -13,8 +13,12 @@ tags:
   - "LLM 评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/evaluating_implicit_bias_in_large_language_models_by_attacking_from_a_psychometr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Implicit Bias in Large Language Models by Attacking from a Psychometric Perspective
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/evaluating_implicit_bias_in_large_language_models_by_attacking_from_a_psychometr/](https://papernotes.org/ACL2025/llm_nlp/evaluating_implicit_bias_in_large_language_models_by_attacking_from_a_psychometr/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.14023](https://arxiv.org/abs/2406.14023)  
 **代码**: [https://yuchenwen1.github.io/ImplicitBiasEvaluation](https://yuchenwen1.github.io/ImplicitBiasEvaluation)  

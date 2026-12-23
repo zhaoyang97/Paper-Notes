@@ -13,8 +13,12 @@ tags:
   - "光度稳定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/thermal_is_always_wild_characterizing_and_addressing_challenges_in_thermal-only_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thermal is Always Wild: Characterizing and Addressing Challenges in Thermal-Only Novel View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/thermal_is_always_wild_characterizing_and_addressing_challenges_in_thermal-only_/](https://papernotes.org/CVPR2026/3d_reconstruction/thermal_is_always_wild_characterizing_and_addressing_challenges_in_thermal-only_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Aydin_Thermal_is_Always_Wild_Characterizing_and_Addressing_Challenges_in_Thermal-Only_CVPR_2026_paper.html)  
 **代码**: [项目主页 nubivlab.github.io/wild_thermal](https://nubivlab.github.io/wild_thermal)  

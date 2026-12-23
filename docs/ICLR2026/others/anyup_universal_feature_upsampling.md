@@ -7,8 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/anyup_universal_feature_upsampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyUp: Universal Feature Upsampling
 
+- **网页版**: [https://papernotes.org/ICLR2026/others/anyup_universal_feature_upsampling/](https://papernotes.org/ICLR2026/others/anyup_universal_feature_upsampling/)
 - **会议**: ICLR2026
 - **arXiv**: [2510.12764](https://arxiv.org/abs/2510.12764)
 - **代码**: [GitHub](https://github.com/wimmerth/anyup)

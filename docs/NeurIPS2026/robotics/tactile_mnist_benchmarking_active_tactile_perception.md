@@ -14,8 +14,12 @@ tags:
   - "3D MNIST"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tactile MNIST: Benchmarking Active Tactile Perception
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/](https://papernotes.org/NeurIPS2026/robotics/tactile_mnist_benchmarking_active_tactile_perception/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2506.06361](https://arxiv.org/abs/2506.06361)  
 **代码**: [https://github.com/TimSchneider42/tactile-mnist](https://github.com/TimSchneider42/tactile-mnist)  

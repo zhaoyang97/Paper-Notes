@@ -13,8 +13,12 @@ tags:
   - "神经动力学-数据对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency Matching in Spiking Neural Networks for mmWave Sensing
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/](https://papernotes.org/ICML2026/llm_safety/frequency_matching_in_spiking_neural_networks_for_mmwave_sensing/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09983](https://arxiv.org/abs/2605.09983)  
 **代码**: [GitHub](https://github.com/yudi-mars/Soul)  

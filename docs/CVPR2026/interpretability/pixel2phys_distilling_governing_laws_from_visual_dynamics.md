@@ -13,8 +13,12 @@ tags:
   - "AI for Science"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/pixel2phys_distilling_governing_laws_from_visual_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel2Phys: Distilling Governing Laws from Visual Dynamics
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/pixel2phys_distilling_governing_laws_from_visual_dynamics/](https://papernotes.org/CVPR2026/interpretability/pixel2phys_distilling_governing_laws_from_visual_dynamics/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19516](https://arxiv.org/abs/2602.19516)  
 **代码**: 无  

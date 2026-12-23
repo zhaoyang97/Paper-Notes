@@ -13,8 +13,12 @@ tags:
   - "SPAD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/flying_with_photons_rendering_novel_views_of_propagating_light/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flying with Photons: Rendering Novel Views of Propagating Light
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/flying_with_photons_rendering_novel_views_of_propagating_light/](https://papernotes.org/ECCV2024/3d_reconstruction/flying_with_photons_rendering_novel_views_of_propagating_light/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.06493](https://arxiv.org/abs/2404.06493)  
 **代码**: [https://anaghmalik.com/FlyingWithPhotons](https://anaghmalik.com/FlyingWithPhotons) (项目页面，含代码和数据集)  

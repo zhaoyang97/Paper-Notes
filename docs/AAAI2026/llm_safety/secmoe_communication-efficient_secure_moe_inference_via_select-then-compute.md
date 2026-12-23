@@ -13,8 +13,12 @@ tags:
   - "Select-Then-Compute"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/secmoe_communication-efficient_secure_moe_inference_via_select-then-compute/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SecMoE: Communication-Efficient Secure MoE Inference via Select-Then-Compute
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/secmoe_communication-efficient_secure_moe_inference_via_select-then-compute/](https://papernotes.org/AAAI2026/llm_safety/secmoe_communication-efficient_secure_moe_inference_via_select-then-compute/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.06790](https://arxiv.org/abs/2601.06790)  
 **代码**: 未公开  

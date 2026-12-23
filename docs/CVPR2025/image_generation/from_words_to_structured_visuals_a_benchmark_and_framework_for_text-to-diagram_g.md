@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/from_words_to_structured_visuals_a_benchmark_and_framework_for_text-to-diagram_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Words to Structured Visuals: A Benchmark and Framework for Text-to-Diagram Generation and Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/from_words_to_structured_visuals_a_benchmark_and_framework_for_text-to-diagram_g/](https://papernotes.org/CVPR2025/image_generation/from_words_to_structured_visuals_a_benchmark_and_framework_for_text-to-diagram_g/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.11916](https://arxiv.org/abs/2411.11916)  
 **代码**: 无  

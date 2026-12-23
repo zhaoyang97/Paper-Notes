@@ -13,8 +13,12 @@ tags:
   - "对话策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/tree-based_dialogue_reinforced_policy_optimization_for_red-teaming_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-based Dialogue Reinforced Policy Optimization for Red-Teaming Attacks (DialTree)
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/tree-based_dialogue_reinforced_policy_optimization_for_red-teaming_attacks/](https://papernotes.org/ICLR2026/llm_safety/tree-based_dialogue_reinforced_policy_optimization_for_red-teaming_attacks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.02286](https://arxiv.org/abs/2510.02286)  
 **代码**: 无  

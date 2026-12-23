@@ -13,8 +13,12 @@ tags:
   - "LIME"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/minimizing_false-positive_attributions_in_explanations_of_non-linear_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimizing False-Positive Attributions in Explanations of Non-Linear Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/minimizing_false-positive_attributions_in_explanations_of_non-linear_models/](https://papernotes.org/NeurIPS2025/interpretability/minimizing_false-positive_attributions_in_explanations_of_non-linear_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11210](https://arxiv.org/abs/2505.11210)  
 **代码**: [GitHub](https://github.com/gjoelbye/PatternLocal)  

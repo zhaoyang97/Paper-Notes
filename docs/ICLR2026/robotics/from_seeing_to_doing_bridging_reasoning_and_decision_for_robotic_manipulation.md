@@ -14,8 +14,12 @@ tags:
   - "Affordance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/from_seeing_to_doing_bridging_reasoning_and_decision_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Seeing to Doing: Bridging Reasoning and Decision for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/from_seeing_to_doing_bridging_reasoning_and_decision_for_robotic_manipulation/](https://papernotes.org/ICLR2026/robotics/from_seeing_to_doing_bridging_reasoning_and_decision_for_robotic_manipulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yngvAamNQi](https://openreview.net/forum?id=yngvAamNQi)  
 **代码**: 项目主页（论文提及，待确认仓库）  

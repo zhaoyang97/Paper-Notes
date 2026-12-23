@@ -13,8 +13,12 @@ tags:
   - "思维链推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/metis_multi-source_egocentric_training_for_integrated_dexterous_vision-language-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # METIS: Multi-Source Egocentric Training for Integrated Dexterous Vision-Language-Action Model
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/metis_multi-source_egocentric_training_for_integrated_dexterous_vision-language-/](https://papernotes.org/NeurIPS2026/robotics/metis_multi-source_egocentric_training_for_integrated_dexterous_vision-language-/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.17366](https://arxiv.org/abs/2511.17366)  
 **代码**: [https://aureleopku.github.io/METIS](https://aureleopku.github.io/METIS)  

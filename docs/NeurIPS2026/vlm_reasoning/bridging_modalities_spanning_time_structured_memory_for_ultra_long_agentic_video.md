@@ -13,8 +13,12 @@ tags:
   - "个性化PageRank"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/bridging_modalities_spanning_time_structured_memory_for_ultra_long_agentic_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Modalities, Spanning Time: Structured Memory for Ultra-Long Agentic Video Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/bridging_modalities_spanning_time_structured_memory_for_ultra_long_agentic_video/](https://papernotes.org/NeurIPS2026/vlm_reasoning/bridging_modalities_spanning_time_structured_memory_for_ultra_long_agentic_video/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08271](https://arxiv.org/abs/2605.08271)  
 **代码**: [https://github.com/MAGIC-Video/MAGIC-Video](https://github.com/MAGIC-Video/MAGIC-Video)  

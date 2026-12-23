@@ -13,8 +13,12 @@ tags:
   - "免训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/advancing_narrative_long_video_generation_via_training-free_identity-aware_memor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Narrative Long Video Generation via Training-Free Identity-Aware Memory
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/advancing_narrative_long_video_generation_via_training-free_identity-aware_memor/](https://papernotes.org/NeurIPS2026/video_generation/advancing_narrative_long_video_generation_via_training-free_identity-aware_memor/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18733](https://arxiv.org/abs/2605.18733)  
 **代码**: [https://github.com/Eddie0521/IAMFlow](https://github.com/Eddie0521/IAMFlow)  

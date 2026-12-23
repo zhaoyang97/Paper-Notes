@@ -13,8 +13,12 @@ tags:
   - "MemoryAgentBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions/](https://papernotes.org/ICLR2026/llm_agent/evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions/)  
 **会议**: ICLR 2026  
 **代码**: 开源（Datasets + Source Code，见论文首页链接）  
 **领域**: LLM Agent / Memory / Benchmark  

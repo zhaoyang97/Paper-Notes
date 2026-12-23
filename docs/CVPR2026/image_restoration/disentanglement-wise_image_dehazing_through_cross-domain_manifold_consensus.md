@@ -13,8 +13,12 @@ tags:
   - "物理约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/disentanglement-wise_image_dehazing_through_cross-domain_manifold_consensus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentanglement-wise Image Dehazing through Cross-Domain Manifold Consensus
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/disentanglement-wise_image_dehazing_through_cross-domain_manifold_consensus/](https://papernotes.org/CVPR2026/image_restoration/disentanglement-wise_image_dehazing_through_cross-domain_manifold_consensus/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Disentanglement-wise_Image_Dehazing_through_Cross-Domain_Manifold_Consensus_CVPR_2026_paper.html)  
 **代码**: 未开源（论文未提供链接）  

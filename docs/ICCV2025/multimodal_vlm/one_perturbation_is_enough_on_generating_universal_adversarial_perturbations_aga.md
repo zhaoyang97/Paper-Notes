@@ -13,8 +13,12 @@ tags:
   - "对抗迁移性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/one_perturbation_is_enough_on_generating_universal_adversarial_perturbations_aga/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Perturbation is Enough: On Generating Universal Adversarial Perturbations against Vision-Language Pre-training Models
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/one_perturbation_is_enough_on_generating_universal_adversarial_perturbations_aga/](https://papernotes.org/ICCV2025/multimodal_vlm/one_perturbation_is_enough_on_generating_universal_adversarial_perturbations_aga/)  
 **会议**: ICCV 2025  
 **arXiv**: [2406.05491](https://arxiv.org/abs/2406.05491)  
 **代码**: 无  

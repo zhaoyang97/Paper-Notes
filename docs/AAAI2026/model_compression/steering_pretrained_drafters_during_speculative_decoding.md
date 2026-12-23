@@ -13,8 +13,12 @@ tags:
   - "预训练drafter"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/steering_pretrained_drafters_during_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Pretrained Drafters during Speculative Decoding
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/steering_pretrained_drafters_during_speculative_decoding/](https://papernotes.org/AAAI2026/model_compression/steering_pretrained_drafters_during_speculative_decoding/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09844](https://arxiv.org/abs/2511.09844)  
 **代码**: [github.com/ETH-DISCO/SD-square](https://github.com/ETH-DISCO/SD-square)  

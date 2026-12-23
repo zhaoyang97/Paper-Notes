@@ -13,8 +13,12 @@ tags:
   - "QM9 分子生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/quantum_latent_distributions_in_deep_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantum latent distributions in deep generative models
 
+**网页版**: [https://papernotes.org/ICML2026/physics/quantum_latent_distributions_in_deep_generative_models/](https://papernotes.org/ICML2026/physics/quantum_latent_distributions_in_deep_generative_models/)  
 **会议**: ICML2026  
 **arXiv**: [2508.19857](https://arxiv.org/abs/2508.19857)  
 **代码**: 无（基于改进版 MolGAN，未公开）  

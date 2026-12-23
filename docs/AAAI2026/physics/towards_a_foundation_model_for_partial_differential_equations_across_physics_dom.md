@@ -15,8 +15,12 @@ tags:
   - "The Well benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/towards_a_foundation_model_for_partial_differential_equations_across_physics_dom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Foundation Model for Partial Differential Equations Across Physics Domains
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/towards_a_foundation_model_for_partial_differential_equations_across_physics_dom/](https://papernotes.org/AAAI2026/physics/towards_a_foundation_model_for_partial_differential_equations_across_physics_dom/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.21861](https://arxiv.org/abs/2511.21861)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "转移路径采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/the_spacetime_of_diffusion_models_an_information_geometry_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Spacetime of Diffusion Models: An Information Geometry Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/the_spacetime_of_diffusion_models_an_information_geometry_perspective/](https://papernotes.org/ICLR2026/image_generation/the_spacetime_of_diffusion_models_an_information_geometry_perspective/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2505.17517](https://arxiv.org/abs/2505.17517)  
 **代码**: [GitHub](https://github.com/rafalkarczewski/spacetime-geometry)  

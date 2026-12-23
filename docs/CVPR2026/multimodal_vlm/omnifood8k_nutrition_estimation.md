@@ -13,8 +13,12 @@ tags:
   - "中国菜"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/omnifood8k_nutrition_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniFood8K: Single-Image Nutrition Estimation via Hierarchical Frequency-Aligned Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/omnifood8k_nutrition_estimation/](https://papernotes.org/CVPR2026/multimodal_vlm/omnifood8k_nutrition_estimation/)  
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2604.12356](https://arxiv.org/abs/2604.12356)  
 **代码**: [https://yudongjian.github.io/OmniFood8K-food/](https://yudongjian.github.io/OmniFood8K-food/)  

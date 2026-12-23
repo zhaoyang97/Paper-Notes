@@ -13,8 +13,12 @@ tags:
   - "multiplicative weights"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fair_reinforcement_learning_for_just_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Reinforcement Learning for Just AI
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fair_reinforcement_learning_for_just_ai/](https://papernotes.org/ICLR2026/llm_safety/fair_reinforcement_learning_for_just_ai/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XNNDODynCl](https://openreview.net/forum?id=XNNDODynCl)  
 **代码**: 待确认  

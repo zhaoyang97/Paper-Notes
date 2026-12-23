@@ -12,8 +12,12 @@ tags:
   - "归纳偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/syndacate_a_synthetic_dataset_for_evaluating_part-whole_hierarchical_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynDaCaTE: A Synthetic Dataset for Evaluating Part-Whole Hierarchical Inference
 
+**网页版**: [https://papernotes.org/ICML2025/others/syndacate_a_synthetic_dataset_for_evaluating_part-whole_hierarchical_inference/](https://papernotes.org/ICML2025/others/syndacate_a_synthetic_dataset_for_evaluating_part-whole_hierarchical_inference/)  
 **会议**: ICML 2025 (MOSS Workshop)  
 **arXiv**: [2506.17558](https://arxiv.org/abs/2506.17558)  
 **代码**: [GitHub](https://github.com/jakelevi1996/syndacate-public)  

@@ -13,8 +13,12 @@ tags:
   - "software engineering"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/ambig-swe_interactive_agents_to_overcome_underspecificity_in_software_engineerin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ambig-SWE: Interactive Agents to Overcome Underspecificity in Software Engineering
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/ambig-swe_interactive_agents_to_overcome_underspecificity_in_software_engineerin/](https://papernotes.org/ICLR2026/code_intelligence/ambig-swe_interactive_agents_to_overcome_underspecificity_in_software_engineerin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.13069](https://arxiv.org/abs/2502.13069)  
 **代码**: [https://github.com/sani903/InteractiveSWEAgents](https://github.com/sani903/InteractiveSWEAgents)  

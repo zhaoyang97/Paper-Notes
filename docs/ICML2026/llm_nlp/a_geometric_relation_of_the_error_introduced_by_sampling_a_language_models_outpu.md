@@ -13,8 +13,12 @@ tags:
   - "国际象棋"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/a_geometric_relation_of_the_error_introduced_by_sampling_a_language_models_outpu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Geometric Relation of the Error Introduced by Sampling a Language Model's Output Distribution to its Internal State
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/a_geometric_relation_of_the_error_introduced_by_sampling_a_language_models_outpu/](https://papernotes.org/ICML2026/llm_nlp/a_geometric_relation_of_the_error_introduced_by_sampling_a_language_models_outpu/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.04899](https://arxiv.org/abs/2605.04899)  
 **代码**: 见补充材料  

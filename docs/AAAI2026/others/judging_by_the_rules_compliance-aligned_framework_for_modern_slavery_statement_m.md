@@ -12,8 +12,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/judging_by_the_rules_compliance-aligned_framework_for_modern_slavery_statement_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Judging by the Rules: Compliance-Aligned Framework for Modern Slavery Statement Monitoring
 
+**网页版**: [https://papernotes.org/AAAI2026/others/judging_by_the_rules_compliance-aligned_framework_for_modern_slavery_statement_m/](https://papernotes.org/AAAI2026/others/judging_by_the_rules_compliance-aligned_framework_for_modern_slavery_statement_m/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07803](https://arxiv.org/abs/2511.07803)  
 **代码**: [GitHub](https://github.com/mila-ai4h/aims-reasoning-alignment)  

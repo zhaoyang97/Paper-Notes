@@ -13,8 +13,12 @@ tags:
   - "text quality metric"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/towards_better_open-ended_text_generation_a_multicriteria_evaluation_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Better Open-Ended Text Generation: A Multicriteria Evaluation Framework
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/towards_better_open-ended_text_generation_a_multicriteria_evaluation_framework/](https://papernotes.org/ACL2025/llm_evaluation/towards_better_open-ended_text_generation_a_multicriteria_evaluation_framework/)  
 **会议**: ACL 2025 (workshop GEM²)  
 **arXiv**: [2410.18653](https://arxiv.org/abs/2410.18653)  
 **代码**: [GitHub](https://github.com/YecanLee/2BeOETG)  

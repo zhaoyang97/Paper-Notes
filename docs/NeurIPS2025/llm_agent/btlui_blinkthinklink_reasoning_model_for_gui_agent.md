@@ -13,8 +13,12 @@ tags:
   - "BTL Reward"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/btlui_blinkthinklink_reasoning_model_for_gui_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BTL-UI: Blink-Think-Link Reasoning Model for GUI Agent
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/btlui_blinkthinklink_reasoning_model_for_gui_agent/](https://papernotes.org/NeurIPS2025/llm_agent/btlui_blinkthinklink_reasoning_model_for_gui_agent/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15566](https://arxiv.org/abs/2509.15566)  
 **代码**: [https://github.com/xiaomi-research/btl-ui](https://github.com/xiaomi-research/btl-ui)  

@@ -12,8 +12,12 @@ tags:
   - "潜在扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/gem_generating_lidar_world_model_via_deformable_mamba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEM: Generating LiDAR World Model via Deformable Mamba
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/gem_generating_lidar_world_model_via_deformable_mamba/](https://papernotes.org/CVPR2026/autonomous_driving/gem_generating_lidar_world_model_via_deformable_mamba/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_GEM_Generating_LiDAR_World_Model_via_Deformable_Mamba_CVPR_2026_paper.html)  
 **代码**: https://github.com/wuyang98/GEM  

@@ -13,8 +13,12 @@ tags:
   - "CP 张量分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/entering_the_era_of_discrete_diffusion_models_a_benchmark_for_schrödinger_bridge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entering the Era of Discrete Diffusion Models: A Benchmark for Schrödinger Bridges and Entropic Optimal Transport
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/entering_the_era_of_discrete_diffusion_models_a_benchmark_for_schrödinger_bridge/](https://papernotes.org/ICLR2026/image_generation/entering_the_era_of_discrete_diffusion_models_a_benchmark_for_schrödinger_bridge/)  
 **会议**: ICLR 2026  
 **代码**: [gregkseno/catsbench](https://github.com/gregkseno/catsbench)  
 **领域**: 离散扩散 / 最优传输  

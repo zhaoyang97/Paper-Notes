@@ -13,8 +13,12 @@ tags:
   - "AIME"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/the_shape_of_reasoning_topological_analysis_of_reasoning_traces_in_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Shape of Reasoning: Topological Analysis of Reasoning Traces in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/the_shape_of_reasoning_topological_analysis_of_reasoning_traces_in_large_languag/](https://papernotes.org/ICML2026/reinforcement_learning/the_shape_of_reasoning_topological_analysis_of_reasoning_traces_in_large_languag/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.20665](https://arxiv.org/abs/2510.20665)  
 **代码**: 待确认  

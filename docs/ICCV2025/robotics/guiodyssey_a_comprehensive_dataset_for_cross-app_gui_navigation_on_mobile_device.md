@@ -13,8 +13,12 @@ tags:
   - "历史信息建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/guiodyssey_a_comprehensive_dataset_for_cross-app_gui_navigation_on_mobile_device/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUIOdyssey: A Comprehensive Dataset for Cross-App GUI Navigation on Mobile Devices
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/guiodyssey_a_comprehensive_dataset_for_cross-app_gui_navigation_on_mobile_device/](https://papernotes.org/ICCV2025/robotics/guiodyssey_a_comprehensive_dataset_for_cross-app_gui_navigation_on_mobile_device/)  
 **会议**: ICCV 2025  
 **arXiv**: [2406.08451](https://arxiv.org/abs/2406.08451)  
 **代码**: [GitHub](https://github.com/OpenGVLab/GUI-Odyssey)  

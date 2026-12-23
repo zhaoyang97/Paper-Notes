@@ -13,8 +13,12 @@ tags:
   - "匹配学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting 3D Single Object Tracking with 2D Matching Distillation and 3D Pre-training
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/](https://papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 视频理解 / 3D视觉  

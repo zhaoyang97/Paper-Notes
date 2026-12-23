@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sky2Ground: A Benchmark for Site Modeling under Varying Altitude
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/](https://papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.13740](https://arxiv.org/abs/2603.13740)  
 **代码**: 即将公开  

@@ -13,8 +13,12 @@ tags:
   - "对齐模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/laddersym_a_multimodal_interleaved_transformer_for_music_practice_error_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LadderSym: A Multimodal Interleaved Transformer for Music Practice Error Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/laddersym_a_multimodal_interleaved_transformer_for_music_practice_error_detectio/](https://papernotes.org/ICLR2026/reinforcement_learning/laddersym_a_multimodal_interleaved_transformer_for_music_practice_error_detectio/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.08580](https://arxiv.org/abs/2510.08580)  
 **代码**: [GitHub](https://github.com/ben2002chou/LadderSYM)  

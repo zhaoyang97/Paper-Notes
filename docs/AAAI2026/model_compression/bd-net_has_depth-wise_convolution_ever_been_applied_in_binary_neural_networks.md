@@ -12,8 +12,12 @@ tags:
   - "轻量化网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/bd-net_has_depth-wise_convolution_ever_been_applied_in_binary_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BD-Net: Has Depth-Wise Convolution Ever Been Applied in Binary Neural Networks?
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/bd-net_has_depth-wise_convolution_ever_been_applied_in_binary_neural_networks/](https://papernotes.org/AAAI2026/model_compression/bd-net_has_depth-wise_convolution_ever_been_applied_in_binary_neural_networks/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.17633](https://arxiv.org/abs/2511.17633)  
 **代码**: 无  

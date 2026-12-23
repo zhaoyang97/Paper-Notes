@@ -14,8 +14,12 @@ tags:
   - "Math Reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/math-beyond_a_benchmark_for_rl_to_expand_beyond_the_base_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MATH-Beyond: A Benchmark for RL to Expand Beyond the Base Model
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/math-beyond_a_benchmark_for_rl_to_expand_beyond_the_base_model/](https://papernotes.org/ICLR2026/reinforcement_learning/math-beyond_a_benchmark_for_rl_to_expand_beyond_the_base_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RNkErKpCAp](https://openreview.net/forum?id=RNkErKpCAp)  
 **代码 / 数据**: [https://huggingface.co/datasets/brendel-group/MATH-Beyond](https://huggingface.co/datasets/brendel-group/MATH-Beyond)  

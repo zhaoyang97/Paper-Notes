@@ -13,8 +13,12 @@ tags:
   - "LLaMA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointLLM: Empowering Large Language Models to Understand Point Clouds
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/](https://papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/)  
 **会议**: ECCV2024  
 **arXiv**: [2308.16911](https://arxiv.org/abs/2308.16911)  
 **代码**: [https://github.com/OpenRobotLab/PointLLM](https://github.com/OpenRobotLab/PointLLM)  

@@ -14,8 +14,12 @@ tags:
   - "IoA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/fc-track_overlap-aware_post-association_correction_for_online_multi-object_track/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FC-Track: Overlap-Aware Post-Association Correction for Online Multi-Object Tracking
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/fc-track_overlap-aware_post-association_correction_for_online_multi-object_track/](https://papernotes.org/CVPR2025/video_understanding/fc-track_overlap-aware_post-association_correction_for_online_multi-object_track/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12758](https://arxiv.org/abs/2603.12758)  
 **代码**: 待确认  

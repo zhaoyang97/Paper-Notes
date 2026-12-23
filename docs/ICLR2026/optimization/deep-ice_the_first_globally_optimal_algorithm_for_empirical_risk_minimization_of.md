@@ -15,8 +15,12 @@ tags:
   - "精确训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/deep-ice_the_first_globally_optimal_algorithm_for_empirical_risk_minimization_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep-ICE: The First Globally Optimal Algorithm for Minimizing 0–1 Loss in Two-Layer ReLU and Maxout Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/deep-ice_the_first_globally_optimal_algorithm_for_empirical_risk_minimization_of/](https://papernotes.org/ICLR2026/optimization/deep-ice_the_first_globally_optimal_algorithm_for_empirical_risk_minimization_of/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pP8XVJX3cI](https://openreview.net/forum?id=pP8XVJX3cI)  
 **代码**: [https://github.com/XiHegrt/DeepICE-algorithm-artifacts](https://github.com/XiHegrt/DeepICE-algorithm-artifacts)  

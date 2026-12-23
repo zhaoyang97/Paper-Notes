@@ -12,8 +12,12 @@ tags:
   - "类脑计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/beyond_linear_processing_dendritic_bilinear_integration_in_spiking_neural_networ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Linear Processing: Dendritic Bilinear Integration in Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/others/beyond_linear_processing_dendritic_bilinear_integration_in_spiking_neural_networ/](https://papernotes.org/ICLR2026/others/beyond_linear_processing_dendritic_bilinear_integration_in_spiking_neural_networ/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5MB5vakrhB](https://openreview.net/forum?id=5MB5vakrhB)  
 **代码**: https://github.com/majingyang0119/DLIF  

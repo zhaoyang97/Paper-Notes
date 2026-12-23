@@ -12,8 +12,12 @@ tags:
   - "交互式推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/uncertainty_quantification_in_llm_agents_foundations_emerging_challenges_and_opp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Quantification in LLM Agents: Foundations, Emerging Challenges, and Opportunities
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/uncertainty_quantification_in_llm_agents_foundations_emerging_challenges_and_opp/](https://papernotes.org/ACL2026/llm_agent/uncertainty_quantification_in_llm_agents_foundations_emerging_challenges_and_opp/)  
 **会议**: ACL 2026  
 **arXiv**: [2602.05073](https://arxiv.org/abs/2602.05073)  
 **代码**: [项目主页](https://agentuq.github.io/)  

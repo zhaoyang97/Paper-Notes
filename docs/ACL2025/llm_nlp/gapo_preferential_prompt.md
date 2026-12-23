@@ -13,8 +13,12 @@ tags:
   - "约束遵循"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/gapo_preferential_prompt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAPO: Learning Preferential Prompt through Generative Adversarial Policy Optimization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/gapo_preferential_prompt/](https://papernotes.org/ACL2025/llm_nlp/gapo_preferential_prompt/)  
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2503.20194](https://arxiv.org/abs/2503.20194)  
 **代码**: [https://github.com/MikeGu721/GAPO](https://github.com/MikeGu721/GAPO)  

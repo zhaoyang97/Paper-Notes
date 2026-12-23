@@ -14,8 +14,12 @@ tags:
   - "预训练后处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/extending_the_context_of_pretrained_llms_by_dropping_their_positional_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extending the Context of Pretrained LLMs by Dropping Their Positional Embedding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/extending_the_context_of_pretrained_llms_by_dropping_their_positional_embedding/](https://papernotes.org/ICLR2026/llm_efficiency/extending_the_context_of_pretrained_llms_by_dropping_their_positional_embedding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RlPVSeKjoc](https://openreview.net/forum?id=RlPVSeKjoc)  
 **代码**: 已随投稿开源（论文声明，链接待确认）  

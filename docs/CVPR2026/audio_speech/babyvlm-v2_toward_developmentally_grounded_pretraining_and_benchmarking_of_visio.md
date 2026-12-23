@@ -13,8 +13,12 @@ tags:
   - "DevCV Toolbox"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/babyvlm-v2_toward_developmentally_grounded_pretraining_and_benchmarking_of_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BabyVLM-V2: Toward Developmentally Grounded Pretraining and Benchmarking of Vision Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/babyvlm-v2_toward_developmentally_grounded_pretraining_and_benchmarking_of_visio/](https://papernotes.org/CVPR2026/audio_speech/babyvlm-v2_toward_developmentally_grounded_pretraining_and_benchmarking_of_visio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.10932](https://arxiv.org/abs/2512.10932)  
 **代码**: [https://shawnking98.github.io/BabyVLM-v2/](https://shawnking98.github.io/BabyVLM-v2/)  

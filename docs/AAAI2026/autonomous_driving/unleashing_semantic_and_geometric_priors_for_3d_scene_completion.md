@@ -12,8 +12,12 @@ tags:
   - "stereo cost volume"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/unleashing_semantic_and_geometric_priors_for_3d_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Semantic and Geometric Priors for 3D Scene Completion
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/unleashing_semantic_and_geometric_priors_for_3d_scene_completion/](https://papernotes.org/AAAI2026/autonomous_driving/unleashing_semantic_and_geometric_priors_for_3d_scene_completion/)  
 **会议**: AAAI2026  
 **arXiv**: [2508.13601](https://arxiv.org/abs/2508.13601)  
 **代码**: [D-Robotics-AI-Lab/FoundationSSC](https://github.com/D-Robotics-AI-Lab/FoundationSSC)  

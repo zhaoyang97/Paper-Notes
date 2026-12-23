@@ -12,8 +12,12 @@ tags:
   - "超图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/think_before_you_drive_world_model-inspired_multimodal_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Before You Drive: World Model-Inspired Multimodal Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/think_before_you_drive_world_model-inspired_multimodal_grounding/](https://papernotes.org/CVPR2026/autonomous_driving/think_before_you_drive_world_model-inspired_multimodal_grounding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_Think_Before_You_Drive_World_Model-Inspired_Multimodal_Grounding_CVPR_2026_paper.html)  
 **代码**: 无  

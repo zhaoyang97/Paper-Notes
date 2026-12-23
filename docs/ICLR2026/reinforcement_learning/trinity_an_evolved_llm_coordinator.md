@@ -14,8 +14,12 @@ tags:
   - "test-time composition"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/trinity_an_evolved_llm_coordinator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trinity: An Evolved LLM Coordinator
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/trinity_an_evolved_llm_coordinator/](https://papernotes.org/ICLR2026/reinforcement_learning/trinity_an_evolved_llm_coordinator/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.04695](https://arxiv.org/abs/2512.04695)  
 **代码**: 无（Sakana AI）  

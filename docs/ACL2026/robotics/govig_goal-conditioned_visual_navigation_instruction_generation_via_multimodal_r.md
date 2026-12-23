@@ -13,8 +13,12 @@ tags:
   - "Anole-7B"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/govig_goal-conditioned_visual_navigation_instruction_generation_via_multimodal_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoViG: Goal-Conditioned Visual Navigation Instruction Generation via Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/robotics/govig_goal-conditioned_visual_navigation_instruction_generation_via_multimodal_r/](https://papernotes.org/ACL2026/robotics/govig_goal-conditioned_visual_navigation_instruction_generation_via_multimodal_r/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.09547](https://arxiv.org/abs/2508.09547)  
 **代码**: https://github.com/F1y1113/GoViG (有)  

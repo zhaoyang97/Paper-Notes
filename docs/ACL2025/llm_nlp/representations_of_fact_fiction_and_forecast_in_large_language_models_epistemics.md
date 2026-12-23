@@ -14,8 +14,12 @@ tags:
   - "linguistic knowledge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/representations_of_fact_fiction_and_forecast_in_large_language_models_epistemics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representations of Fact, Fiction and Forecast in Large Language Models: Epistemics and Attitudes
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/representations_of_fact_fiction_and_forecast_in_large_language_models_epistemics/](https://papernotes.org/ACL2025/llm_nlp/representations_of_fact_fiction_and_forecast_in_large_language_models_epistemics/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01512](https://arxiv.org/abs/2506.01512)  
 **代码**: [https://github.com/limengnlp/llm-fff](https://github.com/limengnlp/llm-fff)  

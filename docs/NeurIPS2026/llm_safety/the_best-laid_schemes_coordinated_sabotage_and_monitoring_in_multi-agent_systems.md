@@ -13,8 +13,12 @@ tags:
   - "软件工程智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/](https://papernotes.org/NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.29178](https://arxiv.org/abs/2605.29178)  
 **代码**: [https://github.com/meridianlabs-ai/inspect_scout](https://github.com/meridianlabs-ai/inspect_scout)  

@@ -14,8 +14,12 @@ tags:
   - "LLM Embedding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/learning_retrieval_models_with_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Retrieval Models with Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/learning_retrieval_models_with_sparse_autoencoders/](https://papernotes.org/ICLR2026/information_retrieval/learning_retrieval_models_with_sparse_autoencoders/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TuFjICawSc](https://openreview.net/forum?id=TuFjICawSc)  
 **代码**: 待确认  

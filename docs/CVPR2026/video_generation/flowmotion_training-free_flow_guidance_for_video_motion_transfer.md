@@ -13,8 +13,12 @@ tags:
   - "velocity regularization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/flowmotion_training-free_flow_guidance_for_video_motion_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowMotion: Training-Free Flow Guidance for Video Motion Transfer
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/flowmotion_training-free_flow_guidance_for_video_motion_transfer/](https://papernotes.org/CVPR2026/video_generation/flowmotion_training-free_flow_guidance_for_video_motion_transfer/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.06289](https://arxiv.org/abs/2603.06289)  
 **代码**: [HKUST-LongGroup/FlowMotion](https://github.com/HKUST-LongGroup/FlowMotion)  

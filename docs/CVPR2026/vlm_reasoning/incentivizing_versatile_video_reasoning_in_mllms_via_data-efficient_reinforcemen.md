@@ -14,8 +14,12 @@ tags:
   - "多任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/incentivizing_versatile_video_reasoning_in_mllms_via_data-efficient_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentivizing Versatile Video Reasoning in MLLMs via Data-Efficient Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/incentivizing_versatile_video_reasoning_in_mllms_via_data-efficient_reinforcemen/](https://papernotes.org/CVPR2026/vlm_reasoning/incentivizing_versatile_video_reasoning_in_mllms_via_data-efficient_reinforcemen/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Incentivizing_Versatile_Video_Reasoning_in_MLLMs_via_Data-Efficient_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/Wang-Xiaodong1899/VideoReasoner  

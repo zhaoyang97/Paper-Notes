@@ -13,8 +13,12 @@ tags:
   - "可微正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/quantifying_and_optimizing_simplicity_via_polynomial_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying and Optimizing Simplicity via Polynomial Representations
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/quantifying_and_optimizing_simplicity_via_polynomial_representations/](https://papernotes.org/ICML2026/reinforcement_learning/quantifying_and_optimizing_simplicity_via_polynomial_representations/)  
 **会议**: ICML2026  
 **arXiv**: [2605.29823](https://arxiv.org/abs/2605.29823)  
 **代码**: https://github.com/xinzaixinzai/Effective-Degree  

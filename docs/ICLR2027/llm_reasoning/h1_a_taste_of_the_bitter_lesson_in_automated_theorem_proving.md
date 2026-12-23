@@ -13,8 +13,12 @@ tags:
   - "上下文反思"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # h1: A Taste of the Bitter Lesson in Automated Theorem Proving
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/](https://papernotes.org/ICLR2027/llm_reasoning/h1_a_taste_of_the_bitter_lesson_in_automated_theorem_proving/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.35962](https://arxiv.org/abs/2610.35962)  
 **OpenReview**: [https://openreview.net/forum?id=XPRucpRJls](https://openreview.net/forum?id=XPRucpRJls)  

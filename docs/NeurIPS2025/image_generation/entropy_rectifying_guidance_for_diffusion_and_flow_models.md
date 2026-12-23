@@ -13,8 +13,12 @@ tags:
   - "flow matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/entropy_rectifying_guidance_for_diffusion_and_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy Rectifying Guidance for Diffusion and Flow Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/entropy_rectifying_guidance_for_diffusion_and_flow_models/](https://papernotes.org/NeurIPS2025/image_generation/entropy_rectifying_guidance_for_diffusion_and_flow_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.13987](https://arxiv.org/abs/2504.13987)  
 **代码**: 无  

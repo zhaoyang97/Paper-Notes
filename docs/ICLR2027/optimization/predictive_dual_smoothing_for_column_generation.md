@@ -13,8 +13,12 @@ tags:
   - "机器学习加速优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/predictive_dual_smoothing_for_column_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive Dual Smoothing for Column Generation
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/predictive_dual_smoothing_for_column_generation/](https://papernotes.org/ICLR2027/optimization/predictive_dual_smoothing_for_column_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34740](https://arxiv.org/abs/2609.34740)  
 **OpenReview**: [https://openreview.net/forum?id=Q07fDe8K4W](https://openreview.net/forum?id=Q07fDe8K4W)  

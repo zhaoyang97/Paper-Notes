@@ -13,8 +13,12 @@ tags:
   - "特征正交解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/pca-seg_revisiting_cost_aggregation_for_openvocabulary_semantic_and_part_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCA-Seg: Revisiting Cost Aggregation for Open-Vocabulary Semantic and Part Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/pca-seg_revisiting_cost_aggregation_for_openvocabulary_semantic_and_part_segmentat/](https://papernotes.org/CVPR2026/segmentation/pca-seg_revisiting_cost_aggregation_for_openvocabulary_semantic_and_part_segmentat/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.17520](https://arxiv.org/abs/2603.17520)  
 **代码**: [https://github.com/NUST-Machine-Intelligence-Laboratory/PCA-Seg](https://github.com/NUST-Machine-Intelligence-Laboratory/PCA-Seg)  

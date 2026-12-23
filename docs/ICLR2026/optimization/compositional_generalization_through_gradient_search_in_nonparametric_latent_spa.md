@@ -13,8 +13,12 @@ tags:
   - "元学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/compositional_generalization_through_gradient_search_in_nonparametric_latent_spa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Generalization through Gradient Search in Nonparametric Latent Space
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/compositional_generalization_through_gradient_search_in_nonparametric_latent_spa/](https://papernotes.org/ICLR2026/optimization/compositional_generalization_through_gradient_search_in_nonparametric_latent_spa/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RNTWTJe4x6](https://openreview.net/forum?id=RNTWTJe4x6)  
 **代码**: https://github.com/idiap/AbductionTransformer  

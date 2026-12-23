@@ -13,8 +13,12 @@ tags:
   - "PII 提取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/topology_matters_measuring_memory_leakage_in_multi-agent_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 拓扑重要：多智能体 LLM 中的内存泄露测量
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/topology_matters_measuring_memory_leakage_in_multi-agent_llms/](https://papernotes.org/ACL2026/llm_agent/topology_matters_measuring_memory_leakage_in_multi-agent_llms/)  
 **会议**: ACL 2026  
 **arXiv**: [2512.04668](https://arxiv.org/abs/2512.04668)  
 **代码**: https://github.com/llll121/mama-eval  

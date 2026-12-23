@@ -13,8 +13,12 @@ tags:
   - "后处理校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/wats_wavelet-aware_temperature_scaling_for_reliable_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WATS: Wavelet-Aware Temperature Scaling for Reliable Graph Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/wats_wavelet-aware_temperature_scaling_for_reliable_graph_neural_networks/](https://papernotes.org/ICLR2026/graph_learning/wats_wavelet-aware_temperature_scaling_for_reliable_graph_neural_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZrrVEMyQeU](https://openreview.net/forum?id=ZrrVEMyQeU)  
 **代码**: https://github.com/lxy1134/WATS  

@@ -13,8 +13,12 @@ tags:
   - "train-then-fix"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/position_deployed_reinforcement_learning_should_be_continual/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Deployed Reinforcement Learning should be Continual
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/position_deployed_reinforcement_learning_should_be_continual/](https://papernotes.org/ICML2026/reinforcement_learning/position_deployed_reinforcement_learning_should_be_continual/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.04029](https://arxiv.org/abs/2606.04029)  
 **代码**: 无（position paper）  

@@ -13,8 +13,12 @@ tags:
   - "显著性图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/explaining_similarity_in_vision-language_encoders_with_weighted_banzhaf_interact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining Similarity in Vision-Language Encoders with Weighted Banzhaf Interactions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/explaining_similarity_in_vision-language_encoders_with_weighted_banzhaf_interact/](https://papernotes.org/NeurIPS2025/interpretability/explaining_similarity_in_vision-language_encoders_with_weighted_banzhaf_interact/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.05430](https://arxiv.org/abs/2508.05430)  
 **代码**: [hbaniecki/fixlip](https://github.com/hbaniecki/fixlip)  

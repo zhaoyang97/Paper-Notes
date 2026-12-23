@@ -13,8 +13,12 @@ tags:
   - "依赖图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/goat_a_training_framework_for_goal-oriented_agent_with_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOAT: A Training Framework for Goal-Oriented Agent with Tools
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/goat_a_training_framework_for_goal-oriented_agent_with_tools/](https://papernotes.org/ACL2026/llm_agent/goat_a_training_framework_for_goal-oriented_agent_with_tools/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.12218](https://arxiv.org/abs/2510.12218)  
 **代码**: https://github.com/KU-MIIL/GOAT (有)  

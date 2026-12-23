@@ -13,8 +13,12 @@ tags:
   - "负残差强化动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking GFlowNet Training: Negative Reinforce Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/](https://papernotes.org/ICLR2027/reinforcement_learning/rethinking_gflownet_training_negative_reinforce_dynamics/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.38994](https://arxiv.org/abs/2610.38994)  
 **OpenReview**: [https://openreview.net/forum?id=srUgGtPvXf](https://openreview.net/forum?id=srUgGtPvXf)  

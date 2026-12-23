@@ -13,8 +13,12 @@ tags:
   - "梯度冲突"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing Task-Invariant Interaction and Task-Specific Adaptation for Unified Image Fusion
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/](https://papernotes.org/ICCV2025/llm_nlp/balancing_task-invariant_interaction_and_task-specific_adaptation_for_unified_im/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.05164](https://arxiv.org/abs/2504.05164)  
 **代码**: [github.com/huxingyuabc/TITA](https://github.com/huxingyuabc/TITA)  

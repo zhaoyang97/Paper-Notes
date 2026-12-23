@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/stop_summation_minform_credit_assignment_is_all_process_rewa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Summation: Min-Form Credit Assignment Is All Process Reward Model Needs for Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/stop_summation_minform_credit_assignment_is_all_process_rewa/](https://papernotes.org/NeurIPS2025/llm_reasoning/stop_summation_minform_credit_assignment_is_all_process_rewa/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.15275](https://arxiv.org/abs/2504.15275)  
 **代码**: [github.com/CJReinforce/PURE](https://github.com/CJReinforce/PURE)  

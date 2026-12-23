@@ -13,8 +13,12 @@ tags:
   - "相似度匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Equi-GSPR: Equivariant SE(3) Graph Network Model for Sparse Point Cloud Registration
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio/](https://papernotes.org/ECCV2024/localization_slam/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio/)  
 **会议**: ECCV 2024  
 **arXiv**: [2410.05729](https://arxiv.org/abs/2410.05729)  
 **代码**: [https://github.com/alexandor91/se3-equi-graph-registration](https://github.com/alexandor91/se3-equi-graph-registration)  

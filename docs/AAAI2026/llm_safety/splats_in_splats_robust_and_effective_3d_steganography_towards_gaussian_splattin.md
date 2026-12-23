@@ -13,8 +13,12 @@ tags:
   - "信息隐藏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splats in Splats: Robust and Effective 3D Steganography towards Gaussian Splatting
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/](https://papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/)  
 **会议**: AAAI 2026  
 **arXiv**: [2412.03121](https://arxiv.org/abs/2412.03121)  
 **代码**: 无  

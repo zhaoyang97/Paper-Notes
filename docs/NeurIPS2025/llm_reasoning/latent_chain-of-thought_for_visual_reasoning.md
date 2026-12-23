@@ -14,8 +14,12 @@ tags:
   - "LVLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/latent_chain-of-thought_for_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Chain-of-Thought for Visual Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/latent_chain-of-thought_for_visual_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/latent_chain-of-thought_for_visual_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23925](https://arxiv.org/abs/2510.23925)  
 **代码**: [heliossun/LaCoT](https://github.com/heliossun/LaCoT)  

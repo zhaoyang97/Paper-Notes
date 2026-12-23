@@ -13,8 +13,12 @@ tags:
   - "大语言模型先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/missing_no_more_dictionary-guided_cross-modal_image_fusion_under_missing_infrare/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Missing No More: Dictionary-Guided Cross-Modal Image Fusion under Missing Infrared
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/missing_no_more_dictionary-guided_cross-modal_image_fusion_under_missing_infrare/](https://papernotes.org/CVPR2026/interpretability/missing_no_more_dictionary-guided_cross-modal_image_fusion_under_missing_infrare/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.08018](https://arxiv.org/abs/2603.08018)  
 **代码**: [https://github.com/harukiv/DCMIF](https://github.com/harukiv/DCMIF)  

@@ -13,8 +13,12 @@ tags:
   - "监控逃避"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/ctrl-alt-deceit_sabotage_evaluations_for_automated_ai_rd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CTRL-ALT-DECEIT: Sabotage Evaluations for Automated AI R&D
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/ctrl-alt-deceit_sabotage_evaluations_for_automated_ai_rd/](https://papernotes.org/NeurIPS2025/llm_safety/ctrl-alt-deceit_sabotage_evaluations_for_automated_ai_rd/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.09904](https://arxiv.org/abs/2511.09904)  
 **代码**: [https://github.com/TeunvdWeij/ctrl-alt-deceit](https://github.com/TeunvdWeij/ctrl-alt-deceit)  

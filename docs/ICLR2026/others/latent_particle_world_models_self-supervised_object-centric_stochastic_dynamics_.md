@@ -13,8 +13,12 @@ tags:
   - "潜在动作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/latent_particle_world_models_self-supervised_object-centric_stochastic_dynamics_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LPWM: Latent Particle World Models for Object-Centric Stochastic Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/others/latent_particle_world_models_self-supervised_object-centric_stochastic_dynamics_/](https://papernotes.org/ICLR2026/others/latent_particle_world_models_self-supervised_object-centric_stochastic_dynamics_/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2603.04553](https://arxiv.org/abs/2603.04553)  
 **代码**: [项目页](https://taldatech.github.io/lpwm-web)  

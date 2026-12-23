@@ -13,8 +13,12 @@ tags:
   - "攻击检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/robustness_in_text-attributed_graph_learning_insights_trade-offs_and_new_defense/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustness in Text-Attributed Graph Learning: Insights, Trade-offs, and New Defenses
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/robustness_in_text-attributed_graph_learning_insights_trade-offs_and_new_defense/](https://papernotes.org/ICLR2026/graph_learning/robustness_in_text-attributed_graph_learning_insights_trade-offs_and_new_defense/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CEJl0gN2gj](https://openreview.net/forum?id=CEJl0gN2gj)  
 **代码**: https://github.com/Leirunlin/TGRB (有)  

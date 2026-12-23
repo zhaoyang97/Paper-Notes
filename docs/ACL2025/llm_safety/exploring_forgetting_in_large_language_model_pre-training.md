@@ -13,8 +13,12 @@ tags:
   - "forgetting curve"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/exploring_forgetting_in_large_language_model_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Forgetting in Large Language Model Pre-Training
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/exploring_forgetting_in_large_language_model_pre-training/](https://papernotes.org/ACL2025/llm_safety/exploring_forgetting_in_large_language_model_pre-training/)  
 **会议**: ACL2025  
 **arXiv**: [2410.17018](https://arxiv.org/abs/2410.17018)  
 **代码**: -  

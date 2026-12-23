@@ -14,8 +14,12 @@ tags:
   - "核范数约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/generalization_bounds_for_semi-supervised_matrix_completion_with_distributional_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization Bounds for Semi-supervised Matrix Completion with Distributional Side Information
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/generalization_bounds_for_semi-supervised_matrix_completion_with_distributional_/](https://papernotes.org/AAAI2026/recommender/generalization_bounds_for_semi-supervised_matrix_completion_with_distributional_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13049](https://arxiv.org/abs/2511.13049)  
 **领域**: 矩阵补全理论 / 推荐系统  

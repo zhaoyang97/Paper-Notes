@@ -13,8 +13,12 @@ tags:
   - "保护性扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # De-AntiFake: Rethinking the Protective Perturbations Against Voice Cloning Attacks
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/](https://papernotes.org/ICML2025/llm_safety/de-antifake_rethinking_the_protective_perturbations_against_voice_cloning_attack/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.02606](https://arxiv.org/abs/2507.02606)  
 **代码**: [有](https://de-antifake.github.io)  

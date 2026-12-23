@@ -13,8 +13,12 @@ tags:
   - "catastrophic forgetting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cs2K: Class-Specific and Class-Shared Knowledge Guidance for Incremental Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/](https://papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.09047](https://arxiv.org/abs/2407.09047)  
 **代码**: 待确认  

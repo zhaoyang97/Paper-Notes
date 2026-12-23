@@ -13,8 +13,12 @@ tags:
   - "频域对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/ppm-clip_probabilistic_prompt_modeling_for_generalizable_ai-generated_image_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PPM-CLIP: Probabilistic Prompt Modeling for Generalizable AI-Generated Image Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/ppm-clip_probabilistic_prompt_modeling_for_generalizable_ai-generated_image_dete/](https://papernotes.org/CVPR2026/aigc_detection/ppm-clip_probabilistic_prompt_modeling_for_generalizable_ai-generated_image_dete/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PPM-CLIP_Probabilistic_Prompt_Modeling_for_Generalizable_AI-Generated_Image_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/bandaidssssss/PPM_CLIP  

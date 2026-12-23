@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/controllable_egocentric_video_generation_via_occlusion-aware_sparse_3d_hand_join/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Egocentric Video Generation via Occlusion-Aware Sparse 3D Hand Joints
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/controllable_egocentric_video_generation_via_occlusion-aware_sparse_3d_hand_join/](https://papernotes.org/ECCV2026/video_generation/controllable_egocentric_video_generation_via_occlusion-aware_sparse_3d_hand_join/)  
 **会议**: ECCV2026  
 **arXiv**: [2603.11755](https://arxiv.org/abs/2603.11755)  
 **代码**: [https://zhangcyg.github.io/handcontrolvideo/](https://zhangcyg.github.io/handcontrolvideo/)  

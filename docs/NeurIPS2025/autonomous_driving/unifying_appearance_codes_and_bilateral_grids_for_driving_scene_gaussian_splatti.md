@@ -13,8 +13,12 @@ tags:
   - "光度一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/unifying_appearance_codes_and_bilateral_grids_for_driving_scene_gaussian_splatti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Appearance Codes and Bilateral Grids for Driving Scene Gaussian Splatting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/unifying_appearance_codes_and_bilateral_grids_for_driving_scene_gaussian_splatti/](https://papernotes.org/NeurIPS2025/autonomous_driving/unifying_appearance_codes_and_bilateral_grids_for_driving_scene_gaussian_splatti/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05280](https://arxiv.org/abs/2506.05280)  
 **代码**: [https://bigcileng.github.io/bilateral-driving](https://bigcileng.github.io/bilateral-driving)  

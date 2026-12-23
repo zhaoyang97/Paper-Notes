@@ -13,8 +13,12 @@ tags:
   - "推理LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/uncertainty_under_the_curve_a_sequence-level_entropy_area_metric_for_reasoning_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Under the Curve: A Sequence-Level Entropy Area Metric for Reasoning LLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/uncertainty_under_the_curve_a_sequence-level_entropy_area_metric_for_reasoning_l/](https://papernotes.org/AAAI2026/llm_nlp/uncertainty_under_the_curve_a_sequence-level_entropy_area_metric_for_reasoning_l/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.20384](https://arxiv.org/abs/2508.20384)  
 **代码**: 有  

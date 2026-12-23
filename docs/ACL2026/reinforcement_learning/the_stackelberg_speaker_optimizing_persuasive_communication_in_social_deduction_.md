@@ -13,8 +13,12 @@ tags:
   - "LLM智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/the_stackelberg_speaker_optimizing_persuasive_communication_in_social_deduction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Stackelberg Speaker: Optimizing Persuasive Communication in Social Deduction Games
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/the_stackelberg_speaker_optimizing_persuasive_communication_in_social_deduction_/](https://papernotes.org/ACL2026/reinforcement_learning/the_stackelberg_speaker_optimizing_persuasive_communication_in_social_deduction_/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.09087](https://arxiv.org/abs/2510.09087)  
 **代码**: [https://3dagentworld.github.io/leader_follower](https://3dagentworld.github.io/leader_follower)  

@@ -13,8 +13,12 @@ tags:
   - "语义融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/consensus_multi-agent_collaboration_for_multimodal_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConSensus: Multi-Agent Collaboration for Multimodal Sensing
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/consensus_multi-agent_collaboration_for_multimodal_sensing/](https://papernotes.org/ACL2026/llm_agent/consensus_multi-agent_collaboration_for_multimodal_sensing/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2601.06453](https://arxiv.org/abs/2601.06453)  
 **代码**: https://github.com/nokia/multi-agent-collaboration-for-multimodal-sensing  

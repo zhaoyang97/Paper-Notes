@@ -13,8 +13,12 @@ tags:
   - "Lean4"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/bfs-prover_scalable_best-first_tree_search_for_llm-based_automatic_theorem_provi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BFS-Prover: Scalable Best-First Tree Search for LLM-Based Automatic Theorem Proving
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/bfs-prover_scalable_best-first_tree_search_for_llm-based_automatic_theorem_provi/](https://papernotes.org/ACL2025/llm_nlp/bfs-prover_scalable_best-first_tree_search_for_llm-based_automatic_theorem_provi/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.03438](https://arxiv.org/abs/2502.03438)  
 **代码**: [https://huggingface.co/ByteDance-Seed/BFS-Prover-V1-7B](https://huggingface.co/ByteDance-Seed/BFS-Prover-V1-7B)  

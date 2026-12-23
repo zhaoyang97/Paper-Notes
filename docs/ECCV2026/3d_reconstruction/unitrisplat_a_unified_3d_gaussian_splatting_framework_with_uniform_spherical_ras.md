@@ -13,8 +13,12 @@ tags:
   - "跨相机泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/unitrisplat_a_unified_3d_gaussian_splatting_framework_with_uniform_spherical_ras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniTriSplat: A Unified 3D Gaussian Splatting Framework with Uniform Spherical Rasterization for Universal Cameras
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/unitrisplat_a_unified_3d_gaussian_splatting_framework_with_uniform_spherical_ras/](https://papernotes.org/ECCV2026/3d_reconstruction/unitrisplat_a_unified_3d_gaussian_splatting_framework_with_uniform_spherical_ras/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29794](https://arxiv.org/abs/2606.29794)  
 **代码**: 项目页 [https://yipengzhu0809.github.io/UniTriSplat/](https://yipengzhu0809.github.io/UniTriSplat/)  

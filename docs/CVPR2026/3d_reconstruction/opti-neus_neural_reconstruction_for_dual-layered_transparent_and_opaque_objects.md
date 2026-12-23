@@ -13,8 +13,12 @@ tags:
   - "多视图重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/opti-neus_neural_reconstruction_for_dual-layered_transparent_and_opaque_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Opti-NeuS: Neural Reconstruction for Dual-Layered Transparent and Opaque Objects
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/opti-neus_neural_reconstruction_for_dual-layered_transparent_and_opaque_objects/](https://papernotes.org/CVPR2026/3d_reconstruction/opti-neus_neural_reconstruction_for_dual-layered_transparent_and_opaque_objects/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Opti-NeuS_Neural_Reconstruction_for_Dual-Layered_Transparent_and_Opaque_Objects_CVPR_2026_paper.html)  
 **代码**: 无  

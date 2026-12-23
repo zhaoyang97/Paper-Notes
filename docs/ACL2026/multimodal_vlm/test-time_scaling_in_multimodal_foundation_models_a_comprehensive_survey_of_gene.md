@@ -14,8 +14,12 @@ tags:
   - "综述"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/test-time_scaling_in_multimodal_foundation_models_a_comprehensive_survey_of_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Scaling in Multimodal Foundation Models: A Comprehensive Survey of Generation and Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/test-time_scaling_in_multimodal_foundation_models_a_comprehensive_survey_of_gene/](https://papernotes.org/ACL2026/multimodal_vlm/test-time_scaling_in_multimodal_foundation_models_a_comprehensive_survey_of_gene/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.08231](https://arxiv.org/abs/2606.08231)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/are_the_hidden_states_hiding_something_testing_the_limits_of_factuality-encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are the Hidden States Hiding Something? Testing the Limits of Factuality-Encoding Capabilities in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/are_the_hidden_states_hiding_something_testing_the_limits_of_factuality-encoding/](https://papernotes.org/ACL2025/llm_safety/are_the_hidden_states_hiding_something_testing_the_limits_of_factuality-encoding/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.16520](https://arxiv.org/abs/2505.16520)  
 **代码**: [https://github.com](https://github.com)  

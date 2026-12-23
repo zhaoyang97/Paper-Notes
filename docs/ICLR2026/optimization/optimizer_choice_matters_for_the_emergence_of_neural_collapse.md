@@ -13,8 +13,12 @@ tags:
   - "隐式偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/optimizer_choice_matters_for_the_emergence_of_neural_collapse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizer Choice Matters for the Emergence of Neural Collapse
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/optimizer_choice_matters_for_the_emergence_of_neural_collapse/](https://papernotes.org/ICLR2026/optimization/optimizer_choice_matters_for_the_emergence_of_neural_collapse/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.16642](https://arxiv.org/abs/2602.16642)  
 **代码**: 无  

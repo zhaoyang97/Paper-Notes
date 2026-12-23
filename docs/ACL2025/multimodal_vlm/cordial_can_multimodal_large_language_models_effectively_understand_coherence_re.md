@@ -13,8 +13,12 @@ tags:
   - "MLLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/cordial_can_multimodal_large_language_models_effectively_understand_coherence_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORDIAL: Can Multimodal Large Language Models Effectively Understand Coherence Relations?
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/cordial_can_multimodal_large_language_models_effectively_understand_coherence_re/](https://papernotes.org/ACL2025/multimodal_vlm/cordial_can_multimodal_large_language_models_effectively_understand_coherence_re/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11300](https://arxiv.org/abs/2502.11300)  
 **代码**: [aashish2000/CORDIAL](https://aashish2000.github.io/CORDIAL/)  

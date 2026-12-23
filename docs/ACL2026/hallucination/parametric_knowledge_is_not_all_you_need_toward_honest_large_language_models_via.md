@@ -13,8 +13,12 @@ tags:
   - "幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/parametric_knowledge_is_not_all_you_need_toward_honest_large_language_models_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parametric Knowledge is Not All You Need: Toward Honest Large Language Models via Retrieval of Pretraining Data
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/parametric_knowledge_is_not_all_you_need_toward_honest_large_language_models_via/](https://papernotes.org/ACL2026/hallucination/parametric_knowledge_is_not_all_you_need_toward_honest_large_language_models_via/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.21218](https://arxiv.org/abs/2601.21218)  
 **代码**: https://github.com/nusnlp/RETAIN  

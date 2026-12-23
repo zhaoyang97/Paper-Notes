@@ -12,8 +12,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/tiser_timeline_self_reflection_temporal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason Over Time: Timeline Self-Reflection for Temporal Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/others/tiser_timeline_self_reflection_temporal/](https://papernotes.org/ACL2025/others/tiser_timeline_self_reflection_temporal/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.05258](https://arxiv.org/abs/2504.05258)  
 **代码**: [https://github.com/amazon-science/TISER](https://github.com/amazon-science/TISER)  

@@ -13,8 +13,12 @@ tags:
   - "自动标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # milliFlow: Scene Flow Estimation on mmWave Radar Point Cloud for Human Motion Sensing
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/](https://papernotes.org/ECCV2024/human_understanding/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/)  
 **会议**: ECCV2024  
 **arXiv**: [2306.17010](https://arxiv.org/abs/2306.17010)  
 **代码**: [https://github.com/Toytiny/milliFlow](https://github.com/Toytiny/milliFlow)  

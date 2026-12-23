@@ -13,8 +13,12 @@ tags:
   - "光学不变量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/moiré_video_authentication_a_physical_signature_against_ai_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Moiré Video Authentication: A Physical Signature Against AI Video Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/moiré_video_authentication_a_physical_signature_against_ai_video_generation/](https://papernotes.org/ECCV2026/llm_safety/moiré_video_authentication_a_physical_signature_against_ai_video_generation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.01654](https://arxiv.org/abs/2604.01654)  
 **项目页**: [https://yuanqing-ai.github.io/physical_video_signature/](https://yuanqing-ai.github.io/physical_video_signature/)  

@@ -13,8 +13,12 @@ tags:
   - "注意力注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/dag_a_dual_correlation_network_for_time_series_forecasting_with_exogenous_variab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAG: A Dual Correlation Network for Time Series Forecasting with Exogenous Variables
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/dag_a_dual_correlation_network_for_time_series_forecasting_with_exogenous_variab/](https://papernotes.org/ICML2026/time_series/dag_a_dual_correlation_network_for_time_series_forecasting_with_exogenous_variab/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.14933](https://arxiv.org/abs/2509.14933)  
 **代码**: https://github.com/decisionintelligence/DAG  

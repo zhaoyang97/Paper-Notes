@@ -12,8 +12,12 @@ tags:
   - "混合规划器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/beyond_self-play_and_scale_a_behavior_benchmark_for_generalization_in_autonomous/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Self-Play and Scale: A Behavior Benchmark for Generalization in Autonomous Driving
 
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/beyond_self-play_and_scale_a_behavior_benchmark_for_generalization_in_autonomous/](https://papernotes.org/NeurIPS2026/autonomous_driving/beyond_self-play_and_scale_a_behavior_benchmark_for_generalization_in_autonomous/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10034](https://arxiv.org/abs/2605.10034)  
 **OpenReview**: [https://openreview.net/forum?id=Z1EcOqde6o](https://openreview.net/forum?id=Z1EcOqde6o)  

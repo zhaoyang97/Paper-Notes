@@ -13,8 +13,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/look_before_you_fuse_2d-guided_cross-modal_alignment_for_robust_3d_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Look Before You Fuse: 2D-Guided Cross-Modal Alignment for Robust 3D Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/look_before_you_fuse_2d-guided_cross-modal_alignment_for_robust_3d_detection/](https://papernotes.org/CVPR2026/autonomous_driving/look_before_you_fuse_2d-guided_cross-modal_alignment_for_robust_3d_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2507.16861](https://arxiv.org/abs/2507.16861)  
 **代码**: 无  

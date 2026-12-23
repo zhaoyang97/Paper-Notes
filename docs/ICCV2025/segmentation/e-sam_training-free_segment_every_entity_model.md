@@ -15,8 +15,12 @@ tags:
   - "NMS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/e-sam_training-free_segment_every_entity_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-SAM: Training-Free Segment Every Entity Model
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/e-sam_training-free_segment_every_entity_model/](https://papernotes.org/ICCV2025/segmentation/e-sam_training-free_segment_every_entity_model/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.12094](https://arxiv.org/abs/2503.12094)  
 **代码**: 未公开（论文中提及但链接）  

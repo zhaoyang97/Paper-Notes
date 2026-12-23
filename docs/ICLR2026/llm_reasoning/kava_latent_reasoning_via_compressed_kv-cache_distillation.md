@@ -13,8 +13,12 @@ tags:
   - "self-distillation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/kava_latent_reasoning_via_compressed_kv-cache_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KaVa: Latent Reasoning via Compressed KV-Cache Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/kava_latent_reasoning_via_compressed_kv-cache_distillation/](https://papernotes.org/ICLR2026/llm_reasoning/kava_latent_reasoning_via_compressed_kv-cache_distillation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ePrhcLbtGv](https://openreview.net/forum?id=ePrhcLbtGv)  
 **代码**: 待确认  

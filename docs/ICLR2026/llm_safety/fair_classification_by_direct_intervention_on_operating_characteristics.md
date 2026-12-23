@@ -15,8 +15,12 @@ tags:
   - "predictive parity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fair_classification_by_direct_intervention_on_operating_characteristics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Classification by Direct Intervention on Operating Characteristics
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fair_classification_by_direct_intervention_on_operating_characteristics/](https://papernotes.org/ICLR2026/llm_safety/fair_classification_by_direct_intervention_on_operating_characteristics/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vv3PGcSn7c](https://openreview.net/forum?id=Vv3PGcSn7c)  
 **代码**: 待确认  

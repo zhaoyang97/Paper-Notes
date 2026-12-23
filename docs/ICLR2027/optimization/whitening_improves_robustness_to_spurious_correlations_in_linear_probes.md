@@ -13,8 +13,12 @@ tags:
   - "最大间隔分类器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Whitening Improves Robustness to Spurious Correlations in Linear Probes
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/](https://papernotes.org/ICLR2027/optimization/whitening_improves_robustness_to_spurious_correlations_in_linear_probes/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39177](https://arxiv.org/abs/2609.39177)  
 **OpenReview**: [https://openreview.net/forum?id=jyS8W0bWJR](https://openreview.net/forum?id=jyS8W0bWJR)  

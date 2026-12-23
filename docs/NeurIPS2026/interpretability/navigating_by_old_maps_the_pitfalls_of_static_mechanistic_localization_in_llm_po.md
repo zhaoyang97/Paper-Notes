@@ -13,8 +13,12 @@ tags:
   - "自由演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/navigating_by_old_maps_the_pitfalls_of_static_mechanistic_localization_in_llm_po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Navigating by Old Maps: The Pitfalls of Static Mechanistic Localization in LLM Post-Training
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/navigating_by_old_maps_the_pitfalls_of_static_mechanistic_localization_in_llm_po/](https://papernotes.org/NeurIPS2026/interpretability/navigating_by_old_maps_the_pitfalls_of_static_mechanistic_localization_in_llm_po/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06076](https://arxiv.org/abs/2605.06076)  
 **OpenReview**: [https://openreview.net/forum?id=mpKLCN943S](https://openreview.net/forum?id=mpKLCN943S)  

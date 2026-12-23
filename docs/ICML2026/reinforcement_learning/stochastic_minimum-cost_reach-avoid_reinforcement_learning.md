@@ -13,8 +13,12 @@ tags:
   - "梯度修正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/stochastic_minimum-cost_reach-avoid_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Minimum-Cost Reach-Avoid Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/stochastic_minimum-cost_reach-avoid_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/stochastic_minimum-cost_reach-avoid_reinforcement_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.11975](https://arxiv.org/abs/2605.11975)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "跨运动学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/racketvision_a_multiple_racket_sports_benchmark_for_unified_ball_and_racket_anal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RacketVision: A Multiple Racket Sports Benchmark for Unified Ball and Racket Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/racketvision_a_multiple_racket_sports_benchmark_for_unified_ball_and_racket_anal/](https://papernotes.org/AAAI2026/autonomous_driving/racketvision_a_multiple_racket_sports_benchmark_for_unified_ball_and_racket_anal/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.17045](https://arxiv.org/abs/2511.17045)  
 **代码**: 无  

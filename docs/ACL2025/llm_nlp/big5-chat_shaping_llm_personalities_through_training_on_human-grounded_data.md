@@ -13,8 +13,12 @@ tags:
   - "心理语言学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/big5-chat_shaping_llm_personalities_through_training_on_human-grounded_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Big5-Chat: Shaping LLM Personalities Through Training on Human-Grounded Data
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/big5-chat_shaping_llm_personalities_through_training_on_human-grounded_data/](https://papernotes.org/ACL2025/llm_nlp/big5-chat_shaping_llm_personalities_through_training_on_human-grounded_data/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.16491](https://arxiv.org/abs/2410.16491)  
 **代码**: [github](https://github.com/wenkai-li/Big5-Chat.git)  

@@ -13,8 +13,12 @@ tags:
   - "time series for health"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/improving_forecasts_of_suicide_attempts_for_patients_with_little_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Forecasts of Suicide Attempts for Patients with Little Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/improving_forecasts_of_suicide_attempts_for_patients_with_little_data/](https://papernotes.org/NeurIPS2025/others/improving_forecasts_of_suicide_attempts_for_patients_with_little_data/)  
 **会议**: NeurIPS 2025 (TS4H Workshop)  
 **arXiv**: [2511.18199](https://arxiv.org/abs/2511.18199)  
 **作者**: Genesis Hang, Annie Chen, Hope Neveux, Matthew K. Nock, Yaniv Yacoby

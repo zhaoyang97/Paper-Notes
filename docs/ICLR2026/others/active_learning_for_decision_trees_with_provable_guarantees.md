@@ -12,8 +12,12 @@ tags:
   - "乘法误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/active_learning_for_decision_trees_with_provable_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Learning for Decision Trees with Provable Guarantees
 
+**网页版**: [https://papernotes.org/ICLR2026/others/active_learning_for_decision_trees_with_provable_guarantees/](https://papernotes.org/ICLR2026/others/active_learning_for_decision_trees_with_provable_guarantees/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.20775](https://arxiv.org/abs/2601.20775)  
 **代码**: 无  

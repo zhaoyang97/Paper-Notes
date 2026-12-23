@@ -14,8 +14,12 @@ tags:
   - "立场检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/political_bias_theory_grounded/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Only a Little to the Left: A Theory-grounded Measure of Political Bias in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/political_bias_theory_grounded/](https://papernotes.org/ACL2025/llm_nlp/political_bias_theory_grounded/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.16148](https://arxiv.org/abs/2503.16148)  
 **代码**: [https://github.com/MaFa211/theory_grounded_pol_bias](https://github.com/MaFa211/theory_grounded_pol_bias)  

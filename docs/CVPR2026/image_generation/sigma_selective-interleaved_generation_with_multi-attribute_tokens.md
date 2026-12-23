@@ -13,8 +13,12 @@ tags:
   - "注意力掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/sigma_selective-interleaved_generation_with_multi-attribute_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGMA: Selective-Interleaved Generation with Multi-Attribute Tokens
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/sigma_selective-interleaved_generation_with_multi-attribute_tokens/](https://papernotes.org/CVPR2026/image_generation/sigma_selective-interleaved_generation_with_multi-attribute_tokens/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SIGMA_Selective-Interleaved_Generation_with_Multi-Attribute_Tokens_CVPR_2026_paper.html)  
 **代码**: https://github.com/auihund/SIGMA  

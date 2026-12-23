@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/bidirectional_representations_augmented_autoregressive_biological_sequence_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossNovo: Bidirectional Representations Augmented Autoregressive Biological Sequence Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/bidirectional_representations_augmented_autoregressive_biological_sequence_gener/](https://papernotes.org/NeurIPS2025/computational_biology/bidirectional_representations_augmented_autoregressive_biological_sequence_gener/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08169](https://arxiv.org/abs/2510.08169)  
 **代码**: 待确认  

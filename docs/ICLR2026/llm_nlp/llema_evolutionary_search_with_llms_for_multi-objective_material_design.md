@@ -13,8 +13,12 @@ tags:
   - "代理模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/llema_evolutionary_search_with_llms_for_multi-objective_material_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLEMA: Evolutionary Search with LLMs for Multi-Objective Materials Discovery
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/llema_evolutionary_search_with_llms_for_multi-objective_material_design/](https://papernotes.org/ICLR2026/llm_nlp/llema_evolutionary_search_with_llms_for_multi-objective_material_design/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.22503](https://arxiv.org/abs/2510.22503)  
 **代码**: [github.com/scientific-discovery/LLEMA](https://github.com/scientific-discovery/LLEMA)  

@@ -13,8 +13,12 @@ tags:
   - "Agent-as-a-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/iwr-bench_can_lvlms_reconstruct_interactive_webpage_from_a_user_interaction_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IWR-Bench: Can LVLMs Reconstruct Interactive Webpage from a User Interaction Video?
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/iwr-bench_can_lvlms_reconstruct_interactive_webpage_from_a_user_interaction_vide/](https://papernotes.org/ICLR2026/multimodal_vlm/iwr-bench_can_lvlms_reconstruct_interactive_webpage_from_a_user_interaction_vide/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1zOp2WPMdZ](https://openreview.net/forum?id=1zOp2WPMdZ)  
 **代码**: 待开源（论文承诺公开 benchmark 与评测代码）  

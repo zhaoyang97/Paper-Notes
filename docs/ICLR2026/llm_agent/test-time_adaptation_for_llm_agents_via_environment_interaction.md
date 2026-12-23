@@ -12,8 +12,12 @@ tags:
   - "环境世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/test-time_adaptation_for_llm_agents_via_environment_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Adaptation for LLM Agents via Environment Interaction
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/test-time_adaptation_for_llm_agents_via_environment_interaction/](https://papernotes.org/ICLR2026/llm_agent/test-time_adaptation_for_llm_agents_via_environment_interaction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OH4PE0TDo0](https://openreview.net/forum?id=OH4PE0TDo0)  
 **代码**: https://github.com/r2llab/GTTA  

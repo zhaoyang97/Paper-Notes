@@ -13,8 +13,12 @@ tags:
   - "子空间去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/merlin_building_low-snr_robust_multimodal_llms_for_electromagnetic_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MERLIN: Building Low-SNR Robust Multimodal LLMs for Electromagnetic Signals
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/merlin_building_low-snr_robust_multimodal_llms_for_electromagnetic_signals/](https://papernotes.org/CVPR2026/multimodal_vlm/merlin_building_low-snr_robust_multimodal_llms_for_electromagnetic_signals/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_MERLIN_Building_Low-SNR_Robust_Multimodal_LLMs_for_Electromagnetic_Signals_CVPR_2026_paper.html)  
 **代码**: 项目页 https://em-merlin.github.io （代码待确认）  

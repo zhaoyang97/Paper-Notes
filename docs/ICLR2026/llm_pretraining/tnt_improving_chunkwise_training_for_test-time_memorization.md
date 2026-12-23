@@ -13,8 +13,12 @@ tags:
   - "Titans"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/tnt_improving_chunkwise_training_for_test-time_memorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TNT: Improving Chunkwise Training for Test-Time Memorization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/tnt_improving_chunkwise_training_for_test-time_memorization/](https://papernotes.org/ICLR2026/llm_pretraining/tnt_improving_chunkwise_training_for_test-time_memorization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rajioNWfRs](https://openreview.net/forum?id=rajioNWfRs)  
 **领域**: LLM预训练 / 序列建模 / 高效训练  

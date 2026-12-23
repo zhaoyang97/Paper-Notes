@@ -14,8 +14,12 @@ tags:
   - "hubness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/geometry-preserving_unsupervised_alignment_for_heterogeneous_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Preserving Unsupervised Alignment for Heterogeneous Foundation Models
 
+**网页版**: [https://papernotes.org/ICML2026/segmentation/geometry-preserving_unsupervised_alignment_for_heterogeneous_foundation_models/](https://papernotes.org/ICML2026/segmentation/geometry-preserving_unsupervised_alignment_for_heterogeneous_foundation_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.04385](https://arxiv.org/abs/2606.04385)  
 **代码**: https://github.com/Yuteam14/GPUA (有)  

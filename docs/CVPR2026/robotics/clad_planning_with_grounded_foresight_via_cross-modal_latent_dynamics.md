@@ -13,8 +13,12 @@ tags:
   - "自监督预见"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/clad_planning_with_grounded_foresight_via_cross-modal_latent_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLaD: Planning with Grounded Foresight via Cross-Modal Latent Dynamics
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/clad_planning_with_grounded_foresight_via_cross-modal_latent_dynamics/](https://papernotes.org/CVPR2026/robotics/clad_planning_with_grounded_foresight_via_cross-modal_latent_dynamics/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_CLaD_Planning_with_Grounded_Foresight_via_Cross-Modal_Latent_Dynamics_CVPR_2026_paper.html)  
 **代码**: https://andrewwwj.github.io/clad （项目主页）  

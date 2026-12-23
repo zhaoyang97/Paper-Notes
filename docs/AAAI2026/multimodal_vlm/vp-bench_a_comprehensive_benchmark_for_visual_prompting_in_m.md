@@ -13,8 +13,12 @@ tags:
   - "Benchmark设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/vp-bench_a_comprehensive_benchmark_for_visual_prompting_in_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VP-Bench: A Comprehensive Benchmark for Visual Prompting in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/vp-bench_a_comprehensive_benchmark_for_visual_prompting_in_m/](https://papernotes.org/AAAI2026/multimodal_vlm/vp-bench_a_comprehensive_benchmark_for_visual_prompting_in_m/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11438](https://arxiv.org/abs/2511.11438)  
 **代码**: [https://github.com/Endlinc/VP-Bench](https://github.com/Endlinc/VP-Bench)  

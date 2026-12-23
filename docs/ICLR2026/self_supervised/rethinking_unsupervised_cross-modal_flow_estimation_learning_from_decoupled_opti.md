@@ -13,8 +13,12 @@ tags:
   - "一致性约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/rethinking_unsupervised_cross-modal_flow_estimation_learning_from_decoupled_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Unsupervised Cross-Modal Flow Estimation: Learning from Decoupled Optimization and Consistency Constraint
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/rethinking_unsupervised_cross-modal_flow_estimation_learning_from_decoupled_opti/](https://papernotes.org/ICLR2026/self_supervised/rethinking_unsupervised_cross-modal_flow_estimation_learning_from_decoupled_opti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7kZQsiy36f](https://openreview.net/forum?id=7kZQsiy36f)  
 **代码**: https://github.com/RM-Zhang/DCFlow  

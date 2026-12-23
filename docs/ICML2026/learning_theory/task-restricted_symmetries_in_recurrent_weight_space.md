@@ -14,8 +14,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/task-restricted_symmetries_in_recurrent_weight_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Restricted Symmetries in Recurrent Weight Space
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/task-restricted_symmetries_in_recurrent_weight_space/](https://papernotes.org/ICML2026/learning_theory/task-restricted_symmetries_in_recurrent_weight_space/)  
 **会议**: ICML2026  
 **arXiv**: [2606.18457](https://arxiv.org/abs/2606.18457)  
 **代码**: 未公开  

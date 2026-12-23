@@ -13,8 +13,12 @@ tags:
   - "小时级视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/video-xl_extra-long_vision_language_model_for_hour-scale_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-XL: Extra-Long Vision Language Model for Hour-Scale Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/video-xl_extra-long_vision_language_model_for_hour-scale_video_understanding/](https://papernotes.org/CVPR2025/multimodal_vlm/video-xl_extra-long_vision_language_model_for_hour-scale_video_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.14485](https://arxiv.org/abs/2409.14485)  
 **代码**: [https://github.com/VectorSpaceLab/Video-XL](https://github.com/VectorSpaceLab/Video-XL)  

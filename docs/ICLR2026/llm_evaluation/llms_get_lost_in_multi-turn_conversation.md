@@ -14,8 +14,12 @@ tags:
   - "Lost-in-Conversation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Get Lost In Multi-Turn Conversation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/](https://papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.06120](https://arxiv.org/abs/2505.06120)  
 **论文**: [OpenReview 原文](https://openreview.net/forum?id=VKGTGGcwl6)  

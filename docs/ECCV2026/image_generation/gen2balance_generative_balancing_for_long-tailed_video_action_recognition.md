@@ -13,8 +13,12 @@ tags:
   - "两阶段训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/gen2balance_generative_balancing_for_long-tailed_video_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gen2Balance: Generative Balancing for Long-Tailed Video Action Recognition
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/gen2balance_generative_balancing_for_long-tailed_video_action_recognition/](https://papernotes.org/ECCV2026/image_generation/gen2balance_generative_balancing_for_long-tailed_video_action_recognition/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.22416](https://arxiv.org/abs/2606.22416)  
 **论文**: [https://prajwalgatti.github.io/gen2balance/](https://prajwalgatti.github.io/gen2balance/)  

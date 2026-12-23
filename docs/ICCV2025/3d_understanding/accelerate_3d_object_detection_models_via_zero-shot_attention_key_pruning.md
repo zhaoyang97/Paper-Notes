@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerate 3D Object Detection Models via Zero-Shot Attention Key Pruning
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/](https://papernotes.org/ICCV2025/3d_understanding/accelerate_3d_object_detection_models_via_zero-shot_attention_key_pruning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.08101](https://arxiv.org/abs/2503.08101)  
 **代码**: [https://github.com/iseri27/tg_gbc](https://github.com/iseri27/tg_gbc)  

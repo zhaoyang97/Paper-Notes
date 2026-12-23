@@ -13,8 +13,12 @@ tags:
   - "LLM集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/debate_or_vote_which_yields_better_decisions_in_multi-agent_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/debate_or_vote_which_yields_better_decisions_in_multi-agent_large_language_model/](https://papernotes.org/NeurIPS2025/llm_agent/debate_or_vote_which_yields_better_decisions_in_multi-agent_large_language_model/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2508.17536](https://arxiv.org/abs/2508.17536)  
 **代码**: [https://github.com/deeplearning-wisc/debate-or-vote](https://github.com/deeplearning-wisc/debate-or-vote)  

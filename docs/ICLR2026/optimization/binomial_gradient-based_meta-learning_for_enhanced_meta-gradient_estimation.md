@@ -13,8 +13,12 @@ tags:
   - "截断反向传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/binomial_gradient-based_meta-learning_for_enhanced_meta-gradient_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Binomial Gradient-Based Meta-Learning for Enhanced Meta-Gradient Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/binomial_gradient-based_meta-learning_for_enhanced_meta-gradient_estimation/](https://papernotes.org/ICLR2026/optimization/binomial_gradient-based_meta-learning_for_enhanced_meta-gradient_estimation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mKgUAO41zf](https://openreview.net/forum?id=mKgUAO41zf)  
 **代码**: 待确认  

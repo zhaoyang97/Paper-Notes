@@ -13,8 +13,12 @@ tags:
   - "预训练模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/does_data_scaling_lead_to_visual_compositional_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Data Scaling Lead to Visual Compositional Generalization?
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/does_data_scaling_lead_to_visual_compositional_generalization/](https://papernotes.org/ICML2025/llm_pretraining/does_data_scaling_lead_to_visual_compositional_generalization/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.07102](https://arxiv.org/abs/2507.07102)  
 **代码**: [https://github.com/oshapio/visual-compositional-generalization](https://github.com/oshapio/visual-compositional-generalization)  

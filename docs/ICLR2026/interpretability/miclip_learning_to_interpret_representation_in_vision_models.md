@@ -14,8 +14,12 @@ tags:
   - "模型控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/miclip_learning_to_interpret_representation_in_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MICLIP: Learning to Interpret Representation in Vision Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/miclip_learning_to_interpret_representation_in_vision_models/](https://papernotes.org/ICLR2026/interpretability/miclip_learning_to_interpret_representation_in_vision_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=28Hfz8RLcD](https://openreview.net/forum?id=28Hfz8RLcD)  
 **代码**: [项目主页](https://foundation-model-research.github.io/MICLIP)  

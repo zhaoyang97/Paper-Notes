@@ -14,8 +14,12 @@ tags:
   - "代表性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/mastering_collaborative_multi-modal_data_selection_a_focus_on_informativeness_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mastering Collaborative Multi-modal Data Selection: A Focus on Informativeness, Uniqueness, and Representativeness
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/mastering_collaborative_multi-modal_data_selection_a_focus_on_informativeness_un/](https://papernotes.org/ICCV2025/multimodal_vlm/mastering_collaborative_multi-modal_data_selection_a_focus_on_informativeness_un/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.06293](https://arxiv.org/abs/2412.06293)  
 **代码**: 有（论文中提供 URL）  

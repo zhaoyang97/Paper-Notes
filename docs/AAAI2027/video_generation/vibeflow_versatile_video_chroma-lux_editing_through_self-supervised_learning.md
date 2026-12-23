@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VibeFlow: Versatile Video Chroma-Lux Editing through Self-Supervised Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning/](https://papernotes.org/AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2604.13425](https://arxiv.org/abs/2604.13425)  
 **领域**: 视频生成  

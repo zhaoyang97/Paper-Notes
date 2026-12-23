@@ -15,8 +15,12 @@ tags:
   - "杠杆分数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/faster_algorithm_for_structured_john_ellipsoid_computation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faster Algorithms for Structured John Ellipsoid Computation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/faster_algorithm_for_structured_john_ellipsoid_computation/](https://papernotes.org/NeurIPS2025/optimization/faster_algorithm_for_structured_john_ellipsoid_computation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2211.14407](https://arxiv.org/abs/2211.14407)  
 **代码**: 无  

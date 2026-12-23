@@ -13,8 +13,12 @@ tags:
   - "文本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/bilingual_zero-shot_stance_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilingual Zero-Shot Stance Detection
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/bilingual_zero-shot_stance_detection/](https://papernotes.org/ACL2025/llm_nlp/bilingual_zero-shot_stance_detection/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: NLP理解  

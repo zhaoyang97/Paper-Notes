@@ -13,8 +13,12 @@ tags:
   - "自我反思"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/irote_human-like_traits_elicitation_of_large_language_model_via_in-context_self-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IROTE: Human-like Traits Elicitation of Large Language Model via In-Context Self-Reflective Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/irote_human-like_traits_elicitation_of_large_language_model_via_in-context_self-/](https://papernotes.org/AAAI2026/llm_nlp/irote_human-like_traits_elicitation_of_large_language_model_via_in-context_self-/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.08719](https://arxiv.org/abs/2508.08719)  
 **代码**: 无（仅发布了生成的 reflection 文本）  

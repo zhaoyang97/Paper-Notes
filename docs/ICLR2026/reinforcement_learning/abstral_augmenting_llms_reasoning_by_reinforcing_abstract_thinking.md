@@ -13,8 +13,12 @@ tags:
   - "distribution shift"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AbstRaL: Augmenting LLMs' Reasoning by Reinforcing Abstract Thinking
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking/](https://papernotes.org/ICLR2026/reinforcement_learning/abstral_augmenting_llms_reasoning_by_reinforcing_abstract_thinking/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.07751](https://arxiv.org/abs/2506.07751)  
 **代码**: 有  

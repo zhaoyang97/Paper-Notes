@@ -8,8 +8,12 @@ tags:
   - "时间序列"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/finding_time_series_anomalies_using_granular-ball_vector_data_description/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding Time Series Anomalies using Granular-ball Vector Data Description
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/finding_time_series_anomalies_using_granular-ball_vector_data_description/](https://papernotes.org/AAAI2026/time_series/finding_time_series_anomalies_using_granular-ball_vector_data_description/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12147](https://arxiv.org/abs/2511.12147)  
 **作者**: Lifeng Shen, Liang Peng, Ruiwen Liu, Shuyin Xia, Yi Liu

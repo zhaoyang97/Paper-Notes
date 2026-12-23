@@ -13,8 +13,12 @@ tags:
   - "Privacy-Utility Trade-off"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/enhancing_dpsgd_via_per-sample_momentum_and_low-pass_filtering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing DPSGD via Per-Sample Momentum and Low-Pass Filtering
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/enhancing_dpsgd_via_per-sample_momentum_and_low-pass_filtering/](https://papernotes.org/AAAI2026/llm_safety/enhancing_dpsgd_via_per-sample_momentum_and_low-pass_filtering/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.08841](https://arxiv.org/abs/2511.08841)  
 **代码**: 待确认  

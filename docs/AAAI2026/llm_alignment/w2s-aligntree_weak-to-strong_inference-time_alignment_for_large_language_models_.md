@@ -12,8 +12,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/w2s-aligntree_weak-to-strong_inference-time_alignment_for_large_language_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # W2S-AlignTree: Weak-to-Strong Inference-Time Alignment for Large Language Models via Monte Carlo Tree Search
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/w2s-aligntree_weak-to-strong_inference-time_alignment_for_large_language_models_/](https://papernotes.org/AAAI2026/llm_alignment/w2s-aligntree_weak-to-strong_inference-time_alignment_for_large_language_models_/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.11518](https://arxiv.org/abs/2511.11518)  
 **代码**: [有](https://github.com/alexzdy/W2S-AlignTree)  

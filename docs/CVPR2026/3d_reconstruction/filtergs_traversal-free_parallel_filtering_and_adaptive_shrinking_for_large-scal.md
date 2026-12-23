@@ -13,8 +13,12 @@ tags:
   - "冗余键值对裁剪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/filtergs_traversal-free_parallel_filtering_and_adaptive_shrinking_for_large-scal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FilterGS: Traversal-Free Parallel Filtering and Adaptive Shrinking for Large-Scale LoD 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/filtergs_traversal-free_parallel_filtering_and_adaptive_shrinking_for_large-scal/](https://papernotes.org/CVPR2026/3d_reconstruction/filtergs_traversal-free_parallel_filtering_and_adaptive_shrinking_for_large-scal/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FilterGS_Traversal-Free_Parallel_Filtering_and_Adaptive_Shrinking_for_Large-Scale_LoD_CVPR_2026_paper.html)  
 **代码**: https://github.com/xenon-w/FilterGS  

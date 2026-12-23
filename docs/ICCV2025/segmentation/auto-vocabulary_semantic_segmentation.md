@@ -13,8 +13,12 @@ tags:
   - "LLM evaluator"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/auto-vocabulary_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-Vocabulary Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/auto-vocabulary_semantic_segmentation/](https://papernotes.org/ICCV2025/segmentation/auto-vocabulary_semantic_segmentation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2312.04539](https://arxiv.org/abs/2312.04539)  
 **代码**: 即将公开  

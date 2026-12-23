@@ -13,8 +13,12 @@ tags:
   - "少步采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/meanflow_transformers_with_representation_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeanFlow Transformers with Representation Autoencoders
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/meanflow_transformers_with_representation_autoencoders/](https://papernotes.org/CVPR2026/image_generation/meanflow_transformers_with_representation_autoencoders/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_MeanFlow_Transformers_with_Representation_Autoencoders_CVPR_2026_paper.html)  
 **代码**: https://github.com/sony/mf-rae  

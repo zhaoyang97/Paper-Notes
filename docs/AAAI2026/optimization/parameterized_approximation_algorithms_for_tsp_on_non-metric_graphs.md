@@ -13,8 +13,12 @@ tags:
   - "三角不等式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/parameterized_approximation_algorithms_for_tsp_on_non-metric_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameterized Approximation Algorithms for TSP on Non-Metric Graphs
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/parameterized_approximation_algorithms_for_tsp_on_non-metric_graphs/](https://papernotes.org/AAAI2026/optimization/parameterized_approximation_algorithms_for_tsp_on_non-metric_graphs/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.03642](https://arxiv.org/abs/2503.03642)  
 **代码**: 无  

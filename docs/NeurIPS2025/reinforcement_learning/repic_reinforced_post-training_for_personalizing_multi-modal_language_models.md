@@ -12,8 +12,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/repic_reinforced_post-training_for_personalizing_multi-modal_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RePIC: Reinforced Post-Training for Personalizing Multi-Modal Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/repic_reinforced_post-training_for_personalizing_multi-modal_language_models/](https://papernotes.org/NeurIPS2025/reinforcement_learning/repic_reinforced_post-training_for_personalizing_multi-modal_language_models/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2506.18369](https://arxiv.org/abs/2506.18369)

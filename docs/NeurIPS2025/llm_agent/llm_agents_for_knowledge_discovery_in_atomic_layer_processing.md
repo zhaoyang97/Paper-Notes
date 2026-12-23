@@ -12,8 +12,12 @@ tags:
   - "tool-augmented reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/llm_agents_for_knowledge_discovery_in_atomic_layer_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Agents for Knowledge Discovery in Atomic Layer Processing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/llm_agents_for_knowledge_discovery_in_atomic_layer_processing/](https://papernotes.org/NeurIPS2025/llm_agent/llm_agents_for_knowledge_discovery_in_atomic_layer_processing/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26201](https://arxiv.org/abs/2509.26201)  
 **代码**: [https://github.com/awwerbro/ALDReactor](https://github.com/awwerbro/ALDReactor)  

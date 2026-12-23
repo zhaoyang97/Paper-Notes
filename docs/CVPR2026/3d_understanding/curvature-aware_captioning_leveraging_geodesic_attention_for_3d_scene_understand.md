@@ -13,8 +13,12 @@ tags:
   - "非欧几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curvature-Aware Captioning: Leveraging Geodesic Attention for 3D Scene Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/](https://papernotes.org/CVPR2026/3d_understanding/curvature-aware_captioning_leveraging_geodesic_attention_for_3d_scene_understand/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Curvature-Aware_Captioning_Leveraging_Geodesic_Attention_for_3D_Scene_Understanding_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "高分辨率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/confidence-guided_multi-scale_aggregation_for_sparse-view_high-resolution_3d_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confidence-Guided Multi-Scale Aggregation for Sparse-View High-Resolution 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/confidence-guided_multi-scale_aggregation_for_sparse-view_high-resolution_3d_gau/](https://papernotes.org/CVPR2026/3d_reconstruction/confidence-guided_multi-scale_aggregation_for_sparse-view_high-resolution_3d_gau/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Confidence-Guided_Multi-Scale_Aggregation_for_Sparse-View_High-Resolution_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: 未公开  

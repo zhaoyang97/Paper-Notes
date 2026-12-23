@@ -13,8 +13,12 @@ tags:
   - "量化感知训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/gaussianimage_boosted_image_representation_and_compression_with_2d_gaussian_spla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianImage++: Boosted Image Representation and Compression with 2D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/AAAI2026/others/gaussianimage_boosted_image_representation_and_compression_with_2d_gaussian_spla/](https://papernotes.org/AAAI2026/others/gaussianimage_boosted_image_representation_and_compression_with_2d_gaussian_spla/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.19108](https://arxiv.org/abs/2512.19108)  
 **代码**: [https://github.com/Sweethyh/GaussianImage_plus](https://github.com/Sweethyh/GaussianImage_plus)  

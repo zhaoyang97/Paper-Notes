@@ -13,8 +13,12 @@ tags:
   - "value alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/value_spectrum_vlm_pref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Value-Spectrum: Quantifying Preferences of Vision-Language Models via Value Decomposition
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/value_spectrum_vlm_pref/](https://papernotes.org/ACL2025/multimodal_vlm/value_spectrum_vlm_pref/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.11479](https://arxiv.org/abs/2411.11479)  
 **代码**: [https://github.com/Jeremyyny/Value-Spectrum](https://github.com/Jeremyyny/Value-Spectrum)  

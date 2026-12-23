@@ -13,8 +13,12 @@ tags:
   - "体育视频分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/few-shot_precise_event_spotting_via_unified_multi-entity_graph_and_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Precise Event Spotting via Unified Multi-Entity Graph and Distillation
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/few-shot_precise_event_spotting_via_unified_multi-entity_graph_and_distillation/](https://papernotes.org/AAAI2026/multimodal_vlm/few-shot_precise_event_spotting_via_unified_multi-entity_graph_and_distillation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14186](https://arxiv.org/abs/2511.14186)  
 **代码**: [github.com/LZYAndy/UMEG-Net](https://github.com/LZYAndy/UMEG-Net)  

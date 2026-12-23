@@ -13,8 +13,12 @@ tags:
   - "warm-start"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/on_the_expressive_power_of_gnns_to_solve_linear_sdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Expressive Power of GNNs to Solve Linear SDPs
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/on_the_expressive_power_of_gnns_to_solve_linear_sdps/](https://papernotes.org/ICML2026/optimization/on_the_expressive_power_of_gnns_to_solve_linear_sdps/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.27786](https://arxiv.org/abs/2604.27786)  
 **代码**: 未公开  

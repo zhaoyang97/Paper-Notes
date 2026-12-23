@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/rethinking_few-shot_adaptation_of_vision-language_models_in_two_stages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Few-Shot Adaptation of Vision-Language Models in Two Stages
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/rethinking_few-shot_adaptation_of_vision-language_models_in_two_stages/](https://papernotes.org/CVPR2025/multimodal_vlm/rethinking_few-shot_adaptation_of_vision-language_models_in_two_stages/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.11609](https://arxiv.org/abs/2503.11609)  
 **代码**: [https://github.com/FarinaMatteo/rethinking_fewshot_vlms](https://github.com/FarinaMatteo/rethinking_fewshot_vlms)  

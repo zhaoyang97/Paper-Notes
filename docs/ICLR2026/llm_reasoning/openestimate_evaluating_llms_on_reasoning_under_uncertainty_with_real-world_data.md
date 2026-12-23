@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/openestimate_evaluating_llms_on_reasoning_under_uncertainty_with_real-world_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenEstimate: Evaluating LLMs on Reasoning Under Uncertainty with Real-World Data
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/openestimate_evaluating_llms_on_reasoning_under_uncertainty_with_real-world_data/](https://papernotes.org/ICLR2026/llm_reasoning/openestimate_evaluating_llms_on_reasoning_under_uncertainty_with_real-world_data/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sAzUQkP47r](https://openreview.net/forum?id=sAzUQkP47r)  
 **代码**: https://github.com/alanarenda/openestimate  

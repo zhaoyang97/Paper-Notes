@@ -13,8 +13,12 @@ tags:
   - "MCTS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/rethinking_external_slow-thinking_from_snowball_errors_to_probability_of_correct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking External Slow-Thinking: From Snowball Errors to Probability of Correct Reasoning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/rethinking_external_slow-thinking_from_snowball_errors_to_probability_of_correct/](https://papernotes.org/ICML2025/llm_reasoning/rethinking_external_slow-thinking_from_snowball_errors_to_probability_of_correct/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.15602](https://arxiv.org/abs/2501.15602)  
 **代码**: [ZyGan1999/Snowball-Errors-and-Probability](https://github.com/ZyGan1999/Snowball-Errors-and-Probability)  

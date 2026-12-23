@@ -13,8 +13,12 @@ tags:
   - "去毒化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cogsteer_cognition-inspired_selective_layer_intervention_for_efficiently_steerin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogSteer: Cognition-Inspired Selective Layer Intervention for Efficiently Steering Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cogsteer_cognition-inspired_selective_layer_intervention_for_efficiently_steerin/](https://papernotes.org/ACL2025/llm_nlp/cogsteer_cognition-inspired_selective_layer_intervention_for_efficiently_steerin/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.17714](https://arxiv.org/abs/2410.17714)  
 **代码**: [https://github.com/Ethanscuter/CogSteer](https://github.com/Ethanscuter/CogSteer)  

@@ -13,8 +13,12 @@ tags:
   - "测试时任务路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/mergevla_cross-skill_model_merging_toward_a_generalist_vision-language-action_ag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MergeVLA: Cross-Skill Model Merging Toward a Generalist Vision-Language-Action Agent
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/mergevla_cross-skill_model_merging_toward_a_generalist_vision-language-action_ag/](https://papernotes.org/CVPR2026/robotics/mergevla_cross-skill_model_merging_toward_a_generalist_vision-language-action_ag/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.18810](https://arxiv.org/abs/2511.18810)  
 **代码**: 无  

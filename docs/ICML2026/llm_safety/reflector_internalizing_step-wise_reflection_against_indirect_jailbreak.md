@@ -13,8 +13,12 @@ tags:
   - "双奖励 GDPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/reflector_internalizing_step-wise_reflection_against_indirect_jailbreak/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REFLECTOR：把"边走边自省"内化进生成轨迹以抵御间接越狱
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/reflector_internalizing_step-wise_reflection_against_indirect_jailbreak/](https://papernotes.org/ICML2026/llm_safety/reflector_internalizing_step-wise_reflection_against_indirect_jailbreak/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.20654](https://arxiv.org/abs/2605.20654)  
 **代码**: https://github.com/mjc-ma-01/self-reflection-llm.git (有)  

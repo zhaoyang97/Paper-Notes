@@ -13,8 +13,12 @@ tags:
   - "脑区图建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/cross-domain_dual-stream_feature_disentanglement_for_brain_disorder_prediction_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-domain Dual-stream Feature Disentanglement for Brain Disorder Prediction with Sparsely Labeled PET
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/cross-domain_dual-stream_feature_disentanglement_for_brain_disorder_prediction_w/](https://papernotes.org/CVPR2026/medical_imaging/cross-domain_dual-stream_feature_disentanglement_for_brain_disorder_prediction_w/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Cross-domain_Dual-stream_Feature_Disentanglement_for_Brain_Disorder_Prediction_with_Sparsely_CVPR_2026_paper.html)  
 **代码**: 未公开  

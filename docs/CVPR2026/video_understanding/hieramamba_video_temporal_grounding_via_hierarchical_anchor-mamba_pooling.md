@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/hieramamba_video_temporal_grounding_via_hierarchical_anchor-mamba_pooling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HieraMamba: Video Temporal Grounding via Hierarchical Anchor-Mamba Pooling
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/hieramamba_video_temporal_grounding_via_hierarchical_anchor-mamba_pooling/](https://papernotes.org/CVPR2026/video_understanding/hieramamba_video_temporal_grounding_via_hierarchical_anchor-mamba_pooling/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.23043](https://arxiv.org/abs/2510.23043)  
 **代码**: [https://vision.cs.utexas.edu/projects/hieramamba](https://vision.cs.utexas.edu/projects/hieramamba)  

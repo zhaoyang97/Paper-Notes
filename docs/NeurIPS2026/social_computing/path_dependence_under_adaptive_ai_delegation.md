@@ -12,8 +12,12 @@ tags:
   - "人机协同"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/social_computing/path_dependence_under_adaptive_ai_delegation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Path Dependence under Adaptive AI Delegation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/social_computing/path_dependence_under_adaptive_ai_delegation/](https://papernotes.org/NeurIPS2026/social_computing/path_dependence_under_adaptive_ai_delegation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.02950](https://arxiv.org/abs/2603.02950)  
 **OpenReview**: [https://openreview.net/forum?id=PkZ0HjhBDH](https://openreview.net/forum?id=PkZ0HjhBDH)  

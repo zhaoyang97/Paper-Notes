@@ -13,8 +13,12 @@ tags:
   - "覆盖率保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/test-time_augmentation_improves_efficiency_in_conformal_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Augmentation Improves Efficiency in Conformal Prediction
 
+**网页版**: [https://papernotes.org/CVPR2025/optimization/test-time_augmentation_improves_efficiency_in_conformal_prediction/](https://papernotes.org/CVPR2025/optimization/test-time_augmentation_improves_efficiency_in_conformal_prediction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.22764](https://arxiv.org/abs/2505.22764)  
 **代码**: 待公开  

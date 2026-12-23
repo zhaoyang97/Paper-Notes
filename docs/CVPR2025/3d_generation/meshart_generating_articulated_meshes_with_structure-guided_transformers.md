@@ -13,8 +13,12 @@ tags:
   - "部件关节"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/meshart_generating_articulated_meshes_with_structure-guided_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshArt: Generating Articulated Meshes with Structure-Guided Transformers
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/meshart_generating_articulated_meshes_with_structure-guided_transformers/](https://papernotes.org/CVPR2025/3d_generation/meshart_generating_articulated_meshes_with_structure-guided_transformers/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.11596](https://arxiv.org/abs/2412.11596)  
 **代码**: [https://daoyig.github.io/Mesh_Art/](https://daoyig.github.io/Mesh_Art/)  

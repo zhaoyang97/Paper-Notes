@@ -13,8 +13,12 @@ tags:
   - "LLM压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/pedagogically-inspired_data_synthesis_for_language_model_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pedagogically-Inspired Data Synthesis for Language Model Knowledge Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/pedagogically-inspired_data_synthesis_for_language_model_knowledge_distillation/](https://papernotes.org/ICLR2026/model_compression/pedagogically-inspired_data_synthesis_for_language_model_knowledge_distillation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.12172](https://arxiv.org/abs/2602.12172)  
 **代码**: 无  

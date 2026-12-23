@@ -6,8 +6,12 @@ description: "斯坦福大学与威斯康星大学麦迪逊分校提出 P-Bench 
 tags: [LLM Agent, 假设检验, 强化学习, 统计推断, P-Bench]
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/](https://papernotes.org/NeurIPS2026/llm_agent/fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.07437](https://arxiv.org/abs/2608.07437)  
 **OpenReview**: [https://openreview.net/forum?id=ShMNgympCf](https://openreview.net/forum?id=ShMNgympCf)  

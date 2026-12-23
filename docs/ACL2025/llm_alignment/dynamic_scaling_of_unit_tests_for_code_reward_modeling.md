@@ -7,7 +7,12 @@ tags:
   - "LLM对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/dynamic_scaling_of_unit_tests_for_code_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Scaling of Unit Tests for Code Reward Modeling
+
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/dynamic_scaling_of_unit_tests_for_code_reward_modeling/](https://papernotes.org/ACL2025/llm_alignment/dynamic_scaling_of_unit_tests_for_code_reward_modeling/)  
 
 | 属性 | 内容 |
 |------|------|

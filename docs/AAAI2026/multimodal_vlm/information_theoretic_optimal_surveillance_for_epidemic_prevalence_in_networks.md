@@ -13,8 +13,12 @@ tags:
   - "传感器选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/information_theoretic_optimal_surveillance_for_epidemic_prevalence_in_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information Theoretic Optimal Surveillance for Epidemic Prevalence in Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/information_theoretic_optimal_surveillance_for_epidemic_prevalence_in_networks/](https://papernotes.org/AAAI2026/multimodal_vlm/information_theoretic_optimal_surveillance_for_epidemic_prevalence_in_networks/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.04267](https://arxiv.org/abs/2601.04267)  
 **代码**: 无  

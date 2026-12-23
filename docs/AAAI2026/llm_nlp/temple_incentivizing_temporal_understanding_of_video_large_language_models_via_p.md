@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/temple_incentivizing_temporal_understanding_of_video_large_language_models_via_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEMPLE: Incentivizing Temporal Understanding of Video LLMs via Progressive Pre-SFT Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/temple_incentivizing_temporal_understanding_of_video_large_language_models_via_p/](https://papernotes.org/AAAI2026/llm_nlp/temple_incentivizing_temporal_understanding_of_video_large_language_models_via_p/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.16929](https://arxiv.org/abs/2503.16929)  
 **代码**: [GitHub](https://github.com/lscpku/TEMPLE)  

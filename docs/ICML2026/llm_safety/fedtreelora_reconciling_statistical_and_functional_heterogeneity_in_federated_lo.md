@@ -13,8 +13,12 @@ tags:
   - "异质性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/fedtreelora_reconciling_statistical_and_functional_heterogeneity_in_federated_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedTreeLoRA: Reconciling Statistical and Functional Heterogeneity in Federated LoRA Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/fedtreelora_reconciling_statistical_and_functional_heterogeneity_in_federated_lo/](https://papernotes.org/ICML2026/llm_safety/fedtreelora_reconciling_statistical_and_functional_heterogeneity_in_federated_lo/)  
 **会议**: ICML2026  
 **arXiv**: [2603.13282](https://arxiv.org/abs/2603.13282)  
 **代码**: 待确认  

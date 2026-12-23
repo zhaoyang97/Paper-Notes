@@ -13,8 +13,12 @@ tags:
   - "签名核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/learning_manifold_and_itô_dynamics_with_branched_neural_rough_differential_equat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Manifold and Itô Dynamics with Branched Neural Rough Differential Equations
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/learning_manifold_and_itô_dynamics_with_branched_neural_rough_differential_equat/](https://papernotes.org/ICML2026/time_series/learning_manifold_and_itô_dynamics_with_branched_neural_rough_differential_equat/)  
 **会议**: ICML2026  
 **arXiv**: [2606.05272](https://arxiv.org/abs/2606.05272)  
 **代码**: Roughrax（JAX 包，作者随文发布）  

@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/adaptive_lora_experts_allocation_and_selection_for_federated_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive LoRA Experts Allocation and Selection for Federated Fine-Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/adaptive_lora_experts_allocation_and_selection_for_federated_fine-tuning/](https://papernotes.org/NeurIPS2025/llm_safety/adaptive_lora_experts_allocation_and_selection_for_federated_fine-tuning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15087](https://arxiv.org/abs/2509.15087)  
 **代码**: 无  

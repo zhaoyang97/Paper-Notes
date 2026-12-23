@@ -12,8 +12,12 @@ tags:
   - "AUP optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/taylorpoda_a_taylor_expansion-based_method_to_improve_post-hoc_attributions_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaylorPODA: A Taylor Expansion-Based Method to Improve Post-Hoc Attributions for Opaque Models
 
+**网页版**: [https://papernotes.org/AAAI2026/others/taylorpoda_a_taylor_expansion-based_method_to_improve_post-hoc_attributions_for_/](https://papernotes.org/AAAI2026/others/taylorpoda_a_taylor_expansion-based_method_to_improve_post-hoc_attributions_for_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.10643](https://arxiv.org/abs/2507.10643)  
 **代码**: 附录提供  

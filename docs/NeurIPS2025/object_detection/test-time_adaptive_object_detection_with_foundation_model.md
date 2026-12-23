@@ -13,8 +13,12 @@ tags:
   - "动态记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/test-time_adaptive_object_detection_with_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Adaptive Object Detection with Foundation Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/test-time_adaptive_object_detection_with_foundation_model/](https://papernotes.org/NeurIPS2025/object_detection/test-time_adaptive_object_detection_with_foundation_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25175](https://arxiv.org/abs/2510.25175)  
 **代码**: [https://github.com/gaoyingjay/ttaod_foundation](https://github.com/gaoyingjay/ttaod_foundation)  

@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/dcad-2000_a_multilingual_dataset_across_2000_languages_with_data_cleaning_as_ano/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCAD-2000: A Multilingual Dataset across 2000+ Languages with Data Cleaning as Anomaly Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/dcad-2000_a_multilingual_dataset_across_2000_languages_with_data_cleaning_as_ano/](https://papernotes.org/NeurIPS2025/object_detection/dcad-2000_a_multilingual_dataset_across_2000_languages_with_data_cleaning_as_ano/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.11546](https://arxiv.org/abs/2502.11546)  
 **代码**: [https://github.com/yl-shen/DCAD-2000](https://github.com/yl-shen/DCAD-2000)  

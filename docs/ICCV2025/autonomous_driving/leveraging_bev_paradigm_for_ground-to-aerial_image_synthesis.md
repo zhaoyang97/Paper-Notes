@@ -13,8 +13,12 @@ tags:
   - "街景到卫星图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/leveraging_bev_paradigm_for_ground-to-aerial_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkyDiffusion: Leveraging BEV Paradigm for Ground-to-Aerial Image Synthesis
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/leveraging_bev_paradigm_for_ground-to-aerial_image_synthesis/](https://papernotes.org/ICCV2025/autonomous_driving/leveraging_bev_paradigm_for_ground-to-aerial_image_synthesis/)  
 **会议**: ICCV 2025  
 **arXiv**: [2408.01812](https://arxiv.org/abs/2408.01812)  
 **代码**: [https://opendatalab.github.io/skydiffusion/](https://opendatalab.github.io/skydiffusion/)  

@@ -14,8 +14,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/from_pixels_to_views_learning_angular-aware_and_physics-consistent_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Pixels to Views: Learning Angular-Aware and Physics-Consistent Representations for Light Field Microscopy
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/from_pixels_to_views_learning_angular-aware_and_physics-consistent_representatio/](https://papernotes.org/NeurIPS2025/medical_imaging/from_pixels_to_views_learning_angular-aware_and_physics-consistent_representatio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22577](https://arxiv.org/abs/2510.22577)  
 **代码**: [https://github.com/hefengcs/XLFM-Former](https://github.com/hefengcs/XLFM-Former)  

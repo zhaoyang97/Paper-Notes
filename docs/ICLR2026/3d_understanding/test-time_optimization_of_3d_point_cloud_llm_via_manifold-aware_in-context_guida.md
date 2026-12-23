@@ -13,8 +13,12 @@ tags:
   - "OOD检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/test-time_optimization_of_3d_point_cloud_llm_via_manifold-aware_in-context_guida/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Optimization of 3D Point Cloud LLM via Manifold-Aware In-Context Guidance and Refinement
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/test-time_optimization_of_3d_point_cloud_llm_via_manifold-aware_in-context_guida/](https://papernotes.org/ICLR2026/3d_understanding/test-time_optimization_of_3d_point_cloud_llm_via_manifold-aware_in-context_guida/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qsra0EsUpe](https://openreview.net/forum?id=qsra0EsUpe)  
 **代码**: https://github.com/handsome999KK/PGLLM  

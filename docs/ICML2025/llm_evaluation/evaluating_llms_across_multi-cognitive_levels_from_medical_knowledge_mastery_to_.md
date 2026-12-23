@@ -13,8 +13,12 @@ tags:
   - "临床推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/evaluating_llms_across_multi-cognitive_levels_from_medical_knowledge_mastery_to_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiCogEval: Evaluating LLMs Across Multi-Cognitive Levels
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/evaluating_llms_across_multi-cognitive_levels_from_medical_knowledge_mastery_to_/](https://papernotes.org/ICML2025/llm_evaluation/evaluating_llms_across_multi-cognitive_levels_from_medical_knowledge_mastery_to_/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.08349](https://arxiv.org/abs/2506.08349)  
 **代码**: [https://github.com/THUMLP/MultiCogEval](https://github.com/THUMLP/MultiCogEval)  

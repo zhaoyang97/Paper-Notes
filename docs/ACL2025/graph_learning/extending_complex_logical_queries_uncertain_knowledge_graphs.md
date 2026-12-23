@@ -7,7 +7,12 @@ tags:
   - "图学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/extending_complex_logical_queries_uncertain_knowledge_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extending Complex Logical Queries on Uncertain Knowledge Graphs
+
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/extending_complex_logical_queries_uncertain_knowledge_graphs/](https://papernotes.org/ACL2025/graph_learning/extending_complex_logical_queries_uncertain_knowledge_graphs/)  
 
 | 会议 | arXiv | 代码 | 领域 | 关键词 |
 |------|-------|------|------|--------|

@@ -13,8 +13,12 @@ tags:
   - "无标注图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/rise_reliable_improvement_in_self-evolving_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RISE: Reliable Improvement in Self-Evolving Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/rise_reliable_improvement_in_self-evolving_vision-language_models/](https://papernotes.org/ICLR2027/multimodal_vlm/rise_reliable_improvement_in_self-evolving_vision-language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.20914](https://arxiv.org/abs/2605.20914)  
 **代码**: [https://github.com/AMAP-ML/RISE](https://github.com/AMAP-ML/RISE)  

@@ -13,8 +13,12 @@ tags:
   - "依赖分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Code2Bench: Scaling Source and Rigor for Dynamic Benchmark Construction
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction/](https://papernotes.org/ICLR2026/code_intelligence/code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QZmKyAy1VK](https://openreview.net/forum?id=QZmKyAy1VK)  
 **代码**: https://code2bench.github.io/  

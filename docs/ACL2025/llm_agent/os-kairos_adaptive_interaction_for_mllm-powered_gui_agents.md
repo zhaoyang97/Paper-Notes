@@ -14,8 +14,12 @@ tags:
   - "协作探测框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/os-kairos_adaptive_interaction_for_mllm-powered_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OS-Kairos: Adaptive Interaction for MLLM-Powered GUI Agents
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/os-kairos_adaptive_interaction_for_mllm-powered_gui_agents/](https://papernotes.org/ACL2025/llm_agent/os-kairos_adaptive_interaction_for_mllm-powered_gui_agents/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.16465](https://arxiv.org/abs/2503.16465)  
 **代码**: [https://github.com/Wuzheng02/OS-Kairos](https://github.com/Wuzheng02/OS-Kairos)  

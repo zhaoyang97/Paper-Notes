@@ -13,8 +13,12 @@ tags:
   - "时序理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/arrowgev_grounding_events_in_video_via_learning_the_arrow_of_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArrowGEV: Grounding Events in Video via Learning the Arrow of Time
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/arrowgev_grounding_events_in_video_via_learning_the_arrow_of_time/](https://papernotes.org/ACL2026/vlm_reasoning/arrowgev_grounding_events_in_video_via_learning_the_arrow_of_time/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.06559](https://arxiv.org/abs/2601.06559)  
 **代码**: [有](https://arxiv.org/abs/2601.06559)（Code / Model / Data 均公开）  

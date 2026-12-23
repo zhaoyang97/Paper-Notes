@@ -12,8 +12,12 @@ tags:
   - "运动控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/periodic_skill_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Periodic Skill Discovery
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/periodic_skill_discovery/](https://papernotes.org/NeurIPS2025/robotics/periodic_skill_discovery/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03187](https://arxiv.org/abs/2511.03187)  
 **代码**: 有 (jonghaepark.github.io/psd)  

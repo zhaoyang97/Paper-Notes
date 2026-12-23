@@ -14,8 +14,12 @@ tags:
   - "过度思考"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/frost_filtering_reasoning_outliers_with_attention_for_efficient_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FROST: Filtering Reasoning Outliers with Attention for Efficient Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/frost_filtering_reasoning_outliers_with_attention_for_efficient_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/frost_filtering_reasoning_outliers_with_attention_for_efficient_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a9dngZLqGS](https://openreview.net/forum?id=a9dngZLqGS)  
 **代码**: 待确认  

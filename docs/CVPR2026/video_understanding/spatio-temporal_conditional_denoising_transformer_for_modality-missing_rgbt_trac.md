@@ -13,8 +13,12 @@ tags:
   - "扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/spatio-temporal_conditional_denoising_transformer_for_modality-missing_rgbt_trac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatio-Temporal Conditional Denoising Transformer for Modality-Missing RGBT Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/spatio-temporal_conditional_denoising_transformer_for_modality-missing_rgbt_trac/](https://papernotes.org/CVPR2026/video_understanding/spatio-temporal_conditional_denoising_transformer_for_modality-missing_rgbt_trac/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Spatio-Temporal_Conditional_Denoising_Transformer_for_Modality-Missing_RGBT_Tracking_CVPR_2026_paper.html)  
 **代码**: 无  

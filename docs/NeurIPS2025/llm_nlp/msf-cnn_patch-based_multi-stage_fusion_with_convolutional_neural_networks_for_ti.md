@@ -15,8 +15,12 @@ tags:
   - "IoT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/msf-cnn_patch-based_multi-stage_fusion_with_convolutional_neural_networks_for_ti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # msf-CNN: Patch-based Multi-Stage Fusion with Convolutional Neural Networks for TinyML
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/msf-cnn_patch-based_multi-stage_fusion_with_convolutional_neural_networks_for_ti/](https://papernotes.org/NeurIPS2025/llm_nlp/msf-cnn_patch-based_multi-stage_fusion_with_convolutional_neural_networks_for_ti/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11483](https://arxiv.org/abs/2505.11483)  
 **代码**: [GitHub](https://github.com/TinyPART/msf-CNN)  

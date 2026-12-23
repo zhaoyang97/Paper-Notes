@@ -13,8 +13,12 @@ tags:
   - "模仿学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/egobridge_domain_adaptation_for_generalizable_imitation_from_egocentric_human_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoBridge: Domain Adaptation for Generalizable Imitation from Egocentric Human Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/egobridge_domain_adaptation_for_generalizable_imitation_from_egocentric_human_da/](https://papernotes.org/NeurIPS2025/robotics/egobridge_domain_adaptation_for_generalizable_imitation_from_egocentric_human_da/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2509.19626](https://arxiv.org/abs/2509.19626)  
 **代码**: [ego-bridge.github.io](https://ego-bridge.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "mental transformation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang/](https://papernotes.org/ICLR2026/vlm_reasoning/spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.13394](https://arxiv.org/abs/2510.13394)  
 **代码**: [https://github.com/Spatial-DISE](https://github.com/Spatial-DISE)  

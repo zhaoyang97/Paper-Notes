@@ -13,8 +13,12 @@ tags:
   - "特征解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/dual-prototype-guided_multi-task_learning_for_unsupervised_anomaly_detection_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Prototype-Guided Multi-task Learning for Unsupervised Anomaly Detection and Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/dual-prototype-guided_multi-task_learning_for_unsupervised_anomaly_detection_and/](https://papernotes.org/CVPR2026/object_detection/dual-prototype-guided_multi-task_learning_for_unsupervised_anomaly_detection_and/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Dual-Prototype-Guided_Multi-task_Learning_for_Unsupervised_Anomaly_Detection_and_Classification_CVPR_2026_paper.html)  
 **代码**: https://github.com/luoqianhao/PG-SFD  

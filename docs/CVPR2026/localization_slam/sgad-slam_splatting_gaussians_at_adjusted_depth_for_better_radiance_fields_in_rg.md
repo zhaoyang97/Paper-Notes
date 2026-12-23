@@ -13,8 +13,12 @@ tags:
   - "广义ICP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sgad-slam_splatting_gaussians_at_adjusted_depth_for_better_radiance_fields_in_rg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGAD-SLAM: Splatting Gaussians at Adjusted Depth for Better Radiance Fields in RGBD SLAM
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sgad-slam_splatting_gaussians_at_adjusted_depth_for_better_radiance_fields_in_rg/](https://papernotes.org/CVPR2026/localization_slam/sgad-slam_splatting_gaussians_at_adjusted_depth_for_better_radiance_fields_in_rg/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21055](https://arxiv.org/abs/2603.21055)  
 **代码**: [https://machineperceptionlab.github.io/SGAD-SLAM-Project](https://machineperceptionlab.github.io/SGAD-SLAM-Project)  

@@ -13,8 +13,12 @@ tags:
   - "ReAct"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/think_twice_before_you_act_enhancing_agent_behavioral_safety_with_thought_correc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Twice Before You Act: Enhancing Agent Behavioral Safety with Thought Correction
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/think_twice_before_you_act_enhancing_agent_behavioral_safety_with_thought_correc/](https://papernotes.org/ICML2026/llm_agent/think_twice_before_you_act_enhancing_agent_behavioral_safety_with_thought_correc/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.11063](https://arxiv.org/abs/2505.11063)  
 **代码**: https://huggingface.co/WhitzardAgent/Thought-Aligner-7B  

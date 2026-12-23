@@ -13,8 +13,12 @@ tags:
   - "互信息最大化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/structxlip_enhancing_vision-language_models_with_multimodal_structural_cues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StructXLIP: Enhancing Vision-Language Models with Multimodal Structural Cues
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/structxlip_enhancing_vision-language_models_with_multimodal_structural_cues/](https://papernotes.org/CVPR2026/multimodal_vlm/structxlip_enhancing_vision-language_models_with_multimodal_structural_cues/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20089](https://arxiv.org/abs/2602.20089)  
 **代码**: [https://github.com/intelligolabs/StructXLIP](https://github.com/intelligolabs/StructXLIP)  

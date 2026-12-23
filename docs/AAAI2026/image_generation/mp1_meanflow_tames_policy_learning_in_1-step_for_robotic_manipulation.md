@@ -13,8 +13,12 @@ tags:
   - "分散损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/mp1_meanflow_tames_policy_learning_in_1-step_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MP1: MeanFlow Tames Policy Learning in 1-step for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/mp1_meanflow_tames_policy_learning_in_1-step_for_robotic_manipulation/](https://papernotes.org/AAAI2026/image_generation/mp1_meanflow_tames_policy_learning_in_1-step_for_robotic_manipulation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.10543](https://arxiv.org/abs/2507.10543)  
 **代码**: [github.com/LogSSim/MP1](https://github.com/LogSSim/MP1)  

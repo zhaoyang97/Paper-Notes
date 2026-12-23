@@ -12,8 +12,12 @@ tags:
   - "CEFR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/enhancing_marker_scoring_accuracy_through_ordinal_confidence_modelling_in_educat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Marker Scoring Accuracy through Ordinal Confidence Modelling in Educational Assessments
 
+**网页版**: [https://papernotes.org/ACL2025/others/enhancing_marker_scoring_accuracy_through_ordinal_confidence_modelling_in_educat/](https://papernotes.org/ACL2025/others/enhancing_marker_scoring_accuracy_through_ordinal_confidence_modelling_in_educat/)  
 **会议**: ACL 2025 (Industry Track)  
 **arXiv**: [2505.23315](https://arxiv.org/abs/2505.23315)  
 **代码**: 无（使用专有数据集）  

@@ -14,8 +14,12 @@ tags:
   - "mathematical reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/thor_tool-integrated_hierarchical_optimization_via_rl_for_mathematical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # THOR: Tool-Integrated Hierarchical Optimization via RL for Mathematical Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/thor_tool-integrated_hierarchical_optimization_via_rl_for_mathematical_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/thor_tool-integrated_hierarchical_optimization_via_rl_for_mathematical_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.13761](https://arxiv.org/abs/2509.13761)  
 **代码**: [GitHub](https://github.com/JingMog/THOR)  

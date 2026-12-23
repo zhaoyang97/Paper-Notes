@@ -13,8 +13,12 @@ tags:
   - "可扩展Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/assemble_your_crew_automatic_multi-agent_communication_topol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Assemble Your Crew: Automatic Multi-agent Communication Topology Design via Autoregressive Graph Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/assemble_your_crew_automatic_multi-agent_communication_topol/](https://papernotes.org/AAAI2026/llm_agent/assemble_your_crew_automatic_multi-agent_communication_topol/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2507.18224](https://arxiv.org/abs/2507.18224)  
 **代码**: [https://github.com/Shiy-Li/ARG-Designer](https://github.com/Shiy-Li/ARG-Designer)  

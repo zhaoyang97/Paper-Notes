@@ -15,8 +15,12 @@ tags:
   - "局部 Hessian 范数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/newton_method_revisited_global_convergence_rates_up_to_o1k3_for_stepsize_schedul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Newton Method Revisited: Global Convergence Rates up to $O(1/k^3)$ for Stepsize Schedules and Linesearch Procedures
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/newton_method_revisited_global_convergence_rates_up_to_o1k3_for_stepsize_schedul/](https://papernotes.org/ICLR2026/optimization/newton_method_revisited_global_convergence_rates_up_to_o1k3_for_stepsize_schedul/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0eM74HjPQA](https://openreview.net/forum?id=0eM74HjPQA)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "内存高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/value_matching_scalable_and_gradient-free_reward-guided_flow_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Value Matching: Scalable and Gradient-Free Reward-Guided Flow Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/value_matching_scalable_and_gradient-free_reward-guided_flow_adaptation/](https://papernotes.org/ICLR2026/image_generation/value_matching_scalable_and_gradient-free_reward-guided_flow_adaptation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7iXt44Actj](https://openreview.net/forum?id=7iXt44Actj)  
 **领域**: 扩散模型 / 流匹配 / 奖励对齐  

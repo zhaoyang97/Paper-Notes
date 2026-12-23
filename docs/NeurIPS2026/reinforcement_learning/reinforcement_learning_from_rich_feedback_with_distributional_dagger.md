@@ -12,8 +12,12 @@ tags:
   - "信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/reinforcement_learning_from_rich_feedback_with_distributional_dagger/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning from Rich Feedback with Distributional DAgger
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/reinforcement_learning_from_rich_feedback_with_distributional_dagger/](https://papernotes.org/NeurIPS2026/reinforcement_learning/reinforcement_learning_from_rich_feedback_with_distributional_dagger/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.05152](https://arxiv.org/abs/2606.05152)  
 **OpenReview**: [https://openreview.net/forum?id=6ux7PyTXx9](https://openreview.net/forum?id=6ux7PyTXx9)  

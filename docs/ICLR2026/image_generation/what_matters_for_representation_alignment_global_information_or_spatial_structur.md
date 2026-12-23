@@ -13,8 +13,12 @@ tags:
   - "视觉编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/what_matters_for_representation_alignment_global_information_or_spatial_structur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Matters for Representation Alignment: Global Information or Spatial Structure?
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/what_matters_for_representation_alignment_global_information_or_spatial_structur/](https://papernotes.org/ICLR2026/image_generation/what_matters_for_representation_alignment_global_information_or_spatial_structur/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y0UxFtXqXf](https://openreview.net/forum?id=y0UxFtXqXf)  
 **论文**: [Project Page](https://end2end-diffusion.github.io/irepa)  

@@ -13,8 +13,12 @@ tags:
   - "多视角"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/zoo3d_zero-shot_3d_object_detection_at_scene_level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zoo3D: Zero-Shot 3D Object Detection at Scene Level
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/zoo3d_zero-shot_3d_object_detection_at_scene_level/](https://papernotes.org/CVPR2026/3d_understanding/zoo3d_zero-shot_3d_object_detection_at_scene_level/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lemeshko_Zoo3D_Zero-Shot_3D_Object_Detection_at_Scene_Level_CVPR_2026_paper.html)  
 **代码**: https://github.com/col14m/zoo3d  

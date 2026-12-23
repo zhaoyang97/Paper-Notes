@@ -13,8 +13,12 @@ tags:
   - "人体姿态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/tokenmotion_decoupled_motion_control_via_token_disentanglement_for_human-centric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokenMotion: Decoupled Motion Control via Token Disentanglement for Human-centric Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/tokenmotion_decoupled_motion_control_via_token_disentanglement_for_human-centric/](https://papernotes.org/CVPR2025/video_generation/tokenmotion_decoupled_motion_control_via_token_disentanglement_for_human-centric/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.08181](https://arxiv.org/abs/2504.08181)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "目标重构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/stable_on-policy_distillation_through_adaptive_target_reformulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable On-Policy Distillation through Adaptive Target Reformulation
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/stable_on-policy_distillation_through_adaptive_target_reformulation/](https://papernotes.org/ACL2026/model_compression/stable_on-policy_distillation_through_adaptive_target_reformulation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.07155](https://arxiv.org/abs/2601.07155)  
 **代码**: 无  

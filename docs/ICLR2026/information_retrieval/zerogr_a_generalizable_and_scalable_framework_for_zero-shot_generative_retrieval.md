@@ -13,8 +13,12 @@ tags:
   - "逆退火解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/zerogr_a_generalizable_and_scalable_framework_for_zero-shot_generative_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZeroGR: A Generalizable and Scalable Framework for Zero-Shot Generative Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/zerogr_a_generalizable_and_scalable_framework_for_zero-shot_generative_retrieval/](https://papernotes.org/ICLR2026/information_retrieval/zerogr_a_generalizable_and_scalable_framework_for_zero-shot_generative_retrieval/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RBoAwiQl5L](https://openreview.net/forum?id=RBoAwiQl5L)  
 **代码**: https://github.com/sunnweiwei/ZeroGR  

@@ -13,8 +13,12 @@ tags:
   - "机器人安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/when_robots_obey_the_patch_universal_transferable_patch_attacks_on_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Robots Obey the Patch: Universal Transferable Patch Attacks on Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/when_robots_obey_the_patch_universal_transferable_patch_attacks_on_vision-langua/](https://papernotes.org/CVPR2026/llm_safety/when_robots_obey_the_patch_universal_transferable_patch_attacks_on_vision-langua/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.21192](https://arxiv.org/abs/2511.21192)  
 **代码**: [有](https://github.com/yuyi-sd/UPA-RFAS)  

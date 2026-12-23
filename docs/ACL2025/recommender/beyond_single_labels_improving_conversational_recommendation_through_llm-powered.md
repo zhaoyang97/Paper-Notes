@@ -13,8 +13,12 @@ tags:
   - "两阶段训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/recommender/beyond_single_labels_improving_conversational_recommendation_through_llm-powered/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Single Labels: Improving Conversational Recommendation through LLM-Powered Data Augmentation
 
+**网页版**: [https://papernotes.org/ACL2025/recommender/beyond_single_labels_improving_conversational_recommendation_through_llm-powered/](https://papernotes.org/ACL2025/recommender/beyond_single_labels_improving_conversational_recommendation_through_llm-powered/)  
 **会议**: ACL 2025  
 **arXiv**: [2508.05657](https://arxiv.org/abs/2508.05657)  
 **代码**: [github.com/xu1110/FNSCRS](https://github.com/xu1110/FNSCRS)  

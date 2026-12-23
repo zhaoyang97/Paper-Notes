@@ -14,8 +14,12 @@ tags:
   - "3D printing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/generating_physically_sound_designs_from_text_and_a_set_of_physical_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Physically Sound Designs from Text and a Set of Physical Constraints
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/generating_physically_sound_designs_from_text_and_a_set_of_physical_constraints/](https://papernotes.org/NeurIPS2025/llm_pretraining/generating_physically_sound_designs_from_text_and_a_set_of_physical_constraints/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.02213](https://arxiv.org/abs/2602.02213)  
 **作者**: Gregory Barber, Todd C. Henry, Mulugeta A. Haile (DEVCOM Army Research Laboratory)

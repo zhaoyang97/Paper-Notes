@@ -13,8 +13,12 @@ tags:
   - "feature_description"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/semantic_regexes_auto-interpreting_llm_features_with_a_structured_language_of_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Regexes: Auto-Interpreting LLM Features with a Structured Language
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/semantic_regexes_auto-interpreting_llm_features_with_a_structured_language_of_re/](https://papernotes.org/ICLR2026/interpretability/semantic_regexes_auto-interpreting_llm_features_with_a_structured_language_of_re/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.06378](https://arxiv.org/abs/2510.06378)  
 **代码**: [apple/ml-semantic-regex](https://github.com/apple/ml-semantic-regex)  

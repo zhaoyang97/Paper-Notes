@@ -13,8 +13,12 @@ tags:
   - "人工标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/precise_reducing_the_bias_of_llm_evaluations_using_prediction-powered_ranking_es/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRECISE: Reducing the Bias of LLM Evaluations Using Prediction-Powered Ranking Estimation
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/precise_reducing_the_bias_of_llm_evaluations_using_prediction-powered_ranking_es/](https://papernotes.org/AAAI2026/information_retrieval/precise_reducing_the_bias_of_llm_evaluations_using_prediction-powered_ranking_es/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.18777](https://arxiv.org/abs/2601.18777)  
 **代码**: 无  

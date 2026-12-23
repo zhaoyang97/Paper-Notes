@@ -13,8 +13,12 @@ tags:
   - "Chatbot Arena"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/visionarena_230k_real_world_user-vlm_conversations_with_preference_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionArena: 230K Real World User-VLM Conversations with Preference Labels
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/visionarena_230k_real_world_user-vlm_conversations_with_preference_labels/](https://papernotes.org/CVPR2025/multimodal_vlm/visionarena_230k_real_world_user-vlm_conversations_with_preference_labels/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.08687](https://arxiv.org/abs/2412.08687)  
 **代码**: [https://huggingface.co/lmarena-ai](https://huggingface.co/lmarena-ai)  

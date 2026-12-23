@@ -13,8 +13,12 @@ tags:
   - "元认知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/unicreative_unifying_long-form_logic_and_short-form_sparkle_via_reference-free_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCreative: Unifying Long-form Logic and Short-form Sparkle via Reference-Free Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/unicreative_unifying_long-form_logic_and_short-form_sparkle_via_reference-free_r/](https://papernotes.org/ACL2026/reinforcement_learning/unicreative_unifying_long-form_logic_and_short-form_sparkle_via_reference-free_r/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05517](https://arxiv.org/abs/2604.05517)  
 **代码**: [https://github.com/weixiaolong94-hub/UniCreative](https://github.com/weixiaolong94-hub/UniCreative)  

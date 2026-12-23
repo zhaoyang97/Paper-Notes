@@ -15,8 +15,12 @@ tags:
   - "最优停止"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/t-tamer_provably_taming_trade-offs_in_ml_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-Tamer: Provably Taming Trade-offs in ML Serving
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/t-tamer_provably_taming_trade-offs_in_ml_serving/](https://papernotes.org/ICLR2026/learning_theory/t-tamer_provably_taming_trade-offs_in_ml_serving/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JFY9MZtWTu](https://openreview.net/forum?id=JFY9MZtWTu)  
 **领域**: 学习理论 / 模型服务 / LLM效率  

@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/hg-i2p_bridging_modalities_for_generalizable_image-to-point-cloud_registration_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hg-I2P: Bridging Modalities for Generalizable Image-to-Point-Cloud Registration via Heterogeneous Graphs
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/hg-i2p_bridging_modalities_for_generalizable_image-to-point-cloud_registration_v/](https://papernotes.org/CVPR2026/localization_slam/hg-i2p_bridging_modalities_for_generalizable_image-to-point-cloud_registration_v/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27969](https://arxiv.org/abs/2603.27969)  
 **代码**: [https://github.com/anpei96/hg-i2p-demo](https://github.com/anpei96/hg-i2p-demo)  

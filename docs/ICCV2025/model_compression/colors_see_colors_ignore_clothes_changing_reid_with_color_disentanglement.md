@@ -13,8 +13,12 @@ tags:
   - "外观偏差消除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/colors_see_colors_ignore_clothes_changing_reid_with_color_disentanglement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Colors See Colors Ignore: Clothes Changing ReID with Color Disentanglement
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/colors_see_colors_ignore_clothes_changing_reid_with_color_disentanglement/](https://papernotes.org/ICCV2025/model_compression/colors_see_colors_ignore_clothes_changing_reid_with_color_disentanglement/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.07230](https://arxiv.org/abs/2507.07230)  
 **代码**: [https://github.com/ppriyank/ICCV-CSCI-Person-ReID](https://github.com/ppriyank/ICCV-CSCI-Person-ReID)  

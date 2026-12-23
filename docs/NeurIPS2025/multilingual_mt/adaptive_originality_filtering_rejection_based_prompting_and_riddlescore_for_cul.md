@@ -13,8 +13,12 @@ tags:
   - "文化适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Originality Filtering: Rejection-Based Prompting and RiddleScore for Culturally Grounded Multilingual Riddle Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul/](https://papernotes.org/NeurIPS2025/multilingual_mt/adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.18709](https://arxiv.org/abs/2508.18709)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "即插即用图像恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstruction-Aware Distribution Matching for Inverse Problems with Unpaired Data
 
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da/](https://papernotes.org/ICLR2027/image_restoration/reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.06297](https://arxiv.org/abs/2610.06297)  
 **OpenReview**: [https://openreview.net/forum?id=XSUChuUG9R](https://openreview.net/forum?id=XSUChuUG9R)  

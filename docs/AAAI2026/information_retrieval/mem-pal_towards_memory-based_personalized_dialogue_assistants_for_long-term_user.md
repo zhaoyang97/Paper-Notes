@@ -13,8 +13,12 @@ tags:
   - "对话助手"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/mem-pal_towards_memory-based_personalized_dialogue_assistants_for_long-term_user/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/mem-pal_towards_memory-based_personalized_dialogue_assistants_for_long-term_user/](https://papernotes.org/AAAI2026/information_retrieval/mem-pal_towards_memory-based_personalized_dialogue_assistants_for_long-term_user/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13410](https://arxiv.org/abs/2511.13410)  
 **代码**: [GitHub](https://github.com/hzp3517/Mem-PAL)  

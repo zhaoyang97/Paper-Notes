@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/incentivizing_reasoning_for_advanced_instruction-following_of_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentivizing Reasoning for Advanced Instruction-Following of Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/incentivizing_reasoning_for_advanced_instruction-following_of_large_language_mod/](https://papernotes.org/NeurIPS2025/reinforcement_learning/incentivizing_reasoning_for_advanced_instruction-following_of_large_language_mod/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01413](https://arxiv.org/abs/2506.01413)  
 **代码**: [https://github.com/yuleiqin/RAIF](https://github.com/yuleiqin/RAIF)  

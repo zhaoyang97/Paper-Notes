@@ -13,8 +13,12 @@ tags:
   - "反事实"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/truthful_or_fabricated_using_causal_attribution_to_mitigate_reward_hacking_in_ex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Truthful or Fabricated? Using Causal Attribution to Mitigate Reward Hacking in Explanations
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/truthful_or_fabricated_using_causal_attribution_to_mitigate_reward_hacking_in_ex/](https://papernotes.org/ICLR2026/llm_alignment/truthful_or_fabricated_using_causal_attribution_to_mitigate_reward_hacking_in_ex/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nkdPLuKoL5](https://openreview.net/forum?id=nkdPLuKoL5)  
 **代码**: https://github.com/PedroMLF/Reward-Hacking-in-Explanations  

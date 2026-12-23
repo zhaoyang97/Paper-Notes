@@ -13,8 +13,12 @@ tags:
   - "知识图谱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/beyond_the_answer_advancing_multi-hop_qa_with_fine-grained_graph_reasoning_and_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Answer: Advancing Multi-Hop QA with Fine-Grained Graph Reasoning and Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/beyond_the_answer_advancing_multi-hop_qa_with_fine-grained_graph_reasoning_and_e/](https://papernotes.org/ACL2025/llm_reasoning/beyond_the_answer_advancing_multi-hop_qa_with_fine-grained_graph_reasoning_and_e/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM推理  

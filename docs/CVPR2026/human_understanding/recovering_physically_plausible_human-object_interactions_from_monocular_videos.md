@@ -13,8 +13,12 @@ tags:
   - "接触一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/recovering_physically_plausible_human-object_interactions_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recovering Physically Plausible Human-Object Interactions from Monocular Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/recovering_physically_plausible_human-object_interactions_from_monocular_videos/](https://papernotes.org/CVPR2026/human_understanding/recovering_physically_plausible_human-object_interactions_from_monocular_videos/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.05359](https://arxiv.org/abs/2606.05359)  
 **代码**: https://dingbang777.github.io/RePHO/ (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "渐进式推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STABLE: Simulation-Ready Tabletop Layout Generation via a Semantics–Physics Dual System
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/](https://papernotes.org/ICML2026/robotics/stable_simulation-ready_tabletop_layout_generation_via_a_semantics-physics_dual_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.16137](https://arxiv.org/abs/2605.16137)  
 **代码**: https://stable-tabletop.github.io  

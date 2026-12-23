@@ -13,8 +13,12 @@ tags:
   - "眼球旋转表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GazeGaussian: High-Fidelity Gaze Redirection with 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/](https://papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.12981](https://arxiv.org/abs/2411.12981)  
 **代码**: [GitHub](https://ucwxb.github.io/GazeGaussian)  

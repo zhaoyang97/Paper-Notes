@@ -13,8 +13,12 @@ tags:
   - "双分支扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/moca_modeling_object_consistency_for_3d_camera_control_in_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoCa: Modeling Object Consistency for 3D Camera Control in Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/moca_modeling_object_consistency_for_3d_camera_control_in_video_generation/](https://papernotes.org/ICLR2026/video_generation/moca_modeling_object_consistency_for_3d_camera_control_in_video_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DZcpnudp7f](https://openreview.net/forum?id=DZcpnudp7f)  
 **代码**: 待确认  

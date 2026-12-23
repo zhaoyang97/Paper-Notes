@@ -14,8 +14,12 @@ tags:
   - "无监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised 3D Motion Estimation Using Event Camera
 
+**网页版**: [https://papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/](https://papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Unsupervised_3d_Motion_Estimation_Using_Event_Camera_CVPR_2026_paper.html)  
 **领域**: 其他  

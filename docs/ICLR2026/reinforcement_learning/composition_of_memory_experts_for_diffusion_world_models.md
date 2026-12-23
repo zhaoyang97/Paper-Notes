@@ -13,8 +13,12 @@ tags:
   - "测试时微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/composition_of_memory_experts_for_diffusion_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composition of Memory Experts for Diffusion World Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/composition_of_memory_experts_for_diffusion_world_models/](https://papernotes.org/ICLR2026/reinforcement_learning/composition_of_memory_experts_for_diffusion_world_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sUEdpZCHdp](https://openreview.net/forum?id=sUEdpZCHdp)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "高斯泼溅"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/paparazzo_active_mapping_of_moving_3d_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Paparazzo: Active Mapping of Moving 3D Objects
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/paparazzo_active_mapping_of_moving_3d_objects/](https://papernotes.org/CVPR2026/robotics/paparazzo_active_mapping_of_moving_3d_objects/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Allegro_Paparazzo_Active_Mapping_of_Moving_3D_Objects_CVPR_2026_paper.html)  
 **代码**: [项目页](https://davidea97.github.io/paparazzo-page/)  

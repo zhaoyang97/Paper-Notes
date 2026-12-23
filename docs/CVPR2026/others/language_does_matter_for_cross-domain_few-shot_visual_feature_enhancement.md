@@ -12,8 +12,12 @@ tags:
   - "特征增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/language_does_matter_for_cross-domain_few-shot_visual_feature_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Does Matter for Cross-Domain Few-Shot Visual Feature Enhancement
 
+**网页版**: [https://papernotes.org/CVPR2026/others/language_does_matter_for_cross-domain_few-shot_visual_feature_enhancement/](https://papernotes.org/CVPR2026/others/language_does_matter_for_cross-domain_few-shot_visual_feature_enhancement/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Language_Does_Matter_for_Cross-Domain_Few-Shot_Visual_Feature_Enhancement_CVPR_2026_paper.html)  
 **代码**: https://github.com/SivanXT/LDM-CDFSL  

@@ -13,8 +13,12 @@ tags:
   - "信号丰富采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/tuning_the_implicit_regularizer_of_masked_diffusion_language_models_enhancing_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tuning the Implicit Regularizer of Masked Diffusion Language Models: Enhancing Generalization via Insights from k-Parity
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/tuning_the_implicit_regularizer_of_masked_diffusion_language_models_enhancing_ge/](https://papernotes.org/ICML2026/llm_pretraining/tuning_the_implicit_regularizer_of_masked_diffusion_language_models_enhancing_ge/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22450](https://arxiv.org/abs/2601.22450)  
 **代码**: 论文中未明示  

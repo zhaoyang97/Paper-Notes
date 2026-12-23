@@ -15,8 +15,12 @@ tags:
   - "create-to-reuse"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/online_decision_making_with_generative_action_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Decision Making with Generative Action Sets
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/online_decision_making_with_generative_action_sets/](https://papernotes.org/ICLR2026/learning_theory/online_decision_making_with_generative_action_sets/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=J8hn5LzNOE](https://openreview.net/forum?id=J8hn5LzNOE)  
 **代码**: 待确认  

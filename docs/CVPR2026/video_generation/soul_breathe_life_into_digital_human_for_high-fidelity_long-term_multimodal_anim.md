@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/soul_breathe_life_into_digital_human_for_high-fidelity_long-term_multimodal_anim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soul: Breathe Life into Digital Human for High-fidelity Long-term Multimodal Animation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/soul_breathe_life_into_digital_human_for_high-fidelity_long-term_multimodal_anim/](https://papernotes.org/CVPR2026/video_generation/soul_breathe_life_into_digital_human_for_high-fidelity_long-term_multimodal_anim/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Soul_Breathe_Life_into_Digital_Human_for_High-fidelity_Long-term_Multimodal_CVPR_2026_paper.html)  
 **代码**: https://zhangzjn.github.io/projects/Soul/ （项目页）  

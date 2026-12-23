@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/texvent_asynchronous_event_data_simulation_via_text_prompt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Texvent: Asynchronous Event Data Simulation via Text Prompt
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/texvent_asynchronous_event_data_simulation_via_text_prompt/](https://papernotes.org/CVPR2026/image_generation/texvent_asynchronous_event_data_simulation_via_text_prompt/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Texvent_Asynchronous_Event_Data_Simulation_via_Text_Prompt_CVPR_2026_paper.html)  
 **代码**: https://github.com/rfww/texvent  

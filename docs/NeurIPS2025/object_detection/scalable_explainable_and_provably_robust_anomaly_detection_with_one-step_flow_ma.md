@@ -13,8 +13,12 @@ tags:
   - "Lipschitz robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/scalable_explainable_and_provably_robust_anomaly_detection_with_one-step_flow_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable, Explainable and Provably Robust Anomaly Detection with One-Step Flow Matching
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/scalable_explainable_and_provably_robust_anomaly_detection_with_one-step_flow_ma/](https://papernotes.org/NeurIPS2025/object_detection/scalable_explainable_and_provably_robust_anomaly_detection_with_one-step_flow_ma/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18328](https://arxiv.org/abs/2510.18328)  
 **代码**: [ZhongLIFR/TCCM-NIPS](https://github.com/ZhongLIFR/TCCM-NIPS)  

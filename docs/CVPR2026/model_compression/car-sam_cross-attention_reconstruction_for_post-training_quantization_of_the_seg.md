@@ -13,8 +13,12 @@ tags:
   - "4-bit 量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/car-sam_cross-attention_reconstruction_for_post-training_quantization_of_the_seg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAR-SAM: Cross-Attention Reconstruction for Post-Training Quantization of the Segment Anything Model
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/car-sam_cross-attention_reconstruction_for_post-training_quantization_of_the_seg/](https://papernotes.org/CVPR2026/model_compression/car-sam_cross-attention_reconstruction_for_post-training_quantization_of_the_seg/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_CAR-SAM_Cross-Attention_Reconstruction_for_Post-Training_Quantization_of_the_Segment_Anything_CVPR_2026_paper.html)  
 **代码**: 待确认  

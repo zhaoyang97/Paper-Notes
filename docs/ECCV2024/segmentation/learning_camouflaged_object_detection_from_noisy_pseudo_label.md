@@ -13,8 +13,12 @@ tags:
   - "噪声校正损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/learning_camouflaged_object_detection_from_noisy_pseudo_label/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Camouflaged Object Detection from Noisy Pseudo Label
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/learning_camouflaged_object_detection_from_noisy_pseudo_label/](https://papernotes.org/ECCV2024/segmentation/learning_camouflaged_object_detection_from_noisy_pseudo_label/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13157](https://arxiv.org/abs/2407.13157)  
 **代码**: [zhangjinCV/Noisy-COD](https://github.com/zhangjinCV/Noisy-COD)  

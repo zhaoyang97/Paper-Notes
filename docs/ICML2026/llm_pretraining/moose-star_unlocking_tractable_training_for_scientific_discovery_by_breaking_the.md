@@ -13,8 +13,12 @@ tags:
   - "TOMATO-Star"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/moose-star_unlocking_tractable_training_for_scientific_discovery_by_breaking_the/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOOSE-Star: Unlocking Tractable Training for Scientific Discovery by Breaking the Complexity Barrier
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/moose-star_unlocking_tractable_training_for_scientific_discovery_by_breaking_the/](https://papernotes.org/ICML2026/llm_pretraining/moose-star_unlocking_tractable_training_for_scientific_discovery_by_breaking_the/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.03756](https://arxiv.org/abs/2603.03756)  
 **代码**: https://github.com/ZonglinY/MOOSE-Star (有)  

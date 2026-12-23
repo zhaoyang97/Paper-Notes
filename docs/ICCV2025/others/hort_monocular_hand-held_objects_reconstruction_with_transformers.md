@@ -7,7 +7,12 @@ tags:
   - "其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HORT: Monocular Hand-held Objects Reconstruction with Transformers
+
+**网页版**: [https://papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/](https://papernotes.org/ICCV2025/others/hort_monocular_hand-held_objects_reconstruction_with_transformers/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

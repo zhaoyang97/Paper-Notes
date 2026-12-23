@@ -13,8 +13,12 @@ tags:
   - "受控合成基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rl_grokking_recipe_how_does_rl_unlock_and_transfer_new_algorithms_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL Grokking Recipe: How Does RL Unlock and Transfer New Algorithms in LLMs?
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rl_grokking_recipe_how_does_rl_unlock_and_transfer_new_algorithms_in_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/rl_grokking_recipe_how_does_rl_unlock_and_transfer_new_algorithms_in_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CJJ8VxOWbG](https://openreview.net/forum?id=CJJ8VxOWbG)  
 **代码**: https://github.com/sunblaze-ucb/rl-grok-recipe  

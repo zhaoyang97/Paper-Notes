@@ -14,8 +14,12 @@ tags:
   - "任务调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/training_high-level_schedulers_with_execution-feedback_reinforcement_learning_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training High-Level Schedulers with Execution-Feedback Reinforcement Learning for Long-Horizon GUI Automation
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/training_high-level_schedulers_with_execution-feedback_reinforcement_learning_fo/](https://papernotes.org/CVPR2026/multimodal_vlm/training_high-level_schedulers_with_execution-feedback_reinforcement_learning_fo/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.22235](https://arxiv.org/abs/2511.22235)  
 **代码**: [hehehahi4/CES](https://github.com/hehehahi4/CES)  

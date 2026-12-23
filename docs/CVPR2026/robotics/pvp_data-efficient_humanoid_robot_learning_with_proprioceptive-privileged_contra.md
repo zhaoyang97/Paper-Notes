@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/pvp_data-efficient_humanoid_robot_learning_with_proprioceptive-privileged_contra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PvP: Data-Efficient Humanoid Robot Learning with Proprioceptive-Privileged Contrastive Representations
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/pvp_data-efficient_humanoid_robot_learning_with_proprioceptive-privileged_contra/](https://papernotes.org/CVPR2026/robotics/pvp_data-efficient_humanoid_robot_learning_with_proprioceptive-privileged_contra/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_PvP_Data-Efficient_Humanoid_Robot_Learning_with_Proprioceptive-Privileged_Contrastive_Representations_CVPR_2026_paper.html)  
 **代码**: https://github.com/myismyname/SRL4Humanoid  

@@ -13,8 +13,12 @@ tags:
   - "单目视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionScale: Reconstructing Appearance, Geometry, and Motion of Dynamic Scenes with Scalable 4D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/](https://papernotes.org/CVPR2026/3d_reconstruction/motionscale_reconstructing_appearance_geometry_and_motion_of_dynamic_scenes_with/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.29296](https://arxiv.org/abs/2603.29296)  
 **代码**: [项目主页](https://hrzhou2.github.io/motion-scale-web/)  

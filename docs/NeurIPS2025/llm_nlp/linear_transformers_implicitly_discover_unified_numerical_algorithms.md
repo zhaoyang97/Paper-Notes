@@ -13,8 +13,12 @@ tags:
   - "Newton-Schulz"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/linear_transformers_implicitly_discover_unified_numerical_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linear Transformers Implicitly Discover Unified Numerical Algorithms
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/linear_transformers_implicitly_discover_unified_numerical_algorithms/](https://papernotes.org/NeurIPS2025/llm_nlp/linear_transformers_implicitly_discover_unified_numerical_algorithms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19702](https://arxiv.org/abs/2509.19702)  
 **代码**: 待确认  

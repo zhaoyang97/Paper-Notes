@@ -13,8 +13,12 @@ tags:
   - "极谐变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/rotation_invariant_and_symmetry_aware_pixel_difference_network_for_remote_sensin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rotation Invariant and Symmetry Aware Pixel Difference Network for Remote Sensing Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/rotation_invariant_and_symmetry_aware_pixel_difference_network_for_remote_sensin/](https://papernotes.org/CVPR2026/object_detection/rotation_invariant_and_symmetry_aware_pixel_difference_network_for_remote_sensin/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhan_Rotation_Invariant_and_Symmetry_Aware_Pixel_Difference_Network_for_Remote_CVPR_2026_paper.html)  
 **代码**: https://github.com/yuhua666/RIS-PiDiNet  

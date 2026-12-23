@@ -13,8 +13,12 @@ tags:
   - "视觉信息增益"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/staying_vigilant_mitigating_visual_laziness_via_counterfactual_visual_alignment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Staying VIGILant: Mitigating Visual Laziness via Counterfactual Visual Alignment in MLLMs
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/staying_vigilant_mitigating_visual_laziness_via_counterfactual_visual_alignment_/](https://papernotes.org/ECCV2026/multimodal_vlm/staying_vigilant_mitigating_visual_laziness_via_counterfactual_visual_alignment_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.26387](https://arxiv.org/abs/2606.26387)  
 **代码**: [https://xixiaouab.github.io/VIGIL/](https://xixiaouab.github.io/VIGIL/) (项目页)  

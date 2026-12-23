@@ -13,8 +13,12 @@ tags:
   - "Elicitive Contrast"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/popalign_diversifying_contrasting_patterns_for_a_more_comprehensive_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PopAlign: Diversifying Contrasting Patterns for a More Comprehensive Alignment
 
+**网页版**: [https://papernotes.org/ACL2025/others/popalign_diversifying_contrasting_patterns_for_a_more_comprehensive_alignment/](https://papernotes.org/ACL2025/others/popalign_diversifying_contrasting_patterns_for_a_more_comprehensive_alignment/)  
 **会议**: ACL2025  
 **arXiv**: [2410.13785](https://arxiv.org/abs/2410.13785)  
 **代码**: -  

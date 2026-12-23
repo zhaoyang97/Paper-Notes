@@ -12,8 +12,12 @@ tags:
   - "动态场景渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/ad-gs_object-aware_b-spline_gaussian_splatting_for_self-supervised_autonomous_dr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AD-GS: Object-Aware B-Spline Gaussian Splatting for Self-Supervised Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/ad-gs_object-aware_b-spline_gaussian_splatting_for_self-supervised_autonomous_dr/](https://papernotes.org/ICCV2025/autonomous_driving/ad-gs_object-aware_b-spline_gaussian_splatting_for_self-supervised_autonomous_dr/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.12137](https://arxiv.org/abs/2507.12137)  
 **代码**: [Project Page](https://jiaweixu8.github.io/AD-GS-web/)  

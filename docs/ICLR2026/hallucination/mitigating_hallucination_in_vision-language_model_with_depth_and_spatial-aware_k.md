@@ -14,8 +14,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/mitigating_hallucination_in_vision-language_model_with_depth_and_spatial-aware_k/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Hallucination in Vision-Language Model with Depth and Spatial-aware Key-Value Refinement
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/mitigating_hallucination_in_vision-language_model_with_depth_and_spatial-aware_k/](https://papernotes.org/ICLR2026/hallucination/mitigating_hallucination_in_vision-language_model_with_depth_and_spatial-aware_k/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FHTt9ipAra](https://openreview.net/forum?id=FHTt9ipAra)  
 **代码**: 待确认  

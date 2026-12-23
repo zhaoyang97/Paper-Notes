@@ -15,8 +15,12 @@ tags:
   - "线性收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fast_frankwolfe_algorithms_with_adaptive_bregman_step-size_for_weakly_convex_fun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Frank–Wolfe Algorithms with Adaptive Bregman Step-Size for Weakly Convex Functions
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fast_frankwolfe_algorithms_with_adaptive_bregman_step-size_for_weakly_convex_fun/](https://papernotes.org/ICLR2026/optimization/fast_frankwolfe_algorithms_with_adaptive_bregman_step-size_for_weakly_convex_fun/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9asuGOncOi](https://openreview.net/forum?id=9asuGOncOi)  
 **代码**: 基于 [FrankWolfe.jl](https://github.com/ZIB-IOL/FrankWolfe.jl)（评估代码随附 supplementary）  

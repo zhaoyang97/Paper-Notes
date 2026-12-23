@@ -13,8 +13,12 @@ tags:
   - "Lipschitz自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/parameter-free_algorithms_for_the_stochastically_extended_adversarial_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-Free Algorithms for the Stochastically Extended Adversarial Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/parameter-free_algorithms_for_the_stochastically_extended_adversarial_model/](https://papernotes.org/NeurIPS2025/reinforcement_learning/parameter-free_algorithms_for_the_stochastically_extended_adversarial_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04685](https://arxiv.org/abs/2510.04685)  
 **代码**: 无  

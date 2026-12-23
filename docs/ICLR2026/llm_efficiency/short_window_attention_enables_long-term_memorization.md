@@ -13,8 +13,12 @@ tags:
   - "长上下文记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/short_window_attention_enables_long-term_memorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Short Window Attention Enables Long-Term Memorization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/short_window_attention_enables_long-term_memorization/](https://papernotes.org/ICLR2026/llm_efficiency/short_window_attention_enables_long-term_memorization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=btgVfhudI1](https://openreview.net/forum?id=btgVfhudI1)  
 **代码**: 待确认  

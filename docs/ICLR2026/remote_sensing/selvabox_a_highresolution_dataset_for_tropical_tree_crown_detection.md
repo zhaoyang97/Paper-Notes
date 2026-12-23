@@ -13,8 +13,12 @@ tags:
   - "Raster-level F1"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/selvabox_a_highresolution_dataset_for_tropical_tree_crown_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SelvaBox: A high-resolution dataset for tropical tree crown detection
 
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/selvabox_a_highresolution_dataset_for_tropical_tree_crown_detection/](https://papernotes.org/ICLR2026/remote_sensing/selvabox_a_highresolution_dataset_for_tropical_tree_crown_detection/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=GH7z1RURL6](https://openreview.net/forum?id=GH7z1RURL6)  
 **代码**: https://github.com/hugobaudchon/CanopyRS；https://github.com/hugobaudchon/geodataset  

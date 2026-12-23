@@ -13,8 +13,12 @@ tags:
   - "鲁棒性审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Can Bring Your Memory Back: A Novel Multi-Modal Guided Attack against Image Generation Model Unlearning
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/](https://papernotes.org/ICLR2026/image_generation/image_can_bring_your_memory_back_a_novel_multi-modal_guided_attack_against_image/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.07139](https://arxiv.org/abs/2507.07139)  
 **代码**: [GitHub](https://github.com/ryliu68/RECALL)  

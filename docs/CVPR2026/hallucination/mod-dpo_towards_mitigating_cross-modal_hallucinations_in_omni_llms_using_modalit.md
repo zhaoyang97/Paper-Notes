@@ -14,8 +14,12 @@ tags:
   - "preference optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/mod-dpo_towards_mitigating_cross-modal_hallucinations_in_omni_llms_using_modalit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoD-DPO: Towards Mitigating Cross-modal Hallucinations in Omni LLMs using Modality Decoupled Preference Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/mod-dpo_towards_mitigating_cross-modal_hallucinations_in_omni_llms_using_modalit/](https://papernotes.org/CVPR2026/hallucination/mod-dpo_towards_mitigating_cross-modal_hallucinations_in_omni_llms_using_modalit/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.03192](https://arxiv.org/abs/2603.03192)  
 **代码**: 待确认  

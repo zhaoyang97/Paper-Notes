@@ -13,8 +13,12 @@ tags:
   - "IT 皮层"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/uncovering_semantic_selectivity_of_latent_groups_in_higher_visual_cortex_with_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Semantic Selectivity of Latent Groups in Higher Visual Cortex with Mutual Information-Guided Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/uncovering_semantic_selectivity_of_latent_groups_in_higher_visual_cortex_with_mu/](https://papernotes.org/ICLR2026/computational_biology/uncovering_semantic_selectivity_of_latent_groups_in_higher_visual_cortex_with_mu/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pWX9PUbqPj](https://openreview.net/forum?id=pWX9PUbqPj)  
 **代码**: https://github.com/BRAINML-GT/MIG-Vis  

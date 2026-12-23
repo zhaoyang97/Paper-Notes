@@ -13,8 +13,12 @@ tags:
   - "Wake-Sleep"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/surf_separation_via_unsupervised_remixing_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SURF: Separation via Unsupervised Remixing Flow
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/surf_separation_via_unsupervised_remixing_flow/](https://papernotes.org/ICML2026/image_generation/surf_separation_via_unsupervised_remixing_flow/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.04921](https://arxiv.org/abs/2606.04921)  
 **代码**: 待确认  

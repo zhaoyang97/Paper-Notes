@@ -13,8 +13,12 @@ tags:
   - "对比学习检索器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/actishade_activating_overshadowed_knowledge_to_guide_multi-h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActiShade: Activating Overshadowed Knowledge to Guide Multi-Hop Reasoning in Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/actishade_activating_overshadowed_knowledge_to_guide_multi-h/](https://papernotes.org/AAAI2026/llm_reasoning/actishade_activating_overshadowed_knowledge_to_guide_multi-h/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.07260](https://arxiv.org/abs/2601.07260)  
 **代码**: 暂无  

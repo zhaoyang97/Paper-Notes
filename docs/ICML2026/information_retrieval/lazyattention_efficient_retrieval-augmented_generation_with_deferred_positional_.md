@@ -13,8 +13,12 @@ tags:
   - "vLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LazyAttention: Efficient Retrieval-Augmented Generation with Deferred Positional Encoding
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_/](https://papernotes.org/ICML2026/information_retrieval/lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.04302](https://arxiv.org/abs/2606.04302)  
 **代码**: https://github.com/illinoisdata/lazy-attention  

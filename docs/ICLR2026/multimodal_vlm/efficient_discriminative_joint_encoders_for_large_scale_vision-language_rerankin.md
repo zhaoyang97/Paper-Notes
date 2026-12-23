@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/efficient_discriminative_joint_encoders_for_large_scale_vision-language_rerankin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Discriminative Joint Encoders for Large Scale Vision-Language Re-ranking
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/efficient_discriminative_joint_encoders_for_large_scale_vision-language_rerankin/](https://papernotes.org/ICLR2026/multimodal_vlm/efficient_discriminative_joint_encoders_for_large_scale_vision-language_rerankin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.06820](https://arxiv.org/abs/2510.06820)  
 **代码**: [GitHub](https://github.com/gitanony04-lab/Simple-Efficient-Fusion)  

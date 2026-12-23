@@ -15,8 +15,12 @@ tags:
   - "校准性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/chinese_simpleqa_a_chinese_factuality_evaluation_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chinese SimpleQA: A Chinese Factuality Evaluation for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/chinese_simpleqa_a_chinese_factuality_evaluation_for_large_language_models/](https://papernotes.org/ACL2025/llm_safety/chinese_simpleqa_a_chinese_factuality_evaluation_for_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.07140](https://arxiv.org/abs/2411.07140)  
 **代码**: [https://openstellarteam.github.io/ChineseSimpleQA/](https://openstellarteam.github.io/ChineseSimpleQA/)  

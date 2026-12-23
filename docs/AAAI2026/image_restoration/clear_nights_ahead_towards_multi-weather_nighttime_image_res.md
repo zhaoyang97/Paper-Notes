@@ -12,8 +12,12 @@ tags:
   - "AllWeatherNight dataset"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/clear_nights_ahead_towards_multi-weather_nighttime_image_res/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clear Nights Ahead: Towards Multi-Weather Nighttime Image Restoration
 
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/clear_nights_ahead_towards_multi-weather_nighttime_image_res/](https://papernotes.org/AAAI2026/image_restoration/clear_nights_ahead_towards_multi-weather_nighttime_image_res/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.16479](https://arxiv.org/abs/2505.16479)  
 **代码**: [https://henlyta.github.io/ClearNight/](https://henlyta.github.io/ClearNight/)  

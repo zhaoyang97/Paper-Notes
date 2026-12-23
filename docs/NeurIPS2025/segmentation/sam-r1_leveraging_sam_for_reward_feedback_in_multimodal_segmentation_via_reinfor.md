@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/sam-r1_leveraging_sam_for_reward_feedback_in_multimodal_segmentation_via_reinfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM-R1: Leveraging SAM for Reward Feedback in Multimodal Segmentation via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/sam-r1_leveraging_sam_for_reward_feedback_in_multimodal_segmentation_via_reinfor/](https://papernotes.org/NeurIPS2025/segmentation/sam-r1_leveraging_sam_for_reward_feedback_in_multimodal_segmentation_via_reinfor/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22596](https://arxiv.org/abs/2505.22596)  
 **代码**: 无  

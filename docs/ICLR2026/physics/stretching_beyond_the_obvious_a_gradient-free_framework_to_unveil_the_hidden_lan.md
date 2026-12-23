@@ -14,8 +14,12 @@ tags:
   - "robust models"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/stretching_beyond_the_obvious_a_gradient-free_framework_to_unveil_the_hidden_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stretching Beyond the Obvious: A Gradient-Free Framework to Unveil the Hidden Landscape of Visual Invariance
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/stretching_beyond_the_obvious_a_gradient-free_framework_to_unveil_the_hidden_lan/](https://papernotes.org/ICLR2026/physics/stretching_beyond_the_obvious_a_gradient-free_framework_to_unveil_the_hidden_lan/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.17040](https://arxiv.org/abs/2506.17040)  
 **代码**: [GitHub](https://github.com/zoccolan-lab/SnS)  

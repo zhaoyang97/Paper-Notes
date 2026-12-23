@@ -12,8 +12,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/life_machine_learning_and_the_search_for_habitability_predicting_biosignature_fl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Life, Machine Learning, and the Search for Habitability: Predicting Biosignature Fluxes for the Habitable Worlds Observatory
 
+**网页版**: [https://papernotes.org/AAAI2026/others/life_machine_learning_and_the_search_for_habitability_predicting_biosignature_fl/](https://papernotes.org/AAAI2026/others/life_machine_learning_and_the_search_for_habitability_predicting_biosignature_fl/)  
 **会议**: AAAI 2026 (IAAI Emerging Applications)  
 **arXiv**: [2601.12557](https://arxiv.org/abs/2601.12557)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "推理评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Passive to Active Reasoning: Can Large Language Models Ask the Right Questions under Incomplete Information?
 
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio/](https://papernotes.org/ICML2025/llm_agent/from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.08295](https://arxiv.org/abs/2506.08295)  
 **代码**: [https://github.com/tmlr-group/AR-Bench](https://github.com/tmlr-group/AR-Bench)  

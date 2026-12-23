@@ -12,8 +12,12 @@ tags:
   - "执行瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/why_do_llm-based_web_agents_fail_a_hierarchical_planning_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 为什么 LLM 网络代理失败：一个分层规划视角
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/why_do_llm-based_web_agents_fail_a_hierarchical_planning_perspective/](https://papernotes.org/ACL2026/llm_agent/why_do_llm-based_web_agents_fail_a_hierarchical_planning_perspective/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.14248](https://arxiv.org/abs/2603.14248)  
 **代码**: https://github.com/Ziyu-Yao-NLP-Lab/llm-hierarchical-web-agents  

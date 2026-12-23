@@ -13,8 +13,12 @@ tags:
   - "multi-component optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/aligning_compound_ai_systems_via_system-level_dpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Compound AI Systems via System-level DPO
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/aligning_compound_ai_systems_via_system-level_dpo/](https://papernotes.org/NeurIPS2025/image_generation/aligning_compound_ai_systems_via_system-level_dpo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.17721](https://arxiv.org/abs/2502.17721)  
 **代码**: [GitHub](https://github.com/xwx84768/SysDPO/)  

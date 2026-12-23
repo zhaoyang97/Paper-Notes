@@ -13,8 +13,12 @@ tags:
   - "原型置信度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/bridging_granularity_gaps_hierarchical_semantic_learning_for_cross-domain_few-sh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Granularity Gaps: Hierarchical Semantic Learning for Cross-Domain Few-Shot Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/bridging_granularity_gaps_hierarchical_semantic_learning_for_cross-domain_few-sh/](https://papernotes.org/AAAI2026/segmentation/bridging_granularity_gaps_hierarchical_semantic_learning_for_cross-domain_few-sh/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12200](https://arxiv.org/abs/2511.12200)  
 **代码**: [有](https://github.com/Sparkling-Water/HSLNet)  

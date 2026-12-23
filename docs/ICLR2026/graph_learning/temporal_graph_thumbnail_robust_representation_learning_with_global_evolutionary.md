@@ -13,8 +13,12 @@ tags:
   - "全局演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/temporal_graph_thumbnail_robust_representation_learning_with_global_evolutionary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Graph Thumbnail: Robust Representation Learning with Global Evolutionary Skeleton
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/temporal_graph_thumbnail_robust_representation_learning_with_global_evolutionary/](https://papernotes.org/ICLR2026/graph_learning/temporal_graph_thumbnail_robust_representation_learning_with_global_evolutionary/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a4e0zoaiD8](https://openreview.net/forum?id=a4e0zoaiD8)  
 **代码**: https://github.com/shiwning/TGT  

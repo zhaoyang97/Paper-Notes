@@ -13,8 +13,12 @@ tags:
   - "端到端速度优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/a_drop-in_solution_for_on-the-fly_adaptation_of_speculative_decoding_in_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Drop-In Solution for On-the-Fly Adaptation of Speculative Decoding in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/a_drop-in_solution_for_on-the-fly_adaptation_of_speculative_decoding_in_large_la/](https://papernotes.org/ACL2025/llm_efficiency/a_drop-in_solution_for_on-the-fly_adaptation_of_speculative_decoding_in_large_la/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM效率  

@@ -13,8 +13,12 @@ tags:
   - "协变导数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/riemannian_consistency_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Consistency Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/riemannian_consistency_model/](https://papernotes.org/NeurIPS2025/image_generation/riemannian_consistency_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.00983](https://arxiv.org/abs/2510.00983)  
 **代码**: [GitHub](https://github.com/ccr-cheng/riemannian-consistency-model)  

@@ -14,8 +14,12 @@ tags:
   - "城市交通预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/a_general_spatio-temporal_backbone_with_scalable_contextual_pattern_bank_for_urb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A General Spatio-Temporal Backbone with Scalable Contextual Pattern Bank for Urban Continual Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/a_general_spatio-temporal_backbone_with_scalable_contextual_pattern_bank_for_urb/](https://papernotes.org/ICLR2026/time_series/a_general_spatio-temporal_backbone_with_scalable_contextual_pattern_bank_for_urb/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LHSea6DI8U](https://openreview.net/forum?id=LHSea6DI8U)  
 **代码**: [https://github.com/Aoyu-Liu/STBP](https://github.com/Aoyu-Liu/STBP)  

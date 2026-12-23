@@ -13,8 +13,12 @@ tags:
   - "Minecraft"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/rig_synergizing_reasoning_and_imagination_in_end-to-end_generalist_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RIG: Synergizing Reasoning and Imagination in End-to-End Generalist Policy
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/rig_synergizing_reasoning_and_imagination_in_end-to-end_generalist_policy/](https://papernotes.org/ICLR2026/vlm_reasoning/rig_synergizing_reasoning_and_imagination_in_end-to-end_generalist_policy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LQv9LU2Ufg](https://openreview.net/forum?id=LQv9LU2Ufg)  
 **代码**: 未公开（论文称补充材料包含训练/推理代码与 checkpoint）  

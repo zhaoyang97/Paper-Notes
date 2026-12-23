@@ -14,8 +14,12 @@ tags:
   - "information disclosure"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/contextual_integrity_in_llms_via_reasoning_and_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Integrity in LLMs via Reasoning and Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/contextual_integrity_in_llms_via_reasoning_and_reinforcement_learning/](https://papernotes.org/NeurIPS2025/llm_safety/contextual_integrity_in_llms_via_reasoning_and_reinforcement_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04245](https://arxiv.org/abs/2506.04245)  
 **代码**: [EricGLan/CI-RL](https://github.com/EricGLan/CI-RL)  

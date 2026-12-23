@@ -14,8 +14,12 @@ tags:
   - "连续控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WIMLE: Uncertainty-Aware World Models with IMLE for Sample-Efficient Continuous Control
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c/](https://papernotes.org/ICLR2026/reinforcement_learning/wimle_uncertainty-aware_world_models_with_imle_for_sample-efficient_continuous_c/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.14351](https://arxiv.org/abs/2602.14351)  
 **代码**: 无（Apex Lab, SFU）  

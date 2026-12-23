@@ -12,8 +12,12 @@ tags:
   - "有限时间分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/finite-time_analysis_of_stochastic_nonconvex_nonsmooth_optimization_on_the_riema/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finite-Time Analysis of Stochastic Nonconvex Nonsmooth Optimization on the Riemannian Manifolds
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/finite-time_analysis_of_stochastic_nonconvex_nonsmooth_optimization_on_the_riema/](https://papernotes.org/NeurIPS2025/learning_theory/finite-time_analysis_of_stochastic_nonconvex_nonsmooth_optimization_on_the_riema/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21468](https://arxiv.org/abs/2510.21468)  
 **代码**: 无  

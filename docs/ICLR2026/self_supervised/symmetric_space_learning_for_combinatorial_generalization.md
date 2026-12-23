@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/symmetric_space_learning_for_combinatorial_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symmetric Space Learning for Combinatorial Generalization
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/symmetric_space_learning_for_combinatorial_generalization/](https://papernotes.org/ICLR2026/self_supervised/symmetric_space_learning_for_combinatorial_generalization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e8t9F4vX9N](https://openreview.net/forum?id=e8t9F4vX9N)  
 **代码**: 未提供  

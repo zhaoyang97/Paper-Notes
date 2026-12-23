@@ -13,8 +13,12 @@ tags:
   - "支撑差异"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/on_the_information_processing_of_one-dimensional_wasserstein_distances_with_fini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Information Processing of One-Dimensional Wasserstein Distances with Finite Samples
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/on_the_information_processing_of_one-dimensional_wasserstein_distances_with_fini/](https://papernotes.org/AAAI2026/computational_biology/on_the_information_processing_of_one-dimensional_wasserstein_distances_with_fini/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12881](https://arxiv.org/abs/2511.12881)  
 **代码**: [GitHub](https://github.com/cheongjae/one-dim-wasserstein)  

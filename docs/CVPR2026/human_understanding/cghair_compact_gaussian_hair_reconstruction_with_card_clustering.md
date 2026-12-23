@@ -13,8 +13,12 @@ tags:
   - "外观压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/cghair_compact_gaussian_hair_reconstruction_with_card_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CGHair: Compact Gaussian Hair Reconstruction with Card Clustering
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/cghair_compact_gaussian_hair_reconstruction_with_card_clustering/](https://papernotes.org/CVPR2026/human_understanding/cghair_compact_gaussian_hair_reconstruction_with_card_clustering/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03716](https://arxiv.org/abs/2604.03716)  
 **代码**: [项目页](https://humansensinglab.github.io/CGHair/)  

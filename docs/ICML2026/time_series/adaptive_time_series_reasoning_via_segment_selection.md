@@ -13,8 +13,12 @@ tags:
   - "层级策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/adaptive_time_series_reasoning_via_segment_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Time Series Reasoning via Segment Selection
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/adaptive_time_series_reasoning_via_segment_selection/](https://papernotes.org/ICML2026/time_series/adaptive_time_series_reasoning_via_segment_selection/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.18645](https://arxiv.org/abs/2602.18645)  
 **代码**: https://github.com/mims-harvard/ARTIST  

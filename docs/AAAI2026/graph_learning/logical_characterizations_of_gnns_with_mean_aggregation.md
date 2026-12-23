@@ -14,8 +14,12 @@ tags:
   - "非一致性/一致性设定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/logical_characterizations_of_gnns_with_mean_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Logical Characterizations of GNNs with Mean Aggregation
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/logical_characterizations_of_gnns_with_mean_aggregation/](https://papernotes.org/AAAI2026/graph_learning/logical_characterizations_of_gnns_with_mean_aggregation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.18145](https://arxiv.org/abs/2507.18145)  
 **领域**: 图学习 / 图神经网络理论  

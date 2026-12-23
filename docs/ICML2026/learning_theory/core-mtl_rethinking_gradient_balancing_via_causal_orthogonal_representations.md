@@ -13,8 +13,12 @@ tags:
   - "反事实增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/core-mtl_rethinking_gradient_balancing_via_causal_orthogonal_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORE-MTL: Rethinking Gradient Balancing via Causal Orthogonal Representations
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/core-mtl_rethinking_gradient_balancing_via_causal_orthogonal_representations/](https://papernotes.org/ICML2026/learning_theory/core-mtl_rethinking_gradient_balancing_via_causal_orthogonal_representations/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02221](https://arxiv.org/abs/2606.02221)  
 **代码**: https://github.com/Hope-Rita/CORE-MTL  

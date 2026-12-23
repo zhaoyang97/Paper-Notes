@@ -13,8 +13,12 @@ tags:
   - "SDXL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/towards_high-resolution_and_disentangled_reference-based_sketch_colorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards High-resolution and Disentangled Reference-based Sketch Colorization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/towards_high-resolution_and_disentangled_reference-based_sketch_colorization/](https://papernotes.org/CVPR2026/image_generation/towards_high-resolution_and_disentangled_reference-based_sketch_colorization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Towards_High-resolution_and_Disentangled_Reference-based_Sketch_Colorization_CVPR_2026_paper.html)  
 **代码**: https://github.com/tellurionkanata/ColorizeDiffusionXL  

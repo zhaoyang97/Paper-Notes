@@ -13,8 +13,12 @@ tags:
   - "拍照辅助"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/how_to_take_a_memorable_picture_empowering_users_with_actionable_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Take a Memorable Picture? Empowering Users with Actionable Feedback
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/how_to_take_a_memorable_picture_empowering_users_with_actionable_feedback/](https://papernotes.org/CVPR2026/human_understanding/how_to_take_a_memorable_picture_empowering_users_with_actionable_feedback/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21877](https://arxiv.org/abs/2602.21877)  
 **代码**: [https://laitifranz.github.io/MemCoach](https://laitifranz.github.io/MemCoach)  

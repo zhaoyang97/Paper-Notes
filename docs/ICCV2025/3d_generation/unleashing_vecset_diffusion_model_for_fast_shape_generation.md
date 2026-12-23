@@ -7,7 +7,12 @@ tags:
   - "3D生成与编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/unleashing_vecset_diffusion_model_for_fast_shape_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Vecset Diffusion Model for Fast Shape Generation (FlashVDM)
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/unleashing_vecset_diffusion_model_for_fast_shape_generation/](https://papernotes.org/ICCV2025/3d_generation/unleashing_vecset_diffusion_model_for_fast_shape_generation/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

@@ -13,8 +13,12 @@ tags:
   - "外观生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/gaussiangrow_geometry-aware_gaussian_growing_from_3d_point_clouds_with_text_guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianGrow: Geometry-aware Gaussian Growing from 3D Point Clouds with Text Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/gaussiangrow_geometry-aware_gaussian_growing_from_3d_point_clouds_with_text_guid/](https://papernotes.org/CVPR2026/3d_generation/gaussiangrow_geometry-aware_gaussian_growing_from_3d_point_clouds_with_text_guid/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.05721](https://arxiv.org/abs/2604.05721)  
 **代码**: [https://weiqi-zhang.github.io/GaussianGrow](https://weiqi-zhang.github.io/GaussianGrow)  

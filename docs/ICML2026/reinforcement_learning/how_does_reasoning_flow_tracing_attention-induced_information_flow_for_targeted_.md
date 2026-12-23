@@ -13,8 +13,12 @@ tags:
   - "推理骨架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/how_does_reasoning_flow_tracing_attention-induced_information_flow_for_targeted_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Does Reasoning Flow? Tracing Attention-Induced Information Flow for Targeted RL in LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/how_does_reasoning_flow_tracing_attention-induced_information_flow_for_targeted_/](https://papernotes.org/ICML2026/reinforcement_learning/how_does_reasoning_flow_tracing_attention-induced_information_flow_for_targeted_/)  
 **会议**: ICML2026  
 **arXiv**: [2606.10646](https://arxiv.org/abs/2606.10646)  
 **代码**: 待确认  

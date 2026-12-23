@@ -13,8 +13,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/diva_harnessing_the_representation_divergence_in_unified_multimodal_models_for_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIVA: Harnessing the Representation Divergence in Unified Multimodal Models for Mutual Reinforcement
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/diva_harnessing_the_representation_divergence_in_unified_multimodal_models_for_m/](https://papernotes.org/ICML2026/multimodal_vlm/diva_harnessing_the_representation_divergence_in_unified_multimodal_models_for_m/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25328](https://arxiv.org/abs/2605.25328)  
 **代码**: https://github.com/Jayyy-H/DIVA  

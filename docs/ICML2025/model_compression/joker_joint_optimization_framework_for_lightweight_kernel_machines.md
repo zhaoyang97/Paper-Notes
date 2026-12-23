@@ -15,8 +15,12 @@ tags:
   - "低内存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/joker_joint_optimization_framework_for_lightweight_kernel_machines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joker: Joint Optimization Framework for Lightweight Kernel Machines
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/joker_joint_optimization_framework_for_lightweight_kernel_machines/](https://papernotes.org/ICML2025/model_compression/joker_joint_optimization_framework_for_lightweight_kernel_machines/)  
 **会议**: ICML2025  
 **arXiv**: [2505.17765](https://arxiv.org/abs/2505.17765)  
 **代码**: 待确认  

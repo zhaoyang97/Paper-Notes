@@ -13,8 +13,12 @@ tags:
   - "神经机制发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/setting_up_for_failure_automatic_discovery_of_the_neural_mechanisms_of_cognitive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Setting Up for Failure: Automatic Discovery of the Neural Mechanisms of Cognitive Errors
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/setting_up_for_failure_automatic_discovery_of_the_neural_mechanisms_of_cognitive/](https://papernotes.org/ICLR2026/interpretability/setting_up_for_failure_automatic_discovery_of_the_neural_mechanisms_of_cognitive/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NGThArVrD3](https://openreview.net/forum?id=NGThArVrD3)  
 **领域**: 计算神经科学 / 可解释性  

@@ -13,8 +13,12 @@ tags:
   - "阅读时间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/token_granularity_impact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Impact of Token Granularity on the Predictive Power of Language Model Surprisal
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/token_granularity_impact/](https://papernotes.org/ACL2025/llm_nlp/token_granularity_impact/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.11940](https://arxiv.org/abs/2412.11940)  
 **代码**: [GitHub](https://github.com/byungdoh/ssm-surprisal)  

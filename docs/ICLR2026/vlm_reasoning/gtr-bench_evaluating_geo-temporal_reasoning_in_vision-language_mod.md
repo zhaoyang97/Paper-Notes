@@ -13,8 +13,12 @@ tags:
   - "时空智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod/](https://papernotes.org/ICLR2026/vlm_reasoning/gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.07791](https://arxiv.org/abs/2510.07791)  
 **代码**: [GitHub](https://github.com/X-Luffy/GTR-Bench)  

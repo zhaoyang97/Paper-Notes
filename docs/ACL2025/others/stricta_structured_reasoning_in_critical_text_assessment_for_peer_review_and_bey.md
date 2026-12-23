@@ -12,8 +12,12 @@ tags:
   - "human-AI collaboration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/stricta_structured_reasoning_in_critical_text_assessment_for_peer_review_and_bey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRICTA: Structured Reasoning in Critical Text Assessment for Peer Review and Beyond
 
+**网页版**: [https://papernotes.org/ACL2025/others/stricta_structured_reasoning_in_critical_text_assessment_for_peer_review_and_bey/](https://papernotes.org/ACL2025/others/stricta_structured_reasoning_in_critical_text_assessment_for_peer_review_and_bey/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.05367](https://arxiv.org/abs/2409.05367)  
 **代码**: [GitHub](https://github.com/UKPLab/acl2025-stricta)  

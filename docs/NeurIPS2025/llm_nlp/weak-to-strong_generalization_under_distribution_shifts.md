@@ -13,8 +13,12 @@ tags:
   - "AI对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/weak-to-strong_generalization_under_distribution_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weak-to-Strong Generalization under Distribution Shifts
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/weak-to-strong_generalization_under_distribution_shifts/](https://papernotes.org/NeurIPS2025/llm_nlp/weak-to-strong_generalization_under_distribution_shifts/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21332](https://arxiv.org/abs/2510.21332)  
 **代码**: 无  

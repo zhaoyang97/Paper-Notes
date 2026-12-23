@@ -13,8 +13,12 @@ tags:
   - "语音情绪增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/float_generative_motion_latent_flow_matching_for_audio-driven_talking_portrait/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLOAT: Generative Motion Latent Flow Matching for Audio-driven Talking Portrait
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/float_generative_motion_latent_flow_matching_for_audio-driven_talking_portrait/](https://papernotes.org/ICCV2025/image_generation/float_generative_motion_latent_flow_matching_for_audio-driven_talking_portrait/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.01064](https://arxiv.org/abs/2412.01064)  
 **代码**: [GitHub](https://deepbrainai-research.github.io/float/)  

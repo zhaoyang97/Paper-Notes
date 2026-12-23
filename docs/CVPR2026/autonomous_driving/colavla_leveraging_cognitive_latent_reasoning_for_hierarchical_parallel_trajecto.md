@@ -13,8 +13,12 @@ tags:
   - "视觉-语言-动作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/colavla_leveraging_cognitive_latent_reasoning_for_hierarchical_parallel_trajecto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ColaVLA: Leveraging Cognitive Latent Reasoning for Hierarchical Parallel Trajectory Planning in Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/colavla_leveraging_cognitive_latent_reasoning_for_hierarchical_parallel_trajecto/](https://papernotes.org/CVPR2026/autonomous_driving/colavla_leveraging_cognitive_latent_reasoning_for_hierarchical_parallel_trajecto/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.22939](https://arxiv.org/abs/2512.22939)  
 **代码**: [有](https://github.com/pqh22/ColaVLA)  

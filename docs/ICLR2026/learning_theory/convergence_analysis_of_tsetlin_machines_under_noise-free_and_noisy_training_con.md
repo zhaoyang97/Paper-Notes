@@ -16,8 +16,12 @@ tags:
   - "吸收态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/convergence_analysis_of_tsetlin_machines_under_noise-free_and_noisy_training_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergence Analysis of Tsetlin Machines under Noise-Free and Noisy Training Conditions: From 2 Bits to k Bits
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/convergence_analysis_of_tsetlin_machines_under_noise-free_and_noisy_training_con/](https://papernotes.org/ICLR2026/learning_theory/convergence_analysis_of_tsetlin_machines_under_noise-free_and_noisy_training_con/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=feOrSQdD9Y](https://openreview.net/forum?id=feOrSQdD9Y)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Kannala-Brandt模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/directfisheye-gs_enabling_native_fisheye_input_in_gaussian_splatting_with_cross-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DirectFisheye-GS: Enabling Native Fisheye Input in Gaussian Splatting with Cross-View Joint Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/directfisheye-gs_enabling_native_fisheye_input_in_gaussian_splatting_with_cross-/](https://papernotes.org/CVPR2026/3d_reconstruction/directfisheye-gs_enabling_native_fisheye_input_in_gaussian_splatting_with_cross-/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.00648](https://arxiv.org/abs/2604.00648)  
 **代码**: 无  

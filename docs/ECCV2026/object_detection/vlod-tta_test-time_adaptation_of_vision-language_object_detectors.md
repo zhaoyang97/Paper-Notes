@@ -13,8 +13,12 @@ tags:
   - "分布偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/vlod-tta_test-time_adaptation_of_vision-language_object_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLOD-TTA: Test-Time Adaptation of Vision-Language Object Detectors
 
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/vlod-tta_test-time_adaptation_of_vision-language_object_detectors/](https://papernotes.org/ECCV2026/object_detection/vlod-tta_test-time_adaptation_of_vision-language_object_detectors/)  
 **会议**: ECCV 2026  
 **arXiv**: [2510.00458](https://arxiv.org/abs/2510.00458)  
 **代码**: [https://github.com/imatif17/VLOD-TTA](https://github.com/imatif17/VLOD-TTA)  

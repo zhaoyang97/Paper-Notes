@@ -13,8 +13,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/fgfp_a_fractional_gaussian_filter_and_pruning_for_deep_neural_networks_compressi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FGFP: A Fractional Gaussian Filter and Pruning for Deep Neural Networks Compression
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/fgfp_a_fractional_gaussian_filter_and_pruning_for_deep_neural_networks_compressi/](https://papernotes.org/ICML2025/model_compression/fgfp_a_fractional_gaussian_filter_and_pruning_for_deep_neural_networks_compressi/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.22527](https://arxiv.org/abs/2507.22527)  
 **代码**: 待确认  

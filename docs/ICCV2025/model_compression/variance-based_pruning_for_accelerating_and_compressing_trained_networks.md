@@ -7,7 +7,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/variance-based_pruning_for_accelerating_and_compressing_trained_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variance-Based Pruning for Accelerating and Compressing Trained Networks
+
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/variance-based_pruning_for_accelerating_and_compressing_trained_networks/](https://papernotes.org/ICCV2025/model_compression/variance-based_pruning_for_accelerating_and_compressing_trained_networks/)  
 
 ## 基本信息
 - **会议**: ICCV 2025

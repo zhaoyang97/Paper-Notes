@@ -13,8 +13,12 @@ tags:
   - "安全多方计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fedrw_efficient_privacy-preserving_data_reweighting_for_enhancing_federated_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedRW: Efficient Privacy-Preserving Data Reweighting for Enhancing Federated Learning of Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fedrw_efficient_privacy-preserving_data_reweighting_for_enhancing_federated_lear/](https://papernotes.org/NeurIPS2025/llm_safety/fedrw_efficient_privacy-preserving_data_reweighting_for_enhancing_federated_lear/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.07505](https://arxiv.org/abs/2511.07505)  
 **代码**: 无  

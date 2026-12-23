@@ -13,8 +13,12 @@ tags:
   - "策略正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Large-Scale Competitive Team Behaviors with Mean-Field Interactions
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_large-scale_competitive_team_behaviors_with_mean-field_interactions/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2504.21164](https://arxiv.org/abs/2504.21164)  
 **代码**: [https://github.com/bhavini-jeloka/mf-env](https://github.com/bhavini-jeloka/mf-env)  

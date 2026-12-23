@@ -12,8 +12,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/video_understanding/motion_prior_conditioning_for_visual_trajectory_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motion Prior Conditioning for Visual Trajectory Forecasting
 
+**网页版**: [https://papernotes.org/AAAI2027/video_understanding/motion_prior_conditioning_for_visual_trajectory_forecasting/](https://papernotes.org/AAAI2027/video_understanding/motion_prior_conditioning_for_visual_trajectory_forecasting/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.11311](https://arxiv.org/abs/2612.11311)  
 **代码**: [https://github.com/Zhang-vu/MPC-forecasting](https://github.com/Zhang-vu/MPC-forecasting)  

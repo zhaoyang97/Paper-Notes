@@ -13,8 +13,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/jupiter_enhancing_llm_data_analysis_capabilities_via_notebook_and_inference-time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jupiter: Enhancing LLM Data Analysis Capabilities via Notebook and Inference-Time Value-Guided Search
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/jupiter_enhancing_llm_data_analysis_capabilities_via_notebook_and_inference-time/](https://papernotes.org/AAAI2026/llm_reasoning/jupiter_enhancing_llm_data_analysis_capabilities_via_notebook_and_inference-time/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.09245](https://arxiv.org/abs/2509.09245)  
 **代码**: [https://github.com/microsoft/Jupiter](https://github.com/microsoft/Jupiter)  

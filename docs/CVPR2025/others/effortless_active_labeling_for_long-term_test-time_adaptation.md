@@ -12,8 +12,12 @@ tags:
   - "长期适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/effortless_active_labeling_for_long-term_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Effortless Active Labeling for Long-Term Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2025/others/effortless_active_labeling_for_long-term_test-time_adaptation/](https://papernotes.org/CVPR2025/others/effortless_active_labeling_for_long-term_test-time_adaptation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14564](https://arxiv.org/abs/2503.14564)  
 **代码**: [https://github.com/flash1803/EATTA](https://github.com/flash1803/EATTA)  

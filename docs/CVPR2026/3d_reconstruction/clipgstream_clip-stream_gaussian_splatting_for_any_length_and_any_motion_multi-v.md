@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClipGStream: Clip-Stream Gaussian Splatting for Any Length and Any Motion Multi-View Dynamic Scene Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/](https://papernotes.org/CVPR2026/3d_reconstruction/clipgstream_clip-stream_gaussian_splatting_for_any_length_and_any_motion_multi-v/)  
 **会议**: CVPR2026  
 **arXiv**: [2604.13746](https://arxiv.org/abs/2604.13746)  
 **代码**: 项目主页 https://liangjie1999.github.io/ClipGStreamWeb/ (有)  

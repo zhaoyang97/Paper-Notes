@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/histopathology_multi-modal_embedding_for_pathology_composed_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Histopathology Multi-modal Embedding for Pathology Composed Retrieval
 
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/histopathology_multi-modal_embedding_for_pathology_composed_retrieval/](https://papernotes.org/ECCV2026/medical_imaging/histopathology_multi-modal_embedding_for_pathology_composed_retrieval/)  
 **会议**: ECCV 2026  
 **arXiv**: [2502.07221](https://arxiv.org/abs/2502.07221)  
 **论文**: [Project Page](https://qfchou.github.io/HOMIE_page/)  

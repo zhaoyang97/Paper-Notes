@@ -12,8 +12,12 @@ tags:
   - "线性探针"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/do_sparse_autoencoders_generalize_a_case_study_of_answerability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Sparse Autoencoders Generalize? A Case Study of Answerability
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/do_sparse_autoencoders_generalize_a_case_study_of_answerability/](https://papernotes.org/ICML2025/interpretability/do_sparse_autoencoders_generalize_a_case_study_of_answerability/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.19964](https://arxiv.org/abs/2502.19964)  
 **代码**: 无  

@@ -1,4 +1,9 @@
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CART: A Generative Cross-Modal Retrieval Framework with Coarse-To-Fine Semantic Modeling
+
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/](https://papernotes.org/ACL2025/multimodal_vlm/cart_a_generative_cross-modal_retrieval_framework_with_coarse-to-fine_semantic_m/)  
 
 ## 基本信息
 

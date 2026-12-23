@@ -13,8 +13,12 @@ tags:
   - "logit扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/xmark_reliable_multi-bit_watermarking_for_llm-generated_texts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XMark: Reliable Multi-Bit Watermarking for LLM-Generated Texts
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/xmark_reliable_multi-bit_watermarking_for_llm-generated_texts/](https://papernotes.org/ACL2026/llm_safety/xmark_reliable_multi-bit_watermarking_for_llm-generated_texts/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05242](https://arxiv.org/abs/2604.05242)  
 **代码**: [https://github.com/JiiahaoXU/XMark](https://github.com/JiiahaoXU/XMark)  

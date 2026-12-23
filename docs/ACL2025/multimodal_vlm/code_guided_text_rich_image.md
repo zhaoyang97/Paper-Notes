@@ -13,8 +13,12 @@ tags:
   - "图表文档理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/code_guided_text_rich_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Text-Rich Image Understanding via Code-Guided Synthetic Multimodal Data Generation
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/code_guided_text_rich_image/](https://papernotes.org/ACL2025/multimodal_vlm/code_guided_text_rich_image/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14846](https://arxiv.org/abs/2502.14846)  
 **代码**: [https://yueyang1996.github.io/cosyn](https://yueyang1996.github.io/cosyn)  

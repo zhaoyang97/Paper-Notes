@@ -15,8 +15,12 @@ tags:
   - "lookup table"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/codegemm_a_codebook-centric_approach_to_efficient_gemm_in_quantized_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeGEMM: A Codebook-Centric Approach to Efficient GEMM in Quantized LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/codegemm_a_codebook-centric_approach_to_efficient_gemm_in_quantized_llms/](https://papernotes.org/NeurIPS2025/model_compression/codegemm_a_codebook-centric_approach_to_efficient_gemm_in_quantized_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.17970](https://arxiv.org/abs/2512.17970)  
 **代码**: [GitHub](https://github.com/naver-aics/codegemm)  

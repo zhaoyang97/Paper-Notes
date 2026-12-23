@@ -13,8 +13,12 @@ tags:
   - "损失加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Tuning Diffusion Language Models with Context Selection and Target Weighting
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin/](https://papernotes.org/ICLR2027/llm_nlp/fine-tuning_diffusion_language_models_with_context_selection_and_target_weightin/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38385](https://arxiv.org/abs/2609.38385)  
 **OpenReview**: [https://openreview.net/forum?id=A5ta3GbrBF](https://openreview.net/forum?id=A5ta3GbrBF)  

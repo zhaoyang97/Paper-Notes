@@ -13,8 +13,12 @@ tags:
   - "synthetic data"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/condition_matters_in_full-head_3d_gans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Condition Matters in Full-head 3D GANs
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/condition_matters_in_full-head_3d_gans/](https://papernotes.org/ICLR2026/image_generation/condition_matters_in_full-head_3d_gans/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.07198](https://arxiv.org/abs/2602.07198)  
 **代码**: [https://lhyfst.github.io/balancehead/](https://lhyfst.github.io/balancehead/)  

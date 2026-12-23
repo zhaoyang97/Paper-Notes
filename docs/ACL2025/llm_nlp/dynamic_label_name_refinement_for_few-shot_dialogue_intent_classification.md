@@ -14,8 +14,12 @@ tags:
   - "semantic disambiguation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dynamic_label_name_refinement_for_few-shot_dialogue_intent_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Label Name Refinement for Few-Shot Dialogue Intent Classification
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dynamic_label_name_refinement_for_few-shot_dialogue_intent_classification/](https://papernotes.org/ACL2025/llm_nlp/dynamic_label_name_refinement_for_few-shot_dialogue_intent_classification/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.15603](https://arxiv.org/abs/2412.15603)  
 **代码**: 无  

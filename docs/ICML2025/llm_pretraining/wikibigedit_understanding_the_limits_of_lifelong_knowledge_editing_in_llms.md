@@ -12,8 +12,12 @@ tags:
   - "检索增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/wikibigedit_understanding_the_limits_of_lifelong_knowledge_editing_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WikiBigEdit: Understanding the Limits of Lifelong Knowledge Editing in LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/wikibigedit_understanding_the_limits_of_lifelong_knowledge_editing_in_llms/](https://papernotes.org/ICML2025/llm_pretraining/wikibigedit_understanding_the_limits_of_lifelong_knowledge_editing_in_llms/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.05683](https://arxiv.org/abs/2503.05683)  
 **代码**: [https://github.com/ExplainableML/WikiBigEdit](https://github.com/ExplainableML/WikiBigEdit)  

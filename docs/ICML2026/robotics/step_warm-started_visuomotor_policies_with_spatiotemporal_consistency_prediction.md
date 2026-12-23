@@ -13,8 +13,12 @@ tags:
   - "速度感知扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/step_warm-started_visuomotor_policies_with_spatiotemporal_consistency_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STEP: Warm-Started Visuomotor Policies with Spatiotemporal Consistency Prediction
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/step_warm-started_visuomotor_policies_with_spatiotemporal_consistency_prediction/](https://papernotes.org/ICML2026/robotics/step_warm-started_visuomotor_policies_with_spatiotemporal_consistency_prediction/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.08245](https://arxiv.org/abs/2602.08245)  
 **代码**: <https://github.com/Kimho666/STEP>  

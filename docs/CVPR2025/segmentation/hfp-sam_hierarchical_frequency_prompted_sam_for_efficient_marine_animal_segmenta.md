@@ -13,8 +13,12 @@ tags:
   - "海洋动物分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/hfp-sam_hierarchical_frequency_prompted_sam_for_efficient_marine_animal_segmenta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HFP-SAM: Hierarchical Frequency Prompted SAM for Efficient Marine Animal Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/hfp-sam_hierarchical_frequency_prompted_sam_for_efficient_marine_animal_segmenta/](https://papernotes.org/CVPR2025/segmentation/hfp-sam_hierarchical_frequency_prompted_sam_for_efficient_marine_animal_segmenta/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12708](https://arxiv.org/abs/2603.12708)  
 **代码**: [GitHub](https://github.com/Drchip61/TIP-HFP-SAM)  

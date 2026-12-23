@@ -13,8 +13,12 @@ tags:
   - "免教师"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pairflow_closed-form_source-target_coupling_for_few-step_generation_in_discrete_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PairFlow: Closed-Form Source-Target Coupling for Few-Step Generation in Discrete Flow Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pairflow_closed-form_source-target_coupling_for_few-step_generation_in_discrete_/](https://papernotes.org/ICLR2026/image_generation/pairflow_closed-form_source-target_coupling_for_few-step_generation_in_discrete_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=awEvtKliMC](https://openreview.net/forum?id=awEvtKliMC)  
 **代码**: 项目页 https://pair-flow.github.io  

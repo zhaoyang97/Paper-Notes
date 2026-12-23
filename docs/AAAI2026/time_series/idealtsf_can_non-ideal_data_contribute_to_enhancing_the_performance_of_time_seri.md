@@ -13,8 +13,12 @@ tags:
   - "非理想数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/idealtsf_can_non-ideal_data_contribute_to_enhancing_the_performance_of_time_seri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IdealTSF: Can Non-Ideal Data Contribute to Enhancing Time Series Forecasting?
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/idealtsf_can_non-ideal_data_contribute_to_enhancing_the_performance_of_time_seri/](https://papernotes.org/AAAI2026/time_series/idealtsf_can_non-ideal_data_contribute_to_enhancing_the_performance_of_time_seri/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.05442](https://arxiv.org/abs/2512.05442)  
 **代码**: [GitHub](https://github.com/LuckyLJH/IdealTSF)  

@@ -13,8 +13,12 @@ tags:
   - "时序查询意图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TQTS-Bench: A Multi-Syntax Benchmark for Text-to-Query over Time-Series Databases
 
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases/](https://papernotes.org/ICLR2027/code_intelligence/tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34783](https://arxiv.org/abs/2609.34783)  
 **OpenReview**: [https://openreview.net/forum?id=OADdTIfM0m](https://openreview.net/forum?id=OADdTIfM0m)  

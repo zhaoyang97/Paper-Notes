@@ -13,8 +13,12 @@ tags:
   - "心理学建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/humanllm_benchmarking_and_improving_llm_anthropomorphism_via_human_cognitive_pat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanLLM: Benchmarking and Improving LLM Anthropomorphism via Human Cognitive Patterns
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/humanllm_benchmarking_and_improving_llm_anthropomorphism_via_human_cognitive_pat/](https://papernotes.org/ACL2026/llm_evaluation/humanllm_benchmarking_and_improving_llm_anthropomorphism_via_human_cognitive_pat/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.10198](https://arxiv.org/abs/2601.10198)  
 **代码**: [GitHub](https://github.com/YJGoodbye2024/HumanLLM)  

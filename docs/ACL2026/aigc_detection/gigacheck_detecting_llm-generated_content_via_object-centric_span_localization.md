@@ -13,8 +13,12 @@ tags:
   - "人机协作文本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/gigacheck_detecting_llm-generated_content_via_object-centric_span_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GigaCheck: Detecting LLM-generated Content via Object-Centric Span Localization
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/gigacheck_detecting_llm-generated_content_via_object-centric_span_localization/](https://papernotes.org/ACL2026/aigc_detection/gigacheck_detecting_llm-generated_content_via_object-centric_span_localization/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2410.23728](https://arxiv.org/abs/2410.23728)  
 **代码**: [GitHub](https://github.com/ai-forever/gigacheck)  

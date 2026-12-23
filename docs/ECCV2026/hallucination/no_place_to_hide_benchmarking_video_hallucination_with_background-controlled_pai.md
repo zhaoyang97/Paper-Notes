@@ -13,8 +13,12 @@ tags:
   - "生成式数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/hallucination/no_place_to_hide_benchmarking_video_hallucination_with_background-controlled_pai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Place to Hide: Benchmarking Video Hallucination with Background-Controlled Pairs
 
+**网页版**: [https://papernotes.org/ECCV2026/hallucination/no_place_to_hide_benchmarking_video_hallucination_with_background-controlled_pai/](https://papernotes.org/ECCV2026/hallucination/no_place_to_hide_benchmarking_video_hallucination_with_background-controlled_pai/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31933](https://arxiv.org/abs/2606.31933)  
 **代码**: 项目页公开（论文标注 "code and data are available at the project page"，未给出具体 GitHub 链接）  

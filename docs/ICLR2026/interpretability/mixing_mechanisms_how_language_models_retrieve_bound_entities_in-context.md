@@ -14,8 +14,12 @@ tags:
   - "interchange intervention"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/mixing_mechanisms_how_language_models_retrieve_bound_entities_in-context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixing Mechanisms: How Language Models Retrieve Bound Entities In-Context
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/mixing_mechanisms_how_language_models_retrieve_bound_entities_in-context/](https://papernotes.org/ICLR2026/interpretability/mixing_mechanisms_how_language_models_retrieve_bound_entities_in-context/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UJ2UUjT2ko](https://openreview.net/forum?id=UJ2UUjT2ko)  
 **代码**: [https://github.com/yoavgur/mixing-mechs](https://github.com/yoavgur/mixing-mechs)  

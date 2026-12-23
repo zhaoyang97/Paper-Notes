@@ -13,8 +13,12 @@ tags:
   - "training-free agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/cog_controllable_graph_reasoning_via_relational_blueprints_and_failure-aware_ref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoG: Controllable Graph Reasoning via Relational Blueprints and Failure-Aware Refinement over Knowledge Graphs
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/cog_controllable_graph_reasoning_via_relational_blueprints_and_failure-aware_ref/](https://papernotes.org/ACL2026/graph_learning/cog_controllable_graph_reasoning_via_relational_blueprints_and_failure-aware_ref/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.11047](https://arxiv.org/abs/2601.11047)  
 **代码**: https://github.com/zjukg/CoG (有)  

@@ -12,8 +12,12 @@ tags:
   - "线性规划松弛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computing Thiele Rules on Interval Elections and Their Generalizations
 
+**网页版**: [https://papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/](https://papernotes.org/NeurIPS2026/social_computing/computing_thiele_rules_on_interval_elections_and_their_generalizations/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.03067](https://arxiv.org/abs/2605.03067)  
 **领域**: 社会计算  

@@ -13,8 +13,12 @@ tags:
   - "混合专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/omnisonic_towards_universal_and_holistic_audio_generation_from_video_and_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSonic: Towards Universal and Holistic Audio Generation from Video and Text
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/omnisonic_towards_universal_and_holistic_audio_generation_from_video_and_text/](https://papernotes.org/CVPR2026/audio_speech/omnisonic_towards_universal_and_holistic_audio_generation_from_video_and_text/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04348](https://arxiv.org/abs/2604.04348)  
 **代码**: [https://weiguopian.github.io/OmniSonic_webpage/](https://weiguopian.github.io/OmniSonic_webpage/)  

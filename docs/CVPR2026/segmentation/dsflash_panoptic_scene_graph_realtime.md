@@ -13,8 +13,12 @@ tags:
   - "low-latency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/dsflash_panoptic_scene_graph_realtime/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSFlash: Comprehensive Panoptic Scene Graph Generation in Realtime
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/dsflash_panoptic_scene_graph_realtime/](https://papernotes.org/CVPR2026/segmentation/dsflash_panoptic_scene_graph_realtime/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.10538](https://arxiv.org/abs/2603.10538)  
 **代码**: 待确认（作者声明 acceptance 后公开）  

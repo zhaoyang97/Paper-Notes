@@ -14,8 +14,12 @@ tags:
   - "异构机器人"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/viki-r_coordinating_embodied_multi-agent_cooperation_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIKI-R: Coordinating Embodied Multi-Agent Cooperation via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/viki-r_coordinating_embodied_multi-agent_cooperation_via_reinforcement_learning/](https://papernotes.org/NeurIPS2025/robotics/viki-r_coordinating_embodied_multi-agent_cooperation_via_reinforcement_learning/)  
 **会议**: NeurIPS 2025 (Datasets and Benchmarks Track)  
 **arXiv**: [2506.09049](https://arxiv.org/abs/2506.09049)  
 **代码**: 有（Project Page）  

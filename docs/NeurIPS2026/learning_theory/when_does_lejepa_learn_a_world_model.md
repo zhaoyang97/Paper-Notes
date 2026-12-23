@@ -12,8 +12,12 @@ tags:
   - "施图姆-刘维尔理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Does LeJEPA Learn a World Model?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/](https://papernotes.org/NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26379](https://arxiv.org/abs/2605.26379)  
 **OpenReview**: [https://openreview.net/forum?id=UmYyYHEj9P](https://openreview.net/forum?id=UmYyYHEj9P)  

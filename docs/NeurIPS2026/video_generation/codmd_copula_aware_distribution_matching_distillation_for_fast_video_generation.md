@@ -12,8 +12,12 @@ tags:
   - "少步数生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/codmd_copula_aware_distribution_matching_distillation_for_fast_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoDMD: Copula-aware Distribution Matching Distillation for Fast Video Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/codmd_copula_aware_distribution_matching_distillation_for_fast_video_generation/](https://papernotes.org/NeurIPS2026/video_generation/codmd_copula_aware_distribution_matching_distillation_for_fast_video_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.21982](https://arxiv.org/abs/2606.21982)  
 **代码**: [https://andrew-zhang98.github.io/CoDMD_page](https://andrew-zhang98.github.io/CoDMD_page)  

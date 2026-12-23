@@ -12,8 +12,12 @@ tags:
   - "信息论下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/revisiting_instance-optimal_cluster_recovery_in_the_labeled_stochastic_block_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Instance-Optimal Cluster Recovery in the Labeled Stochastic Block Model
 
+**网页版**: [https://papernotes.org/ICML2025/others/revisiting_instance-optimal_cluster_recovery_in_the_labeled_stochastic_block_mod/](https://papernotes.org/ICML2025/others/revisiting_instance-optimal_cluster_recovery_in_the_labeled_stochastic_block_mod/)  
 **会议**: ICML 2025  
 **arXiv**: [2306.12968](https://arxiv.org/abs/2306.12968)  
 **代码**: 无  

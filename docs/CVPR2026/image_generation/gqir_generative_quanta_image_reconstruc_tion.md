@@ -13,8 +13,12 @@ tags:
   - "VAE对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/gqir_generative_quanta_image_reconstruc_tion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # gQIR: Generative Quanta Image Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/gqir_generative_quanta_image_reconstruc_tion/](https://papernotes.org/CVPR2026/image_generation/gqir_generative_quanta_image_reconstruc_tion/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20417](https://arxiv.org/abs/2602.20417)  
 **代码**: [GitHub](https://github.com/Aryan-Garg/gQIR)  

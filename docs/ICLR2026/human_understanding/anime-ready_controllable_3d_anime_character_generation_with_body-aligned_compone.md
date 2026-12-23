@@ -13,8 +13,12 @@ tags:
   - "纹理生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anime-Ready: Controllable 3D Anime Character Generation with Body-Aligned Component-Wise Garment Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/](https://papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BRoAjhYWoQ](https://openreview.net/forum?id=BRoAjhYWoQ)  
 **代码**: 待确认  

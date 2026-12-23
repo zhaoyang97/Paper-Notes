@@ -13,8 +13,12 @@ tags:
   - "特征融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/gce-pose_global_context_enhancement_for_category-level_object_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GCE-Pose: Global Context Enhancement for Category-Level Object Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/gce-pose_global_context_enhancement_for_category-level_object_pose_estimation/](https://papernotes.org/CVPR2025/human_understanding/gce-pose_global_context_enhancement_for_category-level_object_pose_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.04293](https://arxiv.org/abs/2502.04293)  
 **代码**: [https://colin-de.github.io/GCE-Pose/](https://colin-de.github.io/GCE-Pose/)  

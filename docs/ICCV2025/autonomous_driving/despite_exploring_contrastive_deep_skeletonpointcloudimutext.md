@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/despite_exploring_contrastive_deep_skeletonpointcloudimutext/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeSPITE: Exploring Contrastive Deep Skeleton-Pointcloud-IMU-Text Embeddings for Advanced Point Cloud Human Activity Understanding
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/despite_exploring_contrastive_deep_skeletonpointcloudimutext/](https://papernotes.org/ICCV2025/autonomous_driving/despite_exploring_contrastive_deep_skeletonpointcloudimutext/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.13897](https://arxiv.org/abs/2506.13897)  
 **代码**: 无（论文提到将公开预训练编码器、代码和数据）  

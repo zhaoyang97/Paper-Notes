@@ -13,8 +13,12 @@ tags:
   - "bilevel optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/large_language_models_are_demonstration_pre-selectors_for_themselves/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models are Demonstration Pre-Selectors for Themselves
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/large_language_models_are_demonstration_pre-selectors_for_themselves/](https://papernotes.org/ICML2025/llm_pretraining/large_language_models_are_demonstration_pre-selectors_for_themselves/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.06033](https://arxiv.org/abs/2506.06033)  
 **代码**: 无  

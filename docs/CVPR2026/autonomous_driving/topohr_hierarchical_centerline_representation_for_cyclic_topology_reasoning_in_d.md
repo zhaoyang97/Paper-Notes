@@ -13,8 +13,12 @@ tags:
   - "OpenLane-V2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/topohr_hierarchical_centerline_representation_for_cyclic_topology_reasoning_in_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoHR: Hierarchical Centerline Representation for Cyclic Topology Reasoning in Driving Scenes with Point-to-Instance Relations
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/topohr_hierarchical_centerline_representation_for_cyclic_topology_reasoning_in_d/](https://papernotes.org/CVPR2026/autonomous_driving/topohr_hierarchical_centerline_representation_for_cyclic_topology_reasoning_in_d/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.24119](https://arxiv.org/abs/2604.24119)  
 **代码**: https://github.com/Yifeng-Bai/TopoHR.git (有)  

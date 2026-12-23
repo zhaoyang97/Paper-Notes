@@ -13,8 +13,12 @@ tags:
   - "loss landscape"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/flatness_is_necessary_neural_collapse_is_not_rethinking_generalization_via_grokk/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flatness is Necessary, Neural Collapse is Not: Rethinking Generalization via Grokking
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/flatness_is_necessary_neural_collapse_is_not_rethinking_generalization_via_grokk/](https://papernotes.org/NeurIPS2025/llm_pretraining/flatness_is_necessary_neural_collapse_is_not_rethinking_generalization_via_grokk/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17738](https://arxiv.org/abs/2509.17738)  
 **代码**: [GitHub](https://github.com/TrustworthyMachineLearning-Lab/grokking_flatness)  

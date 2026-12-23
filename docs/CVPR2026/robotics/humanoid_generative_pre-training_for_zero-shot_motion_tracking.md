@@ -13,8 +13,12 @@ tags:
   - "缩放定律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/humanoid_generative_pre-training_for_zero-shot_motion_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Humanoid Generative Pre-Training for Zero-Shot Motion Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/humanoid_generative_pre-training_for_zero-shot_motion_tracking/](https://papernotes.org/CVPR2026/robotics/humanoid_generative_pre-training_for_zero-shot_motion_tracking/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Humanoid_Generative_Pre-Training_for_Zero-Shot_Motion_Tracking_CVPR_2026_paper.html)  
 **代码**: 无  

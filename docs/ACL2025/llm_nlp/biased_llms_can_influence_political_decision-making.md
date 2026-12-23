@@ -13,8 +13,12 @@ tags:
   - "人机交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/biased_llms_can_influence_political_decision-making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Biased LLMs Can Influence Political Decision-Making
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/biased_llms_can_influence_political_decision-making/](https://papernotes.org/ACL2025/llm_nlp/biased_llms_can_influence_political_decision-making/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.06415](https://arxiv.org/abs/2410.06415)  
 **代码**: 无  

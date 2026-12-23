@@ -13,8 +13,12 @@ tags:
   - "嵌入模型分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/sticking_to_the_mean_detecting_sticky_tokens_in_text_embedding_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sticking to the Mean: Detecting Sticky Tokens in Text Embedding Models
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/sticking_to_the_mean_detecting_sticky_tokens_in_text_embedding_models/](https://papernotes.org/ACL2025/information_retrieval/sticking_to_the_mean_detecting_sticky_tokens_in_text_embedding_models/)  
 **会议**: ACL 2025 Main  
 **arXiv**: [2507.18171](https://arxiv.org/abs/2507.18171)  
 **代码**: [GitHub](https://github.com/March-7/StickyToken)  

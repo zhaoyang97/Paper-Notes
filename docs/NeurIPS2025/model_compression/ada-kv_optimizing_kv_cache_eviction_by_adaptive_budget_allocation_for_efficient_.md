@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/ada-kv_optimizing_kv_cache_eviction_by_adaptive_budget_allocation_for_efficient_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ada-KV: Optimizing KV Cache Eviction by Adaptive Budget Allocation for Efficient LLM Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/ada-kv_optimizing_kv_cache_eviction_by_adaptive_budget_allocation_for_efficient_/](https://papernotes.org/NeurIPS2025/model_compression/ada-kv_optimizing_kv_cache_eviction_by_adaptive_budget_allocation_for_efficient_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2407.11550](https://arxiv.org/abs/2407.11550)  
 **代码**: [GitHub](https://github.com/FFY0/AdaKV)  

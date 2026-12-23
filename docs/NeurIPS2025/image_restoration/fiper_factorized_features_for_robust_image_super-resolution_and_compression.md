@@ -15,8 +15,12 @@ tags:
   - "多帧压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/fiper_factorized_features_for_robust_image_super-resolution_and_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FIPER: Factorized Features for Robust Image Super-Resolution and Compression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/fiper_factorized_features_for_robust_image_super-resolution_and_compression/](https://papernotes.org/NeurIPS2025/image_restoration/fiper_factorized_features_for_robust_image_super-resolution_and_compression/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.18083](https://arxiv.org/abs/2410.18083)  
 **代码**: [项目主页](https://jayisaking.github.io/FIPER/)  

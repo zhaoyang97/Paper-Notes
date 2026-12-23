@@ -13,8 +13,12 @@ tags:
   - "多视图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-View: Unlocking How Generation Facilitates Understanding in Unified 3D Model based on Multiview images
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/](https://papernotes.org/ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.07222](https://arxiv.org/abs/2511.07222)  
 **代码**: [https://github.com/AIDC-AI/Omni-View](https://github.com/AIDC-AI/Omni-View)  

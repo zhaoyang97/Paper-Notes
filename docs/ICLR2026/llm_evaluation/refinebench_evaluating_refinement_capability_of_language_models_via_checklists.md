@@ -13,8 +13,12 @@ tags:
   - "推理模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/refinebench_evaluating_refinement_capability_of_language_models_via_checklists/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefineBench: Evaluating Refinement Capability of Language Models via Checklists
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/refinebench_evaluating_refinement_capability_of_language_models_via_checklists/](https://papernotes.org/ICLR2026/llm_evaluation/refinebench_evaluating_refinement_capability_of_language_models_via_checklists/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GYJFJz9Dy5](https://openreview.net/forum?id=GYJFJz9Dy5)  
 **代码**: 待确认（论文提供 Website / Code / Dataset 链接）  

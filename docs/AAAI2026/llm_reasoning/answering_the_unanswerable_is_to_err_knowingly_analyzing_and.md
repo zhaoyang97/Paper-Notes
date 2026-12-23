@@ -13,8 +13,12 @@ tags:
   - "推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/answering_the_unanswerable_is_to_err_knowingly_analyzing_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Answering the Unanswerable Is to Err Knowingly: Analyzing and Mitigating Abstention Failures in Large Reasoning Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/answering_the_unanswerable_is_to_err_knowingly_analyzing_and/](https://papernotes.org/AAAI2026/llm_reasoning/answering_the_unanswerable_is_to_err_knowingly_analyzing_and/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.18760v3](https://arxiv.org/abs/2508.18760v3)  
 **代码**: [https://github.com/nju-websoft/AbstentionReasoning](https://github.com/nju-websoft/AbstentionReasoning)  

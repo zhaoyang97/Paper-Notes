@@ -13,8 +13,12 @@ tags:
   - "MuJoCo"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/differentiable_simulation_of_hard_contacts_with_soft_gradients_for_learning_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Simulation of Hard Contacts with Soft Gradients for Learning and Control
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/differentiable_simulation_of_hard_contacts_with_soft_gradients_for_learning_and_/](https://papernotes.org/ICLR2026/robotics/differentiable_simulation_of_hard_contacts_with_soft_gradients_for_learning_and_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2EGtfFwxx8](https://openreview.net/forum?id=2EGtfFwxx8)  
 **代码**: https://github.com/martius-lab/diffmjx  

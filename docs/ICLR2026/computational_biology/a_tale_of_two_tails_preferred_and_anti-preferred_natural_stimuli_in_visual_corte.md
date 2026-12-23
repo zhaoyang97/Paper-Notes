@@ -13,8 +13,12 @@ tags:
   - "ImageBeagle"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_tale_of_two_tails_preferred_and_anti-preferred_natural_stimuli_in_visual_corte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A tale of two tails: Preferred and anti-preferred natural stimuli in visual cortex
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_tale_of_two_tails_preferred_and_anti-preferred_natural_stimuli_in_visual_corte/](https://papernotes.org/ICLR2026/computational_biology/a_tale_of_two_tails_preferred_and_anti-preferred_natural_stimuli_in_visual_corte/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RZ8esDBqMJ](https://openreview.net/forum?id=RZ8esDBqMJ)  
 **代码**: https://github.com/cowleygroup/Gondur_et_al_2026.git；ImageBeagle: https://github.com/cowleygroup/ImageBeagle.git  

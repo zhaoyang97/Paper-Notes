@@ -13,8 +13,12 @@ tags:
   - "预训练知识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Guided Channel Perturbation and Pretrained Knowledge Integration for Unified Multi-Modality Image Fusion
 
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/](https://papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.12432](https://arxiv.org/abs/2511.12432)  
 **代码**: 待确认  

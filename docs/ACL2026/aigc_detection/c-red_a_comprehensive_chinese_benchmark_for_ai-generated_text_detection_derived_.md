@@ -13,8 +13,12 @@ tags:
   - "AUROC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/c-red_a_comprehensive_chinese_benchmark_for_ai-generated_text_detection_derived_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-ReD: A Comprehensive Chinese Benchmark for AI-Generated Text Detection Derived from Real-World Prompts
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/c-red_a_comprehensive_chinese_benchmark_for_ai-generated_text_detection_derived_/](https://papernotes.org/ACL2026/aigc_detection/c-red_a_comprehensive_chinese_benchmark_for_ai-generated_text_detection_derived_/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.11796](https://arxiv.org/abs/2604.11796)  
 **代码**: https://github.com/HeraldofLight/C-ReD  

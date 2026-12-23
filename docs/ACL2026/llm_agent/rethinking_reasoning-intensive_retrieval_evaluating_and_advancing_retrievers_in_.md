@@ -13,8 +13,12 @@ tags:
   - "证据覆盖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/rethinking_reasoning-intensive_retrieval_evaluating_and_advancing_retrievers_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Reasoning-Intensive Retrieval: Evaluating and Advancing Retrievers in Agentic Search Systems
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/rethinking_reasoning-intensive_retrieval_evaluating_and_advancing_retrievers_in_/](https://papernotes.org/ACL2026/llm_agent/rethinking_reasoning-intensive_retrieval_evaluating_and_advancing_retrievers_in_/)  
 **会议**: ACL2026  
 **arXiv**: [2605.04018](https://arxiv.org/abs/2605.04018)  
 **代码**: 无公开代码  

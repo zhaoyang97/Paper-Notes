@@ -13,8 +13,12 @@ tags:
   - "转化率预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/recommender/understanding_the_core_generative_temporal-hierarchical_behavior_modeling_for_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Core: Generative Temporal-Hierarchical Behavior Modeling for Recommendation
 
+**网页版**: [https://papernotes.org/AAAI2027/recommender/understanding_the_core_generative_temporal-hierarchical_behavior_modeling_for_re/](https://papernotes.org/AAAI2027/recommender/understanding_the_core_generative_temporal-hierarchical_behavior_modeling_for_re/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2511.03155](https://arxiv.org/abs/2511.03155)  
 **代码**: [https://github.com/wzf2000/GAMER](https://github.com/wzf2000/GAMER)  

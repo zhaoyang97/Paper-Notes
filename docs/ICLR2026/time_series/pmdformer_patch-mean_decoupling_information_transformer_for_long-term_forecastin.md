@@ -13,8 +13,12 @@ tags:
   - "趋势-残差解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/pmdformer_patch-mean_decoupling_information_transformer_for_long-term_forecastin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PMDformer: Patch-Mean Decoupling Information Transformer for Long-term Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/pmdformer_patch-mean_decoupling_information_transformer_for_long-term_forecastin/](https://papernotes.org/ICLR2026/time_series/pmdformer_patch-mean_decoupling_information_transformer_for_long-term_forecastin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rfJ41gK9Ct](https://openreview.net/forum?id=rfJ41gK9Ct)  
 **代码**: https://github.com/aohu1105/PMDformer  

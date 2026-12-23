@@ -13,8 +13,12 @@ tags:
   - "3DGS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Gaussian Inpainting with Depth-Guided Cross-View Consistency
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/](https://papernotes.org/CVPR2025/3d_reconstruction/3d_gaussian_inpainting_with_depth-guided_cross-view_consistency/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.11801](https://arxiv.org/abs/2502.11801)  
 **代码**: [https://peterjohnsonhuang.github.io/3dgic-pages](https://peterjohnsonhuang.github.io/3dgic-pages)  

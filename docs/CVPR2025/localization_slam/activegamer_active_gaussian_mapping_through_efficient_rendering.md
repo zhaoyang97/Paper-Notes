@@ -13,8 +13,12 @@ tags:
   - "SLAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/activegamer_active_gaussian_mapping_through_efficient_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActiveGAMER: Active GAussian Mapping through Efficient Rendering
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/activegamer_active_gaussian_mapping_through_efficient_rendering/](https://papernotes.org/CVPR2025/localization_slam/activegamer_active_gaussian_mapping_through_efficient_rendering/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.06897](https://arxiv.org/abs/2501.06897)  
 **代码**: 无  

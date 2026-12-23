@@ -13,8 +13,12 @@ tags:
   - "PAIC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/learning_survival_distributions_with_individually_calibrated_asymmetric_laplace_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Survival Distributions with Individually Calibrated Asymmetric Laplace Distribution
 
+**网页版**: [https://papernotes.org/ICLR2026/others/learning_survival_distributions_with_individually_calibrated_asymmetric_laplace_/](https://papernotes.org/ICLR2026/others/learning_survival_distributions_with_individually_calibrated_asymmetric_laplace_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=frv3s3AtUD](https://openreview.net/forum?id=frv3s3AtUD)  
 **代码**: [https://github.com/demingsheng/ICALD](https://github.com/demingsheng/ICALD)  

@@ -13,8 +13,12 @@ tags:
   - "可追溯推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/legalgraphrag_multi-agent_graph_retrieval-augmented_generation_for_reliable_lega/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LegalGraphRAG: Multi-Agent Graph Retrieval-Augmented Generation for Reliable Legal Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/legalgraphrag_multi-agent_graph_retrieval-augmented_generation_for_reliable_lega/](https://papernotes.org/ACL2026/graph_learning/legalgraphrag_multi-agent_graph_retrieval-augmented_generation_for_reliable_lega/)  
 **会议**: ACL2026  
 **arXiv**: [2605.28120](https://arxiv.org/abs/2605.28120)  
 **代码**: https://github.com/XMUDeepLIT/LegalGraphRAG  

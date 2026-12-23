@@ -13,8 +13,12 @@ tags:
   - "网络安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/enigma_interactive_tools_substantially_assist_lm_agents_in_finding_security_vuln/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EnIGMA: Interactive Tools Substantially Assist LM Agents in Finding Security Vulnerabilities
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/enigma_interactive_tools_substantially_assist_lm_agents_in_finding_security_vuln/](https://papernotes.org/ICML2025/llm_evaluation/enigma_interactive_tools_substantially_assist_lm_agents_in_finding_security_vuln/)  
 **会议**: ICML 2025  
 **arXiv**: [2409.16165](https://arxiv.org/abs/2409.16165)  
 **代码**: [https://github.com/SWE-agent/SWE-agent/tree/v0.7](https://github.com/SWE-agent/SWE-agent/tree/v0.7)  

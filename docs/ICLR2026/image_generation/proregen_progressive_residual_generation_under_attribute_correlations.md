@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/proregen_progressive_residual_generation_under_attribute_correlations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProReGen: Progressive Residual Generation under Attribute Correlations
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/proregen_progressive_residual_generation_under_attribute_correlations/](https://papernotes.org/ICLR2026/image_generation/proregen_progressive_residual_generation_under_attribute_correlations/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2LzYaW032Q](https://openreview.net/forum?id=2LzYaW032Q)  
 **代码**: https://github.com/ruby-stha/ProReGen_ICLR2026  

@@ -12,8 +12,12 @@ tags:
   - "轨迹预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/future-aware_interaction_network_for_motion_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Future-Aware Interaction Network For Motion Forecasting
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/future-aware_interaction_network_for_motion_forecasting/](https://papernotes.org/ICCV2025/autonomous_driving/future-aware_interaction_network_for_motion_forecasting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.06565](https://arxiv.org/abs/2503.06565)  
 **代码**: 无（论文提及将根据接收情况公开）  

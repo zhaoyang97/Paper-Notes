@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KV Admission: Learning What to Write for Efficient LLM KV Cache Compression
 
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/](https://papernotes.org/EMNLP2026/model_compression/kv_admission_learning_what_to_write_for_efficient_llm_kv_cache_co/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1063/)  
 **代码**: [https://github.com/EMCLab-Sinica/WG-KV](https://github.com/EMCLab-Sinica/WG-KV)  

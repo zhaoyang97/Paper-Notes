@@ -13,8 +13,12 @@ tags:
   - "ARC基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distinguishing Performance From Competence in Evaluations of Humanlike Abstract Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/](https://papernotes.org/NeurIPS2026/vlm_reasoning/distinguishing_performance_from_competence_in_evaluations_of_humanlike_abstract_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.02125](https://arxiv.org/abs/2510.02125)  
 **代码**: [https://github.com/claasbeger/performance-competence-gap](https://github.com/claasbeger/performance-competence-gap)  

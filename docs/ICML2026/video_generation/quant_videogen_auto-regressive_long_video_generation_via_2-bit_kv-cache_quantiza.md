@@ -12,8 +12,12 @@ tags:
   - "时空冗余"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/quant_videogen_auto-regressive_long_video_generation_via_2-bit_kv-cache_quantiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quant VideoGen: Auto-Regressive Long Video Generation via 2-Bit KV-Cache Quantization
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/quant_videogen_auto-regressive_long_video_generation_via_2-bit_kv-cache_quantiza/](https://papernotes.org/ICML2026/video_generation/quant_videogen_auto-regressive_long_video_generation_via_2-bit_kv-cache_quantiza/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02958](https://arxiv.org/abs/2602.02958)  
 **代码**: 有（论文标注 Website + GitHub）  

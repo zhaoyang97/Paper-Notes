@@ -15,8 +15,12 @@ tags:
   - "计数机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/softmax_transformers_are_turing-complete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Softmax Transformers are Turing-Complete
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/softmax_transformers_are_turing-complete/](https://papernotes.org/ICLR2026/learning_theory/softmax_transformers_are_turing-complete/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FdkPOHlChS](https://openreview.net/forum?id=FdkPOHlChS)  
 **代码**: 待确认  

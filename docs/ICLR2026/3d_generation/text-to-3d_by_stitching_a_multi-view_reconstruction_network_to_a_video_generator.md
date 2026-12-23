@@ -15,8 +15,12 @@ tags:
   - "点云图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-to-3D by Stitching a Multi-view Reconstruction Network to a Video Generator
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/](https://papernotes.org/ICLR2026/3d_generation/text-to-3d_by_stitching_a_multi-view_reconstruction_network_to_a_video_generator/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.13454](https://arxiv.org/abs/2510.13454)  
 **代码**: [项目页面](https://gohyojun15.github.io/VIST3A/)  

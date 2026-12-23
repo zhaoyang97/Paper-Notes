@@ -13,8 +13,12 @@ tags:
   - "逆问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Triadic Dynamics Aware Diffusion Posterior Sampling for Inverse Problems: Optimizing Guidance and Stochasticity Schedules
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz/](https://papernotes.org/ICML2026/image_restoration/triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26470](https://arxiv.org/abs/2605.26470)  
 **代码**: 待确认  

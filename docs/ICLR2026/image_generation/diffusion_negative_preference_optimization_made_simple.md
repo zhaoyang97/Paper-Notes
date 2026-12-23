@@ -13,8 +13,12 @@ tags:
   - "单网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffusion_negative_preference_optimization_made_simple/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Negative Preference Optimization Made Simple
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffusion_negative_preference_optimization_made_simple/](https://papernotes.org/ICLR2026/image_generation/diffusion_negative_preference_optimization_made_simple/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CU5EHe1KUt](https://openreview.net/forum?id=CU5EHe1KUt)  
 **代码**: https://github.com/JoshuaTTJ/DiffSNPO  

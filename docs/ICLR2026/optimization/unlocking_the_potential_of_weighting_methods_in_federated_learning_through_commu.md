@@ -13,8 +13,12 @@ tags:
   - "乐观外梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/unlocking_the_potential_of_weighting_methods_in_federated_learning_through_commu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking the Potential of Weighting Methods in Federated Learning through Communication Compression
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/unlocking_the_potential_of_weighting_methods_in_federated_learning_through_commu/](https://papernotes.org/ICLR2026/optimization/unlocking_the_potential_of_weighting_methods_in_federated_learning_through_commu/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zOWljZMbCm](https://openreview.net/forum?id=zOWljZMbCm)  
 **代码**: 无  

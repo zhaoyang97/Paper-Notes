@@ -13,8 +13,12 @@ tags:
   - "时间知识编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/does_time_have_its_place_temporal_heads_where_language_models_recall_time-specif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Time Have Its Place? Temporal Heads Where Language Models Recall Time-specific Information
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/does_time_have_its_place_temporal_heads_where_language_models_recall_time-specif/](https://papernotes.org/ACL2025/llm_nlp/does_time_have_its_place_temporal_heads_where_language_models_recall_time-specif/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14258](https://arxiv.org/abs/2502.14258)  
 **代码**: [https://github.com/dmis-lab/TemporalHead](https://github.com/dmis-lab/TemporalHead)  

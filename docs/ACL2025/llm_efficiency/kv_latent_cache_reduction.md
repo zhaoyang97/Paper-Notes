@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/kv_latent_cache_reduction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KV-Latent: Dimensional-level KV Cache Reduction with Frequency-aware Rotary Positional Embedding
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/kv_latent_cache_reduction/](https://papernotes.org/ACL2025/llm_efficiency/kv_latent_cache_reduction/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.11273](https://arxiv.org/abs/2507.11273)  
 **代码**: [https://github.com/ShiLuohe/KV-Latent](https://github.com/ShiLuohe/KV-Latent)  

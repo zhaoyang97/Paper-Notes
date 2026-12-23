@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/phalar_phasors_for_learned_musical_audio_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhaLar: Phasors for Learned Musical Audio Representations
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/phalar_phasors_for_learned_musical_audio_representations/](https://papernotes.org/ICML2026/audio_speech/phalar_phasors_for_learned_musical_audio_representations/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.03929](https://arxiv.org/abs/2605.03929)  
 **代码**: 待确认  

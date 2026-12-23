@@ -13,8 +13,12 @@ tags:
   - "方差下限正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/physics_from_video_identifiability_of_time-invariant_second-order_odes_under_min/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics from Video: Identifiability of Time-Invariant Second-Order ODEs under Minimal Trajectory Conditions
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/physics_from_video_identifiability_of_time-invariant_second-order_odes_under_min/](https://papernotes.org/ICML2026/interpretability/physics_from_video_identifiability_of_time-invariant_second-order_odes_under_min/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00115](https://arxiv.org/abs/2606.00115)  
 **代码**: https://github.com/wenjiewang3/PhysicsFromVideo (有)  

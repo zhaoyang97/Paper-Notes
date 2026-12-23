@@ -13,8 +13,12 @@ tags:
   - "功能特化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/cognitive_mirrors_exploring_the_diverse_functional_roles_of_attention_heads_in_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cognitive Mirrors: Exploring the Diverse Functional Roles of Attention Heads in LLM Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/cognitive_mirrors_exploring_the_diverse_functional_roles_of_attention_heads_in_l/](https://papernotes.org/NeurIPS2025/llm_reasoning/cognitive_mirrors_exploring_the_diverse_functional_roles_of_attention_heads_in_l/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.10978](https://arxiv.org/abs/2512.10978)  
 **代码**: [https://github.com/sihuo-design/CognitiveMirrors](https://github.com/sihuo-design/CognitiveMirrors)  

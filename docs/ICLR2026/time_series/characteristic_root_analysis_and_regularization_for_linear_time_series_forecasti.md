@@ -13,8 +13,12 @@ tags:
   - "去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/characteristic_root_analysis_and_regularization_for_linear_time_series_forecasti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characteristic Root Analysis and Regularization for Linear Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/characteristic_root_analysis_and_regularization_for_linear_time_series_forecasti/](https://papernotes.org/ICLR2026/time_series/characteristic_root_analysis_and_regularization_for_linear_time_series_forecasti/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JTtwGRACte](https://openreview.net/forum?id=JTtwGRACte)  
 **代码**: https://github.com/Wangzzzzzzzz/RootPurge  

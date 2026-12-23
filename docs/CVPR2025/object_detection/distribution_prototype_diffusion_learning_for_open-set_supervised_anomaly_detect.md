@@ -13,8 +13,12 @@ tags:
   - "超球空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/distribution_prototype_diffusion_learning_for_open-set_supervised_anomaly_detect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution Prototype Diffusion Learning for Open-set Supervised Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/distribution_prototype_diffusion_learning_for_open-set_supervised_anomaly_detect/](https://papernotes.org/CVPR2025/object_detection/distribution_prototype_diffusion_learning_for_open-set_supervised_anomaly_detect/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.20981](https://arxiv.org/abs/2502.20981)  
 **代码**: 无  

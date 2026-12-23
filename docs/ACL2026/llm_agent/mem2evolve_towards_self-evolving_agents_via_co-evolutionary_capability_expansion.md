@@ -13,8 +13,12 @@ tags:
   - "协同进化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/mem2evolve_towards_self-evolving_agents_via_co-evolutionary_capability_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mem²Evolve: Towards Self-Evolving Agents via Co-Evolutionary Capability Expansion and Experience Distillation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/mem2evolve_towards_self-evolving_agents_via_co-evolutionary_capability_expansion/](https://papernotes.org/ACL2026/llm_agent/mem2evolve_towards_self-evolving_agents_via_co-evolutionary_capability_expansion/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10923](https://arxiv.org/abs/2604.10923)  
 **代码**: [https://buaa-irip-llm.github.io/Mem2Evolve](https://buaa-irip-llm.github.io/Mem2Evolve)  

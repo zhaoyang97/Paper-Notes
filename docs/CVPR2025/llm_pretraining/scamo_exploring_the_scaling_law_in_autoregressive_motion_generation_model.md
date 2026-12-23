@@ -13,8 +13,12 @@ tags:
   - "vocabulary scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/scamo_exploring_the_scaling_law_in_autoregressive_motion_generation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaMo: Exploring the Scaling Law in Autoregressive Motion Generation Model
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/scamo_exploring_the_scaling_law_in_autoregressive_motion_generation_model/](https://papernotes.org/CVPR2025/llm_pretraining/scamo_exploring_the_scaling_law_in_autoregressive_motion_generation_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.14559](https://arxiv.org/abs/2412.14559)  
 **代码**: [github.com/shunlinlu/ScaMo](https://github.com/shunlinlu/ScaMo)  

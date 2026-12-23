@@ -13,8 +13,12 @@ tags:
   - "低通滤波"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/videoguide_improving_video_diffusion_models_without_training_through_a_teachers_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoGuide: Improving Video Diffusion Models without Training Through a Teacher's Guide
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/videoguide_improving_video_diffusion_models_without_training_through_a_teachers_/](https://papernotes.org/CVPR2025/video_generation/videoguide_improving_video_diffusion_models_without_training_through_a_teachers_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.04364](https://arxiv.org/abs/2410.04364)  
 **代码**: [https://github.com/dohunlee1/videoguide](https://github.com/dohunlee1/videoguide)  

@@ -14,8 +14,12 @@ tags:
   - "AI 安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/llms_can_hide_text_in_other_text_of_the_same_length/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Can Hide Text in Other Text of the Same Length
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/llms_can_hide_text_in_other_text_of_the_same_length/](https://papernotes.org/ICLR2026/llm_safety/llms_can_hide_text_in_other_text_of_the_same_length/)  
 **会议**: ICLR 2026  
 **代码**: https://github.com/noranta4/calgacus  
 **领域**: LLM 安全 / 生成式隐写  

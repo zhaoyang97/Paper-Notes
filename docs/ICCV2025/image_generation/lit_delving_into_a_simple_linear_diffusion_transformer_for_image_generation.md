@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/lit_delving_into_a_simple_linear_diffusion_transformer_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiT: Delving into a Simple Linear Diffusion Transformer for Image Generation
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/lit_delving_into_a_simple_linear_diffusion_transformer_for_image_generation/](https://papernotes.org/ICCV2025/image_generation/lit_delving_into_a_simple_linear_diffusion_transformer_for_image_generation/)  
 
 | 信息 | 内容 |
 |------|------|

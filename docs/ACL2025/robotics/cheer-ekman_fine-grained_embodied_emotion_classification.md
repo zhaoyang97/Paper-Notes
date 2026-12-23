@@ -13,8 +13,12 @@ tags:
   - "提示工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/robotics/cheer-ekman_fine-grained_embodied_emotion_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHEER-Ekman: Fine-grained Embodied Emotion Classification
 
+**网页版**: [https://papernotes.org/ACL2025/robotics/cheer-ekman_fine-grained_embodied_emotion_classification/](https://papernotes.org/ACL2025/robotics/cheer-ekman_fine-grained_embodied_emotion_classification/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01047](https://arxiv.org/abs/2506.01047)  
 **代码**: [https://github.com/menamerai/cheer-ekman](https://github.com/menamerai/cheer-ekman)  

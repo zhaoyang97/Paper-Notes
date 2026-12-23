@@ -14,8 +14,12 @@ tags:
   - "preference estimation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/provably_efficient_multi-objective_bandit_algorithms_under_preference-centric_cu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Efficient Multi-Objective Bandit Algorithms under Preference-Centric Customization
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/provably_efficient_multi-objective_bandit_algorithms_under_preference-centric_cu/](https://papernotes.org/AAAI2026/reinforcement_learning/provably_efficient_multi-objective_bandit_algorithms_under_preference-centric_cu/)  
 **会议**: AAAI 2026  
 **arXiv**: [2502.13457](https://arxiv.org/abs/2502.13457)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "流形学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/geomm_on_geodesic_perspective_for_multi-modal_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoMM: On Geodesic Perspective for Multi-Modal Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/geomm_on_geodesic_perspective_for_multi-modal_learning/](https://papernotes.org/CVPR2025/multimodal_vlm/geomm_on_geodesic_perspective_for_multi-modal_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.11216](https://arxiv.org/abs/2505.11216)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "AlphaFold3 评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/pallatom-ligand_an_all-atom_diffusion_model_for_designing_ligand-binding_protein/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pallatom-Ligand: an All-Atom Diffusion Model for Designing Ligand-Binding Proteins
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/pallatom-ligand_an_all-atom_diffusion_model_for_designing_ligand-binding_protein/](https://papernotes.org/ICLR2026/computational_biology/pallatom-ligand_an_all-atom_diffusion_model_for_designing_ligand-binding_protein/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uMD75SDTTA](https://openreview.net/forum?id=uMD75SDTTA)  
 **代码**: https://github.com/levinthal/Pallatom-Ligand  

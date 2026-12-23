@@ -13,8 +13,12 @@ tags:
   - "数据生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPASM: Stable Persona-driven Agent Simulation for Multi-turn Dialogue Generation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/](https://papernotes.org/ACL2026/llm_agent/spasm_stable_persona-driven_agent_simulation_for_multi-turn_dialogue_generation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.09212](https://arxiv.org/abs/2604.09212)  
 **代码**: [GitHub](https://github.com/lhannnn/SPASM)  

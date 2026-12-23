@@ -13,8 +13,12 @@ tags:
   - 机器翻译
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # [论文解读] DeepSEA: A Multilingual Evaluation Benchmark for Southeast Asia
 
+**网页版**: [https://papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/](https://papernotes.org/EMNLP2026/multilingual_mt/deepsea_a_multilingual_evaluation_benchmark_for_southeast_asia/)  
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.1/](https://aclanthology.org/2026.emnlp-main.1/)  
 **代码**: [https://github.com/google-research/deep-sea](https://github.com/google-research/deep-sea)  

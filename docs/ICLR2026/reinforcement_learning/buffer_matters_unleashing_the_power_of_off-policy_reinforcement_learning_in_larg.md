@@ -13,8 +13,12 @@ tags:
   - "自适应批构造"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/buffer_matters_unleashing_the_power_of_off-policy_reinforcement_learning_in_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Buffer Matters: Unleashing the Power of Off-Policy Reinforcement Learning in Large Language Model Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/buffer_matters_unleashing_the_power_of_off-policy_reinforcement_learning_in_larg/](https://papernotes.org/ICLR2026/reinforcement_learning/buffer_matters_unleashing_the_power_of_off-policy_reinforcement_learning_in_larg/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RduOiisl1S](https://openreview.net/forum?id=RduOiisl1S)  
 **代码**: 有（原文以 "The code is available in Here" 形式给出链接，⚠️ 具体仓库以原文为准）  

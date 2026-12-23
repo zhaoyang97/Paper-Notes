@@ -13,8 +13,12 @@ tags:
   - "VLLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/mmtit-bench_a_multilingual_and_multi-scenario_benchmark_with_cognition-perceptio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMTIT-Bench: A Multilingual and Multi-Scenario Benchmark with Cognition-Perception-Reasoning Guided Text-Image Machine Translation
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/mmtit-bench_a_multilingual_and_multi-scenario_benchmark_with_cognition-perceptio/](https://papernotes.org/CVPR2026/vlm_reasoning/mmtit-bench_a_multilingual_and_multi-scenario_benchmark_with_cognition-perceptio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.23896](https://arxiv.org/abs/2603.23896)  
 **代码**: 无（计划发布 MMTIT-Bench）  

@@ -12,8 +12,12 @@ tags:
   - "纵向表型推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/moocap_a_multi-view_benchmark_for_cow-object-human_interaction_and_behavior_dyna/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MooCap: A Multi-View Benchmark for Cow-Object-Human Interaction and Behavior Dynamics
 
+**网页版**: [https://papernotes.org/CVPR2026/others/moocap_a_multi-view_benchmark_for_cow-object-human_interaction_and_behavior_dyna/](https://papernotes.org/CVPR2026/others/moocap_a_multi-view_benchmark_for_cow-object-human_interaction_and_behavior_dyna/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Noronha_MooCap_A_Multi-View_Benchmark_for_Cow-Object-Human_Interaction_and_Behavior_Dynamics_CVPR_2026_paper.html)  
 **代码**: https://github.com/IannoIITR/MooCap （有）  

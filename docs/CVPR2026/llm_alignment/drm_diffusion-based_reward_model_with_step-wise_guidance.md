@@ -13,8 +13,12 @@ tags:
   - "credit assignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/drm_diffusion-based_reward_model_with_step-wise_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRM: Diffusion-based Reward Model With Step-wise Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/drm_diffusion-based_reward_model_with_step-wise_guidance/](https://papernotes.org/CVPR2026/llm_alignment/drm_diffusion-based_reward_model_with_step-wise_guidance/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_DRM_Diffusion-based_Reward_Model_With_Step-wise_Guidance_CVPR_2026_paper.html)  
 **代码**: https://github.com/jjaxonx/DRM  

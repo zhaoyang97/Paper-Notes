@@ -13,8 +13,12 @@ tags:
   - "前缀注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Palette: Modulating Reasoning via Latent Contextualization for Controllable Exploration for (V)LMs
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll/](https://papernotes.org/CVPR2026/llm_reasoning/reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Long_Reasoning_Palette_Modulating_Reasoning_via_Latent_Contextualization_for_Controllable_Exploration_CVPR_2026_paper.html)  
 **代码**: 待确认  

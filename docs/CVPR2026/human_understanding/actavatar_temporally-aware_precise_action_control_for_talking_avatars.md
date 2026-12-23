@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/actavatar_temporally-aware_precise_action_control_for_talking_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActAvatar: Temporally-Aware Precise Action Control for Talking Avatars
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/actavatar_temporally-aware_precise_action_control_for_talking_avatars/](https://papernotes.org/CVPR2026/human_understanding/actavatar_temporally-aware_precise_action_control_for_talking_avatars/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_ActAvatar_Temporally-Aware_Precise_Action_Control_for_Talking_Avatars_CVPR_2026_paper.html)  
 **代码**: [项目页](https://ziqiaopeng.github.io/ActAvatar/)（未见公开仓库）  

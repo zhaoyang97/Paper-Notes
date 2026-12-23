@@ -12,8 +12,12 @@ tags:
   - "ImageNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/consensus_vs_controversy_mapping_the_decision_space_where_architectures_diverge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consensus vs. Controversy: Mapping the Decision Space Where Architectures Diverge
 
+**网页版**: [https://papernotes.org/CVPR2026/others/consensus_vs_controversy_mapping_the_decision_space_where_architectures_diverge/](https://papernotes.org/CVPR2026/others/consensus_vs_controversy_mapping_the_decision_space_where_architectures_diverge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Consensus_vs._Controversy_Mapping_the_Decision_Space_Where_Architectures_Diverge_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "损失景观"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/beyond_structural_symmetries_linear_mode_connectivity_via_neuron_identifiability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Structural Symmetries: Linear Mode Connectivity via Neuron Identifiability
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/beyond_structural_symmetries_linear_mode_connectivity_via_neuron_identifiability/](https://papernotes.org/ICML2026/llm_pretraining/beyond_structural_symmetries_linear_mode_connectivity_via_neuron_identifiability/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.04754](https://arxiv.org/abs/2606.04754)  
 **代码**: https://github.com/vuenc/neuron-identifiability  

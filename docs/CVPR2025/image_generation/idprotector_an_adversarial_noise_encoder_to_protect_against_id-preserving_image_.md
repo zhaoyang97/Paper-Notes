@@ -13,8 +13,12 @@ tags:
   - "编码器攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/idprotector_an_adversarial_noise_encoder_to_protect_against_id-preserving_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDProtector: An Adversarial Noise Encoder to Protect Against ID-Preserving Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/idprotector_an_adversarial_noise_encoder_to_protect_against_id-preserving_image_/](https://papernotes.org/CVPR2025/image_generation/idprotector_an_adversarial_noise_encoder_to_protect_against_id-preserving_image_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.11638](https://arxiv.org/abs/2412.11638)  
 **代码**: [https://github.com/showlab/IDProtector](https://github.com/showlab/IDProtector)  

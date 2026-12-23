@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Eigen Models for Human Heads
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/](https://papernotes.org/CVPR2025/human_understanding/gaussian_eigen_models_for_human_heads/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.04545](https://arxiv.org/abs/2407.04545)  
 **代码**: [https://zielon.github.io/gem/](https://zielon.github.io/gem/) (项目页，代码将公开)  

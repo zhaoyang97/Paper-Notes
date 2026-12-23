@@ -13,8 +13,12 @@ tags:
   - "互相关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tensorial Template Matching for Fast Cross-Correlation with Rotations and Its Application for Tomography
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/](https://papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.02398](https://arxiv.org/abs/2408.02398)  
 **代码**: 无（但算法伪代码完整）  

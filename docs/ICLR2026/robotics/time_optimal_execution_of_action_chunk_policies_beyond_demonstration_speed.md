@@ -13,8 +13,12 @@ tags:
   - "测试时搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/time_optimal_execution_of_action_chunk_policies_beyond_demonstration_speed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time Optimal Execution of Action Chunk Policies Beyond Demonstration Speed
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/time_optimal_execution_of_action_chunk_policies_beyond_demonstration_speed/](https://papernotes.org/ICLR2026/robotics/time_optimal_execution_of_action_chunk_policies_beyond_demonstration_speed/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=INsLvSCJ4z](https://openreview.net/forum?id=INsLvSCJ4z)  
 **项目页**: [https://clvrai.github.io/RACE/](https://clvrai.github.io/RACE/)  

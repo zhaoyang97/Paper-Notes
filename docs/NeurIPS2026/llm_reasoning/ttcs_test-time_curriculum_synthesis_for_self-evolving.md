@@ -13,8 +13,12 @@ tags:
   - "复杂推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test-time_curriculum_synthesis_for_self-evolving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTCS: Test-Time Curriculum Synthesis for Self-Evolving
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test-time_curriculum_synthesis_for_self-evolving/](https://papernotes.org/NeurIPS2026/llm_reasoning/ttcs_test-time_curriculum_synthesis_for_self-evolving/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.22628](https://arxiv.org/abs/2601.22628)  
 **代码**: [https://github.com/XMUDeepLIT/TTCS](https://github.com/XMUDeepLIT/TTCS)  

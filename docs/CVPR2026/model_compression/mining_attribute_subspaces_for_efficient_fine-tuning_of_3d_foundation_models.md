@@ -13,8 +13,12 @@ tags:
   - "合成数据微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/mining_attribute_subspaces_for_efficient_fine-tuning_of_3d_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mining Attribute Subspaces for Efficient Fine-tuning of 3D Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/mining_attribute_subspaces_for_efficient_fine-tuning_of_3d_foundation_models/](https://papernotes.org/CVPR2026/model_compression/mining_attribute_subspaces_for_efficient_fine-tuning_of_3d_foundation_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Mining_Attribute_Subspaces_for_Efficient_Fine-tuning_of_3D_Foundation_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -14,8 +14,12 @@ tags:
   - "Reward Shaping"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/mechanistic_detection_and_mitigation_of_hallucination_in_large_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanistic Detection and Mitigation of Hallucination in Large Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/mechanistic_detection_and_mitigation_of_hallucination_in_large_reasoning_models/](https://papernotes.org/ICLR2026/hallucination/mechanistic_detection_and_mitigation_of_hallucination_in_large_reasoning_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XU2STJa1Fi](https://openreview.net/forum?id=XU2STJa1Fi)  
 **代码**: [https://github.com/Jeryi-Sun/Reasoning_Hallucination](https://github.com/Jeryi-Sun/Reasoning_Hallucination)  

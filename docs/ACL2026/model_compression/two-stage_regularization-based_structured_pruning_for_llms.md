@@ -13,8 +13,12 @@ tags:
   - "无重训练压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/two-stage_regularization-based_structured_pruning_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Stage Regularization-Based Structured Pruning for LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/two-stage_regularization-based_structured_pruning_for_llms/](https://papernotes.org/ACL2026/model_compression/two-stage_regularization-based_structured_pruning_for_llms/)  
 **会议**: ACL2026  
 **arXiv**: [2505.18232](https://arxiv.org/abs/2505.18232)  
 **代码**: https://github.com/fmk345/TRSP  

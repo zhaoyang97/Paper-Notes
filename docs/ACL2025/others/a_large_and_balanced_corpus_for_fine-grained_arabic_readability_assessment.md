@@ -12,8 +12,12 @@ tags:
   - "序数分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/a_large_and_balanced_corpus_for_fine-grained_arabic_readability_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Barec: A Large and Balanced Corpus for Fine-grained Arabic Readability Assessment
 
+**网页版**: [https://papernotes.org/ACL2025/others/a_large_and_balanced_corpus_for_fine-grained_arabic_readability_assessment/](https://papernotes.org/ACL2025/others/a_large_and_balanced_corpus_for_fine-grained_arabic_readability_assessment/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13520](https://arxiv.org/abs/2502.13520)  
 **代码**: 无  

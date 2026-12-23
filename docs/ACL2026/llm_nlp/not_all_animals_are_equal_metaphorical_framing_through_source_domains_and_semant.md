@@ -13,8 +13,12 @@ tags:
   - "媒体框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/not_all_animals_are_equal_metaphorical_framing_through_source_domains_and_semant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Animals Are Equal: Metaphorical Framing through Source Domains and Semantic Frames
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/not_all_animals_are_equal_metaphorical_framing_through_source_domains_and_semant/](https://papernotes.org/ACL2026/llm_nlp/not_all_animals_are_equal_metaphorical_framing_through_source_domains_and_semant/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.20454](https://arxiv.org/abs/2604.20454)  
 **代码**: [https://github.com/julia-nixie/ConceptFrameMet](https://github.com/julia-nixie/ConceptFrameMet)  

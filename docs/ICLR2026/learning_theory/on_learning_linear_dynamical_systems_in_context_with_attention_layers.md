@@ -15,8 +15,12 @@ tags:
   - "梯度下降等价"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_learning_linear_dynamical_systems_in_context_with_attention_layers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On learning linear dynamical systems in context with attention layers
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_learning_linear_dynamical_systems_in_context_with_attention_layers/](https://papernotes.org/ICLR2026/learning_theory/on_learning_linear_dynamical_systems_in_context_with_attention_layers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=os7OLubIMI](https://openreview.net/forum?id=os7OLubIMI)  
 **代码**: https://github.com/XHZhang01/icl-for-lds-data  

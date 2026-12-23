@@ -13,8 +13,12 @@ tags:
   - "Global Intersection Analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/graph_learning/senc_handling_self-collision_in_neural_cloth_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SENC: Handling Self-collision in Neural Cloth Simulation
 
+**网页版**: [https://papernotes.org/ECCV2024/graph_learning/senc_handling_self-collision_in_neural_cloth_simulation/](https://papernotes.org/ECCV2024/graph_learning/senc_handling_self-collision_in_neural_cloth_simulation/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.12479](https://arxiv.org/abs/2407.12479)  
 **代码**: [zycliao/senc](https://zycliao.github.io/senc)  

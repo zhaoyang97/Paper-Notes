@@ -13,8 +13,12 @@ tags:
   - "文生图扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/story-iter_a_training-free_iterative_paradigm_for_long_story_visualization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Story-Iter: A Training-free Iterative Paradigm for Long Story Visualization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/story-iter_a_training-free_iterative_paradigm_for_long_story_visualization/](https://papernotes.org/ICLR2026/image_generation/story-iter_a_training-free_iterative_paradigm_for_long_story_visualization/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=puBVb9vTah](https://openreview.net/forum?id=puBVb9vTah)  
 **代码**: https://github.com/UCSC-VLAA/story-iter  

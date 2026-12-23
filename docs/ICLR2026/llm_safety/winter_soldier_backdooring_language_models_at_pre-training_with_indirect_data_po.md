@@ -13,8 +13,12 @@ tags:
   - "top-ℓ 检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/winter_soldier_backdooring_language_models_at_pre-training_with_indirect_data_po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Winter Soldier: Backdooring Language Models at Pre-training with Indirect Data Poisoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/winter_soldier_backdooring_language_models_at_pre-training_with_indirect_data_po/](https://papernotes.org/ICLR2026/llm_safety/winter_soldier_backdooring_language_models_at_pre-training_with_indirect_data_po/)  
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: 无（缓存未提供）  

@@ -13,8 +13,12 @@ tags:
   - "科学发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/an_empirical_investigation_of_neural_odes_and_symbolic_regression_for_dynamical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Investigation of Neural ODEs and Symbolic Regression for Dynamical Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/an_empirical_investigation_of_neural_odes_and_symbolic_regression_for_dynamical_/](https://papernotes.org/NeurIPS2025/llm_pretraining/an_empirical_investigation_of_neural_odes_and_symbolic_regression_for_dynamical_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.20637](https://arxiv.org/abs/2601.20637)  
 **代码**: 有（基于 JAX/Diffrax + PySR）  

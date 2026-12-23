@@ -13,8 +13,12 @@ tags:
   - "规划-可视化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/wan-weaver_interleaved_multi-modal_generation_via_decoupled_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wan-Weaver: Interleaved Multi-modal Generation via Decoupled Training
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/wan-weaver_interleaved_multi-modal_generation_via_decoupled_training/](https://papernotes.org/CVPR2026/multimodal_vlm/wan-weaver_interleaved_multi-modal_generation_via_decoupled_training/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25706](https://arxiv.org/abs/2603.25706)  
 **代码**: [https://doubiiu.github.io/projects/WanWeaver](https://doubiiu.github.io/projects/WanWeaver)  

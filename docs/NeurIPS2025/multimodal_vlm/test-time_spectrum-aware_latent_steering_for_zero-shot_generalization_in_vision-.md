@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/test-time_spectrum-aware_latent_steering_for_zero-shot_generalization_in_vision-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Spectrum-Aware Latent Steering for Zero-Shot Generalization in Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/test-time_spectrum-aware_latent_steering_for_zero-shot_generalization_in_vision-/](https://papernotes.org/NeurIPS2025/multimodal_vlm/test-time_spectrum-aware_latent_steering_for_zero-shot_generalization_in_vision-/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.09809](https://arxiv.org/abs/2511.09809)  
 **代码**: [GitHub](https://github.com/kdafnis/STS)  

@@ -12,8 +12,12 @@ tags:
   - "Video Representation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/trackmae_video_representation_learning_via_track_mask_and_predict/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrackMAE: Video Representation Learning via Track, Mask, and Predict
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/trackmae_video_representation_learning_via_track_mask_and_predict/](https://papernotes.org/CVPR2026/self_supervised/trackmae_video_representation_learning_via_track_mask_and_predict/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27268](https://arxiv.org/abs/2603.27268)  
 **代码**: [https://github.com/rvandeghen/TrackMAE](https://github.com/rvandeghen/TrackMAE)  

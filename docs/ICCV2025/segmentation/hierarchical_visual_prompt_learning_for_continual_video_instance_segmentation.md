@@ -13,8 +13,12 @@ tags:
   - "正交梯度校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/hierarchical_visual_prompt_learning_for_continual_video_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Visual Prompt Learning for Continual Video Instance Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/hierarchical_visual_prompt_learning_for_continual_video_instance_segmentation/](https://papernotes.org/ICCV2025/segmentation/hierarchical_visual_prompt_learning_for_continual_video_instance_segmentation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.08612](https://arxiv.org/abs/2508.08612)  
 **代码**: [GitHub](https://github.com/JiahuaDong/HVPL)  

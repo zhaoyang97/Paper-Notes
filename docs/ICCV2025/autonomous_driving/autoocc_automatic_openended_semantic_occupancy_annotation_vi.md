@@ -13,8 +13,12 @@ tags:
   - "自动标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/autoocc_automatic_openended_semantic_occupancy_annotation_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoOcc: Automatic Open-Ended Semantic Occupancy Annotation via Vision-Language Guided Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/autoocc_automatic_openended_semantic_occupancy_annotation_vi/](https://papernotes.org/ICCV2025/autonomous_driving/autoocc_automatic_openended_semantic_occupancy_annotation_vi/)  
 **会议**: ICCV 2025 (Highlight)  
 **arXiv**: [2502.04981](https://arxiv.org/abs/2502.04981)  
 **代码**: 暂无公开代码  

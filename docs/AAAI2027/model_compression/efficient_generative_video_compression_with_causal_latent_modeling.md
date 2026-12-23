@@ -13,8 +13,12 @@ tags:
   - "率感知权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Generative Video Compression with Causal Latent Modeling
 
+**网页版**: [https://papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/](https://papernotes.org/AAAI2027/model_compression/efficient_generative_video_compression_with_causal_latent_modeling/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.05520](https://arxiv.org/abs/2612.05520)  
 **领域**: 模型压缩  

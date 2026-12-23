@@ -13,8 +13,12 @@ tags:
   - "自蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/mic_maximizing_informational_capacity_in_adaptive_representations_via_isotropic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIC: Maximizing Informational Capacity in Adaptive Representations via Isotropic Subspace Alignment
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/mic_maximizing_informational_capacity_in_adaptive_representations_via_isotropic_/](https://papernotes.org/ICML2026/model_compression/mic_maximizing_informational_capacity_in_adaptive_representations_via_isotropic_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29987](https://arxiv.org/abs/2605.29987)  
 **代码**: 待确认  

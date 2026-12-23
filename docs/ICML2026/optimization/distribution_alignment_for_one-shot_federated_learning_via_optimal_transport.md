@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/distribution_alignment_for_one-shot_federated_learning_via_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution Alignment for One-Shot Federated Learning via Optimal Transport
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/distribution_alignment_for_one-shot_federated_learning_via_optimal_transport/](https://papernotes.org/ICML2026/optimization/distribution_alignment_for_one-shot_federated_learning_via_optimal_transport/)  
 **会议**: ICML2026  
 **arXiv**: [2606.16655](https://arxiv.org/abs/2606.16655)  
 **代码**: https://github.com/daniebera/SLOT-Align  

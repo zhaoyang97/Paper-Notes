@@ -13,8 +13,12 @@ tags:
   - "对比提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/t-reg_preference_optimization_with_token-level_reward_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-REG: Preference Optimization with Token-Level Reward Regularization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/t-reg_preference_optimization_with_token-level_reward_regularization/](https://papernotes.org/ACL2025/llm_alignment/t-reg_preference_optimization_with_token-level_reward_regularization/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.02685](https://arxiv.org/abs/2412.02685)  
 **代码**: [https://github.com/wzhouad/T-REG](https://github.com/wzhouad/T-REG)  

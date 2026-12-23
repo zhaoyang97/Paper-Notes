@@ -14,8 +14,12 @@ tags:
   - "β-CROWN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/clip-and-verify_linear_constraint-driven_domain_clipping_for_accelerating_neural/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clip-and-Verify: Linear Constraint-Driven Domain Clipping for Accelerating Neural Network Verification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/clip-and-verify_linear_constraint-driven_domain_clipping_for_accelerating_neural/](https://papernotes.org/NeurIPS2025/llm_reasoning/clip-and-verify_linear_constraint-driven_domain_clipping_for_accelerating_neural/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.11087](https://arxiv.org/abs/2512.11087)  
 **代码**: [https://github.com/Verified-Intelligence/Clip_and_Verify](https://github.com/Verified-Intelligence/Clip_and_Verify)  

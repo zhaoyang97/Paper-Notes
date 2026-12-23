@@ -13,8 +13,12 @@ tags:
   - "SQL 推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/claimdb_a_fact_verification_benchmark_over_large_structured_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClaimDB: A Fact Verification Benchmark over Large Structured Data
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/claimdb_a_fact_verification_benchmark_over_large_structured_data/](https://papernotes.org/ACL2026/social_computing/claimdb_a_fact_verification_benchmark_over_large_structured_data/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.14698](https://arxiv.org/abs/2601.14698)  
 **代码**: https://claimdb.github.io  

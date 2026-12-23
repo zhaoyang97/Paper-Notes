@@ -13,8 +13,12 @@ tags:
   - "谱归一化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/unpaired_image-to-image_translation_for_segmentation_and_signal_unmixing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unpaired Image-to-Image Translation for Segmentation and Signal Unmixing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/unpaired_image-to-image_translation_for_segmentation_and_signal_unmixing/](https://papernotes.org/NeurIPS2025/medical_imaging/unpaired_image-to-image_translation_for_segmentation_and_signal_unmixing/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20746](https://arxiv.org/abs/2505.20746)  
 **代码**: 暂无  

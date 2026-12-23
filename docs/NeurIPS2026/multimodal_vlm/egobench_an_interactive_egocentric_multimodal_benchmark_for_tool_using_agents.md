@@ -13,8 +13,12 @@ tags:
   - "确定性联合验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoBench: An Interactive Egocentric Multimodal Benchmark for Tool-Using Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/](https://papernotes.org/NeurIPS2026/multimodal_vlm/egobench_an_interactive_egocentric_multimodal_benchmark_for_tool_using_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.27820](https://arxiv.org/abs/2605.27820)  
 **代码**: [https://github.com/Wind-Flipped/EgoBench](https://github.com/Wind-Flipped/EgoBench)  

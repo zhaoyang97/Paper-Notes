@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/ef-3dgs_event-aided_free-trajectory_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EF-3DGS: Event-Aided Free-Trajectory 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/ef-3dgs_event-aided_free-trajectory_3d_gaussian_splatting/](https://papernotes.org/NeurIPS2025/3d_reconstruction/ef-3dgs_event-aided_free-trajectory_3d_gaussian_splatting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.15392](https://arxiv.org/abs/2410.15392)  
 **代码**: 待确认  

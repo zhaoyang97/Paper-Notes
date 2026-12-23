@@ -13,8 +13,12 @@ tags:
   - "deductive reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/are_language_models_efficient_reasoners_a_perspective_from_logic_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Language Models Efficient Reasoners? A Perspective from Logic Programming
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/are_language_models_efficient_reasoners_a_perspective_from_logic_programming/](https://papernotes.org/NeurIPS2025/llm_nlp/are_language_models_efficient_reasoners_a_perspective_from_logic_programming/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25626](https://arxiv.org/abs/2510.25626)  
 **代码**: [GitHub](https://github.com/rycolab/reasoning-efficiency)  

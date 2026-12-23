@@ -13,8 +13,12 @@ tags:
   - "高效VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/adaptvision_efficient_vision-language_models_via_adaptive_visual_acquisition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaptVision: Efficient Vision-Language Models via Adaptive Visual Acquisition
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/adaptvision_efficient_vision-language_models_via_adaptive_visual_acquisition/](https://papernotes.org/CVPR2026/vlm_efficiency/adaptvision_efficient_vision-language_models_via_adaptive_visual_acquisition/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.03794](https://arxiv.org/abs/2512.03794)  
 **代码**: [github.com/adaptvision/adaptvision](https://github.com/adaptvision/adaptvision)  

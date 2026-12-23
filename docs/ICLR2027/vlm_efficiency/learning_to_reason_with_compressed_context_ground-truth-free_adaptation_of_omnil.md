@@ -13,8 +13,12 @@ tags:
   - "压缩上下文推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/learning_to_reason_with_compressed_context_ground-truth-free_adaptation_of_omnil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason with Compressed Context: Ground-Truth-Free Adaptation of OmniLLMs via Self-Distillation
 
+**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/learning_to_reason_with_compressed_context_ground-truth-free_adaptation_of_omnil/](https://papernotes.org/ICLR2027/vlm_efficiency/learning_to_reason_with_compressed_context_ground-truth-free_adaptation_of_omnil/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39953](https://arxiv.org/abs/2609.39953)  
 **OpenReview**: [https://openreview.net/forum?id=KcSYdf3gss](https://openreview.net/forum?id=KcSYdf3gss)  

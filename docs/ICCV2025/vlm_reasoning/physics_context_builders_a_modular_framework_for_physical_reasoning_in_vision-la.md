@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/physics_context_builders_a_modular_framework_for_physical_reasoning_in_vision-la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics Context Builders: A Modular Framework for Physical Reasoning in Vision-Language Models
+
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/physics_context_builders_a_modular_framework_for_physical_reasoning_in_vision-la/](https://papernotes.org/ICCV2025/vlm_reasoning/physics_context_builders_a_modular_framework_for_physical_reasoning_in_vision-la/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

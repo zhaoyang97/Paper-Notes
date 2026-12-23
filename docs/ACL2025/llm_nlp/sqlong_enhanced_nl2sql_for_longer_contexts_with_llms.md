@@ -13,8 +13,12 @@ tags:
   - "Text-to-SQL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sqlong_enhanced_nl2sql_for_longer_contexts_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SQLong: Enhanced NL2SQL for Longer Contexts with LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sqlong_enhanced_nl2sql_for_longer_contexts_with_llms/](https://papernotes.org/ACL2025/llm_nlp/sqlong_enhanced_nl2sql_for_longer_contexts_with_llms/)  
 **会议**: ACL2025  
 **arXiv**: [2502.16747](https://arxiv.org/abs/2502.16747)  
 **代码**: 待开源（论文提及计划发布）  

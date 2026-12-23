@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/spectral_guidance_for_flexible_and_efficient_control_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Guidance for Flexible and Efficient Control of Diffusion Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/spectral_guidance_for_flexible_and_efficient_control_of_diffusion_models/](https://papernotes.org/ICML2026/image_generation/spectral_guidance_for_flexible_and_efficient_control_of_diffusion_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28900](https://arxiv.org/abs/2605.28900)  
 **代码**: https://github.com/gabmoreira/spectralguidance  

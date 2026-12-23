@@ -13,8 +13,12 @@ tags:
   - "GPT2 / Qwen3"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/dispersion_loss_counteracts_embedding_condensation_and_improves_generalization_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dispersion Loss Counteracts Embedding Condensation and Improves Generalization in Small Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/dispersion_loss_counteracts_embedding_condensation_and_improves_generalization_i/](https://papernotes.org/ICML2026/model_compression/dispersion_loss_counteracts_embedding_condensation_and_improves_generalization_i/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.00217](https://arxiv.org/abs/2602.00217)  
 **代码**: https://github.com/KrishnaswamyLab/LM-Dispersion  

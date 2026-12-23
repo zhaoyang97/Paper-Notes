@@ -13,8 +13,12 @@ tags:
   - "单目几何先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Surface Reconstruction from 3D Gaussian Splatting via Local Structural Hints
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/](https://papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/)  
 **会议**: ECCV 2024  
 **论文链接**: [OpenReview](https://openreview.net/forum?id=cwrF0p1Oqh) | [DOI](https://doi.org/10.1007/978-3-031-72627-9_25)
 **代码**: [GitHub](https://github.com/QianyiWu/gsrec)  

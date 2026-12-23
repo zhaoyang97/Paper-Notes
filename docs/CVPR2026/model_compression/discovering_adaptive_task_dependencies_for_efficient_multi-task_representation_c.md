@@ -13,8 +13,12 @@ tags:
   - "机器视觉编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/discovering_adaptive_task_dependencies_for_efficient_multi-task_representation_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Adaptive Task Dependencies for Efficient Multi-Task Representation Compression
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/discovering_adaptive_task_dependencies_for_efficient_multi-task_representation_c/](https://papernotes.org/CVPR2026/model_compression/discovering_adaptive_task_dependencies_for_efficient_multi-task_representation_c/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Discovering_Adaptive_Task_Dependencies_for_Efficient_Multi-Task_Representation_Compression_CVPR_2026_paper.html)  
 **代码**: 无  

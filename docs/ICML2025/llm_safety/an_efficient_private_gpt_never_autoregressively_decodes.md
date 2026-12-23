@@ -13,8 +13,12 @@ tags:
   - "GPT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/an_efficient_private_gpt_never_autoregressively_decodes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Efficient Private GPT Never Autoregressively Decodes
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/an_efficient_private_gpt_never_autoregressively_decodes/](https://papernotes.org/ICML2025/llm_safety/an_efficient_private_gpt_never_autoregressively_decodes/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.15252](https://arxiv.org/abs/2505.15252)  
 **代码**: 无  

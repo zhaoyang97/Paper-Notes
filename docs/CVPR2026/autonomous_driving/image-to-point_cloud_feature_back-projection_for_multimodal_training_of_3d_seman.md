@@ -13,8 +13,12 @@ tags:
   - "纯 LiDAR 推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/image-to-point_cloud_feature_back-projection_for_multimodal_training_of_3d_seman/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image-to-Point Cloud Feature Back-Projection for Multimodal Training of 3D Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/image-to-point_cloud_feature_back-projection_for_multimodal_training_of_3d_seman/](https://papernotes.org/CVPR2026/autonomous_driving/image-to-point_cloud_feature_back-projection_for_multimodal_training_of_3d_seman/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Image-to-Point_Cloud_Feature_Back-Projection_for_Multimodal_Training_of_3D_Semantic_CVPR_2026_paper.html)  
 **代码**: 待确认  

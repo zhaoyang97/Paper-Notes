@@ -13,8 +13,12 @@ tags:
   - "神经符号系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inductive Deductive Synthesis: Enabling AI to Generate Formally Verified Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/](https://papernotes.org/NeurIPS2026/llm_agent/inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23109](https://arxiv.org/abs/2605.23109)  
 **OpenReview**: [https://openreview.net/forum?id=jp8UqwXlAw](https://openreview.net/forum?id=jp8UqwXlAw)  

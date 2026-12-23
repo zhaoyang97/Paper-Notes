@@ -13,8 +13,12 @@ tags:
   - "Ladder Hypothesis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Stop Chasing the C-index when Evaluating Survival Analysis Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/](https://papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2506.02075](https://arxiv.org/abs/2506.02075)  
 **代码**: https://github.com/thecml/position-cindex  

@@ -13,8 +13,12 @@ tags:
   - "人脸识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/ldp-slicing_local_differential_privacy_for_images_via_randomized_bit-plane_slici/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LDP-Slicing: Local Differential Privacy for Images via Randomized Bit-Plane Slicing
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/ldp-slicing_local_differential_privacy_for_images_via_randomized_bit-plane_slici/](https://papernotes.org/CVPR2026/llm_safety/ldp-slicing_local_differential_privacy_for_images_via_randomized_bit-plane_slici/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_LDP-Slicing_Local_Differential_Privacy_for_Images_via_Randomized_Bit-Plane_Slicing_CVPR_2026_paper.html)  
 **代码**: 待确认  

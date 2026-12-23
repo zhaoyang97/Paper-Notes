@@ -13,8 +13,12 @@ tags:
   - "链路预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaboration of Fusion and Independence: Hypercomplex-driven Robust Multi-Modal Knowledge Graph Completion
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_/](https://papernotes.org/ACL2026/graph_learning/collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.23714](https://arxiv.org/abs/2509.23714)  
 **代码**: https://github.com/zjukg/M-Hyper (有)  

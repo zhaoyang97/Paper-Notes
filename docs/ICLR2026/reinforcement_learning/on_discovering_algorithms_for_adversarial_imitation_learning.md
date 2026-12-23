@@ -13,8 +13,12 @@ tags:
   - "训练稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/on_discovering_algorithms_for_adversarial_imitation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Discovering Algorithms for Adversarial Imitation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/on_discovering_algorithms_for_adversarial_imitation_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/on_discovering_algorithms_for_adversarial_imitation_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00922](https://arxiv.org/abs/2510.00922)  
 **代码**: 无  

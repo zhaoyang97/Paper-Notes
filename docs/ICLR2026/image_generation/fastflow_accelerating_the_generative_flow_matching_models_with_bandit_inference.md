@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/fastflow_accelerating_the_generative_flow_matching_models_with_bandit_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastFlow: Accelerating The Generative Flow Matching Models with Bandit Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/fastflow_accelerating_the_generative_flow_matching_models_with_bandit_inference/](https://papernotes.org/ICLR2026/image_generation/fastflow_accelerating_the_generative_flow_matching_models_with_bandit_inference/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wWkyL8D9xd](https://openreview.net/forum?id=wWkyL8D9xd)  
 **代码**: https://github.com/Div290/FastFlow  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/token_perturbation_guidance_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token Perturbation Guidance for Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/token_perturbation_guidance_for_diffusion_models/](https://papernotes.org/NeurIPS2025/image_generation/token_perturbation_guidance_for_diffusion_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10036](https://arxiv.org/abs/2506.10036)  
 **代码**: [https://github.com/TaatiTeam/Token-Perturbation-Guidance](https://github.com/TaatiTeam/Token-Perturbation-Guidance)  

@@ -13,8 +13,12 @@ tags:
   - "质量与速度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/pavas_physics-aware_video-to-audio_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAVAS: Physics-Aware Video-to-Audio Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/pavas_physics-aware_video-to-audio_synthesis/](https://papernotes.org/CVPR2026/audio_speech/pavas_physics-aware_video-to-audio_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hyun-Bin_PAVAS_Physics-Aware_Video-to-Audio_Synthesis_CVPR_2026_paper.html)  
 **代码**: 项目页 https://physics-aware-video-to-audio-synthesis.github.io  

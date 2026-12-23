@@ -13,8 +13,12 @@ tags:
   - "Python"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/uncovering_pretraining_code_in_llms_a_syntax-aware_attribution_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Pretraining Code in LLMs: A Syntax-Aware Attribution Approach
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/uncovering_pretraining_code_in_llms_a_syntax-aware_attribution_approach/](https://papernotes.org/AAAI2026/llm_safety/uncovering_pretraining_code_in_llms_a_syntax-aware_attribution_approach/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07033](https://arxiv.org/abs/2511.07033)  
 **代码**: 无  

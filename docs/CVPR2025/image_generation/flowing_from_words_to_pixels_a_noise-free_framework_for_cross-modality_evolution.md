@@ -13,8 +13,12 @@ tags:
   - "变分编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flowing from Words to Pixels: A Noise-Free Framework for Cross-Modality Evolution
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/](https://papernotes.org/CVPR2025/image_generation/flowing_from_words_to_pixels_a_noise-free_framework_for_cross-modality_evolution/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.15213](https://arxiv.org/abs/2412.15213)  
 **代码**: [https://cross-flow.github.io/](https://cross-flow.github.io/)  

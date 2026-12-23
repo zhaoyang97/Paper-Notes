@@ -13,8 +13,12 @@ tags:
   - "模型合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/drift_transferring_reasoning_priors_for_efficient_mllm_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRIFT: Transferring Reasoning Priors for Efficient MLLM Fine-Tuning
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/drift_transferring_reasoning_priors_for_efficient_mllm_fine-tuning/](https://papernotes.org/ACL2026/vlm_reasoning/drift_transferring_reasoning_priors_for_efficient_mllm_fine-tuning/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.15050](https://arxiv.org/abs/2510.15050)  
 **代码**: https://wikichao.github.io/DRIFT/ （Project Page，有）  

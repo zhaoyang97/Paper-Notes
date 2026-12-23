@@ -14,8 +14,12 @@ tags:
   - "竞争评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/parallelism_meets_adaptiveness_scalable_documents_understanding_in_multi-agent_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallelism Meets Adaptiveness: Scalable Documents Understanding in Multi-Agent LLM Systems
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/parallelism_meets_adaptiveness_scalable_documents_understanding_in_multi-agent_l/](https://papernotes.org/AAAI2026/llm_agent/parallelism_meets_adaptiveness_scalable_documents_understanding_in_multi-agent_l/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.17061](https://arxiv.org/abs/2507.17061)  
 **代码**: 无  

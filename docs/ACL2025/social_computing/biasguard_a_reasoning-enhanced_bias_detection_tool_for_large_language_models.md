@@ -14,8 +14,12 @@ tags:
   - "CoT reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/biasguard_a_reasoning-enhanced_bias_detection_tool_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiasGuard: A Reasoning-Enhanced Bias Detection Tool for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/biasguard_a_reasoning-enhanced_bias_detection_tool_for_large_language_models/](https://papernotes.org/ACL2025/social_computing/biasguard_a_reasoning-enhanced_bias_detection_tool_for_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.21299](https://arxiv.org/abs/2504.21299)  
 **代码**: 无  

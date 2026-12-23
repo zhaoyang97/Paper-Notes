@@ -14,8 +14,12 @@ tags:
   - "近似消息传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws and Spectra of Shallow Neural Networks in the Feature Learning Regime
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi/](https://papernotes.org/ICLR2026/learning_theory/scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q3yLIIkt7z](https://openreview.net/forum?id=Q3yLIIkt7z)  
 **代码**: 无  

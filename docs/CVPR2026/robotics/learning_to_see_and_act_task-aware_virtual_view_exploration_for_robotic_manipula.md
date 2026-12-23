@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/learning_to_see_and_act_task-aware_virtual_view_exploration_for_robotic_manipula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to See and Act: Task-Aware Virtual View Exploration for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/learning_to_see_and_act_task-aware_virtual_view_exploration_for_robotic_manipula/](https://papernotes.org/CVPR2026/robotics/learning_to_see_and_act_task-aware_virtual_view_exploration_for_robotic_manipula/)  
 **会议**: CVPR 2026  
 **arXiv**: [2508.05186](https://arxiv.org/abs/2508.05186)  
 **代码**: [有](https://github.com/) (TAVP)  

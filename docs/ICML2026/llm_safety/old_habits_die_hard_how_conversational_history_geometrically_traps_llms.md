@@ -13,8 +13,12 @@ tags:
   - "拒绝 / 谄媚 / 幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/old_habits_die_hard_how_conversational_history_geometrically_traps_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Old Habits Die Hard: How Conversational History Geometrically Traps LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/old_habits_die_hard_how_conversational_history_geometrically_traps_llms/](https://papernotes.org/ICML2026/llm_safety/old_habits_die_hard_how_conversational_history_geometrically_traps_llms/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.03308](https://arxiv.org/abs/2603.03308)  
 **代码**: https://github.com/technion-cs-nlp/OldHabitsDieHard  

@@ -13,8 +13,12 @@ tags:
   - "模型适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/macp_minimal_yet_mighty_adaptation_via_hierarchical_cosine_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaCP: Minimal yet Mighty Adaptation via Hierarchical Cosine Projection
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/macp_minimal_yet_mighty_adaptation_via_hierarchical_cosine_projection/](https://papernotes.org/ACL2025/model_compression/macp_minimal_yet_mighty_adaptation_via_hierarchical_cosine_projection/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.09103](https://arxiv.org/abs/2410.09103)  
 **代码**: 无  

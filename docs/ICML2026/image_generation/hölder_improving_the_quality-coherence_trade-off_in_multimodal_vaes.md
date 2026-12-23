@@ -13,8 +13,12 @@ tags:
   - "质量-一致性权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/hölder_improving_the_quality-coherence_trade-off_in_multimodal_vaes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hölder++: Improving the Quality-Coherence Trade-off in Multimodal VAEs
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/hölder_improving_the_quality-coherence_trade-off_in_multimodal_vaes/](https://papernotes.org/ICML2026/image_generation/hölder_improving_the_quality-coherence_trade-off_in_multimodal_vaes/)  
 **会议**: ICML2026  
 **arXiv**: [2606.13381](https://arxiv.org/abs/2606.13381)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Heatmap Saliency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/inlier-centric_post-training_quantization_for_object_detection_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inlier-Centric Post-Training Quantization for Object Detection Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/inlier-centric_post-training_quantization_for_object_detection_models/](https://papernotes.org/ICLR2026/model_compression/inlier-centric_post-training_quantization_for_object_detection_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GN9otzf5o6](https://openreview.net/forum?id=GN9otzf5o6)  
 **代码**: 待确认  

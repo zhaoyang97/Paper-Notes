@@ -13,8 +13,12 @@ tags:
   - "instruction tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/latentqa_teaching_llms_to_decode_activations_into_natural_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LatentQA: Teaching LLMs to Decode Activations Into Natural Language
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/latentqa_teaching_llms_to_decode_activations_into_natural_language/](https://papernotes.org/ICLR2026/interpretability/latentqa_teaching_llms_to_decode_activations_into_natural_language/)  
 **会议**: ICLR 2026  
 **代码**: https://latentqa.github.io  
 **领域**: 可解释性 / 表征探测  

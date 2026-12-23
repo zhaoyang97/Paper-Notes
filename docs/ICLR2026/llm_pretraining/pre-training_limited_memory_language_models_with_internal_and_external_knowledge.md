@@ -12,8 +12,12 @@ tags:
   - "参数效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_limited_memory_language_models_with_internal_and_external_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pre-training Limited Memory Language Models with Internal and External Knowledge
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/pre-training_limited_memory_language_models_with_internal_and_external_knowledge/](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_limited_memory_language_models_with_internal_and_external_knowledge/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cvztBvlglK](https://openreview.net/forum?id=cvztBvlglK)  
 **代码**: https://github.com/kilian-group/LMLM  

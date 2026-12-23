@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/degradation-modeled_multipath_diffusion_for_tunable_metalens_photography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Degradation-Modeled Multipath Diffusion for Tunable Metalens Photography
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/degradation-modeled_multipath_diffusion_for_tunable_metalens_photography/](https://papernotes.org/ICCV2025/llm_evaluation/degradation-modeled_multipath_diffusion_for_tunable_metalens_photography/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.22753](https://arxiv.org/abs/2506.22753)  
 **代码**: [https://dmdiff.github.io/](https://dmdiff.github.io/)  

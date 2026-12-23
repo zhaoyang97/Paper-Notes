@@ -13,8 +13,12 @@ tags:
   - "ESL英语"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/trans-env_a_framework_for_evaluating_the_linguistic_robustness_of_llms_against_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trans-EnV: A Framework for Evaluating the Linguistic Robustness of LLMs Against English Varieties
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/trans-env_a_framework_for_evaluating_the_linguistic_robustness_of_llms_against_e/](https://papernotes.org/NeurIPS2025/llm_safety/trans-env_a_framework_for_evaluating_the_linguistic_robustness_of_llms_against_e/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20875](https://arxiv.org/abs/2505.20875)  
 **代码**: [GitHub](https://github.com/jiyounglee-0523/TransEnV)  

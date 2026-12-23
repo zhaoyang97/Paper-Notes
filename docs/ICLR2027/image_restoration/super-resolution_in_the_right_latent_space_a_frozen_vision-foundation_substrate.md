@@ -13,8 +13,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Super-Resolution in the Right Latent Space: A Frozen Vision-Foundation Substrate
 
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate/](https://papernotes.org/ICLR2027/image_restoration/super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04781](https://arxiv.org/abs/2610.04781)  
 **OpenReview**: [https://openreview.net/forum?id=TWHGQoKsP3](https://openreview.net/forum?id=TWHGQoKsP3)  

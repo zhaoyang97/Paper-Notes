@@ -13,8 +13,12 @@ tags:
   - "轨迹对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/diff2flow_training_flow_matching_models_via_diffusion_model_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diff2Flow: Training Flow Matching Models via Diffusion Model Alignment
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/diff2flow_training_flow_matching_models_via_diffusion_model_alignment/](https://papernotes.org/CVPR2025/image_generation/diff2flow_training_flow_matching_models_via_diffusion_model_alignment/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.02221](https://arxiv.org/abs/2506.02221)  
 **代码**: [https://github.com/CompVis/diff2flow](https://github.com/CompVis/diff2flow)  

@@ -13,8 +13,12 @@ tags:
   - "temporal/semantic groundedness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/videoseal_mitigating_evidence_misalignment_in_agentic_long_video_understanding_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoSEAL: Mitigating Evidence Misalignment in Agentic Long Video Understanding by Decoupling Answer Authority
 
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/videoseal_mitigating_evidence_misalignment_in_agentic_long_video_understanding_b/](https://papernotes.org/ICML2026/video_understanding/videoseal_mitigating_evidence_misalignment_in_agentic_long_video_understanding_b/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.12571](https://arxiv.org/abs/2605.12571)  
 **代码**: <https://github.com/Echochef/VideoSEAL>  

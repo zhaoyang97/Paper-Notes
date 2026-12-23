@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multi-modal_data_spectrum_multi-modal_datasets_are_multi-dimensional/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-modal Data Spectrum: Multi-modal Datasets are Multi-dimensional
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multi-modal_data_spectrum_multi-modal_datasets_are_multi-dimensional/](https://papernotes.org/ICLR2026/multimodal_vlm/multi-modal_data_spectrum_multi-modal_datasets_are_multi-dimensional/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23499](https://arxiv.org/abs/2509.23499)  
 **代码**: [GitHub](https://github.com/divyam3897/multimodal-spectrum)  

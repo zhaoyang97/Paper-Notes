@@ -13,8 +13,12 @@ tags:
   - "线性表征假设"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/singular_vectors_of_attention_heads_align_with_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Singular Vectors of Attention Heads Align with Features
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/singular_vectors_of_attention_heads_align_with_features/](https://papernotes.org/ICML2026/interpretability/singular_vectors_of_attention_heads_align_with_features/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.13524](https://arxiv.org/abs/2602.13524)  
 **代码**: https://github.com/gaabrielfranco/svf-alignment (有)  

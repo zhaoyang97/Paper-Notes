@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Triage: Evaluating Prospective Metacognitive Control in LLMs under Resource Constraints
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/](https://papernotes.org/NeurIPS2026/llm_nlp/triage_evaluating_prospective_metacognitive_control_in_llms_under_resource_const/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13414](https://arxiv.org/abs/2605.13414)  
 **OpenReview**: [https://openreview.net/forum?id=Rsyi3nwmf6](https://openreview.net/forum?id=Rsyi3nwmf6)  

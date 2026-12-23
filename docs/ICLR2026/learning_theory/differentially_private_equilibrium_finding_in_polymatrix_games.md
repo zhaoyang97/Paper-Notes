@@ -15,8 +15,12 @@ tags:
   - "不可能性界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/differentially_private_equilibrium_finding_in_polymatrix_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private Equilibrium Finding in Polymatrix Games
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/differentially_private_equilibrium_finding_in_polymatrix_games/](https://papernotes.org/ICLR2026/learning_theory/differentially_private_equilibrium_finding_in_polymatrix_games/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7qNbWQTV26](https://openreview.net/forum?id=7qNbWQTV26)  
 **代码**: 待确认  

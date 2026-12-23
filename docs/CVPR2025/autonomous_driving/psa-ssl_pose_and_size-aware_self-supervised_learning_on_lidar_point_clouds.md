@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/psa-ssl_pose_and_size-aware_self-supervised_learning_on_lidar_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSA-SSL: Pose and Size-aware Self-Supervised Learning on LiDAR Point Clouds
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/psa-ssl_pose_and_size-aware_self-supervised_learning_on_lidar_point_clouds/](https://papernotes.org/CVPR2025/autonomous_driving/psa-ssl_pose_and_size-aware_self-supervised_learning_on_lidar_point_clouds/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.13914](https://arxiv.org/abs/2503.13914)  
 **代码**: [GitHub](https://github.com/TRAILab/PSA-SSL)  

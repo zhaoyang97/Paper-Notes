@@ -14,8 +14,12 @@ tags:
   - "虚假相关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/learning_time-aware_causal_representation_for_model_generalization_in_evolving_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Time-Aware Causal Representation for Model Generalization in Evolving Domains
 
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/learning_time-aware_causal_representation_for_model_generalization_in_evolving_d/](https://papernotes.org/ICML2025/causal_inference/learning_time-aware_causal_representation_for_model_generalization_in_evolving_d/)  
 **会议**: ICML2025  
 **arXiv**: [2506.17718](https://arxiv.org/abs/2506.17718)  
 **代码**: GitHub（论文中标注有 GitHub 链接，具体地址待确认）  

@@ -13,8 +13,12 @@ tags:
   - "channel redundancy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/lwganet_addressing_spatial_and_channel_redundancy_in_remote_sensing_visual_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LWGANet: Addressing Spatial and Channel Redundancy in Remote Sensing Visual Tasks with Light-Weight Grouped Attention
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/lwganet_addressing_spatial_and_channel_redundancy_in_remote_sensing_visual_tasks/](https://papernotes.org/AAAI2026/segmentation/lwganet_addressing_spatial_and_channel_redundancy_in_remote_sensing_visual_tasks/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2501.10040](https://arxiv.org/abs/2501.10040)  
 **代码**: [GitHub](https://github.com/AeroVILab-AHU/LWGANet)  

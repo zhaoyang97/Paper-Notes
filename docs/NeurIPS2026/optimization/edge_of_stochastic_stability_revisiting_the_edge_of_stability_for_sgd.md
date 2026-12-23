@@ -13,8 +13,12 @@ tags:
   - "弹射机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edge of Stochastic Stability: Revisiting the Edge of Stability for SGD
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/](https://papernotes.org/NeurIPS2026/optimization/edge_of_stochastic_stability_revisiting_the_edge_of_stability_for_sgd/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2412.20553](https://arxiv.org/abs/2412.20553)  
 **代码**: [https://github.com/arseniqum/edge-of-stochastic-stability](https://github.com/arseniqum/edge-of-stochastic-stability)  

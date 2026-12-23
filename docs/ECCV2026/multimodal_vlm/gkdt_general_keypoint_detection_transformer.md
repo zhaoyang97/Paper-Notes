@@ -13,8 +13,12 @@ tags:
   - "大规模数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/gkdt_general_keypoint_detection_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GKDT: General Keypoint Detection Transformer
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/gkdt_general_keypoint_detection_transformer/](https://papernotes.org/ECCV2026/multimodal_vlm/gkdt_general_keypoint_detection_transformer/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00752](https://arxiv.org/abs/2607.00752)  
 **代码**: [https://github.com/AlanLuSun/General-Keypoint-Detection](https://github.com/AlanLuSun/General-Keypoint-Detection) (有)  

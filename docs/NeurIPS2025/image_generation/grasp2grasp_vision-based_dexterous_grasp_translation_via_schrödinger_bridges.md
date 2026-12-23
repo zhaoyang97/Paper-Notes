@@ -13,8 +13,12 @@ tags:
   - "物理引导代价函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/grasp2grasp_vision-based_dexterous_grasp_translation_via_schrödinger_bridges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grasp2Grasp: Vision-Based Dexterous Grasp Translation via Schrödinger Bridges
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/grasp2grasp_vision-based_dexterous_grasp_translation_via_schrödinger_bridges/](https://papernotes.org/NeurIPS2025/image_generation/grasp2grasp_vision-based_dexterous_grasp_translation_via_schrödinger_bridges/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.02489](https://arxiv.org/abs/2506.02489)  
 **代码**: [grasp2grasp.github.io](https://grasp2grasp.github.io)  

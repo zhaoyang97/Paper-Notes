@@ -13,8 +13,12 @@ tags:
   - "gradient estimation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/dynamic_momentum_recalibration_in_online_gradient_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Momentum Recalibration in Online Gradient Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/dynamic_momentum_recalibration_in_online_gradient_learning/](https://papernotes.org/CVPR2026/optimization/dynamic_momentum_recalibration_in_online_gradient_learning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.06120](https://arxiv.org/abs/2603.06120)  
 **代码**: [GitHub](https://github.com/LilYau350/SGDF-Optimizer)  

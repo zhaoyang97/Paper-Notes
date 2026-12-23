@@ -13,8 +13,12 @@ tags:
   - "重建感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/texture_vector-quantization_and_reconstruction_aware_prediction_for_generative_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Texture Vector-Quantization and Reconstruction Aware Prediction for Generative Super-Resolution
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/texture_vector-quantization_and_reconstruction_aware_prediction_for_generative_s/](https://papernotes.org/ICLR2026/image_restoration/texture_vector-quantization_and_reconstruction_aware_prediction_for_generative_s/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OCN81ZmYYj](https://openreview.net/forum?id=OCN81ZmYYj)  
 **代码**: https://github.com/LabShuHangGU/TVQ-RAP  

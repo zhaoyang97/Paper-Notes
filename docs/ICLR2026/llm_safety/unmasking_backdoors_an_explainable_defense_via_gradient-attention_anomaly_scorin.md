@@ -13,8 +13,12 @@ tags:
   - "推理时防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/unmasking_backdoors_an_explainable_defense_via_gradient-attention_anomaly_scorin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unmasking Backdoors: An Explainable Defense via Gradient-Attention Anomaly Scoring for Pre-trained Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/unmasking_backdoors_an_explainable_defense_via_gradient-attention_anomaly_scorin/](https://papernotes.org/ICLR2026/llm_safety/unmasking_backdoors_an_explainable_defense_via_gradient-attention_anomaly_scorin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.04347](https://arxiv.org/abs/2510.04347)  
 **代码**: 无（使用OpenBackdoor工具包）  

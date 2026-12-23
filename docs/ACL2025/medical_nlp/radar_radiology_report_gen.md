@@ -13,8 +13,12 @@ tags:
   - "chest X-ray"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/radar_radiology_report_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radar: Enhancing Radiology Report Generation with Supplementary Knowledge Injection
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/radar_radiology_report_gen/](https://papernotes.org/ACL2025/medical_nlp/radar_radiology_report_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.14318](https://arxiv.org/abs/2505.14318)  
 **代码**: [https://github.com/wjhou/Radar](https://github.com/wjhou/Radar)  

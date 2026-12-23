@@ -12,8 +12,12 @@ tags:
   - "方差缩减"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Evaluation of LLM Performance with Statistical Guarantees
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/](https://papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.20251](https://arxiv.org/abs/2601.20251)  
 **代码**: [https://github.com/skbwu/efficiently-evaluating-llms](https://github.com/skbwu/efficiently-evaluating-llms)  

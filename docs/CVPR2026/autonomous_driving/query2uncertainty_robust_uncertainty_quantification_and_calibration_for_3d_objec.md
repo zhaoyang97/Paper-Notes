@@ -13,8 +13,12 @@ tags:
   - "归一化流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/query2uncertainty_robust_uncertainty_quantification_and_calibration_for_3d_objec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query2Uncertainty: Robust Uncertainty Quantification and Calibration for 3D Object Detection under Distribution Shift
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/query2uncertainty_robust_uncertainty_quantification_and_calibration_for_3d_objec/](https://papernotes.org/CVPR2026/autonomous_driving/query2uncertainty_robust_uncertainty_quantification_and_calibration_for_3d_objec/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.05328](https://arxiv.org/abs/2605.05328)  
 **代码**: https://tillbeemelmanns.github.io/query2uncertainty/ (有)  

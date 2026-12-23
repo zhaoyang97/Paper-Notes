@@ -13,8 +13,12 @@ tags:
   - "LLM-HAS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/llm-based_human-agent_collaboration_and_interaction_systems_a_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Based Human-Agent Collaboration and Interaction Systems: A Survey
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/llm-based_human-agent_collaboration_and_interaction_systems_a_survey/](https://papernotes.org/ACL2026/llm_agent/llm-based_human-agent_collaboration_and_interaction_systems_a_survey/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2505.00753](https://arxiv.org/abs/2505.00753)  
 **代码**: https://github.com/HenryPengZou/Awesome-Human-Agent-Collaboration-Interaction-Systems  

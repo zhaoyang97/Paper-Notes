@@ -13,8 +13,12 @@ tags:
   - "自监督特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sync from the Sea: Retrieving Alignable Videos from Large-Scale Datasets
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/](https://papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.01445](https://arxiv.org/abs/2409.01445)  
 **代码**: [有](https://daveishan.github.io/avr-webpage/)  

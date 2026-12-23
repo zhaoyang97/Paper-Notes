@@ -13,8 +13,12 @@ tags:
   - "奖励对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/solopo_unlocking_long-context_capabilities_in_llms_via_short-to-long_preference_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoLoPO: Unlocking Long-Context Capabilities in LLMs via Short-to-Long Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/solopo_unlocking_long-context_capabilities_in_llms_via_short-to-long_preference_/](https://papernotes.org/ICLR2026/llm_efficiency/solopo_unlocking_long-context_capabilities_in_llms_via_short-to-long_preference_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iiBjaiikJG](https://openreview.net/forum?id=iiBjaiikJG)  
 **代码**: https://github.com/shs910/SoLoPO  

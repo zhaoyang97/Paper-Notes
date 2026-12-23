@@ -14,8 +14,12 @@ tags:
   - "半监督估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/statistically_reliable_llm-based_ranking_evaluation_via_prediction-powered_infer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistically Reliable LLM-Based Ranking Evaluation via Prediction-Powered Inference
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/statistically_reliable_llm-based_ranking_evaluation_via_prediction-powered_infer/](https://papernotes.org/ACL2026/llm_evaluation/statistically_reliable_llm-based_ranking_evaluation_via_prediction-powered_infer/)  
 **会议**: ACL2026  
 **arXiv**: [2606.05308](https://arxiv.org/abs/2606.05308)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/free-moref_instantly_multiplexing_context_perception_capabilities_of_video-mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free-MoRef: Instantly Multiplexing Context Perception Capabilities of Video-MLLMs within Single Inference
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/free-moref_instantly_multiplexing_context_perception_capabilities_of_video-mllms/](https://papernotes.org/ICCV2025/multimodal_vlm/free-moref_instantly_multiplexing_context_perception_capabilities_of_video-mllms/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.02134](https://arxiv.org/abs/2508.02134)  
 **代码**: [github.com/wkfdb/Free-MoRef](https://github.com/wkfdb/Free-MoRef)  

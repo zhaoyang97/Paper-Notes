@@ -13,8 +13,12 @@ tags:
   - "解耦控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/bridging_the_2d-3d_gap_a_hierarchical_semantic-geometric_map_for_vision_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the 2D-3D Gap: A Hierarchical Semantic-Geometric Map for Vision Language Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/bridging_the_2d-3d_gap_a_hierarchical_semantic-geometric_map_for_vision_language/](https://papernotes.org/CVPR2026/robotics/bridging_the_2d-3d_gap_a_hierarchical_semantic-geometric_map_for_vision_language/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Bridging_the_2D-3D_Gap_A_Hierarchical_Semantic-Geometric_Map_for_Vision_CVPR_2026_paper.html)  
 **代码**: https://github.com/TeacherTom/HSGM_public (有)  

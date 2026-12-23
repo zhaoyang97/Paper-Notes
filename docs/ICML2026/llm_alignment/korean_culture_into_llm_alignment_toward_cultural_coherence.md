@@ -13,8 +13,12 @@ tags:
   - "韩国社会法律语境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/korean_culture_into_llm_alignment_toward_cultural_coherence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Korean Culture into LLM Alignment: Toward Cultural Coherence
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/korean_culture_into_llm_alignment_toward_cultural_coherence/](https://papernotes.org/ICML2026/llm_alignment/korean_culture_into_llm_alignment_toward_cultural_coherence/)  
 **会议**: ICML2026  
 **arXiv**: [2606.06797](https://arxiv.org/abs/2606.06797)  
 **代码**: 待确认  

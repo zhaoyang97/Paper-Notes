@@ -13,8 +13,12 @@ tags:
   - "纹理生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/analysis-by-synthesis_transformer_for_single-view_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analysis-by-Synthesis Transformer for Single-View 3D Reconstruction
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/analysis-by-synthesis_transformer_for_single-view_3d_reconstruction/](https://papernotes.org/ECCV2024/3d_reconstruction/analysis-by-synthesis_transformer_for_single-view_3d_reconstruction/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/DianJJ/AST](https://github.com/DianJJ/AST)  
 **领域**: 重建与渲染  

@@ -13,8 +13,12 @@ tags:
   - "实时恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/instantvir_real-time_video_inverse_problem_solver_with_distilled_diffusion_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InstantViR: Real-Time Video Inverse Problem Solver with Distilled Diffusion Prior
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/instantvir_real-time_video_inverse_problem_solver_with_distilled_diffusion_prior/](https://papernotes.org/CVPR2026/model_compression/instantvir_real-time_video_inverse_problem_solver_with_distilled_diffusion_prior/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_InstantViR_Real-Time_Video_Inverse_Problem_Solver_with_Distilled_Diffusion_Prior_CVPR_2026_paper.html)  
 **代码**: [项目页](https://ai4scientificimaging.org/instantvir)（代码仓库待确认）  

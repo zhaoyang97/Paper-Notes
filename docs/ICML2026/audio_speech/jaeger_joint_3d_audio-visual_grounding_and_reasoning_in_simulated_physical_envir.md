@@ -13,8 +13,12 @@ tags:
   - "音视频 LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/jaeger_joint_3d_audio-visual_grounding_and_reasoning_in_simulated_physical_envir/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JAEGER: Joint 3D Audio-Visual Grounding and Reasoning in Simulated Physical Environments
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/jaeger_joint_3d_audio-visual_grounding_and_reasoning_in_simulated_physical_envir/](https://papernotes.org/ICML2026/audio_speech/jaeger_joint_3d_audio-visual_grounding_and_reasoning_in_simulated_physical_envir/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.18527](https://arxiv.org/abs/2602.18527)  
 **代码**: https://github.com/liuzhan22/JAEGER  

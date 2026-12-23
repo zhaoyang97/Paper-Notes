@@ -13,8 +13,12 @@ tags:
   - "一致性损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/unified_brain_surface_and_volume_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Brain Surface and Volume Registration
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/unified_brain_surface_and_volume_registration/](https://papernotes.org/ICLR2026/medical_imaging/unified_brain_surface_and_volume_registration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7FvUJu63zq](https://openreview.net/forum?id=7FvUJu63zq)  
 **代码**: https://github.com/mabulnaga/neuralign  

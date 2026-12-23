@@ -7,7 +7,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/crisp_object_pose_and_shape_estimation_with_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRISP: Object Pose and Shape Estimation with Test-Time Adaptation
+
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/crisp_object_pose_and_shape_estimation_with_test-time_adaptation/](https://papernotes.org/CVPR2025/human_understanding/crisp_object_pose_and_shape_estimation_with_test-time_adaptation/)  
 
 | 属性 | 值 |
 |------|------|

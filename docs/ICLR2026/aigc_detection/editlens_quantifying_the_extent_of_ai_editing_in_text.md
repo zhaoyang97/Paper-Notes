@@ -13,8 +13,12 @@ tags:
   - "内容审核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/editlens_quantifying_the_extent_of_ai_editing_in_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditLens: Quantifying the Extent of AI Editing in Text
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/editlens_quantifying_the_extent_of_ai_editing_in_text/](https://papernotes.org/ICLR2026/aigc_detection/editlens_quantifying_the_extent_of_ai_editing_in_text/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gOkitaPCfZ](https://openreview.net/forum?id=gOkitaPCfZ)  
 **代码**: https://github.com/pangramlabs/EditLens  

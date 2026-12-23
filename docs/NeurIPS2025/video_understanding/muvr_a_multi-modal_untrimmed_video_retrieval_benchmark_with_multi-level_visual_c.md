@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/muvr_a_multi-modal_untrimmed_video_retrieval_benchmark_with_multi-level_visual_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUVR: A Multi-Modal Untrimmed Video Retrieval Benchmark with Multi-Level Visual Correspondence
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/muvr_a_multi-modal_untrimmed_video_retrieval_benchmark_with_multi-level_visual_c/](https://papernotes.org/NeurIPS2025/video_understanding/muvr_a_multi-modal_untrimmed_video_retrieval_benchmark_with_multi-level_visual_c/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21406](https://arxiv.org/abs/2510.21406)  
 **代码**: [GitHub](https://github.com/debby-0527/MUVR)  

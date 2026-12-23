@@ -13,8 +13,12 @@ tags:
   - "手势表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/i_see_what_you_mean_co-speech_gestures_for_reference_resolution_in_multimodal_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I See What You Mean: Co-Speech Gestures for Reference Resolution in Multimodal Dialogue
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/i_see_what_you_mean_co-speech_gestures_for_reference_resolution_in_multimodal_di/](https://papernotes.org/ACL2025/multimodal_vlm/i_see_what_you_mean_co-speech_gestures_for_reference_resolution_in_multimodal_di/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.00071](https://arxiv.org/abs/2503.00071)  
 **代码**: [https://github.com/EsamGhaleb/ReferenceResolution](https://github.com/EsamGhaleb/ReferenceResolution)  

@@ -13,8 +13,12 @@ tags:
   - "室内布局重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/contrastive_diffusion_guidance_for_spatial_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Diffusion Guidance for Spatial Inverse Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/contrastive_diffusion_guidance_for_spatial_inverse_problems/](https://papernotes.org/ICLR2026/image_generation/contrastive_diffusion_guidance_for_spatial_inverse_problems/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=B4BSxOdKYU](https://openreview.net/forum?id=B4BSxOdKYU)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "跨本体迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/pointworld_scaling_3d_world_models_for_in-the-wild_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/pointworld_scaling_3d_world_models_for_in-the-wild_robotic_manipulation/](https://papernotes.org/CVPR2026/robotics/pointworld_scaling_3d_world_models_for_in-the-wild_robotic_manipulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_PointWorld_Scaling_3D_World_Models_for_In-The-Wild_Robotic_Manipulation_CVPR_2026_paper.html)  
 **代码**: 无（作者承诺开源 code/dataset/checkpoint，point-world.github.io）  

@@ -13,8 +13,12 @@ tags:
   - "变化检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/rdf-mig_a_robust_diffusion_framework_for_masked_image_generation_to_augment_sema/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RDF-MIG: A Robust Diffusion Framework for Masked Image Generation to Augment Semantic Segmentation and Change Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/rdf-mig_a_robust_diffusion_framework_for_masked_image_generation_to_augment_sema/](https://papernotes.org/CVPR2026/image_generation/rdf-mig_a_robust_diffusion_framework_for_masked_image_generation_to_augment_sema/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_RDF-MIG_A_Robust_Diffusion_Framework_for_Masked_Image_Generation_to_CVPR_2026_paper.html)  
 **代码**: 待确认  

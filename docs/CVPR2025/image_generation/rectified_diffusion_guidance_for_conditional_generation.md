@@ -13,8 +13,12 @@ tags:
   - "后处理方案"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/rectified_diffusion_guidance_for_conditional_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectified Diffusion Guidance for Conditional Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/rectified_diffusion_guidance_for_conditional_generation/](https://papernotes.org/CVPR2025/image_generation/rectified_diffusion_guidance_for_conditional_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.18737](https://arxiv.org/abs/2410.18737)  
 **代码**: [https://github.com/thuxmf/recfg](https://github.com/thuxmf/recfg)  

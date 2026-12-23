@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/harder_is_better_boosting_mathematical_reasoning_via_difficulty-aware_grpo_and_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harder Is Better: Boosting Mathematical Reasoning via Difficulty-Aware GRPO and Multi-Aspect Question Reformulation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/harder_is_better_boosting_mathematical_reasoning_via_difficulty-aware_grpo_and_m/](https://papernotes.org/ICLR2026/llm_reasoning/harder_is_better_boosting_mathematical_reasoning_via_difficulty-aware_grpo_and_m/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.20614](https://arxiv.org/abs/2601.20614)  
 **代码**: [GitHub](https://github.com/AMAP-ML/MathForge)  

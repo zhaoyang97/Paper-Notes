@@ -13,8 +13,12 @@ tags:
   - "细粒度感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs
 
+**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/](https://papernotes.org/AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms/)  
 **会议**: AAAI 2027（录用仅作者自报，未获官方确认）  
 **arXiv**: [2612.08163](https://arxiv.org/abs/2612.08163)  
 **领域**: 多模态VLM  

@@ -13,8 +13,12 @@ tags:
   - "场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/scenecot_eliciting_grounded_chain-of-thought_reasoning_in_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneCOT: Eliciting Grounded Chain-of-Thought Reasoning in 3D Scenes
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/scenecot_eliciting_grounded_chain-of-thought_reasoning_in_3d_scenes/](https://papernotes.org/ICLR2026/llm_reasoning/scenecot_eliciting_grounded_chain-of-thought_reasoning_in_3d_scenes/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.16714](https://arxiv.org/abs/2510.16714)  
 **代码**: 有（项目页面提供）  

@@ -12,8 +12,12 @@ tags:
   - "群组鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/others/shortcut_mitigation_via_spurious-positive_samples/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shortcut Mitigation via Spurious-Positive Samples
 
+**网页版**: [https://papernotes.org/AAAI2027/others/shortcut_mitigation_via_spurious-positive_samples/](https://papernotes.org/AAAI2027/others/shortcut_mitigation_via_spurious-positive_samples/)  
 **会议**: AAAI2027（录用仅作者自报）  
 **arXiv**: [2605.13340](https://arxiv.org/abs/2605.13340)  
 **领域**: 其他  

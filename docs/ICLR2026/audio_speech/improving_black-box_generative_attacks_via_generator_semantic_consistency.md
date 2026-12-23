@@ -13,8 +13,12 @@ tags:
   - "特征蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/improving_black-box_generative_attacks_via_generator_semantic_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Black-Box Generative Attacks via Generator Semantic Consistency
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/improving_black-box_generative_attacks_via_generator_semantic_consistency/](https://papernotes.org/ICLR2026/audio_speech/improving_black-box_generative_attacks_via_generator_semantic_consistency/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.18248](https://arxiv.org/abs/2506.18248)  
 **代码**: 待发布  

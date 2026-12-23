@@ -13,8 +13,12 @@ tags:
   - "多实例图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/roictrl_boosting_instance_control_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROICtrl: Boosting Instance Control for Visual Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/roictrl_boosting_instance_control_for_visual_generation/](https://papernotes.org/CVPR2025/object_detection/roictrl_boosting_instance_control_for_visual_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17949](https://arxiv.org/abs/2411.17949)  
 **代码**: [https://roictrl.github.io/](https://roictrl.github.io/)  

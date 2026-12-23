@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/anomseer_reinforcing_multimodal_llms_to_reason_for_time-series_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnomSeer: Reinforcing Multimodal LLMs to Reason for Time-Series Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/anomseer_reinforcing_multimodal_llms_to_reason_for_time-series_anomaly_detection/](https://papernotes.org/ICML2026/time_series/anomseer_reinforcing_multimodal_llms_to_reason_for_time-series_anomaly_detection/)  
 **会议**: ICML2026  
 **arXiv**: [2602.08868](https://arxiv.org/abs/2602.08868)  
 **代码**: https://github.com/jrzhang33/AnomSeer  

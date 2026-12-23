@@ -13,8 +13,12 @@ tags:
   - "反分析保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/](https://papernotes.org/ICLR2027/llm_agent/the_next_challenge_for_agentic_cybersecurity_a_realistic_contamination-free_reve/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.11469](https://arxiv.org/abs/2608.11469)  
 **OpenReview**: [https://openreview.net/forum?id=LdJongzCI0](https://openreview.net/forum?id=LdJongzCI0)  

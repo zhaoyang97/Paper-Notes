@@ -14,8 +14,12 @@ tags:
   - "反集中不等式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/algorithmic_guarantees_for_distilling_supervised_and_offline_rl_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Algorithmic Guarantees for Distilling Supervised and Offline RL Datasets
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/algorithmic_guarantees_for_distilling_supervised_and_offline_rl_datasets/](https://papernotes.org/ICLR2026/learning_theory/algorithmic_guarantees_for_distilling_supervised_and_offline_rl_datasets/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zueIXg5FP5](https://openreview.net/forum?id=zueIXg5FP5)  
 **代码**: https://github.com/google-deepmind/loss_matching_dataset_distillation  

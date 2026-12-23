@@ -14,8 +14,12 @@ tags:
   - "跨被试泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/a_cognitive_process-inspired_architecture_for_subject-agnostic_brain_visual_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Cognitive Process-Inspired Architecture for Subject-Agnostic Brain Visual Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/a_cognitive_process-inspired_architecture_for_subject-agnostic_brain_visual_deco/](https://papernotes.org/ICLR2026/medical_imaging/a_cognitive_process-inspired_architecture_for_subject-agnostic_brain_visual_deco/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H1GLFKk0xE](https://openreview.net/forum?id=H1GLFKk0xE)  
 **代码**: [https://github.com/xmed-lab/VCFLOW](https://github.com/xmed-lab/VCFLOW)  

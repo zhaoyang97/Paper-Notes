@@ -13,8 +13,12 @@ tags:
   - "条件重要性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/innoads-composer_efficient_condition_composition_for_e-commerce_poster_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InnoAds-Composer: Efficient Condition Composition for E-Commerce Poster Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/innoads-composer_efficient_condition_composition_for_e-commerce_poster_generatio/](https://papernotes.org/CVPR2026/image_generation/innoads-composer_efficient_condition_composition_for_e-commerce_poster_generatio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.05898](https://arxiv.org/abs/2603.05898)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "知识产权保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/tokentrace_multi-concept_attribution_through_watermarked_token_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokenTrace: Multi-Concept Attribution through Watermarked Token Recovery
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/tokentrace_multi-concept_attribution_through_watermarked_token_recovery/](https://papernotes.org/CVPR2026/llm_safety/tokentrace_multi-concept_attribution_through_watermarked_token_recovery/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_TokenTrace_Multi-Concept_Attribution_through_Watermarked_Token_Recovery_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/thinking_as_society_multi-social-agent_self-distillation_for_multimodal_misinfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking as Society: Multi-Social-Agent Self-Distillation for Multimodal Misinformation Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/thinking_as_society_multi-social-agent_self-distillation_for_multimodal_misinfor/](https://papernotes.org/ICLR2026/multimodal_vlm/thinking_as_society_multi-social-agent_self-distillation_for_multimodal_misinfor/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nHW64r5KFG](https://openreview.net/forum?id=nHW64r5KFG)  
 **代码**: 无  

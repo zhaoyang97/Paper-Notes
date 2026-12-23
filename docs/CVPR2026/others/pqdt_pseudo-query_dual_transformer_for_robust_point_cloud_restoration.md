@@ -13,8 +13,12 @@ tags:
   - "动态查询选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/pqdt_pseudo-query_dual_transformer_for_robust_point_cloud_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PQDT: Pseudo-Query Dual Transformer for Robust Point Cloud Restoration
 
+**网页版**: [https://papernotes.org/CVPR2026/others/pqdt_pseudo-query_dual_transformer_for_robust_point_cloud_restoration/](https://papernotes.org/CVPR2026/others/pqdt_pseudo-query_dual_transformer_for_robust_point_cloud_restoration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_PQDT_Pseudo-Query_Dual_Transformer_for_Robust_Point_Cloud_Restoration_CVPR_2026_paper.html)  
 **代码**: https://github.com/ins-uni-bonn/PQDT  

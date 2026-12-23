@@ -13,8 +13,12 @@ tags:
   - "可引导性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/clash_evaluating_language_models_on_judging_high-stakes_dilemmas_from_multiple_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLASH: Evaluating Language Models on Judging High-Stakes Dilemmas from Multiple Perspectives
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/clash_evaluating_language_models_on_judging_high-stakes_dilemmas_from_multiple_p/](https://papernotes.org/ICLR2026/llm_evaluation/clash_evaluating_language_models_on_judging_high-stakes_dilemmas_from_multiple_p/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WdpslG6ro5](https://openreview.net/forum?id=WdpslG6ro5)  
 **数据集**: https://huggingface.co/datasets/launch/CLASH  

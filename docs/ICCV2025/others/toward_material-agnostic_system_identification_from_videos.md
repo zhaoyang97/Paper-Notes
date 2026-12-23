@@ -12,8 +12,12 @@ tags:
   - "differentiable simulation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/toward_material-agnostic_system_identification_from_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Material-Agnostic System Identification from Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/others/toward_material-agnostic_system_identification_from_videos/](https://papernotes.org/ICCV2025/others/toward_material-agnostic_system_identification_from_videos/)  
 **会议**: ICCV2025  
 **arXiv**: [2508.01112](https://arxiv.org/abs/2508.01112)  
 **代码**: [Skaldak/MASIV](https://github.com/Skaldak/MASIV)  

@@ -13,8 +13,12 @@ tags:
   - "层次化融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/mapi-gnn_multi-activation_plane_interaction_graph_neural_network_for_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAPI-GNN: Multi-Activation Plane Interaction Graph Neural Network for Multimodal Medical Diagnosis
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/mapi-gnn_multi-activation_plane_interaction_graph_neural_network_for_multimodal_/](https://papernotes.org/AAAI2026/medical_imaging/mapi-gnn_multi-activation_plane_interaction_graph_neural_network_for_multimodal_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.20026](https://arxiv.org/abs/2512.20026)  
 **代码**: [GitHub](https://github.com/HecateBlair/MAPI-GNN)  

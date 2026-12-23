@@ -13,8 +13,12 @@ tags:
   - "稀疏路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/decoding_knowledge_attribution_in_mixture-of-experts_a_framework_of_basic-refine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding Knowledge Attribution in Mixture-of-Experts: A Framework of Basic-Refinement Collaboration and Efficiency Analysis
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/decoding_knowledge_attribution_in_mixture-of-experts_a_framework_of_basic-refine/](https://papernotes.org/ACL2025/llm_efficiency/decoding_knowledge_attribution_in_mixture-of-experts_a_framework_of_basic-refine/)  
 **会议**: ACL2025  
 **arXiv**: [2505.24593](https://arxiv.org/abs/2505.24593)  
 **作者**: Junzhuo Li, Bo Wang, Xiuze Zhou, Peijie Jiang, Jia Liu, Xuming Hu (HKUST(GZ), Ant Group)

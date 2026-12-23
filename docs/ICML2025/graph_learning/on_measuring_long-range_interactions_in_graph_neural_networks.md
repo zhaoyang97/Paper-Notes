@@ -13,8 +13,12 @@ tags:
   - "过压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/on_measuring_long-range_interactions_in_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Measuring Long-Range Interactions in Graph Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/on_measuring_long-range_interactions_in_graph_neural_networks/](https://papernotes.org/ICML2025/graph_learning/on_measuring_long-range_interactions_in_graph_neural_networks/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.05971](https://arxiv.org/abs/2506.05971)  
 **代码**: [range-measure](https://github.com/BenGutteridge/range-measure)  

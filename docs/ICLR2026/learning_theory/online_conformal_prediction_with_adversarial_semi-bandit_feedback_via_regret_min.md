@@ -15,8 +15,12 @@ tags:
   - "长程覆盖保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/online_conformal_prediction_with_adversarial_semi-bandit_feedback_via_regret_min/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Conformal Prediction with Adversarial Semi-bandit Feedback via Regret Minimization
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/online_conformal_prediction_with_adversarial_semi-bandit_feedback_via_regret_min/](https://papernotes.org/ICLR2026/learning_theory/online_conformal_prediction_with_adversarial_semi-bandit_feedback_via_regret_min/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RMWcdp5IUy](https://openreview.net/forum?id=RMWcdp5IUy)  
 **代码**: 待确认  

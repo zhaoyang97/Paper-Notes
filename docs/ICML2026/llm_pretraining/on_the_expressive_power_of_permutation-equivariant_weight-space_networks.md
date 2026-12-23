@@ -13,8 +13,12 @@ tags:
   - "OCE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/on_the_expressive_power_of_permutation-equivariant_weight-space_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Expressive Power of Permutation-Equivariant Weight-Space Networks
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/on_the_expressive_power_of_permutation-equivariant_weight-space_networks/](https://papernotes.org/ICML2026/llm_pretraining/on_the_expressive_power_of_permutation-equivariant_weight-space_networks/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.01083](https://arxiv.org/abs/2602.01083)  
 **代码**: https://github.com/dayanadir/capacity_increase_inr_editing_experiment  

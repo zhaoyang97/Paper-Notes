@@ -13,8 +13,12 @@ tags:
   - "Ranking Model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/feat_a_preference_feedback_dataset_through_a_cost-effective_auto-generation_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FEAT: A Preference Feedback Dataset through a Cost-Effective Auto-Generation and Labeling Framework for English AI Tutoring
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/feat_a_preference_feedback_dataset_through_a_cost-effective_auto-generation_and_/](https://papernotes.org/ACL2025/llm_nlp/feat_a_preference_feedback_dataset_through_a_cost-effective_auto-generation_and_/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.19325](https://arxiv.org/abs/2506.19325)  
 **代码**: [hyenee/FEAT](https://github.com/hyenee/FEAT)  

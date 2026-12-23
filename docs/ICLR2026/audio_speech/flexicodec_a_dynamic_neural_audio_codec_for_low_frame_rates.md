@@ -13,8 +13,12 @@ tags:
   - "TTS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/flexicodec_a_dynamic_neural_audio_codec_for_low_frame_rates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexiCodec: A Dynamic Neural Audio Codec for Low Frame Rates
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/flexicodec_a_dynamic_neural_audio_codec_for_low_frame_rates/](https://papernotes.org/ICLR2026/audio_speech/flexicodec_a_dynamic_neural_audio_codec_for_low_frame_rates/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00981](https://arxiv.org/abs/2510.00981)  
 **代码**: [amphionteam/flexicodec](https://github.com/amphionteam/flexicodec)  

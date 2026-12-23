@@ -13,8 +13,12 @@ tags:
   - "注意力重分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/visual_multi-agent_system_mitigating_hallucination_snowballing_via_visual_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Multi-Agent System: Mitigating Hallucination Snowballing via Visual Flow
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/visual_multi-agent_system_mitigating_hallucination_snowballing_via_visual_flow/](https://papernotes.org/ICLR2026/hallucination/visual_multi-agent_system_mitigating_hallucination_snowballing_via_visual_flow/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ii4HBlERix](https://openreview.net/forum?id=Ii4HBlERix)  
 **代码**: https://github.com/YU-deep/ViF.git  

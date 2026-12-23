@@ -12,8 +12,12 @@ tags:
   - "交通模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/efficient_equivariant_transformer_for_self-driving_agent_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Equivariant Transformer for Self-Driving Agent Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/efficient_equivariant_transformer_for_self-driving_agent_modeling/](https://papernotes.org/CVPR2026/autonomous_driving/efficient_equivariant_transformer_for_self-driving_agent_modeling/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.01466](https://arxiv.org/abs/2604.01466)  
 **代码**: 无  

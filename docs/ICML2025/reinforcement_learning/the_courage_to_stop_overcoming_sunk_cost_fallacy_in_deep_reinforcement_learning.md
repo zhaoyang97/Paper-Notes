@@ -13,8 +13,12 @@ tags:
   - "Replay Buffer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEAST: The Courage to Stop — Overcoming Sunk Cost Fallacy in Deep RL
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning/](https://papernotes.org/ICML2025/reinforcement_learning/the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.13672](https://arxiv.org/abs/2506.13672)  
 **代码**: 无  

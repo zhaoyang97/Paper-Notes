@@ -14,8 +14,12 @@ tags:
   - "DACA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/your_pre-trained_llm_is_secretly_an_unsupervised_confidence_calibrator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Pre-trained LLM is Secretly an Unsupervised Confidence Calibrator
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/your_pre-trained_llm_is_secretly_an_unsupervised_confidence_calibrator/](https://papernotes.org/NeurIPS2025/llm_evaluation/your_pre-trained_llm_is_secretly_an_unsupervised_confidence_calibrator/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16690](https://arxiv.org/abs/2505.16690)  
 **代码**: [GitHub](https://github.com/ml-stat-Sustech/Disagreement-Aware-Calibration)  

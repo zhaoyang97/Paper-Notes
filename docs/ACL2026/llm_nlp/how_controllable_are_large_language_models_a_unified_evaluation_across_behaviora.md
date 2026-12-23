@@ -13,8 +13,12 @@ tags:
   - "Marr's levels"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/how_controllable_are_large_language_models_a_unified_evaluation_across_behaviora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SteerEval: How Controllable Are Large Language Models? A Unified Evaluation across Behavioral Granularities
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/how_controllable_are_large_language_models_a_unified_evaluation_across_behaviora/](https://papernotes.org/ACL2026/llm_nlp/how_controllable_are_large_language_models_a_unified_evaluation_across_behaviora/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.02578](https://arxiv.org/abs/2603.02578)  
 **代码**: https://github.com/zjunlp/EasyEdit/blob/main/examples/SteerEval.md  

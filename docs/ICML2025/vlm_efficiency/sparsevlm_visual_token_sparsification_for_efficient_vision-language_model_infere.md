@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/vlm_efficiency/sparsevlm_visual_token_sparsification_for_efficient_vision-language_model_infere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseVLM: Visual Token Sparsification for Efficient Vision-Language Model Inference
 
+**网页版**: [https://papernotes.org/ICML2025/vlm_efficiency/sparsevlm_visual_token_sparsification_for_efficient_vision-language_model_infere/](https://papernotes.org/ICML2025/vlm_efficiency/sparsevlm_visual_token_sparsification_for_efficient_vision-language_model_infere/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.04417](https://arxiv.org/abs/2410.04417)  
 **代码**: [https://github.com/Gumpest/SparseVLMs](https://github.com/Gumpest/SparseVLMs)  

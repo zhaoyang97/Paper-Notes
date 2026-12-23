@@ -12,8 +12,12 @@ tags:
   - "SPD神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/fast_and_stable_riemannian_metrics_on_spd_manifolds_via_cholesky_product_geometr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast and Stable Riemannian Metrics on SPD Manifolds via Cholesky Product Geometry
 
+**网页版**: [https://papernotes.org/ICLR2026/others/fast_and_stable_riemannian_metrics_on_spd_manifolds_via_cholesky_product_geometr/](https://papernotes.org/ICLR2026/others/fast_and_stable_riemannian_metrics_on_spd_manifolds_via_cholesky_product_geometr/)  
 **会议**: ICLR 2026  
 **arXiv**: [2407.02607](https://arxiv.org/abs/2407.02607)  
 **代码**: [github.com/GitZH-Chen/PCM_BWCM](https://github.com/GitZH-Chen/PCM_BWCM)  

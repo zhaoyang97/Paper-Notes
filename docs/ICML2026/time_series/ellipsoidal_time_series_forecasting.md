@@ -13,8 +13,12 @@ tags:
   - "非平稳鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/ellipsoidal_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ellipsoidal Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/ellipsoidal_time_series_forecasting/](https://papernotes.org/ICML2026/time_series/ellipsoidal_time_series_forecasting/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.17370](https://arxiv.org/abs/2505.17370)  
 **代码**: 无  

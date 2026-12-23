@@ -14,8 +14,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/poisoning_attacks_on_llms_require_a_near-constant_number_of_poison_samples/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/poisoning_attacks_on_llms_require_a_near-constant_number_of_poison_samples/](https://papernotes.org/NeurIPS2026/llm_safety/poisoning_attacks_on_llms_require_a_near-constant_number_of_poison_samples/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.07192](https://arxiv.org/abs/2510.07192)  
 **领域**: 大模型安全  

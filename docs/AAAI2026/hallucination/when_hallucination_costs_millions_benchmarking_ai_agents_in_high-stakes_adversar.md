@@ -13,8 +13,12 @@ tags:
   - "幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Hallucination Costs Millions: Benchmarking AI Agents in High-Stakes Adversarial Financial Markets
 
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/](https://papernotes.org/AAAI2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/)  
 **会议**: AAAI 2026  
 **arXiv**: [2510.00332](https://arxiv.org/abs/2510.00332)  
 **代码**: [GitHub](https://github.com/SurfAI-CybertinoLab/CAIA)  

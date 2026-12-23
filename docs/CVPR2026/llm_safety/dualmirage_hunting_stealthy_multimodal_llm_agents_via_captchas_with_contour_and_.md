@@ -13,8 +13,12 @@ tags:
   - "身份暴露"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualMirage: Hunting Stealthy Multimodal LLM Agents via CAPTCHAs with Contour and Adversarial Illusions
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/](https://papernotes.org/CVPR2026/llm_safety/dualmirage_hunting_stealthy_multimodal_llm_agents_via_captchas_with_contour_and_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DualMirage_Hunting_Stealthy_Multimodal_LLM_Agents_via_CAPTCHAs_with_Contour_CVPR_2026_paper.html)  
 **代码**: 无  

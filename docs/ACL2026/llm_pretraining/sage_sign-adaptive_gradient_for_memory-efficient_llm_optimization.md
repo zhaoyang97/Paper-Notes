@@ -13,8 +13,12 @@ tags:
   - "自适应缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/sage_sign-adaptive_gradient_for_memory-efficient_llm_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGE: Sign-Adaptive Gradient for Memory-Efficient LLM Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/sage_sign-adaptive_gradient_for_memory-efficient_llm_optimization/](https://papernotes.org/ACL2026/llm_pretraining/sage_sign-adaptive_gradient_for_memory-efficient_llm_optimization/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.07663](https://arxiv.org/abs/2604.07663)  
 **代码**: [GitHub](https://github.com/naubull2/SAGE-optimizer)  

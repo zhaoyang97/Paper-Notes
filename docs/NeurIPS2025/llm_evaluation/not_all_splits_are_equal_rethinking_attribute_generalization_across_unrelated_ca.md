@@ -14,8 +14,12 @@ tags:
   - "视觉表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/not_all_splits_are_equal_rethinking_attribute_generalization_across_unrelated_ca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Splits Are Equal: Rethinking Attribute Generalization Across Unrelated Categories
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/not_all_splits_are_equal_rethinking_attribute_generalization_across_unrelated_ca/](https://papernotes.org/NeurIPS2025/llm_evaluation/not_all_splits_are_equal_rethinking_attribute_generalization_across_unrelated_ca/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2509.06998](https://arxiv.org/abs/2509.06998)  
 **代码**: 待确认  

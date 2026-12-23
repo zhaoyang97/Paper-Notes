@@ -12,8 +12,12 @@ tags:
   - "目标条件学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/spinning_straw_into_gold_relabeling_llm_agent_trajectories_in_hindsight_for_succ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spinning Straw into Gold: Relabeling LLM Agent Trajectories in Hindsight for Successful Demonstrations
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/spinning_straw_into_gold_relabeling_llm_agent_trajectories_in_hindsight_for_succ/](https://papernotes.org/ICLR2026/llm_agent/spinning_straw_into_gold_relabeling_llm_agent_trajectories_in_hindsight_for_succ/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QNfmqMSR7r](https://openreview.net/forum?id=QNfmqMSR7r)  
 **代码**: 无  

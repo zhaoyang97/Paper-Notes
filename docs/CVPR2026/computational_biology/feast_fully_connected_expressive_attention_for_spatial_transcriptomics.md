@@ -13,8 +13,12 @@ tags:
   - "负向注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/feast_fully_connected_expressive_attention_for_spatial_transcriptomics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FEAST: Fully Connected Expressive Attention for Spatial Transcriptomics
 
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/feast_fully_connected_expressive_attention_for_spatial_transcriptomics/](https://papernotes.org/CVPR2026/computational_biology/feast_fully_connected_expressive_attention_for_spatial_transcriptomics/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_FEAST_Fully_Connected_Expressive_Attention_for_Spatial_Transcriptomics_CVPR_2026_paper.html)  
 **代码**: https://github.com/starforTJ/FEAST  

@@ -15,8 +15,12 @@ tags:
   - "测试时强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mirage_or_method_how_modeltask_alignment_induces_divergent_rl_conclusions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mirage or Method? How Model–Task Alignment Induces Divergent RL Conclusions
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mirage_or_method_how_modeltask_alignment_induces_divergent_rl_conclusions/](https://papernotes.org/ICLR2026/reinforcement_learning/mirage_or_method_how_modeltask_alignment_induces_divergent_rl_conclusions/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5wmetrh9cn](https://openreview.net/forum?id=5wmetrh9cn)  
 **代码**: [https://github.com/hkust-nlp/model-task-align-rl](https://github.com/hkust-nlp/model-task-align-rl)  

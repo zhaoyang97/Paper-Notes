@@ -13,8 +13,12 @@ tags:
   - "自训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/depth_stereo/enhancing_generalization_of_depth_estimation_foundation_model_via_weakly-supervi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Generalization of Depth Estimation Foundation Model via Weakly-Supervised Adaptation with Regularization
 
+**网页版**: [https://papernotes.org/AAAI2026/depth_stereo/enhancing_generalization_of_depth_estimation_foundation_model_via_weakly-supervi/](https://papernotes.org/AAAI2026/depth_stereo/enhancing_generalization_of_depth_estimation_foundation_model_via_weakly-supervi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14238](https://arxiv.org/abs/2511.14238)  
 **代码**: 无  

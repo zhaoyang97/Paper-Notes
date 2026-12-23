@@ -13,8 +13,12 @@ tags:
   - "3D重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/gs-occ3d_scaling_vision-only_occupancy_reconstruction_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GS-Occ3D: Scaling Vision-only Occupancy Reconstruction with Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/gs-occ3d_scaling_vision-only_occupancy_reconstruction_with_gaussian_splatting/](https://papernotes.org/ICCV2025/autonomous_driving/gs-occ3d_scaling_vision-only_occupancy_reconstruction_with_gaussian_splatting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.19451](https://arxiv.org/abs/2507.19451)  
 **代码**: [项目主页](https://github.com/baijunye/GS-Occ3D)  

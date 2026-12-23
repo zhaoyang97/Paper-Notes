@@ -14,8 +14,12 @@ tags:
   - "计算复杂性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/the_complexity_of_finding_local_optima_in_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Complexity of Finding Local Optima in Contrastive Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/the_complexity_of_finding_local_optima_in_contrastive_learning/](https://papernotes.org/NeurIPS2025/self_supervised/the_complexity_of_finding_local_optima_in_contrastive_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16898](https://arxiv.org/abs/2509.16898)  
 **代码**: 有（supplementary）  

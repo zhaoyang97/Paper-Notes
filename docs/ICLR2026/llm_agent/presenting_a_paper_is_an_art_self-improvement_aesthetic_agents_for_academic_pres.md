@@ -13,8 +13,12 @@ tags:
   - "自改进"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/presenting_a_paper_is_an_art_self-improvement_aesthetic_agents_for_academic_pres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Presenting a Paper is an Art: Self-Improvement Aesthetic Agents for Academic Presentations
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/presenting_a_paper_is_an_art_self-improvement_aesthetic_agents_for_academic_pres/](https://papernotes.org/ICLR2026/llm_agent/presenting_a_paper_is_an_art_self-improvement_aesthetic_agents_for_academic_pres/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8NXCwNjFNR](https://openreview.net/forum?id=8NXCwNjFNR)  
 **项目页**: [https://evopresent.github.io/](https://evopresent.github.io/)  

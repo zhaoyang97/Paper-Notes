@@ -13,8 +13,12 @@ tags:
   - "self-taught reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/self_taught_agentic_long_ctx/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Taught Agentic Long-Context Understanding
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/self_taught_agentic_long_ctx/](https://papernotes.org/ACL2025/llm_agent/self_taught_agentic_long_ctx/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.15920](https://arxiv.org/abs/2502.15920)  
 **代码**: [https://github.com/EvanZhuang/AgenticLU](https://github.com/EvanZhuang/AgenticLU)  

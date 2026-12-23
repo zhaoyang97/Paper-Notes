@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/critiq_mining_data_quality_criteria_from_human_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CritiQ: Mining Data Quality Criteria from Human Preferences
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/critiq_mining_data_quality_criteria_from_human_preferences/](https://papernotes.org/ACL2025/llm_pretraining/critiq_mining_data_quality_criteria_from_human_preferences/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.19279](https://arxiv.org/abs/2502.19279)  
 **代码**: [https://github.com/KYLN24/CritiQ](https://github.com/KYLN24/CritiQ)  

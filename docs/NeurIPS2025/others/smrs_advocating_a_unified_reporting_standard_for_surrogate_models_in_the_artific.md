@@ -12,8 +12,12 @@ tags:
   - "跨领域标准化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/smrs_advocating_a_unified_reporting_standard_for_surrogate_models_in_the_artific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMRS: Advocating a Unified Reporting Standard for Surrogate Models in the Artificial Intelligence Era
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/smrs_advocating_a_unified_reporting_standard_for_surrogate_models_in_the_artific/](https://papernotes.org/NeurIPS2025/others/smrs_advocating_a_unified_reporting_standard_for_surrogate_models_in_the_artific/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.06753](https://arxiv.org/abs/2502.06753)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "VLM 引导搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/promptminer_black-box_prompt_stealing_against_text-to-image_generative_models_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PROMPTMINER: Black-Box Prompt Stealing against Text-to-Image Generative Models via Reinforcement Learning and VLM-Guided Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/promptminer_black-box_prompt_stealing_against_text-to-image_generative_models_vi/](https://papernotes.org/CVPR2026/llm_safety/promptminer_black-box_prompt_stealing_against_text-to-image_generative_models_vi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PROMPTMINER_Black-Box_Prompt_Stealing_against_Text-to-Image_Generative_Models_via_Reinforcement_CVPR_2026_paper.html)  
 **代码**: https://github.com/aaFrostnova/PromptMiner  

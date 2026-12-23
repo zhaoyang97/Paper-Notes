@@ -13,8 +13,12 @@ tags:
   - "源知识保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/mitigating_catastrophic_forgetting_in_target_language_adaptation_of_llms_via_sou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/mitigating_catastrophic_forgetting_in_target_language_adaptation_of_llms_via_sou/](https://papernotes.org/ACL2026/multilingual_mt/mitigating_catastrophic_forgetting_in_target_language_adaptation_of_llms_via_sou/)  
 **会议**: ACL 2026  
 **arXiv**: [2512.04844](https://arxiv.org/abs/2512.04844)  
 **代码**: [GitHub](https://github.com/gucci-j/ssu)  

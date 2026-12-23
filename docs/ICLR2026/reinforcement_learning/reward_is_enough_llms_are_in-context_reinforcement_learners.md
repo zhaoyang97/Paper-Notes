@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reward_is_enough_llms_are_in-context_reinforcement_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward is Enough: LLMs are In-Context Reinforcement Learners
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reward_is_enough_llms_are_in-context_reinforcement_learners/](https://papernotes.org/ICLR2026/reinforcement_learning/reward_is_enough_llms_are_in-context_reinforcement_learners/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=keCXNHOe4W](https://openreview.net/forum?id=keCXNHOe4W)  
 **代码**: 无  

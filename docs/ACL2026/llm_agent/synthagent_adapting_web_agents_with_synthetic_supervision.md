@@ -13,8 +13,12 @@ tags:
   - "轨迹质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/synthagent_adapting_web_agents_with_synthetic_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynthAgent: Adapting Web Agents with Synthetic Supervision
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/synthagent_adapting_web_agents_with_synthetic_supervision/](https://papernotes.org/ACL2026/llm_agent/synthagent_adapting_web_agents_with_synthetic_supervision/)  
 **会议**: ACL 2026  
 **arXiv**: [2511.06101](https://arxiv.org/abs/2511.06101)  
 **代码**: [GitHub](https://github.com/aiming-lab/SynthAgent)  

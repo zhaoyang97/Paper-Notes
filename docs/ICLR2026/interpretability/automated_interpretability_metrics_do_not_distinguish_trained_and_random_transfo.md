@@ -13,8 +13,12 @@ tags:
   - "评测指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/automated_interpretability_metrics_do_not_distinguish_trained_and_random_transfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Interpretability Metrics Do Not Distinguish Trained and Random Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/automated_interpretability_metrics_do_not_distinguish_trained_and_random_transfo/](https://papernotes.org/ICLR2026/interpretability/automated_interpretability_metrics_do_not_distinguish_trained_and_random_transfo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=USyGD0eUod](https://openreview.net/forum?id=USyGD0eUod)  
 **代码**: 待确认  

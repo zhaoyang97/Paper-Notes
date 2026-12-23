@@ -13,8 +13,12 @@ tags:
   - "时间复用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/event_fields_capturing_light_fields_at_high_speed_resolution_and_dynamic_range/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event Fields: Capturing Light Fields at High Speed, Resolution, and Dynamic Range
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/event_fields_capturing_light_fields_at_high_speed_resolution_and_dynamic_range/](https://papernotes.org/CVPR2025/3d_reconstruction/event_fields_capturing_light_fields_at_high_speed_resolution_and_dynamic_range/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06191](https://arxiv.org/abs/2412.06191)  
 **代码**: 有（开源模拟器、数据和处理代码）  

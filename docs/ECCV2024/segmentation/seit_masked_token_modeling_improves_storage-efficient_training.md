@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/seit_masked_token_modeling_improves_storage-efficient_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeiT++: Masked Token Modeling Improves Storage-Efficient Training
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/seit_masked_token_modeling_improves_storage-efficient_training/](https://papernotes.org/ECCV2024/segmentation/seit_masked_token_modeling_improves_storage-efficient_training/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.10105](https://arxiv.org/abs/2312.10105)  
 **代码**: 有 ([https://github.com/naver-ai/seit](https://github.com/naver-ai/seit))  

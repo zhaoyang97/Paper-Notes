@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/when_less_language_is_more_language-reasoning_disentanglement_makes_llms_better_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Less Language is More: Language-Reasoning Disentanglement Makes LLMs Better Multilingual Reasoners
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/when_less_language_is_more_language-reasoning_disentanglement_makes_llms_better_/](https://papernotes.org/NeurIPS2025/reinforcement_learning/when_less_language_is_more_language-reasoning_disentanglement_makes_llms_better_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15257](https://arxiv.org/abs/2505.15257)  
 **代码**: [GitHub](https://github.com/MuyuenLP/Language-Reasoning-Disentangle)  

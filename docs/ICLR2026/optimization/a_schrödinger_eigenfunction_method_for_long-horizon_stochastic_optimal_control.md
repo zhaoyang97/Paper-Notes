@@ -13,8 +13,12 @@ tags:
   - "长程规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/a_schrödinger_eigenfunction_method_for_long-horizon_stochastic_optimal_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Schrödinger Eigenfunction Method for Long-Horizon Stochastic Optimal Control
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/a_schrödinger_eigenfunction_method_for_long-horizon_stochastic_optimal_control/](https://papernotes.org/ICLR2026/optimization/a_schrödinger_eigenfunction_method_for_long-horizon_stochastic_optimal_control/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lcEw5NcSij](https://openreview.net/forum?id=lcEw5NcSij)  
 **代码**: 待确认  

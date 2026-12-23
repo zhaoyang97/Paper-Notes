@@ -13,8 +13,12 @@ tags:
   - "偏好混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sail_self-amplified_iterative_learning_for_diffusion_model_alignment_with_minima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAIL: Self-Amplified Iterative Learning for Diffusion Model Alignment with Minimal Human Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sail_self-amplified_iterative_learning_for_diffusion_model_alignment_with_minima/](https://papernotes.org/ICLR2026/image_generation/sail_self-amplified_iterative_learning_for_diffusion_model_alignment_with_minima/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wKdg1DDOrW](https://openreview.net/forum?id=wKdg1DDOrW)  
 **代码**: 无  

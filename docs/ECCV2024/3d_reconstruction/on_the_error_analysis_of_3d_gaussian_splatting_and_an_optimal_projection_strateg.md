@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Error Analysis of 3D Gaussian Splatting and an Optimal Projection Strategy
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/](https://papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/)  
 **会议**: ECCV 2024  
 **arXiv**: [2402.00752](https://arxiv.org/abs/2402.00752)  
 **代码**: [https://letianhuang.github.io/op43dgs/](https://letianhuang.github.io/op43dgs/)  

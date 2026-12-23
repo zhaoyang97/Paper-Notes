@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/langmark_a_multilingual_dataset_for_automatic_post-editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangMark: A Multilingual Dataset for Automatic Post-Editing
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/langmark_a_multilingual_dataset_for_automatic_post-editing/](https://papernotes.org/ACL2025/multilingual_mt/langmark_a_multilingual_dataset_for_automatic_post-editing/)  
 **会议**: ACL 2025  
 **arXiv**: [2511.17153](https://arxiv.org/abs/2511.17153)  
 **代码**: 无（数据集发布于 [Zenodo](https://zenodo.org/records/15553365)）  

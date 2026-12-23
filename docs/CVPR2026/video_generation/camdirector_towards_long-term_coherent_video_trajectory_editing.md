@@ -13,8 +13,12 @@ tags:
   - "长视频一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/camdirector_towards_long-term_coherent_video_trajectory_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CamDirector: Towards Long-Term Coherent Video Trajectory Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/camdirector_towards_long-term_coherent_video_trajectory_editing/](https://papernotes.org/CVPR2026/video_generation/camdirector_towards_long-term_coherent_video_trajectory_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_CamDirector_Towards_Long-Term_Coherent_Video_Trajectory_Editing_CVPR_2026_paper.html)  
 **代码**: 无  

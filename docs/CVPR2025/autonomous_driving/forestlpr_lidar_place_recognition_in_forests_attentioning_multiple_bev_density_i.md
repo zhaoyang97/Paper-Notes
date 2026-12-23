@@ -14,8 +14,12 @@ tags:
   - "旋转不变性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/forestlpr_lidar_place_recognition_in_forests_attentioning_multiple_bev_density_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForestLPR: LiDAR Place Recognition in Forests Attentioning Multiple BEV Density Images
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/forestlpr_lidar_place_recognition_in_forests_attentioning_multiple_bev_density_i/](https://papernotes.org/CVPR2025/autonomous_driving/forestlpr_lidar_place_recognition_in_forests_attentioning_multiple_bev_density_i/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.04475](https://arxiv.org/abs/2503.04475)  
 **代码**: [shenyanqing1105/ForestLPR-CVPR2025](https://github.com/shenyanqing1105/ForestLPR-CVPR2025)  

@@ -13,8 +13,12 @@ tags:
   - "视频深度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V-DPM: 4D Video Reconstruction with Dynamic Point Maps
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/](https://papernotes.org/CVPR2026/3d_reconstruction/v-dpm_4d_video_reconstruction_with_dynamic_point_maps/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sucar_V-DPM_4D_Video_Reconstruction_with_Dynamic_Point_Maps_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  

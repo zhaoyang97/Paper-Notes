@@ -13,8 +13,12 @@ tags:
   - "视觉语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/saqn_semantic-based_adaptive_query_network_for_3d_referring_expression_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAQN: Semantic-based Adaptive Query Network for 3D Referring Expression Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/saqn_semantic-based_adaptive_query_network_for_3d_referring_expression_segmentat/](https://papernotes.org/CVPR2026/3d_understanding/saqn_semantic-based_adaptive_query_network_for_3d_referring_expression_segmentat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SAQN_Semantic-based_Adaptive_Query_Network_for_3D_Referring_Expression_Segmentation_CVPR_2026_paper.html)  
 **代码**: 无  

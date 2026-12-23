@@ -13,8 +13,12 @@ tags:
   - "multiple kernel learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/kernel_learning_with_adversarial_features_numerical_efficiency_and_adaptive_regu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kernel Learning with Adversarial Features: Numerical Efficiency and Adaptive Regularization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/kernel_learning_with_adversarial_features_numerical_efficiency_and_adaptive_regu/](https://papernotes.org/NeurIPS2025/optimization/kernel_learning_with_adversarial_features_numerical_efficiency_and_adaptive_regu/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20883](https://arxiv.org/abs/2510.20883)  
 **代码**: [antonior92/adversarial_training_kernel](https://github.com/antonior92/adversarial_training_kernel)  

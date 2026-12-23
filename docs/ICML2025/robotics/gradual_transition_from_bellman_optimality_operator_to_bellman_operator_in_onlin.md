@@ -14,8 +14,12 @@ tags:
   - "连续动作空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/gradual_transition_from_bellman_optimality_operator_to_bellman_operator_in_onlin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradual Transition from Bellman Optimality Operator to Bellman Operator in Online Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2025/robotics/gradual_transition_from_bellman_optimality_operator_to_bellman_operator_in_onlin/](https://papernotes.org/ICML2025/robotics/gradual_transition_from_bellman_optimality_operator_to_bellman_operator_in_onlin/)  
 **会议**: ICML2025  
 **arXiv**: [2506.05968](https://arxiv.org/abs/2506.05968)  
 **作者**: Motoki Omura, Kazuki Ota, Takayuki Osa, Yusuke Mukuta, Tatsuya Harada (东京大学)

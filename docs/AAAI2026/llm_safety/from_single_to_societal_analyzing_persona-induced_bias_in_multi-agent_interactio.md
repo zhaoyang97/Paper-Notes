@@ -13,8 +13,12 @@ tags:
   - "社会身份理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/from_single_to_societal_analyzing_persona-induced_bias_in_multi-agent_interactio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Single to Societal: Analyzing Persona-Induced Bias in Multi-Agent Interactions
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/from_single_to_societal_analyzing_persona-induced_bias_in_multi-agent_interactio/](https://papernotes.org/AAAI2026/llm_safety/from_single_to_societal_analyzing_persona-induced_bias_in_multi-agent_interactio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11789](https://arxiv.org/abs/2511.11789)  
 **代码**: [https://github.com/Jiayi-LizzZ/Persona-Induced-Bias-in-MAS](https://github.com/Jiayi-LizzZ/Persona-Induced-Bias-in-MAS)  

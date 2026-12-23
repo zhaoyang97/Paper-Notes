@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/adaptive_dual_reasoner_large_reasoning_models_can_think_efficiently_by_hybrid_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Dual Reasoner: Large Reasoning Models Can Think Efficiently by Hybrid Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/adaptive_dual_reasoner_large_reasoning_models_can_think_efficiently_by_hybrid_re/](https://papernotes.org/NeurIPS2025/llm_reasoning/adaptive_dual_reasoner_large_reasoning_models_can_think_efficiently_by_hybrid_re/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10207](https://arxiv.org/abs/2510.10207)  
 **代码**: 无（腾讯优图实验室）  

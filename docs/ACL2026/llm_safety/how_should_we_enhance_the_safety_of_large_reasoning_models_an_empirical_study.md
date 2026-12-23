@@ -13,8 +13,12 @@ tags:
   - "短推理链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/how_should_we_enhance_the_safety_of_large_reasoning_models_an_empirical_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Should We Enhance the Safety of Large Reasoning Models: An Empirical Study
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/how_should_we_enhance_the_safety_of_large_reasoning_models_an_empirical_study/](https://papernotes.org/ACL2026/llm_safety/how_should_we_enhance_the_safety_of_large_reasoning_models_an_empirical_study/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.15404](https://arxiv.org/abs/2505.15404)  
 **代码**: [GitHub](https://github.com/thu-coai/LRM-Safety-Study)  

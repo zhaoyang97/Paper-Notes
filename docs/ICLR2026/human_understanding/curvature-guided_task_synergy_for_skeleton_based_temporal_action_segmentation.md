@@ -13,8 +13,12 @@ tags:
   - "边界定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/curvature-guided_task_synergy_for_skeleton_based_temporal_action_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curvature-Guided Task Synergy for Skeleton based Temporal Action Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/curvature-guided_task_synergy_for_skeleton_based_temporal_action_segmentation/](https://papernotes.org/ICLR2026/human_understanding/curvature-guided_task_synergy_for_skeleton_based_temporal_action_segmentation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Vgh30npuN3](https://openreview.net/forum?id=Vgh30npuN3)  
 **代码**: 待确认  

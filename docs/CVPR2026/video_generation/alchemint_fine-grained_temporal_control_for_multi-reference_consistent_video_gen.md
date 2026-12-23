@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/alchemint_fine-grained_temporal_control_for_multi-reference_consistent_video_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlcheMinT: Fine-grained Temporal Control for Multi-Reference Consistent Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/alchemint_fine-grained_temporal_control_for_multi-reference_consistent_video_gen/](https://papernotes.org/CVPR2026/video_generation/alchemint_fine-grained_temporal_control_for_multi-reference_consistent_video_gen/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Girish_AlcheMinT_Fine-grained_Temporal_Control_for_Multi-Reference_Consistent_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://snap-research.github.io/Video-AlcheMinT）  

@@ -13,8 +13,12 @@ tags:
   - "RAG 友好遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/forget_to_know_remember_to_use_context-aware_unlearning_for_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forget to Know, Remember to Use: Context-Aware Unlearning for Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/forget_to_know_remember_to_use_context-aware_unlearning_for_large_language_model/](https://papernotes.org/ICML2026/llm_safety/forget_to_know_remember_to_use_context-aware_unlearning_for_large_language_model/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.17620](https://arxiv.org/abs/2510.17620)  
 **代码**: 未公开  

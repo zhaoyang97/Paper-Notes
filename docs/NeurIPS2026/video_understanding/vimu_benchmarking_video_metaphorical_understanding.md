@@ -13,8 +13,12 @@ tags:
   - "无提示评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViMU: Benchmarking Video Metaphorical Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/](https://papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14607](https://arxiv.org/abs/2605.14607)  
 **论文**: [https://arxiv.org/abs/2605.14607](https://arxiv.org/abs/2605.14607)  

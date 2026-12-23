@@ -13,8 +13,12 @@ tags:
   - "模型部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/nvila_efficient_frontier_visual_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NVILA: Efficient Frontier Visual Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/nvila_efficient_frontier_visual_language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/nvila_efficient_frontier_visual_language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04468](https://arxiv.org/abs/2412.04468)  
 **代码**: [https://github.com/NVlabs/NVILA](https://github.com/NVlabs/NVILA)  

@@ -13,8 +13,12 @@ tags:
   - "Trellis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Circular-DPO: Aligning Multi-Stage 3D Generative Models via Preference Feedback Loop
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/](https://papernotes.org/CVPR2026/3d_generation/circular-dpo_aligning_multi-stage_3d_generative_models_via_preference_feedback_l/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Circular-DPO_Aligning_Multi-Stage_3D_Generative_Models_via_Preference_Feedback_Loop_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  

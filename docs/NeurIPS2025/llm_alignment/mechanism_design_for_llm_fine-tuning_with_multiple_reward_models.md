@@ -13,8 +13,12 @@ tags:
   - "incentive compatibility"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/mechanism_design_for_llm_fine-tuning_with_multiple_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanism Design for LLM Fine-tuning with Multiple Reward Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/mechanism_design_for_llm_fine-tuning_with_multiple_reward_models/](https://papernotes.org/NeurIPS2025/llm_alignment/mechanism_design_for_llm_fine-tuning_with_multiple_reward_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2405.16276](https://arxiv.org/abs/2405.16276)  
 **代码**: 无  

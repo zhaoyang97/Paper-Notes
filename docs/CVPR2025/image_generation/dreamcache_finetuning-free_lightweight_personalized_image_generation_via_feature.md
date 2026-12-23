@@ -13,8 +13,12 @@ tags:
   - "轻量适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dreamcache_finetuning-free_lightweight_personalized_image_generation_via_feature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamCache: Finetuning-Free Lightweight Personalized Image Generation via Feature Caching
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dreamcache_finetuning-free_lightweight_personalized_image_generation_via_feature/](https://papernotes.org/CVPR2025/image_generation/dreamcache_finetuning-free_lightweight_personalized_image_generation_via_feature/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17786](https://arxiv.org/abs/2411.17786)  
 **代码**: 有（项目页）  

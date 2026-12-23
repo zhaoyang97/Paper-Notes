@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/robotics/hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-aware MoILE: Hierarchical-Task-Aware Multi-modal Mixture of Incremental LoRA Experts for Embodied Continual Learning
 
+**网页版**: [https://papernotes.org/ACL2025/robotics/hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo/](https://papernotes.org/ACL2025/robotics/hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04595](https://arxiv.org/abs/2506.04595)  
 **代码**: 无  

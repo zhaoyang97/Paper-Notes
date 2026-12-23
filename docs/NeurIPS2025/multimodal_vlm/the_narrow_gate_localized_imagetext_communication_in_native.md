@@ -13,8 +13,12 @@ tags:
   - "activation patching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/the_narrow_gate_localized_imagetext_communication_in_native/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Narrow Gate: Localized Image-Text Communication in Native Multimodal Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/the_narrow_gate_localized_imagetext_communication_in_native/](https://papernotes.org/NeurIPS2025/multimodal_vlm/the_narrow_gate_localized_imagetext_communication_in_native/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.06646](https://arxiv.org/abs/2412.06646)  
 **代码**: [https://ritareasciencepark.github.io/Narrow-gate](https://ritareasciencepark.github.io/Narrow-gate)  

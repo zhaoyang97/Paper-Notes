@@ -7,7 +7,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/culture_is_not_trivia_sociocultural_theory_for_cultural_nlp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Culture is Not Trivia: Sociocultural Theory for Cultural NLP
+
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/culture_is_not_trivia_sociocultural_theory_for_cultural_nlp/](https://papernotes.org/ACL2025/llm_nlp/culture_is_not_trivia_sociocultural_theory_for_cultural_nlp/)  
 
 | 会议 | arXiv | 代码 | 领域 | 关键词 |
 |------|-------|------|------|--------|

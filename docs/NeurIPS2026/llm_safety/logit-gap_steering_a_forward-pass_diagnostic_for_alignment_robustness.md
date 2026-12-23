@@ -13,8 +13,12 @@ tags:
   - "无梯度攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/logit-gap_steering_a_forward-pass_diagnostic_for_alignment_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Logit-Gap Steering: A Forward-Pass Diagnostic for Alignment Robustness
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/logit-gap_steering_a_forward-pass_diagnostic_for_alignment_robustness/](https://papernotes.org/NeurIPS2026/llm_safety/logit-gap_steering_a_forward-pass_diagnostic_for_alignment_robustness/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2506.24056](https://arxiv.org/abs/2506.24056)  
 **代码**: [https://github.com/](https://github.com/)  

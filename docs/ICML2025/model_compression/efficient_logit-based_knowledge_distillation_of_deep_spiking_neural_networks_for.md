@@ -13,8 +13,12 @@ tags:
   - "自蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/efficient_logit-based_knowledge_distillation_of_deep_spiking_neural_networks_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Logit-based Knowledge Distillation of Deep Spiking Neural Networks for Full-Range Timestep Deployment
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/efficient_logit-based_knowledge_distillation_of_deep_spiking_neural_networks_for/](https://papernotes.org/ICML2025/model_compression/efficient_logit-based_knowledge_distillation_of_deep_spiking_neural_networks_for/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.15925](https://arxiv.org/abs/2501.15925)  
 **代码**: [GitHub](https://github.com/Intelli-Chip-Lab/snn_temporal_decoupling_distillation)  

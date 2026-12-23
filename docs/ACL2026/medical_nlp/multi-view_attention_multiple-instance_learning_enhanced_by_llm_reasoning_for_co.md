@@ -13,8 +13,12 @@ tags:
   - "门控注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/multi-view_attention_multiple-instance_learning_enhanced_by_llm_reasoning_for_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-View Attention Multiple-Instance Learning Enhanced by LLM Reasoning for Cognitive Distortion Detection
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/multi-view_attention_multiple-instance_learning_enhanced_by_llm_reasoning_for_co/](https://papernotes.org/ACL2026/medical_nlp/multi-view_attention_multiple-instance_learning_enhanced_by_llm_reasoning_for_co/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.17292](https://arxiv.org/abs/2509.17292)  
 **代码**: [GitHub](https://github.com/cocoboldongle/MVACD)  

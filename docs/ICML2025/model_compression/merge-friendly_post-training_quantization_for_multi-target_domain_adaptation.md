@@ -13,8 +13,12 @@ tags:
   - "Hessian regularization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/merge-friendly_post-training_quantization_for_multi-target_domain_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Merge-Friendly Post-Training Quantization for Multi-Target Domain Adaptation
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/merge-friendly_post-training_quantization_for_multi-target_domain_adaptation/](https://papernotes.org/ICML2025/model_compression/merge-friendly_post-training_quantization_for_multi-target_domain_adaptation/)  
 **会议**: ICML 2025  
 **作者**: Juncheol Shin, Minsang Seok, Seonggon Kim, Eunhyeok Park  
 **arXiv**: [2505.23651](https://arxiv.org/abs/2505.23651)  

@@ -13,8 +13,12 @@ tags:
   - "免训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/sink-token-aware_pruning_for_fine-grained_video_understanding_in_efficient_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sink-Token-Aware Pruning for Fine-Grained Video Understanding in Efficient Video LLMs
 
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/sink-token-aware_pruning_for_fine-grained_video_understanding_in_efficient_video/](https://papernotes.org/ECCV2026/video_understanding/sink-token-aware_pruning_for_fine-grained_video_understanding_in_efficient_video/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.20937](https://arxiv.org/abs/2604.20937)  
 **代码**: [https://github.com/rlqja1107/SToP](https://github.com/rlqja1107/SToP)  

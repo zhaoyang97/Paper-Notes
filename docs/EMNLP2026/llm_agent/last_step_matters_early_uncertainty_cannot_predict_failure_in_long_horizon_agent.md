@@ -13,8 +13,12 @@ tags:
   - "长程推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/last_step_matters_early_uncertainty_cannot_predict_failure_in_long_horizon_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Last Step Matters: Early Uncertainty Cannot Predict Failure in Long-Horizon Agent Tasks
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/last_step_matters_early_uncertainty_cannot_predict_failure_in_long_horizon_agent/](https://papernotes.org/EMNLP2026/llm_agent/last_step_matters_early_uncertainty_cannot_predict_failure_in_long_horizon_agent/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.475/)  
 **领域**: 大模型智能体  

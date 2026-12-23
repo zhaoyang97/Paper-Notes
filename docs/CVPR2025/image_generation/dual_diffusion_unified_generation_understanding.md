@@ -13,8 +13,12 @@ tags:
   - "视觉问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dual_diffusion_unified_generation_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Diffusion for Unified Image Generation and Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dual_diffusion_unified_generation_understanding/](https://papernotes.org/CVPR2025/image_generation/dual_diffusion_unified_generation_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.00289](https://arxiv.org/abs/2501.00289)  
 **代码**: 无  

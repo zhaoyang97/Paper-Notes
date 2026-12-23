@@ -13,8 +13,12 @@ tags:
   - "Putnam竞赛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/putnam-axiom_a_functional_and_static_benchmark_for_measuring_higher_level_mathem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Putnam-AXIOM: A Functional & Static Benchmark for Measuring Higher Level Mathematical Reasoning in LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/putnam-axiom_a_functional_and_static_benchmark_for_measuring_higher_level_mathem/](https://papernotes.org/ICML2025/llm_reasoning/putnam-axiom_a_functional_and_static_benchmark_for_measuring_higher_level_mathem/)  
 **会议**: ICML2025  
 **arXiv**: [2508.08292](https://arxiv.org/abs/2508.08292)  
 **代码**: [brando90/putnam-axiom](https://github.com/brando90/putnam-axiom)  

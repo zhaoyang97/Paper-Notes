@@ -13,8 +13,12 @@ tags:
   - "MCP 安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/securing_computer-use_agents_against_branch_steering_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Securing Computer-Use Agents Against Branch Steering Attacks
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/securing_computer-use_agents_against_branch_steering_attacks/](https://papernotes.org/ICLR2027/llm_safety/securing_computer-use_agents_against_branch_steering_attacks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.03089](https://arxiv.org/abs/2610.03089)  
 **OpenReview**: [https://openreview.net/forum?id=BReqQMFlJb](https://openreview.net/forum?id=BReqQMFlJb)  

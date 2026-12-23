@@ -13,8 +13,12 @@ tags:
   - "泛化检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/contamination_detection_for_vlms_using_multimodal_semantic_perturbations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contamination Detection for VLMs Using Multi-Modal Semantic Perturbations
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/contamination_detection_for_vlms_using_multimodal_semantic_perturbations/](https://papernotes.org/ICLR2026/llm_evaluation/contamination_detection_for_vlms_using_multimodal_semantic_perturbations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gk6OC3XIZW](https://openreview.net/forum?id=gk6OC3XIZW)  
 **代码**: https://github.com/jadenpark0/mm-perturb （有）  

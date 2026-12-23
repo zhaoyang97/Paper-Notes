@@ -13,8 +13,12 @@ tags:
   - "图像编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/reconstruction_alignment_improves_unified_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstruction Alignment Improves Unified Multimodal Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/reconstruction_alignment_improves_unified_multimodal_models/](https://papernotes.org/ICLR2026/multimodal_vlm/reconstruction_alignment_improves_unified_multimodal_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ppQWp8yrm7](https://openreview.net/forum?id=ppQWp8yrm7)  
 **论文**: [Project Page](https://reconstruction-alignment.github.io/)  

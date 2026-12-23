@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/dicart_advancing_category-level_articulated_object_pose_estimation_in_discrete_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DICArt: Advancing Category-level Articulated Object Pose Estimation in Discrete State-Spaces
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/dicart_advancing_category-level_articulated_object_pose_estimation_in_discrete_s/](https://papernotes.org/CVPR2026/3d_understanding/dicart_advancing_category-level_articulated_object_pose_estimation_in_discrete_s/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_DICArt_Advancing_Category-level_Articulated_Object_Pose_Estimation_in_Discrete_State-Spaces_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://sites.google.com/view/dicartpub)（仅项目页，暂未见开源代码）  

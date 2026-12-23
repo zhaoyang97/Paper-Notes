@@ -13,8 +13,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/controllable_and_expressive_one-shot_video_head_swapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable and Expressive One-Shot Video Head Swapping
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/controllable_and_expressive_one-shot_video_head_swapping/](https://papernotes.org/ICCV2025/human_understanding/controllable_and_expressive_one-shot_video_head_swapping/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.16852](https://arxiv.org/abs/2506.16852)  
 **代码**: [https://humanaigc.github.io/SwapAnyHead/](https://humanaigc.github.io/SwapAnyHead/)  

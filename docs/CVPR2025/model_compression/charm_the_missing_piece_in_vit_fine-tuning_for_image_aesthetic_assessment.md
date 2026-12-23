@@ -7,8 +7,12 @@ tags: [image-aesthetics, vit, token-reduction, multi-scale, efficient-inference]
 arxiv: "2504.02522"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/charm_the_missing_piece_in_vit_fine-tuning_for_image_aesthetic_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Charm: The Missing Piece in ViT Fine-Tuning for Image Aesthetic Assessment
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/charm_the_missing_piece_in_vit_fine-tuning_for_image_aesthetic_assessment/](https://papernotes.org/CVPR2025/model_compression/charm_the_missing_piece_in_vit_fine-tuning_for_image_aesthetic_assessment/)  
 **作者**: Fatemeh Behrad, Farzad Khorasani 等  
 **机构**: KU Leuven  
 **会议**: CVPR 2025  

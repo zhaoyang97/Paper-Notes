@@ -13,8 +13,12 @@ tags:
   - "参数初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/qwha_quantization-aware_walsh-hadamard_adaptation_for_parameter-efficient_fine-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QWHA: Quantization-Aware Walsh-Hadamard Adaptation for Parameter-Efficient Fine-Tuning on Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/qwha_quantization-aware_walsh-hadamard_adaptation_for_parameter-efficient_fine-t/](https://papernotes.org/ICLR2026/model_compression/qwha_quantization-aware_walsh-hadamard_adaptation_for_parameter-efficient_fine-t/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QMN4ERDdp4](https://openreview.net/forum?id=QMN4ERDdp4)  
 **代码**: https://github.com/vantaa89/qwha  

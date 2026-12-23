@@ -13,8 +13,12 @@ tags:
   - "检索增强生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/mirage_scaling_test-time_inference_with_parallel_graph-retrieval-augmented_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRAGE: Scaling Test-Time Inference with Parallel Graph-Retrieval-Augmented Reasoning Chains
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/mirage_scaling_test-time_inference_with_parallel_graph-retrieval-augmented_reaso/](https://papernotes.org/AAAI2026/medical_nlp/mirage_scaling_test-time_inference_with_parallel_graph-retrieval-augmented_reaso/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.18260](https://arxiv.org/abs/2508.18260)  
 **代码**: [GitHub](https://github.com/Despacitobei/MIRAGE/)  

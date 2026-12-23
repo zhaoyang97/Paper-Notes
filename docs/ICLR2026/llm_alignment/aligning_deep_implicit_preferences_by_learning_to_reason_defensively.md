@@ -13,8 +13,12 @@ tags:
   - "在线强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/aligning_deep_implicit_preferences_by_learning_to_reason_defensively/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Deep Implicit Preferences by Learning to Reason Defensively
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/aligning_deep_implicit_preferences_by_learning_to_reason_defensively/](https://papernotes.org/ICLR2026/llm_alignment/aligning_deep_implicit_preferences_by_learning_to_reason_defensively/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZA7i5Otjqd](https://openreview.net/forum?id=ZA7i5Otjqd)  
 **代码**: https://DeepPref.github.io/ （数据集）  

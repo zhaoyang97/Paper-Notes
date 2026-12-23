@@ -12,8 +12,12 @@ tags:
   - "残差校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRAFT: Counterfactual-to-Interactive Reinforcement Fine-Tuning for Driving Policies
 
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/](https://papernotes.org/NeurIPS2026/autonomous_driving/craft_counterfactual-to-interactive_reinforcement_fine-tuning_for_driving_polici/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.04470](https://arxiv.org/abs/2605.04470)  
 **OpenReview**: [https://openreview.net/forum?id=jvYypWtfPg](https://openreview.net/forum?id=jvYypWtfPg)  

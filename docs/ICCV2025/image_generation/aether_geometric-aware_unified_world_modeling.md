@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/aether_geometric-aware_unified_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aether: Geometric-Aware Unified World Modeling
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/aether_geometric-aware_unified_world_modeling/](https://papernotes.org/ICCV2025/image_generation/aether_geometric-aware_unified_world_modeling/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.18945](https://arxiv.org/abs/2503.18945)  
 **代码**: [https://github.com/AetherWorld](https://github.com/AetherWorld)  

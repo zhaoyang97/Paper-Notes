@@ -13,8 +13,12 @@ tags:
   - "直播稻(DSR)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/remote_sensing/machine_learning_for_sustainable_rice_production_region-scale_monitoring_of_wate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Machine Learning for Sustainable Rice Production: Region-Scale Monitoring of Water-Saving Practices in Punjab, India
 
+**网页版**: [https://papernotes.org/AAAI2026/remote_sensing/machine_learning_for_sustainable_rice_production_region-scale_monitoring_of_wate/](https://papernotes.org/AAAI2026/remote_sensing/machine_learning_for_sustainable_rice_production_region-scale_monitoring_of_wate/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.08605](https://arxiv.org/abs/2507.08605)  
 **代码**: [GitHub](https://github.com/microsoft/rice-irrigation-mapping-s1s2)  

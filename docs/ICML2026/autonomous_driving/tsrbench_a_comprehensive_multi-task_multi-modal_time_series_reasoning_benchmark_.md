@@ -13,8 +13,12 @@ tags:
   - "scaling law"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/autonomous_driving/tsrbench_a_comprehensive_multi-task_multi-modal_time_series_reasoning_benchmark_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TSRBench: A Comprehensive Multi-task Multi-modal Time Series Reasoning Benchmark for Generalist Models
 
+**网页版**: [https://papernotes.org/ICML2026/autonomous_driving/tsrbench_a_comprehensive_multi-task_multi-modal_time_series_reasoning_benchmark_/](https://papernotes.org/ICML2026/autonomous_driving/tsrbench_a_comprehensive_multi-task_multi-modal_time_series_reasoning_benchmark_/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.18744](https://arxiv.org/abs/2601.18744)  
 **代码**: https://tsrbench.github.io/ (有)  

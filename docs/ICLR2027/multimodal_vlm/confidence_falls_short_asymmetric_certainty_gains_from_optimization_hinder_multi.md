@@ -13,8 +13,12 @@ tags:
   - "正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confidence Falls Short: Asymmetric Certainty Gains from Optimization Hinder Multimodal Classification
 
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/](https://papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.28165](https://arxiv.org/abs/2609.28165)  
 **OpenReview**: [https://openreview.net/forum?id=8k3HVSKemN](https://openreview.net/forum?id=8k3HVSKemN)  

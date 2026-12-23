@@ -13,8 +13,12 @@ tags:
   - "EPDMS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/scaling-aware_data_selection_for_end-to-end_autonomous_driving_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling-Aware Data Selection for End-to-End Autonomous Driving Systems
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/scaling-aware_data_selection_for_end-to-end_autonomous_driving_systems/](https://papernotes.org/CVPR2026/autonomous_driving/scaling-aware_data_selection_for_end-to-end_autonomous_driving_systems/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.08366](https://arxiv.org/abs/2604.08366)  
 **代码**: 无  

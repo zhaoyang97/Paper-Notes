@@ -13,8 +13,12 @@ tags:
   - "时空切片"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit 4D Gaussian Splatting for Fast Motion with Large Inter-Frame Displacements
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/](https://papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MWtXs60n38](https://openreview.net/forum?id=MWtXs60n38)  
 **代码**: 待确认  

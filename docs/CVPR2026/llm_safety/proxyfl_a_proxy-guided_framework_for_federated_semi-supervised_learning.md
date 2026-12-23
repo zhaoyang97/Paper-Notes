@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProxyFL: A Proxy-Guided Framework for Federated Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/](https://papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21078](https://arxiv.org/abs/2602.21078)  
 **代码**: [DuowenC/FSSLlib](https://github.com/DuowenC/FSSLlib)  

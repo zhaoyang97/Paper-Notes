@@ -13,8 +13,12 @@ tags:
   - "上下文启动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/](https://papernotes.org/NeurIPS2026/llm_nlp/rethinking_psychometric_evaluation_of_llms_when_and_why_self-reports_predict_beh/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.12730](https://arxiv.org/abs/2606.12730)  
 **论文**: [https://arxiv.org/abs/2606.12730](https://arxiv.org/abs/2606.12730)  

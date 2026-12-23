@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Stable Federated Continual Test-Time Adaptation in Wild World
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/](https://papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Towards_Stable_Federated_Continual_Test-Time_Adaptation_in_Wild_World_CVPR_2026_paper.html)  
 **代码**: https://github.com/LiwenWang919/BPFedCTTA  

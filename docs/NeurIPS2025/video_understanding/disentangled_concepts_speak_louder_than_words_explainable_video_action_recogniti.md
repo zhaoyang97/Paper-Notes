@@ -13,8 +13,12 @@ tags:
   - "概念发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/disentangled_concepts_speak_louder_than_words_explainable_video_action_recogniti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangled Concepts Speak Louder Than Words: Explainable Video Action Recognition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/disentangled_concepts_speak_louder_than_words_explainable_video_action_recogniti/](https://papernotes.org/NeurIPS2025/video_understanding/disentangled_concepts_speak_louder_than_words_explainable_video_action_recogniti/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2511.03725](https://arxiv.org/abs/2511.03725)  
 **代码**: [有](https://jong980812.github.io/DANCE/)  

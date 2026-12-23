@@ -13,8 +13,12 @@ tags:
   - "纹理补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LumiTex: Towards High-Fidelity PBR Texture Generation with Illumination Context
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/](https://papernotes.org/ICLR2026/3d_generation/lumitex_towards_high-fidelity_pbr_texture_generation_with_illumination_context/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CDwG0Bebfo](https://openreview.net/forum?id=CDwG0Bebfo)  
 **论文**: [https://lumitex.vercel.app](https://lumitex.vercel.app)  

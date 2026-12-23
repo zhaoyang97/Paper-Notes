@@ -13,8 +13,12 @@ tags:
   - "learning dynamics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/the_emergence_of_sparse_attention_impact_of_data_distribution_and_benefits_of_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Emergence of Sparse Attention: Impact of Data Distribution and Benefits of Repetition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/the_emergence_of_sparse_attention_impact_of_data_distribution_and_benefits_of_re/](https://papernotes.org/NeurIPS2025/llm_efficiency/the_emergence_of_sparse_attention_impact_of_data_distribution_and_benefits_of_re/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17863](https://arxiv.org/abs/2505.17863)  
 **代码**: 无  

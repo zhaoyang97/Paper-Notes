@@ -13,8 +13,12 @@ tags:
   - "cell complex"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/differentiable_lifting_for_topological_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Lifting for Topological Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/differentiable_lifting_for_topological_neural_networks/](https://papernotes.org/ICLR2026/graph_learning/differentiable_lifting_for_topological_neural_networks/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eC89CbINIw](https://openreview.net/forum?id=eC89CbINIw)  
 **代码**: https://github.com/JorgeLuizFranco/difflifting  

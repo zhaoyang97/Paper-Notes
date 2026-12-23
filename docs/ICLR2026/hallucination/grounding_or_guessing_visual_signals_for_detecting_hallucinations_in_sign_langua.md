@@ -12,8 +12,12 @@ tags:
   - "可靠性评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/grounding_or_guessing_visual_signals_for_detecting_hallucinations_in_sign_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding or Guessing? Visual Signals for Detecting Hallucinations in Sign Language Translation
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/grounding_or_guessing_visual_signals_for_detecting_hallucinations_in_sign_langua/](https://papernotes.org/ICLR2026/hallucination/grounding_or_guessing_visual_signals_for_detecting_hallucinations_in_sign_langua/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bLFW2T3UHq](https://openreview.net/forum?id=bLFW2T3UHq)  
 **代码**: 待确认  

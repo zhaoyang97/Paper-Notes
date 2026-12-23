@@ -13,8 +13,12 @@ tags:
   - "实例级融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/cooptrack_exploring_end-to-end_learning_for_efficient_cooperative_sequential_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoopTrack: Exploring End-to-End Learning for Efficient Cooperative Sequential Perception
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/cooptrack_exploring_end-to-end_learning_for_efficient_cooperative_sequential_per/](https://papernotes.org/ICCV2025/autonomous_driving/cooptrack_exploring_end-to-end_learning_for_efficient_cooperative_sequential_per/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.19239](https://arxiv.org/abs/2507.19239)  
 **代码**: [GitHub](https://github.com/zhongjiaru/CoopTrack)  

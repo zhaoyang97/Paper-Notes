@@ -13,8 +13,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/influence_malleability_in_linearized_attention_dual_implications_of_non-converge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Influence Malleability in Linearized Attention: Dual Implications of Non-Convergent NTK Dynamics
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/influence_malleability_in_linearized_attention_dual_implications_of_non-converge/](https://papernotes.org/CVPR2025/llm_pretraining/influence_malleability_in_linearized_attention_dual_implications_of_non-converge/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.13085](https://arxiv.org/abs/2603.13085)  
 **代码**: 待确认  

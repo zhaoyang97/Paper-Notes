@@ -13,8 +13,12 @@ tags:
   - "路由矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/c-lora_continual_low-rank_adaptation_for_pre-trained_visual_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-LoRA: Continual Low-Rank Adaptation for Pre-trained Visual Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/c-lora_continual_low-rank_adaptation_for_pre-trained_visual_models/](https://papernotes.org/NeurIPS2026/model_compression/c-lora_continual_low-rank_adaptation_for_pre-trained_visual_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2502.17920](https://arxiv.org/abs/2502.17920)  
 **代码**: [https://github.com/lambor9973/C-LoRA](https://github.com/lambor9973/C-LoRA)  

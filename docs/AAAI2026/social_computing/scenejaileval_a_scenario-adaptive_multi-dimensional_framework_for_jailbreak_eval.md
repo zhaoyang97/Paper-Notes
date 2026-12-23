@@ -13,8 +13,12 @@ tags:
   - "危害量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/social_computing/scenejaileval_a_scenario-adaptive_multi-dimensional_framework_for_jailbreak_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneJailEval: A Scenario-Adaptive Multi-Dimensional Framework for Jailbreak Evaluation
 
+**网页版**: [https://papernotes.org/AAAI2026/social_computing/scenejaileval_a_scenario-adaptive_multi-dimensional_framework_for_jailbreak_eval/](https://papernotes.org/AAAI2026/social_computing/scenejaileval_a_scenario-adaptive_multi-dimensional_framework_for_jailbreak_eval/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.06194](https://arxiv.org/abs/2508.06194)  
 **代码**: [GitHub](https://github.com/FutureSJTU/SceneJailEval)  

@@ -14,8 +14,12 @@ tags:
   - "显存高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fzoo_fast_zeroth-order_optimizer_for_finetuning_large_language_models_towards_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fzoo_fast_zeroth-order_optimizer_for_finetuning_large_language_models_towards_ad/](https://papernotes.org/ICLR2026/optimization/fzoo_fast_zeroth-order_optimizer_for_finetuning_large_language_models_towards_ad/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NMlF3YjS8E](https://openreview.net/forum?id=NMlF3YjS8E)  
 **代码**: [https://github.com/DKmiyan/FZOO](https://github.com/DKmiyan/FZOO)  

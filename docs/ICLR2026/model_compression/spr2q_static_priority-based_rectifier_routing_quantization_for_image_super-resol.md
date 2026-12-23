@@ -13,8 +13,12 @@ tags:
   - "静态路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/spr2q_static_priority-based_rectifier_routing_quantization_for_image_super-resol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPR$^2$Q: Static Priority-based Rectifier Routing Quantization for Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/spr2q_static_priority-based_rectifier_routing_quantization_for_image_super-resol/](https://papernotes.org/ICLR2026/model_compression/spr2q_static_priority-based_rectifier_routing_quantization_for_image_super-resol/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8tDIzHFOx6](https://openreview.net/forum?id=8tDIzHFOx6)  
 **代码**: 无  

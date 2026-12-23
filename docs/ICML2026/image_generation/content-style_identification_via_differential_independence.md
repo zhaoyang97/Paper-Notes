@@ -13,8 +13,12 @@ tags:
   - "identifiability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/content-style_identification_via_differential_independence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Content-Style Identification via Differential Independence
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/content-style_identification_via_differential_independence/](https://papernotes.org/ICML2026/image_generation/content-style_identification_via_differential_independence/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.17827](https://arxiv.org/abs/2605.17827)  
 **代码**: https://github.com/subashtimilsina/CSDI (有)  

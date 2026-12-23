@@ -12,8 +12,12 @@ tags:
   - "retrieval robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/when_should_dense_retrievers_be_updated_in_evolving_corpora_detecting_out-of-dis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Should Dense Retrievers Be Updated in Evolving Corpora? Detecting Out-of-Distribution Corpora Using GradNormIR
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/when_should_dense_retrievers_be_updated_in_evolving_corpora_detecting_out-of-dis/](https://papernotes.org/ACL2025/information_retrieval/when_should_dense_retrievers_be_updated_in_evolving_corpora_detecting_out-of-dis/)  
 **会议/期刊**: ACL 2025  
 **arXiv**: [2506.01877](https://arxiv.org/abs/2506.01877)  
 **代码**: [GitHub](https://github.com/dayoon-ko/gradnormir)  

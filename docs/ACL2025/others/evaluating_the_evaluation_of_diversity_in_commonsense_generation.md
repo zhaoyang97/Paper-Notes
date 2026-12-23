@@ -12,8 +12,12 @@ tags:
   - "LLM标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/evaluating_the_evaluation_of_diversity_in_commonsense_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating the Evaluation of Diversity in Commonsense Generation
 
+**网页版**: [https://papernotes.org/ACL2025/others/evaluating_the_evaluation_of_diversity_in_commonsense_generation/](https://papernotes.org/ACL2025/others/evaluating_the_evaluation_of_diversity_in_commonsense_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00514](https://arxiv.org/abs/2506.00514)  
 **代码**: 有 ([https://github.com/LivNLP/Evaluating-Diversity-Metrics](https://github.com/LivNLP/Evaluating-Diversity-Metrics))  

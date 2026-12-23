@@ -13,8 +13,12 @@ tags:
   - "background integrity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/the_devil_is_in_the_details_enhancing_video_virtual_try-on_via_keyframe-driven_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil is in the Details: Enhancing Video Virtual Try-On via Keyframe-Driven Details Injection
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/the_devil_is_in_the_details_enhancing_video_virtual_try-on_via_keyframe-driven_d/](https://papernotes.org/CVPR2026/video_generation/the_devil_is_in_the_details_enhancing_video_virtual_try-on_via_keyframe-driven_d/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.20340](https://arxiv.org/abs/2512.20340)  
 **代码**: [ViT-HD Dataset](https://huggingface.co/datasets/zijiyingcai/ViT-HD)  

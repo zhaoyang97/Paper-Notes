@@ -13,8 +13,12 @@ tags:
   - "推理评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/solving_inequality_proofs_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Inequality Proofs with Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/solving_inequality_proofs_with_large_language_models/](https://papernotes.org/NeurIPS2025/llm_nlp/solving_inequality_proofs_with_large_language_models/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.07927](https://arxiv.org/abs/2506.07927)  
 **代码**: [IneqMath](https://ineqmath.github.io/)  

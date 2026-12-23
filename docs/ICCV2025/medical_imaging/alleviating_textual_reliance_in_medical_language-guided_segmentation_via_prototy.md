@@ -13,8 +13,12 @@ tags:
   - "语义近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/alleviating_textual_reliance_in_medical_language-guided_segmentation_via_prototy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alleviating Textual Reliance in Medical Language-guided Segmentation via Prototype-driven Semantic Approximation
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/alleviating_textual_reliance_in_medical_language-guided_segmentation_via_prototy/](https://papernotes.org/ICCV2025/medical_imaging/alleviating_textual_reliance_in_medical_language-guided_segmentation_via_prototy/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.11055](https://arxiv.org/abs/2507.11055)  
 **代码**: [https://github.com/ShuchangYe-bib/ProLearn](https://github.com/ShuchangYe-bib/ProLearn)  

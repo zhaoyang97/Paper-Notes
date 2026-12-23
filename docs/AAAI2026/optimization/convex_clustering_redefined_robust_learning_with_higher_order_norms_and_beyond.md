@@ -13,8 +13,12 @@ tags:
   - "Adam优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convex Clustering Redefined: Robust Learning with the Median of Means Estimator
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond/](https://papernotes.org/AAAI2026/optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14784](https://arxiv.org/abs/2511.14784)  
 **代码**: [https://tinyurl.com/2v3dx75x](https://tinyurl.com/2v3dx75x)  

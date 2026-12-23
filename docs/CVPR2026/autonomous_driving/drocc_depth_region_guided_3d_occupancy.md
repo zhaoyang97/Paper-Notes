@@ -14,8 +14,12 @@ tags:
   - "view transformation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/drocc_depth_region_guided_3d_occupancy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dr.Occ: Depth- and Region-Guided 3D Occupancy from Surround-View Cameras for Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/drocc_depth_region_guided_3d_occupancy/](https://papernotes.org/CVPR2026/autonomous_driving/drocc_depth_region_guided_3d_occupancy/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01007](https://arxiv.org/abs/2603.01007)  
 **代码**: 无  

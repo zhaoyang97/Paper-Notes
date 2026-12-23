@@ -15,8 +15,12 @@ tags:
   - "profile likelihood"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/fair_universe_higgsml_uncertainty_dataset_and_competition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAIR Universe HiggsML Uncertainty Dataset and Competition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/fair_universe_higgsml_uncertainty_dataset_and_competition/](https://papernotes.org/NeurIPS2025/physics/fair_universe_higgsml_uncertainty_dataset_and_competition/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.02867](https://arxiv.org/abs/2410.02867)  
 **代码**: [FAIR-Universe/HEP-Challenge](https://github.com/FAIR-Universe/HEP-Challenge)（竞赛平台+baseline代码）  

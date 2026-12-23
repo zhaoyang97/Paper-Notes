@@ -13,8 +13,12 @@ tags:
   - "科学发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/fisher-r1_training_llm_agents_for_reliable_hypothesis_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/fisher-r1_training_llm_agents_for_reliable_hypothesis_testing/](https://papernotes.org/NeurIPS2026/llm_agent/fisher-r1_training_llm_agents_for_reliable_hypothesis_testing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.07437](https://arxiv.org/abs/2608.07437)  
 **领域**: 大模型智能体  

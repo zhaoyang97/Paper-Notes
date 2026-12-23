@@ -14,8 +14,12 @@ tags:
   - "小初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/saddle-to-saddle_dynamics_in_deep_relu_networks_low-rank_bias_in_the_first_saddl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saddle-To-Saddle Dynamics in Deep ReLU Networks: Low-Rank Bias in the First Saddle Escape
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/saddle-to-saddle_dynamics_in_deep_relu_networks_low-rank_bias_in_the_first_saddl/](https://papernotes.org/ICLR2026/learning_theory/saddle-to-saddle_dynamics_in_deep_relu_networks_low-rank_bias_in_the_first_saddl/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=B4zcoLvjw0](https://openreview.net/forum?id=B4zcoLvjw0)  
 **代码**: 无  

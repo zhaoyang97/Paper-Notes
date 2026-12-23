@@ -13,8 +13,12 @@ tags:
   - "零样本检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/learn-to-distance_distance_learning_for_detecting_llm-generated_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn-to-Distance: Distance Learning for Detecting LLM-Generated Text
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/learn-to-distance_distance_learning_for_detecting_llm-generated_text/](https://papernotes.org/ICLR2026/aigc_detection/learn-to-distance_distance_learning_for_detecting_llm-generated_text/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2ZUPeEM3FH](https://openreview.net/forum?id=2ZUPeEM3FH)  
 **代码**: [https://github.com/Mamba413/L2D](https://github.com/Mamba413/L2D)  

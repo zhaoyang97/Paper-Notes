@@ -13,8 +13,12 @@ tags:
   - "开源模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/swe-sql_illuminating_llm_pathways_to_solve_user_sql_issues_in_real-world_applica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE-SQL: Illuminating LLM Pathways to Solve User SQL Issues in Real-World Applications
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/swe-sql_illuminating_llm_pathways_to_solve_user_sql_issues_in_real-world_applica/](https://papernotes.org/NeurIPS2025/llm_safety/swe-sql_illuminating_llm_pathways_to_solve_user_sql_issues_in_real-world_applica/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.18951](https://arxiv.org/abs/2506.18951)  
 **代码**: [https://bird-critic.github.io/](https://bird-critic.github.io/)  

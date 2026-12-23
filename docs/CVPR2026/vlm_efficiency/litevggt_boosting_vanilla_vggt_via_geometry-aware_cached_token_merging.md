@@ -13,8 +13,12 @@ tags:
   - "3D 重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/litevggt_boosting_vanilla_vggt_via_geometry-aware_cached_token_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiteVGGT: Boosting Vanilla VGGT via Geometry-aware Cached Token Merging
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/litevggt_boosting_vanilla_vggt_via_geometry-aware_cached_token_merging/](https://papernotes.org/CVPR2026/vlm_efficiency/litevggt_boosting_vanilla_vggt_via_geometry-aware_cached_token_merging/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shu_LiteVGGT_Boosting_Vanilla_VGGT_via_Geometry-aware_Cached_Token_Merging_CVPR_2026_paper.html)  
 **代码**: https://garlicba.github.io/LiteVGGT/ (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "域偏移基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Go Beyond Earth: Understanding Human Actions and Scenes in Microgravity Environments
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme/](https://papernotes.org/ICLR2026/video_understanding/go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gygGCVXeh3](https://openreview.net/forum?id=gygGCVXeh3)  
 **代码**: [https://github.com/lei-qi-233/MicroG-4M](https://github.com/lei-qi-233/MicroG-4M)  

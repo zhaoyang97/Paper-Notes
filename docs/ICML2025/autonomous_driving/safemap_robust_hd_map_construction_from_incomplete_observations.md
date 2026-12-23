@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/autonomous_driving/safemap_robust_hd_map_construction_from_incomplete_observations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeMap: Robust HD Map Construction from Incomplete Observations
 
+**网页版**: [https://papernotes.org/ICML2025/autonomous_driving/safemap_robust_hd_map_construction_from_incomplete_observations/](https://papernotes.org/ICML2025/autonomous_driving/safemap_robust_hd_map_construction_from_incomplete_observations/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.00861](https://arxiv.org/abs/2507.00861)  
 **代码**: 无  

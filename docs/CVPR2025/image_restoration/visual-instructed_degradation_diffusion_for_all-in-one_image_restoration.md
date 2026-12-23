@@ -13,8 +13,12 @@ tags:
   - "视觉先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/visual-instructed_degradation_diffusion_for_all-in-one_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual-Instructed Degradation Diffusion for All-in-One Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/visual-instructed_degradation_diffusion_for_all-in-one_image_restoration/](https://papernotes.org/CVPR2025/image_restoration/visual-instructed_degradation_diffusion_for_all-in-one_image_restoration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.16960](https://arxiv.org/abs/2506.16960)  
 **代码**: 无（有 Project Page）  

@@ -13,8 +13,12 @@ tags:
   - "架构搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource/](https://papernotes.org/ICLR2026/llm_efficiency/mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oIdzliJAeA](https://openreview.net/forum?id=oIdzliJAeA)  
 **代码**: [https://huggingface.co/kamanphoebe/moe_surpass_dense](https://huggingface.co/kamanphoebe/moe_surpass_dense)  

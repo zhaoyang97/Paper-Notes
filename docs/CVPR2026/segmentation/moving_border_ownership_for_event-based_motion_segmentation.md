@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Moving Border Ownership for Event-based Motion Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/](https://papernotes.org/CVPR2026/segmentation/moving_border_ownership_for_event-based_motion_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hua_Moving_Border_Ownership_for_Event-based_Motion_Segmentation_CVPR_2026_paper.html)  
 **领域**: 语义分割  

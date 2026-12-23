@@ -13,8 +13,12 @@ tags:
   - "神经坍缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/bce3s_binary_cross-entropy_based_tripartite_synergistic_learning_for_long-tailed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BCE3S: Binary Cross-Entropy Based Tripartite Synergistic Learning for Long-tailed Recognition
 
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/bce3s_binary_cross-entropy_based_tripartite_synergistic_learning_for_long-tailed/](https://papernotes.org/AAAI2026/self_supervised/bce3s_binary_cross-entropy_based_tripartite_synergistic_learning_for_long-tailed/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14097](https://arxiv.org/abs/2511.14097)  
 **代码**: [https://github.com/wakinghours-github/BCE3S](https://github.com/wakinghours-github/BCE3S)  

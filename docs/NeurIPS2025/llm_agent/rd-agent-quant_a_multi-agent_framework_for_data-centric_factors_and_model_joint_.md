@@ -13,8 +13,12 @@ tags:
   - "自动化研发"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/rd-agent-quant_a_multi-agent_framework_for_data-centric_factors_and_model_joint_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R&D-Agent-Quant: A Multi-Agent Framework for Data-Centric Factors and Model Joint Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/rd-agent-quant_a_multi-agent_framework_for_data-centric_factors_and_model_joint_/](https://papernotes.org/NeurIPS2025/llm_agent/rd-agent-quant_a_multi-agent_framework_for_data-centric_factors_and_model_joint_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15155](https://arxiv.org/abs/2505.15155)  
 **代码**: [microsoft/RD-Agent](https://github.com/microsoft/RD-Agent)  

@@ -13,8 +13,12 @@ tags:
   - "跨领域迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/hyperagents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperagents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/hyperagents/](https://papernotes.org/NeurIPS2026/llm_agent/hyperagents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.19461](https://arxiv.org/abs/2603.19461)  
 **代码**: [https://github.com/facebookresearch/Hyperagents](https://github.com/facebookresearch/Hyperagents)  

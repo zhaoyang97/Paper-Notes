@@ -7,8 +7,12 @@ tags:
   - "幻觉检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/reefknot_a_comprehensive_benchmark_for_relation_hallucination_evaluation_analysi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReefKnot: A Comprehensive Benchmark for Relation Hallucination Evaluation, Analysis and Mitigation in Multimodal Large Language Models
 
+- **网页版**: [https://papernotes.org/ACL2025/hallucination/reefknot_a_comprehensive_benchmark_for_relation_hallucination_evaluation_analysi/](https://papernotes.org/ACL2025/hallucination/reefknot_a_comprehensive_benchmark_for_relation_hallucination_evaluation_analysi/)
 - **会议**: ACL 2025
 - **arXiv**: [2408.09429](https://arxiv.org/abs/2408.09429)
 - **代码**: [JackChen-seu/Reefknot](https://github.com/JackChen-seu/Reefknot)

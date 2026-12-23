@@ -13,8 +13,12 @@ tags:
   - "1024像素"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/lactokgen_latent_consistency_tokenizer_for_1024-pixel_image_generation_by_256_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LacTokGen: Latent Consistency Tokenizer for 1024-pixel Image Generation by 256 Tokens
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/lactokgen_latent_consistency_tokenizer_for_1024-pixel_image_generation_by_256_to/](https://papernotes.org/CVPR2026/image_generation/lactokgen_latent_consistency_tokenizer_for_1024-pixel_image_generation_by_256_to/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_LacTokGen_Latent_Consistency_Tokenizer_for_1024-pixel_Image_Generation_by_256_CVPR_2026_paper.html)  
 **代码**: 待确认  

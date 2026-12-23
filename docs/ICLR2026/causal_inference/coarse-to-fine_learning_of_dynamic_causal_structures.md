@@ -13,8 +13,12 @@ tags:
   - "时变图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/coarse-to-fine_learning_of_dynamic_causal_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coarse-to-Fine Learning of Dynamic Causal Structures
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/coarse-to-fine_learning_of_dynamic_causal_structures/](https://papernotes.org/ICLR2026/causal_inference/coarse-to-fine_learning_of_dynamic_causal_structures/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ooqnLFagKq](https://openreview.net/forum?id=ooqnLFagKq)  
 **代码**: 待确认  

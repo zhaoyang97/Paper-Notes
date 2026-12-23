@@ -13,8 +13,12 @@ tags:
   - "社交感知接触"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/push-and-step_from_rl-based_balance_recovery_to_physical_simulation_of_dense_cro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Push-and-Step: From RL-Based Balance Recovery to Physical Simulation of Dense Crowds
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/push-and-step_from_rl-based_balance_recovery_to_physical_simulation_of_dense_cro/](https://papernotes.org/CVPR2026/human_understanding/push-and-step_from_rl-based_balance_recovery_to_physical_simulation_of_dense_cro/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jensen_Push-and-Step_From_RL-Based_Balance_Recovery_to_Physical_Simulation_of_Dense_CVPR_2026_paper.html)  
 **代码**: https://github.com/alexis-jensen/Push-and-Step  

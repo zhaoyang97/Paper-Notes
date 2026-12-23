@@ -13,8 +13,12 @@ tags:
   - "inference-time computation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/adaptive_coopetition_leveraging_coarse_verifier_signals_for_resilient_multi-agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Coopetition: Leveraging Coarse Verifier Signals for Resilient Multi-Agent LLM Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/adaptive_coopetition_leveraging_coarse_verifier_signals_for_resilient_multi-agen/](https://papernotes.org/NeurIPS2025/llm_agent/adaptive_coopetition_leveraging_coarse_verifier_signals_for_resilient_multi-agen/)  
 **会议**: NeurIPS 2025 (Mathematical Reasoning and AI Workshop)  
 **arXiv**: [2510.18179](https://arxiv.org/abs/2510.18179)  
 **代码**: [GitHub](https://github.com/AdCo-Research/adaptive-coopetition)  

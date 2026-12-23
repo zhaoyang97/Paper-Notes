@@ -14,8 +14,12 @@ tags:
   - "注意力失配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WnW: Waxing-and-Waning KV Cache for Long-Form Speech LLMs
 
+**网页版**: [https://papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/](https://papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1076/)  
 **代码**: [https://github.com/XMUDeepLIT/WnW](https://github.com/XMUDeepLIT/WnW)  

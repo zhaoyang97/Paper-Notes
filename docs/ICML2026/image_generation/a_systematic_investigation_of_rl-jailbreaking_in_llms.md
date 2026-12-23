@@ -13,8 +13,12 @@ tags:
   - "奖励设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/a_systematic_investigation_of_rl-jailbreaking_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Systematic Investigation of RL-Jailbreaking in LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/a_systematic_investigation_of_rl-jailbreaking_in_llms/](https://papernotes.org/ICML2026/image_generation/a_systematic_investigation_of_rl-jailbreaking_in_llms/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.07032](https://arxiv.org/abs/2605.07032)  
 **代码**: 无公开代码 / 未确认  

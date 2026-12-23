@@ -13,8 +13,12 @@ tags:
   - "资源线性解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/](https://papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.27712](https://arxiv.org/abs/2610.27712)  
 **OpenReview**: [https://openreview.net/forum?id=rXxxRU7bET](https://openreview.net/forum?id=rXxxRU7bET)  

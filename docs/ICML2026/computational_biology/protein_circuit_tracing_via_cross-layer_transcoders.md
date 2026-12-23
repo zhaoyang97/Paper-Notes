@@ -13,8 +13,12 @@ tags:
   - "steering"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/protein_circuit_tracing_via_cross-layer_transcoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protein Circuit Tracing via Cross-layer Transcoders
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/protein_circuit_tracing_via_cross-layer_transcoders/](https://papernotes.org/ICML2026/computational_biology/protein_circuit_tracing_via_cross-layer_transcoders/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.12026](https://arxiv.org/abs/2602.12026)  
 **代码**: https://github.com/amirgroup-codes/ProtoMech  

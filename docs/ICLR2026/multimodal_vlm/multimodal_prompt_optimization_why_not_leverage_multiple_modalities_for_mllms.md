@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_prompt_optimization_why_not_leverage_multiple_modalities_for_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Prompt Optimization: Why Not Leverage Multiple Modalities for MLLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_prompt_optimization_why_not_leverage_multiple_modalities_for_mllms/](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_prompt_optimization_why_not_leverage_multiple_modalities_for_mllms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.09201](https://arxiv.org/abs/2510.09201)  
 **代码**: [GitHub](https://github.com/Dozi01/MPO)  

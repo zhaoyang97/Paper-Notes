@@ -13,8 +13,12 @@ tags:
   - "Med-LVLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/heterorag_a_heterogeneous_retrieval-augmented_generation_framework_for_medical_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeteroRAG: A Heterogeneous Retrieval-Augmented Generation Framework for Medical Vision Language Tasks
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/heterorag_a_heterogeneous_retrieval-augmented_generation_framework_for_medical_v/](https://papernotes.org/ACL2026/medical_nlp/heterorag_a_heterogeneous_retrieval-augmented_generation_framework_for_medical_v/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.12778](https://arxiv.org/abs/2508.12778)  
 **代码**: https://github.com/Jack-ZC8/HeteroRAG-Med  

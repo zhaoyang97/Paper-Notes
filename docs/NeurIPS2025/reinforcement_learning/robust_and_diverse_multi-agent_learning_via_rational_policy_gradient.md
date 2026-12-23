@@ -13,8 +13,12 @@ tags:
   - "合作博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/robust_and_diverse_multi-agent_learning_via_rational_policy_gradient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust and Diverse Multi-Agent Learning via Rational Policy Gradient
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/robust_and_diverse_multi-agent_learning_via_rational_policy_gradient/](https://papernotes.org/NeurIPS2025/reinforcement_learning/robust_and_diverse_multi-agent_learning_via_rational_policy_gradient/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.09535](https://arxiv.org/abs/2511.09535)  
 **代码**: [GitHub](https://github.com/niklaslauffer/rational-policy-gradient)  

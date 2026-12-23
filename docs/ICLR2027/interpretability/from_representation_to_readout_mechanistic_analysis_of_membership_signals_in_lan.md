@@ -13,8 +13,12 @@ tags:
   - "RLVR 数据污染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Representation to Readout: Mechanistic Analysis of Membership Signals in Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan/](https://papernotes.org/ICLR2027/interpretability/from_representation_to_readout_mechanistic_analysis_of_membership_signals_in_lan/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.41445](https://arxiv.org/abs/2610.41445)  
 **OpenReview**: [https://openreview.net/forum?id=urcLHSoYdD](https://openreview.net/forum?id=urcLHSoYdD)  

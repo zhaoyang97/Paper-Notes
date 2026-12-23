@@ -13,8 +13,12 @@ tags:
   - "表征对齐正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/versatile_transition_generation_with_image-to-video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Versatile Transition Generation with Image-to-Video Diffusion
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/versatile_transition_generation_with_image-to-video_diffusion/](https://papernotes.org/ICCV2025/video_generation/versatile_transition_generation_with_image-to-video_diffusion/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.01698](https://arxiv.org/abs/2508.01698)  
 **代码**: [项目主页](https://mwxely.github.io/projects/yang2025vtg/index)  

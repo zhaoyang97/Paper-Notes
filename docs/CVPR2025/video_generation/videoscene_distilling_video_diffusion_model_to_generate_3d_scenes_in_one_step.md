@@ -13,8 +13,12 @@ tags:
   - "Gaussian Splatting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/videoscene_distilling_video_diffusion_model_to_generate_3d_scenes_in_one_step/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoScene: Distilling Video Diffusion Model to Generate 3D Scenes in One Step
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/videoscene_distilling_video_diffusion_model_to_generate_3d_scenes_in_one_step/](https://papernotes.org/CVPR2025/video_generation/videoscene_distilling_video_diffusion_model_to_generate_3d_scenes_in_one_step/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.01956](https://arxiv.org/abs/2504.01956)  
 **代码**: [https://hanyang-21.github.io/VideoScene](https://hanyang-21.github.io/VideoScene)  

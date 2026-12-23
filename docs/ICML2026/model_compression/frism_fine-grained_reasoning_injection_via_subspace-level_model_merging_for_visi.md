@@ -13,8 +13,12 @@ tags:
   - "无标签自蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/frism_fine-grained_reasoning_injection_via_subspace-level_model_merging_for_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FRISM: Fine-Grained Reasoning Injection via Subspace-Level Model Merging for Vision–Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/frism_fine-grained_reasoning_injection_via_subspace-level_model_merging_for_visi/](https://papernotes.org/ICML2026/model_compression/frism_fine-grained_reasoning_injection_via_subspace-level_model_merging_for_visi/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21187](https://arxiv.org/abs/2601.21187)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "多智能体编排"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuoDiscover: Code Optimization by Discovering What to Optimize and How to Evaluate
 
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/](https://papernotes.org/ICLR2027/code_intelligence/duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17184](https://arxiv.org/abs/2610.17184)  
 **OpenReview**: [https://openreview.net/forum?id=8ToDSnOfqT](https://openreview.net/forum?id=8ToDSnOfqT)  

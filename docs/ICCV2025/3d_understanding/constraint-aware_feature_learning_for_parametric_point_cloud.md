@@ -13,8 +13,12 @@ tags:
   - "旋转鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/constraint-aware_feature_learning_for_parametric_point_cloud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CstNet: Constraint-Aware Feature Learning for Parametric Point Cloud
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/constraint-aware_feature_learning_for_parametric_point_cloud/](https://papernotes.org/ICCV2025/3d_understanding/constraint-aware_feature_learning_for_parametric_point_cloud/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.07747](https://arxiv.org/abs/2411.07747)  
 **代码**: [https://cstnetwork.github.io/](https://cstnetwork.github.io/)  

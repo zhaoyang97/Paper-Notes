@@ -13,8 +13,12 @@ tags:
   - "Nyström近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/turbocharging_gaussian_process_inference_with_approximate_sketch-and-project/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turbocharging Gaussian Process Inference with Approximate Sketch-and-Project
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/turbocharging_gaussian_process_inference_with_approximate_sketch-and-project/](https://papernotes.org/NeurIPS2025/optimization/turbocharging_gaussian_process_inference_with_approximate_sketch-and-project/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13723](https://arxiv.org/abs/2505.13723)  
 **代码**: [GitHub](https://github.com/pratikrathore8/scalable_gp_inference)  

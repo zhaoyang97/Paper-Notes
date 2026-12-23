@@ -12,8 +12,12 @@ tags:
   - "推理成本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/teaming_llms_to_detect_and_mitigate_hallucinations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaming LLMs to Detect and Mitigate Hallucinations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/teaming_llms_to_detect_and_mitigate_hallucinations/](https://papernotes.org/NeurIPS2025/hallucination/teaming_llms_to_detect_and_mitigate_hallucinations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19507](https://arxiv.org/abs/2510.19507)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "轨迹偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shedding Light on VLN Robustness: A Black-box Framework for Indoor Lighting-based Adversarial Attack
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/](https://papernotes.org/CVPR2026/llm_safety/shedding_light_on_vln_robustness_a_black-box_framework_for_indoor_lighting-based/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Shedding_Light_on_VLN_Robustness_A_Black-box_Framework_for_Indoor_CVPR_2026_paper.html)  
 **代码**: https://github.com/LiChenyang0820/ILA4VLN  

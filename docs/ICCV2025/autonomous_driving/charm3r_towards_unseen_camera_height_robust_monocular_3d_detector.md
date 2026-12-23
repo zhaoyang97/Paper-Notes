@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHARM3R: Towards Unseen Camera Height Robust Monocular 3D Detector
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/](https://papernotes.org/ICCV2025/autonomous_driving/charm3r_towards_unseen_camera_height_robust_monocular_3d_detector/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.11185](https://arxiv.org/abs/2508.11185)  
 **代码**: [有](https://github.com/abhi1kumar/CHARM3R)  

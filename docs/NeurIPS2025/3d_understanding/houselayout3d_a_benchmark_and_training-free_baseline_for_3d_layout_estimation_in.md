@@ -13,8 +13,12 @@ tags:
   - "scene graph"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HouseLayout3D: A Benchmark and Training-Free Baseline for 3D Layout Estimation in the Wild
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/](https://papernotes.org/NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.02450](https://arxiv.org/abs/2512.02450)  
 **代码**: [https://houselayout3d.github.io](https://houselayout3d.github.io)  

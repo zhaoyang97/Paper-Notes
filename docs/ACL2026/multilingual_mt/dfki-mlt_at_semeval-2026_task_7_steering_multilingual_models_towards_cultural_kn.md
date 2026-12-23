@@ -13,8 +13,12 @@ tags:
   - "SemEval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/dfki-mlt_at_semeval-2026_task_7_steering_multilingual_models_towards_cultural_kn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DFKI-MLT at SemEval-2026 TASK 7: Steering Multilingual Models Towards Cultural Knowledge
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/dfki-mlt_at_semeval-2026_task_7_steering_multilingual_models_towards_cultural_kn/](https://papernotes.org/ACL2026/multilingual_mt/dfki-mlt_at_semeval-2026_task_7_steering_multilingual_models_towards_cultural_kn/)  
 **会议**: ACL2026  
 **arXiv**: [2605.23069](https://arxiv.org/abs/2605.23069)  
 **代码**: https://github.com/Yusser96/SemEval-2026-Track7  

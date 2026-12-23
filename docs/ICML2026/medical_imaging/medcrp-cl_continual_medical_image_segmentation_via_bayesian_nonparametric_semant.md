@@ -13,8 +13,12 @@ tags:
   - "EWC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/medcrp-cl_continual_medical_image_segmentation_via_bayesian_nonparametric_semant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedCRP-CL: Continual Medical Image Segmentation via Bayesian Nonparametric Semantic Modality Discovery
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/medcrp-cl_continual_medical_image_segmentation_via_bayesian_nonparametric_semant/](https://papernotes.org/ICML2026/medical_imaging/medcrp-cl_continual_medical_image_segmentation_via_bayesian_nonparametric_semant/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.20297](https://arxiv.org/abs/2605.20297)  
 **代码**: https://github.com/zygao930/MedCRP-CL (有)  

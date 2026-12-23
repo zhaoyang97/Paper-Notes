@@ -12,8 +12,12 @@ tags:
   - "匹配归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/others/rethinking_parameter_portability_in_heterogeneous_model_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Parameter Portability in Heterogeneous Model Transfer
 
+**网页版**: [https://papernotes.org/AAAI2027/others/rethinking_parameter_portability_in_heterogeneous_model_transfer/](https://papernotes.org/AAAI2027/others/rethinking_parameter_portability_in_heterogeneous_model_transfer/)  
 **会议**: AAAI 2027（录用据作者版脚注，未独立核验）  
 **arXiv**: [2612.06865](https://arxiv.org/abs/2612.06865)  
 **领域**: 其他  

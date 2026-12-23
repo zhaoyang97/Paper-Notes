@@ -13,8 +13,12 @@ tags:
   - "Final-Model-Only"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/final-model-only_data_attribution_with_a_unifying_view_of_gradient-based_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Final-Model-Only Data Attribution with a Unifying View of Gradient-Based Methods
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/final-model-only_data_attribution_with_a_unifying_view_of_gradient-based_methods/](https://papernotes.org/NeurIPS2025/llm_pretraining/final-model-only_data_attribution_with_a_unifying_view_of_gradient-based_methods/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.03906](https://arxiv.org/abs/2412.03906)  
 **代码**: [IBM/fimoda](https://github.com/IBM/fimoda)  

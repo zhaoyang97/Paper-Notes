@@ -13,8 +13,12 @@ tags:
   - "corpus expansion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/mind_the_gap_aligning_knowledge_bases_with_user_needs_to_enhance_mental_health_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: Aligning Knowledge Bases with User Needs to Enhance Mental Health Retrieval
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/mind_the_gap_aligning_knowledge_bases_with_user_needs_to_enhance_mental_health_r/](https://papernotes.org/NeurIPS2025/medical_nlp/mind_the_gap_aligning_knowledge_bases_with_user_needs_to_enhance_mental_health_r/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.13626](https://arxiv.org/abs/2509.13626)  
 **代码**: 无  

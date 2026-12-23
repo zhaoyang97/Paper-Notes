@@ -13,8 +13,12 @@ tags:
   - "联合自适应性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/efficient_adaptive_federated_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Adaptive Federated Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/efficient_adaptive_federated_optimization/](https://papernotes.org/NeurIPS2025/optimization/efficient_adaptive_federated_optimization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.18117](https://arxiv.org/abs/2410.18117)  
 **代码**: 无（未提及公开代码）  

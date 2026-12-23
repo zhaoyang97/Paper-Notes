@@ -13,8 +13,12 @@ tags:
   - "双重融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/uniflow-audio_unified_flow_matching_for_audio_generation_from_omni-modalities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniFlow-Audio: Unified Flow Matching for Audio Generation from Omni-Modalities
 
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/uniflow-audio_unified_flow_matching_for_audio_generation_from_omni-modalities/](https://papernotes.org/NeurIPS2026/audio_speech/uniflow-audio_unified_flow_matching_for_audio_generation_from_omni-modalities/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.24391](https://arxiv.org/abs/2509.24391)  
 **代码**: [https://wsntxxn.github.io/uniflow_audio](https://wsntxxn.github.io/uniflow_audio)  

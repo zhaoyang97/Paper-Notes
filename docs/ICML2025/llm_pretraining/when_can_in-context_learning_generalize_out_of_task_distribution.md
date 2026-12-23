@@ -15,8 +15,12 @@ tags:
   - "specialization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/when_can_in-context_learning_generalize_out_of_task_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Can In-Context Learning Generalize Out of Task Distribution?
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/when_can_in-context_learning_generalize_out_of_task_distribution/](https://papernotes.org/ICML2025/llm_pretraining/when_can_in-context_learning_generalize_out_of_task_distribution/)  
 **会议**: ICML2025  
 **arXiv**: [2506.05574](https://arxiv.org/abs/2506.05574)  
 **代码**: [GitHub](https://github.com/cwgoddard/OOD_ICL)  

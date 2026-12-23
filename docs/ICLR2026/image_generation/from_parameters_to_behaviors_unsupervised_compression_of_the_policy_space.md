@@ -13,8 +13,12 @@ tags:
   - "无监督预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/from_parameters_to_behaviors_unsupervised_compression_of_the_policy_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Parameters to Behaviors: Unsupervised Compression of the Policy Space
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/from_parameters_to_behaviors_unsupervised_compression_of_the_policy_space/](https://papernotes.org/ICLR2026/image_generation/from_parameters_to_behaviors_unsupervised_compression_of_the_policy_space/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.22566](https://arxiv.org/abs/2509.22566)  
 **代码**: [GitHub](https://github.com/DavideTenediniPoliMi/from-parameters-to-behaviors-unsupervised-compression-of-the-policy-space)  

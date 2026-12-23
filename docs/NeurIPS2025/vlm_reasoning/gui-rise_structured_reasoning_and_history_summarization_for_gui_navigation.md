@@ -13,8 +13,12 @@ tags:
   - "Chain-of-Thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/gui-rise_structured_reasoning_and_history_summarization_for_gui_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUI-Rise: Structured Reasoning and History Summarization for GUI Navigation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/gui-rise_structured_reasoning_and_history_summarization_for_gui_navigation/](https://papernotes.org/NeurIPS2025/vlm_reasoning/gui-rise_structured_reasoning_and_history_summarization_for_gui_navigation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.27210](https://arxiv.org/abs/2510.27210)  
 **代码**: [leon022.github.io/GUI-Rise](https://leon022.github.io/GUI-Rise)  

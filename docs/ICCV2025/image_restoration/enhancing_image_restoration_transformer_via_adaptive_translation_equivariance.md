@@ -13,8 +13,12 @@ tags:
   - "超分辨率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/enhancing_image_restoration_transformer_via_adaptive_translation_equivariance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Image Restoration Transformer via Adaptive Translation Equivariance
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/enhancing_image_restoration_transformer_via_adaptive_translation_equivariance/](https://papernotes.org/ICCV2025/image_restoration/enhancing_image_restoration_transformer_via_adaptive_translation_equivariance/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.18520](https://arxiv.org/abs/2506.18520)  
 **代码**: 无  

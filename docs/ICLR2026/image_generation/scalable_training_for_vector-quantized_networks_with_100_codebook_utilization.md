@@ -13,8 +13,12 @@ tags:
   - "VQBridge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/scalable_training_for_vector-quantized_networks_with_100_codebook_utilization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Training for Vector-Quantized Networks with 100% Codebook Utilization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/scalable_training_for_vector-quantized_networks_with_100_codebook_utilization/](https://papernotes.org/ICLR2026/image_generation/scalable_training_for_vector-quantized_networks_with_100_codebook_utilization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=juM14y0caI](https://openreview.net/forum?id=juM14y0caI)  
 **代码**: https://github.com/yfChang-cv/FVQ  

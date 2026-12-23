@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/fine-grained_dino_tuning_with_dual_supervision_for_face_forgery_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained DINO Tuning with Dual Supervision for Face Forgery Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/fine-grained_dino_tuning_with_dual_supervision_for_face_forgery_detection/](https://papernotes.org/AAAI2026/llm_safety/fine-grained_dino_tuning_with_dual_supervision_for_face_forgery_detection/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12107](https://arxiv.org/abs/2511.12107)  
 **代码**: 无  

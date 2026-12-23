@@ -13,8 +13,12 @@ tags:
   - "大规模数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/community_forensics_using_thousands_of_generators_to_train_fake_image_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Community Forensics: Using Thousands of Generators to Train Fake Image Detectors
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/community_forensics_using_thousands_of_generators_to_train_fake_image_detectors/](https://papernotes.org/CVPR2025/image_generation/community_forensics_using_thousands_of_generators_to_train_fake_image_detectors/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.04125](https://arxiv.org/abs/2411.04125)  
 **代码**: [https://jespark.net/projects/2024/community_forensics](https://jespark.net/projects/2024/community_forensics) (数据集)  

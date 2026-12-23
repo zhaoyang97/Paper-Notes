@@ -13,8 +13,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/meicoder_decoding_visual_stimuli_from_neural_activity_by_leveraging_most_excitin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEIcoder: Decoding Visual Stimuli from Neural Activity by Leveraging Most Exciting Inputs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/meicoder_decoding_visual_stimuli_from_neural_activity_by_leveraging_most_excitin/](https://papernotes.org/NeurIPS2025/computational_biology/meicoder_decoding_visual_stimuli_from_neural_activity_by_leveraging_most_excitin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20762](https://arxiv.org/abs/2510.20762)  
 **代码**: [https://github.com/Johnny1188/meicoder](https://github.com/Johnny1188/meicoder)  

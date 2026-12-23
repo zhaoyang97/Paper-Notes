@@ -13,8 +13,12 @@ tags:
   - "自监督预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/rotary_masked_autoencoders_are_versatile_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rotary Masked Autoencoders are Versatile Learners
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/rotary_masked_autoencoders_are_versatile_learners/](https://papernotes.org/NeurIPS2025/time_series/rotary_masked_autoencoders_are_versatile_learners/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20535](https://arxiv.org/abs/2505.20535)  
 **代码**: [GitHub](https://chromeilion.github.io/RoMAE-Website/)  

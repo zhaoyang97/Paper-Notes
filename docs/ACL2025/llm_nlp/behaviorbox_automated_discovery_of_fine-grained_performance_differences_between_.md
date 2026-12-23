@@ -13,8 +13,12 @@ tags:
   - "细粒度比较"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/behaviorbox_automated_discovery_of_fine-grained_performance_differences_between_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BehaviorBox: Automated Discovery of Fine-Grained Performance Differences Between Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/behaviorbox_automated_discovery_of_fine-grained_performance_differences_between_/](https://papernotes.org/ACL2025/llm_nlp/behaviorbox_automated_discovery_of_fine-grained_performance_differences_between_/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.02204](https://arxiv.org/abs/2506.02204)  
 **代码**: 无  

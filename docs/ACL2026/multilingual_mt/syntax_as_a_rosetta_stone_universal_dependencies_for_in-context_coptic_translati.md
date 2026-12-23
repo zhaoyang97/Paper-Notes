@@ -13,8 +13,12 @@ tags:
   - "句法增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/syntax_as_a_rosetta_stone_universal_dependencies_for_in-context_coptic_translati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Syntax as a Rosetta Stone: Universal Dependencies for In-Context Coptic Translation
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/syntax_as_a_rosetta_stone_universal_dependencies_for_in-context_coptic_translati/](https://papernotes.org/ACL2026/multilingual_mt/syntax_as_a_rosetta_stone_universal_dependencies_for_in-context_coptic_translati/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18758](https://arxiv.org/abs/2604.18758)  
 **代码**: [GitHub](https://github.com/gucorpling/in-context-coptic-translation)  

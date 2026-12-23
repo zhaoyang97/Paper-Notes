@@ -13,8 +13,12 @@ tags:
   - "隐喻翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/drt_deep_reasoning_translation_via_long_chain-of-thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRT: Deep Reasoning Translation via Long Chain-of-Thought
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/drt_deep_reasoning_translation_via_long_chain-of-thought/](https://papernotes.org/ACL2025/llm_reasoning/drt_deep_reasoning_translation_via_long_chain-of-thought/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.17498](https://arxiv.org/abs/2412.17498)  
 **代码**: [https://github.com/krystalan/DRT](https://github.com/krystalan/DRT) (有，含数据和模型)  

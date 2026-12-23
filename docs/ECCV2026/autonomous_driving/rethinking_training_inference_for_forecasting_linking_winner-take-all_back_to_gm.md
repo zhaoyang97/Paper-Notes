@@ -13,8 +13,12 @@ tags:
   - "期望最大化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/rethinking_training_inference_for_forecasting_linking_winner-take-all_back_to_gm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Training & Inference for Forecasting: Linking Winner-Take-All back to GMMs
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/rethinking_training_inference_for_forecasting_linking_winner-take-all_back_to_gm/](https://papernotes.org/ECCV2026/autonomous_driving/rethinking_training_inference_for_forecasting_linking_winner-take-all_back_to_gm/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.26424](https://arxiv.org/abs/2606.26424)  
 **代码**: 未开源  

@@ -13,8 +13,12 @@ tags:
   - "前馈3D模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAGE-4D: VGGT-4D Perception via Disentangled Pose and Geometry Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/](https://papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Nfmzp5PBzr](https://openreview.net/forum?id=Nfmzp5PBzr)  
 **代码**: 待确认（论文称提供 necessary code 与 demo）  

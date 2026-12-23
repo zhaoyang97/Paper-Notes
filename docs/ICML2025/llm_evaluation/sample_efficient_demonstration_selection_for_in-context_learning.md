@@ -13,8 +13,12 @@ tags:
   - "演示选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/sample_efficient_demonstration_selection_for_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample Efficient Demonstration Selection for In-Context Learning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/sample_efficient_demonstration_selection_for_in-context_learning/](https://papernotes.org/ICML2025/llm_evaluation/sample_efficient_demonstration_selection_for_in-context_learning/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.08607](https://arxiv.org/abs/2506.08607)  
 **代码**: 无  

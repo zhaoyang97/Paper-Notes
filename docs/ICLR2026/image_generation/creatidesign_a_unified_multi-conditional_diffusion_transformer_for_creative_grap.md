@@ -13,8 +13,12 @@ tags:
   - "数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/creatidesign_a_unified_multi-conditional_diffusion_transformer_for_creative_grap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CreatiDesign: A Unified Multi-Conditional Diffusion Transformer for Creative Graphic Design
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/creatidesign_a_unified_multi-conditional_diffusion_transformer_for_creative_grap/](https://papernotes.org/ICLR2026/image_generation/creatidesign_a_unified_multi-conditional_diffusion_transformer_for_creative_grap/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Wtda8HpVp2](https://openreview.net/forum?id=Wtda8HpVp2)  
 **代码**: 待确认  

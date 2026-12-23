@@ -13,8 +13,12 @@ tags:
   - "跨域鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BUFFER-X: Towards Zero-Shot Point Cloud Registration in Diverse Scenes
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/](https://papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/)  
 **会议**: ICCV 2025 (Highlight)  
 **arXiv**: [2503.07940](https://arxiv.org/abs/2503.07940)  
 **代码**: [https://github.com/MIT-SPARK/BUFFER-X](https://github.com/MIT-SPARK/BUFFER-X)  

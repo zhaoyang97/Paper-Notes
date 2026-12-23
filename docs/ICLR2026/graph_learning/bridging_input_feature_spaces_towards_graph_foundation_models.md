@@ -13,8 +13,12 @@ tags:
   - "跨数据集迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/bridging_input_feature_spaces_towards_graph_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Input Feature Spaces Towards Graph Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/bridging_input_feature_spaces_towards_graph_foundation_models/](https://papernotes.org/ICLR2026/graph_learning/bridging_input_feature_spaces_towards_graph_foundation_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dt4XAIKYbf](https://openreview.net/forum?id=Dt4XAIKYbf)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "曲率正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/many-shot_cot-icl_making_in-context_learning_truly_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Many-Shot CoT-ICL: Making In-Context Learning Truly Learn
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/many-shot_cot-icl_making_in-context_learning_truly_learn/](https://papernotes.org/ICML2026/llm_reasoning/many-shot_cot-icl_making_in-context_learning_truly_learn/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.13511](https://arxiv.org/abs/2605.13511)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "心理健康安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/figsim_a_dataset_for_fine-grained_suicide_severity_and_figurative_language_in_su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FigSIM: A Dataset for Fine-grained Suicide Severity and Figurative Language in Suicide Memes
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/figsim_a_dataset_for_fine-grained_suicide_severity_and_figurative_language_in_su/](https://papernotes.org/ACL2026/social_computing/figsim_a_dataset_for_fine-grained_suicide_severity_and_figurative_language_in_su/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2606.02523](https://arxiv.org/abs/2606.02523)  
 **代码**: https://github.com/LiuliuChen/FigSIM  

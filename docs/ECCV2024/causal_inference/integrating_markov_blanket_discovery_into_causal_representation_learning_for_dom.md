@@ -13,8 +13,12 @@ tags:
   - "隐变量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/causal_inference/integrating_markov_blanket_discovery_into_causal_representation_learning_for_dom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Integrating Markov Blanket Discovery into Causal Representation Learning for Domain Generalization
 
+**网页版**: [https://papernotes.org/ECCV2024/causal_inference/integrating_markov_blanket_discovery_into_causal_representation_learning_for_dom/](https://papernotes.org/ECCV2024/causal_inference/integrating_markov_blanket_discovery_into_causal_representation_learning_for_dom/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 因果推断  

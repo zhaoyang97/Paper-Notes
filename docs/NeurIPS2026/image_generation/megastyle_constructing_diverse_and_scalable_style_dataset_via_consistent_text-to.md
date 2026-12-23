@@ -14,8 +14,12 @@ tags:
   - "文本到图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/megastyle_constructing_diverse_and_scalable_style_dataset_via_consistent_text-to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MegaStyle: Constructing Diverse and Scalable Style Dataset via Consistent Text-to-Image Style Mapping
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/megastyle_constructing_diverse_and_scalable_style_dataset_via_consistent_text-to/](https://papernotes.org/NeurIPS2026/image_generation/megastyle_constructing_diverse_and_scalable_style_dataset_via_consistent_text-to/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.08364](https://arxiv.org/abs/2604.08364)  
 **论文**: [https://arxiv.org/abs/2604.08364](https://arxiv.org/abs/2604.08364)  

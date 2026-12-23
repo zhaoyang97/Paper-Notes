@@ -15,8 +15,12 @@ tags:
   - "JETTS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/evaluating_judges_as_evaluators_the_jetts_benchmark_of_llm-as-judges_as_test-tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Judges as Evaluators: The JETTS Benchmark of LLM-as-Judges as Test-Time Scaling Evaluators
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/evaluating_judges_as_evaluators_the_jetts_benchmark_of_llm-as-judges_as_test-tim/](https://papernotes.org/ICML2025/llm_reasoning/evaluating_judges_as_evaluators_the_jetts_benchmark_of_llm-as-judges_as_test-tim/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.15253](https://arxiv.org/abs/2504.15253)  
 **代码**: 有（见论文）  

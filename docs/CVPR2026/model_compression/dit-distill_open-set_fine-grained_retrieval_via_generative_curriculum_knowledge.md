@@ -13,8 +13,12 @@ tags:
   - "属性中心表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/dit-distill_open-set_fine-grained_retrieval_via_generative_curriculum_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiT-Distill: Open-Set Fine-Grained Retrieval via Generative Curriculum Knowledge
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/dit-distill_open-set_fine-grained_retrieval_via_generative_curriculum_knowledge/](https://papernotes.org/CVPR2026/model_compression/dit-distill_open-set_fine-grained_retrieval_via_generative_curriculum_knowledge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_DiT-Distill_Open-Set_Fine-Grained_Retrieval_via_Generative_Curriculum_Knowledge_CVPR_2026_paper.html)  
 **代码**: 无  

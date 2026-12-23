@@ -13,8 +13,12 @@ tags:
   - "LLM 语义蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/semantic-guided_global-local_collaborative_prompt_learning_for_few-shot_class_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic-Guided Global-Local Collaborative Prompt Learning for Few-Shot Class Incremental Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/semantic-guided_global-local_collaborative_prompt_learning_for_few-shot_class_in/](https://papernotes.org/CVPR2026/self_supervised/semantic-guided_global-local_collaborative_prompt_learning_for_few-shot_class_in/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Semantic-Guided_Global-Local_Collaborative_Prompt_Learning_for_Few-Shot_Class_Incremental_Learning_CVPR_2026_paper.html)  
 **代码**: 无  

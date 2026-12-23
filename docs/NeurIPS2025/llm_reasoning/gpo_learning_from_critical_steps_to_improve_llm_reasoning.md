@@ -13,8 +13,12 @@ tags:
   - "过程级优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/gpo_learning_from_critical_steps_to_improve_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPO: Learning from Critical Steps to Improve LLM Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/gpo_learning_from_critical_steps_to_improve_llm_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/gpo_learning_from_critical_steps_to_improve_llm_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16456](https://arxiv.org/abs/2509.16456)  
 **代码**: 有（随论文提供）  

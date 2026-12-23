@@ -13,8 +13,12 @@ tags:
   - "全局空间 token"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/rethinking_expressivity_and_degradation-awareness_in_attention_for_all-in-one_bl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Expressivity and Degradation-Awareness in Attention for All-in-One Blind Image Restoration
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/rethinking_expressivity_and_degradation-awareness_in_attention_for_all-in-one_bl/](https://papernotes.org/ICLR2026/image_restoration/rethinking_expressivity_and_degradation-awareness_in_attention_for_all-in-one_bl/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IBzmQVia88](https://openreview.net/forum?id=IBzmQVia88)  
 **论文**: [项目页 ExDA](https://amazingren.github.io/ExDA/)  

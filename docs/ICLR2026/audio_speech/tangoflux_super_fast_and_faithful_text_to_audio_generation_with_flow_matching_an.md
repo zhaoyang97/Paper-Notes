@@ -13,8 +13,12 @@ tags:
   - "在线自迭代对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/tangoflux_super_fast_and_faithful_text_to_audio_generation_with_flow_matching_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TangoFlux: 用流匹配与 CLAP 排序偏好优化实现超快且忠实的文本到音频生成
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/tangoflux_super_fast_and_faithful_text_to_audio_generation_with_flow_matching_an/](https://papernotes.org/ICLR2026/audio_speech/tangoflux_super_fast_and_faithful_text_to_audio_generation_with_flow_matching_an/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qgNs5NmQB7](https://openreview.net/forum?id=qgNs5NmQB7)  
 **代码**: https://tangoflux.github.io/ (有，含生成样例)  

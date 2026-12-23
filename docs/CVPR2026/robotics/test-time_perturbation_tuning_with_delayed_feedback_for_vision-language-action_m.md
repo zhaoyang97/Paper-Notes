@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/test-time_perturbation_tuning_with_delayed_feedback_for_vision-language-action_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Perturbation Tuning with Delayed Feedback for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/test-time_perturbation_tuning_with_delayed_feedback_for_vision-language-action_m/](https://papernotes.org/CVPR2026/robotics/test-time_perturbation_tuning_with_delayed_feedback_for_vision-language-action_m/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zang_Test-Time_Perturbation_Tuning_with_Delayed_Feedback_for_Vision-Language-Action_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/zhoujiahuan1991/CVPR2026-PDF  

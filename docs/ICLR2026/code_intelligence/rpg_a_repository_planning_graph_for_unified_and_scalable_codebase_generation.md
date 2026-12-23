@@ -13,8 +13,12 @@ tags:
   - "test-driven 开发"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/rpg_a_repository_planning_graph_for_unified_and_scalable_codebase_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RPG: A Repository Planning Graph for Unified and Scalable Codebase Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/rpg_a_repository_planning_graph_for_unified_and_scalable_codebase_generation/](https://papernotes.org/ICLR2026/code_intelligence/rpg_a_repository_planning_graph_for_unified_and_scalable_codebase_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VAQq3Y8tIF](https://openreview.net/forum?id=VAQq3Y8tIF)  
 **代码**: https://github.com/microsoft/RPG-ZeroRepo  

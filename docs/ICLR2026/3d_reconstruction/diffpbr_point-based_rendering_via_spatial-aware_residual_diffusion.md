@@ -13,8 +13,12 @@ tags:
   - "自适应光栅化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffPBR: Point-Based Rendering via Spatial-Aware Residual Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/](https://papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tqOBZbW6j8](https://openreview.net/forum?id=tqOBZbW6j8)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "长序列建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/ufo_unifying_feed-forward_and_optimization-based_methods_for_large_driving_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UFO: Unifying Feed-Forward and Optimization-based Methods for Large Driving Scene Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/ufo_unifying_feed-forward_and_optimization-based_methods_for_large_driving_scene/](https://papernotes.org/CVPR2026/autonomous_driving/ufo_unifying_feed-forward_and_optimization-based_methods_for_large_driving_scene/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_UFO_Unifying_Feed-Forward_and_Optimization-based_Methods_for_Large_Driving_Scene_CVPR_2026_paper.html)  
 **代码**: 待确认  

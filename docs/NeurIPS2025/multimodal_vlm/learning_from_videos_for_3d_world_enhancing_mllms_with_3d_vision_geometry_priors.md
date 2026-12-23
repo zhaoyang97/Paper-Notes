@@ -13,8 +13,12 @@ tags:
   - "VGGT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_from_videos_for_3d_world_enhancing_mllms_with_3d_vision_geometry_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Videos for 3D World: Enhancing MLLMs with 3D Vision Geometry Priors
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_from_videos_for_3d_world_enhancing_mllms_with_3d_vision_geometry_priors/](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_from_videos_for_3d_world_enhancing_mllms_with_3d_vision_geometry_priors/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24625](https://arxiv.org/abs/2505.24625)  
 **代码**: [GitHub](https://lavi-lab.github.io/VG-LLM)  

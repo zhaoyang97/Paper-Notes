@@ -13,8 +13,12 @@ tags:
   - "公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/how_bias_binds_measuring_hidden_associations_for_bias_control_in_text-to-image_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Bias Binds: Measuring Hidden Associations for Bias Control in Text-to-Image Compositions
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/how_bias_binds_measuring_hidden_associations_for_bias_control_in_text-to-image_c/](https://papernotes.org/AAAI2026/image_generation/how_bias_binds_measuring_hidden_associations_for_bias_control_in_text-to-image_c/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07091](https://arxiv.org/abs/2511.07091)  
 **代码**: 无  

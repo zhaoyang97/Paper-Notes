@@ -12,8 +12,12 @@ tags:
   - "在策略自蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/cofe_advancing_visual_document_understanding_with_coarse-plus-fine_encoding_in_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/cofe_advancing_visual_document_understanding_with_coarse-plus-fine_encoding_in_m/](https://papernotes.org/AAAI2027/multimodal_vlm/cofe_advancing_visual_document_understanding_with_coarse-plus-fine_encoding_in_m/)  
 **会议**: AAAI 2027（作者自报录用）  
 **arXiv**: [2612.08174](https://arxiv.org/abs/2612.08174)  
 **代码**: [https://github.com/Xigmoid/CoFE](https://github.com/Xigmoid/CoFE)  

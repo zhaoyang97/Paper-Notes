@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/mergebench_a_benchmark_for_merging_domain-specialized_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MergeBench: A Benchmark for Merging Domain-Specialized LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/mergebench_a_benchmark_for_merging_domain-specialized_llms/](https://papernotes.org/NeurIPS2025/optimization/mergebench_a_benchmark_for_merging_domain-specialized_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.10833](https://arxiv.org/abs/2505.10833)  
 **代码**: [yifei-he/mergebench](https://yifei-he.github.io/mergebench/)  

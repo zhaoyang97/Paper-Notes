@@ -13,8 +13,12 @@ tags:
   - "Object Interaction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AFF-ttention! Affordances and Attention models for Short-Term Object Interaction Anticipation
 
+**网页版**: [https://papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/](https://papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2406.01194](https://arxiv.org/abs/2406.01194)  
 **代码**: [https://github.com/lmur98/AFFttention](https://github.com/lmur98/AFFttention)  

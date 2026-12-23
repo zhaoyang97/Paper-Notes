@@ -13,8 +13,12 @@ tags:
   - "条件散度损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/improving_flow_matching_by_aligning_flow_divergence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Flow Matching by Aligning Flow Divergence
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/improving_flow_matching_by_aligning_flow_divergence/](https://papernotes.org/ICML2025/computational_biology/improving_flow_matching_by_aligning_flow_divergence/)  
 **会议**: ICML 2025  
 **arXiv**: [2602.00869](https://arxiv.org/abs/2602.00869)  
 **代码**: [https://github.com/Utah-Math-Data-Science](https://github.com/Utah-Math-Data-Science)  

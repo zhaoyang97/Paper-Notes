@@ -13,8 +13,12 @@ tags:
   - "主观-客观相关性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/ttsds2_resources_and_benchmark_for_evaluating_human-quality_text_to_speech_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTSDS2: Resources and Benchmark for Evaluating Human-Quality Text to Speech Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/ttsds2_resources_and_benchmark_for_evaluating_human-quality_text_to_speech_syste/](https://papernotes.org/ICLR2026/audio_speech/ttsds2_resources_and_benchmark_for_evaluating_human-quality_text_to_speech_syste/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uGai5lYHlV](https://openreview.net/forum?id=uGai5lYHlV)  
 **代码**: https://github.com/ttsds/pipeline （有）  

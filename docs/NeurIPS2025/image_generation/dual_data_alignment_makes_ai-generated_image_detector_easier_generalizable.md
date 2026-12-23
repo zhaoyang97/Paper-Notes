@@ -14,8 +14,12 @@ tags:
   - "数据偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/dual_data_alignment_makes_ai-generated_image_detector_easier_generalizable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Data Alignment Makes AI-Generated Image Detector Easier Generalizable
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/dual_data_alignment_makes_ai-generated_image_detector_easier_generalizable/](https://papernotes.org/NeurIPS2025/image_generation/dual_data_alignment_makes_ai-generated_image_detector_easier_generalizable/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.14359](https://arxiv.org/abs/2505.14359)  
 **代码**: [roy-ch/Dual-Data-Alignment](https://github.com/roy-ch/Dual-Data-Alignment)  

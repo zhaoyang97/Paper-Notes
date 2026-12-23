@@ -13,8 +13,12 @@ tags:
   - "节点级校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/graph_learning/understanding_and_mitigating_under-confidence_in_gnns_from_the_final_layer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Mitigating Under-Confidence in GNNs from the Final Layer
 
+**网页版**: [https://papernotes.org/NeurIPS2026/graph_learning/understanding_and_mitigating_under-confidence_in_gnns_from_the_final_layer/](https://papernotes.org/NeurIPS2026/graph_learning/understanding_and_mitigating_under-confidence_in_gnns_from_the_final_layer/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.11335](https://arxiv.org/abs/2505.11335)  
 **代码**: [https://github.com/huangJC0429/SCAR](https://github.com/huangJC0429/SCAR)  

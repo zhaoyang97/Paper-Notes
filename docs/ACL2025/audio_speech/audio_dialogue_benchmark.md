@@ -13,8 +13,12 @@ tags:
   - "歧义处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/audio_dialogue_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Open-ended Audio Dialogue Understanding for Large Audio-Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/audio_dialogue_benchmark/](https://papernotes.org/ACL2025/audio_speech/audio_dialogue_benchmark/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.05167](https://arxiv.org/abs/2412.05167)  
 **代码**: [项目主页](https://adu-bench.github.io/)  

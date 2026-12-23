@@ -13,8 +13,12 @@ tags:
   - "线性循环神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Length-Independent State Tracking Under a Parallel Scan
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/](https://papernotes.org/ICLR2027/llm_efficiency/length-independent_state_tracking_under_a_parallel_scan/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32447](https://arxiv.org/abs/2609.32447)  
 **OpenReview**: [https://openreview.net/forum?id=U4SXtm1SBf](https://openreview.net/forum?id=U4SXtm1SBf)  

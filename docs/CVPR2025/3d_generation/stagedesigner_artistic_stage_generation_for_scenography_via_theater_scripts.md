@@ -13,8 +13,12 @@ tags:
   - "LLM驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/stagedesigner_artistic_stage_generation_for_scenography_via_theater_scripts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StageDesigner: Artistic Stage Generation for Scenography via Theater Scripts
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/stagedesigner_artistic_stage_generation_for_scenography_via_theater_scripts/](https://papernotes.org/CVPR2025/3d_generation/stagedesigner_artistic_stage_generation_for_scenography_via_theater_scripts/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.02595](https://arxiv.org/abs/2503.02595)  
 **代码**: [项目页面](https://deadsmither5.github.io/2025/01/03/StageDesigner/)  

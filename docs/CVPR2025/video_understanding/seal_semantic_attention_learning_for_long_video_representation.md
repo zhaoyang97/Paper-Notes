@@ -13,8 +13,12 @@ tags:
   - "时序定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/seal_semantic_attention_learning_for_long_video_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEAL: SEmantic Attention Learning for Long Video Representation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/seal_semantic_attention_learning_for_long_video_representation/](https://papernotes.org/CVPR2025/video_understanding/seal_semantic_attention_learning_for_long_video_representation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01798](https://arxiv.org/abs/2412.01798)  
 **代码**: 无  

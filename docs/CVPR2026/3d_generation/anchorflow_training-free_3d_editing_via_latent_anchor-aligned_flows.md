@@ -13,8 +13,12 @@ tags:
   - "免掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/anchorflow_training-free_3d_editing_via_latent_anchor-aligned_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnchorFlow: Training-Free 3D Editing via Latent Anchor-Aligned Flows
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/anchorflow_training-free_3d_editing_via_latent_anchor-aligned_flows/](https://papernotes.org/CVPR2026/3d_generation/anchorflow_training-free_3d_editing_via_latent_anchor-aligned_flows/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_AnchorFlow_Training-Free_3D_Editing_via_Latent_Anchor-Aligned_Flows_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 <https://zhenglinzhou.github.io/AnchorFlow/>）  

@@ -13,8 +13,12 @@ tags:
   - "generative psychometrics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/generative_psycholexical_approach_for_constructing_value/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Psycho-Lexical Approach for Constructing Value Systems in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/generative_psycholexical_approach_for_constructing_value/](https://papernotes.org/ACL2025/llm_nlp/generative_psycholexical_approach_for_constructing_value/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.02444](https://arxiv.org/abs/2502.02444)  
 **代码**: 无  

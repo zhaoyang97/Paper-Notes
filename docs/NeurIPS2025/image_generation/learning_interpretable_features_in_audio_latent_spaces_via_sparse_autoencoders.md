@@ -13,8 +13,12 @@ tags:
   - "控制向量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/learning_interpretable_features_in_audio_latent_spaces_via_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Interpretable Features in Audio Latent Spaces via Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/learning_interpretable_features_in_audio_latent_spaces_via_sparse_autoencoders/](https://papernotes.org/NeurIPS2025/image_generation/learning_interpretable_features_in_audio_latent_spaces_via_sparse_autoencoders/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23802](https://arxiv.org/abs/2510.23802)  
 **代码**: 无（有匿名音频样本: [https://anonymous.4open.science/r/audio_samples-A301/](https://anonymous.4open.science/r/audio_samples-A301/) ）  

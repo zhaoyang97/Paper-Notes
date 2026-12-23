@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/causality_in_video_diffusers_is_separable_from_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causality in Video Diffusers is Separable from Denoising
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/causality_in_video_diffusers_is_separable_from_denoising/](https://papernotes.org/CVPR2026/video_generation/causality_in_video_diffusers_is_separable_from_denoising/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_Causality_in_Video_Diffusers_is_Separable_from_Denoising_CVPR_2026_paper.html)  
 **代码**: 无  

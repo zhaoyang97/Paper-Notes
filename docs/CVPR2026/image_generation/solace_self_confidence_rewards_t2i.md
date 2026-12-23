@@ -13,8 +13,12 @@ tags:
   - "后训练对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/solace_self_confidence_rewards_t2i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOLACE: Improving Text-to-Image Generation with Intrinsic Self-Confidence Rewards
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/solace_self_confidence_rewards_t2i/](https://papernotes.org/CVPR2026/image_generation/solace_self_confidence_rewards_t2i/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00918](https://arxiv.org/abs/2603.00918)  
 **代码**: [https://wookiekim.github.io/SOLACE/](https://wookiekim.github.io/SOLACE/)  

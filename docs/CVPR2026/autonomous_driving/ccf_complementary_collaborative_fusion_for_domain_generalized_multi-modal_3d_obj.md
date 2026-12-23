@@ -13,8 +13,12 @@ tags:
   - "跨域鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/ccf_complementary_collaborative_fusion_for_domain_generalized_multi-modal_3d_obj/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CCF: Complementary Collaborative Fusion for Domain Generalized Multi-Modal 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/ccf_complementary_collaborative_fusion_for_domain_generalized_multi-modal_3d_obj/](https://papernotes.org/CVPR2026/autonomous_driving/ccf_complementary_collaborative_fusion_for_domain_generalized_multi-modal_3d_obj/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.23276](https://arxiv.org/abs/2603.23276)  
 **代码**: [GitHub](https://github.com/IMPL-Lab/CCF.git)  

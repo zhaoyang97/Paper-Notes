@@ -13,8 +13,12 @@ tags:
   - "科学工作流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/llm_agents_making_agent_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Agents Making Agent Tools
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/llm_agents_making_agent_tools/](https://papernotes.org/ACL2025/llm_agent/llm_agents_making_agent_tools/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11705](https://arxiv.org/abs/2502.11705)  
 **代码**: [GitHub](https://github.com/KatherLab/ToolMaker)  

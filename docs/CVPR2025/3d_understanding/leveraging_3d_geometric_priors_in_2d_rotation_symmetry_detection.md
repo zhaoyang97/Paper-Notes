@@ -13,8 +13,12 @@ tags:
   - "集合预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/leveraging_3d_geometric_priors_in_2d_rotation_symmetry_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging 3D Geometric Priors in 2D Rotation Symmetry Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/leveraging_3d_geometric_priors_in_2d_rotation_symmetry_detection/](https://papernotes.org/CVPR2025/3d_understanding/leveraging_3d_geometric_priors_in_2d_rotation_symmetry_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20235](https://arxiv.org/abs/2503.20235)  
 **代码**: [http://cvlab.postech.ac.kr/research/RotSymDETR](http://cvlab.postech.ac.kr/research/RotSymDETR)  

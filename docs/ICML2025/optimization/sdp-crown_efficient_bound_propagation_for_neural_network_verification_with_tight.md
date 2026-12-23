@@ -14,8 +14,12 @@ tags:
   - "CROWN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/sdp-crown_efficient_bound_propagation_for_neural_network_verification_with_tight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDP-CROWN: Efficient Bound Propagation for Neural Network Verification with Tightness of Semidefinite Programming
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/sdp-crown_efficient_bound_propagation_for_neural_network_verification_with_tight/](https://papernotes.org/ICML2025/optimization/sdp-crown_efficient_bound_propagation_for_neural_network_verification_with_tight/)  
 **会议**: ICML2025  
 **arXiv**: [2506.06665](https://arxiv.org/abs/2506.06665)  
 **代码**: [Hong-Ming/SDP-CROWN](https://github.com/Hong-Ming/SDP-CROWN)  

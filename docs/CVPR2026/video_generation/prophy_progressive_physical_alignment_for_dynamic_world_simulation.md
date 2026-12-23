@@ -13,8 +13,12 @@ tags:
   - "VLM 蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/prophy_progressive_physical_alignment_for_dynamic_world_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProPhy: Progressive Physical Alignment for Dynamic World Simulation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/prophy_progressive_physical_alignment_for_dynamic_world_simulation/](https://papernotes.org/CVPR2026/video_generation/prophy_progressive_physical_alignment_for_dynamic_world_simulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_ProPhy_Progressive_Physical_Alignment_for_Dynamic_World_Simulation_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://zijunwa.github.io/prophy/ ）  

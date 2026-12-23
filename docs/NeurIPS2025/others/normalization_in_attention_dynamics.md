@@ -12,8 +12,12 @@ tags:
   - "速度调节"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/normalization_in_attention_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Normalization in Attention Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/normalization_in_attention_dynamics/](https://papernotes.org/NeurIPS2025/others/normalization_in_attention_dynamics/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22026](https://arxiv.org/abs/2510.22026)  
 **代码**: 无  

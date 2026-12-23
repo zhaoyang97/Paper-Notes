@@ -13,8 +13,12 @@ tags:
   - "序列细化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaesarNeRF: Calibrated Semantic Representation for Few-Shot Generalizable Neural Rendering
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/](https://papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/)  
 **会议**: ECCV2024  
 **arXiv**: [2311.15510](https://arxiv.org/abs/2311.15510)  
 **代码**: 待确认  

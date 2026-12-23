@@ -13,8 +13,12 @@ tags:
   - "奇异值分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/adapter_naturally_serves_as_decoupler_for_cross-domain_few-shot_semantic_segment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapter Naturally Serves as Decoupler for Cross-Domain Few-Shot Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ICML2025/segmentation/adapter_naturally_serves_as_decoupler_for_cross-domain_few-shot_semantic_segment/](https://papernotes.org/ICML2025/segmentation/adapter_naturally_serves_as_decoupler_for_cross-domain_few-shot_semantic_segment/)  
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2506.07376](https://arxiv.org/abs/2506.07376)  
 **代码**: 待确认  

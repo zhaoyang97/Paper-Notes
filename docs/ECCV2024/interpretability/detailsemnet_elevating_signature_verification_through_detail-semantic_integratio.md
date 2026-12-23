@@ -13,8 +13,12 @@ tags:
   - "细节-语义集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/interpretability/detailsemnet_elevating_signature_verification_through_detail-semantic_integratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DetailSemNet: Elevating Signature Verification through Detail-Semantic Integration
 
+**网页版**: [https://papernotes.org/ECCV2024/interpretability/detailsemnet_elevating_signature_verification_through_detail-semantic_integratio/](https://papernotes.org/ECCV2024/interpretability/detailsemnet_elevating_signature_verification_through_detail-semantic_integratio/)  
 **会议**: ECCV 2024  
 **arXiv**: [2511.16364](https://arxiv.org/abs/2511.16364)  
 **代码**: [https://github.com/nycu-acm/DetailSemNet_OSV](https://github.com/nycu-acm/DetailSemNet_OSV)  

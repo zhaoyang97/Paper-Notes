@@ -13,8 +13,12 @@ tags:
   - "无失真约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArcMark: Distortion-Free Multi-Byte LLM Watermark via Optimal Transport
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/](https://papernotes.org/NeurIPS2026/llm_safety/arcmark_distortion-free_multi-byte_llm_watermark_via_optimal_transport/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.07235](https://arxiv.org/abs/2602.07235)  
 **OpenReview**: [https://openreview.net/forum?id=FoM8DBv8MZ](https://openreview.net/forum?id=FoM8DBv8MZ)  

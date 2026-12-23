@@ -13,8 +13,12 @@ tags:
   - "两阶段检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/freeret_mllms_as_training-free_retrievers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeRet: MLLMs as Training-Free Retrievers
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/freeret_mllms_as_training-free_retrievers/](https://papernotes.org/ICML2026/multimodal_vlm/freeret_mllms_as_training-free_retrievers/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.24621](https://arxiv.org/abs/2509.24621)  
 **代码**: 无  

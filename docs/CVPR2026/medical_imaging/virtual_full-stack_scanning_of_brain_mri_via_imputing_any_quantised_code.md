@@ -13,8 +13,12 @@ tags:
   - "任意到任意"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/virtual_full-stack_scanning_of_brain_mri_via_imputing_any_quantised_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Virtual Full-stack Scanning of Brain MRI via Imputing Any Quantised Code
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/virtual_full-stack_scanning_of_brain_mri_via_imputing_any_quantised_code/](https://papernotes.org/CVPR2026/medical_imaging/virtual_full-stack_scanning_of_brain_mri_via_imputing_any_quantised_code/)  
 **会议**: CVPR 2026  
 **arXiv**: [2501.18328](https://arxiv.org/abs/2501.18328)  
 **代码**: [有](https://github.com/ycwu1997/CodeBrain)  

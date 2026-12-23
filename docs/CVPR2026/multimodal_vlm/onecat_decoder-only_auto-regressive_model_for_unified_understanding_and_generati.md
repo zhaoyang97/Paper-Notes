@@ -13,8 +13,12 @@ tags:
   - "Next-Scale Prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/onecat_decoder-only_auto-regressive_model_for_unified_understanding_and_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneCAT: Decoder-Only Auto-Regressive Model for Unified Understanding and Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/onecat_decoder-only_auto-regressive_model_for_unified_understanding_and_generati/](https://papernotes.org/CVPR2026/multimodal_vlm/onecat_decoder-only_auto-regressive_model_for_unified_understanding_and_generati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_OneCAT_Decoder-Only_Auto-Regressive_Model_for_Unified_Understanding_and_Generation_CVPR_2026_paper.html)  
 **代码**: https://onecat-ai.github.io/ （项目页）  

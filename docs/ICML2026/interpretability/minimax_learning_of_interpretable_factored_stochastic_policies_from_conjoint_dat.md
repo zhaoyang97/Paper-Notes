@@ -13,8 +13,12 @@ tags:
   - "AMCE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/minimax_learning_of_interpretable_factored_stochastic_policies_from_conjoint_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MiniMax Learning of Interpretable Factored Stochastic Policies from Conjoint Data, with Uncertainty Quantification
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/minimax_learning_of_interpretable_factored_stochastic_policies_from_conjoint_dat/](https://papernotes.org/ICML2026/interpretability/minimax_learning_of_interpretable_factored_stochastic_policies_from_conjoint_dat/)  
 **会议**: ICML 2026  
 **arXiv**: [2504.19043](https://arxiv.org/abs/2504.19043)  
 **代码**: 待确认  

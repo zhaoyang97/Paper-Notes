@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/himacon_discovering_hierarchical_manipulation_concepts_from_unlabeled_multi-moda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiMaCon: Discovering Hierarchical Manipulation Concepts from Unlabeled Multi-Modal Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/himacon_discovering_hierarchical_manipulation_concepts_from_unlabeled_multi-moda/](https://papernotes.org/NeurIPS2025/robotics/himacon_discovering_hierarchical_manipulation_concepts_from_unlabeled_multi-moda/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11321](https://arxiv.org/abs/2510.11321)  
 **代码**: [HiMaCon](https://github.com/zrllrz/HiMaCon)  

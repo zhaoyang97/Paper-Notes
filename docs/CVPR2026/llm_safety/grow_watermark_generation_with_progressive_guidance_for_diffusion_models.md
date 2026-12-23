@@ -13,8 +13,12 @@ tags:
   - "免逆向提取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GROW: Watermark Generation with Progressive Guidance for Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/](https://papernotes.org/CVPR2026/llm_safety/grow_watermark_generation_with_progressive_guidance_for_diffusion_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_GROW_Watermark_Generation_with_Progressive_Guidance_for_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: 无（作者承诺开源，截稿时未放出）  

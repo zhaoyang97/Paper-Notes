@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/benchmarking_and_enabling_efficient_chinese_medical_retrieval_via_asymmetric_enc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking and Enabling Efficient Chinese Medical Retrieval via Asymmetric Encoders
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/benchmarking_and_enabling_efficient_chinese_medical_retrieval_via_asymmetric_enc/](https://papernotes.org/ACL2026/information_retrieval/benchmarking_and_enabling_efficient_chinese_medical_retrieval_via_asymmetric_enc/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10937](https://arxiv.org/abs/2604.10937)  
 **代码**: [GitHub](https://github.com/PhilipGAQ/CARE)  

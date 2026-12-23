@@ -13,8 +13,12 @@ tags:
   - "个性化图像编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/unified_personalized_understanding_generating_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Personalized Understanding, Generating and Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/unified_personalized_understanding_generating_and_editing/](https://papernotes.org/CVPR2026/multimodal_vlm/unified_personalized_understanding_generating_and_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_Unified_Personalized_Understanding_Generating_and_Editing_CVPR_2026_paper.html)  
 **领域**: 多模态VLM  

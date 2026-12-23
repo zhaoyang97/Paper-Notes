@@ -13,8 +13,12 @@ tags:
   - "子空间解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/privacy-aware_video_anomaly_detection_through_orthogonal_subspace_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Privacy-Aware Video Anomaly Detection through Orthogonal Subspace Projection
 
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/privacy-aware_video_anomaly_detection_through_orthogonal_subspace_projection/](https://papernotes.org/ICML2026/video_understanding/privacy-aware_video_anomaly_detection_through_orthogonal_subspace_projection/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.08651](https://arxiv.org/abs/2605.08651)  
 **代码**: 论文未明确公开  

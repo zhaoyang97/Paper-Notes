@@ -13,8 +13,12 @@ tags:
   - "no-regret"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/ecpv2_fast_efficient_and_scalable_global_optimization_of_lipschitz_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECPv2: Fast, Efficient, and Scalable Global Optimization of Lipschitz Functions
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/ecpv2_fast_efficient_and_scalable_global_optimization_of_lipschitz_functions/](https://papernotes.org/AAAI2026/optimization/ecpv2_fast_efficient_and_scalable_global_optimization_of_lipschitz_functions/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.16575](https://arxiv.org/abs/2511.16575)  
 **作者**: Fares Fourati (KAUST), Mohamed-Slim Alouini (KAUST), Vaneet Aggarwal (Purdue)  

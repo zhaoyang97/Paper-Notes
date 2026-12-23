@@ -13,8 +13,12 @@ tags:
   - "文化敏感任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/multilingual_retrieval_augmented_generation_for_culturally-sensitive_tasks_a_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multilingual Retrieval Augmented Generation for Culturally-Sensitive Tasks: A Benchmark for Cross-lingual Robustness
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/multilingual_retrieval_augmented_generation_for_culturally-sensitive_tasks_a_ben/](https://papernotes.org/ACL2025/information_retrieval/multilingual_retrieval_augmented_generation_for_culturally-sensitive_tasks_a_ben/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.01171](https://arxiv.org/abs/2410.01171)  
 **代码**: 有（数据集和代码均已发布）  

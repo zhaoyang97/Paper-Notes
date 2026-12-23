@@ -13,8 +13,12 @@ tags:
   - "对数计算复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/gif_generative_inspiration_for_face_recognition_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIF: Generative Inspiration for Face Recognition at Scale
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/gif_generative_inspiration_for_face_recognition_at_scale/](https://papernotes.org/CVPR2025/image_generation/gif_generative_inspiration_for_face_recognition_at_scale/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.03012](https://arxiv.org/abs/2505.03012)  
 **代码**: 有（论文中提及Code链接）  

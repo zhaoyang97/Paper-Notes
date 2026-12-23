@@ -13,8 +13,12 @@ tags:
   - "长周期训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nemotron-CC: Transforming Common Crawl into a Refined Long-Horizon Pretraining Dataset
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/](https://papernotes.org/ACL2025/llm_pretraining/nemotron_cc_pretraining_data/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.02595](https://arxiv.org/abs/2412.02595)  
 **代码**: [NeMo-Curator](https://github.com/NVIDIA/NeMo-Curator)  

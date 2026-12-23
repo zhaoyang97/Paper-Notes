@@ -13,8 +13,12 @@ tags:
   - "对比损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/biologically_plausible_learning_via_bidirectional_spike-based_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Biologically Plausible Learning via Bidirectional Spike-Based Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/biologically_plausible_learning_via_bidirectional_spike-based_distillation/](https://papernotes.org/ICLR2026/model_compression/biologically_plausible_learning_via_bidirectional_spike-based_distillation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MmWZ2xVJ7z](https://openreview.net/forum?id=MmWZ2xVJ7z)  
 **代码**: https://github.com/alden199/Bidirectional-Spike-Based-Distillation  

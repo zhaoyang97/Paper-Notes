@@ -13,8 +13,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/scenescribe-1m_a_large-scale_video_dataset_with_comprehensive_geometric_and_sema/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneScribe-1M: A Large-Scale Video Dataset with Comprehensive Geometric and Semantic Annotations
 
+**网页版**: [https://papernotes.org/CVPR2026/others/scenescribe-1m_a_large-scale_video_dataset_with_comprehensive_geometric_and_sema/](https://papernotes.org/CVPR2026/others/scenescribe-1m_a_large-scale_video_dataset_with_comprehensive_geometric_and_sema/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.07990](https://arxiv.org/abs/2604.07990)  
 **代码**: [https://wangyunnan.github.io/SceneScribe-1M](https://wangyunnan.github.io/SceneScribe-1M)  

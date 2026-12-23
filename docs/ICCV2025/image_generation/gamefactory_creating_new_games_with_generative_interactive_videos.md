@@ -15,8 +15,12 @@ tags:
   - "世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/gamefactory_creating_new_games_with_generative_interactive_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GameFactory: Creating New Games with Generative Interactive Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/gamefactory_creating_new_games_with_generative_interactive_videos/](https://papernotes.org/ICCV2025/image_generation/gamefactory_creating_new_games_with_generative_interactive_videos/)  
 **会议**: ICCV 2025  
 **代码**: [https://yujiwen.github.io/gamefactory/](https://yujiwen.github.io/gamefactory/) (项目页面)  
 **领域**: 图像生成  

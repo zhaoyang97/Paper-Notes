@@ -13,8 +13,12 @@ tags:
   - "杂合逻辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/logical_expressiveness_of_graph_neural_networks_with_hierarchical_node_individua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Logical Expressiveness of Graph Neural Networks with Hierarchical Node Individualization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/logical_expressiveness_of_graph_neural_networks_with_hierarchical_node_individua/](https://papernotes.org/NeurIPS2025/graph_learning/logical_expressiveness_of_graph_neural_networks_with_hierarchical_node_individua/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2506.13911](https://arxiv.org/abs/2506.13911)

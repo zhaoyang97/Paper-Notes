@@ -13,8 +13,12 @@ tags:
   - "球面梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/sce-depth_a_spherical_compound_eye_framework_for_wide_fov_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCE-Depth: A Spherical Compound Eye Framework for Wide FOV Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/sce-depth_a_spherical_compound_eye_framework_for_wide_fov_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/sce-depth_a_spherical_compound_eye_framework_for_wide_fov_depth_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_SCE-Depth_A_Spherical_Compound_Eye_Framework_for_Wide_FOV_Depth_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZhuYi2000/SCE-Depth  

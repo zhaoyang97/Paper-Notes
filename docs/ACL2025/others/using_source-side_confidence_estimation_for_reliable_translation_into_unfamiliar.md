@@ -12,8 +12,12 @@ tags:
   - "不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/using_source-side_confidence_estimation_for_reliable_translation_into_unfamiliar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Using Source-Side Confidence Estimation for Reliable Translation into Unfamiliar Languages
 
+**网页版**: [https://papernotes.org/ACL2025/others/using_source-side_confidence_estimation_for_reliable_translation_into_unfamiliar/](https://papernotes.org/ACL2025/others/using_source-side_confidence_estimation_for_reliable_translation_into_unfamiliar/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.23305](https://arxiv.org/abs/2503.23305)  
 **代码**: 有 ([https://github.com/kennethsible/confidence-estimation](https://github.com/kennethsible/confidence-estimation))  

@@ -13,8 +13,12 @@ tags:
   - "符号动作空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/tapas_are_free_training-free_adaptation_of_programmatic_agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAPA: Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments
 
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/tapas_are_free_training-free_adaptation_of_programmatic_agen/](https://papernotes.org/AAAI2026/code_intelligence/tapas_are_free_training-free_adaptation_of_programmatic_agen/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.11425](https://arxiv.org/abs/2508.11425)  
 **代码**: 无  

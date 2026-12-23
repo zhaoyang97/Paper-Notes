@@ -13,8 +13,12 @@ tags:
   - "Retention机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/oryx_a_scalable_sequence_model_for_many-agent_coordination_in_offline_marl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Oryx: a Scalable Sequence Model for Many-Agent Coordination in Offline MARL
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/oryx_a_scalable_sequence_model_for_many-agent_coordination_in_offline_marl/](https://papernotes.org/NeurIPS2025/reinforcement_learning/oryx_a_scalable_sequence_model_for_many-agent_coordination_in_offline_marl/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22151](https://arxiv.org/abs/2505.22151)  
 **代码**: [https://github.com/instadeepai/og-marl](https://github.com/instadeepai/og-marl)  

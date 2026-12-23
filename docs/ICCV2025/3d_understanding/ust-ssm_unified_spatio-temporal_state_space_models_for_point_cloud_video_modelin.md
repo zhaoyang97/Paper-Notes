@@ -13,8 +13,12 @@ tags:
   - "Mamba"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UST-SSM: Unified Spatio-Temporal State Space Models for Point Cloud Video Modeling
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/](https://papernotes.org/ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.14604](https://arxiv.org/abs/2508.14604)  
 **代码**: [GitHub](https://github.com/wangzy01/UST-SSM)  

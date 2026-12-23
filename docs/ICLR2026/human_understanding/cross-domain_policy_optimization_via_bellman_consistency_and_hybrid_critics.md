@@ -13,8 +13,12 @@ tags:
   - "负迁移防护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/cross-domain_policy_optimization_via_bellman_consistency_and_hybrid_critics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Domain Policy Optimization via Bellman Consistency and Hybrid Critics
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/cross-domain_policy_optimization_via_bellman_consistency_and_hybrid_critics/](https://papernotes.org/ICLR2026/human_understanding/cross-domain_policy_optimization_via_bellman_consistency_and_hybrid_critics/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.12087](https://arxiv.org/abs/2603.12087)  
 **代码**: [https://rl-bandits-lab.github.io/Cross-Domain-RL/](https://rl-bandits-lab.github.io/Cross-Domain-RL/)  

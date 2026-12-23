@@ -13,8 +13,12 @@ tags:
   - "预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/towards_more_diverse_and_challenging_pre-training_for_point_cloud_learning_self-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards More Diverse and Challenging Pre-training for Point Cloud Learning: Self-Supervised Cross Reconstruction with Decoupled Views
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/towards_more_diverse_and_challenging_pre-training_for_point_cloud_learning_self-/](https://papernotes.org/ICCV2025/self_supervised/towards_more_diverse_and_challenging_pre-training_for_point_cloud_learning_self-/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.01250](https://arxiv.org/abs/2509.01250)  
 **代码**: [GitHub](https://github.com/aHapBean/Point-PQAE)  

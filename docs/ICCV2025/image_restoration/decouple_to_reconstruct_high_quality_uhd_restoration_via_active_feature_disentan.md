@@ -13,8 +13,12 @@ tags:
   - "复数域融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/decouple_to_reconstruct_high_quality_uhd_restoration_via_active_feature_disentan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decouple to Reconstruct: High Quality UHD Restoration via Active Feature Disentanglement and Reversible Fusion
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/decouple_to_reconstruct_high_quality_uhd_restoration_via_active_feature_disentan/](https://papernotes.org/ICCV2025/image_restoration/decouple_to_reconstruct_high_quality_uhd_restoration_via_active_feature_disentan/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.12764](https://arxiv.org/abs/2503.12764)  
 **代码**: 无  

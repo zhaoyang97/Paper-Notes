@@ -13,8 +13,12 @@ tags:
   - "错误修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/iterative_formalization_and_planning_in_partially_observable_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iterative Formalization and Planning in Partially Observable Environments
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/iterative_formalization_and_planning_in_partially_observable_environments/](https://papernotes.org/ACL2026/llm_nlp/iterative_formalization_and_planning_in_partially_observable_environments/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2505.13126](https://arxiv.org/abs/2505.13126)  
 **代码**: [GitHub](https://github.com/zharry29/pddlego-plus)  

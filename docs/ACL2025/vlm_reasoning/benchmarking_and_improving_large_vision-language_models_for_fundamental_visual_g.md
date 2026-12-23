@@ -13,8 +13,12 @@ tags:
   - "结构化视觉推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking and Improving Large Vision-Language Models for Fundamental Visual Graph Understanding and Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g/](https://papernotes.org/ACL2025/vlm_reasoning/benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 多模态VLM  

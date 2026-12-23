@@ -13,8 +13,12 @@ tags:
   - "鲁棒性基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/robust_test-time_video-text_retrieval_benchmarking_and_adapting_for_query_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Test-Time Video-Text Retrieval: Benchmarking and Adapting for Query Shifts
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/robust_test-time_video-text_retrieval_benchmarking_and_adapting_for_query_shifts/](https://papernotes.org/ICLR2026/information_retrieval/robust_test-time_video-text_retrieval_benchmarking_and_adapting_for_query_shifts/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FRkJ3ehpNN](https://openreview.net/forum?id=FRkJ3ehpNN)  
 **代码**: https://github.com/bingqingzhang/vtr_tta.git  

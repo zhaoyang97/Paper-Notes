@@ -13,8 +13,12 @@ tags:
   - "Venn多样性度量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/finding_diverse_solutions_parameterized_by_cliquewidth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding Diverse Solutions Parameterized by Cliquewidth
 
+**网页版**: [https://papernotes.org/AAAI2026/others/finding_diverse_solutions_parameterized_by_cliquewidth/](https://papernotes.org/AAAI2026/others/finding_diverse_solutions_parameterized_by_cliquewidth/)  
 **会议**: AAAI 2026  
 **arXiv**: [2405.20931](https://arxiv.org/abs/2405.20931)  
 **作者**: Karolina Drabik, Tomáš Masařík (University of Warsaw)  

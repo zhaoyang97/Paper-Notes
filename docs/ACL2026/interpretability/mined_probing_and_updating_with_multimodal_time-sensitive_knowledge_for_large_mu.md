@@ -13,8 +13,12 @@ tags:
   - "LMM probing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/mined_probing_and_updating_with_multimodal_time-sensitive_knowledge_for_large_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MINED: Probing and Updating with Multimodal Time-Sensitive Knowledge for Large Multimodal Models
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/mined_probing_and_updating_with_multimodal_time-sensitive_knowledge_for_large_mu/](https://papernotes.org/ACL2026/interpretability/mined_probing_and_updating_with_multimodal_time-sensitive_knowledge_for_large_mu/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.19457](https://arxiv.org/abs/2510.19457)  
 **代码**: 待确认 (论文中未给出)  

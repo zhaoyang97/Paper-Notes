@@ -13,8 +13,12 @@ tags:
   - "反馈引导解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/sarif_segment_anything_for_robust_image_forensics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SARIF: Segment Anything for Robust Image Forensics
 
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/sarif_segment_anything_for_robust_image_forensics/](https://papernotes.org/ECCV2026/segmentation/sarif_segment_anything_for_robust_image_forensics/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.21108](https://arxiv.org/abs/2606.21108)  
 **代码**: [https://github.com/...](https://github.com/...)（有）  

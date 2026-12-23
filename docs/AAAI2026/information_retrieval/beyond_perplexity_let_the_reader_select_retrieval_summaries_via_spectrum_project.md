@@ -13,8 +13,12 @@ tags:
   - "表示空间对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/beyond_perplexity_let_the_reader_select_retrieval_summaries_via_spectrum_project/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Perplexity: Let the Reader Select Retrieval Summaries via Spectrum Projection Score
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/beyond_perplexity_let_the_reader_select_retrieval_summaries_via_spectrum_project/](https://papernotes.org/AAAI2026/information_retrieval/beyond_perplexity_let_the_reader_select_retrieval_summaries_via_spectrum_project/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.05909](https://arxiv.org/abs/2508.05909)  
 **代码**: [https://zhanghao-aaai2026-sps.github.io/AAAI2026-SPS/](https://zhanghao-aaai2026-sps.github.io/AAAI2026-SPS/)  

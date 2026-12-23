@@ -13,8 +13,12 @@ tags:
   - "输入一致重构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/icdiffad_implicit_conditioning_diffusion_model_for_time_series_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ICDiffAD: Implicit Conditioning Diffusion Model for Time Series Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/icdiffad_implicit_conditioning_diffusion_model_for_time_series_anomaly_detection/](https://papernotes.org/ICLR2026/time_series/icdiffad_implicit_conditioning_diffusion_model_for_time_series_anomaly_detection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HIkuWAikXC](https://openreview.net/forum?id=HIkuWAikXC)  
 **代码**: 待确认  

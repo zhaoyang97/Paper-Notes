@@ -13,8 +13,12 @@ tags:
   - "参数化建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/micadangelo_fine-grained_reconstruction_of_constrained_cad_models_from_3d_scans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MiCADangelo: Fine-Grained Reconstruction of Constrained CAD Models from 3D Scans
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/micadangelo_fine-grained_reconstruction_of_constrained_cad_models_from_3d_scans/](https://papernotes.org/NeurIPS2025/3d_reconstruction/micadangelo_fine-grained_reconstruction_of_constrained_cad_models_from_3d_scans/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23429](https://arxiv.org/abs/2510.23429)  
 **代码**: 无  

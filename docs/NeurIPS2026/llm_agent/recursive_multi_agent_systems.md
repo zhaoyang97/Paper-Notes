@@ -13,8 +13,12 @@ tags:
   - "跨智能体迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/recursive_multi_agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recursive Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/recursive_multi_agent_systems/](https://papernotes.org/NeurIPS2026/llm_agent/recursive_multi_agent_systems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.25917](https://arxiv.org/abs/2604.25917)  
 **OpenReview**: [https://openreview.net/forum?id=ML0KFwGcPG](https://openreview.net/forum?id=ML0KFwGcPG)  

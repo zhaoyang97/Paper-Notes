@@ -14,8 +14,12 @@ tags:
   - "形式未定逻辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recovery operators in quasi-Nelson logic: the prelinear case
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31277](https://arxiv.org/abs/2606.31277)  
 **领域**: others  

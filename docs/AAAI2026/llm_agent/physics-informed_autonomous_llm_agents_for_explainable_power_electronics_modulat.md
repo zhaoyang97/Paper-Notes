@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/physics-informed_autonomous_llm_agents_for_explainable_power_electronics_modulat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Informed Autonomous LLM Agents for Explainable Power Electronics Modulation Design
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/physics-informed_autonomous_llm_agents_for_explainable_power_electronics_modulat/](https://papernotes.org/AAAI2026/llm_agent/physics-informed_autonomous_llm_agents_for_explainable_power_electronics_modulat/)  
 **会议**: AAAI 2026  
 **arXiv**: [2411.14214](https://arxiv.org/abs/2411.14214)  
 **代码**: 无  

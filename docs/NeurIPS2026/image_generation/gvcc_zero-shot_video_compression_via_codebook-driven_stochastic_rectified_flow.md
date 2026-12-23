@@ -13,8 +13,12 @@ tags:
   - "零样本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GVCC: Zero-Shot Video Compression via Codebook-Driven Stochastic Rectified Flow
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/](https://papernotes.org/NeurIPS2026/image_generation/gvcc_zero-shot_video_compression_via_codebook-driven_stochastic_rectified_flow/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.26571](https://arxiv.org/abs/2603.26571)  
 **OpenReview**: [https://openreview.net/forum?id=uATPoYzBvE](https://openreview.net/forum?id=uATPoYzBvE)  

@@ -13,8 +13,12 @@ tags:
   - "扩散规划器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/coworld-vla_thinking_in_a_multi-expert_world_model_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoWorld-VLA: Thinking in a Multi-Expert World Model for Autonomous Driving
 
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/coworld-vla_thinking_in_a_multi-expert_world_model_for_autonomous_driving/](https://papernotes.org/NeurIPS2026/autonomous_driving/coworld-vla_thinking_in_a_multi-expert_world_model_for_autonomous_driving/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10426](https://arxiv.org/abs/2605.10426)  
 **OpenReview**: [https://openreview.net/forum?id=19TafUAsz0](https://openreview.net/forum?id=19TafUAsz0)  

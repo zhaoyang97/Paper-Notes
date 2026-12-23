@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/tacforcing_streaming_action_generation_with_execution-time_tactile_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/tacforcing_streaming_action_generation_with_execution-time_tactile_feedback/](https://papernotes.org/ICLR2027/robotics/tacforcing_streaming_action_generation_with_execution-time_tactile_feedback/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.25798](https://arxiv.org/abs/2608.25798)  
 **OpenReview**: [https://openreview.net/forum?id=DjKdO0glqv](https://openreview.net/forum?id=DjKdO0glqv)  

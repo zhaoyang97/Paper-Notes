@@ -13,8 +13,12 @@ tags:
   - "4-bit 量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rounding in Preconditioner Space: Redesigning 4-bit AdamW Optimizer-State Quantization
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/](https://papernotes.org/ICLR2027/optimization/rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.12444](https://arxiv.org/abs/2610.12444)  
 **OpenReview**: [https://openreview.net/forum?id=Cb794G8ZzP](https://openreview.net/forum?id=Cb794G8ZzP)  

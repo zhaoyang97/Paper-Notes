@@ -13,8 +13,12 @@ tags:
   - "退化感知恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/learning_phase_distortion_with_selective_state_space_models_for_video_turbulence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Phase Distortion with Selective State Space Models for Video Turbulence Mitigation
 
+**网页版**: [https://papernotes.org/CVPR2025/physics/learning_phase_distortion_with_selective_state_space_models_for_video_turbulence/](https://papernotes.org/CVPR2025/physics/learning_phase_distortion_with_selective_state_space_models_for_video_turbulence/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.02697](https://arxiv.org/abs/2504.02697)  
 **代码**: [https://xg416.github.io/MambaTM](https://xg416.github.io/MambaTM)  

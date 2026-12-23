@@ -13,8 +13,12 @@ tags:
   - "领域对齐基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/uncovering_challenges_of_solving_the_continuous_gromov-wasserstein_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Challenges of Solving the Continuous Gromov-Wasserstein Problem
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/uncovering_challenges_of_solving_the_continuous_gromov-wasserstein_problem/](https://papernotes.org/NeurIPS2026/learning_theory/uncovering_challenges_of_solving_the_continuous_gromov-wasserstein_problem/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2303.05978](https://arxiv.org/abs/2303.05978)  
 **论文**: [https://arxiv.org/abs/2303.05978](https://arxiv.org/abs/2303.05978)  

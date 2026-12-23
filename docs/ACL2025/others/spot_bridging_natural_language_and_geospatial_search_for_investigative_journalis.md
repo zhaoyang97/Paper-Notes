@@ -7,8 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/spot_bridging_natural_language_and_geospatial_search_for_investigative_journalis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPOT: Bridging Natural Language and Geospatial Search for Investigative Journalists
 
+- **网页版**: [https://papernotes.org/ACL2025/others/spot_bridging_natural_language_and_geospatial_search_for_investigative_journalis/](https://papernotes.org/ACL2025/others/spot_bridging_natural_language_and_geospatial_search_for_investigative_journalis/)
 - **会议**: ACL 2025
 - **arXiv**: [2506.13188](https://arxiv.org/abs/2506.13188)
 - **代码**: [GitHub](https://github.com/dw-innovation/kid2-spot) | [Demo](https://www.findthatspot.io/)

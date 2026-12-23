@@ -13,8 +13,12 @@ tags:
   - "hallucination"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/revsi_rebuilding_visual_spatial_intelligence_evaluation_for_accurate_assessment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReVSI: Rebuilding Visual Spatial Intelligence Evaluation for Accurate Assessment of VLM 3D Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/revsi_rebuilding_visual_spatial_intelligence_evaluation_for_accurate_assessment_/](https://papernotes.org/ICML2026/vlm_reasoning/revsi_rebuilding_visual_spatial_intelligence_evaluation_for_accurate_assessment_/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.24300](https://arxiv.org/abs/2604.24300)  
 **代码**: 有（项目页 + GitHub + HuggingFace）  

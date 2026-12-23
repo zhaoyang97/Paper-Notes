@@ -12,8 +12,12 @@ tags:
   - "集成学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single-Teacher View Augmentation: Boosting Knowledge Distillation via Angular Diversity
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/](https://papernotes.org/NeurIPS2025/model_compression/single-teacher_view_augmentation_boosting_knowledge_distillation_via_angular_div/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22480](https://arxiv.org/abs/2510.22480)  
 **作者**: Seonghoon Yu (GIST), Dongjun Nam (POSTECH), Dina Katabi (MIT CSAIL), Jeany Son (POSTECH)  

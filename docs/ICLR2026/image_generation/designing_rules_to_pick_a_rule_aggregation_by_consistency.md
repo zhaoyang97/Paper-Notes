@@ -13,8 +13,12 @@ tags:
   - "公理化分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/designing_rules_to_pick_a_rule_aggregation_by_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Designing Rules to Pick a Rule: Aggregation by Consistency
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/designing_rules_to_pick_a_rule_aggregation_by_consistency/](https://papernotes.org/ICLR2026/image_generation/designing_rules_to_pick_a_rule_aggregation_by_consistency/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xxsacQ3tdb](https://openreview.net/forum?id=xxsacQ3tdb)  
 **代码**: 待确认  

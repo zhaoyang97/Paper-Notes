@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/teaching_vlm_ask_ambiguity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching Vision-Language Models to Ask: Resolving Ambiguity in Visual Questions
+
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/teaching_vlm_ask_ambiguity/](https://papernotes.org/ACL2025/multimodal_vlm/teaching_vlm_ask_ambiguity/)  
 
 | 会议 | arXiv | 代码 | 领域 | 关键词 |
 |------|-------|------|------|--------|

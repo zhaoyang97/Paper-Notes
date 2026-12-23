@@ -13,8 +13,12 @@ tags:
   - "GAN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/osdface_one-step_diffusion_model_for_face_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSDFace: One-Step Diffusion Model for Face Restoration
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/osdface_one-step_diffusion_model_for_face_restoration/](https://papernotes.org/CVPR2025/image_generation/osdface_one-step_diffusion_model_for_face_restoration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17163](https://arxiv.org/abs/2411.17163)  
 **代码**: [https://github.com/jkwang28/OSDFace](https://github.com/jkwang28/OSDFace)  

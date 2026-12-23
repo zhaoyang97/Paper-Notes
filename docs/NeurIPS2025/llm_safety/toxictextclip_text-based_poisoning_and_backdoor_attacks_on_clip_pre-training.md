@@ -13,8 +13,12 @@ tags:
   - "多模态安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/toxictextclip_text-based_poisoning_and_backdoor_attacks_on_clip_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToxicTextCLIP: Text-Based Poisoning and Backdoor Attacks on CLIP Pre-training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/toxictextclip_text-based_poisoning_and_backdoor_attacks_on_clip_pre-training/](https://papernotes.org/NeurIPS2025/llm_safety/toxictextclip_text-based_poisoning_and_backdoor_attacks_on_clip_pre-training/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00446](https://arxiv.org/abs/2511.00446)  
 **代码**: [GitHub](https://github.com/xinyaocse/ToxicTextCLIP/)  

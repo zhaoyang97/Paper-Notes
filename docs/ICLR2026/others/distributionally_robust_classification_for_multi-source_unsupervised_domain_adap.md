@@ -12,8 +12,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/distributionally_robust_classification_for_multi-source_unsupervised_domain_adap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributionally Robust Classification for Multi-Source Unsupervised Domain Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/others/distributionally_robust_classification_for_multi-source_unsupervised_domain_adap/](https://papernotes.org/ICLR2026/others/distributionally_robust_classification_for_multi-source_unsupervised_domain_adap/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.21315](https://arxiv.org/abs/2601.21315)  
 **代码**: 无  

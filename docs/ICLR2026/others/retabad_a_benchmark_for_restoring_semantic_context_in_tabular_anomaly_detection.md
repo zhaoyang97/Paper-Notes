@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/retabad_a_benchmark_for_restoring_semantic_context_in_tabular_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReTabAD: A Benchmark for Restoring Semantic Context in Tabular Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/others/retabad_a_benchmark_for_restoring_semantic_context_in_tabular_anomaly_detection/](https://papernotes.org/ICLR2026/others/retabad_a_benchmark_for_restoring_semantic_context_in_tabular_anomaly_detection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UFwgg44VZq](https://openreview.net/forum?id=UFwgg44VZq)  
 **代码**: https://yoonsanghyu.github.io/ReTabAD/  

@@ -14,8 +14,12 @@ tags:
   - "交互感知路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/massively_multimodal_foundation_models_a_framework_for_capturing_interactions_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Massively Multimodal Foundation Models: A Framework for Capturing Interactions with Specialized Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/massively_multimodal_foundation_models_a_framework_for_capturing_interactions_wi/](https://papernotes.org/ICLR2026/multimodal_vlm/massively_multimodal_foundation_models_a_framework_for_capturing_interactions_wi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qF9WJxvHX8](https://openreview.net/forum?id=qF9WJxvHX8)  
 **代码**: 待确认  

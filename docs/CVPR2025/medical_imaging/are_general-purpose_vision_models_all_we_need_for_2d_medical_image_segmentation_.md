@@ -13,8 +13,12 @@ tags:
   - "模型选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/are_general-purpose_vision_models_all_we_need_for_2d_medical_image_segmentation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are General-Purpose Vision Models All We Need for 2D Medical Image Segmentation?
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/are_general-purpose_vision_models_all_we_need_for_2d_medical_image_segmentation_/](https://papernotes.org/CVPR2025/medical_imaging/are_general-purpose_vision_models_all_we_need_for_2d_medical_image_segmentation_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13044](https://arxiv.org/abs/2603.13044)  
 **代码**: [GitHub](https://github.com/VanessaBorst/GPVision4MIS/)  

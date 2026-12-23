@@ -13,8 +13,12 @@ tags:
   - "EDA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/si-gt_fast_interconnect_signal_integrity_analysis_for_integrated_circuit_design_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Si-GT: Fast Interconnect Signal Integrity Analysis for Integrated Circuit Design via Graph Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/si-gt_fast_interconnect_signal_integrity_analysis_for_integrated_circuit_design_/](https://papernotes.org/ICLR2026/graph_learning/si-gt_fast_interconnect_signal_integrity_analysis_for_integrated_circuit_design_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=orO5727bSh](https://openreview.net/forum?id=orO5727bSh)  
 **代码**: https://github.com/xlab-ub/Si-GT  

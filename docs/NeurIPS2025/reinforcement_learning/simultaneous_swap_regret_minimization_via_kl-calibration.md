@@ -13,8 +13,12 @@ tags:
   - "Blum-Mansour Reduction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simultaneous Swap Regret Minimization via KL-Calibration
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/](https://papernotes.org/NeurIPS2025/reinforcement_learning/simultaneous_swap_regret_minimization_via_kl-calibration/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.16387](https://arxiv.org/abs/2502.16387)  
 **代码**: 无  

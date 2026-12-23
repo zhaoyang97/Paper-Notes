@@ -13,8 +13,12 @@ tags:
   - "实时目标检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YOLOv9: Learning What You Want to Learn Using Programmable Gradient Information
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/](https://papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/)  
 **会议**: ECCV 2024  
 **arXiv**: [2402.13616](https://arxiv.org/abs/2402.13616)  
 **代码**: [https://github.com/WongKinYiu/yolov9](https://github.com/WongKinYiu/yolov9)  

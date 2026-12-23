@@ -13,8 +13,12 @@ tags:
   - "对话基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/coprus_consistency_preserving_utterance_synthesis_towards_more_realistic_benchma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoPrUS: Consistency Preserving Utterance Synthesis Towards More Realistic Benchmark
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/coprus_consistency_preserving_utterance_synthesis_towards_more_realistic_benchma/](https://papernotes.org/ACL2025/llm_evaluation/coprus_consistency_preserving_utterance_synthesis_towards_more_realistic_benchma/)  
 **会议**: ACL 2025  
 **领域**: LLM评测  
 **关键词**: 对话合成、一致性保持、基准构建、数据增强、对话基准测试

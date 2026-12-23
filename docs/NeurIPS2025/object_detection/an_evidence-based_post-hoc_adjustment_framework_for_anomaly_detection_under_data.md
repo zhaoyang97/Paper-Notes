@@ -13,8 +13,12 @@ tags:
   - "post-hoc adjustment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/an_evidence-based_post-hoc_adjustment_framework_for_anomaly_detection_under_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EPHAD: An Evidence-Based Post-Hoc Adjustment Framework for Anomaly Detection Under Data Contamination
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/an_evidence-based_post-hoc_adjustment_framework_for_anomaly_detection_under_data/](https://papernotes.org/NeurIPS2025/object_detection/an_evidence-based_post-hoc_adjustment_framework_for_anomaly_detection_under_data/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21296](https://arxiv.org/abs/2510.21296)  
 **代码**: [GitHub](https://github.com/sukanyapatra1997/EPHAD)  

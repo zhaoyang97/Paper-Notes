@@ -13,8 +13,12 @@ tags:
   - "causal consistency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/lim_large_interpolator_model_for_dynamic_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIM: Large Interpolator Model for Dynamic Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/lim_large_interpolator_model_for_dynamic_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/lim_large_interpolator_model_for_dynamic_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.22537](https://arxiv.org/abs/2503.22537)  
 **代码**: 项目页面提供  

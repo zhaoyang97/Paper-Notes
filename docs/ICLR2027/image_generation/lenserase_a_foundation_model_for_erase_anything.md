@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LensErase: A Foundation Model for Erase Anything
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/](https://papernotes.org/ICLR2027/image_generation/lenserase_a_foundation_model_for_erase_anything/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.18072](https://arxiv.org/abs/2610.18072)  
 **OpenReview**: [https://openreview.net/forum?id=LqgBCd5zmO](https://openreview.net/forum?id=LqgBCd5zmO)  

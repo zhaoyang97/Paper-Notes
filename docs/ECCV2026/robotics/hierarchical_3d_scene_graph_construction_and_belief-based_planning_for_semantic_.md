@@ -13,8 +13,12 @@ tags:
   - "零样本导航"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/hierarchical_3d_scene_graph_construction_and_belief-based_planning_for_semantic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical 3D Scene Graph Construction and Belief-based Planning for Semantic Navigation
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/hierarchical_3d_scene_graph_construction_and_belief-based_planning_for_semantic_/](https://papernotes.org/ECCV2026/robotics/hierarchical_3d_scene_graph_construction_and_belief-based_planning_for_semantic_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31071](https://arxiv.org/abs/2606.31071)  
 **代码**: 待确认  

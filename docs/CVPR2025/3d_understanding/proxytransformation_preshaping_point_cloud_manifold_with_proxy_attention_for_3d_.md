@@ -13,8 +13,12 @@ tags:
   - "流形变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProxyTransformation: Preshaping Point Cloud Manifold with Proxy Attention for 3D Visual Grounding
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/](https://papernotes.org/CVPR2025/3d_understanding/proxytransformation_preshaping_point_cloud_manifold_with_proxy_attention_for_3d_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.19247](https://arxiv.org/abs/2502.19247)  
 **代码**: 无  

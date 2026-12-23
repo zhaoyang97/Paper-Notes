@@ -13,8 +13,12 @@ tags:
   - "逻辑错误率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/saq_stabilizer-aware_quantum_error_correction_decoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAQ: Stabilizer-Aware Quantum Error Correction Decoder
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/saq_stabilizer-aware_quantum_error_correction_decoder/](https://papernotes.org/ICLR2026/physics/saq_stabilizer-aware_quantum_error_correction_decoder/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ySp8faVj6k](https://openreview.net/forum?id=ySp8faVj6k)  
 **代码**: https://github.com/DavidZenati/SAQ-Decoder/tree/main  

@@ -13,8 +13,12 @@ tags:
   - "自我纠错"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/improving_rationality_in_the_reasoning_process_of_language_models_through_self-p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Rationality in the Reasoning Process of Language Models through Self-playing Game
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/improving_rationality_in_the_reasoning_process_of_language_models_through_self-p/](https://papernotes.org/ICML2025/llm_reasoning/improving_rationality_in_the_reasoning_process_of_language_models_through_self-p/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.22920](https://arxiv.org/abs/2506.22920)  
 **代码**: 有（论文中提到已开源）  

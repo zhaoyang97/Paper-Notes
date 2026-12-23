@@ -13,8 +13,12 @@ tags:
   - "理论保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/towards_source-free_machine_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Source-Free Machine Unlearning
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/towards_source-free_machine_unlearning/](https://papernotes.org/CVPR2025/llm_safety/towards_source-free_machine_unlearning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2508.15127](https://arxiv.org/abs/2508.15127)  
 **代码**: [https://github.com/UCR-Vision-and-Learning-Group/mixed-linear-forgetting](https://github.com/UCR-Vision-and-Learning-Group/mixed-linear-forgetting)  

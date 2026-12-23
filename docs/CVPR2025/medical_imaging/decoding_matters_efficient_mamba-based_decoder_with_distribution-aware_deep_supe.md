@@ -13,8 +13,12 @@ tags:
   - "KL-divergence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/decoding_matters_efficient_mamba-based_decoder_with_distribution-aware_deep_supe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding Matters: Efficient Mamba-Based Decoder with Distribution-Aware Deep Supervision for Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/decoding_matters_efficient_mamba-based_decoder_with_distribution-aware_deep_supe/](https://papernotes.org/CVPR2025/medical_imaging/decoding_matters_efficient_mamba-based_decoder_with_distribution-aware_deep_supe/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12547](https://arxiv.org/abs/2603.12547)  
 **代码**: 待发布（接收后公开）  

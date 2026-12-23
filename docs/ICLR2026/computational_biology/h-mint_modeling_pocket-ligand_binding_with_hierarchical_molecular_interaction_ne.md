@@ -14,8 +14,12 @@ tags:
   - "虚拟筛选"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/h-mint_modeling_pocket-ligand_binding_with_hierarchical_molecular_interaction_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # h-MINT: Modeling Pocket-Ligand Binding with Hierarchical Molecular Interaction Network
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/h-mint_modeling_pocket-ligand_binding_with_hierarchical_molecular_interaction_ne/](https://papernotes.org/ICLR2026/computational_biology/h-mint_modeling_pocket-ligand_binding_with_hierarchical_molecular_interaction_ne/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ajywV0kKXk](https://openreview.net/forum?id=ajywV0kKXk)  
 **代码**: [https://github.com/Atomu2014/hmint](https://github.com/Atomu2014/hmint)  

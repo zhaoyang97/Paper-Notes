@@ -13,8 +13,12 @@ tags:
   - "零样本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/driftscope_measuring_the_hidden_effects_of_diffusion_model_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriftScope: Measuring The Hidden Effects of Diffusion Model Adaptation
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/driftscope_measuring_the_hidden_effects_of_diffusion_model_adaptation/](https://papernotes.org/ECCV2026/image_generation/driftscope_measuring_the_hidden_effects_of_diffusion_model_adaptation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00183](https://arxiv.org/abs/2607.00183)  
 **代码**: 无（项目页 [https://hyping111.github.io/DriftScope/](https://hyping111.github.io/DriftScope/)）  

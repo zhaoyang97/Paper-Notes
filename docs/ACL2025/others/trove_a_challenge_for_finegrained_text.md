@@ -12,8 +12,12 @@ tags:
   - "多文档"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/trove_a_challenge_for_finegrained_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TROVE: A Challenge for Fine-Grained Text Provenance via Source Sentence Tracing and Relationship Classification
 
+**网页版**: [https://papernotes.org/ACL2025/others/trove_a_challenge_for_finegrained_text/](https://papernotes.org/ACL2025/others/trove_a_challenge_for_finegrained_text/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.15289](https://arxiv.org/abs/2503.15289)  
 **代码**: [GitHub](https://github.com/ZNLP/ZNLP-Dataset)  

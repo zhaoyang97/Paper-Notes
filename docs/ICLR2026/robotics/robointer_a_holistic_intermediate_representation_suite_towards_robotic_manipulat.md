@@ -13,8 +13,12 @@ tags:
   - "plan-then-execute"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/robointer_a_holistic_intermediate_representation_suite_towards_robotic_manipulat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboInter: A Holistic Intermediate Representation Suite Towards Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/robointer_a_holistic_intermediate_representation_suite_towards_robotic_manipulat/](https://papernotes.org/ICLR2026/robotics/robointer_a_holistic_intermediate_representation_suite_towards_robotic_manipulat/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.09973](https://arxiv.org/abs/2602.09973)  
 **代码**: [GitHub](https://github.com/RoboInter)  

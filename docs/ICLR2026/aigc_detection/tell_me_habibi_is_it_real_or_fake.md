@@ -13,8 +13,12 @@ tags:
   - "多语种"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/tell_me_habibi_is_it_real_or_fake/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tell me Habibi, is it Real or Fake?
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/tell_me_habibi_is_it_real_or_fake/](https://papernotes.org/ICLR2026/aigc_detection/tell_me_habibi_is_it_real_or_fake/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EbrPXZTVJ9](https://openreview.net/forum?id=EbrPXZTVJ9)  
 **代码**: 数据集公开（论文称 public，具体链接以原文为准）  

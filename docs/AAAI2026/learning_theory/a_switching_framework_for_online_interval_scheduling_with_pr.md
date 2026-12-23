@@ -13,8 +13,12 @@ tags:
   - "随机化算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/learning_theory/a_switching_framework_for_online_interval_scheduling_with_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Switching Framework for Online Interval Scheduling with Predictions
 
+**网页版**: [https://papernotes.org/AAAI2026/learning_theory/a_switching_framework_for_online_interval_scheduling_with_pr/](https://papernotes.org/AAAI2026/learning_theory/a_switching_framework_for_online_interval_scheduling_with_pr/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16194](https://arxiv.org/abs/2511.16194)  
 **代码**: 无  

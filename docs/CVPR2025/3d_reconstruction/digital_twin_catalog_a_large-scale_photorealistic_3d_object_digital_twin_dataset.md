@@ -13,8 +13,12 @@ tags:
   - "自中心重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/digital_twin_catalog_a_large-scale_photorealistic_3d_object_digital_twin_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Digital Twin Catalog: A Large-Scale Photorealistic 3D Object Digital Twin Dataset
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/digital_twin_catalog_a_large-scale_photorealistic_3d_object_digital_twin_dataset/](https://papernotes.org/CVPR2025/3d_reconstruction/digital_twin_catalog_a_large-scale_photorealistic_3d_object_digital_twin_dataset/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.08541](https://arxiv.org/abs/2504.08541)  
 **代码**: [https://www.projectaria.com/datasets/dtc/](https://www.projectaria.com/datasets/dtc/)  

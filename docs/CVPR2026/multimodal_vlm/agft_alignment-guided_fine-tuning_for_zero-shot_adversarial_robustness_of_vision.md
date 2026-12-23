@@ -13,8 +13,12 @@ tags:
   - "分布一致性校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/agft_alignment-guided_fine-tuning_for_zero-shot_adversarial_robustness_of_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGFT: Alignment-Guided Fine-Tuning for Zero-Shot Adversarial Robustness of Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/agft_alignment-guided_fine-tuning_for_zero-shot_adversarial_robustness_of_vision/](https://papernotes.org/CVPR2026/multimodal_vlm/agft_alignment-guided_fine-tuning_for_zero-shot_adversarial_robustness_of_vision/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.29410](https://arxiv.org/abs/2603.29410)  
 **代码**: [GitHub](https://github.com/YuboCui/AGFT)  

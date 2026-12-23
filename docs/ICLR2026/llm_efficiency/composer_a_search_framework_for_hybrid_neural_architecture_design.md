@@ -13,8 +13,12 @@ tags:
   - "贝叶斯优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/composer_a_search_framework_for_hybrid_neural_architecture_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composer: A Search Framework for Hybrid Neural Architecture Design
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/composer_a_search_framework_for_hybrid_neural_architecture_design/](https://papernotes.org/ICLR2026/llm_efficiency/composer_a_search_framework_for_hybrid_neural_architecture_design/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=m00gjQfpCc](https://openreview.net/forum?id=m00gjQfpCc)  
 **代码**: 待确认  

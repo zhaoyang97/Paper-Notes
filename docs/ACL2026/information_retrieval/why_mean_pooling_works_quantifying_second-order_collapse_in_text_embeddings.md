@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/why_mean_pooling_works_quantifying_second-order_collapse_in_text_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Mean Pooling Works: Quantifying Second-Order Collapse in Text Embeddings
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/why_mean_pooling_works_quantifying_second-order_collapse_in_text_embeddings/](https://papernotes.org/ACL2026/information_retrieval/why_mean_pooling_works_quantifying_second-order_collapse_in_text_embeddings/)  
 **会议**: ACL2026  
 **arXiv**: [2604.27398](https://arxiv.org/abs/2604.27398)  
 **代码**: 未提及  

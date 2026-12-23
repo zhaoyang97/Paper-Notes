@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/whats_holding_back_latent_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What’s Holding Back Latent Visual Reasoning?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/whats_holding_back_latent_visual_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/whats_holding_back_latent_visual_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18445](https://arxiv.org/abs/2605.18445)  
 **OpenReview**: [https://openreview.net/forum?id=xLMXsTUIOX](https://openreview.net/forum?id=xLMXsTUIOX)  

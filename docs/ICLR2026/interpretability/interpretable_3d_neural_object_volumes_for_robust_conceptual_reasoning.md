@@ -13,8 +13,12 @@ tags:
   - "可解释分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/interpretable_3d_neural_object_volumes_for_robust_conceptual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable 3D Neural Object Volumes for Robust Conceptual Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/interpretable_3d_neural_object_volumes_for_robust_conceptual_reasoning/](https://papernotes.org/ICLR2026/interpretability/interpretable_3d_neural_object_volumes_for_robust_conceptual_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VSPLa2Sito](https://openreview.net/forum?id=VSPLa2Sito)  
 **代码**: [github.com/phamleyennhi/CAVE](https://github.com/phamleyennhi/CAVE)  

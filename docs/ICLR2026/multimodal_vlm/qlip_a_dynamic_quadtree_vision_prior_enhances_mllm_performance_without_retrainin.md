@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/qlip_a_dynamic_quadtree_vision_prior_enhances_mllm_performance_without_retrainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QLIP: A Dynamic Quadtree Vision Prior Enhances MLLM Performance Without Retraining
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/qlip_a_dynamic_quadtree_vision_prior_enhances_mllm_performance_without_retrainin/](https://papernotes.org/ICLR2026/multimodal_vlm/qlip_a_dynamic_quadtree_vision_prior_enhances_mllm_performance_without_retrainin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DSq3r8PjpQ](https://openreview.net/forum?id=DSq3r8PjpQ)  
 **代码**: https://github.com/KyroChi/qlip  

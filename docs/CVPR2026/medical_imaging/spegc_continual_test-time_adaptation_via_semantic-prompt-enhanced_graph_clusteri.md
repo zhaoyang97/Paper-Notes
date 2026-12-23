@@ -14,8 +14,12 @@ tags:
   - "视网膜/息肉分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/spegc_continual_test-time_adaptation_via_semantic-prompt-enhanced_graph_clusteri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPEGC: Continual Test-Time Adaptation via Semantic-Prompt-Enhanced Graph Clustering for Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/spegc_continual_test-time_adaptation_via_semantic-prompt-enhanced_graph_clusteri/](https://papernotes.org/CVPR2026/medical_imaging/spegc_continual_test-time_adaptation_via_semantic-prompt-enhanced_graph_clusteri/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.11492](https://arxiv.org/abs/2603.11492)  
 **代码**: [Jwei-Z/SPEGC-for-MIS](https://github.com/Jwei-Z/SPEGC-for-MIS)  

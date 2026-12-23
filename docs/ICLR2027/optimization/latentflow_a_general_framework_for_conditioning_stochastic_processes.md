@@ -13,8 +13,12 @@ tags:
   - "经验贝叶斯参数估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/latentflow_a_general_framework_for_conditioning_stochastic_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LatentFlow: A General Framework for Conditioning Stochastic Processes
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/latentflow_a_general_framework_for_conditioning_stochastic_processes/](https://papernotes.org/ICLR2027/optimization/latentflow_a_general_framework_for_conditioning_stochastic_processes/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.12922](https://arxiv.org/abs/2607.12922)  
 **OpenReview**: [https://openreview.net/forum?id=5f4catzyzC](https://openreview.net/forum?id=5f4catzyzC)  

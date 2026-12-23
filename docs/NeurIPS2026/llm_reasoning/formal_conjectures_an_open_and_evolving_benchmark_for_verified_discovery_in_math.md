@@ -12,8 +12,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/formal_conjectures_an_open_and_evolving_benchmark_for_verified_discovery_in_math/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/formal_conjectures_an_open_and_evolving_benchmark_for_verified_discovery_in_math/](https://papernotes.org/NeurIPS2026/llm_reasoning/formal_conjectures_an_open_and_evolving_benchmark_for_verified_discovery_in_math/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13171](https://arxiv.org/abs/2605.13171)  
 **论文**: [https://arxiv.org/abs/2605.13171](https://arxiv.org/abs/2605.13171) [https://openreview.net/forum?id=YcOzhUo7z3](https://openreview.net/forum?id=YcOzhUo7z3)  

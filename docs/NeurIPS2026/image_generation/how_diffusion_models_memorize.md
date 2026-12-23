@@ -13,8 +13,12 @@ tags:
   - "潜空间动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Diffusion Models Memorize
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/](https://papernotes.org/NeurIPS2026/image_generation/how_diffusion_models_memorize/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.25705](https://arxiv.org/abs/2509.25705)  
 **论文**: [https://arxiv.org/abs/2509.25705](https://arxiv.org/abs/2509.25705)  

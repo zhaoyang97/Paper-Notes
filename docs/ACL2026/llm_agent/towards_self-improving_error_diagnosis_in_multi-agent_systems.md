@@ -13,8 +13,12 @@ tags:
   - "后向追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/towards_self-improving_error_diagnosis_in_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Self-Improving Error Diagnosis in Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/towards_self-improving_error_diagnosis_in_multi-agent_systems/](https://papernotes.org/ACL2026/llm_agent/towards_self-improving_error_diagnosis_in_multi-agent_systems/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17658](https://arxiv.org/abs/2604.17658)  
 **代码**: 无  

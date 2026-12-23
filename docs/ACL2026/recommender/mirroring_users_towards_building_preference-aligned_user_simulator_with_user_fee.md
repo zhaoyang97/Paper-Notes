@@ -12,8 +12,12 @@ tags:
   - "决策过程蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/mirroring_users_towards_building_preference-aligned_user_simulator_with_user_fee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mirroring Users: Towards Building Preference-aligned User Simulator with User Feedback in Recommendation
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/mirroring_users_towards_building_preference-aligned_user_simulator_with_user_fee/](https://papernotes.org/ACL2026/recommender/mirroring_users_towards_building_preference-aligned_user_simulator_with_user_fee/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.18142](https://arxiv.org/abs/2508.18142)  
 **代码**: https://github.com/Joinn99/UserMirrorer  

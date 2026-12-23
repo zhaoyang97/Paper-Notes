@@ -13,8 +13,12 @@ tags:
   - "临床AI协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/human-in-the-loop_interactive_report_generation_for_chronic_disease_adherence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human-in-the-Loop Interactive Report Generation for Chronic Disease Adherence
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/human-in-the-loop_interactive_report_generation_for_chronic_disease_adherence/](https://papernotes.org/AAAI2026/medical_imaging/human-in-the-loop_interactive_report_generation_for_chronic_disease_adherence/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.06364](https://arxiv.org/abs/2601.06364)  
 **代码**: 无  

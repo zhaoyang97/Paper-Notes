@@ -13,8 +13,12 @@ tags:
   - "事件幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/hallucination/lidar-event_stereo_fusion_with_hallucinations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiDAR-Event Stereo Fusion with Hallucinations
 
+**网页版**: [https://papernotes.org/ECCV2024/hallucination/lidar-event_stereo_fusion_with_hallucinations/](https://papernotes.org/ECCV2024/hallucination/lidar-event_stereo_fusion_with_hallucinations/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.04633](https://arxiv.org/abs/2408.04633)  
 **代码**: [有](https://eventvppstereo.github.io/)  

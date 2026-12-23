@@ -13,8 +13,12 @@ tags:
   - "分子几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/piloting_structure-based_drug_design_via_modality-specific_optimal_schedule/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Piloting Structure-Based Drug Design via Modality-Specific Optimal Schedule
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/piloting_structure-based_drug_design_via_modality-specific_optimal_schedule/](https://papernotes.org/ICML2025/computational_biology/piloting_structure-based_drug_design_via_modality-specific_optimal_schedule/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.07286](https://arxiv.org/abs/2505.07286)  
 **代码**: [https://github.com/AlgoMole/MolCRAFT](https://github.com/AlgoMole/MolCRAFT)  

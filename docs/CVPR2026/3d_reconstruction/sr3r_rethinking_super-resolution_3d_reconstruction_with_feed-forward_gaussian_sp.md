@@ -13,8 +13,12 @@ tags:
   - "稀疏视图重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sr3r_rethinking_super-resolution_3d_reconstruction_with_feed-forward_gaussian_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SR3R: Rethinking Super-Resolution 3D Reconstruction With Feed-Forward Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sr3r_rethinking_super-resolution_3d_reconstruction_with_feed-forward_gaussian_sp/](https://papernotes.org/CVPR2026/3d_reconstruction/sr3r_rethinking_super-resolution_3d_reconstruction_with_feed-forward_gaussian_sp/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.24020](https://arxiv.org/abs/2602.24020)  
 **代码**: [项目主页](https://xiangfeng66.github.io/SR3R/)  

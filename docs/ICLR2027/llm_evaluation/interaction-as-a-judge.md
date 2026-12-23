@@ -13,8 +13,12 @@ tags:
   - "交互式应用生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interaction-as-a-Judge
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/](https://papernotes.org/ICLR2027/llm_evaluation/interaction-as-a-judge/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17895](https://arxiv.org/abs/2610.17895)  
 **OpenReview**: [https://openreview.net/forum?id=OCyBrCgtPE](https://openreview.net/forum?id=OCyBrCgtPE)  

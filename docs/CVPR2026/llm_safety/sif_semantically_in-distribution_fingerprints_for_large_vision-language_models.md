@@ -13,8 +13,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIF: Semantically In-Distribution Fingerprints for Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/](https://papernotes.org/CVPR2026/llm_safety/sif_semantically_in-distribution_fingerprints_for_large_vision-language_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.17041](https://arxiv.org/abs/2604.17041)  
 **代码**: https://github.com/UCF-ML-Research/SIF-VLM-Fingerprint (有)  

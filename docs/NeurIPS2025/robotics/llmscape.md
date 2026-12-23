@@ -13,8 +13,12 @@ tags:
   - "协作意义构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/llmscape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMscape
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/llmscape/](https://papernotes.org/NeurIPS2025/robotics/llmscape/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.07161](https://arxiv.org/abs/2511.07161)  
 **代码**: 无  

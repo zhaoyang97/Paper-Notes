@@ -13,8 +13,12 @@ tags:
   - "持续学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/on_the_shelf_life_of_fine-tuned_llm-judges_future-proofing_backward-compatibilit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Shelf Life of Fine-Tuned LLM-Judges: Future-Proofing, Backward-Compatibility, and Question Generalization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/on_the_shelf_life_of_fine-tuned_llm-judges_future-proofing_backward-compatibilit/](https://papernotes.org/ICLR2026/llm_alignment/on_the_shelf_life_of_fine-tuned_llm-judges_future-proofing_backward-compatibilit/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fVTqNpny5r](https://openreview.net/forum?id=fVTqNpny5r)  
 **代码**: https://github.com/iamjanvijay/judge-training-analysis  

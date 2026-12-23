@@ -13,8 +13,12 @@ tags:
   - "表示空间分离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/repbend_representation_bending_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation Bending for Large Language Model Safety
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/repbend_representation_bending_safety/](https://papernotes.org/ACL2025/llm_nlp/repbend_representation_bending_safety/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.01550](https://arxiv.org/abs/2504.01550)  
 **代码**: [https://github.com/AIM-Intelligence/RepBend](https://github.com/AIM-Intelligence/RepBend)  

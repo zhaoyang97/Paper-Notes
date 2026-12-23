@@ -13,8 +13,12 @@ tags:
   - "双线性转导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/compositional_transduction_with_latent_analogies_for_offline_goal-conditioned_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Transduction with Latent Analogies for Offline Goal-Conditioned Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/compositional_transduction_with_latent_analogies_for_offline_goal-conditioned_re/](https://papernotes.org/ICML2026/reinforcement_learning/compositional_transduction_with_latent_analogies_for_offline_goal-conditioned_re/)  
 **会议**: ICML2026  
 **arXiv**: [2605.20609](https://arxiv.org/abs/2605.20609)  
 **代码**: https://rllab-snu.github.io/projects/CTA/  

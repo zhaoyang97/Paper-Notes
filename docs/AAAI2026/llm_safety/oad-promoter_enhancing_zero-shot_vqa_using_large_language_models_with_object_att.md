@@ -13,8 +13,12 @@ tags:
   - "对象属性描述"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OAD-Promoter: Enhancing Zero-shot VQA using Large Language Models with Object Attribute Description
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/](https://papernotes.org/AAAI2026/llm_safety/oad-promoter_enhancing_zero-shot_vqa_using_large_language_models_with_object_att/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12131](https://arxiv.org/abs/2511.12131)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "启发式防御评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cliopatra: Extracting Private Information from LLM Insights
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/](https://papernotes.org/NeurIPS2026/llm_safety/cliopatra_extracting_private_information_from_llm_insights/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.09781](https://arxiv.org/abs/2603.09781)  
 **OpenReview**: [https://openreview.net/forum?id=SNNm5MJ9dg](https://openreview.net/forum?id=SNNm5MJ9dg)  

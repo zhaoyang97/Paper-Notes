@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/federated_distillation_for_whole_slide_image_via_gaussian-mixture_feature_alignm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated Distillation for Whole Slide Image via Gaussian-Mixture Feature Alignment and Curriculum Integration
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/federated_distillation_for_whole_slide_image_via_gaussian-mixture_feature_alignm/](https://papernotes.org/ICML2026/medical_imaging/federated_distillation_for_whole_slide_image_via_gaussian-mixture_feature_alignm/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00578](https://arxiv.org/abs/2605.00578)  
 **代码**: 无公开链接  

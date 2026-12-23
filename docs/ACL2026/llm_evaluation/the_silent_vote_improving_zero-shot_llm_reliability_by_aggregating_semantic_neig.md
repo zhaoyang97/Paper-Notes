@@ -13,8 +13,12 @@ tags:
   - "不确定性估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/the_silent_vote_improving_zero-shot_llm_reliability_by_aggregating_semantic_neig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Silent Vote: Improving Zero-Shot LLM Reliability by Aggregating Semantic Neighborhoods
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/the_silent_vote_improving_zero-shot_llm_reliability_by_aggregating_semantic_neig/](https://papernotes.org/ACL2026/llm_evaluation/the_silent_vote_improving_zero-shot_llm_reliability_by_aggregating_semantic_neig/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.09739](https://arxiv.org/abs/2605.09739)  
 **代码**: 无  

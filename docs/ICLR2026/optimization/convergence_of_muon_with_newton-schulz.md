@@ -13,8 +13,12 @@ tags:
   - "convergence analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/convergence_of_muon_with_newton-schulz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergence of Muon with Newton-Schulz
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/convergence_of_muon_with_newton-schulz/](https://papernotes.org/ICLR2026/optimization/convergence_of_muon_with_newton-schulz/)  
 **会议**: ICLR2026  
 **arXiv**: [2601.19156](https://arxiv.org/abs/2601.19156)  
 **代码**: 待确认  

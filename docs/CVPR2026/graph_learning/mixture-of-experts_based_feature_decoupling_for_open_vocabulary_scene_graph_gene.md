@@ -13,8 +13,12 @@ tags:
   - "视觉-语义对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/graph_learning/mixture-of-experts_based_feature_decoupling_for_open_vocabulary_scene_graph_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture-of-Experts based Feature Decoupling for Open Vocabulary Scene Graph Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/graph_learning/mixture-of-experts_based_feature_decoupling_for_open_vocabulary_scene_graph_gene/](https://papernotes.org/CVPR2026/graph_learning/mixture-of-experts_based_feature_decoupling_for_open_vocabulary_scene_graph_gene/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Mixture-of-Experts_based_Feature_Decoupling_for_Open_Vocabulary_Scene_Graph_Generation_CVPR_2026_paper.html)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "OFTRL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constant Regret in Finite Games via Higher-Order Optimism
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/](https://papernotes.org/ICLR2027/optimization/constant_regret_in_finite_games_via_higher-order_optimism/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.04113](https://arxiv.org/abs/2609.04113)  
 **OpenReview**: [https://openreview.net/forum?id=3LkAAAp6uA](https://openreview.net/forum?id=3LkAAAp6uA)  

@@ -10,8 +10,12 @@ tags:
   - 混合专家系统
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Articulated Kinematics to Routed Visual Control for Action-Conditioned Surgical Video Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/](https://papernotes.org/NeurIPS2026/video_generation/from_articulated_kinematics_to_routed_visual_control_for_action_conditioned_surg/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08712](https://arxiv.org/abs/2605.08712)  
 **项目**: [https://arlo0o.github.io/KVLR-project/](https://arlo0o.github.io/KVLR-project/)  

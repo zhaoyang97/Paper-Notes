@@ -13,8 +13,12 @@ tags:
   - "客观级 hacking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/probing_rlvr_training_instability_through_the_lens_of_objective-level_hacking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing RLVR Training Instability through the Lens of Objective-Level Hacking
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/probing_rlvr_training_instability_through_the_lens_of_objective-level_hacking/](https://papernotes.org/ICML2026/reinforcement_learning/probing_rlvr_training_instability_through_the_lens_of_objective-level_hacking/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.01103](https://arxiv.org/abs/2602.01103)  
 **代码**: 无  

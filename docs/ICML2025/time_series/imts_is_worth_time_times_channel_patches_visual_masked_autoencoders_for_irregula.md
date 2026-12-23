@@ -13,8 +13,12 @@ tags:
   - "粗到细预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/imts_is_worth_time_times_channel_patches_visual_masked_autoencoders_for_irregula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMTS is Worth Time × Channel Patches: Visual Masked Autoencoders for Irregular Multivariate Time Series Prediction
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/imts_is_worth_time_times_channel_patches_visual_masked_autoencoders_for_irregula/](https://papernotes.org/ICML2025/time_series/imts_is_worth_time_times_channel_patches_visual_masked_autoencoders_for_irregula/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.22815](https://arxiv.org/abs/2505.22815)  
 **代码**: [https://github.com/WHU-HZY/VIMTS](https://github.com/WHU-HZY/VIMTS)  

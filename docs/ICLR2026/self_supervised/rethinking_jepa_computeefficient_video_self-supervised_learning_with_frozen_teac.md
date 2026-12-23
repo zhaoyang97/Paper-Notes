@@ -13,8 +13,12 @@ tags:
   - "计算效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/rethinking_jepa_computeefficient_video_self-supervised_learning_with_frozen_teac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking JEPA: Compute-Efficient Video Self-Supervised Learning with Frozen Teachers
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/rethinking_jepa_computeefficient_video_self-supervised_learning_with_frozen_teac/](https://papernotes.org/ICLR2026/self_supervised/rethinking_jepa_computeefficient_video_self-supervised_learning_with_frozen_teac/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3cB9243E9i](https://openreview.net/forum?id=3cB9243E9i)  
 **代码**: 待确认  

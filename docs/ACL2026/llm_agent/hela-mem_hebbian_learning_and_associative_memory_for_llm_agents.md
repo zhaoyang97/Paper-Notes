@@ -13,8 +13,12 @@ tags:
   - "扩散激活"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/hela-mem_hebbian_learning_and_associative_memory_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeLa-Mem: Hebbian Learning and Associative Memory for LLM Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/hela-mem_hebbian_learning_and_associative_memory_for_llm_agents/](https://papernotes.org/ACL2026/llm_agent/hela-mem_hebbian_learning_and_associative_memory_for_llm_agents/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.16839](https://arxiv.org/abs/2604.16839)  
 **代码**: [GitHub](https://github.com/hela-mem)  

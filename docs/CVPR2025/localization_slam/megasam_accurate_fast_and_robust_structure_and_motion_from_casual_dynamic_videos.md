@@ -13,8 +13,12 @@ tags:
   - "不确定性感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MegaSaM: Accurate, Fast and Robust Structure and Motion from Casual Dynamic Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos/](https://papernotes.org/CVPR2025/localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04463](https://arxiv.org/abs/2412.04463)  
 **代码**: [https://mega-sam.github.io](https://mega-sam.github.io) (项目页)  

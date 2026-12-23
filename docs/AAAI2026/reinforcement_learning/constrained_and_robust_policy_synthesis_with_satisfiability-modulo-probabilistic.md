@@ -13,8 +13,12 @@ tags:
   - "SAT求解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/constrained_and_robust_policy_synthesis_with_satisfiability-modulo-probabilistic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained and Robust Policy Synthesis with Satisfiability-Modulo-Probabilistic-Model-Checking
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/constrained_and_robust_policy_synthesis_with_satisfiability-modulo-probabilistic/](https://papernotes.org/AAAI2026/reinforcement_learning/constrained_and_robust_policy_synthesis_with_satisfiability-modulo-probabilistic/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08078](https://arxiv.org/abs/2511.08078)  
 **代码**: 无  

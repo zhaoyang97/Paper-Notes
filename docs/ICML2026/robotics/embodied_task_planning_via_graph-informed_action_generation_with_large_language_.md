@@ -13,8 +13,12 @@ tags:
   - "经验检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/embodied_task_planning_via_graph-informed_action_generation_with_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied Task Planning via Graph-Informed Action Generation with Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/embodied_task_planning_via_graph-informed_action_generation_with_large_language_/](https://papernotes.org/ICML2026/robotics/embodied_task_planning_via_graph-informed_action_generation_with_large_language_/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21841](https://arxiv.org/abs/2601.21841)  
 **代码**: 待确认  

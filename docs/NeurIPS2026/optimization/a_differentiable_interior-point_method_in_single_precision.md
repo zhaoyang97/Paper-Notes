@@ -13,8 +13,12 @@ tags:
   - "隐式互补松弛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/a_differentiable_interior-point_method_in_single_precision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Differentiable Interior-Point Method in Single Precision
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/a_differentiable_interior-point_method_in_single_precision/](https://papernotes.org/NeurIPS2026/optimization/a_differentiable_interior-point_method_in_single_precision/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17913](https://arxiv.org/abs/2605.17913)  
 **论文**: [https://arxiv.org/abs/2605.17913](https://arxiv.org/abs/2605.17913)  

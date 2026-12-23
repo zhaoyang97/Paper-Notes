@@ -14,8 +14,12 @@ tags:
   - "ASSEBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/agentauditor_humanlevel_safety_and_security_evaluation_for_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentAuditor: Human-Level Safety and Security Evaluation for LLM Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/agentauditor_humanlevel_safety_and_security_evaluation_for_l/](https://papernotes.org/NeurIPS2025/llm_agent/agentauditor_humanlevel_safety_and_security_evaluation_for_l/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.00641](https://arxiv.org/abs/2506.00641)  
 **代码**: [GitHub](https://github.com/Astarojth/AgentAuditor-ASSEBench)  

@@ -13,8 +13,12 @@ tags:
   - "inter-tool dependency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/t1_a_tool-oriented_conversational_dataset_for_multi-turn_agentic_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T1: A Tool-Oriented Conversational Dataset for Multi-Turn Agentic Planning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/t1_a_tool-oriented_conversational_dataset_for_multi-turn_agentic_planning/](https://papernotes.org/NeurIPS2025/llm_agent/t1_a_tool-oriented_conversational_dataset_for_multi-turn_agentic_planning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16986](https://arxiv.org/abs/2505.16986)  
 **代码**: [https://github.com/CapitalOne-Research/T1](https://github.com/CapitalOne-Research/T1)  

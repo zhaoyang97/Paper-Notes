@@ -13,8 +13,12 @@ tags:
   - "图文检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/rag4dmc_retrieval-augmented_generation_for_data-level_modality_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAG4DMC: Retrieval-Augmented Generation for Data-Level Modality Completion
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/rag4dmc_retrieval-augmented_generation_for_data-level_modality_completion/](https://papernotes.org/ICLR2026/multimodal_vlm/rag4dmc_retrieval-augmented_generation_for_data-level_modality_completion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6LA7KDjNsy](https://openreview.net/forum?id=6LA7KDjNsy)  
 **代码**: 待确认  

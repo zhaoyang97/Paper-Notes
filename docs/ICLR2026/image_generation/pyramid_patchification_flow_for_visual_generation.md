@@ -13,8 +13,12 @@ tags:
   - "采样效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pyramid_patchification_flow_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pyramidal Patchification Flow for Visual Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pyramid_patchification_flow_for_visual_generation/](https://papernotes.org/ICLR2026/image_generation/pyramid_patchification_flow_for_visual_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hRfJjmsibX](https://openreview.net/forum?id=hRfJjmsibX)  
 **代码**: https://github.com/fudan-generative-vision/PPFlow  

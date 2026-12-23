@@ -13,8 +13,12 @@ tags:
   - "自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/duetsvg_unified_multimodal_svg_generation_with_internal_visual_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuetSVG: Unified Multimodal SVG Generation with Internal Visual Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/duetsvg_unified_multimodal_svg_generation_with_internal_visual_guidance/](https://papernotes.org/CVPR2026/multimodal_vlm/duetsvg_unified_multimodal_svg_generation_with_internal_visual_guidance/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_DuetSVG_Unified_Multimodal_SVG_Generation_with_Internal_Visual_Guidance_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://intchous.github.io/DuetSVG-site)（未见独立代码仓库）  

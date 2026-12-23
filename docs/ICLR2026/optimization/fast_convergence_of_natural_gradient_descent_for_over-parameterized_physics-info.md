@@ -15,8 +15,12 @@ tags:
   - "二阶优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fast_convergence_of_natural_gradient_descent_for_over-parameterized_physics-info/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Convergence of Natural Gradient Descent for Over-parameterized Physics-Informed Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fast_convergence_of_natural_gradient_descent_for_over-parameterized_physics-info/](https://papernotes.org/ICLR2026/optimization/fast_convergence_of_natural_gradient_descent_for_over-parameterized_physics-info/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KWWfLgkySm](https://openreview.net/forum?id=KWWfLgkySm)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "博弈论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/adios_antibody_development_via_opponent_shaping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADIOS: Antibody Development via Opponent Shaping
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/adios_antibody_development_via_opponent_shaping/](https://papernotes.org/ICML2025/computational_biology/adios_antibody_development_via_opponent_shaping/)  
 **会议**: ICML 2025  
 **arXiv**: [2409.10588](https://arxiv.org/abs/2409.10588)  
 **代码**: [github.com/olakalisz/adios](https://github.com/olakalisz/adios)  

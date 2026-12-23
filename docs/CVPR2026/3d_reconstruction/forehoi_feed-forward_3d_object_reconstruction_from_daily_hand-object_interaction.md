@@ -13,8 +13,12 @@ tags:
   - "遮挡补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForeHOI: Feed-forward 3D Object Reconstruction from Daily Hand-Object Interaction Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/](https://papernotes.org/CVPR2026/3d_reconstruction/forehoi_feed-forward_3d_object_reconstruction_from_daily_hand-object_interaction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_ForeHOI_Feed-forward_3D_Object_Reconstruction_from_Daily_Hand-Object_Interaction_Videos_CVPR_2026_paper.html)  
 **代码**: https://github.com/Tao-11-chen/ForeHOI  

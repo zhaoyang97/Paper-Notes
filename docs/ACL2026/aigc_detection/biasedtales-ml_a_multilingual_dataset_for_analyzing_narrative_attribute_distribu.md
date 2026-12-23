@@ -13,8 +13,12 @@ tags:
   - "儿童故事"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/biasedtales-ml_a_multilingual_dataset_for_analyzing_narrative_attribute_distribu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BIASEDTALES-ML: A Multilingual Dataset for Analyzing Narrative Attribute Distributions in LLM-Generated Stories
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/biasedtales-ml_a_multilingual_dataset_for_analyzing_narrative_attribute_distribu/](https://papernotes.org/ACL2026/aigc_detection/biasedtales-ml_a_multilingual_dataset_for_analyzing_narrative_attribute_distribu/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17008](https://arxiv.org/abs/2604.17008)  
 **代码**: [https://huggingface.co/spaces/Linyuana/BIASEDTALES-ML](https://huggingface.co/spaces/Linyuana/BIASEDTALES-ML)  

@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/enhancing_multimodal_large_language_models_for_ancient_chinese_character_evoluti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Multimodal Large Language Models for Ancient Chinese Character Evolution Analysis via Glyph-Driven Fine-Tuning
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/enhancing_multimodal_large_language_models_for_ancient_chinese_character_evoluti/](https://papernotes.org/ACL2026/multimodal_vlm/enhancing_multimodal_large_language_models_for_ancient_chinese_character_evoluti/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.11299](https://arxiv.org/abs/2604.11299)  
 **代码**: [https://github.com/songruiecho/GEVO](https://github.com/songruiecho/GEVO)  

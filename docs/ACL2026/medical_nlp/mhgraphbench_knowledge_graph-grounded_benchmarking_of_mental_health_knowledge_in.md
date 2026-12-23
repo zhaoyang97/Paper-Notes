@@ -13,8 +13,12 @@ tags:
   - "两跳推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/mhgraphbench_knowledge_graph-grounded_benchmarking_of_mental_health_knowledge_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MHGraphBench: Knowledge Graph-Grounded Benchmarking of Mental Health Knowledge in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/mhgraphbench_knowledge_graph-grounded_benchmarking_of_mental_health_knowledge_in/](https://papernotes.org/ACL2026/medical_nlp/mhgraphbench_knowledge_graph-grounded_benchmarking_of_mental_health_knowledge_in/)  
 **会议**: ACL2026  
 **arXiv**: [2605.15589](https://arxiv.org/abs/2605.15589)  
 **代码**: 无（cache 未给出开源仓库）  

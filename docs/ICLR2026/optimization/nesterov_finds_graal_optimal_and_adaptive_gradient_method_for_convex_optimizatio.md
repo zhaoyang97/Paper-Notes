@@ -15,8 +15,12 @@ tags:
   - "L1)-smoothness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/nesterov_finds_graal_optimal_and_adaptive_gradient_method_for_convex_optimizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nesterov Finds GRAAL: Optimal and Adaptive Gradient Method for Convex Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/nesterov_finds_graal_optimal_and_adaptive_gradient_method_for_convex_optimizatio/](https://papernotes.org/ICLR2026/optimization/nesterov_finds_graal_optimal_and_adaptive_gradient_method_for_convex_optimizatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vPSiCA3CkD](https://openreview.net/forum?id=vPSiCA3CkD)  
 **代码**: 未公开  

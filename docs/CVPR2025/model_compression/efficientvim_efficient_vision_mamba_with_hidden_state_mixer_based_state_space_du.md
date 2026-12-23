@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/efficientvim_efficient_vision_mamba_with_hidden_state_mixer_based_state_space_du/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EfficientViM: Efficient Vision Mamba with Hidden State Mixer based State Space Duality
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/efficientvim_efficient_vision_mamba_with_hidden_state_mixer_based_state_space_du/](https://papernotes.org/CVPR2025/model_compression/efficientvim_efficient_vision_mamba_with_hidden_state_mixer_based_state_space_du/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15241](https://arxiv.org/abs/2411.15241)  
 **代码**: 无  

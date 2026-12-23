@@ -13,8 +13,12 @@ tags:
   - "视觉常识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoA-Reasoning: Explorations on Counterfactual Analysis in Physical Reasoning of LVLMs
 
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l/](https://papernotes.org/ACL2025/causal_inference/coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l/)  
 **会议**: ACL 2025  
 **领域**: 因果推理  
 **关键词**: 反事实推理, 物理推理, 大型视觉语言模型, 因果分析, 视觉常识

@@ -13,8 +13,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEAF: Observing BEfore-AFter Changes to Evaluate Hallucination in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/](https://papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13442](https://arxiv.org/abs/2407.13442)  
 **代码**: [https://beafbench.github.io/](https://beafbench.github.io/)  

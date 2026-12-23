@@ -12,8 +12,12 @@ tags:
   - "置信度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/bayesagent_bayesian_agentic_reasoning_under_uncertainty_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BayesAgent: Bayesian Agentic Reasoning Under Uncertainty via Verbalized Probabilistic Graphical Modeling
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/bayesagent_bayesian_agentic_reasoning_under_uncertainty_via_/](https://papernotes.org/AAAI2026/llm_agent/bayesagent_bayesian_agentic_reasoning_under_uncertainty_via_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2406.05516](https://arxiv.org/abs/2406.05516)  
 **代码**: [https://github.com/xingbpshen/agentic-reasoning-vpgm](https://github.com/xingbpshen/agentic-reasoning-vpgm)  

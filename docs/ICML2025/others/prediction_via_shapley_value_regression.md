@@ -13,8 +13,12 @@ tags:
   - "自解释模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/prediction_via_shapley_value_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prediction via Shapley Value Regression (ViaSHAP)
 
+**网页版**: [https://papernotes.org/ICML2025/others/prediction_via_shapley_value_regression/](https://papernotes.org/ICML2025/others/prediction_via_shapley_value_regression/)  
 **会议**: ICML2025  
 **arXiv**: [2505.04775](https://arxiv.org/abs/2505.04775)  
 **代码**: [GitHub](https://github.com/amrmalkhatib/ViaSHAP)  

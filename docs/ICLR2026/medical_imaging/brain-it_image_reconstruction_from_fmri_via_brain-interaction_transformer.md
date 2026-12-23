@@ -14,8 +14,12 @@ tags:
   - "深度图像先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/brain-it_image_reconstruction_from_fmri_via_brain-interaction_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brain-IT: Image Reconstruction from fMRI via Brain-Interaction Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/brain-it_image_reconstruction_from_fmri_via_brain-interaction_transformer/](https://papernotes.org/ICLR2026/medical_imaging/brain-it_image_reconstruction_from_fmri_via_brain-interaction_transformer/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.25976](https://arxiv.org/abs/2510.25976)  
 **代码**: [项目页面](https://amitzalcher.github.io/Brain-IT/)  

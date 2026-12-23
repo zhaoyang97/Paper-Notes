@@ -13,8 +13,12 @@ tags:
   - "人工标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/the_challenge_of_teaching_reasoning_to_llms_without_rl_or_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Challenge of Teaching Reasoning to LLMs Without RL or Distillation
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/the_challenge_of_teaching_reasoning_to_llms_without_rl_or_distillation/](https://papernotes.org/ICML2025/reinforcement_learning/the_challenge_of_teaching_reasoning_to_llms_without_rl_or_distillation/)  
 **会议**: ICML 2025 (AI for Math Workshop)  
 **arXiv**: [2507.09850](https://arxiv.org/abs/2507.09850)  
 **代码**: 无（数据集已发布：nvidia/Nemotron-Math-HumanReasoning）  

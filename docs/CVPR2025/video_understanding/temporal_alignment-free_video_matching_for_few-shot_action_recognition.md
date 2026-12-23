@@ -13,8 +13,12 @@ tags:
   - "特征聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/temporal_alignment-free_video_matching_for_few-shot_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Alignment-Free Video Matching for Few-Shot Action Recognition
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/temporal_alignment-free_video_matching_for_few-shot_action_recognition/](https://papernotes.org/CVPR2025/video_understanding/temporal_alignment-free_video_matching_for_few-shot_action_recognition/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.05956](https://arxiv.org/abs/2504.05956)  
 **代码**: [https://github.com/leesb7426/TEAM](https://github.com/leesb7426/TEAM)  

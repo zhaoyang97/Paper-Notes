@@ -13,8 +13,12 @@ tags:
   - "协同过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/recommender/gram_generative_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRAM: Generative Recommendation via Semantic-aware Multi-granular Late Fusion
 
+**网页版**: [https://papernotes.org/ACL2025/recommender/gram_generative_recommendation/](https://papernotes.org/ACL2025/recommender/gram_generative_recommendation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01673](https://arxiv.org/abs/2506.01673)  
 **代码**: [https://github.com/skleee/GRAM](https://github.com/skleee/GRAM)  

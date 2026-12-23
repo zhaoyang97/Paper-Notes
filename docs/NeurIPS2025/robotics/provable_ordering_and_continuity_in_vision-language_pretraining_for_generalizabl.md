@@ -13,8 +13,12 @@ tags:
   - "布朗桥"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/provable_ordering_and_continuity_in_vision-language_pretraining_for_generalizabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable Ordering and Continuity in Vision-Language Pretraining for Generalizable Embodied Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/provable_ordering_and_continuity_in_vision-language_pretraining_for_generalizabl/](https://papernotes.org/NeurIPS2025/robotics/provable_ordering_and_continuity_in_vision-language_pretraining_for_generalizabl/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01218](https://arxiv.org/abs/2502.01218)  
 **代码**: [https://actol-pretrain.github.io/](https://actol-pretrain.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "模糊消除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/cat_enhancing_multimodal_large_language_model_to_answer_questions_in_dynamic_aud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAT: Enhancing Multimodal Large Language Model to Answer Questions in Dynamic Audio-Visual Scenarios
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/cat_enhancing_multimodal_large_language_model_to_answer_questions_in_dynamic_aud/](https://papernotes.org/ECCV2024/multimodal_vlm/cat_enhancing_multimodal_large_language_model_to_answer_questions_in_dynamic_aud/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.04640](https://arxiv.org/abs/2403.04640)  
 **代码**: [GitHub](https://github.com/rikeilong/Bay-CAT)  

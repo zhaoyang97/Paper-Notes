@@ -13,8 +13,12 @@ tags:
   - "图像分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/semantic_class_distribution_learning_for_debiasing_semi-supervised_medical_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Class Distribution Learning for Debiasing Semi-Supervised Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/semantic_class_distribution_learning_for_debiasing_semi-supervised_medical_image/](https://papernotes.org/CVPR2025/medical_imaging/semantic_class_distribution_learning_for_debiasing_semi-supervised_medical_image/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.05202](https://arxiv.org/abs/2603.05202)  
 **代码**: [GitHub](https://github.com/Zyh55555/SCDL)  

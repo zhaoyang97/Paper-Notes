@@ -13,8 +13,12 @@ tags:
   - "未来帧预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeGave: 3D Physics Learning from Dynamic Videos by Gaussian Velocity
 
+**网页版**: [https://papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/](https://papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.07865](https://arxiv.org/abs/2506.07865)  
 **代码**: [https://github.com/vLAR-group/FreeGave](https://github.com/vLAR-group/FreeGave)  

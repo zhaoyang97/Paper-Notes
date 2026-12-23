@@ -13,8 +13,12 @@ tags:
   - "No-Box 攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/wmcopier_forging_invisible_image_watermarks_on_arbitrary_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WMCopier: Forging Invisible Image Watermarks on Arbitrary Images
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/wmcopier_forging_invisible_image_watermarks_on_arbitrary_images/](https://papernotes.org/NeurIPS2025/image_generation/wmcopier_forging_invisible_image_watermarks_on_arbitrary_images/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.22330](https://arxiv.org/abs/2503.22330)  
 **代码**: [GitHub](https://github.com/holdrain/WMCopier)  

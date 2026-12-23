@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/consistency_beyond_contrast_enhancing_open-vocabulary_object_detection_robustnes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistency Beyond Contrast: Enhancing Open-Vocabulary Object Detection Robustness via Contextual Consistency Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/consistency_beyond_contrast_enhancing_open-vocabulary_object_detection_robustnes/](https://papernotes.org/CVPR2026/object_detection/consistency_beyond_contrast_enhancing_open-vocabulary_object_detection_robustnes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Consistency_Beyond_Contrast_Enhancing_Open-Vocabulary_Object_Detection_Robustness_via_Contextual_CVPR_2026_paper.html)  
 **代码**: https://github.com/bozhao-li/CCL  

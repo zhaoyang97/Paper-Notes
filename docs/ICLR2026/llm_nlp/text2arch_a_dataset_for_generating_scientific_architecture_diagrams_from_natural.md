@@ -13,8 +13,12 @@ tags:
   - "图级评测指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/text2arch_a_dataset_for_generating_scientific_architecture_diagrams_from_natural/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEXT2ARCH: A Dataset for Generating Scientific Architecture Diagrams from Natural Language Descriptions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/text2arch_a_dataset_for_generating_scientific_architecture_diagrams_from_natural/](https://papernotes.org/ICLR2026/llm_nlp/text2arch_a_dataset_for_generating_scientific_architecture_diagrams_from_natural/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dHWtOTiceO](https://openreview.net/forum?id=dHWtOTiceO)  
 **代码**: https://github.com/shivank21/text2arch （含模型与数据集）  

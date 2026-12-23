@@ -12,8 +12,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/dsp_dynamic_sequence_parallelism_for_multi-dimensional_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSP: Dynamic Sequence Parallelism for Multi-Dimensional Transformers
 
+**网页版**: [https://papernotes.org/ICML2025/others/dsp_dynamic_sequence_parallelism_for_multi-dimensional_transformers/](https://papernotes.org/ICML2025/others/dsp_dynamic_sequence_parallelism_for_multi-dimensional_transformers/)  
 **会议**: ICML2025  
 **arXiv**: [2403.10266](https://arxiv.org/abs/2403.10266)  
 **代码**: [https://github.com/NUS-HPC-AI-Lab/VideoSys](https://github.com/NUS-HPC-AI-Lab/VideoSys)  

@@ -13,8 +13,12 @@ tags:
   - "跨架构泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_distribution_matching_for_vision-language_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Distribution Matching for Vision-Language Dataset Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_distribution_matching_for_vision-language_dataset_distillation/](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_distribution_matching_for_vision-language_dataset_distillation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.23482](https://arxiv.org/abs/2605.23482)  
 **代码**: 有（Project Page）  

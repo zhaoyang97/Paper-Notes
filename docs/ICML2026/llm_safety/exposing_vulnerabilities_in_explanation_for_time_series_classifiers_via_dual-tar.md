@@ -13,8 +13,12 @@ tags:
   - "双目标优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/exposing_vulnerabilities_in_explanation_for_time_series_classifiers_via_dual-tar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing Vulnerabilities in Explanation for Time Series Classifiers via Dual-Target Adversarial Attack
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/exposing_vulnerabilities_in_explanation_for_time_series_classifiers_via_dual-tar/](https://papernotes.org/ICML2026/llm_safety/exposing_vulnerabilities_in_explanation_for_time_series_classifiers_via_dual-tar/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02763](https://arxiv.org/abs/2602.02763)  
 **代码**: https://github.com/Bohan7/TSEF  

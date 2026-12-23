@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/mollangbench_a_comprehensive_benchmark_for_language-prompted_molecular_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MolLangBench: A Comprehensive Benchmark for Language-Prompted Molecular Structure Recognition, Editing, and Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/mollangbench_a_comprehensive_benchmark_for_language-prompted_molecular_structure/](https://papernotes.org/ICLR2026/robotics/mollangbench_a_comprehensive_benchmark_for_language-prompted_molecular_structure/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.15054](https://arxiv.org/abs/2505.15054)  
 **代码**: [GitHub](https://github.com/TheLuoFengLab/MolLangBench) / [HuggingFace](https://huggingface.co/datasets/ChemFM/MolLangBench)  

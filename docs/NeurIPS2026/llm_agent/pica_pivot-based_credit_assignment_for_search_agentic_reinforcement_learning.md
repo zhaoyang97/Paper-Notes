@@ -12,8 +12,12 @@ tags:
   - "多跳问答 (Multi-Hop QA)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/pica_pivot-based_credit_assignment_for_search_agentic_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PiCA: Pivot-Based Credit Assignment for Search Agentic Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/pica_pivot-based_credit_assignment_for_search_agentic_reinforcement_learning/](https://papernotes.org/NeurIPS2026/llm_agent/pica_pivot-based_credit_assignment_for_search_agentic_reinforcement_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09287](https://arxiv.org/abs/2605.09287)  
 **OpenReview**: [https://openreview.net/forum?id=4CNCefRkpK](https://openreview.net/forum?id=4CNCefRkpK)  

@@ -13,8 +13,12 @@ tags:
   - "自注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/foundation_cures_personalization_improving_personalized_models_prompt_consistenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Cures Personalization: Improving Personalized Models' Prompt Consistency via Hidden Foundation Knowledge
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/foundation_cures_personalization_improving_personalized_models_prompt_consistenc/](https://papernotes.org/NeurIPS2025/human_understanding/foundation_cures_personalization_improving_personalized_models_prompt_consistenc/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.15277](https://arxiv.org/abs/2411.15277)  
 **代码**: [项目页](https://yiyangcai.github.io/freecure-aigc.github.io/)  

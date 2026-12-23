@@ -13,8 +13,12 @@ tags:
   - "CPU Offload"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/out_of_the_memory_barrier_a_highly_memory-efficient_training_system_for_llms_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Out of the Memory Barrier: A Highly Memory-Efficient Training System for LLMs with Million-Token Contexts
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/out_of_the_memory_barrier_a_highly_memory-efficient_training_system_for_llms_wit/](https://papernotes.org/ICLR2026/llm_efficiency/out_of_the_memory_barrier_a_highly_memory-efficient_training_system_for_llms_wit/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dSa3ImCQr7](https://openreview.net/forum?id=dSa3ImCQr7)  
 **代码**: https://github.com/wenhaoli-xmu/OOMB  

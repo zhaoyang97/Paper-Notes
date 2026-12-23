@@ -13,8 +13,12 @@ tags:
   - "Chain-of-Thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/emotionthinker_prosody-aware_reinforcement_learning_for_explainable_speech_emoti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmotionThinker: Prosody-Aware Reinforcement Learning for Explainable Speech Emotion Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/emotionthinker_prosody-aware_reinforcement_learning_for_explainable_speech_emoti/](https://papernotes.org/ICLR2026/audio_speech/emotionthinker_prosody-aware_reinforcement_learning_for_explainable_speech_emoti/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2601.15668](https://arxiv.org/abs/2601.15668)  
 **代码**: [有](https://github.com/dingdongwang/EmotionThinker)  

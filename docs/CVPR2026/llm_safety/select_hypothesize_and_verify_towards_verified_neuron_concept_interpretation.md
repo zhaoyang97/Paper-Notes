@@ -13,8 +13,12 @@ tags:
   - "闭环验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/select_hypothesize_and_verify_towards_verified_neuron_concept_interpretation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Select, Hypothesize and Verify: Towards Verified Neuron Concept Interpretation
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/select_hypothesize_and_verify_towards_verified_neuron_concept_interpretation/](https://papernotes.org/CVPR2026/llm_safety/select_hypothesize_and_verify_towards_verified_neuron_concept_interpretation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24953](https://arxiv.org/abs/2603.24953)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "可微渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/clair_obscur_an_illumination-aware_method_for_real-world_image_vectorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clair Obscur: an Illumination-Aware Method for Real-World Image Vectorization
 
+**网页版**: [https://papernotes.org/CVPR2026/others/clair_obscur_an_illumination-aware_method_for_real-world_image_vectorization/](https://papernotes.org/CVPR2026/others/clair_obscur_an_illumination-aware_method_for_real-world_image_vectorization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Clair_Obscur_an_Illumination-Aware_Method_for_Real-World_Image_Vectorization_CVPR_2026_paper.html)  
 **代码**: 未公开  

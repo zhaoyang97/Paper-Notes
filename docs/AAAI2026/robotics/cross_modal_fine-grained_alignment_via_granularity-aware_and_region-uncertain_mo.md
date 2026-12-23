@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/cross_modal_fine-grained_alignment_via_granularity-aware_and_region-uncertain_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross Modal Fine-Grained Alignment via Granularity-Aware and Region-Uncertain Modeling
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/cross_modal_fine-grained_alignment_via_granularity-aware_and_region-uncertain_mo/](https://papernotes.org/AAAI2026/robotics/cross_modal_fine-grained_alignment_via_granularity-aware_and_region-uncertain_mo/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.07710](https://arxiv.org/abs/2511.07710)  
 **代码**: [GitHub](https://github.com/H3IIoWorld/GRM)  

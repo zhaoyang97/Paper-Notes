@@ -15,8 +15,12 @@ tags:
   - "Lyapunov 时间尺度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/explaining_grokking_and_information_bottleneck_through_neural_collapse_emergence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining Grokking and Information Bottleneck through Neural Collapse Emergence
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/explaining_grokking_and_information_bottleneck_through_neural_collapse_emergence/](https://papernotes.org/ICLR2026/llm_pretraining/explaining_grokking_and_information_bottleneck_through_neural_collapse_emergence/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.20829](https://arxiv.org/abs/2509.20829)  
 **代码**: [keitaroskmt/collapse-dynamics](https://github.com/keitaroskmt/collapse-dynamics)  

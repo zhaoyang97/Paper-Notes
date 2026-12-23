@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/aif_adaptive_information_flow_vlm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning What Vision-Language Models See and Perceive with Adaptive Information Flow
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/aif_adaptive_information_flow_vlm/](https://papernotes.org/CVPR2026/multimodal_vlm/aif_adaptive_information_flow_vlm/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.15809](https://arxiv.org/abs/2604.15809)  
 **代码**: [https://cxliu0.github.io/AIF/](https://cxliu0.github.io/AIF/)  

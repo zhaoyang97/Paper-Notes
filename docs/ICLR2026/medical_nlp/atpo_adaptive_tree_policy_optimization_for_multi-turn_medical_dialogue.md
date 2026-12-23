@@ -15,8 +15,12 @@ tags:
   - "LLM对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/atpo_adaptive_tree_policy_optimization_for_multi-turn_medical_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATPO: Adaptive Tree Policy Optimization for Multi-Turn Medical Dialogue
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/atpo_adaptive_tree_policy_optimization_for_multi-turn_medical_dialogue/](https://papernotes.org/ICLR2026/medical_nlp/atpo_adaptive_tree_policy_optimization_for_multi-turn_medical_dialogue/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.02216](https://arxiv.org/abs/2603.02216)  
 **代码**: [https://github.com/Quark-Medical/ATPO](https://github.com/Quark-Medical/ATPO)  

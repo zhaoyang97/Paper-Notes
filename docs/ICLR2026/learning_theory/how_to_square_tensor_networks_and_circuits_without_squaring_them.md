@@ -15,8 +15,12 @@ tags:
   - "Born machine"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/how_to_square_tensor_networks_and_circuits_without_squaring_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Square Tensor Networks and Circuits Without Squaring Them
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/how_to_square_tensor_networks_and_circuits_without_squaring_them/](https://papernotes.org/ICLR2026/learning_theory/how_to_square_tensor_networks_and_circuits_without_squaring_them/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gHPRSPxIsk](https://openreview.net/forum?id=gHPRSPxIsk)  
 **代码**: 已开源（论文 Reproducibility Statement 中提供）  

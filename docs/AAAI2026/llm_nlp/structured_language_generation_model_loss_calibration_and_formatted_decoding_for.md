@@ -7,8 +7,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/structured_language_generation_model_loss_calibration_and_formatted_decoding_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Language Generation Model: Loss Calibration and Formatted Decoding for Efficient Text
 
+- **网页版**: [https://papernotes.org/AAAI2026/llm_nlp/structured_language_generation_model_loss_calibration_and_formatted_decoding_for/](https://papernotes.org/AAAI2026/llm_nlp/structured_language_generation_model_loss_calibration_and_formatted_decoding_for/)
 - **会议**: AAAI 2026
 - **arXiv**: [2402.08971](https://arxiv.org/abs/2402.08971)
 - **代码**: 未提供

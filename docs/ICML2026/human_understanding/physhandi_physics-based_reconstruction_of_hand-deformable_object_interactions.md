@@ -13,8 +13,12 @@ tags:
   - "逆向物理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysHanDI: Physics-Based Reconstruction of Hand-Deformable Object Interactions
 
+**网页版**: [https://papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/](https://papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09538](https://arxiv.org/abs/2605.09538)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "在线聚类推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/generate_refine_and_encode_leveraging_synthesized_novel_samples_for_on-the-fly_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generate, Refine, and Encode: Leveraging Synthesized Novel Samples for On-the-Fly Fine-Grained Category Discovery
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/generate_refine_and_encode_leveraging_synthesized_novel_samples_for_on-the-fly_f/](https://papernotes.org/ICCV2025/self_supervised/generate_refine_and_encode_leveraging_synthesized_novel_samples_for_on-the-fly_f/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04051](https://arxiv.org/abs/2507.04051)  
 **代码**: [github.com/XLiu443/DiffGRE](https://github.com/XLiu443/DiffGRE)  

@@ -13,8 +13,12 @@ tags:
   - "Underwater"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/ficgen_frequency-inspired_contextual_disentanglement_for_layout-driven_degraded_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FICGen: Frequency-Inspired Contextual Disentanglement for Layout-driven Degraded Image Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/ficgen_frequency-inspired_contextual_disentanglement_for_layout-driven_degraded_/](https://papernotes.org/ICCV2025/image_generation/ficgen_frequency-inspired_contextual_disentanglement_for_layout-driven_degraded_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.01107](https://arxiv.org/abs/2509.01107)  
 **代码**: 无（未提及）  

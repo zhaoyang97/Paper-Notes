@@ -13,8 +13,12 @@ tags:
   - "实时解说"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/streamingvlm_real-time_understanding_for_infinite_video_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamingVLM: Real-Time Understanding for Infinite Video Streams
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/streamingvlm_real-time_understanding_for_infinite_video_streams/](https://papernotes.org/ICLR2026/multimodal_vlm/streamingvlm_real-time_understanding_for_infinite_video_streams/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gVbPWbA97s](https://openreview.net/forum?id=gVbPWbA97s)  
 **代码**: https://github.com/mit-han-lab/streaming-vlm  

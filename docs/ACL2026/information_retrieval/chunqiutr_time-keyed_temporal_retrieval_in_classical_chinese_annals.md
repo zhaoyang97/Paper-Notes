@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/chunqiutr_time-keyed_temporal_retrieval_in_classical_chinese_annals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChunQiuTR: Time-Keyed Temporal Retrieval in Classical Chinese Annals
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/chunqiutr_time-keyed_temporal_retrieval_in_classical_chinese_annals/](https://papernotes.org/ACL2026/information_retrieval/chunqiutr_time-keyed_temporal_retrieval_in_classical_chinese_annals/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.06997](https://arxiv.org/abs/2604.06997)  
 **代码**: [https://github.com/xbdxwyh/ChunQiuTR](https://github.com/xbdxwyh/ChunQiuTR)  

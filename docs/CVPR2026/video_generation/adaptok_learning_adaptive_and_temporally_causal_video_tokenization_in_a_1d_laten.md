@@ -13,8 +13,12 @@ tags:
   - "整数规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/adaptok_learning_adaptive_and_temporally_causal_video_tokenization_in_a_1d_laten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdapTok: Learning Adaptive and Temporally Causal Video Tokenization in a 1D Latent Space
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/adaptok_learning_adaptive_and_temporally_causal_video_tokenization_in_a_1d_laten/](https://papernotes.org/CVPR2026/video_generation/adaptok_learning_adaptive_and_temporally_causal_video_tokenization_in_a_1d_laten/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_AdapTok_Learning_Adaptive_and_Temporally_Causal_Video_Tokenization_in_a_CVPR_2026_paper.html)  
 **代码**: https://github.com/VisionXLab/AdapTok  

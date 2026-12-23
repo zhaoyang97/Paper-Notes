@@ -13,8 +13,12 @@ tags:
   - "状态演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/rank-adaptive_bayesian_tensor_decomposition_via_row-wise_approximate_message_pas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rank-Adaptive Bayesian Tensor Decomposition via Row-Wise Approximate Message Passing
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/rank-adaptive_bayesian_tensor_decomposition_via_row-wise_approximate_message_pas/](https://papernotes.org/AAAI2027/optimization/rank-adaptive_bayesian_tensor_decomposition_via_row-wise_approximate_message_pas/)  
 **会议**: AAAI 2027（录用仅作者自报，未作官方核验）  
 **arXiv**: [2612.07427](https://arxiv.org/abs/2612.07427)  
 **代码**: [https://github.com/BingyangCheng/CP-RAMP](https://github.com/BingyangCheng/CP-RAMP)  

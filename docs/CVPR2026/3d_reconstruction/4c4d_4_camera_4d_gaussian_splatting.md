@@ -13,8 +13,12 @@ tags:
   - "几何-外观平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/4c4d_4_camera_4d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4C4D: 4 Camera 4D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/4c4d_4_camera_4d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/4c4d_4_camera_4d_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04063](https://arxiv.org/abs/2604.04063)  
 **代码**: [项目页](https://junshengzhou.github.io/4C4D)  

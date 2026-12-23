@@ -13,8 +13,12 @@ tags:
   - "大规模系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/end-to-end_dialog_neural_coreference_resolution_balancing_efficiency_and_accurac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-End Dialog Neural Coreference Resolution: Balancing Efficiency and Accuracy in Large-Scale Systems
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/end-to-end_dialog_neural_coreference_resolution_balancing_efficiency_and_accurac/](https://papernotes.org/ACL2025/llm_nlp/end-to-end_dialog_neural_coreference_resolution_balancing_efficiency_and_accurac/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.05824](https://arxiv.org/abs/2504.05824)  
 **代码**: 无  

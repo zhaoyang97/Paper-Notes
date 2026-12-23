@@ -14,8 +14,12 @@ tags:
   - "adaptive workflow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/deep_video_discovery_agentic_search_with_tool_use_for_longfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Video Discovery: Agentic Search with Tool Use for Long-form Video Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/deep_video_discovery_agentic_search_with_tool_use_for_longfo/](https://papernotes.org/NeurIPS2025/llm_agent/deep_video_discovery_agentic_search_with_tool_use_for_longfo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18079](https://arxiv.org/abs/2505.18079)  
 **代码**: [https://github.com/microsoft/DeepVideoDiscovery](https://github.com/microsoft/DeepVideoDiscovery)  

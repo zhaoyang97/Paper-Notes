@@ -13,8 +13,12 @@ tags:
   - "区域自适应引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/dynfacerestore_balancing_fidelity_and_quality_in_diffusion-guided_blind_face_res/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynFaceRestore: Balancing Fidelity and Quality in Diffusion-Guided Blind Face Restoration
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/dynfacerestore_balancing_fidelity_and_quality_in_diffusion-guided_blind_face_res/](https://papernotes.org/ICCV2025/human_understanding/dynfacerestore_balancing_fidelity_and_quality_in_diffusion-guided_blind_face_res/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.13797](https://arxiv.org/abs/2507.13797)  
 **代码**: [项目页面](https://github.com/)  

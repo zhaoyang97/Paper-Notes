@@ -12,8 +12,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/tempora_characterising_the_time-contingent_utility_of_online_test-time_adaptatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEMPORA: Characterising the Time-Contingent Utility of Online Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/ICML2026/others/tempora_characterising_the_time-contingent_utility_of_online_test-time_adaptatio/](https://papernotes.org/ICML2026/others/tempora_characterising_the_time-contingent_utility_of_online_test-time_adaptatio/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.06136](https://arxiv.org/abs/2602.06136)  
 **代码**: https://github.com/sudotensor/tempora (有)  

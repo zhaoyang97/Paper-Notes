@@ -14,8 +14,12 @@ tags:
   - "随机矩阵理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/why_less_is_more_sometimes_a_theory_of_data_curation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Less is More (Sometimes): A Theory of Data Curation
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/why_less_is_more_sometimes_a_theory_of_data_curation/](https://papernotes.org/ICLR2026/learning_theory/why_less_is_more_sometimes_a_theory_of_data_curation/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=why_less_is_more_sometimes_a_theory_of_data_curation)（⚠️ 链接以原文为准）  
 **代码**: 无  

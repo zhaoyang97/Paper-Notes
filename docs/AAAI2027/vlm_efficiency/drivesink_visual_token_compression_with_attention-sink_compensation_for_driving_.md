@@ -12,8 +12,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/drivesink_visual_token_compression_with_attention-sink_compensation_for_driving_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs
 
+**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/drivesink_visual_token_compression_with_attention-sink_compensation_for_driving_/](https://papernotes.org/AAAI2027/vlm_efficiency/drivesink_visual_token_compression_with_attention-sink_compensation_for_driving_/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.05634](https://arxiv.org/abs/2612.05634)  
 **代码**: [https://github.com/msls38/DriveSink](https://github.com/msls38/DriveSink)  

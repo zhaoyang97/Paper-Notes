@@ -13,8 +13,12 @@ tags:
   - "鲁棒聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robust_federated_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Federated Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robust_federated_inference/](https://papernotes.org/ICLR2026/llm_safety/robust_federated_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=47eKYCaBIV](https://openreview.net/forum?id=47eKYCaBIV)  
 **代码**: https://github.com/sacs-epfl/robust-federated-inference  

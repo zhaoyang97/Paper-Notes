@@ -13,8 +13,12 @@ tags:
   - "视频分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/human_motion_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Motion Instruction Tuning
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/human_motion_instruction_tuning/](https://papernotes.org/CVPR2025/human_understanding/human_motion_instruction_tuning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16805](https://arxiv.org/abs/2411.16805)  
 **代码**: [https://github.com/ILGLJ/LLaMo](https://github.com/ILGLJ/LLaMo)  

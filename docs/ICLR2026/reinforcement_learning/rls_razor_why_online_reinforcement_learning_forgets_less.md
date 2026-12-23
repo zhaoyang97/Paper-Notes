@@ -13,8 +13,12 @@ tags:
   - "持续学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rls_razor_why_online_reinforcement_learning_forgets_less/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL's Razor: Why Online Reinforcement Learning Forgets Less
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rls_razor_why_online_reinforcement_learning_forgets_less/](https://papernotes.org/ICLR2026/reinforcement_learning/rls_razor_why_online_reinforcement_learning_forgets_less/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7HNRYT4V44](https://openreview.net/forum?id=7HNRYT4V44)  
 **代码**: 未公开  

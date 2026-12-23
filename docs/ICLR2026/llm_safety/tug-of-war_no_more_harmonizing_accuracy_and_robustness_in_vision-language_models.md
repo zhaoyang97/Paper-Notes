@@ -13,8 +13,12 @@ tags:
   - "梯度稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/tug-of-war_no_more_harmonizing_accuracy_and_robustness_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tug-of-War No More: Harmonizing Accuracy and Robustness in Vision-Language Models via Stability-Aware Task Vector Merging
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/tug-of-war_no_more_harmonizing_accuracy_and_robustness_in_vision-language_models/](https://papernotes.org/ICLR2026/llm_safety/tug-of-war_no_more_harmonizing_accuracy_and_robustness_in_vision-language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KOO1cDm2bt](https://openreview.net/forum?id=KOO1cDm2bt)  
 **领域**: 安全  

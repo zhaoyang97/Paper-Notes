@@ -13,8 +13,12 @@ tags:
   - "扩散模型编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/diffusion-based_image-to-image_translation_by_noise_correction_via_prompt_interp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-based Image-to-Image Translation by Noise Correction via Prompt Interpolation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/diffusion-based_image-to-image_translation_by_noise_correction_via_prompt_interp/](https://papernotes.org/ECCV2024/image_generation/diffusion-based_image-to-image_translation_by_noise_correction_via_prompt_interp/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.08077](https://arxiv.org/abs/2409.08077)  
 **代码**: 无（基于Pix2Pix-Zero代码框架实现）  

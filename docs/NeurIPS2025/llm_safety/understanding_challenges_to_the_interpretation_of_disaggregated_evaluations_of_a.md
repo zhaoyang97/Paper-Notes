@@ -13,8 +13,12 @@ tags:
   - "subgroup performance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/understanding_challenges_to_the_interpretation_of_disaggregated_evaluations_of_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Challenges to the Interpretation of Disaggregated Evaluations of AI
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/understanding_challenges_to_the_interpretation_of_disaggregated_evaluations_of_a/](https://papernotes.org/NeurIPS2025/llm_safety/understanding_challenges_to_the_interpretation_of_disaggregated_evaluations_of_a/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04193](https://arxiv.org/abs/2506.04193)  
 **代码**: [GitHub](https://github.com/google-research/google-research/tree/master/causal_evaluation)  

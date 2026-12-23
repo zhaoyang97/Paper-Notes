@@ -13,8 +13,12 @@ tags:
   - "第一人称视觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/reading_recognition_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reading Recognition in the Wild
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/reading_recognition_in_the_wild/](https://papernotes.org/NeurIPS2025/multimodal_vlm/reading_recognition_in_the_wild/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24848](https://arxiv.org/abs/2505.24848)  
 **代码**: [Project Aria](https://www.projectaria.com/datasets/reading-in-the-wild/)  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/focus-n-fix_region-aware_fine-tuning_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focus-N-Fix: Region-Aware Fine-Tuning for Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/focus-n-fix_region-aware_fine-tuning_for_text-to-image_generation/](https://papernotes.org/CVPR2025/image_generation/focus-n-fix_region-aware_fine-tuning_for_text-to-image_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.06481](https://arxiv.org/abs/2501.06481)  
 **代码**: 无  

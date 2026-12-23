@@ -13,8 +13,12 @@ tags:
   - "高效检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/information_retrieval/lightstar_efficient_visual_document_retrieval_via_lightweight_selection_with_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightSTAR: Efficient Visual Document Retrieval via Lightweight Selection with Vision-Adaptive Refinement
 
+**网页版**: [https://papernotes.org/ECCV2026/information_retrieval/lightstar_efficient_visual_document_retrieval_via_lightweight_selection_with_vis/](https://papernotes.org/ECCV2026/information_retrieval/lightstar_efficient_visual_document_retrieval_via_lightweight_selection_with_vis/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.23539](https://arxiv.org/abs/2606.23539)  
 **代码**: [https://github.com/bokufa/LightSTAR](https://github.com/bokufa/LightSTAR)  

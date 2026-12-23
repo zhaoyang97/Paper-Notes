@@ -13,8 +13,12 @@ tags:
   - "EMA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/instant_video_models_universal_adapters_for_stabilizing_image-based_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instant Video Models: Universal Adapters for Stabilizing Image-Based Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/instant_video_models_universal_adapters_for_stabilizing_image-based_networks/](https://papernotes.org/NeurIPS2025/segmentation/instant_video_models_universal_adapters_for_stabilizing_image-based_networks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.03014](https://arxiv.org/abs/2512.03014)  
 **代码**: 无（但方法可复现）  

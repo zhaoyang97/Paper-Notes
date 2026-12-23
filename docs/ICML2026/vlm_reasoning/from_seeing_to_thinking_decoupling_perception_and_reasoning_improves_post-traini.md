@@ -13,8 +13,12 @@ tags:
   - "视觉数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/from_seeing_to_thinking_decoupling_perception_and_reasoning_improves_post-traini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Seeing to Thinking: Decoupling Perception and Reasoning Improves Post-Training of Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/from_seeing_to_thinking_decoupling_perception_and_reasoning_improves_post-traini/](https://papernotes.org/ICML2026/vlm_reasoning/from_seeing_to_thinking_decoupling_perception_and_reasoning_improves_post-traini/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.20177](https://arxiv.org/abs/2605.20177)  
 **代码**: https://ucsc-vlaa.github.io/VLM-CapCurriculum/ (项目主页)  

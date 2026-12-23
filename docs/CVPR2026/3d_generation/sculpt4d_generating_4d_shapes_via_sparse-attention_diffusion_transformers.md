@@ -13,8 +13,12 @@ tags:
   - "Hunyuan3D"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sculpt4D: Generating 4D Shapes via Sparse-Attention Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/](https://papernotes.org/CVPR2026/3d_generation/sculpt4d_generating_4d_shapes_via_sparse-attention_diffusion_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Sculpt4D_Generating_4D_Shapes_via_Sparse-Attention_Diffusion_Transformers_CVPR_2026_paper.html)  
 **代码**: 项目页 https://visual-ai.github.io/sculpt4d （代码未明确开源）  

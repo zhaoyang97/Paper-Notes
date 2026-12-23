@@ -15,8 +15,12 @@ tags:
   - "自我纠错"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/latent_veracity_inference_for_identifying_errors_in_stepwise_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Veracity Inference for Identifying Errors in Stepwise Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/latent_veracity_inference_for_identifying_errors_in_stepwise_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/latent_veracity_inference_for_identifying_errors_in_stepwise_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eux1cp8GqC](https://openreview.net/forum?id=eux1cp8GqC)  
 **代码**: [https://github.com/alstn12088/veracity_inference](https://github.com/alstn12088/veracity_inference)  

@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ar2can_an_architect_and_an_artist_leveraging_a_canvas_for_multi-human_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ar2Can: An Architect and an Artist Leveraging a Canvas for Multi-Human Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ar2can_an_architect_and_an_artist_leveraging_a_canvas_for_multi-human_generation/](https://papernotes.org/CVPR2026/image_generation/ar2can_an_architect_and_an_artist_leveraging_a_canvas_for_multi-human_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.22690](https://arxiv.org/abs/2511.22690)  
 **代码**: [https://qualcomm-ai-research.github.io/ar2can/](https://qualcomm-ai-research.github.io/ar2can/)  

@@ -13,8 +13,12 @@ tags:
   - "状态卡片"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMSkills: Towards Multimodal Skills for General Visual Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmskills_towards_multimodal_skills_for_general_visual_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13527](https://arxiv.org/abs/2605.13527)  
 **OpenReview**: [https://openreview.net/forum?id=up4CskJQ0w](https://openreview.net/forum?id=up4CskJQ0w)  

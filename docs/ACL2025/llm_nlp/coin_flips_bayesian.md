@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/coin_flips_bayesian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enough Coin Flips Can Make LLMs Act Bayesian
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/coin_flips_bayesian/](https://papernotes.org/ACL2025/llm_nlp/coin_flips_bayesian/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04722](https://arxiv.org/abs/2503.04722)  
 **代码**: 有（项目页面）  

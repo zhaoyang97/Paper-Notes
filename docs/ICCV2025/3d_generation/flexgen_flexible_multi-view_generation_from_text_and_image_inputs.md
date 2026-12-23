@@ -13,8 +13,12 @@ tags:
   - "材质编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/flexgen_flexible_multi-view_generation_from_text_and_image_inputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexGen: Flexible Multi-View Generation from Text and Image Inputs
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/flexgen_flexible_multi-view_generation_from_text_and_image_inputs/](https://papernotes.org/ICCV2025/3d_generation/flexgen_flexible_multi-view_generation_from_text_and_image_inputs/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.10745](https://arxiv.org/abs/2410.10745)  
 **代码**: [https://xxu068.github.io/flexgen.github.io/](https://xxu068.github.io/flexgen.github.io/) (有项目页)  

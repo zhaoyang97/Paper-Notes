@@ -12,8 +12,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/regression_for_the_mean_auto-evaluation_and_inference_with_few_labels_through_po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regression for the Mean: Auto-Evaluation and Inference with Few Labels through Post-hoc Regression
 
+**网页版**: [https://papernotes.org/ICML2025/others/regression_for_the_mean_auto-evaluation_and_inference_with_few_labels_through_po/](https://papernotes.org/ICML2025/others/regression_for_the_mean_auto-evaluation_and_inference_with_few_labels_through_po/)  
 **会议**: ICML2025  
 **arXiv**: [2411.12665](https://arxiv.org/abs/2411.12665)  
 **代码**: [ppi_py](https://github.com/aangelopoulos/ppi_py)（基线实现）  

@@ -13,8 +13,12 @@ tags:
   - "危机式使用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/your_students_dont_use_llms_like_you_wish_they_did/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Students Don't Use LLMs Like You Wish They Did
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/your_students_dont_use_llms_like_you_wish_they_did/](https://papernotes.org/ACL2026/llm_nlp/your_students_dont_use_llms_like_you_wish_they_did/)  
 **会议**: ACL2026  
 **arXiv**: [2604.23486](https://arxiv.org/abs/2604.23486)  
 **代码**: 无公开代码  

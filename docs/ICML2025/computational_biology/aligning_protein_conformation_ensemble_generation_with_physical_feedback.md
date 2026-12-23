@@ -13,8 +13,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Protein Conformation Ensemble Generation with Physical Feedback
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/](https://papernotes.org/ICML2025/computational_biology/aligning_protein_conformation_ensemble_generation_with_physical_feedback/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.24203](https://arxiv.org/abs/2505.24203)  
 **代码**: 无  

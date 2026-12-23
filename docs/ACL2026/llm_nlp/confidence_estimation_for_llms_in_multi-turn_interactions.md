@@ -13,8 +13,12 @@ tags:
   - "单调性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/confidence_estimation_for_llms_in_multi-turn_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confidence Estimation for LLMs in Multi-turn Interactions
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/confidence_estimation_for_llms_in_multi-turn_interactions/](https://papernotes.org/ACL2026/llm_nlp/confidence_estimation_for_llms_in_multi-turn_interactions/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.02179](https://arxiv.org/abs/2601.02179)  
 **代码**: 论文提及 GitHub（有，链接见原文）  

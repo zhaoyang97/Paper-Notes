@@ -13,8 +13,12 @@ tags:
   - "Bayesian Filtering"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_pretraining/perspective_from_a_broader_context_can_room_style_knowledge_help_visual_floorpla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perspective from a Broader Context: Can Room Style Knowledge Help Visual Floorplan Localization?
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_pretraining/perspective_from_a_broader_context_can_room_style_knowledge_help_visual_floorpla/](https://papernotes.org/AAAI2026/llm_pretraining/perspective_from_a_broader_context_can_room_style_knowledge_help_visual_floorpla/)  
 **会议**: AAAI2026  
 **arXiv**: [2508.01216](https://arxiv.org/abs/2508.01216)  
 **代码**: 待确认  

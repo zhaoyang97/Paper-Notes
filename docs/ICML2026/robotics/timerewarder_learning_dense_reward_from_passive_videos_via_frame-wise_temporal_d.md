@@ -13,8 +13,12 @@ tags:
   - "DrQ-v2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/timerewarder_learning_dense_reward_from_passive_videos_via_frame-wise_temporal_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeRewarder: Learning Dense Reward from Passive Videos via Frame-wise Temporal Distance
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/timerewarder_learning_dense_reward_from_passive_videos_via_frame-wise_temporal_d/](https://papernotes.org/ICML2026/robotics/timerewarder_learning_dense_reward_from_passive_videos_via_frame-wise_temporal_d/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2509.26627](https://arxiv.org/abs/2509.26627)  
 **代码**: timerewarder.github.io（项目页）  

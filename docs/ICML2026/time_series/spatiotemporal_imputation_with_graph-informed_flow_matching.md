@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/spatiotemporal_imputation_with_graph-informed_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatiotemporal Imputation with Graph-Informed Flow Matching
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/spatiotemporal_imputation_with_graph-informed_flow_matching/](https://papernotes.org/ICML2026/time_series/spatiotemporal_imputation_with_graph-informed_flow_matching/)  
 **会议**: ICML2026  
 **arXiv**: [2606.06682](https://arxiv.org/abs/2606.06682)  
 **代码**: [github.com/zepengzhang/GiFlow](https://github.com/zepengzhang/GiFlow)  

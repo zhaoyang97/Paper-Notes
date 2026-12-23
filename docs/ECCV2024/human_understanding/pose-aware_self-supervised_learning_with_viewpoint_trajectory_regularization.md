@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/pose-aware_self-supervised_learning_with_viewpoint_trajectory_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pose-Aware Self-Supervised Learning with Viewpoint Trajectory Regularization
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/pose-aware_self-supervised_learning_with_viewpoint_trajectory_regularization/](https://papernotes.org/ECCV2024/human_understanding/pose-aware_self-supervised_learning_with_viewpoint_trajectory_regularization/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14973](https://arxiv.org/abs/2403.14973)  
 **代码**: [http://pwang.pw/trajSSL/](http://pwang.pw/trajSSL/)  

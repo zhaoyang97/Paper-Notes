@@ -13,8 +13,12 @@ tags:
   - "自主开发"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/cultivating_gaming_sense_for_yourself_making_vlms_gaming_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cultivating Game Sense for Yourself: Making VLMs Gaming Experts
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/cultivating_gaming_sense_for_yourself_making_vlms_gaming_experts/](https://papernotes.org/ACL2025/multimodal_vlm/cultivating_gaming_sense_for_yourself_making_vlms_gaming_experts/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.21263](https://arxiv.org/abs/2503.21263)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/uni-dpo_a_unified_paradigm_for_dynamic_preference_optimization_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-DPO: A Unified Paradigm for Dynamic Preference Optimization of LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/uni-dpo_a_unified_paradigm_for_dynamic_preference_optimization_of_llms/](https://papernotes.org/ICLR2026/multimodal_vlm/uni-dpo_a_unified_paradigm_for_dynamic_preference_optimization_of_llms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.10054](https://arxiv.org/abs/2506.10054)  
 **代码**: [https://github.com/pspdada/Uni-DPO](https://github.com/pspdada/Uni-DPO)  

@@ -13,8 +13,12 @@ tags:
   - "语义检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/large_language_models_as_medical_codes_selectors_a_benchmark_using_the_internati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models as Medical Codes Selectors: A Benchmark Using the International Classification of Primary Care
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/large_language_models_as_medical_codes_selectors_a_benchmark_using_the_internati/](https://papernotes.org/NeurIPS2025/medical_nlp/large_language_models_as_medical_codes_selectors_a_benchmark_using_the_internati/)  
 **会议**: NeurIPS 2025 (GenAI for Health Workshop)  
 **arXiv**: [2507.14681](https://arxiv.org/abs/2507.14681)  
 **代码**: 有  

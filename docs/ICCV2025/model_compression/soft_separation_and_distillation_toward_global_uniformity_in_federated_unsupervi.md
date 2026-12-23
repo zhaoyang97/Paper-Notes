@@ -13,8 +13,12 @@ tags:
   - "非IID数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/soft_separation_and_distillation_toward_global_uniformity_in_federated_unsupervi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Separation and Distillation: Toward Global Uniformity in Federated Unsupervised Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/soft_separation_and_distillation_toward_global_uniformity_in_federated_unsupervi/](https://papernotes.org/ICCV2025/model_compression/soft_separation_and_distillation_toward_global_uniformity_in_federated_unsupervi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.01251](https://arxiv.org/abs/2508.01251)  
 **代码**: [项目页面](https://ssd-uniformity.github.io/)  

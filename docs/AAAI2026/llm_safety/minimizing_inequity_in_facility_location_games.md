@@ -13,8 +13,12 @@ tags:
   - "社会选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/minimizing_inequity_in_facility_location_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimizing Inequity in Facility Location Games
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/minimizing_inequity_in_facility_location_games/](https://papernotes.org/AAAI2026/llm_safety/minimizing_inequity_in_facility_location_games/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.01048](https://arxiv.org/abs/2602.01048)  
 **代码**: 无  

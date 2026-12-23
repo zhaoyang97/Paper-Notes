@@ -12,8 +12,12 @@ tags:
   - "causal inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/streamingtom_streaming_token_compression_for_efficient_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamingTOM: Streaming Token Compression for Efficient Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/streamingtom_streaming_token_compression_for_efficient_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/streamingtom_streaming_token_compression_for_efficient_video_understanding/)  
 **会议**: CVPR2026  
 **arXiv**: [2510.18269](https://arxiv.org/abs/2510.18269)  
 **代码**: [yige24/StreamingTOM](https://yige24.github.io/StreamingTOM)  

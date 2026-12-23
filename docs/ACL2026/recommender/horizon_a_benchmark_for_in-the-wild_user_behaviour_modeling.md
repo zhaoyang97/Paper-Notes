@@ -13,8 +13,12 @@ tags:
   - "LLM推荐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HORIZON: A Benchmark for in-the-wild User Behaviour Modeling
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling/](https://papernotes.org/ACL2026/recommender/horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17259](https://arxiv.org/abs/2604.17259)  
 **代码**: [https://github.com/microsoft/horizon-benchmark](https://github.com/microsoft/horizon-benchmark)  

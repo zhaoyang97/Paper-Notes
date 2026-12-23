@@ -13,8 +13,12 @@ tags:
   - "注意力干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/vlm_reasoning/why_is_spatial_reasoning_hard_for_vlms_an_attention_mechanism_perspective_on_foc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Is Spatial Reasoning Hard for VLMs? An Attention Mechanism Perspective on Focus Areas
 
+**网页版**: [https://papernotes.org/ICML2025/vlm_reasoning/why_is_spatial_reasoning_hard_for_vlms_an_attention_mechanism_perspective_on_foc/](https://papernotes.org/ICML2025/vlm_reasoning/why_is_spatial_reasoning_hard_for_vlms_an_attention_mechanism_perspective_on_foc/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.01773](https://arxiv.org/abs/2503.01773)  
 **代码**: [github.com/shiqichen17/AdaptVis](https://github.com/shiqichen17/AdaptVis)  

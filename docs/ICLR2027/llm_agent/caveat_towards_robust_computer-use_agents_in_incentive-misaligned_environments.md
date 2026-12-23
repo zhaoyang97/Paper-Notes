@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/caveat_towards_robust_computer-use_agents_in_incentive-misaligned_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/caveat_towards_robust_computer-use_agents_in_incentive-misaligned_environments/](https://papernotes.org/ICLR2027/llm_agent/caveat_towards_robust_computer-use_agents_in_incentive-misaligned_environments/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.27273](https://arxiv.org/abs/2609.27273)  
 **OpenReview**: [https://openreview.net/forum?id=kTuIMbhP1E](https://openreview.net/forum?id=kTuIMbhP1E)  

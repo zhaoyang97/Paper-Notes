@@ -13,8 +13,12 @@ tags:
   - "几何求解器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/relative_pose_estimation_through_affine_corrections_of_monocular_depth_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relative Pose Estimation through Affine Corrections of Monocular Depth Priors
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/relative_pose_estimation_through_affine_corrections_of_monocular_depth_priors/](https://papernotes.org/CVPR2025/localization_slam/relative_pose_estimation_through_affine_corrections_of_monocular_depth_priors/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.05446](https://arxiv.org/abs/2501.05446)  
 **代码**: [https://github.com/MarkYu98/madpose](https://github.com/MarkYu98/madpose)  

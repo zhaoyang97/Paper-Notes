@@ -15,8 +15,12 @@ tags:
   - "长上下文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mcif_multimodal_crosslingual_instruction-following_benchmark_from_scientific_tal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCIF: Multimodal Crosslingual Instruction-Following Benchmark from Scientific Talks
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mcif_multimodal_crosslingual_instruction-following_benchmark_from_scientific_tal/](https://papernotes.org/ICLR2026/multimodal_vlm/mcif_multimodal_crosslingual_instruction-following_benchmark_from_scientific_tal/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PtPYZYfa0h](https://openreview.net/forum?id=PtPYZYfa0h)  
 **代码**: [github.com/hlt-mt/mcif](https://github.com/hlt-mt/mcif) / [hf.co/datasets/FBK-MT/MCIF](https://huggingface.co/datasets/FBK-MT/MCIF)  

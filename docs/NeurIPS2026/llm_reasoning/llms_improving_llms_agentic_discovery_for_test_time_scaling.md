@@ -13,8 +13,12 @@ tags:
   - "宽度深度控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/](https://papernotes.org/NeurIPS2026/llm_reasoning/llms_improving_llms_agentic_discovery_for_test_time_scaling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08083](https://arxiv.org/abs/2605.08083)  
 **OpenReview**: [https://openreview.net/forum?id=oH6xObXkeJ](https://openreview.net/forum?id=oH6xObXkeJ)  

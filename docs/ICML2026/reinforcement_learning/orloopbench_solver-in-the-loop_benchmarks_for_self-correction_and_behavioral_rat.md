@@ -13,8 +13,12 @@ tags:
   - "newsvendor偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/orloopbench_solver-in-the-loop_benchmarks_for_self-correction_and_behavioral_rat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORLoopBench: Solver-in-the-Loop Benchmarks for Self-Correction and Behavioral Rationality in Operations Research
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/orloopbench_solver-in-the-loop_benchmarks_for_self-correction_and_behavioral_rat/](https://papernotes.org/ICML2026/reinforcement_learning/orloopbench_solver-in-the-loop_benchmarks_for_self-correction_and_behavioral_rat/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21008](https://arxiv.org/abs/2601.21008)  
 **代码**: https://github.com/Archer222arc/ORLoopBench  

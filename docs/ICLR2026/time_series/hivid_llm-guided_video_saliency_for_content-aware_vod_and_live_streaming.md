@@ -13,8 +13,12 @@ tags:
   - "adaptive bitrate"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/hivid_llm-guided_video_saliency_for_content-aware_vod_and_live_streaming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiVid: LLM-Guided Video Saliency For Content-Aware VOD And Live Streaming
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/hivid_llm-guided_video_saliency_for_content-aware_vod_and_live_streaming/](https://papernotes.org/ICLR2026/time_series/hivid_llm-guided_video_saliency_for_content-aware_vod_and_live_streaming/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.14214](https://arxiv.org/abs/2602.14214)  
 **代码**: 待确认  

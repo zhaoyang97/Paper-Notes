@@ -13,8 +13,12 @@ tags:
   - "超参数学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/adaptive_width_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Width Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/adaptive_width_neural_networks/](https://papernotes.org/ICLR2026/model_compression/adaptive_width_neural_networks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2501.15889](https://arxiv.org/abs/2501.15889)  
 **代码**: [https://github.com/nec-research/Adaptive-Width-Neural-Networks](https://github.com/nec-research/Adaptive-Width-Neural-Networks)  

@@ -13,8 +13,12 @@ tags:
   - "ViT4TS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/harnessing_vision-language_models_for_time_series_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Vision-Language Models for Time Series Anomaly Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/harnessing_vision-language_models_for_time_series_anomaly_detection/](https://papernotes.org/AAAI2026/object_detection/harnessing_vision-language_models_for_time_series_anomaly_detection/)  
 **会议**: AAAI2026 Oral  
 **arXiv**: [2506.06836](https://arxiv.org/abs/2506.06836)  
 **代码**: [ZLHe0/VLM4TS](https://github.com/ZLHe0/VLM4TS)  

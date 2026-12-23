@@ -13,8 +13,12 @@ tags:
   - "Procgen"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/enhancing_interpretability_in_deep_reinforcement_learning_through_semantic_clust/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Interpretability in Deep Reinforcement Learning through Semantic Clustering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/enhancing_interpretability_in_deep_reinforcement_learning_through_semantic_clust/](https://papernotes.org/NeurIPS2025/reinforcement_learning/enhancing_interpretability_in_deep_reinforcement_learning_through_semantic_clust/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2409.17411](https://arxiv.org/abs/2409.17411)  
 **代码**: [github.com/ualiangzhang/semantic_rl](https://github.com/ualiangzhang/semantic_rl)  

@@ -13,8 +13,12 @@ tags:
   - "3DMM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/learning_to_generate_conditional_tri-plane_for_3d-aware_expression_controllable_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Generate Conditional Tri-Plane for 3D-Aware Expression Controllable Portrait Animation
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/learning_to_generate_conditional_tri-plane_for_3d-aware_expression_controllable_/](https://papernotes.org/ECCV2024/human_understanding/learning_to_generate_conditional_tri-plane_for_3d-aware_expression_controllable_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.00636](https://arxiv.org/abs/2404.00636)  
 **代码**: [项目主页](https://export3d.github.io)  

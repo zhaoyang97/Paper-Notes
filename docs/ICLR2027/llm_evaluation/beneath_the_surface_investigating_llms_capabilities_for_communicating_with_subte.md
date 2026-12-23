@@ -13,8 +13,12 @@ tags:
   - "心智理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/beneath_the_surface_investigating_llms_capabilities_for_communicating_with_subte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beneath the Surface: Investigating LLMs' Capabilities for Communicating with Subtext
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/beneath_the_surface_investigating_llms_capabilities_for_communicating_with_subte/](https://papernotes.org/ICLR2027/llm_evaluation/beneath_the_surface_investigating_llms_capabilities_for_communicating_with_subte/)  
 **会议**: ICLR 2027  
 **arXiv**: [2604.05273](https://arxiv.org/abs/2604.05273)  
 **OpenReview**: [https://openreview.net/forum?id=ALEPcljEue](https://openreview.net/forum?id=ALEPcljEue)  

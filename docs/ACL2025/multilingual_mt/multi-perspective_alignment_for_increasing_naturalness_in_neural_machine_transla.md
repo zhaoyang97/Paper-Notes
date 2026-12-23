@@ -13,8 +13,12 @@ tags:
   - "多视角对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/multi-perspective_alignment_for_increasing_naturalness_in_neural_machine_transla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-perspective Alignment for Increasing Naturalness in Neural Machine Translation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/multi-perspective_alignment_for_increasing_naturalness_in_neural_machine_transla/](https://papernotes.org/ACL2025/multilingual_mt/multi-perspective_alignment_for_increasing_naturalness_in_neural_machine_transla/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.08473](https://arxiv.org/abs/2412.08473)  
 **代码**: [GitHub](https://github.com/laihuiyuan/alignment4naturalness)  

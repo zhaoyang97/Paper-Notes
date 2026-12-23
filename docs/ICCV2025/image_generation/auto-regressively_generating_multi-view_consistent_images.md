@@ -13,8 +13,12 @@ tags:
   - "视图一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/auto-regressively_generating_multi-view_consistent_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-Regressively Generating Multi-View Consistent Images
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/auto-regressively_generating_multi-view_consistent_images/](https://papernotes.org/ICCV2025/image_generation/auto-regressively_generating_multi-view_consistent_images/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.18527](https://arxiv.org/abs/2506.18527)  
 **代码**: 有（论文中提及 released）  

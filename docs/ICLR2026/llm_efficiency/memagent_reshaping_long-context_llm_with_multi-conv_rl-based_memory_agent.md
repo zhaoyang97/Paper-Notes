@@ -14,8 +14,12 @@ tags:
   - "RLVR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent/](https://papernotes.org/ICLR2026/llm_efficiency/memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=k5nIOvYGCL](https://openreview.net/forum?id=k5nIOvYGCL)  
 **代码**: 待确认  

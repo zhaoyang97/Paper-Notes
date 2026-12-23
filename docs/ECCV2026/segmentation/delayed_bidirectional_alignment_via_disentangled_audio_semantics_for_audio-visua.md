@@ -13,8 +13,12 @@ tags:
   - "原型记忆库"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/delayed_bidirectional_alignment_via_disentangled_audio_semantics_for_audio-visua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delayed Bidirectional Alignment via Disentangled Audio Semantics for Audio-Visual Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/delayed_bidirectional_alignment_via_disentangled_audio_semantics_for_audio-visua/](https://papernotes.org/ECCV2026/segmentation/delayed_bidirectional_alignment_via_disentangled_audio_semantics_for_audio-visua/)  
 **会议**: ECCV2026  
 **arXiv**: [2512.20117](https://arxiv.org/abs/2512.20117)  
 **代码**: 待确认  

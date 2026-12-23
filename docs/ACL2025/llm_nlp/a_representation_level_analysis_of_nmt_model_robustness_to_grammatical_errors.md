@@ -13,8 +13,12 @@ tags:
   - "CKA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Representation Level Analysis of NMT Model Robustness to Grammatical Errors
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/](https://papernotes.org/ACL2025/llm_nlp/a_representation_level_analysis_of_nmt_model_robustness_to_grammatical_errors/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21224](https://arxiv.org/abs/2505.21224)  
 **代码**: [GitHub](https://github.com/issam9/nmt-robustness-analysis)  

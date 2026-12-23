@@ -13,8 +13,12 @@ tags:
   - "汉明核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/shapleig_bayesian_experimental_design_for_shapley_value_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShaplEIG: Bayesian Experimental Design for Shapley Value Estimation
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/shapleig_bayesian_experimental_design_for_shapley_value_estimation/](https://papernotes.org/ICML2026/interpretability/shapleig_bayesian_experimental_design_for_shapley_value_estimation/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02247](https://arxiv.org/abs/2606.02247)  
 **代码**: 有（论文附 Appendix D.1.5 公开仓库）  

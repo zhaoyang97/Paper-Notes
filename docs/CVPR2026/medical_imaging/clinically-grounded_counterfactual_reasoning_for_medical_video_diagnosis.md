@@ -13,8 +13,12 @@ tags:
   - "时空表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/clinically-grounded_counterfactual_reasoning_for_medical_video_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clinically-Grounded Counterfactual Reasoning for Medical Video Diagnosis
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/clinically-grounded_counterfactual_reasoning_for_medical_video_diagnosis/](https://papernotes.org/CVPR2026/medical_imaging/clinically-grounded_counterfactual_reasoning_for_medical_video_diagnosis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Clinically-Grounded_Counterfactual_Reasoning_for_Medical_Video_Diagnosis_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://gaozzzz.github.io/MedVCR/)（项目页）  

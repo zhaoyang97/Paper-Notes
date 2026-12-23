@@ -13,8 +13,12 @@ tags:
   - "噪声调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/lagen_towards_autoregressive_lidar_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaGen: Towards Autoregressive LiDAR Scene Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/lagen_towards_autoregressive_lidar_scene_generation/](https://papernotes.org/ECCV2026/autonomous_driving/lagen_towards_autoregressive_lidar_scene_generation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2511.21256](https://arxiv.org/abs/2511.21256)  
 **代码**: [https://github.com/szzhou88/LaGen](https://github.com/szzhou88/LaGen)  

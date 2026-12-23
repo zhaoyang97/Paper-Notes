@@ -14,8 +14,12 @@ tags:
   - "数据集综述"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/pragmatics_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pragmatics in the Era of Large Language Models: A Survey on Datasets, Evaluation, Opportunities and Challenges
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/pragmatics_survey/](https://papernotes.org/ACL2025/llm_nlp/pragmatics_survey/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12378](https://arxiv.org/abs/2502.12378)  
 **领域**: 自然语言处理 / 语用学  

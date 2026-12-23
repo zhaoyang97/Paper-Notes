@@ -13,8 +13,12 @@ tags:
   - "细粒度错误诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/mcp_atlas_a_large_scale_benchmark_for_tool_use_competency_with_real_mcp_ser/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/mcp_atlas_a_large_scale_benchmark_for_tool_use_competency_with_real_mcp_ser/](https://papernotes.org/NeurIPS2026/llm_agent/mcp_atlas_a_large_scale_benchmark_for_tool_use_competency_with_real_mcp_ser/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00933](https://arxiv.org/abs/2602.00933)  
 **代码**: [https://github.com/scaleapi/mcp-atlas](https://github.com/scaleapi/mcp-atlas)  

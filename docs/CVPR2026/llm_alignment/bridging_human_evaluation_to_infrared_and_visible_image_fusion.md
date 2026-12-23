@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/bridging_human_evaluation_to_infrared_and_visible_image_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Human Evaluation to Infrared and Visible Image Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/bridging_human_evaluation_to_infrared_and_visible_image_fusion/](https://papernotes.org/CVPR2026/llm_alignment/bridging_human_evaluation_to_infrared_and_visible_image_fusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Bridging_Human_Evaluation_to_Infrared_and_Visible_Image_Fusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/ALKA-Wind/EVAFusion  

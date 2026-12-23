@@ -13,8 +13,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/vrest_tree_search_vlm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VReST: Enhancing Reasoning in Large Vision-Language Models through Tree Search and Self-Reward Mechanism
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/vrest_tree_search_vlm_reasoning/](https://papernotes.org/ACL2025/vlm_reasoning/vrest_tree_search_vlm_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.08691](https://arxiv.org/abs/2506.08691)  
 **代码**: https://github.com/GaryJiajia/VReST  

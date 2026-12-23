@@ -13,8 +13,12 @@ tags:
   - "物理驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/interpretability/learnable_fractional_reaction-diffusion_dynamics_for_under-display_tof_imaging_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learnable Fractional Reaction-Diffusion Dynamics for Under-Display ToF Imaging and Beyond
 
+**网页版**: [https://papernotes.org/ICCV2025/interpretability/learnable_fractional_reaction-diffusion_dynamics_for_under-display_tof_imaging_a/](https://papernotes.org/ICCV2025/interpretability/learnable_fractional_reaction-diffusion_dynamics_for_under-display_tof_imaging_a/)  
 **会议**: ICCV 2025  
 **arXiv**: [2511.01704](https://arxiv.org/abs/2511.01704)  
 **代码**: [https://github.com/wudiqx106/LFRD2](https://github.com/wudiqx106/LFRD2)  

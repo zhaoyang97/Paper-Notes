@@ -13,8 +13,12 @@ tags:
   - "双语"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/exposing_and_evaluating_hallucinations_for_gui_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating and Easing Hallucinations for GUI Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/exposing_and_evaluating_hallucinations_for_gui_grounding/](https://papernotes.org/CVPR2026/hallucination/exposing_and_evaluating_hallucinations_for_gui_grounding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Exposing_and_Evaluating_Hallucinations_for_GUI_Grounding_CVPR_2026_paper.html)  
 **代码**: https://github.com/aibench/GUI-HalluBench  

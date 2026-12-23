@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/all_in_one_slider_attribute_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All-in-One Slider for Attribute Manipulation in Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/all_in_one_slider_attribute_manipulation/](https://papernotes.org/CVPR2026/image_generation/all_in_one_slider_attribute_manipulation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2508.19195](https://arxiv.org/abs/2508.19195)  
 **代码**: [https://github.com/ywxsuperstar/ksaedit](https://github.com/ywxsuperstar/ksaedit)  

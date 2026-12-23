@@ -13,8 +13,12 @@ tags:
   - "深度学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/conformal_online_learning_of_deep_koopman_linear_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Online Learning of Deep Koopman Linear Embeddings
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/conformal_online_learning_of_deep_koopman_linear_embeddings/](https://papernotes.org/NeurIPS2025/learning_theory/conformal_online_learning_of_deep_koopman_linear_embeddings/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2511.12760](https://arxiv.org/abs/2511.12760)  
 **代码**: [ben2022lo/COLoKe](https://github.com/ben2022lo/COLoKe)  

@@ -13,8 +13,12 @@ tags:
   - "工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/agentchangebench_a_multi-dimensional_evaluation_framework_for_goal-shift_robustn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentChangeBench: A Multi-Dimensional Evaluation Framework for Goal-Shift Robustness
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/agentchangebench_a_multi-dimensional_evaluation_framework_for_goal-shift_robustn/](https://papernotes.org/NeurIPS2025/llm_agent/agentchangebench_a_multi-dimensional_evaluation_framework_for_goal-shift_robustn/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18170](https://arxiv.org/abs/2510.18170)  
 **代码**: 有（随论文发布）  

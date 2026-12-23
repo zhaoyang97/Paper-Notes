@@ -12,8 +12,12 @@ tags:
   - "信息抽取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/mapmake_schema_guided_text_to_table_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Map&Make: Schema Guided Text to Table Generation
 
+**网页版**: [https://papernotes.org/ACL2025/others/mapmake_schema_guided_text_to_table_generation/](https://papernotes.org/ACL2025/others/mapmake_schema_guided_text_to_table_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23174](https://arxiv.org/abs/2505.23174)  
 **代码**: 无  

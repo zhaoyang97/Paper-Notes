@@ -13,8 +13,12 @@ tags:
   - "timestep weighting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/diffusion_classifiers_understand_compositionality_but_condit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Classifiers Understand Compositionality, but Conditions Apply
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/diffusion_classifiers_understand_compositionality_but_condit/](https://papernotes.org/NeurIPS2025/image_generation/diffusion_classifiers_understand_compositionality_but_condit/)  
 **会议**: NeurIPS 2025 (Datasets & Benchmarks)  
 **arXiv**: [2505.17955](https://arxiv.org/abs/2505.17955)  
 **代码**: [https://github.com/eugene6923/Diffusion-Classifiers-Compositionality](https://github.com/eugene6923/Diffusion-Classifiers-Compositionality)  

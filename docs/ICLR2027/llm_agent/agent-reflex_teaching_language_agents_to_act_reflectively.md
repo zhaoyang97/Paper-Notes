@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent-Reflex: Teaching Language Agents to Act Reflectively
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/](https://papernotes.org/ICLR2027/llm_agent/agent-reflex_teaching_language_agents_to_act_reflectively/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17953](https://arxiv.org/abs/2610.17953)  
 **OpenReview**: [https://openreview.net/forum?id=pIJ0FMoWhq](https://openreview.net/forum?id=pIJ0FMoWhq)  

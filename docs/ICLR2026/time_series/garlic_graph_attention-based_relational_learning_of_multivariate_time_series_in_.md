@@ -14,8 +14,12 @@ tags:
   - "时间序列分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/garlic_graph_attention-based_relational_learning_of_multivariate_time_series_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GARLIC: Graph Attention-based Relational Learning of Multivariate Time Series in Intensive Care
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/garlic_graph_attention-based_relational_learning_of_multivariate_time_series_in_/](https://papernotes.org/ICLR2026/time_series/garlic_graph_attention-based_relational_learning_of_multivariate_time_series_in_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4ZAwmIaA9y](https://openreview.net/forum?id=4ZAwmIaA9y)  
 **代码**: 待确认  

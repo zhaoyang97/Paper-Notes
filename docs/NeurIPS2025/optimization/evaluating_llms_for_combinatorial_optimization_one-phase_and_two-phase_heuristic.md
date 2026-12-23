@@ -13,8 +13,12 @@ tags:
   - "启发式生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/evaluating_llms_for_combinatorial_optimization_one-phase_and_two-phase_heuristic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating LLMs for Combinatorial Optimization: One-Phase and Two-Phase Heuristics for 2D Bin-Packing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/evaluating_llms_for_combinatorial_optimization_one-phase_and_two-phase_heuristic/](https://papernotes.org/NeurIPS2025/optimization/evaluating_llms_for_combinatorial_optimization_one-phase_and_two-phase_heuristic/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.22255](https://arxiv.org/abs/2509.22255)  
 **代码**: [附录提供](https://arxiv.org/abs/2509.22255)  

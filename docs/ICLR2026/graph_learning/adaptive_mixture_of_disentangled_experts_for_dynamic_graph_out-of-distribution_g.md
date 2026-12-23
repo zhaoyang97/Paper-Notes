@@ -13,8 +13,12 @@ tags:
   - "解耦原型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/adaptive_mixture_of_disentangled_experts_for_dynamic_graph_out-of-distribution_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Mixture of Disentangled Experts for Dynamic Graph Out-of-Distribution Generalization
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/adaptive_mixture_of_disentangled_experts_for_dynamic_graph_out-of-distribution_g/](https://papernotes.org/ICLR2026/graph_learning/adaptive_mixture_of_disentangled_experts_for_dynamic_graph_out-of-distribution_g/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q0O5LO7X4I](https://openreview.net/forum?id=q0O5LO7X4I)  
 **代码**: https://github.com/haibo12/AdaMix （论文承诺开源）  

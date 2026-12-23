@@ -13,8 +13,12 @@ tags:
   - "OGBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dual_goal_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Goal Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dual_goal_representations/](https://papernotes.org/ICLR2026/reinforcement_learning/dual_goal_representations/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.06714](https://arxiv.org/abs/2510.06714)  
 **代码**: 无  

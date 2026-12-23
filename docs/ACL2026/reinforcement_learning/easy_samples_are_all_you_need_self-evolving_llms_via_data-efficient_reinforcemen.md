@@ -13,8 +13,12 @@ tags:
   - "认知学习理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/easy_samples_are_all_you_need_self-evolving_llms_via_data-efficient_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Easy Samples Are All You Need: Self-Evolving LLMs via Data-Efficient Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/easy_samples_are_all_you_need_self-evolving_llms_via_data-efficient_reinforcemen/](https://papernotes.org/ACL2026/reinforcement_learning/easy_samples_are_all_you_need_self-evolving_llms_via_data-efficient_reinforcemen/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18639](https://arxiv.org/abs/2604.18639)  
 **代码**: [https://github.com/YuZhiyin/EasyRL](https://github.com/YuZhiyin/EasyRL)  

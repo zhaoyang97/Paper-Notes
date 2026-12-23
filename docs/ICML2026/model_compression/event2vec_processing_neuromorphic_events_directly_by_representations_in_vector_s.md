@@ -13,8 +13,12 @@ tags:
   - "K-Means 聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/event2vec_processing_neuromorphic_events_directly_by_representations_in_vector_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event2Vec: Processing Neuromorphic Events Directly by Representations in Vector Space
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/event2vec_processing_neuromorphic_events_directly_by_representations_in_vector_s/](https://papernotes.org/ICML2026/model_compression/event2vec_processing_neuromorphic_events_directly_by_representations_in_vector_s/)  
 **会议**: ICML 2026  
 **arXiv**: [2504.15371](https://arxiv.org/abs/2504.15371)  
 **代码**: https://github.com/Intelligent-Computing-Lab-Panda/event2vec  

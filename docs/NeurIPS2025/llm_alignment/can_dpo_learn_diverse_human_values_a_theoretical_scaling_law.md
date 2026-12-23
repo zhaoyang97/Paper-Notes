@@ -14,8 +14,12 @@ tags:
   - "preference learning theory"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/can_dpo_learn_diverse_human_values_a_theoretical_scaling_law/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can DPO Learn Diverse Human Values? A Theoretical Scaling Law
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/can_dpo_learn_diverse_human_values_a_theoretical_scaling_law/](https://papernotes.org/NeurIPS2025/llm_alignment/can_dpo_learn_diverse_human_values_a_theoretical_scaling_law/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2408.03459](https://arxiv.org/abs/2408.03459)  
 **代码**: [https://github.com/shawn-im/dpo-diverse](https://github.com/shawn-im/dpo-diverse)  

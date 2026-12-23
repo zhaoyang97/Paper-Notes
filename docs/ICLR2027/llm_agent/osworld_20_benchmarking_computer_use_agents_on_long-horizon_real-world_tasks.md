@@ -13,8 +13,12 @@ tags:
   - "智能体安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks/](https://papernotes.org/ICLR2027/llm_agent/osworld_20_benchmarking_computer_use_agents_on_long-horizon_real-world_tasks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.29537](https://arxiv.org/abs/2606.29537)  
 **OpenReview**: [https://openreview.net/forum?id=ddJW429f5j](https://openreview.net/forum?id=ddJW429f5j)  

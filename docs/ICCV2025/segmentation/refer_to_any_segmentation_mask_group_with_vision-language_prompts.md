@@ -13,8 +13,12 @@ tags:
   - "非自回归解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/refer_to_any_segmentation_mask_group_with_vision-language_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refer to Any Segmentation Mask Group With Vision-Language Prompts
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/refer_to_any_segmentation_mask_group_with_vision-language_prompts/](https://papernotes.org/ICCV2025/segmentation/refer_to_any_segmentation_mask_group_with_vision-language_prompts/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.05342](https://arxiv.org/abs/2506.05342)  
 **代码**: [Ref2Any](https://Ref2Any.github.io)  

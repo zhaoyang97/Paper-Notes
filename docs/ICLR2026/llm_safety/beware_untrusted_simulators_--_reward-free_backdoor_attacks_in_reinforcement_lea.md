@@ -13,8 +13,12 @@ tags:
   - "supply chain attack"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beware Untrusted Simulators -- Reward-Free Backdoor Attacks in Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/](https://papernotes.org/ICLR2026/llm_safety/beware_untrusted_simulators_--_reward-free_backdoor_attacks_in_reinforcement_lea/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.05089](https://arxiv.org/abs/2602.05089)  
 **代码**: 无  

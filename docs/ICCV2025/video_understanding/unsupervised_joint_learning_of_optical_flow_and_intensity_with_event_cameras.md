@@ -13,8 +13,12 @@ tags:
   - "联合估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/unsupervised_joint_learning_of_optical_flow_and_intensity_with_event_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Joint Learning of Optical Flow and Intensity with Event Cameras
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/unsupervised_joint_learning_of_optical_flow_and_intensity_with_event_cameras/](https://papernotes.org/ICCV2025/video_understanding/unsupervised_joint_learning_of_optical_flow_and_intensity_with_event_cameras/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.17262](https://arxiv.org/abs/2503.17262)  
 **代码**: [GitHub](https://github.com/tub-rip/E2FAI)  

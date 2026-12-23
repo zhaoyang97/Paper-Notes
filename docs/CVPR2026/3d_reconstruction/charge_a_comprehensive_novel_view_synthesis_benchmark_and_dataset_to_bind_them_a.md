@@ -13,8 +13,12 @@ tags:
   - "基准评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/charge_a_comprehensive_novel_view_synthesis_benchmark_and_dataset_to_bind_them_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Charge: A Comprehensive Novel View Synthesis Benchmark and Dataset to Bind Them All
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/charge_a_comprehensive_novel_view_synthesis_benchmark_and_dataset_to_bind_them_a/](https://papernotes.org/CVPR2026/3d_reconstruction/charge_a_comprehensive_novel_view_synthesis_benchmark_and_dataset_to_bind_them_a/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nazarczuk_Charge_A_Comprehensive_Novel_View_Synthesis_Benchmark_and_Dataset_to_CVPR_2026_paper.html)  
 **代码**: [charge-benchmark.github.io](https://charge-benchmark.github.io)  

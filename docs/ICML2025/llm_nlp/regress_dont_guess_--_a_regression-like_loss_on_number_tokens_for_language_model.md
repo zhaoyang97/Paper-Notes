@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/regress_dont_guess_--_a_regression-like_loss_on_number_tokens_for_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regress, Don't Guess — A Regression-like Loss on Number Tokens for Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/regress_dont_guess_--_a_regression-like_loss_on_number_tokens_for_language_model/](https://papernotes.org/ICML2025/llm_nlp/regress_dont_guess_--_a_regression-like_loss_on_number_tokens_for_language_model/)  
 **会议**: ICML 2025  
 **arXiv**: [2411.02083](https://arxiv.org/abs/2411.02083)  
 **代码**: [GitHub (ntloss)](https://github.com/ai4sd/number-token-loss)  

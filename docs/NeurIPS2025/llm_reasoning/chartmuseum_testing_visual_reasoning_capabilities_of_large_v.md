@@ -13,8 +13,12 @@ tags:
   - "图表问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/chartmuseum_testing_visual_reasoning_capabilities_of_large_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartMuseum: Testing Visual Reasoning Capabilities of Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/chartmuseum_testing_visual_reasoning_capabilities_of_large_v/](https://papernotes.org/NeurIPS2025/llm_reasoning/chartmuseum_testing_visual_reasoning_capabilities_of_large_v/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13444](https://arxiv.org/abs/2505.13444)  
 **代码**: [https://chartmuseum-leaderboard.github.io](https://chartmuseum-leaderboard.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "参数重初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/improving_sparse-view_3dgs_generalization_via_flat_minima_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Sparse-View 3DGS Generalization via Flat Minima Optimization
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/improving_sparse-view_3dgs_generalization_via_flat_minima_optimization/](https://papernotes.org/ECCV2026/3d_reconstruction/improving_sparse-view_3dgs_generalization_via_flat_minima_optimization/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00885](https://arxiv.org/abs/2607.00885)  
 **代码**: 无  

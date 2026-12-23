@@ -13,8 +13,12 @@ tags:
   - "global ranking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/towards_reliable_and_holistic_visual_in-context_learning_prompt_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reliable and Holistic Visual In-Context Learning Prompt Selection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/towards_reliable_and_holistic_visual_in-context_learning_prompt_selection/](https://papernotes.org/NeurIPS2025/optimization/towards_reliable_and_holistic_visual_in-context_learning_prompt_selection/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25989](https://arxiv.org/abs/2509.25989)  
 **代码**: [github.com/Wu-Wenxiao/RH-Partial2Global](https://github.com/Wu-Wenxiao/RH-Partial2Global)  

@@ -13,8 +13,12 @@ tags:
   - "表示对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/speediff_scalable_pixel-anchored_end-to-end_latent_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeeDiff: Scalable Pixel-Anchored End-to-End Latent Diffusion Model
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/speediff_scalable_pixel-anchored_end-to-end_latent_diffusion_model/](https://papernotes.org/CVPR2026/image_generation/speediff_scalable_pixel-anchored_end-to-end_latent_diffusion_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SpeeDiff_Scalable_Pixel-Anchored_End-to-End_Latent_Diffusion_Model_CVPR_2026_paper.html)  
 **代码**: 无  

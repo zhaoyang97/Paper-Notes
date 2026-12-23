@@ -13,8 +13,12 @@ tags:
   - "示例重排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/vlm_reasoning/re-ranking_reasoning_context_with_tree_search_makes_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-ranking Reasoning Context with Tree Search Makes Large Vision-Language Models Stronger
 
+**网页版**: [https://papernotes.org/ICML2025/vlm_reasoning/re-ranking_reasoning_context_with_tree_search_makes_large_vision-language_models/](https://papernotes.org/ICML2025/vlm_reasoning/re-ranking_reasoning_context_with_tree_search_makes_large_vision-language_models/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2506.07785](https://arxiv.org/abs/2506.07785)  
 **代码**: [https://github.com/yannqi/RCTS-RAG](https://github.com/yannqi/RCTS-RAG)  

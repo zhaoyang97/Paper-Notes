@@ -13,8 +13,12 @@ tags:
   - "几何引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/meshweaver_sparse-voxel-guided_surface_weaving_for_autoregressive_mesh_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshWeaver: Sparse-Voxel-Guided Surface Weaving for Autoregressive Mesh Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/meshweaver_sparse-voxel-guided_surface_weaving_for_autoregressive_mesh_generatio/](https://papernotes.org/CVPR2026/3d_generation/meshweaver_sparse-voxel-guided_surface_weaving_for_autoregressive_mesh_generatio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.04688](https://arxiv.org/abs/2606.04688)  
 **代码**: 待确认  

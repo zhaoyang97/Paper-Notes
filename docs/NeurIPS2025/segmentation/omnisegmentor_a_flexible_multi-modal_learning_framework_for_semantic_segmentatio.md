@@ -12,8 +12,12 @@ tags:
   - "预训练-微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/omnisegmentor_a_flexible_multi-modal_learning_framework_for_semantic_segmentatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSegmentor: A Flexible Multi-Modal Learning Framework for Semantic Segmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/omnisegmentor_a_flexible_multi-modal_learning_framework_for_semantic_segmentatio/](https://papernotes.org/NeurIPS2025/segmentation/omnisegmentor_a_flexible_multi-modal_learning_framework_for_semantic_segmentatio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15096](https://arxiv.org/abs/2509.15096)  
 **代码**: [https://github.com/VCIP-RGBD/DFormer](https://github.com/VCIP-RGBD/DFormer)  

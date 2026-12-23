@@ -13,8 +13,12 @@ tags:
   - "工业设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning From Design Procedure To Generate CAD Programs for Data Augmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation/](https://papernotes.org/NeurIPS2025/code_intelligence/learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation/)  
 **会议**: NeurIPS 2025 (Workshop: Deep Learning for Code in the Agentic Era)  
 **arXiv**: [2603.06894](https://arxiv.org/abs/2603.06894)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "3D生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SuperGaussian: Repurposing Video Models for 3D Super Resolution
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/](https://papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/)  
 **会议**: ECCV 2024  
 **arXiv**: [2406.00609](https://arxiv.org/abs/2406.00609)  
 **代码**: [项目页面](https://supergaussian.github.io)  

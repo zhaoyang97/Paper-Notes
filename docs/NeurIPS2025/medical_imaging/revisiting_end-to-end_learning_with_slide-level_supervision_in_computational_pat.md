@@ -13,8 +13,12 @@ tags:
   - "ABMILX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/revisiting_end-to-end_learning_with_slide-level_supervision_in_computational_pat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting End-to-End Learning with Slide-level Supervision in Computational Pathology
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/revisiting_end-to-end_learning_with_slide-level_supervision_in_computational_pat/](https://papernotes.org/NeurIPS2025/medical_imaging/revisiting_end-to-end_learning_with_slide-level_supervision_in_computational_pat/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.02408](https://arxiv.org/abs/2506.02408)  
 **代码**: 暂无  

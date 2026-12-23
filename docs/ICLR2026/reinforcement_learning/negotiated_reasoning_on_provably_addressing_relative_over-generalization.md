@@ -14,8 +14,12 @@ tags:
   - "CTDE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/negotiated_reasoning_on_provably_addressing_relative_over-generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Negotiated Reasoning: On Provably Addressing Relative Over-Generalization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/negotiated_reasoning_on_provably_addressing_relative_over-generalization/](https://papernotes.org/ICLR2026/reinforcement_learning/negotiated_reasoning_on_provably_addressing_relative_over-generalization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FmvBrKubtw](https://openreview.net/forum?id=FmvBrKubtw)  
 **代码**: 待确认  

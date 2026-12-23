@@ -13,8 +13,12 @@ tags:
   - "检索分数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/denoising_neural_reranker_for_recommender_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Denoising Neural Reranker for Recommender Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/denoising_neural_reranker_for_recommender_systems/](https://papernotes.org/ICLR2026/image_restoration/denoising_neural_reranker_for_recommender_systems/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JlwYkFm91F](https://openreview.net/forum?id=JlwYkFm91F)  
 **代码**: https://github.com/maowenyu-11/DNR  

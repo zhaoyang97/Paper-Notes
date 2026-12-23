@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Debate with Memory Masking (MAD-M²)
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/](https://papernotes.org/ICLR2026/llm_agent/multi-agent_debate_with_memory_masking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EdTt8nMAMA](https://openreview.net/forum?id=EdTt8nMAMA)  
 **代码**: [https://github.com/tmlr-group/MAD-MM](https://github.com/tmlr-group/MAD-MM)  

@@ -13,8 +13,12 @@ tags:
   - "LoRA 微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/stable_video_infinity_infinite-length_video_generation_with_error_recycling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Video Infinity：用「误差回收」实现无限长视频生成
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/stable_video_infinity_infinite-length_video_generation_with_error_recycling/](https://papernotes.org/ICLR2026/video_generation/stable_video_infinity_infinite-length_video_generation_with_error_recycling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=X96Ei9n34a](https://openreview.net/forum?id=X96Ei9n34a)  
 **项目页**: [https://stable-video-infinity.github.io/homepage/](https://stable-video-infinity.github.io/homepage/)  

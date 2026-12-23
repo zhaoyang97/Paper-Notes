@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReferFlow: Beyond Final-Target Localization for Complex Referring Expressions
 
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/](https://papernotes.org/ICLR2027/vlm_reasoning/referflow_beyond_final-target_localization_for_complex_referring_expressions/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.20352](https://arxiv.org/abs/2610.20352)  
 **OpenReview**: [https://openreview.net/forum?id=EEAWDYE7H9](https://openreview.net/forum?id=EEAWDYE7H9)  

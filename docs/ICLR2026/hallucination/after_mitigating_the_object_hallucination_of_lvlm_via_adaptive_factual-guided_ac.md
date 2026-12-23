@@ -13,8 +13,12 @@ tags:
   - "推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/after_mitigating_the_object_hallucination_of_lvlm_via_adaptive_factual-guided_ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AFTER: 用自适应事实引导的激活编辑缓解 LVLM 的物体幻觉
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/after_mitigating_the_object_hallucination_of_lvlm_via_adaptive_factual-guided_ac/](https://papernotes.org/ICLR2026/hallucination/after_mitigating_the_object_hallucination_of_lvlm_via_adaptive_factual-guided_ac/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ggycXmhrrG](https://openreview.net/forum?id=ggycXmhrrG)  
 **代码**: [https://github.com/wytbwytb/AFTER](https://github.com/wytbwytb/AFTER)  

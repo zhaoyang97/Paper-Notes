@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/learning_to_select_visual_tools_from_experience/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Select Visual Tools from Experience
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/learning_to_select_visual_tools_from_experience/](https://papernotes.org/CVPR2026/llm_agent/learning_to_select_visual_tools_from_experience/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Learning_to_Select_Visual_Tools_from_Experience_CVPR_2026_paper.html)  
 **代码**: https://oodbag.github.io/vista_web/ （项目页）  

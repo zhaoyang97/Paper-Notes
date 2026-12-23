@@ -13,8 +13,12 @@ tags:
   - "方差减小"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/finite_difference_flow_optimization_for_rl_post-training_of_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finite Difference Flow Optimization for RL Post-Training of Text-to-Image Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/finite_difference_flow_optimization_for_rl_post-training_of_text-to-image_models/](https://papernotes.org/CVPR2025/image_generation/finite_difference_flow_optimization_for_rl_post-training_of_text-to-image_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12893](https://arxiv.org/abs/2603.12893)  
 **代码**: 有（论文附代码链接）  

@@ -13,8 +13,12 @@ tags:
   - "注意力归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/towards_understanding_continual_factual_knowledge_acquisition_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding Continual Factual Knowledge Acquisition of Language Models: From Theory to Algorithm
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/towards_understanding_continual_factual_knowledge_acquisition_of_language_models/](https://papernotes.org/ICML2026/optimization/towards_understanding_continual_factual_knowledge_acquisition_of_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.10640](https://arxiv.org/abs/2605.10640)  
 **代码**: https://github.com/WhyDwelledOnAi/continual_Factual_Knowledge_Acquision (有)  

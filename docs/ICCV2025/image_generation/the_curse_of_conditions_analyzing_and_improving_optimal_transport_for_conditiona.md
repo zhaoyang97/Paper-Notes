@@ -13,8 +13,12 @@ tags:
   - "ODE求解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/the_curse_of_conditions_analyzing_and_improving_optimal_transport_for_conditiona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Curse of Conditions: Analyzing and Improving Optimal Transport for Conditional Flow-Based Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/the_curse_of_conditions_analyzing_and_improving_optimal_transport_for_conditiona/](https://papernotes.org/ICCV2025/image_generation/the_curse_of_conditions_analyzing_and_improving_optimal_transport_for_conditiona/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.10636](https://arxiv.org/abs/2503.10636)  
 **代码**: [https://github.com/hkchengrex/C2OT](https://github.com/hkchengrex/C2OT)  

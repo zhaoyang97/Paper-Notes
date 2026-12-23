@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mca_ctrl_attention_control_customization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCA-Ctrl: Multi-party Collaborative Attention Control for Image Customization
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mca_ctrl_attention_control_customization/](https://papernotes.org/CVPR2025/image_generation/mca_ctrl_attention_control_customization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.01428](https://arxiv.org/abs/2505.01428)  
 **代码**: [https://github.com/yanghan-yh/MCA-Ctrl](https://github.com/yanghan-yh/MCA-Ctrl)  

@@ -15,8 +15,12 @@ tags:
   - "双星系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/gravity-bench-v1_a_benchmark_on_gravitational_physics_discovery_for_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gravity-Bench-v1: A Benchmark on Gravitational Physics Discovery for Agents
 
+**网页版**: [https://papernotes.org/ICML2025/physics/gravity-bench-v1_a_benchmark_on_gravitational_physics_discovery_for_agents/](https://papernotes.org/ICML2025/physics/gravity-bench-v1_a_benchmark_on_gravitational_physics_discovery_for_agents/)  
 **会议**: ICML 2025
 
 **arXiv**: [2501.18411](https://arxiv.org/abs/2501.18411)

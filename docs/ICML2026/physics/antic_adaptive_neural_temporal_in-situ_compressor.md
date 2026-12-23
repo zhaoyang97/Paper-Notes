@@ -13,8 +13,12 @@ tags:
   - "偏微分方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/antic_adaptive_neural_temporal_in-situ_compressor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ANTIC: Adaptive Neural Temporal In-situ Compressor
 
+**网页版**: [https://papernotes.org/ICML2026/physics/antic_adaptive_neural_temporal_in-situ_compressor/](https://papernotes.org/ICML2026/physics/antic_adaptive_neural_temporal_in-situ_compressor/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.09543](https://arxiv.org/abs/2604.09543)  
 **代码**: https://github.com/AndreiB137/ANTIC  

@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/mlubench_a_benchmark_for_lifelong_unlearning_evaluation_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MLUBench: A Benchmark for Lifelong Unlearning Evaluation in MLLMs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/mlubench_a_benchmark_for_lifelong_unlearning_evaluation_in_mllms/](https://papernotes.org/ICML2026/llm_safety/mlubench_a_benchmark_for_lifelong_unlearning_evaluation_in_mllms/)  
 **会议**: ICML2026  
 **arXiv**: [2606.12809](https://arxiv.org/abs/2606.12809)  
 **代码**: 已开源（论文中给出仓库链接）  

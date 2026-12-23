@@ -13,8 +13,12 @@ tags:
   - "评分函数生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/prune4web_dom_tree_pruning_programming_for_web_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prune4Web: DOM Tree Pruning Programming for Web Agent
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/prune4web_dom_tree_pruning_programming_for_web_agent/](https://papernotes.org/AAAI2026/llm_agent/prune4web_dom_tree_pruning_programming_for_web_agent/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.21398](https://arxiv.org/abs/2511.21398)  
 **代码**: 无  

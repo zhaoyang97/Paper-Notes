@@ -13,8 +13,12 @@ tags:
   - "domain balance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/drpruning_robust_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRPruning: Efficient Large Language Model Pruning through Distributionally Robust Optimization
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/drpruning_robust_pruning/](https://papernotes.org/ACL2025/model_compression/drpruning_robust_pruning/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.14055](https://arxiv.org/abs/2411.14055)  
 **代码**: [https://github.com/hexuandeng/DRPruning](https://github.com/hexuandeng/DRPruning)  

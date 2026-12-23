@@ -13,8 +13,12 @@ tags:
   - "直播流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/vpd-100k_towards_generalizable_and_fine-grained_visual_privacy_protection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VPD-100K: Towards Generalizable and Fine-grained Visual Privacy Protection
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/vpd-100k_towards_generalizable_and_fine-grained_visual_privacy_protection/](https://papernotes.org/ICML2026/llm_safety/vpd-100k_towards_generalizable_and_fine-grained_visual_privacy_protection/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.10229](https://arxiv.org/abs/2605.10229)  
 **代码**: https://vpd-100k.github.io/  

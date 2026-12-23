@@ -13,8 +13,12 @@ tags:
   - "格点场论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sesamo_symmetry-enforcing_stochastic_modulation_for_normalizing_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SESaMo: Symmetry-Enforcing Stochastic Modulation for Normalizing Flows
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sesamo_symmetry-enforcing_stochastic_modulation_for_normalizing_flows/](https://papernotes.org/ICLR2026/image_generation/sesamo_symmetry-enforcing_stochastic_modulation_for_normalizing_flows/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5rHZCmYdNp](https://openreview.net/forum?id=5rHZCmYdNp)  
 **代码**: https://github.com/fifi-research/sesamo  

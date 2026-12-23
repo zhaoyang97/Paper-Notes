@@ -13,8 +13,12 @@ tags:
   - "偏好微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/can_speech_llms_think_while_listening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Speech LLMs Think while Listening?
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/can_speech_llms_think_while_listening/](https://papernotes.org/ICLR2026/audio_speech/can_speech_llms_think_while_listening/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dFVenZdVbX](https://openreview.net/forum?id=dFVenZdVbX)  
 **代码**: 无  

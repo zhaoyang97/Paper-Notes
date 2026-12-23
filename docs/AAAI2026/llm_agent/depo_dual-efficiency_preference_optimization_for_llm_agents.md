@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/depo_dual-efficiency_preference_optimization_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEPO: Dual-Efficiency Preference Optimization for LLM Agents
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/depo_dual-efficiency_preference_optimization_for_llm_agents/](https://papernotes.org/AAAI2026/llm_agent/depo_dual-efficiency_preference_optimization_for_llm_agents/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.15392](https://arxiv.org/abs/2511.15392)  
 **代码**: [https://opencausalab.github.io/DEPO](https://opencausalab.github.io/DEPO)  

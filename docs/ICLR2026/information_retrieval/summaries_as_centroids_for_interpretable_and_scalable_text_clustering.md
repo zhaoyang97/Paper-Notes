@@ -14,8 +14,12 @@ tags:
   - "LLM可选"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/summaries_as_centroids_for_interpretable_and_scalable_text_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Summaries as Centroids for Interpretable and Scalable Text Clustering
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/summaries_as_centroids_for_interpretable_and_scalable_text_clustering/](https://papernotes.org/ICLR2026/information_retrieval/summaries_as_centroids_for_interpretable_and_scalable_text_clustering/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.09667](https://arxiv.org/abs/2502.09667)  
 **代码**: 无  

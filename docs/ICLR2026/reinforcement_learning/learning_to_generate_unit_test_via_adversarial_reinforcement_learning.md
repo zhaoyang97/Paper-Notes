@@ -13,8 +13,12 @@ tags:
   - "判别奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_generate_unit_test_via_adversarial_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Generate Unit Test via Adversarial Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_generate_unit_test_via_adversarial_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_generate_unit_test_via_adversarial_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.21107](https://arxiv.org/abs/2508.21107)  
 **代码**: [项目页面](https://dgjun32.github.io/UTRL)  

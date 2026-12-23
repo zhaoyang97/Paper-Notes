@@ -15,8 +15,12 @@ tags:
   - "群组鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/implicit_regularization_of_sgd_reduces_shortcut_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Regularization of SGD Reduces Shortcut Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/implicit_regularization_of_sgd_reduces_shortcut_learning/](https://papernotes.org/ICLR2026/optimization/implicit_regularization_of_sgd_reduces_shortcut_learning/)  
 **会议**: ICLR 2026  
 **代码**: [github.com/mirzanahal/sgd-implicit-regularization-shortcuts](https://github.com/mirzanahal/sgd-implicit-regularization-shortcuts)  
 **领域**: optimization / 优化理论  

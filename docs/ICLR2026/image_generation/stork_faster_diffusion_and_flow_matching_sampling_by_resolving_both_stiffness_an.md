@@ -13,8 +13,12 @@ tags:
   - "刚性ODE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/stork_faster_diffusion_and_flow_matching_sampling_by_resolving_both_stiffness_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STORK: 通过同时解决刚性与结构依赖来加速扩散与流匹配采样
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/stork_faster_diffusion_and_flow_matching_sampling_by_resolving_both_stiffness_an/](https://papernotes.org/ICLR2026/image_generation/stork_faster_diffusion_and_flow_matching_sampling_by_resolving_both_stiffness_an/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CeOIVXMl4r](https://openreview.net/forum?id=CeOIVXMl4r)  
 **代码**: https://github.com/ZT220501/STORK  

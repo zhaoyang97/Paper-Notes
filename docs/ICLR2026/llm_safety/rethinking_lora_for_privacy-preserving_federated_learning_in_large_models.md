@@ -13,8 +13,12 @@ tags:
   - "平坦最小值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking LoRA for Privacy-Preserving Federated Learning in Large Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/](https://papernotes.org/ICLR2026/llm_safety/rethinking_lora_for_privacy-preserving_federated_learning_in_large_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BPzSV4uw0x](https://openreview.net/forum?id=BPzSV4uw0x)  
 **代码**: https://github.com/junkangLiu0/LA-LORA  

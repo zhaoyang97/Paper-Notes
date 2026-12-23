@@ -13,8 +13,12 @@ tags:
   - "冗余度量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_efficiency/filter_correlate_compress_training-free_token_reduction_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Filter, Correlate, Compress: Training-Free Token Reduction for MLLM Acceleration
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_efficiency/filter_correlate_compress_training-free_token_reduction_for_/](https://papernotes.org/AAAI2026/vlm_efficiency/filter_correlate_compress_training-free_token_reduction_for_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2411.17686](https://arxiv.org/abs/2411.17686)  
 **代码**: [https://github.com/kawhiiiileo/FiCoCo](https://github.com/kawhiiiileo/FiCoCo)  

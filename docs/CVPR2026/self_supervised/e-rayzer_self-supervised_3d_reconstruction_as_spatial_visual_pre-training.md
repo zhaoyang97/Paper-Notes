@@ -13,8 +13,12 @@ tags:
   - "视觉表征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-RayZer: Self-supervised 3D Reconstruction as Spatial Visual Pre-training
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/](https://papernotes.org/CVPR2026/self_supervised/e-rayzer_self-supervised_3d_reconstruction_as_spatial_visual_pre-training/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.10950](https://arxiv.org/abs/2512.10950)  
 **代码**: [qitaozhao.github.io/E-RayZer](https://qitaozhao.github.io/E-RayZer)  

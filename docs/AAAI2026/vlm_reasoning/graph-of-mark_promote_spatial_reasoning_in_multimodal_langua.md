@@ -13,8 +13,12 @@ tags:
   - "零样本推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_reasoning/graph-of-mark_promote_spatial_reasoning_in_multimodal_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-of-Mark: Promote Spatial Reasoning in Multimodal Language Models with Graph-Based Visual Prompting
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_reasoning/graph-of-mark_promote_spatial_reasoning_in_multimodal_langua/](https://papernotes.org/AAAI2026/vlm_reasoning/graph-of-mark_promote_spatial_reasoning_in_multimodal_langua/)  
 **会议**: AAAI 2026 (Main Track)  
 **arXiv**: [2603.06663](https://arxiv.org/abs/2603.06663)  
 **代码**: 无  

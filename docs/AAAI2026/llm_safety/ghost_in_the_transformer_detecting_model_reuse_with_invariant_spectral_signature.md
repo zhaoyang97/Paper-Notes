@@ -7,8 +7,12 @@ tags:
   - "LLM安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/ghost_in_the_transformer_detecting_model_reuse_with_invariant_spectral_signature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ghost in the Transformer: Detecting Model Reuse with Invariant Spectral Signatures
 
+- **网页版**: [https://papernotes.org/AAAI2026/llm_safety/ghost_in_the_transformer_detecting_model_reuse_with_invariant_spectral_signature/](https://papernotes.org/AAAI2026/llm_safety/ghost_in_the_transformer_detecting_model_reuse_with_invariant_spectral_signature/)
 - **会议**: AAAI 2026
 - **arXiv**: [2511.06390](https://arxiv.org/abs/2511.06390)
 - **代码**: [DX0369/GhostSpec](https://github.com/DX0369/GhostSpec)

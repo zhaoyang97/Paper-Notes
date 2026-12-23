@@ -13,8 +13,12 @@ tags:
   - "temporal reconstruction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/otter_mitigating_background_distractions_of_wide-angle_few-shot_action_recogniti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Otter: Mitigating Background Distractions of Wide-Angle Few-Shot Action Recognition with Enhanced RWKV
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/otter_mitigating_background_distractions_of_wide-angle_few-shot_action_recogniti/](https://papernotes.org/AAAI2026/segmentation/otter_mitigating_background_distractions_of_wide-angle_few-shot_action_recogniti/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.06741](https://arxiv.org/abs/2511.06741)  
 **代码**: [GitHub](https://github.com/wenbohuang1002/Otter)  

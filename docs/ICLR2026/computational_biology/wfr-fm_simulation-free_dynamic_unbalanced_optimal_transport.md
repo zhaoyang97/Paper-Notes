@@ -13,8 +13,12 @@ tags:
   - "生灭动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WFR-FM: Simulation-Free Dynamic Unbalanced Optimal Transport
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport/](https://papernotes.org/ICLR2026/computational_biology/wfr-fm_simulation-free_dynamic_unbalanced_optimal_transport/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=wfr-fm)（⚠️ 链接以原文为准）  
 **代码**: https://github.com/QiangweiPeng/WFR-FM (有)  

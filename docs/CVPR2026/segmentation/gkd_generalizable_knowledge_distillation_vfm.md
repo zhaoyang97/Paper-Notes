@@ -13,8 +13,12 @@ tags:
   - "多阶段蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/gkd_generalizable_knowledge_distillation_vfm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GKD: Generalizable Knowledge Distillation from Vision Foundation Models for Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/gkd_generalizable_knowledge_distillation_vfm/](https://papernotes.org/CVPR2026/segmentation/gkd_generalizable_knowledge_distillation_vfm/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02554](https://arxiv.org/abs/2603.02554)  
 **代码**: [https://github.com/Younger-hua/GKD](https://github.com/Younger-hua/GKD)  

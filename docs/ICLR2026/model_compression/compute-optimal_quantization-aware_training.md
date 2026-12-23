@@ -13,8 +13,12 @@ tags:
   - "低比特量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/compute-optimal_quantization-aware_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compute-Optimal Quantization-Aware Training
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/compute-optimal_quantization-aware_training/](https://papernotes.org/ICLR2026/model_compression/compute-optimal_quantization-aware_training/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.22935](https://arxiv.org/abs/2509.22935)  
 **代码**: 无  

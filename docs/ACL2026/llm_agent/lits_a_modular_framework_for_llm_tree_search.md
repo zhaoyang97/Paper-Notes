@@ -13,8 +13,12 @@ tags:
   - "Tool Use"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/lits_a_modular_framework_for_llm_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiTS: A Modular Framework for LLM Tree Search
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/lits_a_modular_framework_for_llm_tree_search/](https://papernotes.org/ACL2026/llm_agent/lits_a_modular_framework_for_llm_tree_search/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.00631](https://arxiv.org/abs/2603.00631)  
 **代码**: https://github.com/xinzhel/lits-llm  

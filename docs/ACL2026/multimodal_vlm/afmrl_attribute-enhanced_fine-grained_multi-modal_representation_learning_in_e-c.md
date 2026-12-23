@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/afmrl_attribute-enhanced_fine-grained_multi-modal_representation_learning_in_e-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AFMRL: Attribute-Enhanced Fine-Grained Multi-Modal Representation Learning in E-commerce
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/afmrl_attribute-enhanced_fine-grained_multi-modal_representation_learning_in_e-c/](https://papernotes.org/ACL2026/multimodal_vlm/afmrl_attribute-enhanced_fine-grained_multi-modal_representation_learning_in_e-c/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.20135](https://arxiv.org/abs/2604.20135)  
 **代码**: 无  

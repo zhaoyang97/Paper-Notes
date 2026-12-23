@@ -13,8 +13,12 @@ tags:
   - "空间对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/energy-induced_explicit_quantification_for_multi-modality_mri_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy-induced Explicit Quantification for Multi-modality MRI Fusion
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/energy-induced_explicit_quantification_for_multi-modality_mri_fusion/](https://papernotes.org/ECCV2024/medical_imaging/energy-induced_explicit_quantification_for_multi-modality_mri_fusion/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/JerryQseu/EEPA](https://github.com/JerryQseu/EEPA)  
 **领域**: 医学图像  

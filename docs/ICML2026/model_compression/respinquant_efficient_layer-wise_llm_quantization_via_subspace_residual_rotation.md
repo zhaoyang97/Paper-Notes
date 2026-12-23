@@ -13,8 +13,12 @@ tags:
   - "残差对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/respinquant_efficient_layer-wise_llm_quantization_via_subspace_residual_rotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReSpinQuant: Efficient Layer-Wise LLM Quantization via Subspace Residual Rotation Approximation
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/respinquant_efficient_layer-wise_llm_quantization_via_subspace_residual_rotation/](https://papernotes.org/ICML2026/model_compression/respinquant_efficient_layer-wise_llm_quantization_via_subspace_residual_rotation/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.11080](https://arxiv.org/abs/2604.11080)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "训练稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/skyladder_better_and_faster_pretraining_via_context_window_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkyLadder: Better and Faster Pretraining via Context Window Scheduling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/skyladder_better_and_faster_pretraining_via_context_window_scheduling/](https://papernotes.org/NeurIPS2025/llm_efficiency/skyladder_better_and_faster_pretraining_via_context_window_scheduling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.15450](https://arxiv.org/abs/2503.15450)  
 **代码**: [https://github.com/sail-sg/SkyLadder](https://github.com/sail-sg/SkyLadder)  

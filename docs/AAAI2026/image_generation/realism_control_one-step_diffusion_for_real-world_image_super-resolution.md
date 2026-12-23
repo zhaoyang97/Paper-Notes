@@ -13,8 +13,12 @@ tags:
   - "潜在域分组"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/realism_control_one-step_diffusion_for_real-world_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Realism Control One-step Diffusion for Real-World Image Super-Resolution
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/realism_control_one-step_diffusion_for_real-world_image_super-resolution/](https://papernotes.org/AAAI2026/image_generation/realism_control_one-step_diffusion_for_real-world_image_super-resolution/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2509.10122](https://arxiv.org/abs/2509.10122)  
 **代码**: [https://zongliang-wu.github.io/RCOD-SR](https://zongliang-wu.github.io/RCOD-SR)  

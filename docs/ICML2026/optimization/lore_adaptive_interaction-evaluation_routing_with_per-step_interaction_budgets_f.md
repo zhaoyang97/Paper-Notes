@@ -13,8 +13,12 @@ tags:
   - "MIS/TSP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/lore_adaptive_interaction-evaluation_routing_with_per-step_interaction_budgets_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRe: Adaptive Interaction-Evaluation Routing with Per-Step Interaction Budgets for Iterative Graph Solvers
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/lore_adaptive_interaction-evaluation_routing_with_per-step_interaction_budgets_f/](https://papernotes.org/ICML2026/optimization/lore_adaptive_interaction-evaluation_routing_with_per-step_interaction_budgets_f/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29005](https://arxiv.org/abs/2605.29005)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "DINOv2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/symmetry_strikes_back_from_single-image_symmetry_detection_to_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symmetry Strikes Back: From Single-Image Symmetry Detection to 3D Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/symmetry_strikes_back_from_single-image_symmetry_detection_to_3d_generation/](https://papernotes.org/CVPR2025/3d_understanding/symmetry_strikes_back_from_single-image_symmetry_detection_to_3d_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17763](https://arxiv.org/abs/2411.17763)  
 **代码**: [https://ryanxli.github.io/reflect3d](https://ryanxli.github.io/reflect3d)  

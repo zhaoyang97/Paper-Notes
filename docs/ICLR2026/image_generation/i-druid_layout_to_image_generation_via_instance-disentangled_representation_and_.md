@@ -14,8 +14,12 @@ tags:
   - "MM-DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/i-druid_layout_to_image_generation_via_instance-disentangled_representation_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I-DRUID: Layout to Image Generation via Instance-Disentangled Representation and Unpaired Data
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/i-druid_layout_to_image_generation_via_instance-disentangled_representation_and_/](https://papernotes.org/ICLR2026/image_generation/i-druid_layout_to_image_generation_via_instance-disentangled_representation_and_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yB7FIFwJwN](https://openreview.net/forum?id=yB7FIFwJwN)  
 **代码**: 待确认  

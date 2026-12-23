@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/clicare_grounding_large_language_models_in_clinical_guidelines_for_decision_supp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CliCARE: Grounding Large Language Models in Clinical Guidelines for Decision Support over Longitudinal Cancer Electronic Health Records
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/clicare_grounding_large_language_models_in_clinical_guidelines_for_decision_supp/](https://papernotes.org/AAAI2026/medical_nlp/clicare_grounding_large_language_models_in_clinical_guidelines_for_decision_supp/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.22533](https://arxiv.org/abs/2507.22533)  
 **代码**: [有](https://github.com/sakurakawa1/CliCARE)  

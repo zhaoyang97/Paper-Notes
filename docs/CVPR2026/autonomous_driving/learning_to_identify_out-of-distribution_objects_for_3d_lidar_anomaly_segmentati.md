@@ -13,8 +13,12 @@ tags:
   - "混合真实-合成数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/learning_to_identify_out-of-distribution_objects_for_3d_lidar_anomaly_segmentati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Identify Out-of-Distribution Objects for 3D LiDAR Anomaly Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/learning_to_identify_out-of-distribution_objects_for_3d_lidar_anomaly_segmentati/](https://papernotes.org/CVPR2026/autonomous_driving/learning_to_identify_out-of-distribution_objects_for_3d_lidar_anomaly_segmentati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mosco_Learning_to_Identify_Out-of-Distribution_Objects_for_3D_LiDAR_Anomaly_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://simom0.github.io/lido-page/  

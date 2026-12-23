@@ -13,8 +13,12 @@ tags:
   - "computational efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/air_enabling_adaptive_iterative_and_reasoning-based_frame_selection_for_video_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A.I.R.: Adaptive, Iterative, and Reasoning-based Frame Selection For Video Question Answering
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/air_enabling_adaptive_iterative_and_reasoning-based_frame_selection_for_video_qu/](https://papernotes.org/ICLR2026/video_understanding/air_enabling_adaptive_iterative_and_reasoning-based_frame_selection_for_video_qu/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.04428](https://arxiv.org/abs/2510.04428)  
 **代码**: [https://ucf-air.github.io/](https://ucf-air.github.io/)  

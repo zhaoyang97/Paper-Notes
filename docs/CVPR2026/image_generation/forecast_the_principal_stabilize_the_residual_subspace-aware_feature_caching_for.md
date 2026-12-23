@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/forecast_the_principal_stabilize_the_residual_subspace-aware_feature_caching_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forecast the Principal, Stabilize the Residual: Subspace-Aware Feature Caching for Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/forecast_the_principal_stabilize_the_residual_subspace-aware_feature_caching_for/](https://papernotes.org/CVPR2026/image_generation/forecast_the_principal_stabilize_the_residual_subspace-aware_feature_caching_for/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Forecast_the_Principal_Stabilize_the_Residual_Subspace-Aware_Feature_Caching_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/BlackMaple1203/SVDCache  

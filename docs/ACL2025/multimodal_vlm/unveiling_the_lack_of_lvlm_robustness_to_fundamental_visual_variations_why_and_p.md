@@ -14,8 +14,12 @@ tags:
   - "视觉敏锐度阈值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Lack of LVLM Robustness to Fundamental Visual Variations: Why and Path Forward
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/](https://papernotes.org/ACL2025/multimodal_vlm/unveiling_the_lack_of_lvlm_robustness_to_fundamental_visual_variations_why_and_p/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.16727](https://arxiv.org/abs/2504.16727)  
 **代码**: [GitHub](https://github.com/toward-agi/Visual-Variations-Robustness)  

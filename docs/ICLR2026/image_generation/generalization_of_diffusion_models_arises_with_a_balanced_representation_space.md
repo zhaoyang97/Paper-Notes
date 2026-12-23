@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization of Diffusion Models Arises with a Balanced Representation Space
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/](https://papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.20963](https://arxiv.org/abs/2512.20963)  
 **领域**: 图像生成 / 扩散模型理论  

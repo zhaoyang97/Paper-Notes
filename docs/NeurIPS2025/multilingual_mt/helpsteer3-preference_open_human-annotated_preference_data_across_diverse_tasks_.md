@@ -15,8 +15,12 @@ tags:
   - "CC-BY-4.0"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/helpsteer3-preference_open_human-annotated_preference_data_across_diverse_tasks_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HelpSteer3-Preference: Open Human-Annotated Preference Data across Diverse Tasks and Languages
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/helpsteer3-preference_open_human-annotated_preference_data_across_diverse_tasks_/](https://papernotes.org/NeurIPS2025/multilingual_mt/helpsteer3-preference_open_human-annotated_preference_data_across_diverse_tasks_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11475](https://arxiv.org/abs/2505.11475)  
 **代码**: [https://huggingface.co/datasets/nvidia/HelpSteer3](https://huggingface.co/datasets/nvidia/HelpSteer3)  

@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/understanding_the_dark_side_of_llms_intrinsic_self-correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Dark Side of LLMs' Intrinsic Self-Correction
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/understanding_the_dark_side_of_llms_intrinsic_self-correction/](https://papernotes.org/ACL2025/llm_nlp/understanding_the_dark_side_of_llms_intrinsic_self-correction/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.14959](https://arxiv.org/abs/2412.14959)  
 **代码**: [https://x-isc.info/](https://x-isc.info/)  

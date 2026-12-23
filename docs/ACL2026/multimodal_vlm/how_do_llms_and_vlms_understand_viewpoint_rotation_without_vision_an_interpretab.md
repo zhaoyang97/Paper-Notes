@@ -13,8 +13,12 @@ tags:
   - "选择性微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/how_do_llms_and_vlms_understand_viewpoint_rotation_without_vision_an_interpretab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Do LLMs and VLMs Understand Viewpoint Rotation Without Vision? An Interpretability Study
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/how_do_llms_and_vlms_understand_viewpoint_rotation_without_vision_an_interpretab/](https://papernotes.org/ACL2026/multimodal_vlm/how_do_llms_and_vlms_understand_viewpoint_rotation_without_vision_an_interpretab/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.15294](https://arxiv.org/abs/2604.15294)  
 **代码**: https://github.com/Young-Zhen/VRU_Interpret (有)  

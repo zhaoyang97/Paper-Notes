@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/g2d_boosting_multimodal_learning_with_gradient-guided_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G2D: Boosting Multimodal Learning with Gradient-Guided Distillation
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/g2d_boosting_multimodal_learning_with_gradient-guided_distillation/](https://papernotes.org/ICCV2025/multimodal_vlm/g2d_boosting_multimodal_learning_with_gradient-guided_distillation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.21514](https://arxiv.org/abs/2506.21514)  
 **代码**: [GitHub](https://github.com/rakib062/G2D)  

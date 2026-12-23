@@ -13,8 +13,12 @@ tags:
   - "跨视图感知散度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_reasoning/enhancing_visually_grounded_reasoning_through_counterfactual_cross-view_policy_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Visually Grounded Reasoning Through Counterfactual Cross-View Policy Optimization
 
+**网页版**: [https://papernotes.org/AAAI2027/vlm_reasoning/enhancing_visually_grounded_reasoning_through_counterfactual_cross-view_policy_o/](https://papernotes.org/AAAI2027/vlm_reasoning/enhancing_visually_grounded_reasoning_through_counterfactual_cross-view_policy_o/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.10549](https://arxiv.org/abs/2612.10549)  
 **领域**: VLM Reasoning  

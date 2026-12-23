@@ -13,8 +13,12 @@ tags:
   - "伪配对数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/unpaired_image_deraining_using_reward-guided_self-reinforcement_strategy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unpaired Image Deraining Using Reward-Guided Self-Reinforcement Strategy
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/unpaired_image_deraining_using_reward-guided_self-reinforcement_strategy/](https://papernotes.org/CVPR2026/image_restoration/unpaired_image_deraining_using_reward-guided_self-reinforcement_strategy/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Unpaired_Image_Deraining_Using_Reward-Guided_Self-Reinforcement_Strategy_CVPR_2026_paper.html)  
 **代码**: 无  

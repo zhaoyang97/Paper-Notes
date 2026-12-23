@@ -14,8 +14,12 @@ tags:
   - "函数中心极限定理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/federated_learning_of_quantile_inference_under_local_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated Learning of Quantile Inference under Local Differential Privacy
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/federated_learning_of_quantile_inference_under_local_differential_privacy/](https://papernotes.org/ICLR2026/llm_safety/federated_learning_of_quantile_inference_under_local_differential_privacy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a5bFKVtTyF](https://openreview.net/forum?id=a5bFKVtTyF)  
 **代码**: 待确认  

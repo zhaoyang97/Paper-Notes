@@ -13,8 +13,12 @@ tags:
   - "deformable objects"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/phys-liquid_a_physics-informed_dataset_for_estimating_3d_geometry_and_volume_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phys-Liquid: A Physics-Informed Dataset for Estimating 3D Geometry and Volume of Transparent Deformable Liquids
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/phys-liquid_a_physics-informed_dataset_for_estimating_3d_geometry_and_volume_of_/](https://papernotes.org/AAAI2026/physics/phys-liquid_a_physics-informed_dataset_for_estimating_3d_geometry_and_volume_of_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11077](https://arxiv.org/abs/2511.11077)  
 **代码**: [https://dualtransparency.github.io/Phys-Liquid/](https://dualtransparency.github.io/Phys-Liquid/)  

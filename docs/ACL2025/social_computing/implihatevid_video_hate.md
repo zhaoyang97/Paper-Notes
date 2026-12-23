@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/implihatevid_video_hate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImpliHateVid: Implicit Hate Speech Detection in Videos
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/implihatevid_video_hate/](https://papernotes.org/ACL2025/social_computing/implihatevid_video_hate/)  
 **会议**: ACL 2025  
 **arXiv**: [2508.06570](https://arxiv.org/abs/2508.06570)  
 **代码**: [GitHub](https://github.com/videohatespeech/Implicit_Video_Hate)  

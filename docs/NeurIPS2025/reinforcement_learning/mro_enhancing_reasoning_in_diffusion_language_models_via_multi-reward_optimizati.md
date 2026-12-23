@@ -12,8 +12,12 @@ tags:
   - "SGRO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/mro_enhancing_reasoning_in_diffusion_language_models_via_multi-reward_optimizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MRO: Enhancing Reasoning in Diffusion Language Models via Multi-Reward Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/mro_enhancing_reasoning_in_diffusion_language_models_via_multi-reward_optimizati/](https://papernotes.org/NeurIPS2025/reinforcement_learning/mro_enhancing_reasoning_in_diffusion_language_models_via_multi-reward_optimizati/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21473](https://arxiv.org/abs/2510.21473)  
 **代码**: 无  

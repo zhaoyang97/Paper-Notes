@@ -13,8 +13,12 @@ tags:
   - "区域比例引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/rdnet_region_proportion-aware_dynamic_adaptive_salient_object_detection_network_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RDNet: Region Proportion-Aware Dynamic Adaptive Salient Object Detection Network in Optical Remote Sensing Images
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/rdnet_region_proportion-aware_dynamic_adaptive_salient_object_detection_network_/](https://papernotes.org/CVPR2025/segmentation/rdnet_region_proportion-aware_dynamic_adaptive_salient_object_detection_network_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12215](https://arxiv.org/abs/2603.12215)  
 **代码**: 待确认  

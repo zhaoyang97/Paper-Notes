@@ -13,8 +13,12 @@ tags:
   - "虚拟标注器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/enhancing_sam_with_efficient_prompting_and_preference_optimization_for_semi-supe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing SAM with Efficient Prompting and Preference Optimization for Semi-Supervised Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/enhancing_sam_with_efficient_prompting_and_preference_optimization_for_semi-supe/](https://papernotes.org/CVPR2025/medical_imaging/enhancing_sam_with_efficient_prompting_and_preference_optimization_for_semi-supe/)  
 **会议**: CVPR 2025  
 **代码**: 待确认  
 **领域**: 医学图像 / 对齐RLHF  

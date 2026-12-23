@@ -12,8 +12,12 @@ tags:
   - "LLM推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/cautious_next_token_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cautious Next Token Prediction
 
+**网页版**: [https://papernotes.org/ACL2025/others/cautious_next_token_prediction/](https://papernotes.org/ACL2025/others/cautious_next_token_prediction/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.03038](https://arxiv.org/abs/2507.03038)  
 **代码**: [有](https://github.com/wyzjack/CNTP)  

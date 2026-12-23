@@ -12,8 +12,12 @@ tags:
   - "缺陷复现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/an_empirical_study_on_llm-based_agents_for_automated_bug_fixing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Study on LLM-based Agents for Automated Bug Fixing
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/an_empirical_study_on_llm-based_agents_for_automated_bug_fixing/](https://papernotes.org/ACL2025/llm_agent/an_empirical_study_on_llm-based_agents_for_automated_bug_fixing/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.10213](https://arxiv.org/abs/2411.10213)  
 **代码**: [github](https://github.com/ResearchOpenRepos/bug_fixing_agent_empirical_study)  

@@ -13,8 +13,12 @@ tags:
   - "混合帧自适应采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Gains, Spatial Costs: Revisiting Video Fine-Tuning in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/](https://papernotes.org/EMNLP2026/multimodal_vlm/temporal_gains_spatial_costs_revisiting_video_fine_tuning_in_multimodal_large_la/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.114/)  
 **领域**: 多模态视觉语言模型  

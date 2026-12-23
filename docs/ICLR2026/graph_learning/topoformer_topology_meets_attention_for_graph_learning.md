@@ -12,8 +12,12 @@ tags:
   - "分子性质预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/topoformer_topology_meets_attention_for_graph_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoFormer: Topology Meets Attention for Graph Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/topoformer_topology_meets_attention_for_graph_learning/](https://papernotes.org/ICLR2026/graph_learning/topoformer_topology_meets_attention_for_graph_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xanpQt9YZh](https://openreview.net/forum?id=xanpQt9YZh)  
 **代码**: https://github.com/joshem163/TOPOFORMER  

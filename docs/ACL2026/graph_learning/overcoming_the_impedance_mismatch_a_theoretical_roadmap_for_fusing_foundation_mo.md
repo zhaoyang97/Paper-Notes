@@ -13,8 +13,12 @@ tags:
   - "向量符号架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/overcoming_the_impedance_mismatch_a_theoretical_roadmap_for_fusing_foundation_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overcoming the Impedance Mismatch: A Theoretical Roadmap for Fusing Foundation Models and Knowledge Graphs
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/overcoming_the_impedance_mismatch_a_theoretical_roadmap_for_fusing_foundation_mo/](https://papernotes.org/ACL2026/graph_learning/overcoming_the_impedance_mismatch_a_theoretical_roadmap_for_fusing_foundation_mo/)  
 **会议**: ACL2026  
 **arXiv**: [2606.15656](https://arxiv.org/abs/2606.15656)  
 **代码**: 无（纯理论论文）  

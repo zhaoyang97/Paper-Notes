@@ -13,8 +13,12 @@ tags:
   - "未来摘要"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/beyond_multi-token_prediction_pretraining_llms_with_future_summaries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Multi-Token Prediction: Pretraining LLMs with Future Summaries
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/beyond_multi-token_prediction_pretraining_llms_with_future_summaries/](https://papernotes.org/ICLR2026/llm_pretraining/beyond_multi-token_prediction_pretraining_llms_with_future_summaries/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aeYIFVn4vb](https://openreview.net/forum?id=aeYIFVn4vb)  
 **代码**: 待确认  

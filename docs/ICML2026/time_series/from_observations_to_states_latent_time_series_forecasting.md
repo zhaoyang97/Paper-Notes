@@ -13,8 +13,12 @@ tags:
   - "互信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/from_observations_to_states_latent_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Observations to States: Latent Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/from_observations_to_states_latent_time_series_forecasting/](https://papernotes.org/ICML2026/time_series/from_observations_to_states_latent_time_series_forecasting/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.00297](https://arxiv.org/abs/2602.00297)  
 **代码**: https://github.com/Muyiiiii/LatentTSF (有)  

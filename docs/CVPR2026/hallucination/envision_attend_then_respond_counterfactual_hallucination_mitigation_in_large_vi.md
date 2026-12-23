@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/envision_attend_then_respond_counterfactual_hallucination_mitigation_in_large_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Envision, Attend, Then Respond: Counterfactual Hallucination Mitigation in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/envision_attend_then_respond_counterfactual_hallucination_mitigation_in_large_vi/](https://papernotes.org/CVPR2026/hallucination/envision_attend_then_respond_counterfactual_hallucination_mitigation_in_large_vi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_Envision_Attend_Then_Respond_Counterfactual_Hallucination_Mitigation_in_Large_Vision-Language_CVPR_2026_paper.html)  
 **代码**: https://github.com/Lyxxx1211/CVPR2026-EnAR  

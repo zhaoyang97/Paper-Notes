@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/cot_vectors_transferring_and_probing_the_reasoning_mechanisms_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT Vectors: Transferring and Probing the Reasoning Mechanisms of LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/cot_vectors_transferring_and_probing_the_reasoning_mechanisms_of_llms/](https://papernotes.org/ICLR2026/interpretability/cot_vectors_transferring_and_probing_the_reasoning_mechanisms_of_llms/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=L1FUfBCL0c](https://openreview.net/forum?id=L1FUfBCL0c)  
 **代码**: 待确认（原文称源码将开源）  

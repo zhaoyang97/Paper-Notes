@@ -13,8 +13,12 @@ tags:
   - "可学习性评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/vlm_efficiency/bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bad Students Make Great Teachers: Active Learning Accelerates Large-Scale Visual Understanding
 
+**网页版**: [https://papernotes.org/ECCV2024/vlm_efficiency/bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_/](https://papernotes.org/ECCV2024/vlm_efficiency/bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.05328](https://arxiv.org/abs/2312.05328)  
 **代码**: 无  

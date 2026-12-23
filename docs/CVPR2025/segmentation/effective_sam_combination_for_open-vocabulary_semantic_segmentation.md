@@ -13,8 +13,12 @@ tags:
   - "视觉语言融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/effective_sam_combination_for_open-vocabulary_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Effective SAM Combination for Open-Vocabulary Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/effective_sam_combination_for_open-vocabulary_semantic_segmentation/](https://papernotes.org/CVPR2025/segmentation/effective_sam_combination_for_open-vocabulary_semantic_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.14723](https://arxiv.org/abs/2411.14723)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "KL正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/generalization_and_robustness_of_the_tilted_empirical_risk/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization and Robustness of the Tilted Empirical Risk
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/generalization_and_robustness_of_the_tilted_empirical_risk/](https://papernotes.org/ICML2025/optimization/generalization_and_robustness_of_the_tilted_empirical_risk/)  
 **会议**: ICML2025  
 **arXiv**: [2409.19431](https://arxiv.org/abs/2409.19431)  
 **代码**: 无  

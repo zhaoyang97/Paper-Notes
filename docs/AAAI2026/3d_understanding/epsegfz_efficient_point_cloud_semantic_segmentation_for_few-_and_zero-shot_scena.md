@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/epsegfz_efficient_point_cloud_semantic_segmentation_for_few-_and_zero-shot_scena/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EPSegFZ: Efficient Point Cloud Semantic Segmentation for Few- and Zero-Shot Scenarios
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/epsegfz_efficient_point_cloud_semantic_segmentation_for_few-_and_zero-shot_scena/](https://papernotes.org/AAAI2026/3d_understanding/epsegfz_efficient_point_cloud_semantic_segmentation_for_few-_and_zero-shot_scena/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11700](https://arxiv.org/abs/2511.11700)  
 **代码**: 无  

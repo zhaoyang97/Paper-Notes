@@ -13,8 +13,12 @@ tags:
   - "全局聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/modality-aware_bias_mitigation_and_invariance_learning_for_unsupervised_visible-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modality-Aware Bias Mitigation and Invariance Learning for Unsupervised Visible-Infrared Person Re-Identification
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/modality-aware_bias_mitigation_and_invariance_learning_for_unsupervised_visible-/](https://papernotes.org/AAAI2026/human_understanding/modality-aware_bias_mitigation_and_invariance_learning_for_unsupervised_visible-/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.07760](https://arxiv.org/abs/2512.07760)  
 **代码**: [github](https://github.com/Terminator8758/BMIL)  

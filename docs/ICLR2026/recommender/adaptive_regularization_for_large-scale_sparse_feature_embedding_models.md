@@ -13,8 +13,12 @@ tags:
   - "AdamAR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/adaptive_regularization_for_large-scale_sparse_feature_embedding_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Regularization for Large-Scale Sparse Feature Embedding Models
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/adaptive_regularization_for_large-scale_sparse_feature_embedding_models/](https://papernotes.org/ICLR2026/recommender/adaptive_regularization_for_large-scale_sparse_feature_embedding_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QFH5mwP9oH](https://openreview.net/forum?id=QFH5mwP9oH)  
 **代码**: https://github.com/alibaba-aidc/adaptive-regularization.git  

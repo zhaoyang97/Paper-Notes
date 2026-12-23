@@ -13,8 +13,12 @@ tags:
   - "非光滑非凸优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/a_generalization_result_for_convergence_in_learning-to-optimize/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Generalization Result for Convergence in Learning-to-Optimize
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/a_generalization_result_for_convergence_in_learning-to-optimize/](https://papernotes.org/ICML2025/optimization/a_generalization_result_for_convergence_in_learning-to-optimize/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2410.07704](https://arxiv.org/abs/2410.07704)  
 **代码**: [GitHub](https://github.com/MichiSucker/COLA_2024)  

@@ -13,8 +13,12 @@ tags:
   - "Integrated Gradients"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/calibration_vs_decision_making_revisiting_the_reliability_paradox_in_unlearned_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibration vs Decision Making: Revisiting the Reliability Paradox in Unlearned Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/calibration_vs_decision_making_revisiting_the_reliability_paradox_in_unlearned_l/](https://papernotes.org/ACL2026/llm_safety/calibration_vs_decision_making_revisiting_the_reliability_paradox_in_unlearned_l/)  
 **会议**: ACL2026  
 **arXiv**: [2605.20915](https://arxiv.org/abs/2605.20915)  
 **代码**: https://github.com/Exploration-Lab/Unlearning-Reliability-Paradox  

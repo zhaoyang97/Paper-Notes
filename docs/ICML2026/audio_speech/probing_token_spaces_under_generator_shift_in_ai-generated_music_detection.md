@@ -13,8 +13,12 @@ tags:
   - "跨源泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/probing_token_spaces_under_generator_shift_in_ai-generated_music_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Token Spaces under Generator Shift in AI-Generated Music Detection
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/probing_token_spaces_under_generator_shift_in_ai-generated_music_detection/](https://papernotes.org/ICML2026/audio_speech/probing_token_spaces_under_generator_shift_in_ai-generated_music_detection/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08663](https://arxiv.org/abs/2606.08663)  
 **代码**: https://github.com/MAAP-LAB/CoMoE  

@@ -13,8 +13,12 @@ tags:
   - "机制可解释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/revis_sparse_latent_steering_to_mitigate_object_hallucination_in_large_vision-la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revis: Sparse Latent Steering to Mitigate Object Hallucination in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/hallucination/revis_sparse_latent_steering_to_mitigate_object_hallucination_in_large_vision-la/](https://papernotes.org/ICML2026/hallucination/revis_sparse_latent_steering_to_mitigate_object_hallucination_in_large_vision-la/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.11824](https://arxiv.org/abs/2602.11824)  
 **代码**: https://github.com/antgroup/Revis (有)  

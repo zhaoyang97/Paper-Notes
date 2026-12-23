@@ -13,8 +13,12 @@ tags:
   - "LLM reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/hyperbolic_fine-tuning_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Fine-Tuning for Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/hyperbolic_fine-tuning_for_large_language_models/](https://papernotes.org/NeurIPS2025/llm_evaluation/hyperbolic_fine-tuning_for_large_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.04010](https://arxiv.org/abs/2410.04010)  
 **代码**: [https://github.com/marlin-codes/HypLoRA](https://github.com/marlin-codes/HypLoRA)  

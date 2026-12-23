@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/event_graph_bias_mitigation_summarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-document Summarization through Multi-document Event Relation Graph Reasoning in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/event_graph_bias_mitigation_summarization/](https://papernotes.org/ACL2025/llm_reasoning/event_graph_bias_mitigation_summarization/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.12978](https://arxiv.org/abs/2506.12978)  
 **代码**: [https://github.com/yuanyuanlei-nlp/multi_doc_summarization_acl_2025](https://github.com/yuanyuanlei-nlp/multi_doc_summarization_acl_2025)  

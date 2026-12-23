@@ -14,8 +14,12 @@ tags:
   - "LVLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/decoupling_vision_and_language_codebook_anchored_visual_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Vision and Language: Codebook Anchored Visual Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/decoupling_vision_and_language_codebook_anchored_visual_adaptation/](https://papernotes.org/CVPR2026/medical_imaging/decoupling_vision_and_language_codebook_anchored_visual_adaptation/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.19449](https://arxiv.org/abs/2602.19449)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "3D生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/uvgs_reimagining_unstructured_3d_gaussian_splatting_using_uv_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UVGS: Reimagining Unstructured 3D Gaussian Splatting using UV Mapping
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/uvgs_reimagining_unstructured_3d_gaussian_splatting_using_uv_mapping/](https://papernotes.org/CVPR2025/3d_generation/uvgs_reimagining_unstructured_3d_gaussian_splatting_using_uv_mapping/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.01846](https://arxiv.org/abs/2502.01846)  
 **代码**: [项目页面](https://ivl.cs.brown.edu/uvgs)  

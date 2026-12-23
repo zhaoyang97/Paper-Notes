@@ -13,8 +13,12 @@ tags:
   - "step-level advantage"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/stabilizing_efficient_reasoning_with_step-level_advantage_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stabilizing Efficient Reasoning with Step-Level Advantage Selection
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/stabilizing_efficient_reasoning_with_step-level_advantage_selection/](https://papernotes.org/ACL2026/llm_reasoning/stabilizing_efficient_reasoning_with_step-level_advantage_selection/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.24003](https://arxiv.org/abs/2604.24003)  
 **代码**: https://github.com/HanNight/SAS  

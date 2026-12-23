@@ -7,7 +7,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/vip_iterative_online_preference_distillation_for_efficient_video_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V.I.P.: Iterative Online Preference Distillation for Efficient Video Diffusion Models
+
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/vip_iterative_online_preference_distillation_for_efficient_video_diffusion_model/](https://papernotes.org/ICCV2025/video_generation/vip_iterative_online_preference_distillation_for_efficient_video_diffusion_model/)  
 
 | 信息 | 内容 |
 |------|------|

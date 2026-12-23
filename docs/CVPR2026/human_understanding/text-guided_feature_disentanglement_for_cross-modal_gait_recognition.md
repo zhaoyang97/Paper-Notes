@@ -13,8 +13,12 @@ tags:
   - "文本先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/text-guided_feature_disentanglement_for_cross-modal_gait_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-guided Feature Disentanglement for Cross-modal Gait Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/text-guided_feature_disentanglement_for_cross-modal_gait_recognition/](https://papernotes.org/CVPR2026/human_understanding/text-guided_feature_disentanglement_for_cross-modal_gait_recognition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Text-guided_Feature_Disentanglement_for_Cross-modal_Gait_Recognition_CVPR_2026_paper.html)  
 **代码**: 无  

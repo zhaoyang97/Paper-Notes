@@ -13,8 +13,12 @@ tags:
   - "偏好数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/bidedpo_conditional_image_generation_with_simultaneous_text_and_condition_alignm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BideDPO: Conditional Image Generation with Simultaneous Text and Condition Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/bidedpo_conditional_image_generation_with_simultaneous_text_and_condition_alignm/](https://papernotes.org/ICLR2026/image_generation/bidedpo_conditional_image_generation_with_simultaneous_text_and_condition_alignm/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DNBlGOsIxn](https://openreview.net/forum?id=DNBlGOsIxn)  
 **代码**: [项目页 limuloo.github.io/BideDPO](https://limuloo.github.io/BideDPO/)  

@@ -13,8 +13,12 @@ tags:
   - "跨注意力融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/sage_style-adaptive_generalization_for_privacy-constrained_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGE: Style-Adaptive Generalization for Privacy-Constrained Semantic Segmentation Across Domains
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/sage_style-adaptive_generalization_for_privacy-constrained_semantic_segmentation/](https://papernotes.org/CVPR2026/segmentation/sage_style-adaptive_generalization_for_privacy-constrained_semantic_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SAGE_Style-Adaptive_Generalization_for_Privacy-Constrained_Semantic_Segmentation_Across_Domains_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "模态差距"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/harnessing_textual_semantic_priors_for_knowledge_transfer_and_refinement_in_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Textual Semantic Priors for Knowledge Transfer and Refinement in CLIP-Driven Continual Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/harnessing_textual_semantic_priors_for_knowledge_transfer_and_refinement_in_clip/](https://papernotes.org/AAAI2026/multimodal_vlm/harnessing_textual_semantic_priors_for_knowledge_transfer_and_refinement_in_clip/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.01579](https://arxiv.org/abs/2508.01579)  
 **代码**: [https://github.com/HHHLF/SECA_master](https://github.com/HHHLF/SECA_master)  

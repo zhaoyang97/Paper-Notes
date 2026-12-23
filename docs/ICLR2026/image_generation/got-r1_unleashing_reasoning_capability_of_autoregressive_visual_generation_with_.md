@@ -14,8 +14,12 @@ tags:
   - "语义-空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/got-r1_unleashing_reasoning_capability_of_autoregressive_visual_generation_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoT-R1: Unleashing Reasoning Capability of Autoregressive Visual Generation with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/got-r1_unleashing_reasoning_capability_of_autoregressive_visual_generation_with_/](https://papernotes.org/ICLR2026/image_generation/got-r1_unleashing_reasoning_capability_of_autoregressive_visual_generation_with_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z9FjSaBuYt](https://openreview.net/forum?id=Z9FjSaBuYt)  
 **代码**: [https://github.com/gogoduan/GoT-R1](https://github.com/gogoduan/GoT-R1)  

@@ -7,7 +7,12 @@ tags:
   - "3D表示与场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/placeit3d_language-guided_object_placement_in_real_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlaceIt3D: Language-Guided Object Placement in Real 3D Scenes
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/placeit3d_language-guided_object_placement_in_real_3d_scenes/](https://papernotes.org/ICCV2025/3d_understanding/placeit3d_language-guided_object_placement_in_real_3d_scenes/)  
 
 | 信息 | 内容 |
 |------|------|

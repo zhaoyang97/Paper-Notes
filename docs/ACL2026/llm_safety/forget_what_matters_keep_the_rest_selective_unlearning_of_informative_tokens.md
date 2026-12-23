@@ -13,8 +13,12 @@ tags:
   - "选择性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/forget_what_matters_keep_the_rest_selective_unlearning_of_informative_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forget What Matters, Keep the Rest: Selective Unlearning of Informative Tokens
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/forget_what_matters_keep_the_rest_selective_unlearning_of_informative_tokens/](https://papernotes.org/ACL2026/llm_safety/forget_what_matters_keep_the_rest_selective_unlearning_of_informative_tokens/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17785](https://arxiv.org/abs/2604.17785)  
 **代码**: 无  

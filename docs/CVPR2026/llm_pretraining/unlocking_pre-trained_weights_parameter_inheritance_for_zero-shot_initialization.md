@@ -13,8 +13,12 @@ tags:
   - "ViT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_pretraining/unlocking_pre-trained_weights_parameter_inheritance_for_zero-shot_initialization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Pre-trained Weights: Parameter Inheritance for Zero-Shot Initialization
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_pretraining/unlocking_pre-trained_weights_parameter_inheritance_for_zero-shot_initialization/](https://papernotes.org/CVPR2026/llm_pretraining/unlocking_pre-trained_weights_parameter_inheritance_for_zero-shot_initialization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Unlocking_Pre-trained_Weights_Parameter_Inheritance_for_Zero-Shot_Initialization_CVPR_2026_paper.html)  
 **代码**: https://github.com/mathieuxu/PITH-ParameterInheriTance-HyperNetwork  

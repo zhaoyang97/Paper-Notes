@@ -13,8 +13,12 @@ tags:
   - "安全防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/when_style_breaks_safety_defending_llms_against_superficial_style_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Style Breaks Safety: Defending LLMs Against Superficial Style Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/when_style_breaks_safety_defending_llms_against_superficial_style_alignment/](https://papernotes.org/ICLR2026/audio_speech/when_style_breaks_safety_defending_llms_against_superficial_style_alignment/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.07452](https://arxiv.org/abs/2506.07452)  
 **代码**: [https://github.com/xiaoyuxin1002/SafeStyle](https://github.com/xiaoyuxin1002/SafeStyle)  

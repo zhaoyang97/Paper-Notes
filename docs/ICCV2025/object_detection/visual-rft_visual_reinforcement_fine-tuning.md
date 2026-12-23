@@ -13,8 +13,12 @@ tags:
   - "少样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/visual-rft_visual_reinforcement_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual-RFT: Visual Reinforcement Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/visual-rft_visual_reinforcement_fine-tuning/](https://papernotes.org/ICCV2025/object_detection/visual-rft_visual_reinforcement_fine-tuning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.01785](https://arxiv.org/abs/2503.01785)  
 **代码**: [https://github.com/Liuziyu77/Visual-RFT](https://github.com/Liuziyu77/Visual-RFT)  

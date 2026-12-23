@@ -13,8 +13,12 @@ tags:
   - "表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/venusx_unlocking_fine-grained_functional_understanding_of_proteins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VenusX: Unlocking Fine-Grained Functional Understanding of Proteins
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/venusx_unlocking_fine-grained_functional_understanding_of_proteins/](https://papernotes.org/ICLR2026/computational_biology/venusx_unlocking_fine-grained_functional_understanding_of_proteins/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zcmL592XRG](https://openreview.net/forum?id=zcmL592XRG)  
 **代码**: https://github.com/（VenusX GitHub / HuggingFace 数据集 / Leaderboard，论文中给出）  

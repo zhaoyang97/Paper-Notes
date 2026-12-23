@@ -13,8 +13,12 @@ tags:
   - "ASR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/the_esethu_framework_reimagining_sustainable_dataset_governance_and_curation_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Esethu Framework: Reimagining Sustainable Dataset Governance and Curation for Low-Resource Languages
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/the_esethu_framework_reimagining_sustainable_dataset_governance_and_curation_for/](https://papernotes.org/ACL2025/multilingual_mt/the_esethu_framework_reimagining_sustainable_dataset_governance_and_curation_for/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.15916](https://arxiv.org/abs/2502.15916)  
 **代码**: 无  

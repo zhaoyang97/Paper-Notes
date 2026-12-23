@@ -13,8 +13,12 @@ tags:
   - "Cross-Granularity Consistency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/seal_semantic-aware_hierarchical_learning_for_generalized_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEAL: Semantic-Aware Hierarchical Learning for Generalized Category Discovery
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/seal_semantic-aware_hierarchical_learning_for_generalized_category_discovery/](https://papernotes.org/NeurIPS2025/self_supervised/seal_semantic-aware_hierarchical_learning_for_generalized_category_discovery/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18740](https://arxiv.org/abs/2510.18740)  
 **代码**: [有](https://visual-ai.github.io/seal/)  

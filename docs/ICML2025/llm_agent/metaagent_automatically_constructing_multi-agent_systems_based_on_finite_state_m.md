@@ -13,8 +13,12 @@ tags:
   - "工具集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/metaagent_automatically_constructing_multi-agent_systems_based_on_finite_state_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaAgent: Automatically Constructing Multi-Agent Systems Based on Finite State Machines
 
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/metaagent_automatically_constructing_multi-agent_systems_based_on_finite_state_m/](https://papernotes.org/ICML2025/llm_agent/metaagent_automatically_constructing_multi-agent_systems_based_on_finite_state_m/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.22606](https://arxiv.org/abs/2507.22606)  
 **代码**: [SaFoLab-WISC/MetaAgent](https://github.com/SaFoLab-WISC/MetaAgent/)  

@@ -13,8 +13,12 @@ tags:
   - "视觉感知瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/evaluating_vision-language_models_as_evaluators_in_path_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Vision-Language Models as Evaluators in Path Planning
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/evaluating_vision-language_models_as_evaluators_in_path_planning/](https://papernotes.org/CVPR2025/multimodal_vlm/evaluating_vision-language_models_as_evaluators_in_path_planning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18711](https://arxiv.org/abs/2411.18711)  
 **代码**: [https://github.com/MohamedAghzal/PathEval](https://github.com/MohamedAghzal/PathEval)  

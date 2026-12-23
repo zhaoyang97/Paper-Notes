@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/radiation-preserving_selective_imaging_for_pediatric_hip_dysplasia_a_cross-modal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radiation-Preserving Selective Imaging for Pediatric Hip Dysplasia: A Cross-Modal Approach
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/radiation-preserving_selective_imaging_for_pediatric_hip_dysplasia_a_cross-modal/](https://papernotes.org/AAAI2026/medical_imaging/radiation-preserving_selective_imaging_for_pediatric_hip_dysplasia_a_cross-modal/)  
 **会议**: AAAI 2026 Best Paper Oral  
 **arXiv**: [2511.18457](https://arxiv.org/abs/2511.18457)  
 **代码**: 无  

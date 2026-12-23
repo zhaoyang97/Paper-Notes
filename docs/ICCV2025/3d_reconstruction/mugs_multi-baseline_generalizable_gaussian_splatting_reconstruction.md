@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuGS: Multi-Baseline Generalizable Gaussian Splatting Reconstruction
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/mugs_multi-baseline_generalizable_gaussian_splatting_reconstruction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.04297](https://arxiv.org/abs/2508.04297)  
 **代码**: [https://github.com/EuclidLou/MuGS](https://github.com/EuclidLou/MuGS)  

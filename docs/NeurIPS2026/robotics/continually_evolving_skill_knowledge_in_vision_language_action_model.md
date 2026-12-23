@@ -13,8 +13,12 @@ tags:
   - "技能演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continually Evolving Skill Knowledge in Vision Language Action Model
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/](https://papernotes.org/NeurIPS2026/robotics/continually_evolving_skill_knowledge_in_vision_language_action_model/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.18085](https://arxiv.org/abs/2511.18085)  
 **论文**: [https://arxiv.org/abs/2511.18085](https://arxiv.org/abs/2511.18085)  

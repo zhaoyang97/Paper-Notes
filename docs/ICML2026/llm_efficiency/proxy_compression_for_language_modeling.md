@@ -13,8 +13,12 @@ tags:
   - "neural compressor"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/proxy_compression_for_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proxy Compression for Language Modeling
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/proxy_compression_for_language_modeling/](https://papernotes.org/ICML2026/llm_efficiency/proxy_compression_for_language_modeling/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.04289](https://arxiv.org/abs/2602.04289)  
 **代码**: https://github.com/LZhengisme/proxy-compression (有)  

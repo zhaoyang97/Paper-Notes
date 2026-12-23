@@ -13,8 +13,12 @@ tags:
   - "一阶逻辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/comlq_benchmarking_complex_logical_queries_in_information_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComLQ: Benchmarking Complex Logical Queries in Information Retrieval
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/comlq_benchmarking_complex_logical_queries_in_information_retrieval/](https://papernotes.org/AAAI2026/information_retrieval/comlq_benchmarking_complex_logical_queries_in_information_retrieval/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12004](https://arxiv.org/abs/2511.12004)  
 **代码**: [https://github.com/xgl-git/ComLQR-main](https://github.com/xgl-git/ComLQR-main)  

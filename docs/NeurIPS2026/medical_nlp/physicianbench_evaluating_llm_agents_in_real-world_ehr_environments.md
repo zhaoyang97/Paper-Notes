@@ -13,8 +13,12 @@ tags:
   - "长程工作流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_nlp/physicianbench_evaluating_llm_agents_in_real-world_ehr_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments
 
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_nlp/physicianbench_evaluating_llm_agents_in_real-world_ehr_environments/](https://papernotes.org/NeurIPS2026/medical_nlp/physicianbench_evaluating_llm_agents_in_real-world_ehr_environments/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.02240](https://arxiv.org/abs/2605.02240)  
 **代码**: [https://healthrex.github.io/PhysicianBench/](https://healthrex.github.io/PhysicianBench/)  

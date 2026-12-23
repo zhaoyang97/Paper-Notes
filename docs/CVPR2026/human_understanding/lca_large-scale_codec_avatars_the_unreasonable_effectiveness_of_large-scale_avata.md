@@ -13,8 +13,12 @@ tags:
   - "表情控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/lca_large-scale_codec_avatars_the_unreasonable_effectiveness_of_large-scale_avata/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LCA: Large-scale Codec Avatars - The Unreasonable Effectiveness of Large-scale Avatar Pretraining
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/lca_large-scale_codec_avatars_the_unreasonable_effectiveness_of_large-scale_avata/](https://papernotes.org/CVPR2026/human_understanding/lca_large-scale_codec_avatars_the_unreasonable_effectiveness_of_large-scale_avata/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02320](https://arxiv.org/abs/2604.02320)  
 **代码**: [https://junxuan-li.github.io/lca](https://junxuan-li.github.io/lca)  

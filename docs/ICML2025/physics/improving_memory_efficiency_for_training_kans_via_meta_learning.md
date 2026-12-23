@@ -13,8 +13,12 @@ tags:
   - "可学习激活函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/improving_memory_efficiency_for_training_kans_via_meta_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Memory Efficiency for Training KANs via Meta Learning
 
+**网页版**: [https://papernotes.org/ICML2025/physics/improving_memory_efficiency_for_training_kans_via_meta_learning/](https://papernotes.org/ICML2025/physics/improving_memory_efficiency_for_training_kans_via_meta_learning/)  
 **会议**: ICML2025  
 **arXiv**: [2506.07549](https://arxiv.org/abs/2506.07549)  
 **代码**: [GitHub](https://github.com/Murphyzc/MetaKAN)  

@@ -13,8 +13,12 @@ tags:
   - "群组相对优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/qprompt-r1_real-time_reasoning_for_domain-generalized_semantic_segmentation_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QPrompt-R1: Real-Time Reasoning for Domain-Generalized Semantic Segmentation via Group-Relative Query Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/qprompt-r1_real-time_reasoning_for_domain-generalized_semantic_segmentation_via_/](https://papernotes.org/ICLR2026/segmentation/qprompt-r1_real-time_reasoning_for_domain-generalized_semantic_segmentation_via_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vttn6pCwut](https://openreview.net/forum?id=Vttn6pCwut)  
 **代码**: https://github.com/（论文标注 "QPrompt-R1"，具体地址以官方为准 ⚠️）  

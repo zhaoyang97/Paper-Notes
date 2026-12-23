@@ -13,8 +13,12 @@ tags:
   - "时空关系推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/deworldsg_depth-aware_3d_semantic_scene_graph_generation_via_world-model_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeWorldSG: Depth-Aware 3D Semantic Scene Graph Generation via World-Model Priors
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/deworldsg_depth-aware_3d_semantic_scene_graph_generation_via_world-model_priors/](https://papernotes.org/ECCV2026/3d_understanding/deworldsg_depth-aware_3d_semantic_scene_graph_generation_via_world-model_priors/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00889](https://arxiv.org/abs/2607.00889)  
 **论文**: [https://deworldsg2026.github.io](https://deworldsg2026.github.io)  

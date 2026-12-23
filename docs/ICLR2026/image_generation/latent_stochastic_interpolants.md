@@ -13,8 +13,12 @@ tags:
   - "联合训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/latent_stochastic_interpolants/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Stochastic Interpolants
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/latent_stochastic_interpolants/](https://papernotes.org/ICLR2026/image_generation/latent_stochastic_interpolants/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=txiGUfI4yF](https://openreview.net/forum?id=txiGUfI4yF)  
 **代码**: 待确认  

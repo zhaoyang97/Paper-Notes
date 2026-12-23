@@ -13,8 +13,12 @@ tags:
   - "负载均衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/cat-gs_efficient_3dgs_rendering_for_large-scale_scenes_with_inter-frame_caching_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaT-GS: Efficient 3DGS Rendering for Large-Scale Scenes with Inter-frame Caching and Tile Scheduling
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/cat-gs_efficient_3dgs_rendering_for_large-scale_scenes_with_inter-frame_caching_/](https://papernotes.org/CVPR2026/3d_reconstruction/cat-gs_efficient_3dgs_rendering_for_large-scale_scenes_with_inter-frame_caching_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_CaT-GS_Efficient_3DGS_Rendering_for_Large-Scale_Scenes_with_Inter-frame_Caching_CVPR_2026_paper.html)  
 **代码**: 待确认（论文未给出仓库链接，UAV 数据集承诺后续开源）  

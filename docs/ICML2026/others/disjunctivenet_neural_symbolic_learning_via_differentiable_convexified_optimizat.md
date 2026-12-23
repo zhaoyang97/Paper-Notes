@@ -12,8 +12,12 @@ tags:
   - "输入相关规则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/disjunctivenet_neural_symbolic_learning_via_differentiable_convexified_optimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisjunctiveNet: Neural Symbolic Learning via Differentiable Convexified Optimization Layers
 
+**网页版**: [https://papernotes.org/ICML2026/others/disjunctivenet_neural_symbolic_learning_via_differentiable_convexified_optimizat/](https://papernotes.org/ICML2026/others/disjunctivenet_neural_symbolic_learning_via_differentiable_convexified_optimizat/)  
 **会议**: ICML2026  
 **arXiv**: [2605.30456](https://arxiv.org/abs/2605.30456)  
 **代码**: https://github.com/li-group/DisjunctiveNet.jl  

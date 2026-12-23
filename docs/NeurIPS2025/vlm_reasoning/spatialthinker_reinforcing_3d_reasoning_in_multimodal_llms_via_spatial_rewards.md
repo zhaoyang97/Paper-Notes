@@ -13,8 +13,12 @@ tags:
   - "3D理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/spatialthinker_reinforcing_3d_reasoning_in_multimodal_llms_via_spatial_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialThinker: Reinforcing 3D Reasoning in Multimodal LLMs via Spatial Rewards
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/spatialthinker_reinforcing_3d_reasoning_in_multimodal_llms_via_spatial_rewards/](https://papernotes.org/NeurIPS2025/vlm_reasoning/spatialthinker_reinforcing_3d_reasoning_in_multimodal_llms_via_spatial_rewards/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.07403](https://arxiv.org/abs/2511.07403)  
 **代码**: [https://github.com/SpatialThinker](https://github.com/SpatialThinker)  

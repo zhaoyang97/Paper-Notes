@@ -13,8 +13,12 @@ tags:
   - "阶段式扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/tpdiff_temporal_pyramid_video_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TPDiff: Temporal Pyramid Video Diffusion Model
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/tpdiff_temporal_pyramid_video_diffusion_model/](https://papernotes.org/ICLR2026/video_generation/tpdiff_temporal_pyramid_video_diffusion_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Eg3KqoI9tS](https://openreview.net/forum?id=Eg3KqoI9tS)  
 **领域**: 视频生成 / 扩散模型  

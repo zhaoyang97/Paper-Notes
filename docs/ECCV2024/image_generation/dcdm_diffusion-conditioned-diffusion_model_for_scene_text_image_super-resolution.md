@@ -13,8 +13,12 @@ tags:
   - "条件生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/dcdm_diffusion-conditioned-diffusion_model_for_scene_text_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCDM: Diffusion-Conditioned-Diffusion Model for Scene Text Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/dcdm_diffusion-conditioned-diffusion_model_for_scene_text_image_super-resolution/](https://papernotes.org/ECCV2024/image_generation/dcdm_diffusion-conditioned-diffusion_model_for_scene_text_image_super-resolution/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/shreygithub/DCDM](https://github.com/shreygithub/DCDM) (代码暂未释放)  
 **领域**: 扩散模型 / 文本图像超分辨率  

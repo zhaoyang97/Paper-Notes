@@ -13,8 +13,12 @@ tags:
   - "零样本迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/regformer_transferable_relational_grounding_for_weakly-supervised_hoi_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RegFormer: Transferable Relational Grounding for Efficient Weakly-Supervised HOI Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/regformer_transferable_relational_grounding_for_weakly-supervised_hoi_detection/](https://papernotes.org/CVPR2026/human_understanding/regformer_transferable_relational_grounding_for_weakly-supervised_hoi_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_RegFormer_Transferable_Relational_Grounding_for_Efficient_Weakly-Supervised_Human-Object_Interaction_Detection_CVPR_2026_paper.html)  
 **代码**: [https://github.com/mlvlab/RegFormer](https://github.com/mlvlab/RegFormer)  

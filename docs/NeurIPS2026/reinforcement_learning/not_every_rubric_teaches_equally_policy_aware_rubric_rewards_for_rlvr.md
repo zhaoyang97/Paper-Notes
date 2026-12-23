@@ -12,8 +12,12 @@ tags:
   - "策略感知奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/not_every_rubric_teaches_equally_policy_aware_rubric_rewards_for_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not Every Rubric Teaches Equally: Policy-Aware Rubric Rewards for RLVR
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/not_every_rubric_teaches_equally_policy_aware_rubric_rewards_for_rlvr/](https://papernotes.org/NeurIPS2026/reinforcement_learning/not_every_rubric_teaches_equally_policy_aware_rubric_rewards_for_rlvr/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20164](https://arxiv.org/abs/2605.20164)  
 **领域**: 强化学习  

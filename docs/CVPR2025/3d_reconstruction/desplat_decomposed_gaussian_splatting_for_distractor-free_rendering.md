@@ -13,8 +13,12 @@ tags:
   - "alpha合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeSplat: Decomposed Gaussian Splatting for Distractor-Free Rendering
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/](https://papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19756](https://arxiv.org/abs/2411.19756)  
 **代码**: [https://github.com/AaltoML/desplat/](https://github.com/AaltoML/desplat/)  

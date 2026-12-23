@@ -13,8 +13,12 @@ tags:
   - "概率时间序列预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Collective Dynamics with Differentiable Gaussian Representations
 
+**网页版**: [https://papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/](https://papernotes.org/ICLR2027/time_series/learning_collective_dynamics_with_differentiable_gaussian_representations/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.28405](https://arxiv.org/abs/2609.28405)  
 **OpenReview**: [https://openreview.net/forum?id=B6UlUJSvQo](https://openreview.net/forum?id=B6UlUJSvQo)  

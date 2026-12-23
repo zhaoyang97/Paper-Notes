@@ -13,8 +13,12 @@ tags:
   - "注意力修正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/a_training-free_style-personalization_via_svd-based_feature_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Training-Free Style-Personalization via SVD-Based Feature Decomposition
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/a_training-free_style-personalization_via_svd-based_feature_decomposition/](https://papernotes.org/CVPR2026/image_generation/a_training-free_style-personalization_via_svd-based_feature_decomposition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_A_Training-Free_Style-Personalization_via_SVD-Based_Feature_Decomposition_CVPR_2026_paper.html)  
 **代码**: 待确认  

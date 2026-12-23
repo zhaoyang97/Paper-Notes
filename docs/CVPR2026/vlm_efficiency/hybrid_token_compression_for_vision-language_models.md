@@ -13,8 +13,12 @@ tags:
   - "单token瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/hybrid_token_compression_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Token Compression for Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/hybrid_token_compression_for_vision-language_models/](https://papernotes.org/CVPR2026/vlm_efficiency/hybrid_token_compression_for_vision-language_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Hybrid_Token_Compression_for_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/jushengzhang/HybridToken-VLM  

@@ -13,8 +13,12 @@ tags:
 - Sim2Real
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/remote_sensing/mito_a_millimeter-wave_dataset_and_simulator_for_non-line-of-sight_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MITO: A Millimeter-Wave Dataset and Simulator for Non-Line-of-Sight Perception
 
+**网页版**: [https://papernotes.org/NeurIPS2026/remote_sensing/mito_a_millimeter-wave_dataset_and_simulator_for_non-line-of-sight_perception/](https://papernotes.org/NeurIPS2026/remote_sensing/mito_a_millimeter-wave_dataset_and_simulator_for_non-line-of-sight_perception/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2502.10259](https://arxiv.org/abs/2502.10259)  
 **代码**: [https://github.com/signalkinetics/MITO_Codebase](https://github.com/signalkinetics/MITO_Codebase)  

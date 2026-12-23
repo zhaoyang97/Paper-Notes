@@ -13,8 +13,12 @@ tags:
   - "涂鸦提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/roadgie_towards_a_global-scale_aerial_benchmark_for_generalizable_interactive_ro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoadGIE: Towards A Global-Scale Aerial Benchmark for Generalizable Interactive Road Extraction
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/roadgie_towards_a_global-scale_aerial_benchmark_for_generalizable_interactive_ro/](https://papernotes.org/CVPR2026/remote_sensing/roadgie_towards_a_global-scale_aerial_benchmark_for_generalizable_interactive_ro/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_RoadGIE_Towards_A_Global-Scale_Aerial_Benchmark_for_Generalizable_Interactive_Road_CVPR_2026_paper.html)  
 **代码**: https://github.com/chaineypung/RoadGIE  

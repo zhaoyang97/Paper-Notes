@@ -13,8 +13,12 @@ tags:
   - "可变形交叉注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/damsdet_dynamic_adaptive_multispectral_detection_transformer_with_competitive_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAMSDet: Dynamic Adaptive Multispectral Detection Transformer
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/damsdet_dynamic_adaptive_multispectral_detection_transformer_with_competitive_qu/](https://papernotes.org/ECCV2024/object_detection/damsdet_dynamic_adaptive_multispectral_detection_transformer_with_competitive_qu/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.00326](https://arxiv.org/abs/2403.00326)  
 **代码**: [GitHub](https://github.com/gjj45/DAMSDet)  

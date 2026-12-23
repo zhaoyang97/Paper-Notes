@@ -13,8 +13,12 @@ tags:
   - "manipulation localization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AEGIS: A Holistic Benchmark for Evaluating Forensic Analysis of AI-Generated Academic Images
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad/](https://papernotes.org/ACL2026/aigc_detection/aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.28177](https://arxiv.org/abs/2604.28177)  
 **代码**: https://github.com/BUPT-Reasoning-Lab/AEGIS (有)  

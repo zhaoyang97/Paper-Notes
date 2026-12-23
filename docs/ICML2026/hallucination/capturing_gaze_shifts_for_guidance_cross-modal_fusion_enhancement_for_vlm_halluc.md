@@ -13,8 +13,12 @@ tags:
   - "推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/capturing_gaze_shifts_for_guidance_cross-modal_fusion_enhancement_for_vlm_halluc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capturing Gaze Shifts for Guidance: Cross-Modal Fusion Enhancement for VLM Hallucination Mitigation
 
+**网页版**: [https://papernotes.org/ICML2026/hallucination/capturing_gaze_shifts_for_guidance_cross-modal_fusion_enhancement_for_vlm_halluc/](https://papernotes.org/ICML2026/hallucination/capturing_gaze_shifts_for_guidance_cross-modal_fusion_enhancement_for_vlm_halluc/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.22067](https://arxiv.org/abs/2510.22067)  
 **代码**: https://github.com/amazon-science/GIFT  

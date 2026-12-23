@@ -13,8 +13,12 @@ tags:
   - "DimeNet++"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/quiver_quantum-informed_views_for_enhanced_representations_in_large_ml_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quiver: Quantum-Informed Views for Enhanced Representations in Large ML Models
 
+**网页版**: [https://papernotes.org/ICML2026/physics/quiver_quantum-informed_views_for_enhanced_representations_in_large_ml_models/](https://papernotes.org/ICML2026/physics/quiver_quantum-informed_views_for_enhanced_representations_in_large_ml_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02785](https://arxiv.org/abs/2606.02785)  
 **代码**: 无 (论文未公布代码仓库)  

@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/driveva_video_action_models_are_zero-shot_drivers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveVA: Video Action Models are Zero-Shot Drivers
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/driveva_video_action_models_are_zero-shot_drivers/](https://papernotes.org/ECCV2026/autonomous_driving/driveva_video_action_models_are_zero-shot_drivers/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.04198](https://arxiv.org/abs/2604.04198)  
 **代码**: 无  

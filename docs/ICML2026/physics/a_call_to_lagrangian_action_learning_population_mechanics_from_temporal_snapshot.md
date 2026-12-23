@@ -13,8 +13,12 @@ tags:
   - "神经势能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/a_call_to_lagrangian_action_learning_population_mechanics_from_temporal_snapshot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Call to Lagrangian Action: Learning Population Mechanics from Temporal Snapshots
 
+**网页版**: [https://papernotes.org/ICML2026/physics/a_call_to_lagrangian_action_learning_population_mechanics_from_temporal_snapshot/](https://papernotes.org/ICML2026/physics/a_call_to_lagrangian_action_learning_population_mechanics_from_temporal_snapshot/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.08550](https://arxiv.org/abs/2605.08550)  
 **代码**: https://github.com/guanton/WLM  

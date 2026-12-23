@@ -12,8 +12,12 @@ tags:
   - "多尺度融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/recs4r_bridging_semantics_and_geometry_for_referring_remote_sensing_interpretati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RECS4R: Bridging Semantics and Geometry for Referring Remote Sensing Interpretation
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/recs4r_bridging_semantics_and_geometry_for_referring_remote_sensing_interpretati/](https://papernotes.org/CVPR2026/remote_sensing/recs4r_bridging_semantics_and_geometry_for_referring_remote_sensing_interpretati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chai_RECS4R_Bridging_Semantics_and_Geometry_for_Referring_Remote_Sensing_Interpretation_CVPR_2026_paper.html)  
 **代码**: https://github.com/IPIU-XDU/RSFM （论文称将公开）  

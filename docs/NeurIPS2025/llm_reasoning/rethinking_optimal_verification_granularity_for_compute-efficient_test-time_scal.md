@@ -13,8 +13,12 @@ tags:
   - "compute efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/rethinking_optimal_verification_granularity_for_compute-efficient_test-time_scal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Optimal Verification Granularity for Compute-Efficient Test-Time Scaling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/rethinking_optimal_verification_granularity_for_compute-efficient_test-time_scal/](https://papernotes.org/NeurIPS2025/llm_reasoning/rethinking_optimal_verification_granularity_for_compute-efficient_test-time_scal/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11730](https://arxiv.org/abs/2505.11730)  
 **代码**: [https://github.com/hmarkc/VG-Search](https://github.com/hmarkc/VG-Search)  

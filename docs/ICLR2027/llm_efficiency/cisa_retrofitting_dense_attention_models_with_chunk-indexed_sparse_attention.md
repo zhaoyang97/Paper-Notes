@@ -13,8 +13,12 @@ tags:
   - "KV 缓存分页"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/cisa_retrofitting_dense_attention_models_with_chunk-indexed_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CISA: Retrofitting Dense Attention Models with Chunk-Indexed Sparse Attention
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/cisa_retrofitting_dense_attention_models_with_chunk-indexed_sparse_attention/](https://papernotes.org/ICLR2027/llm_efficiency/cisa_retrofitting_dense_attention_models_with_chunk-indexed_sparse_attention/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.03200](https://arxiv.org/abs/2611.03200)  
 **OpenReview**: [https://openreview.net/forum?id=UpR5uTu7JV](https://openreview.net/forum?id=UpR5uTu7JV)  

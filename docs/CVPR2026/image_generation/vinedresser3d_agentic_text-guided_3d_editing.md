@@ -13,8 +13,12 @@ tags:
   - "流模型反演"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vinedresser3d_agentic_text-guided_3d_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vinedresser3D: Agentic Text-guided 3D Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vinedresser3d_agentic_text-guided_3d_editing/](https://papernotes.org/CVPR2026/image_generation/vinedresser3d_agentic_text-guided_3d_editing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19542](https://arxiv.org/abs/2602.19542)  
 **领域**: 图像生成  

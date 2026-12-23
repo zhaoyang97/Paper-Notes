@@ -13,8 +13,12 @@ tags:
   - "概率上下文无关文法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/fine-tuning_vs_in-context_learning_in_large_language_models_a_formal_language_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-tuning vs. In-context Learning in Large Language Models: A Formal Language Learning Perspective
 
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/fine-tuning_vs_in-context_learning_in_large_language_models_a_formal_language_le/](https://papernotes.org/ACL2026/llm_pretraining/fine-tuning_vs_in-context_learning_in_large_language_models_a_formal_language_le/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.23267](https://arxiv.org/abs/2604.23267)  
 **代码**: https://github.com/bishwamittra/formallm  

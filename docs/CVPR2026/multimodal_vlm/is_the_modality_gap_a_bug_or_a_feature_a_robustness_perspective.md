@@ -13,8 +13,12 @@ tags:
   - "后处理对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/is_the_modality_gap_a_bug_or_a_feature_a_robustness_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is the Modality Gap a Bug or a Feature? A Robustness Perspective
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/is_the_modality_gap_a_bug_or_a_feature_a_robustness_perspective/](https://papernotes.org/CVPR2026/multimodal_vlm/is_the_modality_gap_a_bug_or_a_feature_a_robustness_perspective/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chowers_Is_the_Modality_Gap_a_Bug_or_a_Feature_A_CVPR_2026_paper.html)  
 **代码**: 无  

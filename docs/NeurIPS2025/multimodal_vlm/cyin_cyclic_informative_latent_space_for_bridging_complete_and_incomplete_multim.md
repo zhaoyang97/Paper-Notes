@@ -13,8 +13,12 @@ tags:
   - "模态缺失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/cyin_cyclic_informative_latent_space_for_bridging_complete_and_incomplete_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CyIN: Cyclic Informative Latent Space for Bridging Complete and Incomplete Multimodal Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/cyin_cyclic_informative_latent_space_for_bridging_complete_and_incomplete_multim/](https://papernotes.org/NeurIPS2025/multimodal_vlm/cyin_cyclic_informative_latent_space_for_bridging_complete_and_incomplete_multim/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.04920](https://arxiv.org/abs/2602.04920)  
 **代码**: [GitHub](https://github.com/RH-Lin/CyIN)  

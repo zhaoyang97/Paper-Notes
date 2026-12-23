@@ -13,8 +13,12 @@ tags:
   - "贝叶斯后验采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/robust_inference-time_steering_of_protein_diffusion_models_via_embedding_optimiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Inference-Time Steering of Protein Diffusion Models via Embedding Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/robust_inference-time_steering_of_protein_diffusion_models_via_embedding_optimiz/](https://papernotes.org/NeurIPS2026/computational_biology/robust_inference-time_steering_of_protein_diffusion_models_via_embedding_optimiz/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.05285](https://arxiv.org/abs/2602.05285)  
 **OpenReview**: [https://openreview.net/forum?id=DUpxIDDWMK](https://openreview.net/forum?id=DUpxIDDWMK)  

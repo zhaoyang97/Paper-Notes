@@ -13,8 +13,12 @@ tags:
   - "块级贪心合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/navigating_the_accuracy-size_trade-off_with_flexible_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Navigating the Accuracy-Size Trade-Off with Flexible Model Merging
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/navigating_the_accuracy-size_trade-off_with_flexible_model_merging/](https://papernotes.org/ICLR2026/model_compression/navigating_the_accuracy-size_trade-off_with_flexible_model_merging/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=awyJs71tE7](https://openreview.net/forum?id=awyJs71tE7)  
 **代码**: [https://github.com/sacs-epfl/flexmerge](https://github.com/sacs-epfl/flexmerge)  

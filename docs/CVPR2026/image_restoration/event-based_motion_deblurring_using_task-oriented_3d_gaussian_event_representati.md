@@ -13,8 +13,12 @@ tags:
   - "双向注意力融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_using_task-oriented_3d_gaussian_event_representati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-Based Motion Deblurring Using Task-Oriented 3D Gaussian Event Representations
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_using_task-oriented_3d_gaussian_event_representati/](https://papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_using_task-oriented_3d_gaussian_event_representati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Event-Based_Motion_Deblurring_Using_Task-Oriented_3D_Gaussian_Event_Representations_CVPR_2026_paper.html)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GCIB: Graph Contrastive Information Bottleneck for Multi-Behavior Recommendation
 
+**网页版**: [https://papernotes.org/ICML2026/recommender/gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation/](https://papernotes.org/ICML2026/recommender/gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25690](https://arxiv.org/abs/2605.25690)  
 **代码**: https://github.com/akajinchen/GCIB  

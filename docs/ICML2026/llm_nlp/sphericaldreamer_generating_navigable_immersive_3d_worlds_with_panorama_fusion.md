@@ -13,8 +13,12 @@ tags:
   - "可导航沉浸式场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/sphericaldreamer_generating_navigable_immersive_3d_worlds_with_panorama_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SphericalDreamer: Generating Navigable Immersive 3D Worlds with Panorama Fusion
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/sphericaldreamer_generating_navigable_immersive_3d_worlds_with_panorama_fusion/](https://papernotes.org/ICML2026/llm_nlp/sphericaldreamer_generating_navigable_immersive_3d_worlds_with_panorama_fusion/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.19974](https://arxiv.org/abs/2605.19974)  
 **代码**: https://sphericaldreamer.github.io/ (有，项目页含开源代码)  

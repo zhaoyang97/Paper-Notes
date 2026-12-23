@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/autopkg_an_automated_framework_for_dynamic_e-commerce_product-attribute_knowledg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoPKG: An Automated Framework for Dynamic E-commerce Product-Attribute Knowledge Graph Construction
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/autopkg_an_automated_framework_for_dynamic_e-commerce_product-attribute_knowledg/](https://papernotes.org/ACL2026/graph_learning/autopkg_an_automated_framework_for_dynamic_e-commerce_product-attribute_knowledg/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.16950](https://arxiv.org/abs/2604.16950)  
 **代码**: [GitHub](https://github.com/Product-Understanding-Lazada-Alibaba/AutoPKG)  

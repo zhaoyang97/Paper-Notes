@@ -13,8 +13,12 @@ tags:
   - "正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/mpd-sgr_robust_spiking_neural_networks_with_membrane_potential_distribution-driv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPD-SGR: Robust Spiking Neural Networks with Membrane Potential Distribution-Driven Surrogate Gradient Regularization
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/mpd-sgr_robust_spiking_neural_networks_with_membrane_potential_distribution-driv/](https://papernotes.org/AAAI2026/llm_safety/mpd-sgr_robust_spiking_neural_networks_with_membrane_potential_distribution-driv/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12199](https://arxiv.org/abs/2511.12199)  
 **代码**: 无  

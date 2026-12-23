@@ -13,8 +13,12 @@ tags:
   - "家具摆放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/nestwork_conditional_3d_furnished_house_layout_generation_through_latent_heterog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nestwork: Conditional 3D Furnished House Layout Generation through Latent Heterogeneous Graph Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/nestwork_conditional_3d_furnished_house_layout_generation_through_latent_heterog/](https://papernotes.org/CVPR2026/3d_generation/nestwork_conditional_3d_furnished_house_layout_generation_through_latent_heterog/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Miao_Nestwork_Conditional_3D_Furnished_House_Layout_Generation_through_Latent_Heterogeneous_CVPR_2026_paper.html)  
 **代码**: 有（论文称 "Code available at: GitHub repository"，未给出具体地址，⚠️ 以原文为准）  

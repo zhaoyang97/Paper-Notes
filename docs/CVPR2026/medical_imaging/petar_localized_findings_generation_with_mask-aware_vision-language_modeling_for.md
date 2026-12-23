@@ -13,8 +13,12 @@ tags:
   - "焦点提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/petar_localized_findings_generation_with_mask-aware_vision-language_modeling_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PETAR: Localized Findings Generation with Mask-Aware Vision-Language Modeling for PET Automated Reporting
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/petar_localized_findings_generation_with_mask-aware_vision-language_modeling_for/](https://papernotes.org/CVPR2026/medical_imaging/petar_localized_findings_generation_with_mask-aware_vision-language_modeling_for/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Maqbool_PETAR_Localized_Findings_Generation_with_Mask-Aware_Vision-Language_Modeling_for_PET_CVPR_2026_paper.html)  
 **代码**: https://github.com/DanyalMaq/petar-release/  

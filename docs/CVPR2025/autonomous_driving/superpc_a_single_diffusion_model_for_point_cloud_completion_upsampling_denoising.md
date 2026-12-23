@@ -13,8 +13,12 @@ tags:
   - "三维重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/superpc_a_single_diffusion_model_for_point_cloud_completion_upsampling_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SuperPC: A Single Diffusion Model for Point Cloud Completion, Upsampling, Denoising, and Colorization
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/superpc_a_single_diffusion_model_for_point_cloud_completion_upsampling_denoising/](https://papernotes.org/CVPR2025/autonomous_driving/superpc_a_single_diffusion_model_for_point_cloud_completion_upsampling_denoising/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14558](https://arxiv.org/abs/2503.14558)  
 **代码**: [项目主页](https://sairlab.org/superpc/)  

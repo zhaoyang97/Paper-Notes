@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPAN: Spatial-Projection Alignment for Monocular 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/](https://papernotes.org/CVPR2026/autonomous_driving/span_spatial-projection_alignment_for_monocular_3d_object_detection/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.06702](https://arxiv.org/abs/2511.06702)  
 **代码**: [项目主页](https://wyfdut.github.io/SPAN/)  

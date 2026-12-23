@@ -14,8 +14,12 @@ tags:
   - "uncertainty estimation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/bd-merging_bias-aware_dynamic_model_merging_with_evidence-guided_contrastive_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BD-Merging: Bias-Aware Dynamic Model Merging with Evidence-Guided Contrastive Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/bd-merging_bias-aware_dynamic_model_merging_with_evidence-guided_contrastive_lea/](https://papernotes.org/CVPR2026/optimization/bd-merging_bias-aware_dynamic_model_merging_with_evidence-guided_contrastive_lea/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.03920](https://arxiv.org/abs/2603.03920)  
 **代码**: 暂无  

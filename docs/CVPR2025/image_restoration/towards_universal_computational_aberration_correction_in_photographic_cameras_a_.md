@@ -14,8 +14,12 @@ tags:
   - "通用校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/towards_universal_computational_aberration_correction_in_photographic_cameras_a_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OptiFusion: Towards Universal Computational Aberration Correction in Photographic Cameras
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/towards_universal_computational_aberration_correction_in_photographic_cameras_a_/](https://papernotes.org/CVPR2025/image_restoration/towards_universal_computational_aberration_correction_in_photographic_cameras_a_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12083](https://arxiv.org/abs/2603.12083)  
 **代码**: 无  

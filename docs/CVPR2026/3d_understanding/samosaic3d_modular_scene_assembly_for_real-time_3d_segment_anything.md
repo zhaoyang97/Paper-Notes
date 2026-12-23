@@ -13,8 +13,12 @@ tags:
   - "具身感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/samosaic3d_modular_scene_assembly_for_real-time_3d_segment_anything/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAMosaic3D: Modular Scene Assembly for Real-Time 3D Segment Anything
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/samosaic3d_modular_scene_assembly_for_real-time_3d_segment_anything/](https://papernotes.org/CVPR2026/3d_understanding/samosaic3d_modular_scene_assembly_for_real-time_3d_segment_anything/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SAMosaic3D_Modular_Scene_Assembly_for_Real-Time_3D_Segment_Anything_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://penk1ng.github.io/SAMosaic3D/）  

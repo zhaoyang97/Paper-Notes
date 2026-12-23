@@ -13,8 +13,12 @@ tags:
   - "interactive systems"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/neuralos_towards_simulating_operating_systems_via_neural_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuralOS: Towards Simulating Operating Systems via Neural Generative Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/neuralos_towards_simulating_operating_systems_via_neural_generative_models/](https://papernotes.org/ICLR2026/image_generation/neuralos_towards_simulating_operating_systems_via_neural_generative_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.08800](https://arxiv.org/abs/2507.08800)  
 **代码**: [neural-os.com](https://neural-os.com)  

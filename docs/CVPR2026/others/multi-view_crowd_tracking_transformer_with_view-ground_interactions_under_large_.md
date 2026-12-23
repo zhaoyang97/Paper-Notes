@@ -12,8 +12,12 @@ tags:
   - "大场景数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/multi-view_crowd_tracking_transformer_with_view-ground_interactions_under_large_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-view Crowd Tracking Transformer with View-Ground Interactions Under Large Real-World Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/others/multi-view_crowd_tracking_transformer_with_view-ground_interactions_under_large_/](https://papernotes.org/CVPR2026/others/multi-view_crowd_tracking_transformer_with_view-ground_interactions_under_large_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.19318](https://arxiv.org/abs/2604.19318)  
 **代码**: https://github.com/zqyq/MVTrackTrans  

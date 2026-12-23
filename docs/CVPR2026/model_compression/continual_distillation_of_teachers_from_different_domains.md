@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/continual_distillation_of_teachers_from_different_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Distillation of Teachers from Different Domains
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/continual_distillation_of_teachers_from_different_domains/](https://papernotes.org/CVPR2026/model_compression/continual_distillation_of_teachers_from_different_domains/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.04059](https://arxiv.org/abs/2605.04059)  
 **代码**: https://github.com/Nicolas1203/continual_distillation (有)  

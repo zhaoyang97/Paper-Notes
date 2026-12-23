@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pqgan_product-quantised_image_representation_for_high-quality_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PQGAN: Product-Quantised Image Representation for High-Quality Image Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pqgan_product-quantised_image_representation_for_high-quality_image_synthesis/](https://papernotes.org/ICLR2026/image_generation/pqgan_product-quantised_image_representation_for_high-quality_image_synthesis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=D8oqcochgq](https://openreview.net/forum?id=D8oqcochgq)  
 **代码**: 待确认  

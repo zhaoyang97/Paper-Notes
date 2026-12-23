@@ -13,8 +13,12 @@ tags:
   - "LLM 评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/stratmem-bench_evaluating_strategic_memory_use_in_virtual_character_conversation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StratMem-Bench: Evaluating Strategic Memory Use in Virtual Character Conversation Beyond Factual Recall
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/stratmem-bench_evaluating_strategic_memory_use_in_virtual_character_conversation/](https://papernotes.org/ACL2026/llm_evaluation/stratmem-bench_evaluating_strategic_memory_use_in_virtual_character_conversation/)  
 **会议**: ACL2026  
 **arXiv**: [2604.26243](https://arxiv.org/abs/2604.26243)  
 **代码**: https://github.com/seucoin/StratMem-Bench.git  

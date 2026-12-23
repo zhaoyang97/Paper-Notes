@@ -13,8 +13,12 @@ tags:
   - "轮廓系数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/pas_estimating_the_target_accuracy_before_domain_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAS: Estimating the Target Accuracy Before Domain Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/pas_estimating_the_target_accuracy_before_domain_adaptation/](https://papernotes.org/ICLR2026/self_supervised/pas_estimating_the_target_accuracy_before_domain_adaptation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0Z2l4XtTdz](https://openreview.net/forum?id=0Z2l4XtTdz)  
 **代码**: 待确认  

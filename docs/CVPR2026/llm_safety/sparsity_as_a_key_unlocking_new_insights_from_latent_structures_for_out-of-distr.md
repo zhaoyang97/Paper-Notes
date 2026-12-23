@@ -13,8 +13,12 @@ tags:
   - "KL散度评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/sparsity_as_a_key_unlocking_new_insights_from_latent_structures_for_out-of-distr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparsity as a Key: Unlocking New Insights from Latent Structures for Out-of-Distribution Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/sparsity_as_a_key_unlocking_new_insights_from_latent_structures_for_out-of-distr/](https://papernotes.org/CVPR2026/llm_safety/sparsity_as_a_key_unlocking_new_insights_from_latent_structures_for_out-of-distr/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.26409](https://arxiv.org/abs/2604.26409)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "续写偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/what_makes_an_ideal_quote_recommending_34unexpected_yet_rational34_quotations_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes an Ideal Quote? Recommending "Unexpected yet Rational" Quotations via Novelty
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/what_makes_an_ideal_quote_recommending_34unexpected_yet_rational34_quotations_vi/](https://papernotes.org/ACL2026/recommender/what_makes_an_ideal_quote_recommending_34unexpected_yet_rational34_quotations_vi/)  
 **会议**: ACL 2026  
 **arXiv**: [2602.22220](https://arxiv.org/abs/2602.22220)  
 **代码**: 无  

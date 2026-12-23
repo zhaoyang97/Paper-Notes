@@ -13,8 +13,12 @@ tags:
   - "免训练推理优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/loopcd_loop-wise_contrastive_decoding_for_improving_reasoning_in_looped_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoopCD: Loop-wise Contrastive Decoding for Improving Reasoning in Looped Language Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/loopcd_loop-wise_contrastive_decoding_for_improving_reasoning_in_looped_language/](https://papernotes.org/EMNLP2026/llm_reasoning/loopcd_loop-wise_contrastive_decoding_for_improving_reasoning_in_looped_language/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1367/)  
 **领域**: LLM推理  

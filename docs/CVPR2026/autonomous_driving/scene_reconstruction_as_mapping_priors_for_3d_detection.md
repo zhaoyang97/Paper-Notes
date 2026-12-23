@@ -13,8 +13,12 @@ tags:
   - "门控融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/scene_reconstruction_as_mapping_priors_for_3d_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scene Reconstruction as Mapping Priors for 3D Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/scene_reconstruction_as_mapping_priors_for_3d_detection/](https://papernotes.org/CVPR2026/autonomous_driving/scene_reconstruction_as_mapping_priors_for_3d_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.22997](https://arxiv.org/abs/2605.22997)  
 **代码**: 无  

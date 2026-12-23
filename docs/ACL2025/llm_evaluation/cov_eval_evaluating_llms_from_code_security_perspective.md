@@ -13,8 +13,12 @@ tags:
   - "多任务基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/cov_eval_evaluating_llms_from_code_security_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoV-Eval: Can You Really Trust Code Copilots? Evaluating Large Language Models from a Code Security Perspective
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/cov_eval_evaluating_llms_from_code_security_perspective/](https://papernotes.org/ACL2025/llm_evaluation/cov_eval_evaluating_llms_from_code_security_perspective/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10494](https://arxiv.org/abs/2505.10494)  
 **代码**: [https://github.com/MurrayTom/CoV-Eval](https://github.com/MurrayTom/CoV-Eval)  

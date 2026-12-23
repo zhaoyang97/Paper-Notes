@@ -13,8 +13,12 @@ tags:
   - "哈希压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/recommender/cove_compressed_vocabulary_expansion_makes_better_llm-based_recommender_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoVE: Compressed Vocabulary Expansion Makes Better LLM-based Recommender Systems
 
+**网页版**: [https://papernotes.org/ACL2025/recommender/cove_compressed_vocabulary_expansion_makes_better_llm-based_recommender_systems/](https://papernotes.org/ACL2025/recommender/cove_compressed_vocabulary_expansion_makes_better_llm-based_recommender_systems/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.19993](https://arxiv.org/abs/2506.19993)  
 **代码**: [GitHub](https://github.com/HaochenZhang717/CoVE-official-Repo)  

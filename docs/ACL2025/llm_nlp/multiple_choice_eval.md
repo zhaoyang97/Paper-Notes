@@ -13,8 +13,12 @@ tags:
   - "Item Response Theory"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/multiple_choice_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which of These Best Describes Multiple Choice Evaluation with LLMs?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/multiple_choice_eval/](https://papernotes.org/ACL2025/llm_nlp/multiple_choice_eval/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14127](https://arxiv.org/abs/2502.14127)  
 **领域**: LLM 评估方法论  

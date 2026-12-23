@@ -7,8 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/oversmoothing_oversquashing_heterophily_long-range_and_more_demystifying_common_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Oversmoothing, Oversquashing, Heterophily, Long-Range, and More: Demystifying Common Beliefs in Graph Machine Learning
 
+- **网页版**: [https://papernotes.org/ICLR2026/others/oversmoothing_oversquashing_heterophily_long-range_and_more_demystifying_common_/](https://papernotes.org/ICLR2026/others/oversmoothing_oversquashing_heterophily_long-range_and_more_demystifying_common_/)
 - **会议**: ICLR2026
 - **arXiv**: [2505.15547](https://arxiv.org/abs/2505.15547)
 - **代码**: [GitHub](https://github.com/AdrianArnaiz/demystifyingGraphML)

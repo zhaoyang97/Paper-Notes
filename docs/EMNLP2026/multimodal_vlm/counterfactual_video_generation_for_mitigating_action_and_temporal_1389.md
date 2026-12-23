@@ -13,8 +13,12 @@ tags:
   - "直接偏好优化 (DPO)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/counterfactual_video_generation_for_mitigating_action_and_temporal_1389/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CounterVid: Counterfactual Video Generation for Mitigating Action and Temporal Hallucinations in Video-Language Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/counterfactual_video_generation_for_mitigating_action_and_temporal_1389/](https://papernotes.org/EMNLP2026/multimodal_vlm/counterfactual_video_generation_for_mitigating_action_and_temporal_1389/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1389/)  
 **代码**: [https://aimagelab.github.io/CounterVid](https://aimagelab.github.io/CounterVid)  

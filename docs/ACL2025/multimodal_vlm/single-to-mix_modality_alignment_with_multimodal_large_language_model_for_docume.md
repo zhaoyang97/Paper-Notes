@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/single-to-mix_modality_alignment_with_multimodal_large_language_model_for_docume/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single-to-mix Modality Alignment with Multimodal Large Language Model for Document Image Machine Translation
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/single-to-mix_modality_alignment_with_multimodal_large_language_model_for_docume/](https://papernotes.org/ACL2025/multimodal_vlm/single-to-mix_modality_alignment_with_multimodal_large_language_model_for_docume/)  
 **会议**: ACL 2025 (Main)  
 **arXiv**: [2507.07572](https://arxiv.org/abs/2507.07572)  
 **代码**: 无  

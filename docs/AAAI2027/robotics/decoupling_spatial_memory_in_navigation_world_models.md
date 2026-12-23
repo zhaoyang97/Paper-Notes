@@ -13,8 +13,12 @@ tags:
   - "跨场景泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/decoupling_spatial_memory_in_navigation_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Spatial Memory in Navigation World Models
 
+**网页版**: [https://papernotes.org/AAAI2027/robotics/decoupling_spatial_memory_in_navigation_world_models/](https://papernotes.org/AAAI2027/robotics/decoupling_spatial_memory_in_navigation_world_models/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.09794](https://arxiv.org/abs/2612.09794)  
 **代码**: [https://github.com/robotnav-bot/DS-NWM](https://github.com/robotnav-bot/DS-NWM)  

@@ -15,8 +15,12 @@ tags:
   - "悲观估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/towards_a_sharp_analysis_of_offline_policy_learning_for_f-divergence-regularized/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Sharp Analysis of Offline Policy Learning for f-Divergence-Regularized Contextual Bandits
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/towards_a_sharp_analysis_of_offline_policy_learning_for_f-divergence-regularized/](https://papernotes.org/ICLR2026/learning_theory/towards_a_sharp_analysis_of_offline_policy_learning_for_f-divergence-regularized/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ly6MB2Cfx2](https://openreview.net/forum?id=ly6MB2Cfx2)  
 **代码**: 无  

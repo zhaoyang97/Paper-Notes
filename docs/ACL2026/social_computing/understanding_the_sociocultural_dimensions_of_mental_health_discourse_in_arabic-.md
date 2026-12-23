@@ -13,8 +13,12 @@ tags:
   - "LLM 标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/understanding_the_sociocultural_dimensions_of_mental_health_discourse_in_arabic-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Sociocultural Dimensions of Mental Health Discourse in Arabic-Language X Communities
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/understanding_the_sociocultural_dimensions_of_mental_health_discourse_in_arabic-/](https://papernotes.org/ACL2026/social_computing/understanding_the_sociocultural_dimensions_of_mental_health_discourse_in_arabic-/)  
 **会议**: ACL2026  
 **arXiv**: [2606.08307](https://arxiv.org/abs/2606.08307)  
 **代码**: https://github.com/amalqahtani/arabic-x-mental-health-discourse  

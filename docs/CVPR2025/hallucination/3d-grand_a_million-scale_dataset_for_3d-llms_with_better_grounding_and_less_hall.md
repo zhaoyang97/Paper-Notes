@@ -13,8 +13,12 @@ tags:
   - "sim-to-real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/3d-grand_a_million-scale_dataset_for_3d-llms_with_better_grounding_and_less_hall/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-GRAND: A Million-Scale Dataset for 3D-LLMs with Better Grounding and Less Hallucination
 
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/3d-grand_a_million-scale_dataset_for_3d-llms_with_better_grounding_and_less_hall/](https://papernotes.org/CVPR2025/hallucination/3d-grand_a_million-scale_dataset_for_3d-llms_with_better_grounding_and_less_hall/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.05132](https://arxiv.org/abs/2406.05132)  
 **代码**: [https://3d-grand.github.io/](https://3d-grand.github.io/)  

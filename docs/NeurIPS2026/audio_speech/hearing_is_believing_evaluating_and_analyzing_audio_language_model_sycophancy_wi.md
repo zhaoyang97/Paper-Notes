@@ -13,8 +13,12 @@ tags:
   - "隐藏状态引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hearing is Believing? Evaluating and Analyzing Audio Language Model Sycophancy with SYAUDIO
 
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/](https://papernotes.org/NeurIPS2026/audio_speech/hearing_is_believing_evaluating_and_analyzing_audio_language_model_sycophancy_wi/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.23149](https://arxiv.org/abs/2601.23149)  
 **OpenReview**: [https://openreview.net/forum?id=zGOpgI7plw](https://openreview.net/forum?id=zGOpgI7plw)  

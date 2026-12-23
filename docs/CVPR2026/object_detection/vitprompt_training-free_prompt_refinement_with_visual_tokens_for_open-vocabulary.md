@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/vitprompt_training-free_prompt_refinement_with_visual_tokens_for_open-vocabulary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViTPrompt: Training-Free Prompt Refinement with Visual Tokens for Open-Vocabulary Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/vitprompt_training-free_prompt_refinement_with_visual_tokens_for_open-vocabulary/](https://papernotes.org/CVPR2026/object_detection/vitprompt_training-free_prompt_refinement_with_visual_tokens_for_open-vocabulary/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_ViTPrompt_Training-Free_Prompt_Refinement_with_Visual_Tokens_for_Open-Vocabulary_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/buerzlh/Test-timeAdaptation-for-Object-Detection (有)  

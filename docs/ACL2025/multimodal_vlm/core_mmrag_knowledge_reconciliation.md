@@ -12,8 +12,12 @@ tags:
   - "KB-VQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/core_mmrag_knowledge_reconciliation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoRe-MMRAG: Cross-Source Knowledge Reconciliation for Multimodal RAG
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/core_mmrag_knowledge_reconciliation/](https://papernotes.org/ACL2025/multimodal_vlm/core_mmrag_knowledge_reconciliation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.02544](https://arxiv.org/abs/2506.02544)  
 **代码**: [https://github.com/TyangJN/CoRe-MMRAG](https://github.com/TyangJN/CoRe-MMRAG)  

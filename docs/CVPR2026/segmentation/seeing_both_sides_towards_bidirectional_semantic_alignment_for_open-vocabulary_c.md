@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/seeing_both_sides_towards_bidirectional_semantic_alignment_for_open-vocabulary_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Both Sides: Towards Bidirectional Semantic Alignment for Open-Vocabulary Camouflaged Object Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/seeing_both_sides_towards_bidirectional_semantic_alignment_for_open-vocabulary_c/](https://papernotes.org/CVPR2026/segmentation/seeing_both_sides_towards_bidirectional_semantic_alignment_for_open-vocabulary_c/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Seeing_Both_Sides_Towards_Bidirectional_Semantic_Alignment_for_Open-Vocabulary_Camouflaged_CVPR_2026_paper.html)  
 **代码**: https://github.com/okmaybach/BaCLIP-CVPR2026  

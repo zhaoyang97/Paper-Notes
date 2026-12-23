@@ -13,8 +13,12 @@ tags:
   - "校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/beta_distribution_learning_for_reliable_roadway_crash_risk_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beta Distribution Learning for Reliable Roadway Crash Risk Assessment
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/beta_distribution_learning_for_reliable_roadway_crash_risk_a/](https://papernotes.org/AAAI2026/autonomous_driving/beta_distribution_learning_for_reliable_roadway_crash_risk_a/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.04886](https://arxiv.org/abs/2511.04886)  
 **代码**: [https://www.gb-liang.com/projects/betarisk](https://www.gb-liang.com/projects/betarisk)  

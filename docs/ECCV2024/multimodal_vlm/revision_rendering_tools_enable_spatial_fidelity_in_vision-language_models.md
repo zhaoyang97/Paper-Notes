@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REVISION: Rendering Tools Enable Spatial Fidelity in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/](https://papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.02231](https://arxiv.org/abs/2408.02231)  
 **代码**: [https://github.com/AgneetchatterjeeASU/REVISION](https://github.com/AgneetchatterjeeASU/REVISION)  

@@ -13,8 +13,12 @@ tags:
   - "Adapter漏洞"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/gradient_inversion_attacks_on_parameter-efficient_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Inversion Attacks on Parameter-Efficient Fine-Tuning
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/gradient_inversion_attacks_on_parameter-efficient_fine-tuning/](https://papernotes.org/CVPR2025/llm_safety/gradient_inversion_attacks_on_parameter-efficient_fine-tuning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.04453](https://arxiv.org/abs/2506.04453)  
 **代码**: [https://github.com/info-ucr/PEFTLeak](https://github.com/info-ucr/PEFTLeak)  

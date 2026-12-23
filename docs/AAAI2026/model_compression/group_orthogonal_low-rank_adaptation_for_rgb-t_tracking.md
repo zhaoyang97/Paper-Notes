@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/group_orthogonal_low-rank_adaptation_for_rgb-t_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group Orthogonal Low-Rank Adaptation for RGB-T Tracking
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/group_orthogonal_low-rank_adaptation_for_rgb-t_tracking/](https://papernotes.org/AAAI2026/model_compression/group_orthogonal_low-rank_adaptation_for_rgb-t_tracking/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.05359](https://arxiv.org/abs/2512.05359)  
 **代码**: [GitHub](https://github.com/MelanTech/GOLA)  

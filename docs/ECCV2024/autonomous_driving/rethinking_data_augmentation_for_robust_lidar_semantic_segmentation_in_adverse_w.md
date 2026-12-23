@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/rethinking_data_augmentation_for_robust_lidar_semantic_segmentation_in_adverse_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Data Augmentation for Robust LiDAR Semantic Segmentation in Adverse Weather
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/rethinking_data_augmentation_for_robust_lidar_semantic_segmentation_in_adverse_w/](https://papernotes.org/ECCV2024/autonomous_driving/rethinking_data_augmentation_for_robust_lidar_semantic_segmentation_in_adverse_w/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.02286](https://arxiv.org/abs/2407.02286)  
 **代码**: [有](https://github.com/engineerJPark/LiDARWeather)  

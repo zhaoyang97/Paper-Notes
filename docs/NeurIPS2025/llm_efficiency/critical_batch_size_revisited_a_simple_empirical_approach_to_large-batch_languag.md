@@ -14,8 +14,12 @@ tags:
   - "OLMo"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/critical_batch_size_revisited_a_simple_empirical_approach_to_large-batch_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critical Batch Size Revisited: A Simple Empirical Approach to Large-Batch Language Model Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/critical_batch_size_revisited_a_simple_empirical_approach_to_large-batch_languag/](https://papernotes.org/NeurIPS2025/llm_efficiency/critical_batch_size_revisited_a_simple_empirical_approach_to_large-batch_languag/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23971](https://arxiv.org/abs/2505.23971)  
 **代码**: 无  

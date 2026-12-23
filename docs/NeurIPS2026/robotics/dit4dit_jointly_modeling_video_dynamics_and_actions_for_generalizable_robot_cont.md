@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/](https://papernotes.org/NeurIPS2026/robotics/dit4dit_jointly_modeling_video_dynamics_and_actions_for_generalizable_robot_cont/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.10448](https://arxiv.org/abs/2603.10448)  
 **OpenReview**: [https://openreview.net/forum?id=KG3sjtKCP6](https://openreview.net/forum?id=KG3sjtKCP6)  

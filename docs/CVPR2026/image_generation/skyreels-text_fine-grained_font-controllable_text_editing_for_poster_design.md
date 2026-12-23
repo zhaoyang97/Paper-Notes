@@ -13,8 +13,12 @@ tags:
   - "风格-内容解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/skyreels-text_fine-grained_font-controllable_text_editing_for_poster_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkyReels-Text: Fine-Grained Font-Controllable Text Editing for Poster Design
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/skyreels-text_fine-grained_font-controllable_text_editing_for_poster_design/](https://papernotes.org/CVPR2026/image_generation/skyreels-text_fine-grained_font-controllable_text_editing_for_poster_design/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.13285](https://arxiv.org/abs/2511.13285)  
 **代码**: https://github.com/SkyworkAI/SkyReels-Text (有)  

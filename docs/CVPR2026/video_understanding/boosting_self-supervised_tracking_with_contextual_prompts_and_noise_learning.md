@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/boosting_self-supervised_tracking_with_contextual_prompts_and_noise_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Self-Supervised Tracking with Contextual Prompts and Noise Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/boosting_self-supervised_tracking_with_contextual_prompts_and_noise_learning/](https://papernotes.org/CVPR2026/video_understanding/boosting_self-supervised_tracking_with_contextual_prompts_and_noise_learning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.06092](https://arxiv.org/abs/2605.06092)  
 **代码**: 无  

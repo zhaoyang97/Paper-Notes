@@ -13,8 +13,12 @@ tags:
   - "视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/godbench_a_benchmark_for_multimodal_large_language_models_in_video_comment_art/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GODBench: A Benchmark for Multimodal Large Language Models in Video Comment Art
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/godbench_a_benchmark_for_multimodal_large_language_models_in_video_comment_art/](https://papernotes.org/ACL2025/multimodal_vlm/godbench_a_benchmark_for_multimodal_large_language_models_in_video_comment_art/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.11436](https://arxiv.org/abs/2505.11436)  
 **代码**: [https://github.com/stan-lei/GODBench-ACL2025](https://github.com/stan-lei/GODBench-ACL2025)  

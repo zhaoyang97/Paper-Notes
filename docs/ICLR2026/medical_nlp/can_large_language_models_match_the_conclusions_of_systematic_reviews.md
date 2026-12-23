@@ -14,8 +14,12 @@ tags:
   - "MedEvidence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/can_large_language_models_match_the_conclusions_of_systematic_reviews/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Large Language Models Match the Conclusions of Systematic Reviews?
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/can_large_language_models_match_the_conclusions_of_systematic_reviews/](https://papernotes.org/ICLR2026/medical_nlp/can_large_language_models_match_the_conclusions_of_systematic_reviews/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uIJyYkOgAy](https://openreview.net/forum?id=uIJyYkOgAy)  
 **代码/数据**: MedEvidence 基准（论文承诺公开）  

@@ -13,8 +13,12 @@ tags:
   - "人头跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/densemarks_learning_canonical_embeddings_for_human_heads_images_via_point_tracks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenseMarks：通过点轨迹学习人头图像的规范嵌入
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/densemarks_learning_canonical_embeddings_for_human_heads_images_via_point_tracks/](https://papernotes.org/ICLR2026/human_understanding/densemarks_learning_canonical_embeddings_for_human_heads_images_via_point_tracks/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KOvRxAMBzV](https://openreview.net/forum?id=KOvRxAMBzV)  
 **代码**: 待确认（作者称将公开 code 与 checkpoint）  

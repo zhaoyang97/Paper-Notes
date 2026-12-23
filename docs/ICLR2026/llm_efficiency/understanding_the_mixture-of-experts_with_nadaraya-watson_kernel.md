@@ -13,8 +13,12 @@ tags:
   - "Softmax替代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/understanding_the_mixture-of-experts_with_nadaraya-watson_kernel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Mixture-of-Experts with Nadaraya-Watson Kernel
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/understanding_the_mixture-of-experts_with_nadaraya-watson_kernel/](https://papernotes.org/ICLR2026/llm_efficiency/understanding_the_mixture-of-experts_with_nadaraya-watson_kernel/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NdDlqHV1md](https://openreview.net/forum?id=NdDlqHV1md)  
 **领域**: LLM效率  

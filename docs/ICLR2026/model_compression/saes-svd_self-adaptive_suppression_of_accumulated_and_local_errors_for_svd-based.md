@@ -13,8 +13,12 @@ tags:
   - "LLM压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/saes-svd_self-adaptive_suppression_of_accumulated_and_local_errors_for_svd-based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAES-SVD: Self-Adaptive Suppression of Accumulated and Local Errors for SVD-based LLM Compression
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/saes-svd_self-adaptive_suppression_of_accumulated_and_local_errors_for_svd-based/](https://papernotes.org/ICLR2026/model_compression/saes-svd_self-adaptive_suppression_of_accumulated_and_local_errors_for_svd-based/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KMAYsQO8pU](https://openreview.net/forum?id=KMAYsQO8pU)  
 **领域**: 模型压缩  

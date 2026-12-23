@@ -13,8 +13,12 @@ tags:
   - "文化依赖性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/are_they_lovers_or_friends_evaluating_llms39_social_reasoning_in_english_and_kor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are They Lovers or Friends? Evaluating LLMs' Social Reasoning in English and Korean Dialogues
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/are_they_lovers_or_friends_evaluating_llms39_social_reasoning_in_english_and_kor/](https://papernotes.org/ACL2026/llm_evaluation/are_they_lovers_or_friends_evaluating_llms39_social_reasoning_in_english_and_kor/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.19028](https://arxiv.org/abs/2510.19028)  
 **代码**: [https://github.com/rladmstn1714/SCRIPTS](https://github.com/rladmstn1714/SCRIPTS)  

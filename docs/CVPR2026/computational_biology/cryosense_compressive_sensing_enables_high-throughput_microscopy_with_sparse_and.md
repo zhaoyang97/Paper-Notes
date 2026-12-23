@@ -13,8 +13,12 @@ tags:
   - "高通量显微镜"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # cryoSENSE: Compressive Sensing Enables High-throughput Microscopy with Sparse and Generative Priors on the Protein Cryo-EM Image Manifold
 
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and/](https://papernotes.org/CVPR2026/computational_biology/cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.12931](https://arxiv.org/abs/2511.12931)  
 **代码**: [https://cryosense.github.io](https://cryosense.github.io)  

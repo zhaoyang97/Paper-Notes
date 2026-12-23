@@ -7,8 +7,12 @@ tags:
   - "优化/理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/the_butterfly_effect_neural_network_training_trajectories_are_highly_sensitive_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Butterfly Effect: Neural Network Training Trajectories Are Highly Sensitive to Initial Conditions
 
+- **网页版**: [https://papernotes.org/ICML2025/optimization/the_butterfly_effect_neural_network_training_trajectories_are_highly_sensitive_t/](https://papernotes.org/ICML2025/optimization/the_butterfly_effect_neural_network_training_trajectories_are_highly_sensitive_t/)
 - **会议**: ICML 2025
 - **arXiv**: [2506.13234](https://arxiv.org/abs/2506.13234)
 - **代码**: [gsaltintas/lmc](https://github.com/gsaltintas/lmc)

@@ -13,8 +13,12 @@ tags:
   - "推理时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/are_your_reasoning_models_reasoning_or_guessing_a_mechanistic_analysis_of_hierar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Your Reasoning Models Reasoning or Guessing? A Mechanistic Analysis of Hierarchical Reasoning Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/are_your_reasoning_models_reasoning_or_guessing_a_mechanistic_analysis_of_hierar/](https://papernotes.org/NeurIPS2026/llm_reasoning/are_your_reasoning_models_reasoning_or_guessing_a_mechanistic_analysis_of_hierar/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.10679](https://arxiv.org/abs/2601.10679)  
 **OpenReview**: [https://openreview.net/forum?id=GL0HgZuYCW](https://openreview.net/forum?id=GL0HgZuYCW)  

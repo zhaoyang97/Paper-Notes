@@ -13,8 +13,12 @@ tags:
   - "缓存复用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/kvzip_query-agnostic_kv_cache_compression_with_context_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KVzip: Query-Agnostic KV Cache Compression with Context Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/kvzip_query-agnostic_kv_cache_compression_with_context_reconstruction/](https://papernotes.org/NeurIPS2025/model_compression/kvzip_query-agnostic_kv_cache_compression_with_context_reconstruction/)  
 **会议**: NeurIPS 2025 (Oral)
 
 **arXiv**: [2505.23416](https://arxiv.org/abs/2505.23416)

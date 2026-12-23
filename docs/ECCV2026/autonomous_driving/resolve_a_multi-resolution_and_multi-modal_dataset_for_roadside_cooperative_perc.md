@@ -14,8 +14,12 @@ tags:
   - "协同感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/resolve_a_multi-resolution_and_multi-modal_dataset_for_roadside_cooperative_perc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESOLVE: A Multi-Resolution and Multi-Modal Dataset for Roadside Cooperative Perception
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/resolve_a_multi-resolution_and_multi-modal_dataset_for_roadside_cooperative_perc/](https://papernotes.org/ECCV2026/autonomous_driving/resolve_a_multi-resolution_and_multi-modal_dataset_for_roadside_cooperative_perc/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31895](https://arxiv.org/abs/2606.31895)  
 **代码**: [https://github.com/ASU-Suo-Lab/RESOLVE](https://github.com/ASU-Suo-Lab/RESOLVE)  

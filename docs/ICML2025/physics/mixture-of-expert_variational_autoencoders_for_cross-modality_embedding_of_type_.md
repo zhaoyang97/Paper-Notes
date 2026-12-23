@@ -14,8 +14,12 @@ tags:
   - "光谱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/mixture-of-expert_variational_autoencoders_for_cross-modality_embedding_of_type_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture-of-Expert Variational Autoencoders for Cross-Modality Embedding of Type Ia Supernova Data
 
+**网页版**: [https://papernotes.org/ICML2025/physics/mixture-of-expert_variational_autoencoders_for_cross-modality_embedding_of_type_/](https://papernotes.org/ICML2025/physics/mixture-of-expert_variational_autoencoders_for_cross-modality_embedding_of_type_/)  
 **会议**: ICML2025 (ML4Astro Workshop)  
 **arXiv**: [2507.16817](https://arxiv.org/abs/2507.16817)  
 **代码**: [YunyiShen/VAESNe-dev](https://github.com/YunyiShen/VAESNe-dev)  

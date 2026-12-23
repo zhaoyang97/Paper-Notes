@@ -12,8 +12,12 @@ tags:
   - "传递性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-supervised Video Copy Localization with Regional Token Representation
 
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/](https://papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 自监督学习  

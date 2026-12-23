@@ -13,8 +13,12 @@ tags:
   - "语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/small_batch_size_training_for_language_models_when_vanilla_sgd_works_and_why_gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Batch Size Training for Language Models: When Vanilla SGD Works, and Why Gradient Accumulation Is Wasteful
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/small_batch_size_training_for_language_models_when_vanilla_sgd_works_and_why_gra/](https://papernotes.org/NeurIPS2025/optimization/small_batch_size_training_for_language_models_when_vanilla_sgd_works_and_why_gra/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.07101](https://arxiv.org/abs/2507.07101)  
 **代码**: [https://github.com/martin-marek/batch-size](https://github.com/martin-marek/batch-size)  

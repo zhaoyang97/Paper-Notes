@@ -13,8 +13,12 @@ tags:
   - "三维约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/thinking_in_structures_evaluating_spatial_intelligence_in_constraint-governed_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking in Structures: Evaluating Spatial Intelligence in Constraint-Governed Spaces
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/thinking_in_structures_evaluating_spatial_intelligence_in_constraint-governed_sp/](https://papernotes.org/ICML2026/vlm_reasoning/thinking_in_structures_evaluating_spatial_intelligence_in_constraint-governed_sp/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.07864](https://arxiv.org/abs/2602.07864)  
 **代码**: https://ssi-bench.github.io  

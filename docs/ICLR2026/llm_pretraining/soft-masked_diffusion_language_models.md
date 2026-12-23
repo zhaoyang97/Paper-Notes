@@ -13,8 +13,12 @@ tags:
   - "代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/soft-masked_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft-Masked Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/soft-masked_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_pretraining/soft-masked_diffusion_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Gba02UMvrG](https://openreview.net/forum?id=Gba02UMvrG)  
 **代码**: https://github.com/IBM/soft-masked-diffusion-language-models  

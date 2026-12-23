@@ -14,8 +14,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_optimization_for_language_transfer_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Lingual Optimization for Language Transfer in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_optimization_for_language_transfer_in_large_language_models/](https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_optimization_for_language_transfer_in_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.14297](https://arxiv.org/abs/2505.14297)  
 **代码**: 无  

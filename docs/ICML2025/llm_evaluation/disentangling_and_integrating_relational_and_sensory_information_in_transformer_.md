@@ -13,8 +13,12 @@ tags:
   - "关系注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/disentangling_and_integrating_relational_and_sensory_information_in_transformer_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling and Integrating Relational and Sensory Information in Transformer Architectures
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/disentangling_and_integrating_relational_and_sensory_information_in_transformer_/](https://papernotes.org/ICML2025/llm_evaluation/disentangling_and_integrating_relational_and_sensory_information_in_transformer_/)  
 **会议**: ICML 2025  
 **arXiv**: [2405.16727](https://arxiv.org/abs/2405.16727)  
 **代码**: [https://github.com/Awni00/dual-attention](https://github.com/Awni00/dual-attention)  

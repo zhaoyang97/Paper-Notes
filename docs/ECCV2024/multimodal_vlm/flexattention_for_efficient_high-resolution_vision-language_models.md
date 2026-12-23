@@ -13,8 +13,12 @@ tags:
   - "计算效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/flexattention_for_efficient_high-resolution_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexAttention for Efficient High-Resolution Vision-Language Models
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/flexattention_for_efficient_high-resolution_vision-language_models/](https://papernotes.org/ECCV2024/multimodal_vlm/flexattention_for_efficient_high-resolution_vision-language_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.20228](https://arxiv.org/abs/2407.20228)  
 **代码**: [https://vis-www.cs.umass.edu/flexattention](https://vis-www.cs.umass.edu/flexattention)  

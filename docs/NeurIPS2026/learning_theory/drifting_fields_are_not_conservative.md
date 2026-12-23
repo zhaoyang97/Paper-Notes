@@ -13,8 +13,12 @@ tags:
   - "标量对数KDE损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Drifting Fields are not Conservative
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/](https://papernotes.org/NeurIPS2026/learning_theory/drifting_fields_are_not_conservative/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.06333](https://arxiv.org/abs/2604.06333)  
 **OpenReview**: [https://openreview.net/forum?id=8pC5fd3IzY](https://openreview.net/forum?id=8pC5fd3IzY)  

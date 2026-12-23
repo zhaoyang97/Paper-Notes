@@ -13,8 +13,12 @@ tags:
   - "思考预算分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/adaptive_thinking_large_language_models_know_when_to_think_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Thinking: Large Language Models Know When to Think in Latent Space
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/adaptive_thinking_large_language_models_know_when_to_think_in_latent_space/](https://papernotes.org/ICLR2026/llm_reasoning/adaptive_thinking_large_language_models_know_when_to_think_in_latent_space/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2i6Rp0gCq6](https://openreview.net/forum?id=2i6Rp0gCq6)  
 **领域**: LLM推理  

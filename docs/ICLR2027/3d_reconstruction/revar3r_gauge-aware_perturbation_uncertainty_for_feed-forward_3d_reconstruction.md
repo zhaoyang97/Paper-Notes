@@ -13,8 +13,12 @@ tags:
   - "扰动集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/](https://papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07883](https://arxiv.org/abs/2610.07883)  
 **OpenReview**: [https://openreview.net/forum?id=mBhT7xduiY](https://openreview.net/forum?id=mBhT7xduiY)  

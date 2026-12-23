@@ -12,8 +12,12 @@ tags:
   - "光流编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/tora_trajectory-oriented_diffusion_transformer_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tora: Trajectory-Oriented Diffusion Transformer for Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/tora_trajectory-oriented_diffusion_transformer_for_video_generation/](https://papernotes.org/CVPR2025/video_generation/tora_trajectory-oriented_diffusion_transformer_for_video_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.21705](https://arxiv.org/abs/2407.21705)  
 **代码**: [https://github.com/alibaba/Tora](https://github.com/alibaba/Tora)  

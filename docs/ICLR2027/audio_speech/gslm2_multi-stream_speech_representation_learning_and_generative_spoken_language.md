@@ -13,8 +13,12 @@ tags:
   - "语音离散单元"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GSLM2: Multi-Stream Speech Representation Learning and Generative Spoken Language Modeling
 
+**网页版**: [https://papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/](https://papernotes.org/ICLR2027/audio_speech/gslm2_multi-stream_speech_representation_learning_and_generative_spoken_language/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.01143](https://arxiv.org/abs/2611.01143)  
 **OpenReview**: [https://openreview.net/forum?id=y7pGlnqLdE](https://openreview.net/forum?id=y7pGlnqLdE)  

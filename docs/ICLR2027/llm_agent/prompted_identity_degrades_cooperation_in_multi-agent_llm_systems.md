@@ -13,8 +13,12 @@ tags:
   - "协作退化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/prompted_identity_degrades_cooperation_in_multi-agent_llm_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompted Identity Degrades Cooperation in Multi-Agent LLM Systems
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/prompted_identity_degrades_cooperation_in_multi-agent_llm_systems/](https://papernotes.org/ICLR2027/llm_agent/prompted_identity_degrades_cooperation_in_multi-agent_llm_systems/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35928](https://arxiv.org/abs/2609.35928)  
 **OpenReview**: [https://openreview.net/forum?id=O8ZotTjxRL](https://openreview.net/forum?id=O8ZotTjxRL)  

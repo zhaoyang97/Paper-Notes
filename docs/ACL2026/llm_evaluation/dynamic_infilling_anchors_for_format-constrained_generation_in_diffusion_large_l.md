@@ -13,8 +13,12 @@ tags:
   - "JSON 生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/dynamic_infilling_anchors_for_format-constrained_generation_in_diffusion_large_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Infilling Anchors for Format-Constrained Generation in Diffusion Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/dynamic_infilling_anchors_for_format-constrained_generation_in_diffusion_large_l/](https://papernotes.org/ACL2026/llm_evaluation/dynamic_infilling_anchors_for_format-constrained_generation_in_diffusion_large_l/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.04535](https://arxiv.org/abs/2606.04535)  
 **代码**: https://github.com/Westlake-AGI-Lab/DIA  

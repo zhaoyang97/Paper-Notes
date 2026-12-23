@@ -12,8 +12,12 @@ tags:
   - "双通道解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/exotic_external_vision-driven_incomplete_multi-view_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EXOTIC: External Vision-driven Incomplete Multi-view Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/others/exotic_external_vision-driven_incomplete_multi-view_classification/](https://papernotes.org/CVPR2026/others/exotic_external_vision-driven_incomplete_multi-view_classification/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_EXOTIC_External_Vision-driven_Incomplete_Multi-view_Classification_CVPR_2026_paper.html)  
 **代码**: https://github.com/sstaree/EXOTIC  

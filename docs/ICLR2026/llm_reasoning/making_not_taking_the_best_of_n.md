@@ -14,8 +14,12 @@ tags:
   - "LLM-as-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/making_not_taking_the_best_of_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making, Not Taking, the Best of N
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/making_not_taking_the_best_of_n/](https://papernotes.org/ICLR2026/llm_reasoning/making_not_taking_the_best_of_n/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oWDEbvEA97](https://openreview.net/forum?id=oWDEbvEA97)  
 **代码**: 待确认  

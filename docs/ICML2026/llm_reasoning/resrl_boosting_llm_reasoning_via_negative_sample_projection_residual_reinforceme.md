@@ -13,8 +13,12 @@ tags:
   - "Pass@k"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/resrl_boosting_llm_reasoning_via_negative_sample_projection_residual_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResRL: Boosting LLM Reasoning via Negative Sample Projection Residual Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/resrl_boosting_llm_reasoning_via_negative_sample_projection_residual_reinforceme/](https://papernotes.org/ICML2026/llm_reasoning/resrl_boosting_llm_reasoning_via_negative_sample_projection_residual_reinforceme/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00380](https://arxiv.org/abs/2605.00380)  
 **代码**: https://github.com/1229095296/ResRL.git (有)  

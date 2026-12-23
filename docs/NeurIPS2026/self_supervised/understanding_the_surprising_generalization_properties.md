@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/understanding_the_surprising_generalization_properties/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Surprising Generalization Properties of Tabular Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/understanding_the_surprising_generalization_properties/](https://papernotes.org/NeurIPS2026/self_supervised/understanding_the_surprising_generalization_properties/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.17957](https://arxiv.org/abs/2608.17957)  
 **代码**: [https://github.com/Layer6AI-Research/TabDPT](https://github.com/Layer6AI-Research/TabDPT)  

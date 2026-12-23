@@ -13,8 +13,12 @@ tags:
   - "o1 推理评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/medxpertqa_benchmarking_expert-level_medical_reasoning_and_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedXpertQA: Benchmarking Expert-Level Medical Reasoning and Understanding
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/medxpertqa_benchmarking_expert-level_medical_reasoning_and_understanding/](https://papernotes.org/ICML2025/medical_imaging/medxpertqa_benchmarking_expert-level_medical_reasoning_and_understanding/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.18362](https://arxiv.org/abs/2501.18362)  
 **代码**: [https://github.com/TsinghuaC3I/MedXpertQA](https://github.com/TsinghuaC3I/MedXpertQA)  

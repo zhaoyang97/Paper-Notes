@@ -13,8 +13,12 @@ tags:
   - "查询路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/beyond_aggregation_guiding_clients_in_heterogeneous_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Aggregation: Guiding Clients in Heterogeneous Federated Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/beyond_aggregation_guiding_clients_in_heterogeneous_federated_learning/](https://papernotes.org/ICLR2026/optimization/beyond_aggregation_guiding_clients_in_heterogeneous_federated_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RZT1ixYGk1](https://openreview.net/forum?id=RZT1ixYGk1)  
 **代码**: https://github.com/zijianwang0510/FedDRM.git  

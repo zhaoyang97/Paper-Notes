@@ -13,8 +13,12 @@ tags:
   - "意图擦除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/](https://papernotes.org/ICLR2027/llm_safety/cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.40926](https://arxiv.org/abs/2610.40926)  
 **OpenReview**: [https://openreview.net/forum?id=6hKhOvyIo8](https://openreview.net/forum?id=6hKhOvyIo8)  

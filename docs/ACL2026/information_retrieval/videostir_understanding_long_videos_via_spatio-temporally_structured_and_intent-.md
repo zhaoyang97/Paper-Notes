@@ -13,8 +13,12 @@ tags:
   - "多跳推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/videostir_understanding_long_videos_via_spatio-temporally_structured_and_intent-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoStir: Understanding Long Videos via Spatio-Temporally Structured and Intent-Aware RAG
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/videostir_understanding_long_videos_via_spatio-temporally_structured_and_intent-/](https://papernotes.org/ACL2026/information_retrieval/videostir_understanding_long_videos_via_spatio-temporally_structured_and_intent-/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05418](https://arxiv.org/abs/2604.05418)  
 **代码**: [https://github.com/RomGai/VideoStir](https://github.com/RomGai/VideoStir)  

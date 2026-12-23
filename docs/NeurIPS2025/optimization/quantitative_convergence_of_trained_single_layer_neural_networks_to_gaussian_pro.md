@@ -13,8 +13,12 @@ tags:
   - "无限宽极限"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/quantitative_convergence_of_trained_single_layer_neural_networks_to_gaussian_pro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantitative Convergence of Trained Single Layer Neural Networks to Gaussian Processes
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/quantitative_convergence_of_trained_single_layer_neural_networks_to_gaussian_pro/](https://papernotes.org/NeurIPS2025/optimization/quantitative_convergence_of_trained_single_layer_neural_networks_to_gaussian_pro/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.24544](https://arxiv.org/abs/2509.24544)  
 **代码**: 无  

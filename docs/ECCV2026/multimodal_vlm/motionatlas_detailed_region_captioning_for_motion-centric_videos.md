@@ -13,8 +13,12 @@ tags:
   - "评测 benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/motionatlas_detailed_region_captioning_for_motion-centric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionAtlas: Detailed Region Captioning for Motion-Centric Videos
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/motionatlas_detailed_region_captioning_for_motion-centric_videos/](https://papernotes.org/ECCV2026/multimodal_vlm/motionatlas_detailed_region_captioning_for_motion-centric_videos/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29531](https://arxiv.org/abs/2606.29531)  
 **代码**: [https://kagura-0001.github.io/projects/MotionAtlas](https://kagura-0001.github.io/projects/MotionAtlas) (项目页，含 benchmark / 数据 / 代码)  

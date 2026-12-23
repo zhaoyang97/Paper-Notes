@@ -12,8 +12,12 @@ tags:
   - "分子动力学模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/learning_conformational_ensembles_of_proteins_based_on_backbone_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Conformational Ensembles of Proteins Based on Backbone Geometry
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/learning_conformational_ensembles_of_proteins_based_on_backbone_geometry/](https://papernotes.org/NeurIPS2025/computational_biology/learning_conformational_ensembles_of_proteins_based_on_backbone_geometry/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.05738](https://arxiv.org/abs/2503.05738)  
 **代码**: [GitHub](https://github.com/graeter-group/bbflow)  

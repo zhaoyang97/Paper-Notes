@@ -13,8 +13,12 @@ tags:
   - "industrial inspection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/anomalyncd_towards_novel_anomaly_class_discovery_in_industrial_scenarios/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnomalyNCD: Towards Novel Anomaly Class Discovery in Industrial Scenarios
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/anomalyncd_towards_novel_anomaly_class_discovery_in_industrial_scenarios/](https://papernotes.org/CVPR2025/object_detection/anomalyncd_towards_novel_anomaly_class_discovery_in_industrial_scenarios/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.14379](https://arxiv.org/abs/2410.14379)  
 **代码**: [GitHub](https://github.com/HUST-SLOW/AnomalyNCD)  

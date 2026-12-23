@@ -12,8 +12,12 @@ tags:
   - "多遍扫描"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/intermediate_n-gramming_deterministic_and_fast_n-grams_for_large_n_and_large_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intermediate N-Gramming: Deterministic and Fast N-Grams For Large N and Large Datasets
 
+**网页版**: [https://papernotes.org/AAAI2026/others/intermediate_n-gramming_deterministic_and_fast_n-grams_for_large_n_and_large_dat/](https://papernotes.org/AAAI2026/others/intermediate_n-gramming_deterministic_and_fast_n-grams_for_large_n_and_large_dat/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14955](https://arxiv.org/abs/2511.14955)  
 **代码**: [GitHub](https://github.com/rcurtin/Intergrams)  

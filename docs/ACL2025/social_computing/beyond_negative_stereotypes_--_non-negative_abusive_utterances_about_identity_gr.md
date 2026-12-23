@@ -13,8 +13,12 @@ tags:
   - "滥用语言检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/beyond_negative_stereotypes_--_non-negative_abusive_utterances_about_identity_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Negative Stereotypes -- Non-Negative Abusive Utterances about Identity Groups and Their Semantic Variants
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/beyond_negative_stereotypes_--_non-negative_abusive_utterances_about_identity_gr/](https://papernotes.org/ACL2025/social_computing/beyond_negative_stereotypes_--_non-negative_abusive_utterances_about_identity_gr/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 其他（仇恨言论检测/计算社会语言学）  

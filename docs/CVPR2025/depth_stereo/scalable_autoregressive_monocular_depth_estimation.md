@@ -13,8 +13,12 @@ tags:
   - "模型可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/scalable_autoregressive_monocular_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Autoregressive Monocular Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/scalable_autoregressive_monocular_depth_estimation/](https://papernotes.org/CVPR2025/depth_stereo/scalable_autoregressive_monocular_depth_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.11361](https://arxiv.org/abs/2411.11361)  
 **代码**: 无  

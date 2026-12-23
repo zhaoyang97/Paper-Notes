@@ -13,8 +13,12 @@ tags:
   - "internal confidence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/query-level_uncertainty_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query-Level Uncertainty in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/query-level_uncertainty_in_large_language_models/](https://papernotes.org/ICLR2026/information_retrieval/query-level_uncertainty_in_large_language_models/)  
 **会议**: ICLR2026  
 **arXiv**: [2506.09669](https://arxiv.org/abs/2506.09669)  
 **代码**: [GitHub](https://github.com/tigerchen52/query_level_uncertainty)  

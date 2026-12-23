@@ -13,8 +13,12 @@ tags:
   - "对抗跨帧一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/sgnlf_spectralgeometric_neural_fields_for_posefre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SG-NLF: Spectral-Geometric Neural Fields for Pose-Free LiDAR View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/sgnlf_spectralgeometric_neural_fields_for_posefre/](https://papernotes.org/CVPR2026/autonomous_driving/sgnlf_spectralgeometric_neural_fields_for_posefre/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12903](https://arxiv.org/abs/2603.12903)  
 **代码**: 无  

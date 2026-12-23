@@ -13,8 +13,12 @@ tags:
   - "高风险领域生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/can_llms_write_faithfully_an_agent-based_evaluation_of_llm-generated_islamic_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Write Faithfully? An Agent-Based Evaluation of LLM-generated Islamic Content
 
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/can_llms_write_faithfully_an_agent-based_evaluation_of_llm-generated_islamic_con/](https://papernotes.org/NeurIPS2025/aigc_detection/can_llms_write_faithfully_an_agent-based_evaluation_of_llm-generated_islamic_con/)  
 **会议**: NEURIPS2025 (MusIML Workshop)  
 **arXiv**: [2510.24438](https://arxiv.org/abs/2510.24438)  
 **代码**: 待确认  

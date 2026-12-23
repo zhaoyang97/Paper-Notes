@@ -13,8 +13,12 @@ tags:
   - "evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/biore_llm_judge_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Automatic Evaluation of LLMs in Biomedical Relation Extraction via LLMs-as-the-Judge
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/biore_llm_judge_evaluation/](https://papernotes.org/ACL2025/medical_nlp/biore_llm_judge_evaluation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00777](https://arxiv.org/abs/2506.00777)  
 **代码**: [https://github.com/tahmedge/llm_judge_biomedical_re](https://github.com/tahmedge/llm_judge_biomedical_re)  

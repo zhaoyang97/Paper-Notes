@@ -14,8 +14,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/what_happens_during_the_loss_plateau_understanding_abrupt_learning_in_transforme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Happens During the Loss Plateau? Understanding Abrupt Learning in Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/what_happens_during_the_loss_plateau_understanding_abrupt_learning_in_transforme/](https://papernotes.org/NeurIPS2025/interpretability/what_happens_during_the_loss_plateau_understanding_abrupt_learning_in_transforme/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.13688](https://arxiv.org/abs/2506.13688)  
 **代码**: [github.com/pulkitgopalani/tf-loss-plateau](https://github.com/pulkitgopalani/tf-loss-plateau)  

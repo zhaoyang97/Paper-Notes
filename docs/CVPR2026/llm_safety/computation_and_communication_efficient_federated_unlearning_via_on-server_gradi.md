@@ -13,8 +13,12 @@ tags:
   - "Privacy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computation and Communication Efficient Federated Unlearning via On-server Gradient Conflict Mitigation and Expression
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/](https://papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.13795](https://arxiv.org/abs/2603.13795)  
 **代码**: 论文声明可复现但未提供公开链接  

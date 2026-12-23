@@ -14,8 +14,12 @@ tags:
   - "偏好可控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/multi-objective_large_language_model_alignment_with_hierarchical_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-objective Large Language Model Alignment with Hierarchical Experts
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/multi-objective_large_language_model_alignment_with_hierarchical_experts/](https://papernotes.org/ICLR2026/llm_alignment/multi-objective_large_language_model_alignment_with_hierarchical_experts/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UhmEdfAk46](https://openreview.net/forum?id=UhmEdfAk46)  
 **代码**: 已开源（论文中给出链接，待确认具体仓库）  

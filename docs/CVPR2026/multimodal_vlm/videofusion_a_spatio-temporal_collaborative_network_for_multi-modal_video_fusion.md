@@ -13,8 +13,12 @@ tags:
   - "视频数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/videofusion_a_spatio-temporal_collaborative_network_for_multi-modal_video_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoFusion: A Spatio-Temporal Collaborative Network for Multi-modal Video Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/videofusion_a_spatio-temporal_collaborative_network_for_multi-modal_video_fusion/](https://papernotes.org/CVPR2026/multimodal_vlm/videofusion_a_spatio-temporal_collaborative_network_for_multi-modal_video_fusion/)  
 **会议**: CVPR2026  
 **arXiv**: [2503.23359](https://arxiv.org/abs/2503.23359)  
 **代码**: [https://github.com/Linfeng-Tang/VideoFusion](https://github.com/Linfeng-Tang/VideoFusion)  

@@ -14,8 +14,12 @@ tags:
   - "credit assignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information Gain-based Policy Optimization: A Simple and Effective Approach for Multi-Turn Search Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m/](https://papernotes.org/ICLR2026/reinforcement_learning/information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/GuoqingWang1/IGPO](https://github.com/GuoqingWang1/IGPO)  
 **领域**: 强化学习 / Agentic RL / 多轮搜索智能体  

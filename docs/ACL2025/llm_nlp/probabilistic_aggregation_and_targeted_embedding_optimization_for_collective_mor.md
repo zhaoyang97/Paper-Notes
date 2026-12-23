@@ -14,8 +14,12 @@ tags:
   - "集体共识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/probabilistic_aggregation_and_targeted_embedding_optimization_for_collective_mor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Aggregation and Targeted Embedding Optimization for Collective Moral Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/probabilistic_aggregation_and_targeted_embedding_optimization_for_collective_mor/](https://papernotes.org/ACL2025/llm_nlp/probabilistic_aggregation_and_targeted_embedding_optimization_for_collective_mor/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.14625](https://arxiv.org/abs/2506.14625)  
 **作者**: Chenchen Yuan, Zheyu Zhang, Shuo Yang, Bardh Prenkaj, Gjergji Kasneci (TU Munich)  

@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/magcache_fast_video_generation_with_magnitudeaware_cache/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagCache: Fast Video Generation with Magnitude-Aware Cache
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/magcache_fast_video_generation_with_magnitudeaware_cache/](https://papernotes.org/NeurIPS2025/video_generation/magcache_fast_video_generation_with_magnitudeaware_cache/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09045](https://arxiv.org/abs/2506.09045)  
 **代码**: [https://github.com/Zehong-Ma/MagCache](https://github.com/Zehong-Ma/MagCache)  

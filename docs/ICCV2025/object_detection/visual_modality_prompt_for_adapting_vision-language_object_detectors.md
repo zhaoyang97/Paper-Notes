@@ -13,8 +13,12 @@ tags:
   - "跨模态迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/visual_modality_prompt_for_adapting_vision-language_object_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Modality Prompt for Adapting Vision-Language Object Detectors
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/visual_modality_prompt_for_adapting_vision-language_object_detectors/](https://papernotes.org/ICCV2025/object_detection/visual_modality_prompt_for_adapting_vision-language_object_detectors/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.00622](https://arxiv.org/abs/2412.00622)  
 **代码**: [GitHub](https://github.com/heitorrapela/ModPrompt)  

@@ -13,8 +13,12 @@ tags:
   - "跨模型互操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Benchmark Datasets Should Be Contamination-Resistant (Position Paper)
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/](https://papernotes.org/ICML2026/llm_safety/llm_benchmark_datasets_should_be_contamination-resistant/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.19999](https://arxiv.org/abs/2605.19999)  
 **代码**: 无（position paper）  

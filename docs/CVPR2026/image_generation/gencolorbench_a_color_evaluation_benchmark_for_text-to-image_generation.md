@@ -13,8 +13,12 @@ tags:
   - "色彩科学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/gencolorbench_a_color_evaluation_benchmark_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenColorBench: A Color Evaluation Benchmark for Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/gencolorbench_a_color_evaluation_benchmark_for_text-to-image_generation/](https://papernotes.org/CVPR2026/image_generation/gencolorbench_a_color_evaluation_benchmark_for_text-to-image_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Butt_GenColorBench_A_Color_Evaluation_Benchmark_for_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **代码**: https://moatifbutt.github.io/gencolorbench/ (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "表示平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/causal_inference/barycentric_fused_gromov-wasserstein_balancing_for_causal_inference_under_multip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Barycentric Fused Gromov-Wasserstein Balancing for Causal Inference under Multiple Treatments
 
+**网页版**: [https://papernotes.org/AAAI2027/causal_inference/barycentric_fused_gromov-wasserstein_balancing_for_causal_inference_under_multip/](https://papernotes.org/AAAI2027/causal_inference/barycentric_fused_gromov-wasserstein_balancing_for_causal_inference_under_multip/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2608.22024](https://arxiv.org/abs/2608.22024)  
 **领域**: 因果推理  

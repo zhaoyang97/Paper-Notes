@@ -13,8 +13,12 @@ tags:
   - "coarse-to-fine"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/libra-vla_achieving_learning_equilibrium_via_asynchronous_coarse-to-fine_dual-sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Libra-VLA: Achieving Learning Equilibrium via Asynchronous Coarse-to-Fine Dual-System
 
+**网页版**: [https://papernotes.org/ACL2026/robotics/libra-vla_achieving_learning_equilibrium_via_asynchronous_coarse-to-fine_dual-sy/](https://papernotes.org/ACL2026/robotics/libra-vla_achieving_learning_equilibrium_via_asynchronous_coarse-to-fine_dual-sy/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.24921](https://arxiv.org/abs/2604.24921)  
 **代码**: <https://libra-vla.github.io/>  

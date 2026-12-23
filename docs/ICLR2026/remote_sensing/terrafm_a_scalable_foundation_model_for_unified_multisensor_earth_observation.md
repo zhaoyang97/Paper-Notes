@@ -13,8 +13,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/terrafm_a_scalable_foundation_model_for_unified_multisensor_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TerraFM: A Scalable Foundation Model for Unified Multisensor Earth Observation
 
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/terrafm_a_scalable_foundation_model_for_unified_multisensor_earth_observation/](https://papernotes.org/ICLR2026/remote_sensing/terrafm_a_scalable_foundation_model_for_unified_multisensor_earth_observation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cBxuzdUDNx](https://openreview.net/forum?id=cBxuzdUDNx)  
 **代码**: https://github.com/mbzuai-oryx/TerraFM  

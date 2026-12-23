@@ -13,8 +13,12 @@ tags:
   - "weak-to-strong"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weak-to-Strong Compositional Learning from Generative Models for Language-based Object Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/](https://papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.15296](https://arxiv.org/abs/2407.15296)  
 **代码**: 未提供  

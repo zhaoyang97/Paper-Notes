@@ -13,8 +13,12 @@ tags:
   - "deformation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4Deform: Neural Surface Deformation for Robust Shape Interpolation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/](https://papernotes.org/CVPR2025/3d_understanding/4deform_neural_surface_deformation_for_robust_shape_interpolation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.20208](https://arxiv.org/abs/2502.20208)  
 **代码**: 无  

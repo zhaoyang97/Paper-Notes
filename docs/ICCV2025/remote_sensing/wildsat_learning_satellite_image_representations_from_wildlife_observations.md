@@ -13,8 +13,12 @@ tags:
   - "卫星图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/wildsat_learning_satellite_image_representations_from_wildlife_observations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildSAT: Learning Satellite Image Representations from Wildlife Observations
 
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/wildsat_learning_satellite_image_representations_from_wildlife_observations/](https://papernotes.org/ICCV2025/remote_sensing/wildsat_learning_satellite_image_representations_from_wildlife_observations/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.14428](https://arxiv.org/abs/2412.14428)  
 **代码**: [https://github.com/cvl-umass/wildsat](https://github.com/cvl-umass/wildsat)  

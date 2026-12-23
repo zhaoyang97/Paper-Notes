@@ -12,8 +12,12 @@ tags:
   - "temporal logic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/incremental_maintenance_of_datalogmtl_materialisations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incremental Maintenance of DatalogMTL Materialisations
 
+**网页版**: [https://papernotes.org/AAAI2026/others/incremental_maintenance_of_datalogmtl_materialisations/](https://papernotes.org/AAAI2026/others/incremental_maintenance_of_datalogmtl_materialisations/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.12169](https://arxiv.org/abs/2511.12169)  
 **代码**: [GitHub](https://github.com/Horizon12275/DREDmtl-for-DatalogMTL)  

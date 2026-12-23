@@ -14,8 +14,12 @@ tags:
   - "Wasserstein 收敛率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/mirror_flow_matching_with_heavy-tailed_priors_for_generative_modeling_on_convex_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mirror Flow Matching with Heavy-Tailed Priors for Generative Modeling on Convex Domains
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/mirror_flow_matching_with_heavy-tailed_priors_for_generative_modeling_on_convex_/](https://papernotes.org/ICLR2026/image_generation/mirror_flow_matching_with_heavy-tailed_priors_for_generative_modeling_on_convex_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dZKl7uc0XQ](https://openreview.net/forum?id=dZKl7uc0XQ)  
 **代码**: 补充材料提供  

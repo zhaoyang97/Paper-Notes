@@ -13,8 +13,12 @@ tags:
   - "对偶性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/projecting_assumptions_the_duality_between_sparse_autoencoders_and_concept_geome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Projecting Assumptions: The Duality Between Sparse Autoencoders and Concept Geometry
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/projecting_assumptions_the_duality_between_sparse_autoencoders_and_concept_geome/](https://papernotes.org/NeurIPS2025/optimization/projecting_assumptions_the_duality_between_sparse_autoencoders_and_concept_geome/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.01822](https://arxiv.org/abs/2503.01822)  
 **代码**: [GitHub](https://github.com/Sai-Sumedh/SaeConceptDuality-SpaDE)  

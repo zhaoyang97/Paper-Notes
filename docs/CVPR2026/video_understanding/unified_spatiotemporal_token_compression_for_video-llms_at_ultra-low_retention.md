@@ -13,8 +13,12 @@ tags:
   - "无训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/unified_spatiotemporal_token_compression_for_video-llms_at_ultra-low_retention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Spatiotemporal Token Compression for Video-LLMs at Ultra-Low Retention
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/unified_spatiotemporal_token_compression_for_video-llms_at_ultra-low_retention/](https://papernotes.org/CVPR2026/video_understanding/unified_spatiotemporal_token_compression_for_video-llms_at_ultra-low_retention/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21957](https://arxiv.org/abs/2603.21957)  
 **代码**: 无  

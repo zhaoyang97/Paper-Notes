@@ -12,8 +12,12 @@ tags:
   - "硬约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/decentralized_planning-coordination_refinement_via_exploration_of_temporary_cons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/decentralized_planning-coordination_refinement_via_exploration_of_temporary_cons/](https://papernotes.org/AAAI2027/optimization/decentralized_planning-coordination_refinement_via_exploration_of_temporary_cons/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.11549](https://arxiv.org/abs/2612.11549)  
 **领域**: 优化/理论  

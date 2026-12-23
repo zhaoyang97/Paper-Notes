@@ -13,8 +13,12 @@ tags:
   - "Deepfake Detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/deformtrace_a_deformable_state_space_model_with_relay_tokens_for_temporal_forger/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeformTrace: A Deformable State Space Model with Relay Tokens for Temporal Forgery Localization
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/deformtrace_a_deformable_state_space_model_with_relay_tokens_for_temporal_forger/](https://papernotes.org/AAAI2026/audio_speech/deformtrace_a_deformable_state_space_model_with_relay_tokens_for_temporal_forger/)  
 **会议**: AAAI2026  
 **arXiv**: [2603.04882](https://arxiv.org/abs/2603.04882)  
 **代码**: 待确认  

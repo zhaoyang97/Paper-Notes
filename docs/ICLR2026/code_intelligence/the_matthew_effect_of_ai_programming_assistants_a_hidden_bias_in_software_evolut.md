@@ -13,8 +13,12 @@ tags:
   - "训练数据偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/the_matthew_effect_of_ai_programming_assistants_a_hidden_bias_in_software_evolut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Matthew Effect of AI Programming Assistants: A Hidden Bias in Software Evolution
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/the_matthew_effect_of_ai_programming_assistants_a_hidden_bias_in_software_evolut/](https://papernotes.org/ICLR2026/code_intelligence/the_matthew_effect_of_ai_programming_assistants_a_hidden_bias_in_software_evolut/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QjkJdcbSDe](https://openreview.net/forum?id=QjkJdcbSDe)  
 **代码**: 无  

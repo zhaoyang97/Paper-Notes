@@ -13,8 +13,12 @@ tags:
   - "双域评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/breaking_the_continuum_discrete_distribution_learning_for_structural_mri_reconst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Continuum: Discrete Distribution Learning for Structural MRI Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/breaking_the_continuum_discrete_distribution_learning_for_structural_mri_reconst/](https://papernotes.org/CVPR2026/medical_imaging/breaking_the_continuum_discrete_distribution_learning_for_structural_mri_reconst/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Breaking_the_Continuum_Discrete_Distribution_Learning_for_Structural_MRI_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://kincin.github.io/DiCoS/ （项目页）  

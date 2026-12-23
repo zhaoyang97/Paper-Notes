@@ -13,8 +13,12 @@ tags:
   - "跨传感器蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4D Contrastive Superflows are Dense 3D Representation Learners
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/](https://papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.06190](https://arxiv.org/abs/2407.06190)  
 **代码**: [https://github.com/Xiangxu-0103/SuperFlow](https://github.com/Xiangxu-0103/SuperFlow)  

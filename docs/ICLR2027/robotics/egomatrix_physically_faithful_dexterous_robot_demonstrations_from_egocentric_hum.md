@@ -13,8 +13,12 @@ tags:
   - "机器人示教合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/egomatrix_physically_faithful_dexterous_robot_demonstrations_from_egocentric_hum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoMatrix: Physically Faithful Dexterous Robot Demonstrations from Egocentric Human Videos
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/egomatrix_physically_faithful_dexterous_robot_demonstrations_from_egocentric_hum/](https://papernotes.org/ICLR2027/robotics/egomatrix_physically_faithful_dexterous_robot_demonstrations_from_egocentric_hum/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.18822](https://arxiv.org/abs/2610.18822)  
 **OpenReview**: [https://openreview.net/forum?id=YNP2cX7hVN](https://openreview.net/forum?id=YNP2cX7hVN)  

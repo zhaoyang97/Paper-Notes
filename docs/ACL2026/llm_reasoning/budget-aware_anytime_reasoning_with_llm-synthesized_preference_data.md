@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/budget-aware_anytime_reasoning_with_llm-synthesized_preference_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Budget-Aware Anytime Reasoning with LLM-Synthesized Preference Data
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/budget-aware_anytime_reasoning_with_llm-synthesized_preference_data/](https://papernotes.org/ACL2026/llm_reasoning/budget-aware_anytime_reasoning_with_llm-synthesized_preference_data/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.11038](https://arxiv.org/abs/2601.11038)  
 **代码**: 无  

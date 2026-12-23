@@ -13,8 +13,12 @@ tags:
   - "功能组件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/agentswift_efficient_llm_agent_design_via_value-guided_hierarchical_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentSwift: Efficient LLM Agent Design via Value-guided Hierarchical Search
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/agentswift_efficient_llm_agent_design_via_value-guided_hierarchical_search/](https://papernotes.org/AAAI2026/llm_agent/agentswift_efficient_llm_agent_design_via_value-guided_hierarchical_search/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.06017](https://arxiv.org/abs/2506.06017)  
 **代码**: [https://github.com/Ericccc02/AgentSwift](https://github.com/Ericccc02/AgentSwift)  

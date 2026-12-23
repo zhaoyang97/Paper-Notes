@@ -13,8 +13,12 @@ tags:
   - "变分自编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/vision-language_embodiment_for_monocular_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Embodiment for Monocular Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/vision-language_embodiment_for_monocular_depth_estimation/](https://papernotes.org/CVPR2025/depth_stereo/vision-language_embodiment_for_monocular_depth_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16535](https://arxiv.org/abs/2503.16535)  
 **代码**: 无  

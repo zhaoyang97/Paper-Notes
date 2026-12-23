@@ -13,8 +13,12 @@ tags:
   - "绿色AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/brevity_is_the_soul_of_sustainability_characterizing_llm_response_lengths/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brevity is the soul of sustainability: Characterizing LLM response lengths
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/brevity_is_the_soul_of_sustainability_characterizing_llm_response_lengths/](https://papernotes.org/ACL2025/llm_nlp/brevity_is_the_soul_of_sustainability_characterizing_llm_response_lengths/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.08686](https://arxiv.org/abs/2506.08686)  
 **代码**: [https://github.com/sohampoddar26/LLM-brevity](https://github.com/sohampoddar26/LLM-brevity)  

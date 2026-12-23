@@ -13,8 +13,12 @@ tags:
   - "社会测量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/the_proxy_presumption_from_semantic_embeddings_to_valid_social_measures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Proxy Presumption: From Semantic Embeddings to Valid Social Measures
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/the_proxy_presumption_from_semantic_embeddings_to_valid_social_measures/](https://papernotes.org/ACL2026/social_computing/the_proxy_presumption_from_semantic_embeddings_to_valid_social_measures/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.07409](https://arxiv.org/abs/2605.07409)  
 **代码**: 无  

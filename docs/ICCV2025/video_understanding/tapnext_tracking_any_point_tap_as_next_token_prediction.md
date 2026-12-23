@@ -13,8 +13,12 @@ tags:
   - "TAP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/tapnext_tracking_any_point_tap_as_next_token_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAPNext: Tracking Any Point (TAP) as Next Token Prediction
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/tapnext_tracking_any_point_tap_as_next_token_prediction/](https://papernotes.org/ICCV2025/video_understanding/tapnext_tracking_any_point_tap_as_next_token_prediction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.05579](https://arxiv.org/abs/2504.05579)  
 **代码**: [https://tap-next.github.io/](https://tap-next.github.io/)  

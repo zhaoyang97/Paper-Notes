@@ -13,8 +13,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Test-taking to Cognitive Scaffolding: A Pedagogical Diagnostic Benchmark for LLMs on English Standardized Tests
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/](https://papernotes.org/EMNLP2026/llm_evaluation/from_test_taking_to_cognitive_scaffolding_a_pedagogical_diagnostic_benchmark_for/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.149/)  
 **领域**: LLM 评测  

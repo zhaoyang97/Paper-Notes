@@ -13,8 +13,12 @@ tags:
   - "MLLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/vir-bench_evaluating_geospatial_and_temporal_understanding_of_mllms_via_travel_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIR-Bench: Evaluating Geospatial and Temporal Understanding of MLLMs via Travel Video Itinerary Reconstruction
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/vir-bench_evaluating_geospatial_and_temporal_understanding_of_mllms_via_travel_v/](https://papernotes.org/AAAI2026/multimodal_vlm/vir-bench_evaluating_geospatial_and_temporal_understanding_of_mllms_via_travel_v/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.19002](https://arxiv.org/abs/2509.19002)  
 **代码**: [https://github.com/nlp-waseda/VIR-Bench](https://github.com/nlp-waseda/VIR-Bench)  

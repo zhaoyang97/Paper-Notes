@@ -13,8 +13,12 @@ tags:
   - "位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with Attention Causal Decoding
 
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_/](https://papernotes.org/CVPR2025/hallucination/seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.16652](https://arxiv.org/abs/2505.16652)  
 **代码**: [https://mllms-farsight.github.io/](https://mllms-farsight.github.io/)  

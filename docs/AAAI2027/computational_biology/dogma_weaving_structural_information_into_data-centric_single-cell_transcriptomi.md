@@ -13,8 +13,12 @@ tags:
   - "后验不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DOGMA: Weaving Structural Information into Data-centric Single-cell Transcriptomics Analysis
 
+**网页版**: [https://papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/](https://papernotes.org/AAAI2027/computational_biology/dogma_weaving_structural_information_into_data-centric_single-cell_transcriptomi/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2602.01839](https://arxiv.org/abs/2602.01839)  
 **代码**: [https://github.com/starrynight517/DOGMA](https://github.com/starrynight517/DOGMA)  

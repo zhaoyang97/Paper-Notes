@@ -13,8 +13,12 @@ tags:
   - "点云分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fast_estimation_of_wasserstein_distances_via_regression_on_sliced_wasserstein_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Estimation of Wasserstein Distances via Regression on Sliced Wasserstein Distances
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fast_estimation_of_wasserstein_distances_via_regression_on_sliced_wasserstein_di/](https://papernotes.org/ICLR2026/optimization/fast_estimation_of_wasserstein_distances_via_regression_on_sliced_wasserstein_di/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.20508](https://arxiv.org/abs/2509.20508)  
 **代码**: [有](https://github.com/hainn2803/Regression-Wasserstein)  

@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/q-bench-video_benchmark_the_video_quality_understanding_of_lmms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-Bench-Video: Benchmark the Video Quality Understanding of LMMs
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/q-bench-video_benchmark_the_video_quality_understanding_of_lmms/](https://papernotes.org/CVPR2025/video_understanding/q-bench-video_benchmark_the_video_quality_understanding_of_lmms/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.20063](https://arxiv.org/abs/2409.20063)  
 **代码**: [https://github.com/Q-Future/Q-Bench-Video](https://github.com/Q-Future/Q-Bench-Video)  

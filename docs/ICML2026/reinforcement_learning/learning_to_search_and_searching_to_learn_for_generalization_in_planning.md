@@ -13,8 +13,12 @@ tags:
   - "零样本规模泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_search_and_searching_to_learn_for_generalization_in_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Search and Searching to Learn for Generalization in Planning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/learning_to_search_and_searching_to_learn_for_generalization_in_planning/](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_search_and_searching_to_learn_for_generalization_in_planning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25720](https://arxiv.org/abs/2605.25720)  
 **代码**: https://github.com/maichmueller/generalized-search-for-planning  

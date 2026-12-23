@@ -13,8 +13,12 @@ tags:
   - "分布外偏好"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/robust_preference_alignment_via_directional_neighborhood_consensus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Preference Alignment via Directional Neighborhood Consensus
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/robust_preference_alignment_via_directional_neighborhood_consensus/](https://papernotes.org/ICLR2026/llm_alignment/robust_preference_alignment_via_directional_neighborhood_consensus/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.20498](https://arxiv.org/abs/2510.20498)  
 **代码**: [rcmao/robust-preference-alignment](https://github.com/rcmao/robust-preference-alignment)  

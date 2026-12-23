@@ -5,8 +5,12 @@ date: 2026-10-30
 tags: [LLM Agent, Forecasting, Test-Time Adaptation, World Model, Benchmark]
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FutureSim: Replaying World Events to Evaluate Adaptive Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/](https://papernotes.org/NeurIPS2026/llm_agent/futuresim_replaying_world_events_to_evaluate_adaptive_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15188](https://arxiv.org/abs/2605.15188)  
 **OpenReview**: [https://openreview.net/forum?id=VBt2tCcXYT](https://openreview.net/forum?id=VBt2tCcXYT)  

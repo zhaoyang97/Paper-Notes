@@ -15,8 +15,12 @@ tags:
   - "信息论阈值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/price_of_quality_sufficient_conditions_for_sparse_recovery_using_mixed-quality_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Price of Quality: Sufficient Conditions for Sparse Recovery using Mixed-Quality Data
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/price_of_quality_sufficient_conditions_for_sparse_recovery_using_mixed-quality_d/](https://papernotes.org/ICLR2026/learning_theory/price_of_quality_sufficient_conditions_for_sparse_recovery_using_mixed-quality_d/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1PIfB5w05x](https://openreview.net/forum?id=1PIfB5w05x)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/slimmable_nam_neural_amp_models_with_adjustable_runtime_computational_cost/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Slimmable NAM: Neural Amp Models with Adjustable Runtime Computational Cost
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/slimmable_nam_neural_amp_models_with_adjustable_runtime_computational_cost/](https://papernotes.org/NeurIPS2025/audio_speech/slimmable_nam_neural_amp_models_with_adjustable_runtime_computational_cost/)  
 **会议**: NeurIPS 2025 (AI for Music Workshop)  
 **arXiv**: [2511.07470](https://arxiv.org/abs/2511.07470)  
 **代码**: [有](https://github.com/sdatkinson/neural-amp-modeler)  

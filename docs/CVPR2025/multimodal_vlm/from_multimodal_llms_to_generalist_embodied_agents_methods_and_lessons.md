@@ -13,8 +13,12 @@ tags:
   - "动作分词器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/from_multimodal_llms_to_generalist_embodied_agents_methods_and_lessons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Multimodal LLMs to Generalist Embodied Agents: Methods and Lessons
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/from_multimodal_llms_to_generalist_embodied_agents_methods_and_lessons/](https://papernotes.org/CVPR2025/multimodal_vlm/from_multimodal_llms_to_generalist_embodied_agents_methods_and_lessons/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.08442](https://arxiv.org/abs/2412.08442)  
 **代码**: 待开源 (Apple)  

@@ -13,8 +13,12 @@ tags:
   - "跨模态联合训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/mm-act_learn_from_multimodal_parallel_generation_to_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-ACT: Learn from Multimodal Parallel Generation to Act
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/mm-act_learn_from_multimodal_parallel_generation_to_act/](https://papernotes.org/CVPR2026/robotics/mm-act_learn_from_multimodal_parallel_generation_to_act/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_MM-ACT_Learn_from_Multimodal_Parallel_Generation_to_Act_CVPR_2026_paper.html)  
 **代码**: 有（https://github.com/HHYHRHY/MM-ACT）  

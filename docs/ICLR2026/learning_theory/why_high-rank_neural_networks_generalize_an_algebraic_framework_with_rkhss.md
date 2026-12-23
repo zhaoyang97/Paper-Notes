@@ -14,8 +14,12 @@ tags:
   - "群表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 为什么高秩神经网络也能泛化？：基于 RKHS 的代数框架
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss/](https://papernotes.org/ICLR2026/learning_theory/why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nCE7Sli461](https://openreview.net/forum?id=nCE7Sli461)  
 **领域**: 学习理论 / 泛化理论  

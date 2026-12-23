@@ -13,8 +13,12 @@ tags:
   - "候选片段精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/hitea_hierarchical_temporal_alignment_for_training-free_long-video_temporal_grou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiTeA: Hierarchical Temporal Alignment for Training-Free Long-Video Temporal Grounding
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/hitea_hierarchical_temporal_alignment_for_training-free_long-video_temporal_grou/](https://papernotes.org/ICLR2026/video_understanding/hitea_hierarchical_temporal_alignment_for_training-free_long-video_temporal_grou/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vIecIscDJf](https://openreview.net/forum?id=vIecIscDJf)  
 **代码**: https://github.com/camellia517/HiTea  

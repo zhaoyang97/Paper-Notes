@@ -13,8 +13,12 @@ tags:
   - "大模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/adaptive_nonlinear_compression_for_large_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Nonlinear Compression for Large Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/adaptive_nonlinear_compression_for_large_foundation_models/](https://papernotes.org/ICLR2026/model_compression/adaptive_nonlinear_compression_for_large_foundation_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=p66qXIp5jv](https://openreview.net/forum?id=p66qXIp5jv)  
 **代码**: [https://github.com/Liang08/NLA](https://github.com/Liang08/NLA)  

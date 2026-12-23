@@ -13,8 +13,12 @@ tags:
   - "数据高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/lc-qat_data-efficient_2-bit_qat_for_llms_via_linear-constrained_vector_quantizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LC-QAT: Data-Efficient 2-Bit QAT for LLMs via Linear-Constrained Vector Quantization
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/lc-qat_data-efficient_2-bit_qat_for_llms_via_linear-constrained_vector_quantizat/](https://papernotes.org/ICML2026/model_compression/lc-qat_data-efficient_2-bit_qat_for_llms_via_linear-constrained_vector_quantizat/)  
 **会议**: ICML2026  
 **arXiv**: [2606.10531](https://arxiv.org/abs/2606.10531)  
 **代码**: 待确认  

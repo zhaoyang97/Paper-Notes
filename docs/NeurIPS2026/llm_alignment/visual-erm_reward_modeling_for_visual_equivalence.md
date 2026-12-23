@@ -13,8 +13,12 @@ tags:
   - "测试时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual-ERM: Reward Modeling for Visual Equivalence
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/](https://papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.13224](https://arxiv.org/abs/2603.13224)  
 **OpenReview**: [https://openreview.net/forum?id=eAUzimU47c](https://openreview.net/forum?id=eAUzimU47c)  

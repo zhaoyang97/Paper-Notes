@@ -14,8 +14,12 @@ tags:
   - "rule-based evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf/](https://papernotes.org/ICLR2026/llm_agent/openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.06134](https://arxiv.org/abs/2507.06134)  
 **代码**: [GitHub](https://github.com/Open-Agent-Safety/OpenAgentSafety)  

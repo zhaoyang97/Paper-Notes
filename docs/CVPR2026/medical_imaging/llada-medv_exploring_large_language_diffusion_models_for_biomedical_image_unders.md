@@ -13,8 +13,12 @@ tags:
   - "响应长度可控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/llada-medv_exploring_large_language_diffusion_models_for_biomedical_image_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaDA-MedV: Exploring Large Language Diffusion Models for Biomedical Image Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/llada-medv_exploring_large_language_diffusion_models_for_biomedical_image_unders/](https://papernotes.org/CVPR2026/medical_imaging/llada-medv_exploring_large_language_diffusion_models_for_biomedical_image_unders/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_LLaDA-MedV_Exploring_Large_Language_Diffusion_Models_for_Biomedical_Image_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/LLM-VLM-GSL/LLaDA-MedV  

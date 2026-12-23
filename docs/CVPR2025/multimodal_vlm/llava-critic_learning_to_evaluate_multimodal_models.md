@@ -13,8 +13,12 @@ tags:
   - "奖励信号"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/llava-critic_learning_to_evaluate_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaVA-Critic: Learning to Evaluate Multimodal Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/llava-critic_learning_to_evaluate_multimodal_models/](https://papernotes.org/CVPR2025/multimodal_vlm/llava-critic_learning_to_evaluate_multimodal_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.02712](https://arxiv.org/abs/2410.02712)  
 **代码**: [https://github.com/LLaVA-VL/LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT)  

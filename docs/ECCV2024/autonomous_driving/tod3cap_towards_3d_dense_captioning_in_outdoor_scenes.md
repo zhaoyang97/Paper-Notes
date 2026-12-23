@@ -13,8 +13,12 @@ tags:
   - "LLaMA-Adapter"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TOD³Cap: Towards 3D Dense Captioning in Outdoor Scenes
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/](https://papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.19589](https://arxiv.org/abs/2403.19589)  
 **代码**: [https://github.com/jxbbb/TOD3Cap](https://github.com/jxbbb/TOD3Cap)  

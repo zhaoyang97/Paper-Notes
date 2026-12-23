@@ -13,8 +13,12 @@ tags:
   - "概念层级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/constructing_interpretable_features_from_compositional_neuron_groups/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constructing Interpretable Features from Compositional Neuron Groups
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/constructing_interpretable_features_from_compositional_neuron_groups/](https://papernotes.org/ACL2026/interpretability/constructing_interpretable_features_from_compositional_neuron_groups/)  
 **会议**: ACL 2026  
 **arXiv**: [2506.10920](https://arxiv.org/abs/2506.10920)  
 **代码**: <https://github.com/ordavid-s/snmf-mlp-decomposition>  

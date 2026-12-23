@@ -12,8 +12,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/pararevsnn_a_parallel_reversible_spiking_neural_network_for_efficient_training_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParaRevSNN: A Parallel Reversible Spiking Neural Network for Efficient Training and Inference
 
+**网页版**: [https://papernotes.org/AAAI2026/others/pararevsnn_a_parallel_reversible_spiking_neural_network_for_efficient_training_a/](https://papernotes.org/AAAI2026/others/pararevsnn_a_parallel_reversible_spiking_neural_network_for_efficient_training_a/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.01223](https://arxiv.org/abs/2508.01223)  
 **代码**: 无  

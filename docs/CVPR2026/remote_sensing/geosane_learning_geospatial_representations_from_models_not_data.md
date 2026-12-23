@@ -13,8 +13,12 @@ tags:
   - "隐空间采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/geosane_learning_geospatial_representations_from_models_not_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoSANE: Learning Geospatial Representations from Models, Not Data
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/geosane_learning_geospatial_representations_from_models_not_data/](https://papernotes.org/CVPR2026/remote_sensing/geosane_learning_geospatial_representations_from_models_not_data/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hanna_GeoSANE_Learning_Geospatial_Representations_from_Models_Not_Data_CVPR_2026_paper.html)  
 **代码**: https://hsg-aiml.github.io/GeoSANE/  

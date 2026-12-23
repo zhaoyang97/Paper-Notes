@@ -12,8 +12,12 @@ tags:
   - "混合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/hybrid-balance_gflownet_for_solving_vehicle_routing_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid-Balance GFlowNet for Solving Vehicle Routing Problems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/hybrid-balance_gflownet_for_solving_vehicle_routing_problems/](https://papernotes.org/NeurIPS2025/others/hybrid-balance_gflownet_for_solving_vehicle_routing_problems/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04792](https://arxiv.org/abs/2510.04792)  
 **代码**: [GitHub](https://github.com/ZHANG-NI/HBG)  

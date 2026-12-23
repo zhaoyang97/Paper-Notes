@@ -13,8 +13,12 @@ tags:
   - "DPT 多任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/worldreel_4d_video_generation_with_consistent_geometry_and_motion_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldReel: 4D Video Generation with Consistent Geometry and Motion Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/worldreel_4d_video_generation_with_consistent_geometry_and_motion_modeling/](https://papernotes.org/CVPR2026/video_generation/worldreel_4d_video_generation_with_consistent_geometry_and_motion_modeling/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_WorldReel_4D_Video_Generation_with_Consistent_Geometry_and_Motion_Modeling_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://bshfang.github.io/worldreel/ ）  

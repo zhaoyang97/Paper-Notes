@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/splitflow_flow_decomposition_for_inversion-free_text-to-image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplitFlow: Flow Decomposition for Inversion-Free Text-to-Image Editing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/splitflow_flow_decomposition_for_inversion-free_text-to-image_editing/](https://papernotes.org/NeurIPS2025/image_generation/splitflow_flow_decomposition_for_inversion-free_text-to-image_editing/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25970](https://arxiv.org/abs/2510.25970)  
 **代码**: [https://github.com/Harvard-AI-and-Robotics-Lab/SplitFlow](https://github.com/Harvard-AI-and-Robotics-Lab/SplitFlow)  

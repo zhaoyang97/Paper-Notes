@@ -13,8 +13,12 @@ tags:
   - "DAPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/diversifying_rlvr_rollouts_via_first-token_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversifying RLVR Rollouts via First-Token Exploration
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/diversifying_rlvr_rollouts_via_first-token_exploration/](https://papernotes.org/ICLR2027/llm_reasoning/diversifying_rlvr_rollouts_via_first-token_exploration/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.28295](https://arxiv.org/abs/2605.28295)  
 **OpenReview**: [https://openreview.net/forum?id=4H7FrE66De](https://openreview.net/forum?id=4H7FrE66De)  

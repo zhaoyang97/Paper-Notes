@@ -13,8 +13,12 @@ tags:
   - "训练课程调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond On-Policy vs. Off-Policy: At What Level Should LLM Agent Distillation Follow the Student?
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/](https://papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31918](https://arxiv.org/abs/2610.31918)  
 **OpenReview**: [https://openreview.net/forum?id=gJbDXyh1pV](https://openreview.net/forum?id=gJbDXyh1pV)  

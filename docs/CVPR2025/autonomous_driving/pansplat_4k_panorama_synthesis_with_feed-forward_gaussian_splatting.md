@@ -13,8 +13,12 @@ tags:
   - "球面表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/pansplat_4k_panorama_synthesis_with_feed-forward_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanSplat: 4K Panorama Synthesis with Feed-Forward Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/pansplat_4k_panorama_synthesis_with_feed-forward_gaussian_splatting/](https://papernotes.org/CVPR2025/autonomous_driving/pansplat_4k_panorama_synthesis_with_feed-forward_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.12096](https://arxiv.org/abs/2412.12096)  
 **代码**: [https://github.com/chengzhag/PanSplat](https://github.com/chengzhag/PanSplat)  

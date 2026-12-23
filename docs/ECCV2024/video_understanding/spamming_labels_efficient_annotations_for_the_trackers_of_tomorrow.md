@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/spamming_labels_efficient_annotations_for_the_trackers_of_tomorrow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPAMming Labels: Efficient Annotations for the Trackers of Tomorrow
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/spamming_labels_efficient_annotations_for_the_trackers_of_tomorrow/](https://papernotes.org/ECCV2024/video_understanding/spamming_labels_efficient_annotations_for_the_trackers_of_tomorrow/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.11426](https://arxiv.org/abs/2404.11426)  
 **代码**: [https://research.nvidia.com/labs/dvl/projects/spam](https://research.nvidia.com/labs/dvl/projects/spam)  

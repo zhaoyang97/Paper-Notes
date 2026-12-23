@@ -13,8 +13,12 @@ tags:
   - "无需训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/unseen_visual_anomaly_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unseen Visual Anomaly Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/unseen_visual_anomaly_generation/](https://papernotes.org/CVPR2025/object_detection/unseen_visual_anomaly_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.01078](https://arxiv.org/abs/2406.01078)  
 **代码**: [GitHub](https://hansunhayden.github.io/AnomalyAny.github.io/)  

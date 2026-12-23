@@ -13,8 +13,12 @@ tags:
   - "AdamW"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/power_lines_scaling_laws_for_weight_decay_and_batch_size_in_llm_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Power Lines: Scaling Laws for Weight Decay and Batch Size in LLM Pre-training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/power_lines_scaling_laws_for_weight_decay_and_batch_size_in_llm_pre-training/](https://papernotes.org/NeurIPS2025/llm_pretraining/power_lines_scaling_laws_for_weight_decay_and_batch_size_in_llm_pre-training/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13738](https://arxiv.org/abs/2505.13738)  
 **代码**: 待确认  

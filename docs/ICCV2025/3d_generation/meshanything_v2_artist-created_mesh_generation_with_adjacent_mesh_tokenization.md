@@ -13,8 +13,12 @@ tags:
   - "Artist-Created Mesh"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/meshanything_v2_artist-created_mesh_generation_with_adjacent_mesh_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshAnything V2: Artist-Created Mesh Generation with Adjacent Mesh Tokenization
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/meshanything_v2_artist-created_mesh_generation_with_adjacent_mesh_tokenization/](https://papernotes.org/ICCV2025/3d_generation/meshanything_v2_artist-created_mesh_generation_with_adjacent_mesh_tokenization/)  
 **会议**: ICCV 2025  
 **arXiv**: [2408.02555](https://arxiv.org/abs/2408.02555)  
 **代码**: [https://buaacyw.github.io/meshanything-v2/](https://buaacyw.github.io/meshanything-v2/)  

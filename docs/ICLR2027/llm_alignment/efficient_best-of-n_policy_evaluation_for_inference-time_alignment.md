@@ -13,8 +13,12 @@ tags:
   - "奖励过度优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/efficient_best-of-n_policy_evaluation_for_inference-time_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Best-of-N Policy Evaluation for Inference-Time Alignment
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/efficient_best-of-n_policy_evaluation_for_inference-time_alignment/](https://papernotes.org/ICLR2027/llm_alignment/efficient_best-of-n_policy_evaluation_for_inference-time_alignment/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.09250](https://arxiv.org/abs/2610.09250)  
 **OpenReview**: [https://openreview.net/forum?id=S2wu8zXYWH](https://openreview.net/forum?id=S2wu8zXYWH)  

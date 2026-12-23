@@ -13,8 +13,12 @@ tags:
   - "语义补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/proood_prototype-guided_out-of-distribution_3d_occupancy_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProOOD: Prototype-Guided Out-of-Distribution 3D Occupancy Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/proood_prototype-guided_out-of-distribution_3d_occupancy_prediction/](https://papernotes.org/CVPR2026/autonomous_driving/proood_prototype-guided_out-of-distribution_3d_occupancy_prediction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.01081](https://arxiv.org/abs/2604.01081)  
 **代码**: [https://github.com/7uHeng/ProOOD](https://github.com/7uHeng/ProOOD)  

@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/realfred_an_embodied_instruction_following_benchmark_in_photo-realistic_environm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReALFRED: An Embodied Instruction Following Benchmark in Photo-Realistic Environments
 
+**网页版**: [https://papernotes.org/ECCV2024/robotics/realfred_an_embodied_instruction_following_benchmark_in_photo-realistic_environm/](https://papernotes.org/ECCV2024/robotics/realfred_an_embodied_instruction_following_benchmark_in_photo-realistic_environm/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.18550](https://arxiv.org/abs/2407.18550)  
 **代码**: [GitHub](https://github.com/snumprlab/realfred)  

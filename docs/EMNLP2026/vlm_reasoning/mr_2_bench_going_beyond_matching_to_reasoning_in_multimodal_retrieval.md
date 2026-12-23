@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/vlm_reasoning/mr_2_bench_going_beyond_matching_to_reasoning_in_multimodal_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MR^2-Bench: Going Beyond Matching to Reasoning in Multimodal Retrieval
 
+**网页版**: [https://papernotes.org/EMNLP2026/vlm_reasoning/mr_2_bench_going_beyond_matching_to_reasoning_in_multimodal_retrieval/](https://papernotes.org/EMNLP2026/vlm_reasoning/mr_2_bench_going_beyond_matching_to_reasoning_in_multimodal_retrieval/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.538/)  
 **领域**: VLM 多模态推理  

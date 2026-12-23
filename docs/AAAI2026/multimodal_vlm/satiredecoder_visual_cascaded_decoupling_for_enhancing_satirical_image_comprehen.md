@@ -13,8 +13,12 @@ tags:
   - "幻觉缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/satiredecoder_visual_cascaded_decoupling_for_enhancing_satirical_image_comprehen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SatireDecoder: Visual Cascaded Decoupling for Enhancing Satirical Image Comprehension
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/satiredecoder_visual_cascaded_decoupling_for_enhancing_satirical_image_comprehen/](https://papernotes.org/AAAI2026/multimodal_vlm/satiredecoder_visual_cascaded_decoupling_for_enhancing_satirical_image_comprehen/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.00582](https://arxiv.org/abs/2512.00582)  
 **代码**: 无  

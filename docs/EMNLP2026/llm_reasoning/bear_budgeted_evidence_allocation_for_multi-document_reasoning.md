@@ -13,8 +13,12 @@ tags:
   - "双路探索与恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEAR: Budgeted Evidence Allocation for Multi-Document Reasoning
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/](https://papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1348/)  
 **领域**: LLM推理  

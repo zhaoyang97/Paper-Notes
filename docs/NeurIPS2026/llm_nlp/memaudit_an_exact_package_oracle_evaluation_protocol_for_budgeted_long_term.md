@@ -13,8 +13,12 @@ tags:
   - "存储预算优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/memaudit_an_exact_package_oracle_evaluation_protocol_for_budgeted_long_term/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemAudit: An Exact Package-Oracle Evaluation Protocol for Budgeted Long-Term LLM Memory Writing
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/memaudit_an_exact_package_oracle_evaluation_protocol_for_budgeted_long_term/](https://papernotes.org/NeurIPS2026/llm_nlp/memaudit_an_exact_package_oracle_evaluation_protocol_for_budgeted_long_term/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.02199](https://arxiv.org/abs/2605.02199)  
 **代码**: [https://github.com/purdue-memaudit/memaudit](https://github.com/purdue-memaudit/memaudit)  

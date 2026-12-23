@@ -13,8 +13,12 @@ tags:
   - "EMD域漂移检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/anatomical_domain_shifts_test-time_heterogeneous_adaptation_for_3d_human_pose_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anatomical Domain Shifts: Test-time Heterogeneous Adaptation for 3D Human Pose Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/anatomical_domain_shifts_test-time_heterogeneous_adaptation_for_3d_human_pose_pr/](https://papernotes.org/CVPR2026/human_understanding/anatomical_domain_shifts_test-time_heterogeneous_adaptation_for_3d_human_pose_pr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_Anatomical_Domain_Shifts_Test-time_Heterogeneous_Adaptation_for_3D_Human_Pose_CVPR_2026_paper.html)  
 **代码**: 未公开  

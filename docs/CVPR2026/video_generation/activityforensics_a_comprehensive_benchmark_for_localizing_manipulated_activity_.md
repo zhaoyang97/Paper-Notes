@@ -13,8 +13,12 @@ tags:
   - "视频取证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/activityforensics_a_comprehensive_benchmark_for_localizing_manipulated_activity_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActivityForensics: A Comprehensive Benchmark for Localizing Manipulated Activity in Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/activityforensics_a_comprehensive_benchmark_for_localizing_manipulated_activity_/](https://papernotes.org/CVPR2026/video_generation/activityforensics_a_comprehensive_benchmark_for_localizing_manipulated_activity_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03819](https://arxiv.org/abs/2604.03819)  
 **代码**: [https://activityforensics.github.io](https://activityforensics.github.io)  

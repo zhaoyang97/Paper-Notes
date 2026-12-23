@@ -13,8 +13,12 @@ tags:
   - "自适应重放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/a_generative_adaptive_replay_continual_learning_model_for_temporal_knowledge_gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Generative Adaptive Replay Continual Learning Model for Temporal Knowledge Graph Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/a_generative_adaptive_replay_continual_learning_model_for_temporal_knowledge_gra/](https://papernotes.org/ACL2025/graph_learning/a_generative_adaptive_replay_continual_learning_model_for_temporal_knowledge_gra/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04083](https://arxiv.org/abs/2506.04083)  
 **代码**: 无  

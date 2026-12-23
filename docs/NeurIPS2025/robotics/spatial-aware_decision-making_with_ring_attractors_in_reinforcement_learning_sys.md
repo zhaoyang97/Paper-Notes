@@ -13,8 +13,12 @@ tags:
   - "不确定性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/spatial-aware_decision-making_with_ring_attractors_in_reinforcement_learning_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial-Aware Decision-Making with Ring Attractors in Reinforcement Learning Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/spatial-aware_decision-making_with_ring_attractors_in_reinforcement_learning_sys/](https://papernotes.org/NeurIPS2025/robotics/spatial-aware_decision-making_with_ring_attractors_in_reinforcement_learning_sys/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.03119](https://arxiv.org/abs/2410.03119)  
 **代码**: [https://github.com/marcosaura/RA_RL](https://github.com/marcosaura/RA_RL)  

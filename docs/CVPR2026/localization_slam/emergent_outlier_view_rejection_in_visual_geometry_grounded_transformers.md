@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent Outlier View Rejection in Visual Geometry Grounded Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/](https://papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Emergent_Outlier_View_Rejection_in_Visual_Geometry_Grounded_Transformers_CVPR_2026_paper.html)  
 **代码**: https://cvlab-kaist.github.io/RobustVGGT （项目页）  

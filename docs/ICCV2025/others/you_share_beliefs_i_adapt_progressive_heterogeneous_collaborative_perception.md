@@ -12,8 +12,12 @@ tags:
   - "推理阶段适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/you_share_beliefs_i_adapt_progressive_heterogeneous_collaborative_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Share Beliefs, I Adapt: Progressive Heterogeneous Collaborative Perception
 
+**网页版**: [https://papernotes.org/ICCV2025/others/you_share_beliefs_i_adapt_progressive_heterogeneous_collaborative_perception/](https://papernotes.org/ICCV2025/others/you_share_beliefs_i_adapt_progressive_heterogeneous_collaborative_perception/)  
 **会议**: ICCV2025  
 **arXiv**: [2509.09310](https://arxiv.org/abs/2509.09310)  
 **代码**: [GitHub](https://github.com/sihaoo1/PHCP)  

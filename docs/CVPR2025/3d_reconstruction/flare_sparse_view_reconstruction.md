@@ -13,8 +13,12 @@ tags:
   - "点图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/flare_sparse_view_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLARE: Feed-forward Geometry, Appearance and Camera Estimation from Uncalibrated Sparse Views
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/flare_sparse_view_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/flare_sparse_view_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.12138](https://arxiv.org/abs/2502.12138)  
 **代码**: [https://zhanghe3z.github.io/FLARE/](https://zhanghe3z.github.io/FLARE/)  

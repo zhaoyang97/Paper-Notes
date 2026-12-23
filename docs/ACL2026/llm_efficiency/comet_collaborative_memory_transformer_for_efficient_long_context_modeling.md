@@ -13,8 +13,12 @@ tags:
   - "流水线并行"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/comet_collaborative_memory_transformer_for_efficient_long_context_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMeT: Collaborative Memory Transformer for Efficient Long Context Modeling
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/comet_collaborative_memory_transformer_for_efficient_long_context_modeling/](https://papernotes.org/ACL2026/llm_efficiency/comet_collaborative_memory_transformer_for_efficient_long_context_modeling/)  
 **会议**: ACL 2026  
 **arXiv**: [2602.01766](https://arxiv.org/abs/2602.01766)  
 **代码**: https://github.com/LivingFutureLab/Comet (有)  

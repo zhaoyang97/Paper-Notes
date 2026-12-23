@@ -13,8 +13,12 @@ tags:
   - "离散傅里叶变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/enabling_true_global_perception_in_state_space_models_for_visual_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enabling True Global Perception in State Space Models for Visual Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/enabling_true_global_perception_in_state_space_models_for_visual_tasks/](https://papernotes.org/ICLR2026/segmentation/enabling_true_global_perception_in_state_space_models_for_visual_tasks/)  
 **会议**: ICLR 2026  
 **代码**: [Xinmu-Tantai/GMamba-GSSM](https://github.com/Xinmu-Tantai/GMamba-GSSM)  
 **领域**: 语义分割 / 目标检测  

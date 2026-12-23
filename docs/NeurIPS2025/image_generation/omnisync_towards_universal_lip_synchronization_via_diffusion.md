@@ -13,8 +13,12 @@ tags:
   - "AIGC视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/omnisync_towards_universal_lip_synchronization_via_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSync: Towards Universal Lip Synchronization via Diffusion Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/omnisync_towards_universal_lip_synchronization_via_diffusion/](https://papernotes.org/NeurIPS2025/image_generation/omnisync_towards_universal_lip_synchronization_via_diffusion/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2505.21448](https://arxiv.org/abs/2505.21448)  
 **代码**: [https://ziqiaopeng.github.io/OmniSync/](https://ziqiaopeng.github.io/OmniSync/) (项目页面)  

@@ -13,8 +13,12 @@ tags:
   - "数据规模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/data_difficulty_and_the_generalization--extrapolation_tradeoff_in_llm_fine-tunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Difficulty and the Generalization--Extrapolation Tradeoff in LLM Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/data_difficulty_and_the_generalization--extrapolation_tradeoff_in_llm_fine-tunin/](https://papernotes.org/ICML2026/llm_pretraining/data_difficulty_and_the_generalization--extrapolation_tradeoff_in_llm_fine-tunin/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.12906](https://arxiv.org/abs/2605.12906)  
 **代码**: 无  

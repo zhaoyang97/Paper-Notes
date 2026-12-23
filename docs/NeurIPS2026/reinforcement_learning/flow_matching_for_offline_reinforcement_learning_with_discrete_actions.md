@@ -13,8 +13,12 @@ tags:
   - "多智能体强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Matching for Offline Reinforcement Learning with Discrete Actions
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/](https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_for_offline_reinforcement_learning_with_discrete_actions/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.06138](https://arxiv.org/abs/2602.06138)  
 **OpenReview**: [https://openreview.net/forum?id=ImlV9V1zY1](https://openreview.net/forum?id=ImlV9V1zY1)  

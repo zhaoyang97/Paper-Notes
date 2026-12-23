@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Textual-Visual Logic Challenge: Understanding and Reasoning in Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/](https://papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/)  
 **会议**: ECCV 2024  
 **论文链接**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/796_ECCV_2024_paper.php)
 **代码**: [GitHub](https://github.com/IntelLabs/Textual-Visual-Logic-Challenge)  

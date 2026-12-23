@@ -13,8 +13,12 @@ tags:
   - "去偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/variational_approach_mitigating_entity_bias_relation_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Variational Approach for Mitigating Entity Bias in Relation Extraction
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/variational_approach_mitigating_entity_bias_relation_extraction/](https://papernotes.org/ACL2025/llm_nlp/variational_approach_mitigating_entity_bias_relation_extraction/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.11381](https://arxiv.org/abs/2506.11381)  
 **代码**: 无  

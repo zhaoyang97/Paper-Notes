@@ -13,8 +13,12 @@ tags:
   - "Structure-Aware Training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/illusions_of_confidence_diagnosing_llm_truthfulness_via_neighborhood_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Illusions of Confidence? Diagnosing LLM Truthfulness via Neighborhood Consistency
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/illusions_of_confidence_diagnosing_llm_truthfulness_via_neighborhood_consistency/](https://papernotes.org/ACL2026/llm_safety/illusions_of_confidence_diagnosing_llm_truthfulness_via_neighborhood_consistency/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.05905](https://arxiv.org/abs/2601.05905)  
 **代码**: https://github.com/zjunlp/belief (有)  

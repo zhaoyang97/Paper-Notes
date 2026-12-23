@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Domain-Aware Task Prompt Representations for Multi-Domain All-in-One Image Restoration
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im/](https://papernotes.org/ICLR2026/image_restoration/learning_domain-aware_task_prompt_representations_for_multi-domain_all-in-one_im/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01725](https://arxiv.org/abs/2603.01725)  
 **代码**: [GitHub](https://github.com/GuangluDong0728/DATPRL-IR)  

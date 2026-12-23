@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucination-aware Intermediate Representation Edit in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo/](https://papernotes.org/ICLR2026/hallucination/hallucination-aware_intermediate_representation_edit_in_large_vision-language_mo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v8C2Cd0lAh](https://openreview.net/forum?id=v8C2Cd0lAh)  
 **代码**: [https://github.com/ASGO-MM/HIRE](https://github.com/ASGO-MM/HIRE)  

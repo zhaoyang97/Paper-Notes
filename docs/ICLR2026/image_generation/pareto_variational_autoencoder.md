@@ -13,8 +13,12 @@ tags:
   - "VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pareto_variational_autoencoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pareto Variational Autoencoder
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pareto_variational_autoencoder/](https://papernotes.org/ICLR2026/image_generation/pareto_variational_autoencoder/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=s5a8zBPFfe](https://openreview.net/forum?id=s5a8zBPFfe)  
 **领域**: 生成模型 / 变分自编码器  

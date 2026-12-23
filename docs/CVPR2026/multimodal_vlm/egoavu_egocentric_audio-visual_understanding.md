@@ -13,8 +13,12 @@ tags:
   - "MLLM 指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/egoavu_egocentric_audio-visual_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoAVU: Egocentric Audio-Visual Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/egoavu_egocentric_audio-visual_understanding/](https://papernotes.org/CVPR2026/multimodal_vlm/egoavu_egocentric_audio-visual_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Seth_EgoAVU_Egocentric_Audio-Visual_Understanding_CVPR_2026_paper.html)  
 **代码**: 项目页 https://cs20s030.github.io/EgoAVU/ （未见独立代码仓）  

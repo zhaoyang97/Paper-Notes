@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/nautilus_a_large_multimodal_model_for_underwater_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nautilus: A Large Multimodal Model for Underwater Scene Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/nautilus_a_large_multimodal_model_for_underwater_scene_understanding/](https://papernotes.org/NeurIPS2025/multimodal_vlm/nautilus_a_large_multimodal_model_for_underwater_scene_understanding/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.27481](https://arxiv.org/abs/2510.27481)  
 **代码**: [GitHub](https://github.com/H-EmbodVis/NAUTILUS)  

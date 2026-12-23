@@ -14,8 +14,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/adabet_gradient-free_layer_selection_for_efficient_training_of_deep_neural_netwo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaBet: Gradient-free Layer Selection for Efficient Training of Deep Neural Networks
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/adabet_gradient-free_layer_selection_for_efficient_training_of_deep_neural_netwo/](https://papernotes.org/CVPR2026/model_compression/adabet_gradient-free_layer_selection_for_efficient_training_of_deep_neural_netwo/)  
 **会议**: CVPR2026  
 **arXiv**: [2510.03101](https://arxiv.org/abs/2510.03101)  
 **代码**: [https://github.com/Nokia-Bell-Labs/efficient_layer_selection](https://github.com/Nokia-Bell-Labs/efficient_layer_selection)  

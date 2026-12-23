@@ -13,8 +13,12 @@ tags:
   - "关键帧引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/renderflow_single-step_neural_rendering_via_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RenderFlow: Single-Step Neural Rendering via Flow Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/renderflow_single-step_neural_rendering_via_flow_matching/](https://papernotes.org/CVPR2026/image_generation/renderflow_single-step_neural_rendering_via_flow_matching/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.06928](https://arxiv.org/abs/2601.06928)  
 **代码**: 无（Disney Research 内部项目）  

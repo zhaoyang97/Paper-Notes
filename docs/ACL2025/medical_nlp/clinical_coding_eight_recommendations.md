@@ -13,8 +13,12 @@ tags:
   - "MIMIC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/clinical_coding_eight_recommendations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning AI Research with the Needs of Clinical Coding Workflows: Eight Recommendations Based on US Data Analysis and Critical Review
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/clinical_coding_eight_recommendations/](https://papernotes.org/ACL2025/medical_nlp/clinical_coding_eight_recommendations/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.18043](https://arxiv.org/abs/2412.18043)  
 **代码**: 无  

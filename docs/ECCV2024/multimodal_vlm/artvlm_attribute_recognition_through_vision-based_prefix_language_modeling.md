@@ -13,8 +13,12 @@ tags:
   - "条件依赖建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/artvlm_attribute_recognition_through_vision-based_prefix_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArtVLM: Attribute Recognition Through Vision-Based Prefix Language Modeling
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/artvlm_attribute_recognition_through_vision-based_prefix_language_modeling/](https://papernotes.org/ECCV2024/multimodal_vlm/artvlm_attribute_recognition_through_vision-based_prefix_language_modeling/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.04102](https://arxiv.org/abs/2408.04102)  
 **代码**: 无（数据集VGARank已发布）  

@@ -13,8 +13,12 @@ tags:
   - "序列模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/flock_a_knowledge_graph_foundation_model_via_learning_on_random_walks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLOCK: A Knowledge Graph Foundation Model via Learning on Random Walks
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/flock_a_knowledge_graph_foundation_model_via_learning_on_random_walks/](https://papernotes.org/ICLR2026/graph_learning/flock_a_knowledge_graph_foundation_model_via_learning_on_random_walks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1cGOCIOKQd](https://openreview.net/forum?id=1cGOCIOKQd)  
 **代码**: [https://github.com/jw9730/flock](https://github.com/jw9730/flock)  

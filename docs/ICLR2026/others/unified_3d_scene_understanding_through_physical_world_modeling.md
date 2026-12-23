@@ -13,8 +13,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/unified_3d_scene_understanding_through_physical_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified 3D Scene Understanding Through Physical World Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/others/unified_3d_scene_understanding_through_physical_world_modeling/](https://papernotes.org/ICLR2026/others/unified_3d_scene_understanding_through_physical_world_modeling/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NQq9JLMfNN](https://openreview.net/forum?id=NQq9JLMfNN)  
 **代码**: 待确认  

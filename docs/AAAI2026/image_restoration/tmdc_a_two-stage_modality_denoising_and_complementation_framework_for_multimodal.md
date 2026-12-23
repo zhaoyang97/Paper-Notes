@@ -13,8 +13,12 @@ tags:
   - "去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/tmdc_a_two-stage_modality_denoising_and_complementation_framework_for_multimodal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TMDC: A Two-Stage Modality Denoising and Complementation Framework for Multimodal Sentiment Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/tmdc_a_two-stage_modality_denoising_and_complementation_framework_for_multimodal/](https://papernotes.org/AAAI2026/image_restoration/tmdc_a_two-stage_modality_denoising_and_complementation_framework_for_multimodal/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10325](https://arxiv.org/abs/2511.10325)  
 **代码**: 未公开  

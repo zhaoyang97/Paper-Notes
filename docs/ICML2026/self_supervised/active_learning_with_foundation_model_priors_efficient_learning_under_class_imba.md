@@ -13,8 +13,12 @@ tags:
   - "专家乘积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/active_learning_with_foundation_model_priors_efficient_learning_under_class_imba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Learning with Foundation Model Priors: Efficient Learning under Class Imbalance
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/active_learning_with_foundation_model_priors_efficient_learning_under_class_imba/](https://papernotes.org/ICML2026/self_supervised/active_learning_with_foundation_model_priors_efficient_learning_under_class_imba/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07630](https://arxiv.org/abs/2606.07630)  
 **代码**: 待确认  

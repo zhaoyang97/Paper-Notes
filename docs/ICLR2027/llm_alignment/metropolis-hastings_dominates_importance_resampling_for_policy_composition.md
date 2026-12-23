@@ -13,8 +13,12 @@ tags:
   - "解码时采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metropolis-Hastings Dominates Importance Resampling for Policy Composition
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/](https://papernotes.org/ICLR2027/llm_alignment/metropolis-hastings_dominates_importance_resampling_for_policy_composition/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.03480](https://arxiv.org/abs/2610.03480)  
 **OpenReview**: [https://openreview.net/forum?id=d7pIOjGLTu](https://openreview.net/forum?id=d7pIOjGLTu)  

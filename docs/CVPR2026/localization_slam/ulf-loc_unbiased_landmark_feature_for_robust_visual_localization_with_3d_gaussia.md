@@ -13,8 +13,12 @@ tags:
   - "位姿估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/ulf-loc_unbiased_landmark_feature_for_robust_visual_localization_with_3d_gaussia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ULF-Loc: Unbiased Landmark Feature for Robust Visual Localization with 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/ulf-loc_unbiased_landmark_feature_for_robust_visual_localization_with_3d_gaussia/](https://papernotes.org/CVPR2026/localization_slam/ulf-loc_unbiased_landmark_feature_for_robust_visual_localization_with_3d_gaussia/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_ULF-Loc_Unbiased_Landmark_Feature_for_Robust_Visual_Localization_with_3D_CVPR_2026_paper.html)  
 **代码**: 有（论文称已开源，链接见 CVF 页面）  

@@ -13,8 +13,12 @@ tags:
   - "时序对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/switchcraft_training-free_multi-event_video_generation_with_attention_controls/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SwitchCraft: Training-Free Multi-Event Video Generation with Attention Controls
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/switchcraft_training-free_multi-event_video_generation_with_attention_controls/](https://papernotes.org/CVPR2026/video_generation/switchcraft_training-free_multi-event_video_generation_with_attention_controls/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.23956](https://arxiv.org/abs/2602.23956)  
 **代码**: 有（即将发布）  

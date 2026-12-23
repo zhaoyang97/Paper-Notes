@@ -12,8 +12,12 @@ tags:
   - "模仿学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/dilqr_differentiable_iterative_linear_quadratic_regulator_via_implicit_different/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiLQR: Differentiable Iterative Linear Quadratic Regulator via Implicit Differentiation
 
+**网页版**: [https://papernotes.org/ICML2025/others/dilqr_differentiable_iterative_linear_quadratic_regulator_via_implicit_different/](https://papernotes.org/ICML2025/others/dilqr_differentiable_iterative_linear_quadratic_regulator_via_implicit_different/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.17473](https://arxiv.org/abs/2506.17473)  
 **代码**: [https://sites.google.com/view/dilqr/](https://sites.google.com/view/dilqr/) (项目主页)  

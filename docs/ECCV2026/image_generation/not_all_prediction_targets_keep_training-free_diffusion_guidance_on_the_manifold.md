@@ -13,8 +13,12 @@ tags:
   - "流形保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/not_all_prediction_targets_keep_training-free_diffusion_guidance_on_the_manifold/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Prediction Targets Keep Training-Free Diffusion Guidance on the Manifold
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/not_all_prediction_targets_keep_training-free_diffusion_guidance_on_the_manifold/](https://papernotes.org/ECCV2026/image_generation/not_all_prediction_targets_keep_training-free_diffusion_guidance_on_the_manifold/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00647](https://arxiv.org/abs/2607.00647)  
 **代码**: [https://github.com/ManLuML/on-manifold-tfg](https://github.com/ManLuML/on-manifold-tfg)  

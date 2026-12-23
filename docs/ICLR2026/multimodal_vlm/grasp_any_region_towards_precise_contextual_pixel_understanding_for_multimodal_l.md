@@ -12,8 +12,12 @@ tags:
   - "Visual Grounding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/grasp_any_region_towards_precise_contextual_pixel_understanding_for_multimodal_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grasp Any Region: Towards Precise, Contextual Pixel Understanding for Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/grasp_any_region_towards_precise_contextual_pixel_understanding_for_multimodal_l/](https://papernotes.org/ICLR2026/multimodal_vlm/grasp_any_region_towards_precise_contextual_pixel_understanding_for_multimodal_l/)  
 **会议**: ICLR2026  
 **arXiv**: [2510.18876](https://arxiv.org/abs/2510.18876)  
 **代码**: [GitHub](https://github.com/Haochen-Wang409/Grasp-Any-Region)  

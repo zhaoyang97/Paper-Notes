@@ -13,8 +13,12 @@ tags:
   - "confidence map"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/reprojection_errors_as_prompts_for_efficient_scene_coordinate_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reprojection Errors as Prompts for Efficient Scene Coordinate Regression
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/reprojection_errors_as_prompts_for_efficient_scene_coordinate_regression/](https://papernotes.org/ECCV2024/llm_nlp/reprojection_errors_as_prompts_for_efficient_scene_coordinate_regression/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.04178](https://arxiv.org/abs/2409.04178)  
 **代码**: [https://tingru0203.github.io/egfs](https://tingru0203.github.io/egfs)  

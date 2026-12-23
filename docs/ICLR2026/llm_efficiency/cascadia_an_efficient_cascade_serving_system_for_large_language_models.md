@@ -13,8 +13,12 @@ tags:
   - "请求路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/cascadia_an_efficient_cascade_serving_system_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cascadia: An Efficient Cascade Serving System for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/cascadia_an_efficient_cascade_serving_system_for_large_language_models/](https://papernotes.org/ICLR2026/llm_efficiency/cascadia_an_efficient_cascade_serving_system_for_large_language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wkrWbrHTJQ](https://openreview.net/forum?id=wkrWbrHTJQ)  
 **代码**: 待确认  

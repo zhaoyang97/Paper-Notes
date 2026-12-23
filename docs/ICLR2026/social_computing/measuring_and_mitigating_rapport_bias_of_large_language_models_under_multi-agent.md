@@ -14,8 +14,12 @@ tags:
   - "KAIROS benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/measuring_and_mitigating_rapport_bias_of_large_language_models_under_multi-agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring and Mitigating Rapport Bias of Large Language Models under Multi-Agent Social Interactions
 
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/measuring_and_mitigating_rapport_bias_of_large_language_models_under_multi-agent/](https://papernotes.org/ICLR2026/social_computing/measuring_and_mitigating_rapport_bias_of_large_language_models_under_multi-agent/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gF31wuYdk7](https://openreview.net/forum?id=gF31wuYdk7)  
 **代码**: [https://anonymous.4open.science/r/KAIROS-4F71](https://anonymous.4open.science/r/KAIROS-4F71)  

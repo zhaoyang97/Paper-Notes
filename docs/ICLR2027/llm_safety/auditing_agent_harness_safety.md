@@ -13,8 +13,12 @@ tags:
   - "信息流约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auditing Agent Harness Safety
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/](https://papernotes.org/ICLR2027/llm_safety/auditing_agent_harness_safety/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.14271](https://arxiv.org/abs/2605.14271)  
 **论文**: [Project Page](https://harnessaudit.github.io)  

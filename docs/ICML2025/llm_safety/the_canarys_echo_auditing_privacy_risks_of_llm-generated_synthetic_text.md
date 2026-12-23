@@ -13,8 +13,12 @@ tags:
   - "差分隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/the_canarys_echo_auditing_privacy_risks_of_llm-generated_synthetic_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Canary's Echo: Auditing Privacy Risks of LLM-Generated Synthetic Text
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/the_canarys_echo_auditing_privacy_risks_of_llm-generated_synthetic_text/](https://papernotes.org/ICML2025/llm_safety/the_canarys_echo_auditing_privacy_risks_of_llm-generated_synthetic_text/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.14921](https://arxiv.org/abs/2502.14921)  
 **代码**: 无公开代码  

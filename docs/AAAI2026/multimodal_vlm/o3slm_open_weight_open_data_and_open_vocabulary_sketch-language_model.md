@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/o3slm_open_weight_open_data_and_open_vocabulary_sketch-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # O3SLM: Open Weight, Open Data, and Open Vocabulary Sketch-Language Model
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/o3slm_open_weight_open_data_and_open_vocabulary_sketch-language_model/](https://papernotes.org/AAAI2026/multimodal_vlm/o3slm_open_weight_open_data_and_open_vocabulary_sketch-language_model/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14368](https://arxiv.org/abs/2511.14368)  
 **代码**: [项目主页](https://vcl-iisc.github.io/O3SLM/)  

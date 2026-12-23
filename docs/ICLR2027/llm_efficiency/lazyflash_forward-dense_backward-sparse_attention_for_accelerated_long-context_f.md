@@ -13,8 +13,12 @@ tags:
   - "重要性采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LazyFlash: Forward-Dense, Backward-Sparse Attention for Accelerated Long-Context Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/](https://papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31911](https://arxiv.org/abs/2610.31911)  
 **OpenReview**: [https://openreview.net/forum?id=ZITt6ZPPu0](https://openreview.net/forum?id=ZITt6ZPPu0)  

@@ -7,7 +7,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/strandhead_text_to_hair-disentangled_3d_head_avatars_using_human-centric_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StrandHead: Text to Hair-Disentangled 3D Head Avatars Using Human-Centric Priors
+
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/strandhead_text_to_hair-disentangled_3d_head_avatars_using_human-centric_priors/](https://papernotes.org/ICCV2025/human_understanding/strandhead_text_to_hair-disentangled_3d_head_avatars_using_human-centric_priors/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

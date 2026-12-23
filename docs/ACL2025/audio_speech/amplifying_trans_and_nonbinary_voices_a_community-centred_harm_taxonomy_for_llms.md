@@ -13,8 +13,12 @@ tags:
   - "LLM偏见"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/amplifying_trans_and_nonbinary_voices_a_community-centred_harm_taxonomy_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Amplifying Trans and Nonbinary Voices: A Community-Centred Harm Taxonomy for LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/amplifying_trans_and_nonbinary_voices_a_community-centred_harm_taxonomy_for_llms/](https://papernotes.org/ACL2025/audio_speech/amplifying_trans_and_nonbinary_voices_a_community-centred_harm_taxonomy_for_llms/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 音频语音  

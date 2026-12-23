@@ -13,8 +13,12 @@ tags:
   - "语言适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/token_distillation_attention-aware_input_embeddings_for_new_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token Distillation: Attention-Aware Input Embeddings for New Tokens
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/token_distillation_attention-aware_input_embeddings_for_new_tokens/](https://papernotes.org/ICLR2026/model_compression/token_distillation_attention-aware_input_embeddings_for_new_tokens/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.20133](https://arxiv.org/abs/2505.20133)  
 **代码**: [https://github.com/konstantinjdobler/token-distillation](https://github.com/konstantinjdobler/token-distillation)  

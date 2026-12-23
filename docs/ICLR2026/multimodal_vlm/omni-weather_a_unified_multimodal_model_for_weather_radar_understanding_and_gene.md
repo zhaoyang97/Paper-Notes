@@ -13,8 +13,12 @@ tags:
   - "SEVIR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/omni-weather_a_unified_multimodal_model_for_weather_radar_understanding_and_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Weather: A Unified Multimodal Model for Weather Radar Understanding and Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/omni-weather_a_unified_multimodal_model_for_weather_radar_understanding_and_gene/](https://papernotes.org/ICLR2026/multimodal_vlm/omni-weather_a_unified_multimodal_model_for_weather_radar_understanding_and_gene/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3WnXsp72v6](https://openreview.net/forum?id=3WnXsp72v6)  
 **代码**: https://github.com/Zhouzone/OmniWeather  

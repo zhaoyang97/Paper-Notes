@@ -13,8 +13,12 @@ tags:
   - "稀疏化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mostly_text_smart_visuals_asymmetric_text-visual_pruning_for_large_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mostly Text, Smart Visuals: Asymmetric Text-Visual Pruning for Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mostly_text_smart_visuals_asymmetric_text-visual_pruning_for_large_vision-langua/](https://papernotes.org/CVPR2026/multimodal_vlm/mostly_text_smart_visuals_asymmetric_text-visual_pruning_for_large_vision-langua/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.16001](https://arxiv.org/abs/2603.16001)  
 **代码**: [https://github.com/LezJ/ATV-Pruning](https://github.com/LezJ/ATV-Pruning)  

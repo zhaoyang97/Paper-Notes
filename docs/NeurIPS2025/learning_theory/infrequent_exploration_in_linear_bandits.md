@@ -12,8 +12,12 @@ tags:
   - "exploration-exploitation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/infrequent_exploration_in_linear_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Infrequent Exploration in Linear Bandits
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/infrequent_exploration_in_linear_bandits/](https://papernotes.org/NeurIPS2025/learning_theory/infrequent_exploration_in_linear_bandits/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26000](https://arxiv.org/abs/2510.26000)  
 **代码**: 无  

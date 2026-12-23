@@ -13,8 +13,12 @@ tags:
   - "约束马尔可夫决策过程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/safe_exploration_via_policy_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe Exploration via Policy Priors
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/safe_exploration_via_policy_priors/](https://papernotes.org/ICLR2026/reinforcement_learning/safe_exploration_via_policy_priors/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JC8xYAADHL](https://openreview.net/forum?id=JC8xYAADHL)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "气味预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCENT: Aligning Mass Spectra with Molecular Structure for Olfactory Perception
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/](https://papernotes.org/ICLR2027/physics/scent_aligning_mass_spectra_with_molecular_structure_for_olfactory_perception/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.27009](https://arxiv.org/abs/2605.27009)  
 **OpenReview**: [https://openreview.net/forum?id=ADFQP64zux](https://openreview.net/forum?id=ADFQP64zux)  

@@ -13,8 +13,12 @@ tags:
   - "对比矫正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_test-time_adaptation_via_adaptive_probabilistic_gaussian_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-modal Test-time Adaptation via Adaptive Probabilistic Gaussian Calibration
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_test-time_adaptation_via_adaptive_probabilistic_gaussian_calibration/](https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_test-time_adaptation_via_adaptive_probabilistic_gaussian_calibration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Multi-modal_Test-time_Adaptation_via_Adaptive_Probabilistic_Gaussian_Calibration_CVPR_2026_paper.html)  
 **代码**: https://github.com/XuJinglinn/AdaPGC  

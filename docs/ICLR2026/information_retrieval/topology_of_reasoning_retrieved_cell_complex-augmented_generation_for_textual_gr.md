@@ -13,8 +13,12 @@ tags:
   - "高维结构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/topology_of_reasoning_retrieved_cell_complex-augmented_generation_for_textual_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 推理的拓扑结构：用检索到的胞腔复形增强生成解决文本图问答
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/topology_of_reasoning_retrieved_cell_complex-augmented_generation_for_textual_gr/](https://papernotes.org/ICLR2026/information_retrieval/topology_of_reasoning_retrieved_cell_complex-augmented_generation_for_textual_gr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TiX4Oz0PrQ](https://openreview.net/forum?id=TiX4Oz0PrQ)  
 **代码**: https://github.com/Snnzhao/TopoRAG  

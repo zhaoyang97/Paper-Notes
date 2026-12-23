@@ -13,8 +13,12 @@ tags:
   - "多模态训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/tablet_a_large-scale_dataset_for_robust_visual_table_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TABLET: A Large-Scale Dataset for Robust Visual Table Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/tablet_a_large-scale_dataset_for_robust_visual_table_understanding/](https://papernotes.org/ICLR2026/multimodal_vlm/tablet_a_large-scale_dataset_for_robust_visual_table_understanding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5UbeQDlYDj](https://openreview.net/forum?id=5UbeQDlYDj)  
 **论文**: [OpenReview](https://openreview.net/forum?id=5UbeQDlYDj)  

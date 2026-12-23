@@ -13,8 +13,12 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/authoritybench_benchmarking_llm_authority_perception_for_reliable_retrieval-augm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AuthorityBench: Benchmarking LLM Authority Perception for Reliable Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/authoritybench_benchmarking_llm_authority_perception_for_reliable_retrieval-augm/](https://papernotes.org/ACL2026/information_retrieval/authoritybench_benchmarking_llm_authority_perception_for_reliable_retrieval-augm/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.25092](https://arxiv.org/abs/2603.25092)  
 **代码**: [Trustworthy-Information-Access/AuthorityBench](https://github.com/Trustworthy-Information-Access/AuthorityBench)  

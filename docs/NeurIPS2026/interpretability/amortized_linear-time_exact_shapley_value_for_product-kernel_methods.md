@@ -13,8 +13,12 @@ tags:
   - "HSIC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Amortized Linear-time Exact Shapley Value for Product-Kernel Methods
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/](https://papernotes.org/NeurIPS2026/interpretability/amortized_linear-time_exact_shapley_value_for_product-kernel_methods/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.16516](https://arxiv.org/abs/2505.16516)  
 **代码**: [https://anonymous.4open.science/r/PKeX-Shapley-B1C0/](https://anonymous.4open.science/r/PKeX-Shapley-B1C0/)  

@@ -13,8 +13,12 @@ tags:
   - "注意力掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/multimodal_transformers_are_hierarchical_modal-wise_heterogeneous_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Transformers are Hierarchical Modal-wise Heterogeneous Graphs
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/multimodal_transformers_are_hierarchical_modal-wise_heterogeneous_graphs/](https://papernotes.org/ACL2025/graph_learning/multimodal_transformers_are_hierarchical_modal-wise_heterogeneous_graphs/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.01068](https://arxiv.org/abs/2505.01068)  
 **代码**: [https://github.com/thuiar/MMSA](https://github.com/thuiar/MMSA)  

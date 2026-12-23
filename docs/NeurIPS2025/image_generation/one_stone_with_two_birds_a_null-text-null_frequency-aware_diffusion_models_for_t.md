@@ -13,8 +13,12 @@ tags:
   - "语义一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/one_stone_with_two_birds_a_null-text-null_frequency-aware_diffusion_models_for_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Stone with Two Birds: A Null-Text-Null Frequency-Aware Diffusion Models for Text-Guided Image Inpainting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/one_stone_with_two_birds_a_null-text-null_frequency-aware_diffusion_models_for_t/](https://papernotes.org/NeurIPS2025/image_generation/one_stone_with_two_birds_a_null-text-null_frequency-aware_diffusion_models_for_t/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08273](https://arxiv.org/abs/2510.08273)  
 **代码**: [GitHub](https://github.com/htyjers/NTN-Diff)  

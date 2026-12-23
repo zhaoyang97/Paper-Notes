@@ -14,8 +14,12 @@ tags:
   - "proxy model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/improved_off-policy_reinforcement_learning_in_biological_sequence_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Off-policy Reinforcement Learning in Biological Sequence Design
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/improved_off-policy_reinforcement_learning_in_biological_sequence_design/](https://papernotes.org/ICML2025/computational_biology/improved_off-policy_reinforcement_learning_in_biological_sequence_design/)  
 **会议**: ICML2025  
 **arXiv**: [2410.04461](https://arxiv.org/abs/2410.04461)  
 **作者**: Hyeonah Kim, Minsu Kim, Taeyoung Yun, Sanghyeok Choi, Emmanuel Bengio, Alex Hernández-García, Jinkyoo Park (KAIST, Mila)

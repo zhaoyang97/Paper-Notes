@@ -13,8 +13,12 @@ tags:
   - "正交普氏分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Adaptive Explainer for Faithful Dictionary-Based Interpretability under Distribution Shift
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/](https://papernotes.org/NeurIPS2026/interpretability/geometry-adaptive_explainer_for_faithful_dictionary-based_interpretability_under/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21849](https://arxiv.org/abs/2605.21849)  
 **OpenReview**: [https://openreview.net/forum?id=hZQ6hH0lDD](https://openreview.net/forum?id=hZQ6hH0lDD)  

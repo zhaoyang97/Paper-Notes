@@ -12,8 +12,12 @@ tags:
   - "合成数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/scaling_atomistic_protein_binder_design_with_generative_pretraining_and_test-tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Atomistic Protein Binder Design with Generative Pretraining and Test-Time Compute
 
+**网页版**: [https://papernotes.org/ICLR2026/others/scaling_atomistic_protein_binder_design_with_generative_pretraining_and_test-tim/](https://papernotes.org/ICLR2026/others/scaling_atomistic_protein_binder_design_with_generative_pretraining_and_test-tim/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qmCpJtFZra](https://openreview.net/forum?id=qmCpJtFZra)  
 **论文**: [Project page (NVIDIA GenAIR)](https://research.nvidia.com/labs/genair/proteina-complexa/)  

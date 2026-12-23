@@ -13,8 +13,12 @@ tags:
   - "Reasoning Evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/m3cotbench_benchmark_chain-of-thought_of_mllms_in_medical_image_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M3CoTBench: Benchmark Chain-of-Thought of MLLMs in Medical Image Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/m3cotbench_benchmark_chain-of-thought_of_mllms_in_medical_image_understanding/](https://papernotes.org/ICLR2026/medical_imaging/m3cotbench_benchmark_chain-of-thought_of_mllms_in_medical_image_understanding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S7KyLgHqJf](https://openreview.net/forum?id=S7KyLgHqJf)  
 **代码/主页**: [https://juntaojianggavin.github.io/projects/M3CoTBench/](https://juntaojianggavin.github.io/projects/M3CoTBench/)  

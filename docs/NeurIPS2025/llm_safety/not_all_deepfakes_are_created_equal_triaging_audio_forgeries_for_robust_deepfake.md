@@ -13,8 +13,12 @@ tags:
   - "音频取证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/not_all_deepfakes_are_created_equal_triaging_audio_forgeries_for_robust_deepfake/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Deepfakes Are Created Equal: Triaging Audio Forgeries for Robust Deepfake Singer Identification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/not_all_deepfakes_are_created_equal_triaging_audio_forgeries_for_robust_deepfake/](https://papernotes.org/NeurIPS2025/llm_safety/not_all_deepfakes_are_created_equal_triaging_audio_forgeries_for_robust_deepfake/)  
 **会议**: NeurIPS 2025 Workshop (Generative and Protective AI for Content Creation)  
 **arXiv**: [2510.17474](https://arxiv.org/abs/2510.17474)  
 **代码**: 无  

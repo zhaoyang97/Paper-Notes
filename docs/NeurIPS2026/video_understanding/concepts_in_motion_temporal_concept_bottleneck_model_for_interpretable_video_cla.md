@@ -13,8 +13,12 @@ tags:
   - "概念干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concepts in Motion: Temporal Concept Bottleneck Model for Interpretable Video Classification
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/](https://papernotes.org/NeurIPS2026/video_understanding/concepts_in_motion_temporal_concept_bottleneck_model_for_interpretable_video_cla/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.20899](https://arxiv.org/abs/2509.20899)  
 **代码**: [https://github.com/patrick-knab/MoTIF](https://github.com/patrick-knab/MoTIF)  

@@ -13,8 +13,12 @@ tags:
   - "RAG幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/contradiction_detection_in_rag-based_chatbots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contradiction Detection in RAG-Based Chatbots
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/contradiction_detection_in_rag-based_chatbots/](https://papernotes.org/ACL2025/information_retrieval/contradiction_detection_in_rag-based_chatbots/)  
 **会议**: ACL 2025  
 **领域**: 信息检索  
 **关键词**: 矛盾检测、检索增强生成、对话系统、事实一致性、RAG幻觉

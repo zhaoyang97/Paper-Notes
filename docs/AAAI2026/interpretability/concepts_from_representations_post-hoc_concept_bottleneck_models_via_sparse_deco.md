@@ -12,8 +12,12 @@ tags:
   - "表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/concepts_from_representations_post-hoc_concept_bottleneck_models_via_sparse_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concepts from Representations: Post-hoc Concept Bottleneck Models via Sparse Decomposition of Visual Representations
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/concepts_from_representations_post-hoc_concept_bottleneck_models_via_sparse_deco/](https://papernotes.org/AAAI2026/interpretability/concepts_from_representations_post-hoc_concept_bottleneck_models_via_sparse_deco/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.12303](https://arxiv.org/abs/2601.12303)  
 **代码**: [GitHub](https://github.com/peterant330/PCBM_ReD)  

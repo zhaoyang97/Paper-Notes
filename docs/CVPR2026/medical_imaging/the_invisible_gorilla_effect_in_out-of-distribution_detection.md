@@ -13,8 +13,12 @@ tags:
   - "特征空间分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/the_invisible_gorilla_effect_in_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Invisible Gorilla Effect in Out-of-distribution Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/the_invisible_gorilla_effect_in_out-of-distribution_detection/](https://papernotes.org/CVPR2026/medical_imaging/the_invisible_gorilla_effect_in_out-of-distribution_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20068](https://arxiv.org/abs/2602.20068)  
 **代码**: [有](https://github.com/HarryAnthony/Invisible_Gorilla_Effect)  

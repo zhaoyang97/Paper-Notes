@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/effecterase_joint_video_object_removal_and_insertion_for_high-quality_effect_era/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EffectErase: Joint Video Object Removal and Insertion for High-Quality Effect Erasing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/effecterase_joint_video_object_removal_and_insertion_for_high-quality_effect_era/](https://papernotes.org/CVPR2026/image_generation/effecterase_joint_video_object_removal_and_insertion_for_high-quality_effect_era/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19224](https://arxiv.org/abs/2603.19224)  
 **代码**: [项目页面](https://henghuiding.com/EffectErase/)  

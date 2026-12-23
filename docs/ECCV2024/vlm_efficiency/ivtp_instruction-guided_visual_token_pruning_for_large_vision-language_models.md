@@ -13,8 +13,12 @@ tags:
   - "注意力评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/vlm_efficiency/ivtp_instruction-guided_visual_token_pruning_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IVTP: Instruction-Guided Visual Token Pruning for Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ECCV2024/vlm_efficiency/ivtp_instruction-guided_visual_token_pruning_for_large_vision-language_models/](https://papernotes.org/ECCV2024/vlm_efficiency/ivtp_instruction-guided_visual_token_pruning_for_large_vision-language_models/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **DOI**: [10.1007/978-3-031-72643-9_13](https://doi.org/10.1007/978-3-031-72643-9_13)  

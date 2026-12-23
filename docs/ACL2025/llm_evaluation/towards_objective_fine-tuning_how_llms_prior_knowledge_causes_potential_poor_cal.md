@@ -13,8 +13,12 @@ tags:
   - "过度自信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/towards_objective_fine-tuning_how_llms_prior_knowledge_causes_potential_poor_cal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Objective Fine-tuning: How LLMs' Prior Knowledge Causes Potential Poor Calibration?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/towards_objective_fine-tuning_how_llms_prior_knowledge_causes_potential_poor_cal/](https://papernotes.org/ACL2025/llm_evaluation/towards_objective_fine-tuning_how_llms_prior_knowledge_causes_potential_poor_cal/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.20903](https://arxiv.org/abs/2505.20903)  
 **代码**: 无  

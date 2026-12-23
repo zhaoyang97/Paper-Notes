@@ -13,8 +13,12 @@ tags:
   - "梯度结构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not How Many, But Which: Parameter Placement in Low-Rank Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/](https://papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.12207](https://arxiv.org/abs/2605.12207)  
 **OpenReview**: [https://openreview.net/forum?id=v9o0A0YbXt](https://openreview.net/forum?id=v9o0A0YbXt)  

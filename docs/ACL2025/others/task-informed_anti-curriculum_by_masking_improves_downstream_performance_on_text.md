@@ -12,8 +12,12 @@ tags:
   - "情感分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/task-informed_anti-curriculum_by_masking_improves_downstream_performance_on_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Informed Anti-Curriculum by Masking Improves Downstream Performance on Text
 
+**网页版**: [https://papernotes.org/ACL2025/others/task-informed_anti-curriculum_by_masking_improves_downstream_performance_on_text/](https://papernotes.org/ACL2025/others/task-informed_anti-curriculum_by_masking_improves_downstream_performance_on_text/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12953](https://arxiv.org/abs/2502.12953)  
 **代码**: 有 ([https://github.com/JarcaAndrei/TIACBM](https://github.com/JarcaAndrei/TIACBM))  

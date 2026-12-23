@@ -13,8 +13,12 @@ tags:
   - "动作条件视频预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perceive, Predict, and Plan: A Unified World Action Model for Egocentric Dexterous Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/](https://papernotes.org/ICLR2027/robotics/perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.22363](https://arxiv.org/abs/2610.22363)  
 **OpenReview**: [https://openreview.net/forum?id=ZuDltyeOOs](https://openreview.net/forum?id=ZuDltyeOOs)  

@@ -13,8 +13,12 @@ tags:
   - "末层重训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/rethinking_pareto_frontier_on_the_optimal_trade-offs_in_fair_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Pareto Frontier: On the Optimal Trade-offs in Fair Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/rethinking_pareto_frontier_on_the_optimal_trade-offs_in_fair_classification/](https://papernotes.org/ICLR2026/llm_safety/rethinking_pareto_frontier_on_the_optimal_trade-offs_in_fair_classification/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L8pyycR4wW](https://openreview.net/forum?id=L8pyycR4wW)  
 **代码**: https://github.com/cjy24/Pareto-frontier  

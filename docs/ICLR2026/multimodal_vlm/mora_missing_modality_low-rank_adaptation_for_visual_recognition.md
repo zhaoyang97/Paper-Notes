@@ -14,8 +14,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mora_missing_modality_low-rank_adaptation_for_visual_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRA: Missing Modality Low-Rank Adaptation for Visual Recognition
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mora_missing_modality_low-rank_adaptation_for_visual_recognition/](https://papernotes.org/ICLR2026/multimodal_vlm/mora_missing_modality_low-rank_adaptation_for_visual_recognition/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZgQnIPG4uV](https://openreview.net/forum?id=ZgQnIPG4uV)  
 **代码**: [https://github.com/Tree-Shu-Zhao/MoRA](https://github.com/Tree-Shu-Zhao/MoRA)  

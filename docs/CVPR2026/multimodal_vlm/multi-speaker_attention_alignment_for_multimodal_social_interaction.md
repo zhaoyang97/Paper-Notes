@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multi-speaker_attention_alignment_for_multimodal_social_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-speaker Attention Alignment for Multimodal Social Interaction
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multi-speaker_attention_alignment_for_multimodal_social_interaction/](https://papernotes.org/CVPR2026/multimodal_vlm/multi-speaker_attention_alignment_for_multimodal_social_interaction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ouyang_Multi-speaker_Attention_Alignment_for_Multimodal_Social_Interaction_CVPR_2026_paper.html)  
 **代码**: https://github.com/ut-vision/SocialInteraction  

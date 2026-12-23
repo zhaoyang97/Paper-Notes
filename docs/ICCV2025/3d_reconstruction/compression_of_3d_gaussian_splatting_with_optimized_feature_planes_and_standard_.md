@@ -13,8 +13,12 @@ tags:
   - "熵建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/compression_of_3d_gaussian_splatting_with_optimized_feature_planes_and_standard_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compression of 3D Gaussian Splatting with Optimized Feature Planes and Standard Video Codecs
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/compression_of_3d_gaussian_splatting_with_optimized_feature_planes_and_standard_/](https://papernotes.org/ICCV2025/3d_reconstruction/compression_of_3d_gaussian_splatting_with_optimized_feature_planes_and_standard_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.03399](https://arxiv.org/abs/2501.03399)  
 **代码**: [https://fraunhoferhhi.github.io/CodecGS](https://fraunhoferhhi.github.io/CodecGS)  

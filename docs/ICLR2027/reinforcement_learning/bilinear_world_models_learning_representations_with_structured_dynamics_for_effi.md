@@ -13,8 +13,12 @@ tags:
   - "高斯-牛顿规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/bilinear_world_models_learning_representations_with_structured_dynamics_for_effi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilinear World Models: Learning Representations with Structured Dynamics for Efficient Control
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/bilinear_world_models_learning_representations_with_structured_dynamics_for_effi/](https://papernotes.org/ICLR2027/reinforcement_learning/bilinear_world_models_learning_representations_with_structured_dynamics_for_effi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36305](https://arxiv.org/abs/2609.36305)  
 **OpenReview**: [https://openreview.net/forum?id=EKdVFcc2Vm](https://openreview.net/forum?id=EKdVFcc2Vm)  

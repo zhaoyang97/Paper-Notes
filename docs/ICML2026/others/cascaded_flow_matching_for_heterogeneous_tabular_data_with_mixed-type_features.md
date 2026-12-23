@@ -12,8 +12,12 @@ tags:
   - "缺失值生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/cascaded_flow_matching_for_heterogeneous_tabular_data_with_mixed-type_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cascaded Flow Matching for Heterogeneous Tabular Data with Mixed-Type Features
 
+**网页版**: [https://papernotes.org/ICML2026/others/cascaded_flow_matching_for_heterogeneous_tabular_data_with_mixed-type_features/](https://papernotes.org/ICML2026/others/cascaded_flow_matching_for_heterogeneous_tabular_data_with_mixed-type_features/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22816](https://arxiv.org/abs/2601.22816)  
 **代码**: https://github.com/muellermarkus/tabcascade  

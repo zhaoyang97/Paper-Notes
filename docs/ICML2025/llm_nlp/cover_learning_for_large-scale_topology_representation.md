@@ -13,8 +13,12 @@ tags:
   - "模糊覆盖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/cover_learning_for_large-scale_topology_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cover Learning for Large-Scale Topology Representation
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/cover_learning_for_large-scale_topology_representation/](https://papernotes.org/ICML2025/llm_nlp/cover_learning_for_large-scale_topology_representation/)  
 **会议**: ICML2025  
 **arXiv**: [2503.09767](https://arxiv.org/abs/2503.09767)  
 **代码**: [github.com/luisscoccola/shapediscover](https://github.com/luisscoccola/shapediscover)  

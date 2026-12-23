@@ -12,8 +12,12 @@ tags:
   - "伪增量学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentDet: A Shared-Blackboard Multi-Agent Framework for Zero-/Few-Shot Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/](https://papernotes.org/CVPR2026/llm_agent/agentdet_a_shared-blackboard_multi-agent_framework_for_zero-few-shot_object_dete/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_AgentDet_A_Shared-Blackboard_Multi-Agent_Framework_for_Zero-Few-Shot_Object_Detection_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "推理时监测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/shiftshield_detecting_jailbreak_attacks_against_large_vision-language_models_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/shiftshield_detecting_jailbreak_attacks_against_large_vision-language_models_via/](https://papernotes.org/AAAI2027/llm_safety/shiftshield_detecting_jailbreak_attacks_against_large_vision-language_models_via/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.07106](https://arxiv.org/abs/2612.07106)  
 **领域**: 安全  

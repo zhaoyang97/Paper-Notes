@@ -13,8 +13,12 @@ tags:
   - "LLaDA / Dream"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/dllm-cache_accelerating_diffusion_large_language_models_with_adaptive_caching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # dLLM-Cache: Accelerating Diffusion Large Language Models with Adaptive Caching
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/dllm-cache_accelerating_diffusion_large_language_models_with_adaptive_caching/](https://papernotes.org/ICML2026/llm_efficiency/dllm-cache_accelerating_diffusion_large_language_models_with_adaptive_caching/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.06295](https://arxiv.org/abs/2506.06295)  
 **代码**: https://github.com/maomaocun/dLLM-cache (有)  

@@ -13,8 +13,12 @@ tags:
   - "离线RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/path-coupled_bellman_flows_for_distributional_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Path-Coupled Bellman Flows for Distributional Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/path-coupled_bellman_flows_for_distributional_reinforcement_learning/](https://papernotes.org/ICML2026/image_generation/path-coupled_bellman_flows_for_distributional_reinforcement_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.08253](https://arxiv.org/abs/2605.08253)  
 **代码**: 无  

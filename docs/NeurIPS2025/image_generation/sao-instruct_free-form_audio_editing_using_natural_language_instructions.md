@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/sao-instruct_free-form_audio_editing_using_natural_language_instructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAO-Instruct: Free-form Audio Editing using Natural Language Instructions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/sao-instruct_free-form_audio_editing_using_natural_language_instructions/](https://papernotes.org/NeurIPS2025/image_generation/sao-instruct_free-form_audio_editing_using_natural_language_instructions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22795](https://arxiv.org/abs/2510.22795)  
 **代码**: [GitHub](https://eth-disco.github.io/sao-instruct)  

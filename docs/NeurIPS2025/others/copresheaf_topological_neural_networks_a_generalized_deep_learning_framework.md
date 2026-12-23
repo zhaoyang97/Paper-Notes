@@ -13,8 +13,12 @@ tags:
   - "各向异性表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Copresheaf Topological Neural Networks: A Generalized Deep Learning Framework
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/](https://papernotes.org/NeurIPS2025/others/copresheaf_topological_neural_networks_a_generalized_deep_learning_framework/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21251](https://arxiv.org/abs/2505.21251)  
 **代码**: 无  

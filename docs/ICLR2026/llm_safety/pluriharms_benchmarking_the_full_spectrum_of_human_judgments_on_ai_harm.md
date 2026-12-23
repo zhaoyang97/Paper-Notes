@@ -13,8 +13,12 @@ tags:
   - "安全基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/pluriharms_benchmarking_the_full_spectrum_of_human_judgments_on_ai_harm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PluriHarms: Benchmarking the Full Spectrum of Human Judgments on AI Harm
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/pluriharms_benchmarking_the_full_spectrum_of_human_judgments_on_ai_harm/](https://papernotes.org/ICLR2026/llm_safety/pluriharms_benchmarking_the_full_spectrum_of_human_judgments_on_ai_harm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=u7lXflJQX9](https://openreview.net/forum?id=u7lXflJQX9)  
 **项目页**: [https://jl3676.github.io/PluriHarms](https://jl3676.github.io/PluriHarms)  

@@ -13,8 +13,12 @@ tags:
   - "冻结 LLM 改装"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/drllm_dynamic_layer_routing_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dr.LLM: Dynamic Layer Routing in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/drllm_dynamic_layer_routing_in_llms/](https://papernotes.org/ICLR2026/model_compression/drllm_dynamic_layer_routing_in_llms/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/parameterlab/dr-llm](https://github.com/parameterlab/dr-llm)  
 **领域**: 模型压缩 / 自适应深度推理  

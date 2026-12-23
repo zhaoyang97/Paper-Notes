@@ -13,8 +13,12 @@ tags:
   - "定性空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/a_topological_rewriting_of_tarskis_mereogeometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Topological Rewriting of Tarski's Mereogeometry
 
+**网页版**: [https://papernotes.org/AAAI2026/others/a_topological_rewriting_of_tarskis_mereogeometry/](https://papernotes.org/AAAI2026/others/a_topological_rewriting_of_tarskis_mereogeometry/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12727](https://arxiv.org/abs/2511.12727)  
 **代码**: [λ-MM Coq库](https://www.univ-smb.fr/listic/technologies/logiciels/modeles-decidables-pour-la-specification-d-ontologies/extending-tarskis-mereo-geometry-with-topological-definitions/)  

@@ -13,8 +13,12 @@ tags:
   - "无监督模型选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/idest_assessing_self-supervised_learning_representations_via_intrinsic_dimension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IdEst: Assessing Self-Supervised Learning Representations via Intrinsic Dimension
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/idest_assessing_self-supervised_learning_representations_via_intrinsic_dimension/](https://papernotes.org/ICML2026/interpretability/idest_assessing_self-supervised_learning_representations_via_intrinsic_dimension/)  
 **会议**: ICML2026  
 **arXiv**: [2606.03338](https://arxiv.org/abs/2606.03338)  
 **代码**: 待确认  

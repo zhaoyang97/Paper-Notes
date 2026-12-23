@@ -14,8 +14,12 @@ tags:
   - "AI 研究助手"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/cmt-benchmark_a_benchmark_for_condensed_matter_theory_built_by_expert_researcher/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMT-Benchmark: A Benchmark for Condensed Matter Theory Built by Expert Researchers
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/cmt-benchmark_a_benchmark_for_condensed_matter_theory_built_by_expert_researcher/](https://papernotes.org/ICLR2026/llm_evaluation/cmt-benchmark_a_benchmark_for_condensed_matter_theory_built_by_expert_researcher/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pX6B28ynNh](https://openreview.net/forum?id=pX6B28ynNh)  
 **代码/数据**: Hugging Face 数据集已公开，机器评分代码承诺后续释放  

@@ -13,8 +13,12 @@ tags:
   - "位姿估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/no_pose_at_all_self-supervised_pose-free_3d_gaussian_splatting_from_sparse_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Pose at All: Self-Supervised Pose-Free 3D Gaussian Splatting from Sparse Views
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/no_pose_at_all_self-supervised_pose-free_3d_gaussian_splatting_from_sparse_views/](https://papernotes.org/ICCV2025/3d_reconstruction/no_pose_at_all_self-supervised_pose-free_3d_gaussian_splatting_from_sparse_views/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.01171](https://arxiv.org/abs/2508.01171)  
 **代码**: [项目页面](https://ranrhuang.github.io/spfsplat/)  

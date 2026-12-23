@@ -13,8 +13,12 @@ tags:
   - "预训练微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/graph_generative_pre-trained_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Generative Pre-trained Transformer (G2PT)
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/graph_generative_pre-trained_transformer/](https://papernotes.org/ICML2025/computational_biology/graph_generative_pre-trained_transformer/)  
 **会议**: ICML2025  
 **arXiv**: [2501.01073](https://arxiv.org/abs/2501.01073)  
 **代码**: [tufts-ml/G2PT](https://github.com/tufts-ml/G2PT)  

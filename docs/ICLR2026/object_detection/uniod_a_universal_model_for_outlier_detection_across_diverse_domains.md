@@ -13,8 +13,12 @@ tags:
   - "泛化界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniOD: A Universal Model for Outlier Detection across Diverse Domains
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/](https://papernotes.org/ICLR2026/object_detection/uniod_a_universal_model_for_outlier_detection_across_diverse_domains/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Eu25AOvORb](https://openreview.net/forum?id=Eu25AOvORb)  
 **代码**: https://github.com/fudazhiaka/UniOD  

@@ -13,8 +13,12 @@ tags:
   - "XLSR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/xlsr-mambo_scaling_the_hybrid_mamba-attention_backbone_for_audio_deepfake_detect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XLSR-MamBo: Scaling the Hybrid Mamba-Attention Backbone for Audio Deepfake Detection
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/xlsr-mambo_scaling_the_hybrid_mamba-attention_backbone_for_audio_deepfake_detect/](https://papernotes.org/ACL2026/audio_speech/xlsr-mambo_scaling_the_hybrid_mamba-attention_backbone_for_audio_deepfake_detect/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.02944](https://arxiv.org/abs/2601.02944)  
 **代码**: [GitHub](https://github.com/saki-ciallo/XLSR-MamBo)  

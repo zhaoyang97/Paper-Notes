@@ -13,8 +13,12 @@ tags:
   - "预训练语义保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/towards_calibrating_prompt_tuning_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Calibrating Prompt Tuning of Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/towards_calibrating_prompt_tuning_of_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/towards_calibrating_prompt_tuning_of_vision-language_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19024](https://arxiv.org/abs/2602.19024)  
 **代码**: [https://github.com/ashshaksharifdeen/TCPT](https://github.com/ashshaksharifdeen/TCPT)  

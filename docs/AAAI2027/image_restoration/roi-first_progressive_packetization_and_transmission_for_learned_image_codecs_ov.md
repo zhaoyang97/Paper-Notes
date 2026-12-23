@@ -13,8 +13,12 @@ tags:
   - "不等差错保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_restoration/roi-first_progressive_packetization_and_transmission_for_learned_image_codecs_ov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROI-First Progressive Packetization and Transmission for Learned Image Codecs over Erasure Channels
 
+**网页版**: [https://papernotes.org/AAAI2027/image_restoration/roi-first_progressive_packetization_and_transmission_for_learned_image_codecs_ov/](https://papernotes.org/AAAI2027/image_restoration/roi-first_progressive_packetization_and_transmission_for_learned_image_codecs_ov/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.09786](https://arxiv.org/abs/2612.09786)  
 **代码**: [https://github.com/aalance/PASG](https://github.com/aalance/PASG)  

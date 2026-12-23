@@ -13,8 +13,12 @@ tags:
   - "LLM编程智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/utboost_rigorous_evaluation_of_coding_agents_on_swe-bench/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/utboost_rigorous_evaluation_of_coding_agents_on_swe-bench/](https://papernotes.org/ACL2025/code_intelligence/utboost_rigorous_evaluation_of_coding_agents_on_swe-bench/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.09289](https://arxiv.org/abs/2506.09289)  
 **代码**: [github.com/CUHK-Shenzhen-SE/UTBoost](https://github.com/CUHK-Shenzhen-SE/UTBoost)  

@@ -13,8 +13,12 @@ tags:
   - "复杂地形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/geofar_geography-informed_frequency-aware_super-resolution_for_climate_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoFAR: Geography-Informed Frequency-Aware Super-Resolution for Climate Data
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/geofar_geography-informed_frequency-aware_super-resolution_for_climate_data/](https://papernotes.org/ICLR2026/physics/geofar_geography-informed_frequency-aware_super-resolution_for_climate_data/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0WHpOekph0](https://openreview.net/forum?id=0WHpOekph0)  
 **论文**: [Project Page](https://eceo-epfl.github.io/GeoFAR/)  

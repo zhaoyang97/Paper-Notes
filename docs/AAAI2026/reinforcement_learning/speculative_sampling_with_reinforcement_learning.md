@@ -12,8 +12,12 @@ tags:
   - "PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/speculative_sampling_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speculative Sampling with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/speculative_sampling_with_reinforcement_learning/](https://papernotes.org/AAAI2026/reinforcement_learning/speculative_sampling_with_reinforcement_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.12212](https://arxiv.org/abs/2601.12212)  
 **代码**: [github.com/wmd3i/ReSpS](https://github.com/wmd3i/ReSpS)  

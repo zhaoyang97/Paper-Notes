@@ -13,8 +13,12 @@ tags:
   - "碰撞概率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/sublinear_spectral_clustering_oracle_with_little_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sublinear Spectral Clustering Oracle with Little Memory
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/sublinear_spectral_clustering_oracle_with_little_memory/](https://papernotes.org/ICLR2026/learning_theory/sublinear_spectral_clustering_oracle_with_little_memory/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0GpolO2auw](https://openreview.net/forum?id=0GpolO2auw)  
 **领域**: 学习理论 / 亚线性算法  

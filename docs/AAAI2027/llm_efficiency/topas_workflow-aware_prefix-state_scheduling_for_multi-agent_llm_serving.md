@@ -13,8 +13,12 @@ tags:
   - "任务完成时间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_efficiency/topas_workflow-aware_prefix-state_scheduling_for_multi-agent_llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_efficiency/topas_workflow-aware_prefix-state_scheduling_for_multi-agent_llm_serving/](https://papernotes.org/AAAI2027/llm_efficiency/topas_workflow-aware_prefix-state_scheduling_for_multi-agent_llm_serving/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2608.25523](https://arxiv.org/abs/2608.25523)  
 **领域**: LLM效率  

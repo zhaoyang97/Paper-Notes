@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/disentangling_latent_shifts_of_in-context_learning_with_weak_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Latent Shifts of In-Context Learning with Weak Supervision
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/disentangling_latent_shifts_of_in-context_learning_with_weak_supervision/](https://papernotes.org/NeurIPS2025/model_compression/disentangling_latent_shifts_of_in-context_learning_with_weak_supervision/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.01508](https://arxiv.org/abs/2410.01508)  
 **代码**: [github.com/josipjukic/wilda](https://github.com/josipjukic/wilda)  

@@ -13,8 +13,12 @@ tags:
   - "LLM评测可信性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_from_reinforcement_learning_post-training_for_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Data Contamination from Reinforcement Learning Post-training for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_from_reinforcement_learning_post-training_for_large/](https://papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_from_reinforcement_learning_post-training_for_large/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EjiJmiA6ea](https://openreview.net/forum?id=EjiJmiA6ea)  
 **代码**: https://github.com/yongding-tao/RL-Data-Contamination  

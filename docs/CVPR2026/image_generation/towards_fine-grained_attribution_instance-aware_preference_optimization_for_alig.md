@@ -13,8 +13,12 @@ tags:
   - "空间稀疏奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/towards_fine-grained_attribution_instance-aware_preference_optimization_for_alig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Fine-Grained Attribution: Instance-Aware Preference Optimization for Aligning Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/towards_fine-grained_attribution_instance-aware_preference_optimization_for_alig/](https://papernotes.org/CVPR2026/image_generation/towards_fine-grained_attribution_instance-aware_preference_optimization_for_alig/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Towards_Fine-Grained_Attribution_Instance-Aware_Preference_Optimization_for_Aligning_Diffusion_Models_CVPR_2026_paper.html)  
 **领域**: 扩散模型 / 偏好对齐  

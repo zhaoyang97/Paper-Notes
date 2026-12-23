@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/decoupling_primitive_with_experts_dynamic_feature_alignment_for_compositional_ze/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Primitive with Experts: Dynamic Feature Alignment for Compositional Zero-Shot Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/decoupling_primitive_with_experts_dynamic_feature_alignment_for_compositional_ze/](https://papernotes.org/ICLR2026/multimodal_vlm/decoupling_primitive_with_experts_dynamic_feature_alignment_for_compositional_ze/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hUtTGobe1r](https://openreview.net/forum?id=hUtTGobe1r)
 **代码**: 待确认  

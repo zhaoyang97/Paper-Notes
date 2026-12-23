@@ -12,8 +12,12 @@ tags:
   - "农业保险"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/scalable_vision-guided_crop_yield_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Vision-Guided Crop Yield Estimation
 
+**网页版**: [https://papernotes.org/AAAI2026/others/scalable_vision-guided_crop_yield_estimation/](https://papernotes.org/AAAI2026/others/scalable_vision-guided_crop_yield_estimation/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.12999](https://arxiv.org/abs/2511.12999)  
 **代码**: [https://github.com/medhanieirgau/scalable-vision-guided-crop-yield-estimation](https://github.com/medhanieirgau/scalable-vision-guided-crop-yield-estimation)  

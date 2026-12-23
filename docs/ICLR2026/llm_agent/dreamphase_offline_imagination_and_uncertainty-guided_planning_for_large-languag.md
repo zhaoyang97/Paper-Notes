@@ -13,8 +13,12 @@ tags:
   - "语言反思"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/dreamphase_offline_imagination_and_uncertainty-guided_planning_for_large-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamPhase: Offline Imagination and Uncertainty-Guided Planning for Large-Language-Model Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/dreamphase_offline_imagination_and_uncertainty-guided_planning_for_large-languag/](https://papernotes.org/ICLR2026/llm_agent/dreamphase_offline_imagination_and_uncertainty-guided_planning_for_large-languag/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=81PJ2KPnmK](https://openreview.net/forum?id=81PJ2KPnmK)  
 **代码**: https://anonymous.4open.science/r/DreamPhase-A8AD/README.md （匿名仓）  

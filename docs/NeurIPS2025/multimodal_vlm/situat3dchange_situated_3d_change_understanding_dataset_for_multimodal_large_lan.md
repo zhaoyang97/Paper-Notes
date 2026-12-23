@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/situat3dchange_situated_3d_change_understanding_dataset_for_multimodal_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Situat3DChange: Situated 3D Change Understanding Dataset for Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/situat3dchange_situated_3d_change_understanding_dataset_for_multimodal_large_lan/](https://papernotes.org/NeurIPS2025/multimodal_vlm/situat3dchange_situated_3d_change_understanding_dataset_for_multimodal_large_lan/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11509](https://arxiv.org/abs/2510.11509)  
 **代码**: [https://github.com/RuipingL/Situat3DChange](https://github.com/RuipingL/Situat3DChange)  

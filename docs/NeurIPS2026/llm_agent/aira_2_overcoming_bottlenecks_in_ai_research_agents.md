@@ -13,8 +13,12 @@ tags:
   - "反应式智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/aira_2_overcoming_bottlenecks_in_ai_research_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIRA 2: Overcoming Bottlenecks in AI Research Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/aira_2_overcoming_bottlenecks_in_ai_research_agents/](https://papernotes.org/NeurIPS2026/llm_agent/aira_2_overcoming_bottlenecks_in_ai_research_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.26499](https://arxiv.org/abs/2603.26499)  
 **OpenReview**: [https://openreview.net/forum?id=OtCjJw41aB](https://openreview.net/forum?id=OtCjJw41aB)  

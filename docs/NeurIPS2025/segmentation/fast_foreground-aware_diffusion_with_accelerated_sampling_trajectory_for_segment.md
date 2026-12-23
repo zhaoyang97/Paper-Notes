@@ -13,8 +13,12 @@ tags:
   - "掩码引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/fast_foreground-aware_diffusion_with_accelerated_sampling_trajectory_for_segment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAST: Foreground-aware Diffusion with Accelerated Sampling Trajectory for Segmentation-oriented Anomaly Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/fast_foreground-aware_diffusion_with_accelerated_sampling_trajectory_for_segment/](https://papernotes.org/NeurIPS2025/segmentation/fast_foreground-aware_diffusion_with_accelerated_sampling_trajectory_for_segment/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20295](https://arxiv.org/abs/2509.20295)  
 **代码**: [https://github.com/Chhro123/fast-foreground-aware-anomaly-synthesis](https://github.com/Chhro123/fast-foreground-aware-anomaly-synthesis)  

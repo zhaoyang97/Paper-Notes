@@ -13,8 +13,12 @@ tags:
   - "Image-to-Video"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/mikudance_animating_character_art_with_mixed_motion_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MikuDance: Animating Character Art with Mixed Motion Dynamics
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/mikudance_animating_character_art_with_mixed_motion_dynamics/](https://papernotes.org/ICCV2025/video_understanding/mikudance_animating_character_art_with_mixed_motion_dynamics/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.08656](https://arxiv.org/abs/2411.08656)  
 **代码**: [https://kebii.github.io/MikuDance](https://kebii.github.io/MikuDance)  

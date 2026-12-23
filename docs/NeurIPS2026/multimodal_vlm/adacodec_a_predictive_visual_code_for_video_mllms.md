@@ -14,8 +14,12 @@ tags:
   - "高效视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/adacodec_a_predictive_visual_code_for_video_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaCodec: A Predictive Visual Code for Video MLLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/adacodec_a_predictive_visual_code_for_video_mllms/](https://papernotes.org/NeurIPS2026/multimodal_vlm/adacodec_a_predictive_visual_code_for_video_mllms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.02569](https://arxiv.org/abs/2606.02569)  
 **论文**: [https://arxiv.org/abs/2606.02569](https://arxiv.org/abs/2606.02569)  

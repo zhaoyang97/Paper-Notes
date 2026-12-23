@@ -13,8 +13,12 @@ tags:
   - "分布偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/can_we_generate_portable_representations_for_clinical_time_series_data_using_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can we generate portable representations for clinical time series data using LLMs?
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/can_we_generate_portable_representations_for_clinical_time_series_data_using_llm/](https://papernotes.org/ICLR2026/time_series/can_we_generate_portable_representations_for_clinical_time_series_data_using_llm/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pXw0uRTSKT](https://openreview.net/forum?id=pXw0uRTSKT)  
 **代码**: https://github.com/Jerryji007/Record2Vec-ICLR2026  

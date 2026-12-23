@@ -14,8 +14,12 @@ tags:
   - "知识检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/mire_enhancing_multimodal_queries_representation_via_fusion-free_modality_intera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRe: Enhancing Multimodal Queries Representation via Fusion-Free Modality Interaction
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/mire_enhancing_multimodal_queries_representation_via_fusion-free_modality_intera/](https://papernotes.org/ACL2025/multimodal_vlm/mire_enhancing_multimodal_queries_representation_via_fusion-free_modality_intera/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.08334](https://arxiv.org/abs/2411.08334)  
 **作者**: Yeong-Joon Ju, Ho-Joong Kim, Seong-Whan Lee (Korea University)

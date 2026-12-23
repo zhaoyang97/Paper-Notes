@@ -13,8 +13,12 @@ tags:
   - "VDETR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/addressing_data_scarcity_in_3d_trauma_detection_through_self-supervised_and_semi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Addressing Data Scarcity in 3D Trauma Detection through Self-Supervised and Semi-Supervised Learning with Vertex Relative Position Encoding
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/addressing_data_scarcity_in_3d_trauma_detection_through_self-supervised_and_semi/](https://papernotes.org/CVPR2025/medical_imaging/addressing_data_scarcity_in_3d_trauma_detection_through_self-supervised_and_semi/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12514](https://arxiv.org/abs/2603.12514)  
 **代码**: [github.com/shivasmic/3d-trauma-detection-ssl](https://github.com/shivasmic/3d-trauma-detection-ssl)  

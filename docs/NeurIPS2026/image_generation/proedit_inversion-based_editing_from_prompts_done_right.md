@@ -13,8 +13,12 @@ tags:
   - "注意力控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/proedit_inversion-based_editing_from_prompts_done_right/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProEdit: Inversion-based Editing From Prompts Done Right
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/proedit_inversion-based_editing_from_prompts_done_right/](https://papernotes.org/NeurIPS2026/image_generation/proedit_inversion-based_editing_from_prompts_done_right/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.22118](https://arxiv.org/abs/2512.22118)  
 **代码**: [https://isee-laboratory.github.io/ProEdit/](https://isee-laboratory.github.io/ProEdit/)  

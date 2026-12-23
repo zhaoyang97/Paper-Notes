@@ -13,8 +13,12 @@ tags:
   - "自动标定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/prada_projective_radial_distortion_averaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRaDA: Projective Radial Distortion Averaging
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/prada_projective_radial_distortion_averaging/](https://papernotes.org/CVPR2025/localization_slam/prada_projective_radial_distortion_averaging/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.16499](https://arxiv.org/abs/2504.16499)  
 **代码**: 无  

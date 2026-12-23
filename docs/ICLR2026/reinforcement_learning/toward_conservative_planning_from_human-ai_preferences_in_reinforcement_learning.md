@@ -13,8 +13,12 @@ tags:
   - "样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/toward_conservative_planning_from_human-ai_preferences_in_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Conservative Planning from Human-AI Preferences in Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/toward_conservative_planning_from_human-ai_preferences_in_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/toward_conservative_planning_from_human-ai_preferences_in_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yzHwT3gfaE](https://openreview.net/forum?id=yzHwT3gfaE)  
 **代码**: https://github.com/Rshias/MCP (有)  

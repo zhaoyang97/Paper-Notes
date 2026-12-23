@@ -13,8 +13,12 @@ tags:
   - "渐近最优性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/regret_analysis_of_retry-based_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regret Analysis of Retry-Based Bandits
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/regret_analysis_of_retry-based_bandits/](https://papernotes.org/ICLR2027/reinforcement_learning/regret_analysis_of_retry-based_bandits/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.20854](https://arxiv.org/abs/2605.20854)  
 **OpenReview**: [https://openreview.net/forum?id=sj9rADnnRU](https://openreview.net/forum?id=sj9rADnnRU)  

@@ -13,8 +13,12 @@ tags:
   - "KV 注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/cross-controlnet_training-free_fusion_of_multiple_conditions_for_text-to-image_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-ControlNet: Training-Free Fusion of Multiple Conditions for Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/cross-controlnet_training-free_fusion_of_multiple_conditions_for_text-to-image_g/](https://papernotes.org/ICLR2026/image_generation/cross-controlnet_training-free_fusion_of_multiple_conditions_for_text-to-image_g/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=89j1hUxOiF](https://openreview.net/forum?id=89j1hUxOiF)  
 **代码**: 无  

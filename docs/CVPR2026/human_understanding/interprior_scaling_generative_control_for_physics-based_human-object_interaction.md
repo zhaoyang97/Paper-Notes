@@ -13,8 +13,12 @@ tags:
   - "RL 微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/interprior_scaling_generative_control_for_physics-based_human-object_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterPrior: Scaling Generative Control for Physics-Based Human-Object Interactions
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/interprior_scaling_generative_control_for_physics-based_human-object_interaction/](https://papernotes.org/CVPR2026/human_understanding/interprior_scaling_generative_control_for_physics-based_human-object_interaction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_InterPrior_Scaling_Generative_Control_for_Physics-Based_Human-Object_Interactions_CVPR_2026_paper.html)  
 **代码**: 项目页 https://sirui-xu.github.io/InterPrior  

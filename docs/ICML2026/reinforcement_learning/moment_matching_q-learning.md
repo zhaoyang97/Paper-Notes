@@ -14,8 +14,12 @@ tags:
   - "一致性模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/moment_matching_q-learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoMa QL: 用矩匹配加速扩散/流匹配策略的离线 + 离线-在线 RL
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/moment_matching_q-learning/](https://papernotes.org/ICML2026/reinforcement_learning/moment_matching_q-learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29033](https://arxiv.org/abs/2605.29033)  
 **代码**: 暂未公开  

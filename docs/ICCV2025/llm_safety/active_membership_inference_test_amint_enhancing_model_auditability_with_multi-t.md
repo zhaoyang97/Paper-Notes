@@ -13,8 +13,12 @@ tags:
   - "模型透明度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/active_membership_inference_test_amint_enhancing_model_auditability_with_multi-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Membership Inference Test (aMINT): Enhancing Model Auditability with Multi-Task Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/active_membership_inference_test_amint_enhancing_model_auditability_with_multi-t/](https://papernotes.org/ICCV2025/llm_safety/active_membership_inference_test_amint_enhancing_model_auditability_with_multi-t/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.07879](https://arxiv.org/abs/2509.07879)  
 **代码**: [GitHub](https://github.com/DanieldeAlcala/Membership-Inference-Test.git)  

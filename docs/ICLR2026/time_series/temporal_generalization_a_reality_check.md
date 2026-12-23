@@ -13,8 +13,12 @@ tags:
   - "持续学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/temporal_generalization_a_reality_check/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Generalization: A Reality Check
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/temporal_generalization_a_reality_check/](https://papernotes.org/ICLR2026/time_series/temporal_generalization_a_reality_check/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Wz0ILlbh9U](https://openreview.net/forum?id=Wz0ILlbh9U)  
 **代码**: https://github.com/divyam3897/TG  

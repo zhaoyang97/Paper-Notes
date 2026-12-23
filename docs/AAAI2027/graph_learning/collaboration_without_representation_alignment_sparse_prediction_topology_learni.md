@@ -12,8 +12,12 @@ tags:
   - "异构预测器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/graph_learning/collaboration_without_representation_alignment_sparse_prediction_topology_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaboration without Representation Alignment: Sparse Prediction Topology Learning for Vertical Graph Views
 
+**网页版**: [https://papernotes.org/AAAI2027/graph_learning/collaboration_without_representation_alignment_sparse_prediction_topology_learni/](https://papernotes.org/AAAI2027/graph_learning/collaboration_without_representation_alignment_sparse_prediction_topology_learni/)  
 **会议**: AAAI 2027（作者手稿自报录用，未独立核实）  
 **arXiv**: [2612.11455](https://arxiv.org/abs/2612.11455)  
 **代码**: [https://github.com/YinKuanL/TA-DVFG](https://github.com/YinKuanL/TA-DVFG)  

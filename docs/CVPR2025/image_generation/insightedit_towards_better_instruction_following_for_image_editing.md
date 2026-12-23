@@ -14,8 +14,12 @@ tags:
   - "AdvancedEdit dataset"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/insightedit_towards_better_instruction_following_for_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InsightEdit: Towards Better Instruction Following for Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/insightedit_towards_better_instruction_following_for_image_editing/](https://papernotes.org/CVPR2025/image_generation/insightedit_towards_better_instruction_following_for_image_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17323](https://arxiv.org/abs/2411.17323)  
 **代码**: [项目页面](https://poppyxu.github.io/InsightEdit_web/)  

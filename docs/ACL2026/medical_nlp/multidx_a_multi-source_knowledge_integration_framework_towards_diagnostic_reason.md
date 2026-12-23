@@ -13,8 +13,12 @@ tags:
   - "Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/multidx_a_multi-source_knowledge_integration_framework_towards_diagnostic_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiDx: A Multi-Source Knowledge Integration Framework towards Diagnostic Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/multidx_a_multi-source_knowledge_integration_framework_towards_diagnostic_reason/](https://papernotes.org/ACL2026/medical_nlp/multidx_a_multi-source_knowledge_integration_framework_towards_diagnostic_reason/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.24186](https://arxiv.org/abs/2604.24186)  
 **代码**: https://github.com/Applied-Machine-Learning-Lab/ACL2026-MultiDx  

@@ -13,8 +13,12 @@ tags:
   - "解耦现象"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Reliability in LLM-based Human Behavior Simulation
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/](https://papernotes.org/EMNLP2026/llm_reasoning/understanding_reliability_in_llm-based_human_behavior_simulation/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1269/)  
 **代码**: [Project Page](https://yupei-wang.github.io/understand_reliability/)  

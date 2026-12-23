@@ -13,8 +13,12 @@ tags:
   - "网页编译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Web$hell: A Unified Interface for Agentic Web Access
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/](https://papernotes.org/ICLR2027/llm_agent/webhell_a_unified_interface_for_agentic_web_access/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.13416](https://arxiv.org/abs/2610.13416)  
 **OpenReview**: [https://openreview.net/forum?id=CByAJ2zQdl](https://openreview.net/forum?id=CByAJ2zQdl)  

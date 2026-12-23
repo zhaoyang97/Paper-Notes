@@ -13,8 +13,12 @@ tags:
   - "记忆库"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/dynamic_multi-sample_mixup_with_gradient_exploration_for_open-set_graph_anomaly_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Multi-sample Mixup with Gradient Exploration for Open-set Graph Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/dynamic_multi-sample_mixup_with_gradient_exploration_for_open-set_graph_anomaly_/](https://papernotes.org/ICLR2026/graph_learning/dynamic_multi-sample_mixup_with_gradient_exploration_for_open-set_graph_anomaly_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zefuSJ3nOg](https://openreview.net/forum?id=zefuSJ3nOg)  
 **代码**: https://github.com/yucy324/DEMO  

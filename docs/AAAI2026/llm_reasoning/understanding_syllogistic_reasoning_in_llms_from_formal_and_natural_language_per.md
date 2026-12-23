@@ -14,8 +14,12 @@ tags:
   - "双维度评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/understanding_syllogistic_reasoning_in_llms_from_formal_and_natural_language_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Syllogistic Reasoning in LLMs from Formal and Natural Language Perspectives
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/understanding_syllogistic_reasoning_in_llms_from_formal_and_natural_language_per/](https://papernotes.org/AAAI2026/llm_reasoning/understanding_syllogistic_reasoning_in_llms_from_formal_and_natural_language_per/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.12620](https://arxiv.org/abs/2512.12620)  
 **作者**: Aheli Poddar, Saptarshi Sahoo, Sujata Ghosh  

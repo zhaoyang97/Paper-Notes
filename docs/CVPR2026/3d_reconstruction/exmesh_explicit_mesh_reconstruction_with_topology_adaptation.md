@@ -13,8 +13,12 @@ tags:
   - "UV 解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExMesh: EXplicit Mesh Reconstruction with Topology Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/](https://papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.07288](https://arxiv.org/abs/2606.07288)  
 **代码**: 无（论文未公开）  

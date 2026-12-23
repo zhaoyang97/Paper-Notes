@@ -14,8 +14,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/contact-guided_real2sim_from_monocular_video_with_planar_scene_primitives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contact-guided Real2Sim from Monocular Video with Planar Scene Primitives
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/contact-guided_real2sim_from_monocular_video_with_planar_scene_primitives/](https://papernotes.org/ICLR2026/3d_reconstruction/contact-guided_real2sim_from_monocular_video_with_planar_scene_primitives/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xlr3NqxUqY](https://openreview.net/forum?id=xlr3NqxUqY)  
 **代码**: [crisp-real2sim.github.io/CRISP-Real2Sim](https://crisp-real2sim.github.io/CRISP-Real2Sim)  

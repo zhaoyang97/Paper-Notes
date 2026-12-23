@@ -13,8 +13,12 @@ tags:
   - "Chain-of-Thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/heie_mllm-based_hierarchical_explainable_aigc_image_implausibility_evaluator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HEIE: MLLM-Based Hierarchical Explainable AIGC Image Implausibility Evaluator
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/heie_mllm-based_hierarchical_explainable_aigc_image_implausibility_evaluator/](https://papernotes.org/CVPR2025/multimodal_vlm/heie_mllm-based_hierarchical_explainable_aigc_image_implausibility_evaluator/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17261](https://arxiv.org/abs/2411.17261)  
 **代码**: [https://yfthu.github.io/HEIE/](https://yfthu.github.io/HEIE/) (项目页面)  

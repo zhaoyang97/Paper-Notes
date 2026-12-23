@@ -13,8 +13,12 @@ tags:
   - "前向损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/train_on_validation_tov_fast_data_selection_with_applications_to_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Train on Validation (ToV): Fast Data Selection with Applications to Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/train_on_validation_tov_fast_data_selection_with_applications_to_fine-tuning/](https://papernotes.org/ICLR2026/llm_pretraining/train_on_validation_tov_fast_data_selection_with_applications_to_fine-tuning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fWHd3yYicX](https://openreview.net/forum?id=fWHd3yYicX)  
 **领域**: LLM预训练 / 数据筛选  

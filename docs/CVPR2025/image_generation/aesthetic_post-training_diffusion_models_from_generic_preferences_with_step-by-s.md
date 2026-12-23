@@ -13,8 +13,12 @@ tags:
   - "在线学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/aesthetic_post-training_diffusion_models_from_generic_preferences_with_step-by-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aesthetic Post-Training Diffusion Models from Generic Preferences with Step-by-step Preference Optimization
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/aesthetic_post-training_diffusion_models_from_generic_preferences_with_step-by-s/](https://papernotes.org/CVPR2025/image_generation/aesthetic_post-training_diffusion_models_from_generic_preferences_with_step-by-s/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.04314](https://arxiv.org/abs/2406.04314)  
 **代码**: [https://github.com/RockeyCoss/SPO](https://github.com/RockeyCoss/SPO)  

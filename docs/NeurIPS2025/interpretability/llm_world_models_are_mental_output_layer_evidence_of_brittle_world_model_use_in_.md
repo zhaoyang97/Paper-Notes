@@ -13,8 +13,12 @@ tags:
   - "脆弱性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/llm_world_models_are_mental_output_layer_evidence_of_brittle_world_model_use_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM World Models Are Mental: Output Layer Evidence of Brittle World Model Use in LLM Mechanical Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/llm_world_models_are_mental_output_layer_evidence_of_brittle_world_model_use_in_/](https://papernotes.org/NeurIPS2025/interpretability/llm_world_models_are_mental_output_layer_evidence_of_brittle_world_model_use_in_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.15521](https://arxiv.org/abs/2507.15521)  
 **代码**: [实验脚本](https://osf.io/mn9hy/) (有，OSF平台)  

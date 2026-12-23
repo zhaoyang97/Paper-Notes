@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Fake: Benchmarking Unified Multimodal Social Media Deepfake Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/](https://papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.01638](https://arxiv.org/abs/2605.01638)  
 **代码**: [项目主页](https://tianxiao1201.github.io/omni-fake-project-page/)  

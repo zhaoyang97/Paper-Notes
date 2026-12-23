@@ -13,8 +13,12 @@ tags:
   - "Paprika"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/training_a_generally_curious_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training a Generally Curious Agent (Paprika)
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/training_a_generally_curious_agent/](https://papernotes.org/ICML2025/model_compression/training_a_generally_curious_agent/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.17543](https://arxiv.org/abs/2502.17543)  
 **代码**: -  

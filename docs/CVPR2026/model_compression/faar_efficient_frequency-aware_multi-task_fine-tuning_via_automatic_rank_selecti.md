@@ -13,8 +13,12 @@ tags:
   - "PEFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/faar_efficient_frequency-aware_multi-task_fine-tuning_via_automatic_rank_selecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAAR: Efficient Frequency-Aware Multi-Task Fine-Tuning via Automatic Rank Selection
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/faar_efficient_frequency-aware_multi-task_fine-tuning_via_automatic_rank_selecti/](https://papernotes.org/CVPR2026/model_compression/faar_efficient_frequency-aware_multi-task_fine-tuning_via_automatic_rank_selecti/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.20403](https://arxiv.org/abs/2603.20403)  
 **代码**: 有（论文中提到）  

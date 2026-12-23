@@ -13,8 +13,12 @@ tags:
   - "合成图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/generating_a_paracosm_for_training-free_zero-shot_composed_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating a Paracosm for Training-Free Zero-Shot Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/generating_a_paracosm_for_training-free_zero-shot_composed_image_retrieval/](https://papernotes.org/ECCV2026/multimodal_vlm/generating_a_paracosm_for_training-free_zero-shot_composed_image_retrieval/)  
 **会议**: ECCV 2026  
 **arXiv**: [2602.00813](https://arxiv.org/abs/2602.00813)  
 **代码**: [https://github.com/leowangtong/Paracosm/](https://github.com/leowangtong/Paracosm/)  

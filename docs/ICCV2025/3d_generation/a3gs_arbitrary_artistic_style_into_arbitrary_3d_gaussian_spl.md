@@ -13,8 +13,12 @@ tags:
   - "AdaIN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A3GS: Arbitrary Artistic Style into Arbitrary 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/](https://papernotes.org/ICCV2025/3d_generation/a3gs_arbitrary_artistic_style_into_arbitrary_3d_gaussian_spl/)  
 **会议**: ICCV 2025  
 **代码**: 无  
 **领域**: 3D生成与编辑  

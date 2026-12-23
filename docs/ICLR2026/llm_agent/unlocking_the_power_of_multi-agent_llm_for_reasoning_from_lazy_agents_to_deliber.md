@@ -13,8 +13,12 @@ tags:
   - "可验证奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/unlocking_the_power_of_multi-agent_llm_for_reasoning_from_lazy_agents_to_deliber/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking the Power of Multi-Agent LLM for Reasoning: From Lazy Agents to Deliberation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/unlocking_the_power_of_multi-agent_llm_for_reasoning_from_lazy_agents_to_deliber/](https://papernotes.org/ICLR2026/llm_agent/unlocking_the_power_of_multi-agent_llm_for_reasoning_from_lazy_agents_to_deliber/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5J6u03ObRZ](https://openreview.net/forum?id=5J6u03ObRZ)  
 **代码**: 无  

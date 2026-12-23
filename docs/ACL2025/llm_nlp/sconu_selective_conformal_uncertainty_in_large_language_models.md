@@ -13,8 +13,12 @@ tags:
   - "QA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sconu_selective_conformal_uncertainty_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SConU: Selective Conformal Uncertainty in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sconu_selective_conformal_uncertainty_in_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/sconu_selective_conformal_uncertainty_in_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.14154](https://arxiv.org/abs/2504.14154)  
 **代码**: [Zhiyuan-GG/SConU](https://github.com/Zhiyuan-GG/SConU)  

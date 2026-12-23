@@ -14,8 +14,12 @@ tags:
   - "基准评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLM Agents Respond to Disasters? Benchmarking Heterogeneous Geospatial Reasoning in Emergency Operations
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/](https://papernotes.org/NeurIPS2026/llm_agent/can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11633](https://arxiv.org/abs/2605.11633)  
 **代码**: [https://github.com/Junjue-Wang/DORA](https://github.com/Junjue-Wang/DORA)  

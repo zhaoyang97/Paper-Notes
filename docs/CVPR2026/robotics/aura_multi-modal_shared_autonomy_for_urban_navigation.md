@@ -13,8 +13,12 @@ tags:
   - "指令跟随"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/aura_multi-modal_shared_autonomy_for_urban_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AURA: Multi-modal Shared Autonomy for Urban Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/aura_multi-modal_shared_autonomy_for_urban_navigation/](https://papernotes.org/CVPR2026/robotics/aura_multi-modal_shared_autonomy_for_urban_navigation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_AURA_Multi-modal_Shared_Autonomy_for_Urban_Navigation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://vail-ucla.github.io/aura/ （未见独立代码仓）  

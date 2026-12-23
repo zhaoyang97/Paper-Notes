@@ -13,8 +13,12 @@ tags:
   - "校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/bolt_decisionaligned_distillation_and_budget-aware_routing_for_constrained_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BOLT: Decision‑Aligned Distillation and Budget-Aware Routing for Constrained Multimodal QA on Robots
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/bolt_decisionaligned_distillation_and_budget-aware_routing_for_constrained_multi/](https://papernotes.org/ICLR2026/robotics/bolt_decisionaligned_distillation_and_budget-aware_routing_for_constrained_multi/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Vsy3nAnaX6](https://openreview.net/forum?id=Vsy3nAnaX6)
 **代码**: https://github.com/A-leyenda/BOLT  

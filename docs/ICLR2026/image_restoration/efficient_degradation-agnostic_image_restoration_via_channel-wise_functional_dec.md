@@ -13,8 +13,12 @@ tags:
   - "高效模型设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Degradation-agnostic Image Restoration via Channel-Wise Functional Decomposition and Manifold Regularization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec/](https://papernotes.org/ICLR2026/image_restoration/efficient_degradation-agnostic_image_restoration_via_channel-wise_functional_dec/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview: jDMAvoLsVj](https://openreview.net/forum?id=jDMAvoLsVj)  
 **代码**: https://github.com/Amazingren/MIRAGE（有）  

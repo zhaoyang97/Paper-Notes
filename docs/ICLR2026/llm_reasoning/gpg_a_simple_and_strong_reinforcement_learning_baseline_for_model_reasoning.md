@@ -13,8 +13,12 @@ tags:
   - "RLHF 简化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/gpg_a_simple_and_strong_reinforcement_learning_baseline_for_model_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPG: A Simple and Strong Reinforcement Learning Baseline for Model Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/gpg_a_simple_and_strong_reinforcement_learning_baseline_for_model_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/gpg_a_simple_and_strong_reinforcement_learning_baseline_for_model_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=inccdtfx8x](https://openreview.net/forum?id=inccdtfx8x)  
 **代码**: [https://github.com/AMAP-ML/GPG](https://github.com/AMAP-ML/GPG)  

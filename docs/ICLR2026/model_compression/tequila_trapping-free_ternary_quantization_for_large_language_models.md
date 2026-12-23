@@ -13,8 +13,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/tequila_trapping-free_ternary_quantization_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tequila: Trapping-free Ternary Quantization for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/tequila_trapping-free_ternary_quantization_for_large_language_models/](https://papernotes.org/ICLR2026/model_compression/tequila_trapping-free_ternary_quantization_for_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9CZzD5LWdy](https://openreview.net/forum?id=9CZzD5LWdy)  
 **代码**: https://github.com/Tencent/AngelSlim/tree/tequila/TernaryQuant  

@@ -13,8 +13,12 @@ tags:
   - "多模态表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/distilling_and_adapting_a_topology-aware_framework_for_zero-shot_interaction_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling and Adapting: A Topology-Aware Framework for Zero-Shot Interaction Prediction in Multiplex Biological Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/distilling_and_adapting_a_topology-aware_framework_for_zero-shot_interaction_pre/](https://papernotes.org/ICLR2026/model_compression/distilling_and_adapting_a_topology-aware_framework_for_zero-shot_interaction_pre/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.06618](https://arxiv.org/abs/2603.06618)  
 **代码**: [有](https://github.com/alanadeng/CAZI-MBN)  

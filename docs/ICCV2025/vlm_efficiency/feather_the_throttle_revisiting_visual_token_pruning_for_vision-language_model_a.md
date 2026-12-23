@@ -13,8 +13,12 @@ tags:
   - "FEATHER"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_efficiency/feather_the_throttle_revisiting_visual_token_pruning_for_vision-language_model_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feather the Throttle: Revisiting Visual Token Pruning for Vision-Language Model Acceleration
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_efficiency/feather_the_throttle_revisiting_visual_token_pruning_for_vision-language_model_a/](https://papernotes.org/ICCV2025/vlm_efficiency/feather_the_throttle_revisiting_visual_token_pruning_for_vision-language_model_a/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.13180](https://arxiv.org/abs/2412.13180)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "线性基础漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Adjoint Matching for Fine-tuning Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/](https://papernotes.org/NeurIPS2026/image_generation/efficient_adjoint_matching_for_fine-tuning_diffusion_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11480](https://arxiv.org/abs/2605.11480)  
 **代码**: [https://github.com/swswss/EAM](https://github.com/swswss/EAM)  

@@ -12,8 +12,12 @@ tags:
   - "AGOP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/xrfm_accurate_scalable_and_interpretable_feature_learning_models_for_tabular_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # xRFM: Accurate, scalable, and interpretable feature learning models for tabular data
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/xrfm_accurate_scalable_and_interpretable_feature_learning_models_for_tabular_dat/](https://papernotes.org/ICLR2026/interpretability/xrfm_accurate_scalable_and_interpretable_feature_learning_models_for_tabular_dat/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wHuVdpnUFp](https://openreview.net/forum?id=wHuVdpnUFp)  
 **代码**: https://github.com/dmbeaglehole/xRFM  

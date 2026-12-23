@@ -13,8 +13,12 @@ tags:
   - "多模态基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/truckdrive_long-range_autonomous_highway_driving_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TruckDrive: Long-Range Autonomous Highway Driving Dataset
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/truckdrive_long-range_autonomous_highway_driving_dataset/](https://papernotes.org/CVPR2026/autonomous_driving/truckdrive_long-range_autonomous_highway_driving_dataset/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ghilotti_TruckDrive_Long-Range_Autonomous_Highway_Driving_Dataset_CVPR_2026_paper.html)  
 **代码**: light.princeton.edu/TruckDrive（数据集主页 + devkit，非 GitHub 代码）  

@@ -13,8 +13,12 @@ tags:
   - "层次化思维"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/optitree_hierarchical_thoughts_generation_with_tree_search_for_llm_optimization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OptiTree: Hierarchical Thoughts Generation with Tree Search for LLM Optimization Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/optitree_hierarchical_thoughts_generation_with_tree_search_for_llm_optimization_/](https://papernotes.org/NeurIPS2025/llm_evaluation/optitree_hierarchical_thoughts_generation_with_tree_search_for_llm_optimization_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22192](https://arxiv.org/abs/2510.22192)  
 **代码**: [GitHub](https://github.com/MIRALab-USTC/OptiTree/tree/main)  

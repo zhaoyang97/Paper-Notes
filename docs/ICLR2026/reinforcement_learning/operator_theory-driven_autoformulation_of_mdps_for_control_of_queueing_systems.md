@@ -13,8 +13,12 @@ tags:
   - "蒙特卡洛树搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/operator_theory-driven_autoformulation_of_mdps_for_control_of_queueing_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Operator Theory-Driven Autoformulation of MDPs for Control of Queueing Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/operator_theory-driven_autoformulation_of_mdps_for_control_of_queueing_systems/](https://papernotes.org/ICLR2026/reinforcement_learning/operator_theory-driven_autoformulation_of_mdps_for_control_of_queueing_systems/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hPOImB2mZW](https://openreview.net/forum?id=hPOImB2mZW)  
 **代码**: 论文称随文公开数据集与代码（"available here"），具体仓库以原文为准  

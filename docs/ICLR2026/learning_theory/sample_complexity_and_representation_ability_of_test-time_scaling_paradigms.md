@@ -15,8 +15,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/sample_complexity_and_representation_ability_of_test-time_scaling_paradigms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample Complexity and Representation Ability of Test-time Scaling Paradigms
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/sample_complexity_and_representation_ability_of_test-time_scaling_paradigms/](https://papernotes.org/ICLR2026/learning_theory/sample_complexity_and_representation_ability_of_test-time_scaling_paradigms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RJDIX75TEE](https://openreview.net/forum?id=RJDIX75TEE)  
 **代码**: https://github.com/LithiumDA/Representation-Ability-of-Test-time-Scaling  

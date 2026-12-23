@@ -14,8 +14,12 @@ tags:
   - "模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/o3n_omnidirectional_open-vocabulary_occupancy_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # O3N: Omnidirectional Open-Vocabulary Occupancy Prediction
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/o3n_omnidirectional_open-vocabulary_occupancy_prediction/](https://papernotes.org/CVPR2025/autonomous_driving/o3n_omnidirectional_open-vocabulary_occupancy_prediction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12144](https://arxiv.org/abs/2603.12144)  
 **代码**: 即将开源  

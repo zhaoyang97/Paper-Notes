@@ -13,8 +13,12 @@ tags:
   - "知识迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/seq2time_sequential_knowledge_transfer_for_video_llm_temporal_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seq2Time: Sequential Knowledge Transfer for Video LLM Temporal Grounding
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/seq2time_sequential_knowledge_transfer_for_video_llm_temporal_grounding/](https://papernotes.org/CVPR2025/video_understanding/seq2time_sequential_knowledge_transfer_for_video_llm_temporal_grounding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16932](https://arxiv.org/abs/2411.16932)  
 **代码**: 无  

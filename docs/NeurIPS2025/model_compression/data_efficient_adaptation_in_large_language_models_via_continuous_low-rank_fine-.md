@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/data_efficient_adaptation_in_large_language_models_via_continuous_low-rank_fine-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Efficient Adaptation in Large Language Models via Continuous Low-Rank Fine-Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/data_efficient_adaptation_in_large_language_models_via_continuous_low-rank_fine-/](https://papernotes.org/NeurIPS2025/model_compression/data_efficient_adaptation_in_large_language_models_via_continuous_low-rank_fine-/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18942](https://arxiv.org/abs/2509.18942)  
 **代码**: [GitHub](https://github.com/zzm-black/DEAL-Continuous-Low-Rank-Fine-Tuning)  

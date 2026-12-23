@@ -13,8 +13,12 @@ tags:
   - "物理仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/iterative_closed-loop_motion_synthesis_for_scaling_the_capabilities_of_humanoid_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iterative Closed-Loop Motion Synthesis for Scaling the Capabilities of Humanoid Control
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/iterative_closed-loop_motion_synthesis_for_scaling_the_capabilities_of_humanoid_/](https://papernotes.org/CVPR2026/robotics/iterative_closed-loop_motion_synthesis_for_scaling_the_capabilities_of_humanoid_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Iterative_Closed-Loop_Motion_Synthesis_for_Scaling_the_Capabilities_of_Humanoid_CVPR_2026_paper.html)  
 **代码**: https://wesleyxu224.github.io/CLAIMS/ (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "逆概率加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Learning-to-Defer with Expert-Conditional Advice
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/](https://papernotes.org/ICLR2027/learning_theory/consistent_learning-to-defer_with_expert-conditional_advice/)  
 **会议**: ICLR 2027  
 **arXiv**: [2603.14324](https://arxiv.org/abs/2603.14324)  
 **OpenReview**: [https://openreview.net/forum?id=4URcCTVNZQ](https://openreview.net/forum?id=4URcCTVNZQ)  

@@ -13,8 +13,12 @@ tags:
   - "鲁棒不确定性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/split_conformal_interval_length_under_huber_contamination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Split Conformal Interval Length under Huber Contamination
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/split_conformal_interval_length_under_huber_contamination/](https://papernotes.org/ICLR2027/learning_theory/split_conformal_interval_length_under_huber_contamination/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.15458](https://arxiv.org/abs/2610.15458)  
 **OpenReview**: [https://openreview.net/forum?id=CZAYiyPA34](https://openreview.net/forum?id=CZAYiyPA34)  

@@ -13,8 +13,12 @@ tags:
   - "参数高效适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focused Omni-Modal GUI Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/](https://papernotes.org/ICLR2027/llm_agent/focused_omni-modal_gui_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.26203](https://arxiv.org/abs/2610.26203)  
 **OpenReview**: [https://openreview.net/forum?id=LaOUMzqRa7](https://openreview.net/forum?id=LaOUMzqRa7)  

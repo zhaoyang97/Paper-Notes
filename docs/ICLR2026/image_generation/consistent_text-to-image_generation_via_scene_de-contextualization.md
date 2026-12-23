@@ -14,8 +14,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/consistent_text-to-image_generation_via_scene_de-contextualization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Text-to-Image Generation via Scene De-Contextualization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/consistent_text-to-image_generation_via_scene_de-contextualization/](https://papernotes.org/ICLR2026/image_generation/consistent_text-to-image_generation_via_scene_de-contextualization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.14553](https://arxiv.org/abs/2510.14553)  
 **代码**: [https://github.com/tntek/SDeC](https://github.com/tntek/SDeC)  

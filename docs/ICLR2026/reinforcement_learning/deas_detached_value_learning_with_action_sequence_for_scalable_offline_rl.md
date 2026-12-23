@@ -13,8 +13,12 @@ tags:
   - "VLA微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/deas_detached_value_learning_with_action_sequence_for_scalable_offline_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEAS: DEtached value learning with Action Sequence for Scalable Offline RL
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/deas_detached_value_learning_with_action_sequence_for_scalable_offline_rl/](https://papernotes.org/ICLR2026/reinforcement_learning/deas_detached_value_learning_with_action_sequence_for_scalable_offline_rl/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bVTaAXeBmE](https://openreview.net/forum?id=bVTaAXeBmE)  
 **代码**: https://changyeon.site/deas （项目页，含开源实现）  

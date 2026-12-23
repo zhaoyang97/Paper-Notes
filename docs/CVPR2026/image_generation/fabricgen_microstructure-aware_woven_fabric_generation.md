@@ -13,8 +13,12 @@ tags:
   - "文本到材质"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/fabricgen_microstructure-aware_woven_fabric_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FabricGen: Microstructure-Aware Woven Fabric Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/fabricgen_microstructure-aware_woven_fabric_generation/](https://papernotes.org/CVPR2026/image_generation/fabricgen_microstructure-aware_woven_fabric_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_FabricGen_Microstructure-Aware_Woven_Fabric_Generation_CVPR_2026_paper.html)  
 **代码**: 未开源  

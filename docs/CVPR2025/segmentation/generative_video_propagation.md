@@ -13,8 +13,12 @@ tags:
   - "选择性内容编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/generative_video_propagation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Video Propagation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/generative_video_propagation/](https://papernotes.org/CVPR2025/segmentation/generative_video_propagation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.19761](https://arxiv.org/abs/2412.19761)  
 **代码**: [https://genprop.github.io/](https://genprop.github.io/)  

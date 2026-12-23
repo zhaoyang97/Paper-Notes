@@ -13,8 +13,12 @@ tags:
   - "金融指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/ctbench_cryptocurrency_time_series_generation_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CTBench: Cryptocurrency Time Series Generation Benchmark
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/ctbench_cryptocurrency_time_series_generation_benchmark/](https://papernotes.org/ICLR2026/time_series/ctbench_cryptocurrency_time_series_generation_benchmark/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RzT2sombPD](https://openreview.net/forum?id=RzT2sombPD)  
 **代码**: https://github.com/MilleXi/CTBench/  

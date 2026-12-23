@@ -13,8 +13,12 @@ tags:
   - "问答系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/from_ambiguity_to_accuracy_the_transformative_effect_of_coreference_resolution_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Ambiguity to Accuracy: The Transformative Effect of Coreference Resolution on RAG Systems
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/from_ambiguity_to_accuracy_the_transformative_effect_of_coreference_resolution_o/](https://papernotes.org/ACL2025/information_retrieval/from_ambiguity_to_accuracy_the_transformative_effect_of_coreference_resolution_o/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.07847](https://arxiv.org/abs/2507.07847)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "离散时间模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/let_the_experts_speak_improving_survival_prediction_calibration_via_mixture-of-e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let the Experts Speak: Improving Survival Prediction & Calibration via Mixture-of-Experts Heads
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/let_the_experts_speak_improving_survival_prediction_calibration_via_mixture-of-e/](https://papernotes.org/NeurIPS2025/llm_efficiency/let_the_experts_speak_improving_survival_prediction_calibration_via_mixture-of-e/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.09567](https://arxiv.org/abs/2511.09567)  
 **代码**: [https://github.com/ToddMorrill/survival-moe](https://github.com/ToddMorrill/survival-moe)  

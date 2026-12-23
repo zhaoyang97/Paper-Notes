@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/larender_training-free_occlusion_control_in_image_generation_via_latent_renderin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaRender: Training-Free Occlusion Control in Image Generation via Latent Rendering
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/larender_training-free_occlusion_control_in_image_generation_via_latent_renderin/](https://papernotes.org/ICCV2025/image_generation/larender_training-free_occlusion_control_in_image_generation_via_latent_renderin/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.07647](https://arxiv.org/abs/2508.07647)  
 **代码**: [https://xiaohangzhan.github.io/projects/larender/](https://xiaohangzhan.github.io/projects/larender/)  

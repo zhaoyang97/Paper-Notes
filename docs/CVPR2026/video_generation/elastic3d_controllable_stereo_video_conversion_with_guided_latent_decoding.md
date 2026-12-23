@@ -13,8 +13,12 @@ tags:
   - "极线注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elastic3D: Controllable Stereo Video Conversion with Guided Latent Decoding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/](https://papernotes.org/CVPR2026/video_generation/elastic3d_controllable_stereo_video_conversion_with_guided_latent_decoding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Metzger_Elastic3D_Controllable_Stereo_Video_Conversion_with_Guided_Latent_Decoding_CVPR_2026_paper.html)  
 **代码**: 项目页 https://elastic3d.github.io （代码未明确开源）  

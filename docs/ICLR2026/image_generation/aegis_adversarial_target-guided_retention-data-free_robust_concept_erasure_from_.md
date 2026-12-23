@@ -13,8 +13,12 @@ tags:
   - "梯度投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/aegis_adversarial_target-guided_retention-data-free_robust_concept_erasure_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AEGIS: Adversarial Target-Guided Retention-Data-Free Robust Concept Erasure from Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/aegis_adversarial_target-guided_retention-data-free_robust_concept_erasure_from_/](https://papernotes.org/ICLR2026/image_generation/aegis_adversarial_target-guided_retention-data-free_robust_concept_erasure_from_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3y3hnL7KhS](https://openreview.net/forum?id=3y3hnL7KhS)  
 **代码**: [https://github.com/Feng-peng-Li/AEGIS](https://github.com/Feng-peng-Li/AEGIS)  

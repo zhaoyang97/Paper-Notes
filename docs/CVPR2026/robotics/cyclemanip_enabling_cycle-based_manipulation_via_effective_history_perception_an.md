@@ -13,8 +13,12 @@ tags:
   - "扩散策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/cyclemanip_enabling_cycle-based_manipulation_via_effective_history_perception_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CycleManip: Enabling Cycle-based Manipulation via Effective History Perception and Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/cyclemanip_enabling_cycle-based_manipulation_via_effective_history_perception_an/](https://papernotes.org/CVPR2026/robotics/cyclemanip_enabling_cycle-based_manipulation_via_effective_history_perception_an/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_CycleManip_Enabling_Cycle-based_Manipulation_via_Effective_History_Perception_and_Understanding_CVPR_2026_paper.html)  
 **代码**: 项目页 https://isee-laboratory.github.io/CycleManip/ （未见公开 GitHub）  

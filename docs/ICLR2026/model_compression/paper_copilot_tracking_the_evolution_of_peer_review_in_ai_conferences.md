@@ -14,8 +14,12 @@ tags:
   - "LLM 元数据提取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/paper_copilot_tracking_the_evolution_of_peer_review_in_ai_conferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Paper Copilot: Tracking the Evolution of Peer Review in AI Conferences
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/paper_copilot_tracking_the_evolution_of_peer_review_in_ai_conferences/](https://papernotes.org/ICLR2026/model_compression/paper_copilot_tracking_the_evolution_of_peer_review_in_ai_conferences/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.13201](https://arxiv.org/abs/2510.13201)  
 **代码**: [项目页面](https://papercopilot.com)  

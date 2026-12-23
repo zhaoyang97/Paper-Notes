@@ -13,8 +13,12 @@ tags:
   - "排行榜多重比较"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/resolution_diagnostics_for_paired_llm_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resolution Diagnostics for Paired LLM Evaluation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/resolution_diagnostics_for_paired_llm_evaluation/](https://papernotes.org/ICML2026/llm_evaluation/resolution_diagnostics_for_paired_llm_evaluation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30315](https://arxiv.org/abs/2605.30315)  
 **代码**: https://github.com/akotawala10/llm-power  

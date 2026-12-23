@@ -13,8 +13,12 @@ tags:
   - "解离路径"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioMD: All-atom Generative Model for Biomolecular Dynamics Simulation
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation/](https://papernotes.org/ICLR2026/computational_biology/biomd_all-atom_generative_model_for_biomolecular_dynamics_simulation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LQDeJk6NOr](https://openreview.net/forum?id=LQDeJk6NOr)  
 **代码**: 待确认  

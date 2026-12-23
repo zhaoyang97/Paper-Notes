@@ -13,8 +13,12 @@ tags:
   - "动态提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaCLIP: Adapting CLIP with Hybrid Learnable Prompts for Zero-Shot Anomaly Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/](https://papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.15795](https://arxiv.org/abs/2407.15795)  
 **代码**: [https://github.com/caoyunkang/AdaCLIP](https://github.com/caoyunkang/AdaCLIP) (开源，298⭐)  

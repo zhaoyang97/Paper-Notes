@@ -13,8 +13,12 @@ tags:
   - "奖励矫正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/on_the_generalization_of_sft_a_reinforcement_learning_perspective_with_reward_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Generalization of SFT: A Reinforcement Learning Perspective with Reward Rectification
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/on_the_generalization_of_sft_a_reinforcement_learning_perspective_with_reward_re/](https://papernotes.org/ICLR2026/reinforcement_learning/on_the_generalization_of_sft_a_reinforcement_learning_perspective_with_reward_re/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.05629](https://arxiv.org/abs/2508.05629)  
 **代码**: [GitHub](https://github.com/yongliang-wu/DFT)  

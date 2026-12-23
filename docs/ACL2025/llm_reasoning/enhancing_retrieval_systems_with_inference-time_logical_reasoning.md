@@ -14,8 +14,12 @@ tags:
   - "否定处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/enhancing_retrieval_systems_with_inference-time_logical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Retrieval Systems with Inference-Time Logical Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/enhancing_retrieval_systems_with_inference-time_logical_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/enhancing_retrieval_systems_with_inference-time_logical_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.17860](https://arxiv.org/abs/2503.17860)  
 **代码**: 未公开  

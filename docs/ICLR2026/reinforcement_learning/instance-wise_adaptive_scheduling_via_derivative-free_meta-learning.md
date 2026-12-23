@@ -15,8 +15,12 @@ tags:
   - "实例级自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/instance-wise_adaptive_scheduling_via_derivative-free_meta-learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instance-wise Adaptive Scheduling via Derivative-Free Meta-Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/instance-wise_adaptive_scheduling_via_derivative-free_meta-learning/](https://papernotes.org/ICLR2026/reinforcement_learning/instance-wise_adaptive_scheduling_via_derivative-free_meta-learning/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/calmQ/DF-META](https://github.com/calmQ/DF-META)  
 **领域**: 强化学习 / 神经组合优化 / 调度  

@@ -13,8 +13,12 @@ tags:
   - "辩论协议"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Pedagogical Oversight: A Multi-Agent Adversarial Framework for Reliable AI Tutoring
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/](https://papernotes.org/AAAI2026/llm_agent/hierarchical_pedagogical_oversight_a_multi-agent_adversarial_framework_for_relia/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.22496](https://arxiv.org/abs/2512.22496)  
 **代码**: 无  

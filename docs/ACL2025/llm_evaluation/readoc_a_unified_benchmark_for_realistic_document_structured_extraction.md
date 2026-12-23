@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/readoc_a_unified_benchmark_for_realistic_document_structured_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # READoc: A Unified Benchmark for Realistic Document Structured Extraction
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/readoc_a_unified_benchmark_for_realistic_document_structured_extraction/](https://papernotes.org/ACL2025/llm_evaluation/readoc_a_unified_benchmark_for_realistic_document_structured_extraction/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.05137](https://arxiv.org/abs/2409.05137)  
 **代码**: [有](https://github.com/icip-cas/READoc)  

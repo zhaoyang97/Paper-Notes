@@ -13,8 +13,12 @@ tags:
   - "两层神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/neural_networks_learn_generic_multi-index_models_near_information-theoretic_limi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Networks Learn Generic Multi-Index Models Near Information-Theoretic Limit
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/neural_networks_learn_generic_multi-index_models_near_information-theoretic_limi/](https://papernotes.org/ICLR2026/optimization/neural_networks_learn_generic_multi-index_models_near_information-theoretic_limi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.15120](https://arxiv.org/abs/2511.15120)  
 **代码**: 无  

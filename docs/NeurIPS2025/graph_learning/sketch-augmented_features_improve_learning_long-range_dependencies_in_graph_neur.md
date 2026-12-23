@@ -13,8 +13,12 @@ tags:
   - "Johnson-Lindenstrauss变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/sketch-augmented_features_improve_learning_long-range_dependencies_in_graph_neur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sketch-Augmented Features Improve Learning Long-Range Dependencies in Graph Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/sketch-augmented_features_improve_learning_long-range_dependencies_in_graph_neur/](https://papernotes.org/NeurIPS2025/graph_learning/sketch-augmented_features_improve_learning_long-range_dependencies_in_graph_neur/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.03824](https://arxiv.org/abs/2511.03824)  
 **代码**: [GitHub](https://github.com/ryienh/sketched-random-features)  

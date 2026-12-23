@@ -12,8 +12,12 @@ tags:
   - "掩码语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/mexma_token-level_objectives_improve_sentence_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEXMA: Token-level Objectives Improve Sentence Representations
 
+**网页版**: [https://papernotes.org/ACL2025/others/mexma_token-level_objectives_improve_sentence_representations/](https://papernotes.org/ACL2025/others/mexma_token-level_objectives_improve_sentence_representations/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.12737](https://arxiv.org/abs/2409.12737)  
 **代码**: 无  

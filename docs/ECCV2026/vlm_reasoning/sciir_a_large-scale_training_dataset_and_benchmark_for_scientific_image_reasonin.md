@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/sciir_a_large-scale_training_dataset_and_benchmark_for_scientific_image_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciIR: A Large-scale Training Dataset and Benchmark for Scientific Image Reasoning Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/sciir_a_large-scale_training_dataset_and_benchmark_for_scientific_image_reasonin/](https://papernotes.org/ECCV2026/vlm_reasoning/sciir_a_large-scale_training_dataset_and_benchmark_for_scientific_image_reasonin/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30124](https://arxiv.org/abs/2606.30124)  
 **代码**: [https://github.com/MAIR-Lab-HUST/SciIR](https://github.com/MAIR-Lab-HUST/SciIR) (有)  

@@ -13,8 +13,12 @@ tags:
   - "分层记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/progressive_online_video_understanding_with_evidence-aligned_timing_and_transpar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Online Video Understanding with Evidence-Aligned Timing and Transparent Decisions
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/progressive_online_video_understanding_with_evidence-aligned_timing_and_transpar/](https://papernotes.org/ICLR2026/video_understanding/progressive_online_video_understanding_with_evidence-aligned_timing_and_transpar/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oKB0CacHaM](https://openreview.net/forum?id=oKB0CacHaM)  
 **领域**: 视频理解 / 多模态VLM  

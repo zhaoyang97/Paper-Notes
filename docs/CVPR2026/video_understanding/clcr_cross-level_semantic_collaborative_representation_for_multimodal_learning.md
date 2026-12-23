@@ -13,8 +13,12 @@ tags:
   - "事件定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/clcr_cross-level_semantic_collaborative_representation_for_multimodal_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLCR: Cross-Level Semantic Collaborative Representation for Multimodal Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/clcr_cross-level_semantic_collaborative_representation_for_multimodal_learning/](https://papernotes.org/CVPR2026/video_understanding/clcr_cross-level_semantic_collaborative_representation_for_multimodal_learning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19605](https://arxiv.org/abs/2602.19605)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/gumbel_distillation_for_parallel_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gumbel Distillation for Parallel Text Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/gumbel_distillation_for_parallel_text_generation/](https://papernotes.org/ICLR2026/llm_efficiency/gumbel_distillation_for_parallel_text_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aEuqVZVCdr](https://openreview.net/forum?id=aEuqVZVCdr)  
 **代码**: 待确认  

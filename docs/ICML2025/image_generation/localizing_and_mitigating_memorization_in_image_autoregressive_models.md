@@ -13,8 +13,12 @@ tags:
   - "数据提取攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/localizing_and_mitigating_memorization_in_image_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Localizing and Mitigating Memorization in Image Autoregressive Models
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/localizing_and_mitigating_memorization_in_image_autoregressive_models/](https://papernotes.org/ICML2025/image_generation/localizing_and_mitigating_memorization_in_image_autoregressive_models/)  
 **会议**: ICML2025  
 **arXiv**: [2509.00488](https://arxiv.org/abs/2509.00488)  
 **作者**: Aditya Kasliwal, Franziska Boenisch, Adam Dziedzic  

@@ -13,8 +13,12 @@ tags:
   - "构象 ensemble"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/rigidity-aware_geometric_pretraining_for_protein_design_and_conformational_ensem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rigidity-Aware Geometric Pretraining for Protein Design and Conformational Ensembles
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/rigidity-aware_geometric_pretraining_for_protein_design_and_conformational_ensem/](https://papernotes.org/ICLR2026/computational_biology/rigidity-aware_geometric_pretraining_for_protein_design_and_conformational_ensem/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YAWpZcXHnP](https://openreview.net/forum?id=YAWpZcXHnP)  
 **代码**: 论文称代码已在公开仓库提供，缓存中未给出具体链接  

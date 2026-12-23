@@ -12,8 +12,12 @@ tags:
   - "低秩近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/emloc_emulator-based_memory-efficient_fine-tuning_with_lora_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMLoC: Emulator-based Memory-efficient Fine-tuning with LoRA Correction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/emloc_emulator-based_memory-efficient_fine-tuning_with_lora_correction/](https://papernotes.org/NeurIPS2025/model_compression/emloc_emulator-based_memory-efficient_fine-tuning_with_lora_correction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.12015](https://arxiv.org/abs/2506.12015)  
 **代码**: [https://hsi-che-lin.github.io/EMLoC](https://hsi-che-lin.github.io/EMLoC)  

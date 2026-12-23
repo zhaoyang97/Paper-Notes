@@ -13,8 +13,12 @@ tags:
   - "VR沉浸"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/solami_social_vision-language-action_modeling_for_immersive_interaction_with_3d_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOLAMI: Social Vision-Language-Action Modeling for Immersive Interaction with 3D Autonomous Characters
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/solami_social_vision-language-action_modeling_for_immersive_interaction_with_3d_/](https://papernotes.org/CVPR2025/robotics/solami_social_vision-language-action_modeling_for_immersive_interaction_with_3d_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00174](https://arxiv.org/abs/2412.00174)  
 **代码**: [项目主页](https://solami-ai.github.io/)  

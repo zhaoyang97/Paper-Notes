@@ -13,8 +13,12 @@ tags:
   - "Token效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/agentdropout_dynamic_agent_elimination_for_token-efficient_and_high-performance_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentDropout: Dynamic Agent Elimination for Token-Efficient and High-Performance LLM-Based Multi-Agent Collaboration
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/agentdropout_dynamic_agent_elimination_for_token-efficient_and_high-performance_/](https://papernotes.org/ACL2025/llm_nlp/agentdropout_dynamic_agent_elimination_for_token-efficient_and_high-performance_/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.18891](https://arxiv.org/abs/2503.18891)  
 **代码**: [https://github.com/wangzx1219/AgentDropout](https://github.com/wangzx1219/AgentDropout)  

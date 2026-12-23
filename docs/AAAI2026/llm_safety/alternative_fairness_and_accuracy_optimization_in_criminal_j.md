@@ -13,8 +13,12 @@ tags:
   - "个体公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/alternative_fairness_and_accuracy_optimization_in_criminal_j/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alternative Fairness and Accuracy Optimization in Criminal Justice
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/alternative_fairness_and_accuracy_optimization_in_criminal_j/](https://papernotes.org/AAAI2026/llm_safety/alternative_fairness_and_accuracy_optimization_in_criminal_j/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.04505v4](https://arxiv.org/abs/2511.04505v4)  
 **代码**: 无  

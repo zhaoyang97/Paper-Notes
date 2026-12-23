@@ -13,8 +13,12 @@ tags:
   - "双臂操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/towards_generalizable_robotic_manipulation_in_dynamic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Generalizable Robotic Manipulation in Dynamic Environments
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/towards_generalizable_robotic_manipulation_in_dynamic_environments/](https://papernotes.org/ECCV2026/robotics/towards_generalizable_robotic_manipulation_in_dynamic_environments/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.15620](https://arxiv.org/abs/2603.15620)  
 **代码**: [https://github.com/H-EmbodVis/DOMINO](https://github.com/H-EmbodVis/DOMINO)  

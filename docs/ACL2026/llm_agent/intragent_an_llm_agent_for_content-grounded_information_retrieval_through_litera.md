@@ -13,8 +13,12 @@ tags:
   - "科学问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/intragent_an_llm_agent_for_content-grounded_information_retrieval_through_litera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IntrAgent: An LLM Agent for Content-Grounded Information Retrieval through Literature Review
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/intragent_an_llm_agent_for_content-grounded_information_retrieval_through_litera/](https://papernotes.org/ACL2026/llm_agent/intragent_an_llm_agent_for_content-grounded_information_retrieval_through_litera/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.22861](https://arxiv.org/abs/2604.22861)  
 **代码**: https://github.com/FengboMa/IntrAgent (有)  

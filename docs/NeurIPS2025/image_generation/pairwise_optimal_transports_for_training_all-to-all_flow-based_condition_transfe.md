@@ -13,8 +13,12 @@ tags:
   - "分子优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/pairwise_optimal_transports_for_training_all-to-all_flow-based_condition_transfe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pairwise Optimal Transports for Training All-to-All Flow-Based Condition Transfer Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/pairwise_optimal_transports_for_training_all-to-all_flow-based_condition_transfe/](https://papernotes.org/NeurIPS2025/image_generation/pairwise_optimal_transports_for_training_all-to-all_flow-based_condition_transfe/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.03188](https://arxiv.org/abs/2504.03188)  
 **代码**: [GitHub](https://github.com/kotatumuri-room/A2A-FM)  

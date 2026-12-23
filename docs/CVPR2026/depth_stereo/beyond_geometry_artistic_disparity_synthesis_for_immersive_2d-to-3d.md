@@ -13,8 +13,12 @@ tags:
   - "深度风格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/beyond_geometry_artistic_disparity_synthesis_for_immersive_2d-to-3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Geometry: Artistic Disparity Synthesis for Immersive 2D-to-3D
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/beyond_geometry_artistic_disparity_synthesis_for_immersive_2d-to-3d/](https://papernotes.org/CVPR2026/depth_stereo/beyond_geometry_artistic_disparity_synthesis_for_immersive_2d-to-3d/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.05906](https://arxiv.org/abs/2603.05906)  
 **代码**: 无（暂未开源）  

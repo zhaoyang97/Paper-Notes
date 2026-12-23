@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/cos3d_collaborative_open-vocabulary_3d_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COS3D: Collaborative Open-Vocabulary 3D Segmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/cos3d_collaborative_open-vocabulary_3d_segmentation/](https://papernotes.org/NeurIPS2025/segmentation/cos3d_collaborative_open-vocabulary_3d_segmentation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20238](https://arxiv.org/abs/2510.20238)  
 **代码**: [GitHub](https://github.com/Runsong123/COS3D)  

@@ -13,8 +13,12 @@ tags:
   - "占用预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/urscenes_a_multi-scenario_dataset_for_unstructured_road_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URScenes: A Multi-scenario Dataset for Unstructured Road Environments
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/urscenes_a_multi-scenario_dataset_for_unstructured_road_environments/](https://papernotes.org/CVPR2026/autonomous_driving/urscenes_a_multi-scenario_dataset_for_unstructured_road_environments/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_URScenes_A_Multi-scenario_Dataset_for_Unstructured_Road_Environments_CVPR_2026_paper.html)  
 **代码**: http://www.sav-lab.com （数据与工具包，⚠️ 以原文为准）  

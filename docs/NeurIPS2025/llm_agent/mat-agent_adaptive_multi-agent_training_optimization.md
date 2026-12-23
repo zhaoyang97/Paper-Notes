@@ -13,8 +13,12 @@ tags:
   - "dynamic configuration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/mat-agent_adaptive_multi-agent_training_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAT-Agent: Adaptive Multi-Agent Training Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/mat-agent_adaptive_multi-agent_training_optimization/](https://papernotes.org/NeurIPS2025/llm_agent/mat-agent_adaptive_multi-agent_training_optimization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17845](https://arxiv.org/abs/2510.17845)  
 **代码**: 无  

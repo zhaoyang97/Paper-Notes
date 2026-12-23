@@ -14,8 +14,12 @@ tags:
   - "混合质量反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/m3hf_multi-agent_reinforcement_learning_from_multi-phase_human_feedback_of_mixed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M³HF: Multi-agent Reinforcement Learning from Multi-phase Human Feedback of Mixed Quality
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/m3hf_multi-agent_reinforcement_learning_from_multi-phase_human_feedback_of_mixed/](https://papernotes.org/ICML2025/llm_alignment/m3hf_multi-agent_reinforcement_learning_from_multi-phase_human_feedback_of_mixed/)  
 **会议**: ICML 2025
 
 **arXiv**: [2503.02077](https://arxiv.org/abs/2503.02077)

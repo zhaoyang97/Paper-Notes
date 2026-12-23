@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/do_llms_overthink_basic_math_reasoning_benchmarking_the_accuracy-efficiency_trad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLMs Overthink Basic Math Reasoning? Benchmarking the Accuracy-Efficiency Tradeoff
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/do_llms_overthink_basic_math_reasoning_benchmarking_the_accuracy-efficiency_trad/](https://papernotes.org/ACL2026/llm_evaluation/do_llms_overthink_basic_math_reasoning_benchmarking_the_accuracy-efficiency_trad/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2507.04023](https://arxiv.org/abs/2507.04023)  
 **代码**: [GitHub](https://github.com/ctrl-gaurav/LLMThinkBench)  

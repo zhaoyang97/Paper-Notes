@@ -13,8 +13,12 @@ tags:
   - "controlled divergence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/on_the_surprising_effectiveness_of_large_learning_rates_under_standard_width_sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Surprising Effectiveness of Large Learning Rates under Standard Width Scaling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/on_the_surprising_effectiveness_of_large_learning_rates_under_standard_width_sca/](https://papernotes.org/NeurIPS2025/others/on_the_surprising_effectiveness_of_large_learning_rates_under_standard_width_sca/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.22491](https://arxiv.org/abs/2505.22491)  
 **作者**: Moritz Haas, Sebastian Bordt, Ulrike von Luxburg, Leena Chennuru Vankadara (Tübingen, UCL Gatsby)

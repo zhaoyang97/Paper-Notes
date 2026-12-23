@@ -13,8 +13,12 @@ tags:
   - "轨迹泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Node-RF: Learning Generalized Continuous Space-Time Scene Dynamics with Neural ODE-based NeRFs
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/](https://papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12078](https://arxiv.org/abs/2603.12078)  
 **代码**: 将开源  

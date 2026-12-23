@@ -15,8 +15,12 @@ tags:
   - "通用逼近"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/hinge_regression_tree_a_newton_method_for_oblique_regression_tree_splitting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hinge Regression Tree: A Newton Method for Oblique Regression Tree Splitting
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/hinge_regression_tree_a_newton_method_for_oblique_regression_tree_splitting/](https://papernotes.org/ICLR2026/optimization/hinge_regression_tree_a_newton_method_for_oblique_regression_tree_splitting/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Hongyi-Li-sz/Hinge-Regression-Tree](https://github.com/Hongyi-Li-sz/Hinge-Regression-Tree)  
 **领域**: optimization / 可解释机器学习  

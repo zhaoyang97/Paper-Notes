@@ -14,8 +14,12 @@ tags:
   - "渐进式后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/flexivoice_enabling_flexible_style_control_in_zero-shot_tts_with_natural_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexiVoice: Enabling Flexible Style Control in Zero-Shot TTS with Natural Language Instructions
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/flexivoice_enabling_flexible_style_control_in_zero-shot_tts_with_natural_languag/](https://papernotes.org/ICLR2026/audio_speech/flexivoice_enabling_flexible_style_control_in_zero-shot_tts_with_natural_languag/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=F7GmbfyVg9](https://openreview.net/forum?id=F7GmbfyVg9)  
 **代码**: [https://flexi-voice.github.io/](https://flexi-voice.github.io/)（音频样例页）  

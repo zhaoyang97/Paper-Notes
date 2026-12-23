@@ -13,8 +13,12 @@ tags:
   - "电商应用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/towards_reliable_advertising_image_generation_using_human_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reliable Advertising Image Generation Using Human Feedback
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/towards_reliable_advertising_image_generation_using_human_feedback/](https://papernotes.org/ECCV2024/image_generation/towards_reliable_advertising_image_generation_using_human_feedback/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.00418](https://arxiv.org/abs/2408.00418)  
 **代码**: [有](https://github.com/ZhenbangDu/Reliable_AD)  

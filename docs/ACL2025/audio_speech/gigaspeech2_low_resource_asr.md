@@ -13,8 +13,12 @@ tags:
   - "伪标签精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/gigaspeech2_low_resource_asr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GigaSpeech 2: An Evolving, Large-Scale and Multi-domain ASR Corpus for Low-Resource Languages
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/gigaspeech2_low_resource_asr/](https://papernotes.org/ACL2025/audio_speech/gigaspeech2_low_resource_asr/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.11546](https://arxiv.org/abs/2406.11546)  
 **代码**: 无（数据集公开）  

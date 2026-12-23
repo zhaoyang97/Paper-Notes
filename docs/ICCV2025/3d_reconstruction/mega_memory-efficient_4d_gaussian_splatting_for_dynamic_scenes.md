@@ -13,8 +13,12 @@ tags:
   - "熵约束形变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/mega_memory-efficient_4d_gaussian_splatting_for_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEGA: Memory-Efficient 4D Gaussian Splatting for Dynamic Scenes
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/mega_memory-efficient_4d_gaussian_splatting_for_dynamic_scenes/](https://papernotes.org/ICCV2025/3d_reconstruction/mega_memory-efficient_4d_gaussian_splatting_for_dynamic_scenes/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.13613](https://arxiv.org/abs/2410.13613)  
 **代码**: [Xinjie-Q/MEGA](https://github.com/Xinjie-Q/MEGA)  

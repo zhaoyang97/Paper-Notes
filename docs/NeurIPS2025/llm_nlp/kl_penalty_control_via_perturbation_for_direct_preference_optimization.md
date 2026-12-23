@@ -14,8 +14,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/kl_penalty_control_via_perturbation_for_direct_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KL Penalty Control via Perturbation for Direct Preference Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/kl_penalty_control_via_perturbation_for_direct_preference_optimization/](https://papernotes.org/NeurIPS2025/llm_nlp/kl_penalty_control_via_perturbation_for_direct_preference_optimization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.13177](https://arxiv.org/abs/2502.13177)  
 **代码**: [GitHub](https://github.com/oddqueue/e-dpo)  

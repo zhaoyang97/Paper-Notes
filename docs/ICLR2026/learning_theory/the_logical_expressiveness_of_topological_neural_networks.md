@@ -14,8 +14,12 @@ tags:
   - "鹅卵石博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_logical_expressiveness_of_topological_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Logical Expressiveness of Topological Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_logical_expressiveness_of_topological_neural_networks/](https://papernotes.org/ICLR2026/learning_theory/the_logical_expressiveness_of_topological_neural_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8w8jzJXjhj](https://openreview.net/forum?id=8w8jzJXjhj)  
 **代码**: 未提供  

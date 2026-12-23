@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/abra_teleporting_fine-tuned_knowledge_across_domains_for_open-vocabulary_object_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ABRA: Teleporting Fine-Tuned Knowledge Across Domains for Open-Vocabulary Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/abra_teleporting_fine-tuned_knowledge_across_domains_for_open-vocabulary_object_/](https://papernotes.org/CVPR2025/object_detection/abra_teleporting_fine-tuned_knowledge_across_domains_for_open-vocabulary_object_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12409](https://arxiv.org/abs/2603.12409)  
 **代码**: 待公开（论文声明 upon acceptance 开源）  

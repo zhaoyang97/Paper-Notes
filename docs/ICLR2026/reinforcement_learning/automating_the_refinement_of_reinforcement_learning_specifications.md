@@ -14,8 +14,12 @@ tags:
   - "形式化健全性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/automating_the_refinement_of_reinforcement_learning_specifications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automating the Refinement of Reinforcement Learning Specifications
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/automating_the_refinement_of_reinforcement_learning_specifications/](https://papernotes.org/ICLR2026/reinforcement_learning/automating_the_refinement_of_reinforcement_learning_specifications/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a5jzk1hv2Y](https://openreview.net/forum?id=a5jzk1hv2Y)  
 **代码**: [https://ambadkar.com/autospec](https://ambadkar.com/autospec)  

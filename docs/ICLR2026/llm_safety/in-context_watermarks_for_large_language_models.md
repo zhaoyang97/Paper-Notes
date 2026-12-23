@@ -13,8 +13,12 @@ tags:
   - "AI 生成检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/in-context_watermarks_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Watermarks for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/in-context_watermarks_for_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/in-context_watermarks_for_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fD9YRHazW3](https://openreview.net/forum?id=fD9YRHazW3)  
 **代码**: [https://github.com/yepengliu/In-Context-Watermarks](https://github.com/yepengliu/In-Context-Watermarks)  

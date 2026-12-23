@@ -13,8 +13,12 @@ tags:
   - "Bounded Value Iteration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/reinforcement_learning_for_reachability_guaranteeing_asymptotic_optimality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning for Reachability: Guaranteeing Asymptotic Optimality
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/reinforcement_learning_for_reachability_guaranteeing_asymptotic_optimality/](https://papernotes.org/ICML2026/reinforcement_learning/reinforcement_learning_for_reachability_guaranteeing_asymptotic_optimality/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24740](https://arxiv.org/abs/2605.24740)  
 **代码**: https://github.com/amoghp214/asymptotic-ltl-reachability (有)  

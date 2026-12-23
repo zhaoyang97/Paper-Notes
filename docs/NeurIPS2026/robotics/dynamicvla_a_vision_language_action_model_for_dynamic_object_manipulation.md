@@ -13,8 +13,12 @@ tags:
   - "异步流式推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/dynamicvla_a_vision_language_action_model_for_dynamic_object_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynamicVLA: A Vision-Language-Action Model for Dynamic Object Manipulation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/dynamicvla_a_vision_language_action_model_for_dynamic_object_manipulation/](https://papernotes.org/NeurIPS2026/robotics/dynamicvla_a_vision_language_action_model_for_dynamic_object_manipulation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.22153](https://arxiv.org/abs/2601.22153)  
 **代码**: [https://haozhexie.com/project/dynamic-vla](https://haozhexie.com/project/dynamic-vla)  

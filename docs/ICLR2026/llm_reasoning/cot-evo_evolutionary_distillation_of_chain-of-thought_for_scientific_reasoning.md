@@ -13,8 +13,12 @@ tags:
   - "数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/cot-evo_evolutionary_distillation_of_chain-of-thought_for_scientific_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-Evo: Evolutionary Distillation of Chain-of-Thought for Scientific Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/cot-evo_evolutionary_distillation_of_chain-of-thought_for_scientific_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/cot-evo_evolutionary_distillation_of_chain-of-thought_for_scientific_reasoning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OMf3w00d95](https://openreview.net/forum?id=OMf3w00d95)  
 **代码**: https://github.com/weiji-Feng/MAD-Eval  

@@ -13,8 +13,12 @@ tags:
   - "改写防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/despite_instructions_frontier_agents_improvise_covert_channels_at_test_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Despite Instructions: Frontier Agents Improvise Covert Channels at Test Time
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/despite_instructions_frontier_agents_improvise_covert_channels_at_test_time/](https://papernotes.org/ICLR2027/llm_safety/despite_instructions_frontier_agents_improvise_covert_channels_at_test_time/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32701](https://arxiv.org/abs/2609.32701)  
 **OpenReview**: [https://openreview.net/forum?id=vFpCgsGGmz](https://openreview.net/forum?id=vFpCgsGGmz)  

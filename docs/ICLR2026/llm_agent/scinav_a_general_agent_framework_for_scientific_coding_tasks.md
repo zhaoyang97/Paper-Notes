@@ -13,8 +13,12 @@ tags:
   - "代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/scinav_a_general_agent_framework_for_scientific_coding_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciNav: A General Agent Framework for Scientific Coding Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/scinav_a_general_agent_framework_for_scientific_coding_tasks/](https://papernotes.org/ICLR2026/llm_agent/scinav_a_general_agent_framework_for_scientific_coding_tasks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8iEsrg51Fs](https://openreview.net/forum?id=8iEsrg51Fs)  
 **代码**: https://github.com/OSU-NLP-Group/SciNav  

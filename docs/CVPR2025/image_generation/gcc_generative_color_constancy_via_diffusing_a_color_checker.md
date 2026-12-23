@@ -13,8 +13,12 @@ tags:
   - "跨相机泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/gcc_generative_color_constancy_via_diffusing_a_color_checker/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GCC: Generative Color Constancy via Diffusing a Color Checker
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/gcc_generative_color_constancy_via_diffusing_a_color_checker/](https://papernotes.org/CVPR2025/image_generation/gcc_generative_color_constancy_via_diffusing_a_color_checker/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.17435](https://arxiv.org/abs/2502.17435)  
 **代码**: 有（计划开源，含训练推理代码和预训练权重）  

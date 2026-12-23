@@ -14,8 +14,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EagleVision: A Dual-Stage Framework with BEV-grounding-based Chain-of-Thought for Spatial Intelligence
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for/](https://papernotes.org/CVPR2026/llm_reasoning/eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.15160](https://arxiv.org/abs/2512.15160)  
 **代码**: [https://wallelwan.github.io/EagleVision](https://wallelwan.github.io/EagleVision)  

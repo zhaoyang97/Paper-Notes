@@ -13,8 +13,12 @@ tags:
   - "Compositional Generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/learning_interactive_world_model_for_object-centric_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Interactive World Model for Object-Centric Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/learning_interactive_world_model_for_object-centric_reinforcement_learning/](https://papernotes.org/NeurIPS2025/robotics/learning_interactive_world_model_for_object-centric_reinforcement_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02225](https://arxiv.org/abs/2511.02225)  
 **代码**: 无  

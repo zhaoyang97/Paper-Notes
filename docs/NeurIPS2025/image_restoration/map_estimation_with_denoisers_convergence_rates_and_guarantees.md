@@ -14,8 +14,12 @@ tags:
   - "plug-and-play"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/map_estimation_with_denoisers_convergence_rates_and_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAP Estimation with Denoisers: Convergence Rates and Guarantees
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/map_estimation_with_denoisers_convergence_rates_and_guarantees/](https://papernotes.org/NeurIPS2025/image_restoration/map_estimation_with_denoisers_convergence_rates_and_guarantees/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2507.15397](https://arxiv.org/abs/2507.15397)  
 **代码**: 待确认  

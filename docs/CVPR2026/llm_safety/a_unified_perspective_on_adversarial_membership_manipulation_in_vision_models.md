@@ -13,8 +13,12 @@ tags:
   - "视觉模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Perspective on Adversarial Membership Manipulation in Vision Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/](https://papernotes.org/CVPR2026/llm_safety/a_unified_perspective_on_adversarial_membership_manipulation_in_vision_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02780](https://arxiv.org/abs/2604.02780)  
 **代码**: [https://github.com/Sjtubrian/Adversarial_Membership_Manipulation](https://github.com/Sjtubrian/Adversarial_Membership_Manipulation)  

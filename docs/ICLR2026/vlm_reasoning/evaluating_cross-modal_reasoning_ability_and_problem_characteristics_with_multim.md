@@ -13,8 +13,12 @@ tags:
   - "shortcut 问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Cross-Modal Reasoning Ability and Problem Characteristics with Multimodal Item Response Theory
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/](https://papernotes.org/ICLR2026/vlm_reasoning/evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/)  
 **会议**: ICLR 2026  
 **代码**: [CyberAgentAILab/M3IRT](https://github.com/CyberAgentAILab/M3IRT)  
 **领域**: 多模态评测 / VLM 跨模态推理 / 项目反应理论  

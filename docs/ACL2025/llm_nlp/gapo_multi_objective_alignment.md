@@ -13,8 +13,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/gapo_multi_objective_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Adaptive Policy Optimization: Towards Multi-Objective Alignment of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/gapo_multi_objective_alignment/](https://papernotes.org/ACL2025/llm_nlp/gapo_multi_objective_alignment/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.01915](https://arxiv.org/abs/2507.01915)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "物理增强机器学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/a_generalizable_physics-enhanced_state_space_model_for_long-term_dynamics_foreca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Generalizable Physics-Enhanced State Space Model for Long-Term Dynamics Forecasting in Complex Environments
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/a_generalizable_physics-enhanced_state_space_model_for_long-term_dynamics_foreca/](https://papernotes.org/ICML2025/time_series/a_generalizable_physics-enhanced_state_space_model_for_long-term_dynamics_foreca/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.10792](https://arxiv.org/abs/2507.10792)  
 **代码**: [GitHub](https://github.com/511205787/Phy_SSM-ICML2025)  

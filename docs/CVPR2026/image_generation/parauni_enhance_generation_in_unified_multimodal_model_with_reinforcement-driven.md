@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/parauni_enhance_generation_in_unified_multimodal_model_with_reinforcement-driven/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParaUni: Enhance Generation in Unified Multimodal Model with Reinforcement-driven Hierarchical Parallel Information Interaction
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/parauni_enhance_generation_in_unified_multimodal_model_with_reinforcement-driven/](https://papernotes.org/CVPR2026/image_generation/parauni_enhance_generation_in_unified_multimodal_model_with_reinforcement-driven/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_ParaUni_Enhance_Generation_in_Unified_Multimodal_Model_with_Reinforcement-driven_Hierarchical_CVPR_2026_paper.html)  
 **代码**: https://github.com/JosephTiTan/ParaUni  

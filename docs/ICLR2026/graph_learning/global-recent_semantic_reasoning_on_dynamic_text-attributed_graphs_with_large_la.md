@@ -14,8 +14,12 @@ tags:
   - "链接预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/global-recent_semantic_reasoning_on_dynamic_text-attributed_graphs_with_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global-Recent Semantic Reasoning on Dynamic Text-Attributed Graphs with Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/global-recent_semantic_reasoning_on_dynamic_text-attributed_graphs_with_large_la/](https://papernotes.org/ICLR2026/graph_learning/global-recent_semantic_reasoning_on_dynamic_text-attributed_graphs_with_large_la/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=puocvrFZRl](https://openreview.net/forum?id=puocvrFZRl)  
 **代码**: [https://github.com/Nala-YN/DyGRASP](https://github.com/Nala-YN/DyGRASP)  

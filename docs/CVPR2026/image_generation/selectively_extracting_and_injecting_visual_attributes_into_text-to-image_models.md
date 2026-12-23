@@ -13,8 +13,12 @@ tags:
   - "蒸馏嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/selectively_extracting_and_injecting_visual_attributes_into_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selectively Extracting and Injecting Visual Attributes into Text-to-Image Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/selectively_extracting_and_injecting_visual_attributes_into_text-to-image_models/](https://papernotes.org/CVPR2026/image_generation/selectively_extracting_and_injecting_visual_attributes_into_text-to-image_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Selectively_Extracting_and_Injecting_Visual_Attributes_into_Text-to-Image_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  

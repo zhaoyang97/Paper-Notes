@@ -13,8 +13,12 @@ tags:
   - "公平性评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/gg-bbq_german_gender_bias_benchmark_for_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GG-BBQ: German Gender Bias Benchmark for Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/gg-bbq_german_gender_bias_benchmark_for_question_answering/](https://papernotes.org/ACL2025/social_computing/gg-bbq_german_gender_bias_benchmark_for_question_answering/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.16410](https://arxiv.org/abs/2507.16410)  
 **代码**: [github.com/shalakasatheesh/GG-BBQ](https://github.com/shalakasatheesh/GG-BBQ)  

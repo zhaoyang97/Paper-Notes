@@ -13,8 +13,12 @@ tags:
   - "ranking consistency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/scicustom_a_framework_for_custom_evaluation_of_scientific_capabilities_in_large_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciCustom: A Framework for Custom Evaluation of Scientific Capabilities in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/scicustom_a_framework_for_custom_evaluation_of_scientific_capabilities_in_large_/](https://papernotes.org/ACL2026/llm_evaluation/scicustom_a_framework_for_custom_evaluation_of_scientific_capabilities_in_large_/)  
 **会议**: ACL2026  
 **arXiv**: [2605.19357](https://arxiv.org/abs/2605.19357)  
 **代码**: https://github.com/yjwtheonly/SciCustom  

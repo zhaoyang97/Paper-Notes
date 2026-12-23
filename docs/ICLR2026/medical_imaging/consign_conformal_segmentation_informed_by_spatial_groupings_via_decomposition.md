@@ -13,8 +13,12 @@ tags:
   - "SVD/PCA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/consign_conformal_segmentation_informed_by_spatial_groupings_via_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CONSIGN: Conformal Segmentation Informed by Spatial Groupings via Decomposition
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/consign_conformal_segmentation_informed_by_spatial_groupings_via_decomposition/](https://papernotes.org/ICLR2026/medical_imaging/consign_conformal_segmentation_informed_by_spatial_groupings_via_decomposition/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pHF5CXB0YH](https://openreview.net/forum?id=pHF5CXB0YH)  
 **代码**: 待确认  

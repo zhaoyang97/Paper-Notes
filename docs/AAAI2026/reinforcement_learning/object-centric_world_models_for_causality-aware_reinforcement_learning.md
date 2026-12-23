@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/object-centric_world_models_for_causality-aware_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-Centric World Models for Causality-Aware Reinforcement Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/object-centric_world_models_for_causality-aware_reinforcement_learning/](https://papernotes.org/AAAI2026/reinforcement_learning/object-centric_world_models_for_causality-aware_reinforcement_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14262](https://arxiv.org/abs/2511.14262)  
 **代码**: 无  

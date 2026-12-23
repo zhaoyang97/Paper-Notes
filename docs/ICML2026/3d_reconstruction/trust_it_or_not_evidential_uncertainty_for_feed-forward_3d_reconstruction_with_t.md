@@ -13,8 +13,12 @@ tags:
   - "几何基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trust3R: Evidential Uncertainty for Feed-Forward 3D Reconstruction
 
+**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/](https://papernotes.org/ICML2026/3d_reconstruction/trust_it_or_not_evidential_uncertainty_for_feed-forward_3d_reconstruction_with_t/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.19539](https://arxiv.org/abs/2605.19539)  
 **代码**: https://trust3r-z.github.io/  

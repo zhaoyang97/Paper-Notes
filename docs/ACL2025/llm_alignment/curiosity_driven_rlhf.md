@@ -14,8 +14,12 @@ tags:
   - "ICM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/curiosity_driven_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curiosity-Driven Reinforcement Learning from Human Feedback
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/curiosity_driven_rlhf/](https://papernotes.org/ACL2025/llm_alignment/curiosity_driven_rlhf/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.11463](https://arxiv.org/abs/2501.11463)  
 **代码**: [github](https://github.com/ernie-research/CD-RLHF)  

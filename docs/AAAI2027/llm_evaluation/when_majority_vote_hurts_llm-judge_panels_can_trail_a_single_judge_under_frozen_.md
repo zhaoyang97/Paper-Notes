@@ -13,8 +13,12 @@ tags:
   - "带标签审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_evaluation/when_majority_vote_hurts_llm-judge_panels_can_trail_a_single_judge_under_frozen_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_evaluation/when_majority_vote_hurts_llm-judge_panels_can_trail_a_single_judge_under_frozen_/](https://papernotes.org/AAAI2027/llm_evaluation/when_majority_vote_hurts_llm-judge_panels_can_trail_a_single_judge_under_frozen_/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.11523](https://arxiv.org/abs/2612.11523)  
 **领域**: LLM评测  

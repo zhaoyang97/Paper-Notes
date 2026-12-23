@@ -14,8 +14,12 @@ tags:
   - "VLM-as-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flux-reason-6m_prism-bench_a_million-scale_text-to-image_reasoning_dataset_and_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLUX-Reason-6M & PRISM-Bench: A Million-Scale Text-to-Image Reasoning Dataset and Comprehensive Benchmark
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flux-reason-6m_prism-bench_a_million-scale_text-to-image_reasoning_dataset_and_c/](https://papernotes.org/ICLR2026/image_generation/flux-reason-6m_prism-bench_a_million-scale_text-to-image_reasoning_dataset_and_c/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cPzgZnpVbN](https://openreview.net/forum?id=cPzgZnpVbN)  
 **代码**: [https://github.com/rongyaofang/prism-bench](https://github.com/rongyaofang/prism-bench)  

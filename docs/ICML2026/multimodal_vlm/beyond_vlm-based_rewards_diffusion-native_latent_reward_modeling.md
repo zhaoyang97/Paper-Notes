@@ -13,8 +13,12 @@ tags:
   - "测试时噪声集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/beyond_vlm-based_rewards_diffusion-native_latent_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond VLM-Based Rewards: Diffusion-Native Latent Reward Modeling
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/beyond_vlm-based_rewards_diffusion-native_latent_reward_modeling/](https://papernotes.org/ICML2026/multimodal_vlm/beyond_vlm-based_rewards_diffusion-native_latent_reward_modeling/)  
 **会议**: ICML2026  
 **arXiv**: [2602.11146](https://arxiv.org/abs/2602.11146)  
 **代码**: https://github.com/HKUST-C4G/diffusion-rm  

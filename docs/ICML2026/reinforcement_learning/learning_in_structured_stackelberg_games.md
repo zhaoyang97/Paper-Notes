@@ -13,8 +13,12 @@ tags:
   - "AI safety"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/learning_in_structured_stackelberg_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning in Structured Stackelberg Games
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/learning_in_structured_stackelberg_games/](https://papernotes.org/ICML2026/reinforcement_learning/learning_in_structured_stackelberg_games/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2504.09006](https://arxiv.org/abs/2504.09006)  
 **代码**: 未公开  

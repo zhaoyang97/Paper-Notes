@@ -12,8 +12,12 @@ tags:
   - "inference-time compute"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/tess_2_a_large-scale_generalist_diffusion_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TESS 2: A Large-Scale Generalist Diffusion Language Model
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/tess_2_a_large-scale_generalist_diffusion_language_model/](https://papernotes.org/ACL2025/llm_nlp/tess_2_a_large-scale_generalist_diffusion_language_model/)  
 **会议**: ACL2025  
 **arXiv**: [2502.13917](https://arxiv.org/abs/2502.13917)  
 **代码**: [hamishivi/tess-2](https://github.com/hamishivi/tess-2)  

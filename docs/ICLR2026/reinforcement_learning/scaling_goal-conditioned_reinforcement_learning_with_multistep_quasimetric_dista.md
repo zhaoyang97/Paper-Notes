@@ -13,8 +13,12 @@ tags:
   - "长程泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/scaling_goal-conditioned_reinforcement_learning_with_multistep_quasimetric_dista/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multistep Quasimetric Learning for Scalable Goal-Conditioned Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/scaling_goal-conditioned_reinforcement_learning_with_multistep_quasimetric_dista/](https://papernotes.org/ICLR2026/reinforcement_learning/scaling_goal-conditioned_reinforcement_learning_with_multistep_quasimetric_dista/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UElh7vzgKX](https://openreview.net/forum?id=UElh7vzgKX)  
 **论文**: [项目页](https://mqe-paper.github.io)  

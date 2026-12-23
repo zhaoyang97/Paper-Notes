@@ -13,8 +13,12 @@ tags:
   - "掩码自编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/audio_speech/siamese_vision_transformers_are_scalable_audio-visual_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Siamese Vision Transformers are Scalable Audio-Visual Learners
 
+**网页版**: [https://papernotes.org/ECCV2024/audio_speech/siamese_vision_transformers_are_scalable_audio-visual_learners/](https://papernotes.org/ECCV2024/audio_speech/siamese_vision_transformers_are_scalable_audio-visual_learners/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.19638](https://arxiv.org/abs/2403.19638)  
 **代码**: [https://github.com/GenjiB/AVSiam](https://github.com/GenjiB/AVSiam)  

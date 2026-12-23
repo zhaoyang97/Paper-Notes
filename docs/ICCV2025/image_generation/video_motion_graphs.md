@@ -13,8 +13,12 @@ tags:
   - "人体运动视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/video_motion_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Motion Graphs
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/video_motion_graphs/](https://papernotes.org/ICCV2025/image_generation/video_motion_graphs/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.20218](https://arxiv.org/abs/2503.20218)  
 **代码**: 无（Adobe Research）  

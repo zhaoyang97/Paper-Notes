@@ -13,8 +13,12 @@ tags:
   - "解耦架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/dual-path_condition_alignment_for_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Path Condition Alignment for Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/dual-path_condition_alignment_for_diffusion_transformers/](https://papernotes.org/ICLR2026/image_generation/dual-path_condition_alignment_for_diffusion_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ALpn1nQj5R](https://openreview.net/forum?id=ALpn1nQj5R)  
 **代码**: https://github.com/PCH-gg/DUPA  

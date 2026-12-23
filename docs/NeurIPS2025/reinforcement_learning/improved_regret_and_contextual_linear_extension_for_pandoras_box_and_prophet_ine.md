@@ -13,8 +13,12 @@ tags:
   - "contextual linear bandits"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_and_contextual_linear_extension_for_pandoras_box_and_prophet_ine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Regret and Contextual Linear Extension for Pandora's Box and Prophet Inequality
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_and_contextual_linear_extension_for_pandoras_box_and_prophet_ine/](https://papernotes.org/NeurIPS2025/reinforcement_learning/improved_regret_and_contextual_linear_extension_for_pandoras_box_and_prophet_ine/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18828](https://arxiv.org/abs/2505.18828)  
 **代码**: 无  

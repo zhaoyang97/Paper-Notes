@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/moetta_test-time_adaptation_under_mixed_distribution_shifts_with_moe-layernorm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoETTA: Test-Time Adaptation Under Mixed Distribution Shifts with MoE-LayerNorm
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/moetta_test-time_adaptation_under_mixed_distribution_shifts_with_moe-layernorm/](https://papernotes.org/AAAI2026/llm_efficiency/moetta_test-time_adaptation_under_mixed_distribution_shifts_with_moe-layernorm/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13760](https://arxiv.org/abs/2511.13760)  
 **代码**: [GitHub](https://github.com/AnikiFan/MoETTA)  

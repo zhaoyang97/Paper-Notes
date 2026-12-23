@@ -13,8 +13,12 @@ tags:
   - "SVM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/aligntree_efficient_defense_against_llm_jailbreak_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlignTree: Efficient Defense Against LLM Jailbreak Attacks
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/aligntree_efficient_defense_against_llm_jailbreak_attacks/](https://papernotes.org/AAAI2026/llm_alignment/aligntree_efficient_defense_against_llm_jailbreak_attacks/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12217v1](https://arxiv.org/abs/2511.12217v1)  
 **代码**: [https://github.com/Gilgo2/AlignTree](https://github.com/Gilgo2/AlignTree)  

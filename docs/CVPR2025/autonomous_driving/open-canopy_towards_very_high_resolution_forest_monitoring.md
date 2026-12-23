@@ -13,8 +13,12 @@ tags:
   - "森林监测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/open-canopy_towards_very_high_resolution_forest_monitoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-Canopy: Towards Very High Resolution Forest Monitoring
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/open-canopy_towards_very_high_resolution_forest_monitoring/](https://papernotes.org/CVPR2025/autonomous_driving/open-canopy_towards_very_high_resolution_forest_monitoring/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.09392](https://arxiv.org/abs/2407.09392)  
 **代码**: [https://github.com/fajwel/Open-Canopy](https://github.com/fajwel/Open-Canopy)  

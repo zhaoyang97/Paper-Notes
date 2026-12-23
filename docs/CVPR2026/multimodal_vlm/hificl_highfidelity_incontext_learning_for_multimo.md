@@ -13,8 +13,12 @@ tags:
   - "低秩分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hificl_highfidelity_incontext_learning_for_multimo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiFICL: High-Fidelity In-Context Learning for Multimodal Tasks
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hificl_highfidelity_incontext_learning_for_multimo/](https://papernotes.org/CVPR2026/multimodal_vlm/hificl_highfidelity_incontext_learning_for_multimo/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12760](https://arxiv.org/abs/2603.12760)  
 **代码**: [https://github.com/bbbandari/HiFICL](https://github.com/bbbandari/HiFICL)  

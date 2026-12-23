@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/attention_as_binding_a_vector-symbolic_perspective_on_transformer_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention as Binding: A Vector-Symbolic Perspective on Transformer Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/attention_as_binding_a_vector-symbolic_perspective_on_transformer_reasoning/](https://papernotes.org/AAAI2026/interpretability/attention_as_binding_a_vector-symbolic_perspective_on_transformer_reasoning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.14709](https://arxiv.org/abs/2512.14709)  
 **代码**: 无  

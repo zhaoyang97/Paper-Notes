@@ -14,8 +14,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_over_continuous_tokens_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason over Continuous Tokens with Reinforcement Learning (HyRea)
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_over_continuous_tokens_with_reinforcement_learning/](https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_over_continuous_tokens_with_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lebJ6wz1vj](https://openreview.net/forum?id=lebJ6wz1vj)  
 **代码**: [https://github.com/zhaoyiran924/HyRea](https://github.com/zhaoyiran924/HyRea)  

@@ -12,8 +12,12 @@ tags:
   - "成对行为证据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/b-skill_training_an_llm_to_generate_agent_skills_through_bayesian_updating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # B-Skill: Training an LLM to Generate Agent Skills Through Bayesian Updating
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_agent/b-skill_training_an_llm_to_generate_agent_skills_through_bayesian_updating/](https://papernotes.org/AAAI2027/llm_agent/b-skill_training_an_llm_to_generate_agent_skills_through_bayesian_updating/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2612.09352](https://arxiv.org/abs/2612.09352)  
 **代码**: [https://github.com/ViviqwerAsd/B-Skill](https://github.com/ViviqwerAsd/B-Skill)  

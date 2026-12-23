@@ -13,8 +13,12 @@ tags:
   - "长上下文建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Mamba-3 through Oscillatory Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/](https://papernotes.org/ICLR2027/interpretability/understanding_mamba-3_through_oscillatory_dynamics/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.13341](https://arxiv.org/abs/2610.13341)  
 **OpenReview**: [https://openreview.net/forum?id=UYCXBMnJQj](https://openreview.net/forum?id=UYCXBMnJQj)  

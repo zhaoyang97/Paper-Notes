@@ -13,8 +13,12 @@ tags:
   - "开放式失败解释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/self-refining_vision_language_model_for_robotic_failure_detection_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Refining Vision Language Model for Robotic Failure Detection and Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/self-refining_vision_language_model_for_robotic_failure_detection_and_reasoning/](https://papernotes.org/ICLR2026/robotics/self-refining_vision_language_model_for_robotic_failure_detection_and_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jr9hGWQioP](https://openreview.net/forum?id=jr9hGWQioP)  
 **论文**: [OpenReview](https://openreview.net/forum?id=jr9hGWQioP)  

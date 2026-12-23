@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/spa-vl_a_comprehensive_safety_preference_alignment_dataset_for_vision_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPA-VL: A Comprehensive Safety Preference Alignment Dataset for Vision Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/spa-vl_a_comprehensive_safety_preference_alignment_dataset_for_vision_language_m/](https://papernotes.org/CVPR2025/multimodal_vlm/spa-vl_a_comprehensive_safety_preference_alignment_dataset_for_vision_language_m/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.12030](https://arxiv.org/abs/2406.12030)  
 **代码**: [https://sqrtizhang.github.io/SPA-VL/](https://sqrtizhang.github.io/SPA-VL/)  

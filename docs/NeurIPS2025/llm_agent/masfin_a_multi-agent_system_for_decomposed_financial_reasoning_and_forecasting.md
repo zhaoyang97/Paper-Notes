@@ -13,8 +13,12 @@ tags:
   - "时序分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/masfin_a_multi-agent_system_for_decomposed_financial_reasoning_and_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASFIN: A Multi-Agent System for Decomposed Financial Reasoning and Forecasting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/masfin_a_multi-agent_system_for_decomposed_financial_reasoning_and_forecasting/](https://papernotes.org/NeurIPS2025/llm_agent/masfin_a_multi-agent_system_for_decomposed_financial_reasoning_and_forecasting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.21878](https://arxiv.org/abs/2512.21878)  
 **代码**: 无  

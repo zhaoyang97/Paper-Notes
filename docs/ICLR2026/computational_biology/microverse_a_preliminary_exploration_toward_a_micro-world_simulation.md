@@ -13,8 +13,12 @@ tags:
   - "世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/microverse_a_preliminary_exploration_toward_a_micro-world_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MicroVerse: A Preliminary Exploration Toward a Micro-World Simulation
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/microverse_a_preliminary_exploration_toward_a_micro-world_simulation/](https://papernotes.org/ICLR2026/computational_biology/microverse_a_preliminary_exploration_toward_a_micro-world_simulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7pQv7qitFV](https://openreview.net/forum?id=7pQv7qitFV)  
 **代码**: [https://github.com/FreedomIntelligence/MicroVerse](https://github.com/FreedomIntelligence/MicroVerse)  

@@ -13,8 +13,12 @@ tags:
   - "语义实例互增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EPS3D: End-to-End Feed-Forward 3D Panoptic Segmentation
 
+**网页版**: [https://papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/](https://papernotes.org/ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08980](https://arxiv.org/abs/2606.08980)  
 **代码**: https://github.com/Runsong123/EPS3D  

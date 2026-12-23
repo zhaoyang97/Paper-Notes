@@ -13,8 +13,12 @@ tags:
   - "实时建图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/describe_anything_anywhere_at_any_moment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Describe Anything Anywhere At Any Moment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/describe_anything_anywhere_at_any_moment/](https://papernotes.org/CVPR2026/multimodal_vlm/describe_anything_anywhere_at_any_moment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gorlo_Describe_Anything_Anywhere_At_Any_Moment_CVPR_2026_paper.html)  
 **代码**: 论文称将开源数据与实现，未在正文给出链接  

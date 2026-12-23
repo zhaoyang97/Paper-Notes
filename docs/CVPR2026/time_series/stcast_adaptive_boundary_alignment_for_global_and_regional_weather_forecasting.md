@@ -13,8 +13,12 @@ tags:
   - "adaptive boundary"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/stcast_adaptive_boundary_alignment_for_global_and_regional_weather_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STCast: Adaptive Boundary Alignment for Global and Regional Weather Forecasting
 
+**网页版**: [https://papernotes.org/CVPR2026/time_series/stcast_adaptive_boundary_alignment_for_global_and_regional_weather_forecasting/](https://papernotes.org/CVPR2026/time_series/stcast_adaptive_boundary_alignment_for_global_and_regional_weather_forecasting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.25210](https://arxiv.org/abs/2509.25210)  
 **代码**: 无  

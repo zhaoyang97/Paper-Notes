@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast3Dcache: Training-free 3D Geometry Synthesis Acceleration
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/](https://papernotes.org/CVPR2026/3d_generation/fast3dcache_training-free_3d_geometry_synthesis_acceleration/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.22533](https://arxiv.org/abs/2511.22533)  
 **代码**: [https://fast3dcache-agi.github.io](https://fast3dcache-agi.github.io)  

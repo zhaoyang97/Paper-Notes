@@ -14,8 +14,12 @@ tags:
   - "education-inspired"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/rubriks_cube_testing_a_new_rubric_for_evaluating_explanations_on_the_cube_datase/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rubrik's Cube: Testing a New Rubric for Evaluating Explanations on the CUBE Dataset
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/rubriks_cube_testing_a_new_rubric_for_evaluating_explanations_on_the_cube_datase/](https://papernotes.org/ACL2025/llm_nlp/rubriks_cube_testing_a_new_rubric_for_evaluating_explanations_on_the_cube_datase/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.23899](https://arxiv.org/abs/2503.23899)  
 **代码**: [GitHub](https://github.com/RubriksCube/rubriks_cube)  

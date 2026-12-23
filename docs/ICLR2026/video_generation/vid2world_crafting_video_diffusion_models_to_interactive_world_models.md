@@ -13,8 +13,12 @@ tags:
   - "动作条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/vid2world_crafting_video_diffusion_models_to_interactive_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vid2World: Crafting Video Diffusion Models to Interactive World Models
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/vid2world_crafting_video_diffusion_models_to_interactive_world_models/](https://papernotes.org/ICLR2026/video_generation/vid2world_crafting_video_diffusion_models_to_interactive_world_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pFyzqbUiF9](https://openreview.net/forum?id=pFyzqbUiF9)  
 **代码**: https://knightnemo.github.io/vid2world/ (有)  

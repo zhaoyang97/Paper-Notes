@@ -13,8 +13,12 @@ tags:
   - "VLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEGO: Learning EGOcentric Action Frame Generation via Visual Instruction Tuning
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/](https://papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.03849](https://arxiv.org/abs/2312.03849)  
 **代码**: [https://bolinlai.github.io/Lego_EgoActGen/](https://bolinlai.github.io/Lego_EgoActGen/)  

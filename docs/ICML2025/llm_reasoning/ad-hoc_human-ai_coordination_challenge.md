@@ -15,8 +15,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/ad-hoc_human-ai_coordination_challenge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ad-Hoc Human-AI Coordination Challenge (AH2AC2)
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/ad-hoc_human-ai_coordination_challenge/](https://papernotes.org/ICML2025/llm_reasoning/ad-hoc_human-ai_coordination_challenge/)  
 **会议**: ICML2025  
 **arXiv**: [2506.21490](https://arxiv.org/abs/2506.21490)  
 **代码**: [FLAIROx/ah2ac2](https://github.com/FLAIROx/ah2ac2)  

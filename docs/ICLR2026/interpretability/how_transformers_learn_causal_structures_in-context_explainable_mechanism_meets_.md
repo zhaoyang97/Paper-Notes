@@ -14,8 +14,12 @@ tags:
   - "Markov 链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/how_transformers_learn_causal_structures_in-context_explainable_mechanism_meets_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Transformers Learn Causal Structures In-Context: Explainable Mechanism Meets Theoretical Guarantee
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/how_transformers_learn_causal_structures_in-context_explainable_mechanism_meets_/](https://papernotes.org/ICLR2026/interpretability/how_transformers_learn_causal_structures_in-context_explainable_mechanism_meets_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bpF8zgSt41](https://openreview.net/forum?id=bpF8zgSt41)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "长尾分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/imbalance_in_balance_online_concept_balancing_in_generation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Imbalance in Balance: Online Concept Balancing in Generation Models
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/imbalance_in_balance_online_concept_balancing_in_generation_models/](https://papernotes.org/ICCV2025/llm_evaluation/imbalance_in_balance_online_concept_balancing_in_generation_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.13345](https://arxiv.org/abs/2507.13345)  
 **代码**: [https://github.com/KwaiVGI/IMBA-Loss](https://github.com/KwaiVGI/IMBA-Loss)  

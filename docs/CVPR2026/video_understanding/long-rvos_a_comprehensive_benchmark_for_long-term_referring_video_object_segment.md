@@ -13,8 +13,12 @@ tags:
   - "SAM2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/long-rvos_a_comprehensive_benchmark_for_long-term_referring_video_object_segment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-RVOS: A Comprehensive Benchmark for Long-term Referring Video Object Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/long-rvos_a_comprehensive_benchmark_for_long-term_referring_video_object_segment/](https://papernotes.org/CVPR2026/video_understanding/long-rvos_a_comprehensive_benchmark_for_long-term_referring_video_object_segment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_Long-RVOS_A_Comprehensive_Benchmark_for_Long-term_Referring_Video_Object_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://isee-laboratory.github.io/Long-RVOS （有）  

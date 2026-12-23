@@ -13,8 +13,12 @@ tags:
   - "Self-preference bias"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/synthetic_eggs_in_many_baskets_the_impact_of_synthetic_data_diversity_on_llm_fin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Eggs in Many Baskets: The Impact of Synthetic Data Diversity on LLM Fine-Tuning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/synthetic_eggs_in_many_baskets_the_impact_of_synthetic_data_diversity_on_llm_fin/](https://papernotes.org/ACL2026/llm_nlp/synthetic_eggs_in_many_baskets_the_impact_of_synthetic_data_diversity_on_llm_fin/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2511.01490](https://arxiv.org/abs/2511.01490)  
 **代码**: https://github.com/maxschaffelder/synthetic_data_diversity  

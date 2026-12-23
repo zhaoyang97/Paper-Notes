@@ -13,8 +13,12 @@ tags:
   - "过度思考"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/efficient_test-time_scaling_via_temporal_reasoning_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Test-Time Scaling via Temporal Reasoning Aggregation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/efficient_test-time_scaling_via_temporal_reasoning_aggregation/](https://papernotes.org/ACL2026/llm_reasoning/efficient_test-time_scaling_via_temporal_reasoning_aggregation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17304](https://arxiv.org/abs/2604.17304)  
 **代码**: [https://github.com/qianfantianyuzhouzhou/TRACE](https://github.com/qianfantianyuzhouzhou/TRACE)  

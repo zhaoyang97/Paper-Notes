@@ -13,8 +13,12 @@ tags:
   - "用户偏好"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/preference_adaptive_and_sequential_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Adaptive and Sequential Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/preference_adaptive_and_sequential_text-to-image_generation/](https://papernotes.org/ICML2025/image_generation/preference_adaptive_and_sequential_text-to-image_generation/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.10419](https://arxiv.org/abs/2412.10419)  
 **代码**: [https://www.kaggle.com/datasets/googleai/pasta-data](https://www.kaggle.com/datasets/googleai/pasta-data) (数据集)  

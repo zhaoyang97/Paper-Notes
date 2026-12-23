@@ -13,8 +13,12 @@ tags:
   - "ImageNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/flowing_backwards_improving_normalizing_flows_via_reverse_representation_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flowing Backwards: Improving Normalizing Flows via Reverse Representation Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/flowing_backwards_improving_normalizing_flows_via_reverse_representation_alignme/](https://papernotes.org/AAAI2026/image_generation/flowing_backwards_improving_normalizing_flows_via_reverse_representation_alignme/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.22345](https://arxiv.org/abs/2511.22345)  
 **代码**: 无  

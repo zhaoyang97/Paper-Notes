@@ -12,8 +12,12 @@ tags:
   - "code generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/towards_llm_agents_for_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards LLM Agents for Earth Observation
 
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/towards_llm_agents_for_earth_observation/](https://papernotes.org/ICML2025/llm_agent/towards_llm_agents_for_earth_observation/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.12110](https://arxiv.org/abs/2504.12110)  
 **代码**: 无  

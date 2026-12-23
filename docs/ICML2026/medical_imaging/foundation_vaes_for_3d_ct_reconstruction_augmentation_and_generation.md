@@ -13,8 +13,12 @@ tags:
   - "零样本医学迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/foundation_vaes_for_3d_ct_reconstruction_augmentation_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation VAEs for 3D CT Reconstruction, Augmentation, and Generation
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/foundation_vaes_for_3d_ct_reconstruction_augmentation_and_generation/](https://papernotes.org/ICML2026/medical_imaging/foundation_vaes_for_3d_ct_reconstruction_augmentation_and_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30893](https://arxiv.org/abs/2605.30893)  
 **代码**: https://github.com/qic999/Foundation-VAE  

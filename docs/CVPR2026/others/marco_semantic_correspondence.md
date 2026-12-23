@@ -13,8 +13,12 @@ tags:
   - "泛化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/marco_semantic_correspondence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARCO: Navigating the Unseen Space of Semantic Correspondence
 
+**网页版**: [https://papernotes.org/CVPR2026/others/marco_semantic_correspondence/](https://papernotes.org/CVPR2026/others/marco_semantic_correspondence/)  
 **会议**: CVPR 2026 Oral  
 **arXiv**: [2604.18267](https://arxiv.org/abs/2604.18267)  
 **代码**: [https://visinf.github.io/MARCO](https://visinf.github.io/MARCO)  

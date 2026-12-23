@@ -13,8 +13,12 @@ tags:
   - "推理泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/on_the_generalization_gap_in_self-evolving_language_model_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Generalization Gap in Self-Evolving Language Model Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/on_the_generalization_gap_in_self-evolving_language_model_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/on_the_generalization_gap_in_self-evolving_language_model_reasoning/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01075](https://arxiv.org/abs/2606.01075)  
 **代码**: 无  

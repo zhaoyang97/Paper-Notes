@@ -13,8 +13,12 @@ tags:
   - "视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/hope_hybrid_of_position_embedding_for_long_context_visionlan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoPE: Hybrid of Position Embedding for Long Context Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/hope_hybrid_of_position_embedding_for_long_context_visionlan/](https://papernotes.org/NeurIPS2025/multimodal_vlm/hope_hybrid_of_position_embedding_for_long_context_visionlan/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20444](https://arxiv.org/abs/2505.20444)  
 **代码**: [GitHub](https://github.com/hrlics/HoPE)  

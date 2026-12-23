@@ -14,8 +14,12 @@ tags:
   - "Dragonnet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Relative Error-Based Evaluation Framework of Heterogeneous Treatment Effect Estimators
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/](https://papernotes.org/ICLR2026/causal_inference/a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gubSyVxWdG](https://openreview.net/forum?id=gubSyVxWdG)  
 **代码**: 待确认  

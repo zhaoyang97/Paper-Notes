@@ -14,8 +14,12 @@ tags:
   - "continual pretraining"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/evaluation_of_llms_in_medical_text_summarization_the_role_of_vocabulary_adaptati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluation of LLMs in Medical Text Summarization: The Role of Vocabulary Adaptation in High OOV Settings
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/evaluation_of_llms_in_medical_text_summarization_the_role_of_vocabulary_adaptati/](https://papernotes.org/ACL2025/medical_nlp/evaluation_of_llms_in_medical_text_summarization_the_role_of_vocabulary_adaptati/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2505.21242](https://arxiv.org/abs/2505.21242)  
 **代码**: [GitHub](https://github.com/gb-kgp/LLM-MedicalSummarization-Benchmark)  

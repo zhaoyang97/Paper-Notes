@@ -13,8 +13,12 @@ tags:
   - "时间锚定基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Hallucination Costs Millions: Benchmarking AI Agents in High-Stakes Adversarial Financial Markets (CAIA)
 
+**网页版**: [https://papernotes.org/ICML2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/](https://papernotes.org/ICML2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.00332](https://arxiv.org/abs/2510.00332)  
 **代码**: https://github.com/SurfAI/CAIA (有，含 Leaderboard 与 HuggingFace 数据集)  

@@ -13,8 +13,12 @@ tags:
   - "指令对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/mistake_attribution_fine-grained_mistake_understanding_in_egocentric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mistake Attribution: Fine-Grained Mistake Understanding in Egocentric Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/mistake_attribution_fine-grained_mistake_understanding_in_egocentric_videos/](https://papernotes.org/CVPR2026/video_understanding/mistake_attribution_fine-grained_mistake_understanding_in_egocentric_videos/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.20525](https://arxiv.org/abs/2511.20525)  
 **代码**: [https://yayuanli.github.io/MATT](https://yayuanli.github.io/MATT)  

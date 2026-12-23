@@ -13,8 +13,12 @@ tags:
   - "机器人视觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_extended_dr_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Exposure Stereo for Extended Dynamic Range 3D Imaging
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_extended_dr_3d/](https://papernotes.org/CVPR2025/depth_stereo/dual_exposure_stereo_extended_dr_3d/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.02351](https://arxiv.org/abs/2412.02351)  
 **代码**: 无（将公开）  

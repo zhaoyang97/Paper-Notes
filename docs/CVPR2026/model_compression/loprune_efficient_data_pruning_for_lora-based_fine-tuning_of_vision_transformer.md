@@ -13,8 +13,12 @@ tags:
   - "K-FAC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/loprune_efficient_data_pruning_for_lora-based_fine-tuning_of_vision_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoPrune: Efficient Data Pruning for LoRA-Based Fine-Tuning of Vision Transformer
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/loprune_efficient_data_pruning_for_lora-based_fine-tuning_of_vision_transformer/](https://papernotes.org/CVPR2026/model_compression/loprune_efficient_data_pruning_for_lora-based_fine-tuning_of_vision_transformer/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_LoPrune_Efficient_Data_Pruning_for_LoRA-Based_Fine-Tuning_of_Vision_Transformer_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "长程交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/rethinking_how_to_remember_beyond_atomic_facts_in_lifelong_llm_agent_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking How to Remember: Beyond Atomic Facts in Lifelong LLM Agent Memory
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/rethinking_how_to_remember_beyond_atomic_facts_in_lifelong_llm_agent_memory/](https://papernotes.org/NeurIPS2026/llm_agent/rethinking_how_to_remember_beyond_atomic_facts_in_lifelong_llm_agent_memory/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.19952](https://arxiv.org/abs/2605.19952)  
 **代码**: [https://TMLR-TriMem.github.io](https://TMLR-TriMem.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/start_small_think_big_curriculum-based_relative_policy_optimization_for_visual_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Start Small, Think Big: Curriculum-based Relative Policy Optimization for Visual Grounding
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/start_small_think_big_curriculum-based_relative_policy_optimization_for_visual_g/](https://papernotes.org/AAAI2026/reinforcement_learning/start_small_think_big_curriculum-based_relative_policy_optimization_for_visual_g/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13924](https://arxiv.org/abs/2511.13924)  
 **代码**: [github.com/qyoung-yan/CuRPO](https://github.com/qyoung-yan/CuRPO)  

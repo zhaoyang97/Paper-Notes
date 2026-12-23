@@ -13,8 +13,12 @@ tags:
   - "鲁棒训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/revisiting_learning_with_noisy_labels_active_forgetting_and_noise_suppression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Learning with Noisy Labels: Active Forgetting and Noise Suppression
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/revisiting_learning_with_noisy_labels_active_forgetting_and_noise_suppression/](https://papernotes.org/CVPR2026/llm_safety/revisiting_learning_with_noisy_labels_active_forgetting_and_noise_suppression/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sheng_Revisiting_Learning_with_Noisy_Labels_Active_Forgetting_and_Noise_Suppression_CVPR_2026_paper.html)  
 **代码**: https://github.com/NUST-Machine-Intelligence-Laboratory/FINE  

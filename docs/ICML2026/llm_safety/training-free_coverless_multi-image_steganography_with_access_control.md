@@ -13,8 +13,12 @@ tags:
   - "Random Basis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/training-free_coverless_multi-image_steganography_with_access_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Coverless Multi-Image Steganography with Access Control
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/training-free_coverless_multi-image_steganography_with_access_control/](https://papernotes.org/ICML2026/llm_safety/training-free_coverless_multi-image_steganography_with_access_control/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.09390](https://arxiv.org/abs/2603.09390)  
 **代码**: https://github.com/Minyeol/MIDAS  

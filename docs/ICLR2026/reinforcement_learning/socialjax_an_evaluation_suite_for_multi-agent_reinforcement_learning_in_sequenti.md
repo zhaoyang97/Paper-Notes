@@ -13,8 +13,12 @@ tags:
   - "Schelling 图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/socialjax_an_evaluation_suite_for_multi-agent_reinforcement_learning_in_sequenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SocialJax: An Evaluation Suite for Multi-Agent Reinforcement Learning in Sequential Social Dilemmas
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/socialjax_an_evaluation_suite_for_multi-agent_reinforcement_learning_in_sequenti/](https://papernotes.org/ICLR2026/reinforcement_learning/socialjax_an_evaluation_suite_for_multi-agent_reinforcement_learning_in_sequenti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Qg6kHVN91t](https://openreview.net/forum?id=Qg6kHVN91t)  
 **代码**: https://github.com/cooperativex/SocialJax  

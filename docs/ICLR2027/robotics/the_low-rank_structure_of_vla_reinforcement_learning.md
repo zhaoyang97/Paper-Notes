@@ -13,8 +13,12 @@ tags:
   - "表征引导 (Steering)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/the_low-rank_structure_of_vla_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Low-Rank Structure of VLA Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/the_low-rank_structure_of_vla_reinforcement_learning/](https://papernotes.org/ICLR2027/robotics/the_low-rank_structure_of_vla_reinforcement_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34599](https://arxiv.org/abs/2609.34599)  
 **OpenReview**: [https://openreview.net/forum?id=xmJrldZD2r](https://openreview.net/forum?id=xmJrldZD2r)  

@@ -13,8 +13,12 @@ tags:
   - "对比自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/phenoyieldnet_learning_crop-aware_phenological_responses_for_multi-crop_yield_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhenoYieldNet: Learning Crop-Aware Phenological Responses for Multi-Crop Yield Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/phenoyieldnet_learning_crop-aware_phenological_responses_for_multi-crop_yield_pr/](https://papernotes.org/CVPR2026/remote_sensing/phenoyieldnet_learning_crop-aware_phenological_responses_for_multi-crop_yield_pr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_PhenoYieldNet_Learning_Crop-Aware_Phenological_Responses_for_Multi-Crop_Yield_Prediction_CVPR_2026_paper.html)  
 **代码**: https://github.com/roroyo/PhenoYieldNet  

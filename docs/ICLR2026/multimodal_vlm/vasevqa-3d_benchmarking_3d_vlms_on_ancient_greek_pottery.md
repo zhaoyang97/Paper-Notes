@@ -13,8 +13,12 @@ tags:
   - "领域自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/vasevqa-3d_benchmarking_3d_vlms_on_ancient_greek_pottery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VaseVQA-3D: Benchmarking 3D VLMs on Ancient Greek Pottery
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/vasevqa-3d_benchmarking_3d_vlms_on_ancient_greek_pottery/](https://papernotes.org/ICLR2026/multimodal_vlm/vasevqa-3d_benchmarking_3d_vlms_on_ancient_greek_pottery/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LcgzZZ921O](https://openreview.net/forum?id=LcgzZZ921O)  
 **代码**: https://github.com/AIGeeksGroup/VaseVQA-3D  

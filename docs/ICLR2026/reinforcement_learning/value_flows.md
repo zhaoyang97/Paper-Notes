@@ -13,8 +13,12 @@ tags:
   - "OGBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/value_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Value Flows
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/value_flows/](https://papernotes.org/ICLR2026/reinforcement_learning/value_flows/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.07650](https://arxiv.org/abs/2510.07650)  
 **代码**: [GitHub](https://github.com/chongyi-zheng/value-flows)  

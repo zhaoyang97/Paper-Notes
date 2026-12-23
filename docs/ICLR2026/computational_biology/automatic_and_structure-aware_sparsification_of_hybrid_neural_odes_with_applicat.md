@@ -13,8 +13,12 @@ tags:
   - "模型约简"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/automatic_and_structure-aware_sparsification_of_hybrid_neural_odes_with_applicat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic and Structure-Aware Sparsification of Hybrid Neural ODEs with Application to Glucose Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/automatic_and_structure-aware_sparsification_of_hybrid_neural_odes_with_applicat/](https://papernotes.org/ICLR2026/computational_biology/automatic_and_structure-aware_sparsification_of_hybrid_neural_odes_with_applicat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QBzFrjEF59](https://openreview.net/forum?id=QBzFrjEF59)  
 **代码**: 待确认（论文称随补充材料提交）  

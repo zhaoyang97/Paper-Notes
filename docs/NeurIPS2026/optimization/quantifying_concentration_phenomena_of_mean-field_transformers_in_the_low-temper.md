@@ -12,8 +12,12 @@ tags:
   - "Laplace Principle"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying Concentration Phenomena of Mean-Field Transformers in the Low-Temperature Regime
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/](https://papernotes.org/NeurIPS2026/optimization/quantifying_concentration_phenomena_of_mean-field_transformers_in_the_low-temper/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10931](https://arxiv.org/abs/2605.10931)  
 **OpenReview**: [https://openreview.net/forum?id=tLcRuEazgY](https://openreview.net/forum?id=tLcRuEazgY)  

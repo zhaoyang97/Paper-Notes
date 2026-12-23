@@ -13,8 +13,12 @@ tags:
   - "OME-Zarr"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/vodasure_a_large-scale_dataset_revealing_domain_shift_in_volumetric_super-resolu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoDaSuRe: A Large-Scale Dataset Revealing Domain Shift in Volumetric Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/vodasure_a_large-scale_dataset_revealing_domain_shift_in_volumetric_super-resolu/](https://papernotes.org/CVPR2026/image_restoration/vodasure_a_large-scale_dataset_revealing_domain_shift_in_volumetric_super-resolu/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hoeg_VoDaSuRe_A_Large-Scale_Dataset_Revealing_Domain_Shift_in_Volumetric_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://augusthoeg.github.io/VoDaSuRe/ （有）  

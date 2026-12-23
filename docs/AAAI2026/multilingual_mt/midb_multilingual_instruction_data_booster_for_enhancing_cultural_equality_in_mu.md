@@ -13,8 +13,12 @@ tags:
   - "LLM多语言能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multilingual_mt/midb_multilingual_instruction_data_booster_for_enhancing_cultural_equality_in_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIDB: Multilingual Instruction Data Booster for Enhancing Cultural Equality in Multilingual Instruction Synthesis
 
+**网页版**: [https://papernotes.org/AAAI2026/multilingual_mt/midb_multilingual_instruction_data_booster_for_enhancing_cultural_equality_in_mu/](https://papernotes.org/AAAI2026/multilingual_mt/midb_multilingual_instruction_data_booster_for_enhancing_cultural_equality_in_mu/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.17671](https://arxiv.org/abs/2505.17671)  
 **代码**: [github](https://github.com/zhaocorey/MIDB)  

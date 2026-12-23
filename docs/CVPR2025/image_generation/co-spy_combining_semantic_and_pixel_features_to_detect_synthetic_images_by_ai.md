@@ -13,8 +13,12 @@ tags:
   - "JPEG鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/co-spy_combining_semantic_and_pixel_features_to_detect_synthetic_images_by_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-Spy: Combining Semantic and Pixel Features to Detect Synthetic Images by AI
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/co-spy_combining_semantic_and_pixel_features_to_detect_synthetic_images_by_ai/](https://papernotes.org/CVPR2025/image_generation/co-spy_combining_semantic_and_pixel_features_to_detect_synthetic_images_by_ai/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18286](https://arxiv.org/abs/2503.18286)  
 **代码**: [https://github.com/Megum1/Co-Spy](https://github.com/Megum1/Co-Spy)  

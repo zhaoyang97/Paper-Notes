@@ -13,8 +13,12 @@ tags:
   - "Ratio Cut"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/riemannian_optimization_on_relaxed_indicator_matrix_manifold/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Optimization on Relaxed Indicator Matrix Manifold
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/riemannian_optimization_on_relaxed_indicator_matrix_manifold/](https://papernotes.org/ICLR2026/optimization/riemannian_optimization_on_relaxed_indicator_matrix_manifold/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ERJd7dMN6U](https://openreview.net/forum?id=ERJd7dMN6U)  
 **代码**: 见论文 Appendix H  

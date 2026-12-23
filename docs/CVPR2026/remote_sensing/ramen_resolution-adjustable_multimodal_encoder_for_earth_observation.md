@@ -13,8 +13,12 @@ tags:
   - "掩码自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/ramen_resolution-adjustable_multimodal_encoder_for_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAMEN: Resolution-Adjustable Multimodal Encoder for Earth Observation
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/ramen_resolution-adjustable_multimodal_encoder_for_earth_observation/](https://papernotes.org/CVPR2026/remote_sensing/ramen_resolution-adjustable_multimodal_encoder_for_earth_observation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Houdre_RAMEN_Resolution-Adjustable_Multimodal_Encoder_for_Earth_Observation_CVPR_2026_paper.html)  
 **代码**: https://github.com/nicolashoudre/RAMEN （有）  

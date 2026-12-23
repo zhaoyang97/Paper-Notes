@@ -13,8 +13,12 @@ tags:
   - "任务分组"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/scalable_multi-objective_and_meta_reinforcement_learning_via_gradient_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Multi-Objective and Meta Reinforcement Learning via Gradient Estimation
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/scalable_multi-objective_and_meta_reinforcement_learning_via_gradient_estimation/](https://papernotes.org/AAAI2026/robotics/scalable_multi-objective_and_meta_reinforcement_learning_via_gradient_estimation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12779](https://arxiv.org/abs/2511.12779)  
 **代码**: [github.com/VirtuosoResearch/PolicyGradEx](https://github.com/VirtuosoResearch/PolicyGradEx)  

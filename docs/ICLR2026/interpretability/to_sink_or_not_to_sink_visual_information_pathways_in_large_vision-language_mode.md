@@ -13,8 +13,12 @@ tags:
   - "DIYSink"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/to_sink_or_not_to_sink_visual_information_pathways_in_large_vision-language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Sink or Not to Sink: Visual Information Pathways in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/to_sink_or_not_to_sink_visual_information_pathways_in_large_vision-language_mode/](https://papernotes.org/ICLR2026/interpretability/to_sink_or_not_to_sink_visual_information_pathways_in_large_vision-language_mode/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sQGlhjKUC0](https://openreview.net/forum?id=sQGlhjKUC0)  
 **代码**: DIYSink 项目页待开源  

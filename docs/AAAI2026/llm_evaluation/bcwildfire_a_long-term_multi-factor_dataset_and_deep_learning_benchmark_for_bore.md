@@ -13,8 +13,12 @@ tags:
   - "北方森林"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/bcwildfire_a_long-term_multi-factor_dataset_and_deep_learning_benchmark_for_bore/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BCWildfire: A Long-term Multi-factor Dataset and Deep Learning Benchmark for Boreal Wildfire Risk Prediction
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/bcwildfire_a_long-term_multi-factor_dataset_and_deep_learning_benchmark_for_bore/](https://papernotes.org/AAAI2026/llm_evaluation/bcwildfire_a_long-term_multi-factor_dataset_and_deep_learning_benchmark_for_bore/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.17597](https://arxiv.org/abs/2511.17597)  
 **代码**: [https://github.com/SynUW/BCWildfire](https://github.com/SynUW/BCWildfire)  

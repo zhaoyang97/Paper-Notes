@@ -13,8 +13,12 @@ tags:
   - "后验引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/building_social_world_models_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building Social World Models with Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/building_social_world_models_with_large_language_models/](https://papernotes.org/ICML2026/time_series/building_social_world_models_with_large_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.11482](https://arxiv.org/abs/2606.11482)  
 **代码**: https://github.com/ulab-uiuc/social-world-model  

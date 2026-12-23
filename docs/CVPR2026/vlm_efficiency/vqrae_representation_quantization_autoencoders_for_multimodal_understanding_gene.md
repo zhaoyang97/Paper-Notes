@@ -13,8 +13,12 @@ tags:
   - "高维码本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/vqrae_representation_quantization_autoencoders_for_multimodal_understanding_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VQRAE: Representation Quantization Autoencoders for Multimodal Understanding, Generation and Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/vqrae_representation_quantization_autoencoders_for_multimodal_understanding_gene/](https://papernotes.org/CVPR2026/vlm_efficiency/vqrae_representation_quantization_autoencoders_for_multimodal_understanding_gene/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_VQRAE_Representation_Quantization_Autoencoders_for_Multimodal_Understanding_Generation_and_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://github.com/KlingAIResearch/VQRAE  

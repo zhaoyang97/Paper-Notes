@@ -13,8 +13,12 @@ tags:
   - "训练动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/understanding_accelerating_and_improving_meanflow_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding, Accelerating, and Improving MeanFlow Training
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/understanding_accelerating_and_improving_meanflow_training/](https://papernotes.org/CVPR2026/image_generation/understanding_accelerating_and_improving_meanflow_training/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Understanding_Accelerating_and_Improving_MeanFlow_Training_CVPR_2026_paper.html)  
 **代码**: https://github.com/seahl0119/ImprovedMeanFlow  

@@ -12,8 +12,12 @@ tags:
   - "质量感知分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/paq-detr_learning_pattern_and_quality-aware_dynamic_queries_for_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PaQ-DETR: Learning Pattern and Quality-Aware Dynamic Queries for Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/paq-detr_learning_pattern_and_quality-aware_dynamic_queries_for_object_detection/](https://papernotes.org/CVPR2026/object_detection/paq-detr_learning_pattern_and_quality-aware_dynamic_queries_for_object_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.06917](https://arxiv.org/abs/2603.06917)  
 **代码**: 无  

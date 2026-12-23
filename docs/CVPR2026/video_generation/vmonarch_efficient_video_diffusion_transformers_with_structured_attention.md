@@ -13,8 +13,12 @@ tags:
   - "长视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vmonarch_efficient_video_diffusion_transformers_with_structured_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VMonarch: Efficient Video Diffusion Transformers with Structured Attention
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vmonarch_efficient_video_diffusion_transformers_with_structured_attention/](https://papernotes.org/CVPR2026/video_generation/vmonarch_efficient_video_diffusion_transformers_with_structured_attention/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_VMonarch_Efficient_Video_Diffusion_Transformers_with_Structured_Attention_CVPR_2026_paper.html)  
 **代码**: 待确认  

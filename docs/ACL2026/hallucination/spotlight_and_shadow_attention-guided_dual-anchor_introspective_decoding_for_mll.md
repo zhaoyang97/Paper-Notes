@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/spotlight_and_shadow_attention-guided_dual-anchor_introspective_decoding_for_mll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spotlight and Shadow: Attention-Guided Dual-Anchor Introspective Decoding for MLLM Hallucination Mitigation
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/spotlight_and_shadow_attention-guided_dual-anchor_introspective_decoding_for_mll/](https://papernotes.org/ACL2026/hallucination/spotlight_and_shadow_attention-guided_dual-anchor_introspective_decoding_for_mll/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.10071](https://arxiv.org/abs/2604.10071)  
 **代码**: 无  

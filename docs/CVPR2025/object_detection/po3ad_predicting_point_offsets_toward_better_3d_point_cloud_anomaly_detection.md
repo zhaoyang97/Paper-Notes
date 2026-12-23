@@ -13,8 +13,12 @@ tags:
   - "无异常训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/po3ad_predicting_point_offsets_toward_better_3d_point_cloud_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PO3AD: Predicting Point Offsets toward Better 3D Point Cloud Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/po3ad_predicting_point_offsets_toward_better_3d_point_cloud_anomaly_detection/](https://papernotes.org/CVPR2025/object_detection/po3ad_predicting_point_offsets_toward_better_3d_point_cloud_anomaly_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.12617](https://arxiv.org/abs/2412.12617)  
 **代码**: 无  

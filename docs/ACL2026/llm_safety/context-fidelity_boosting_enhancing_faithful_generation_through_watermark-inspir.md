@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/context-fidelity_boosting_enhancing_faithful_generation_through_watermark-inspir/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Fidelity Boosting: Enhancing Faithful Generation through Watermark-Inspired Decoding
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/context-fidelity_boosting_enhancing_faithful_generation_through_watermark-inspir/](https://papernotes.org/ACL2026/llm_safety/context-fidelity_boosting_enhancing_faithful_generation_through_watermark-inspir/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.22335](https://arxiv.org/abs/2604.22335)  
 **代码**: <https://github.com/weixuzhang/CFB>  

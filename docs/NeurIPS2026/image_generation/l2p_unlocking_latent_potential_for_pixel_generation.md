@@ -14,8 +14,12 @@ tags:
   - "零真实数据微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L2P: Unlocking Latent Potential for Pixel Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/](https://papernotes.org/NeurIPS2026/image_generation/l2p_unlocking_latent_potential_for_pixel_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12013](https://arxiv.org/abs/2605.12013)  
 **OpenReview**: [https://openreview.net/forum?id=KJ3CT9VwVV](https://openreview.net/forum?id=KJ3CT9VwVV)  

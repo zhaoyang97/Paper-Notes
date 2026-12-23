@@ -13,8 +13,12 @@ tags:
   - "多选视觉问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/evaluating_visual_and_cultural_interpretation_the_k-viscuit_benchmark_with_human/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Visual and Cultural Interpretation: The K-Viscuit Benchmark with Human-VLM Collaboration
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/evaluating_visual_and_cultural_interpretation_the_k-viscuit_benchmark_with_human/](https://papernotes.org/ACL2025/multimodal_vlm/evaluating_visual_and_cultural_interpretation_the_k-viscuit_benchmark_with_human/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.16469](https://arxiv.org/abs/2406.16469)  
 **代码**: [有](https://huggingface.co/datasets/ddehun/k-viscuit)（数据集）  

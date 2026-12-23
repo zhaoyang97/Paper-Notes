@@ -13,8 +13,12 @@ tags:
   - "视觉引导路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/promptmoe_generalizable_zero-shot_anomaly_detection_via_visually-guided_prompt_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptMoE: Generalizable Zero-Shot Anomaly Detection via Visually-Guided Prompt Mixing of Experts
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/promptmoe_generalizable_zero-shot_anomaly_detection_via_visually-guided_prompt_m/](https://papernotes.org/AAAI2026/object_detection/promptmoe_generalizable_zero-shot_anomaly_detection_via_visually-guided_prompt_m/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18116](https://arxiv.org/abs/2511.18116)  
 **代码**: 无  

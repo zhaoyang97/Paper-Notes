@@ -13,8 +13,12 @@ tags:
   - "偏差检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/catching_shortcuts_a_framework_for_evaluating_shortcuts_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Catching Shortcuts: A Framework for Evaluating Shortcuts in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/catching_shortcuts_a_framework_for_evaluating_shortcuts_in_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/catching_shortcuts_a_framework_for_evaluating_shortcuts_in_large_language_models/)  
 **会议**: ACL 2025  
 **领域**: LLM/NLP  
 **关键词**: 捷径学习, 虚假相关, 评估框架, LLM鲁棒性, 偏差检测

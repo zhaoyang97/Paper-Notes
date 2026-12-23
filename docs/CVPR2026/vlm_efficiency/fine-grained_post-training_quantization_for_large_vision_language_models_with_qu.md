@@ -13,8 +13,12 @@ tags:
   - "模型加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/fine-grained_post-training_quantization_for_large_vision_language_models_with_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Post-Training Quantization for Large Vision Language Models with Quantization-Aware Integrated Gradients
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/fine-grained_post-training_quantization_for_large_vision_language_models_with_qu/](https://papernotes.org/CVPR2026/vlm_efficiency/fine-grained_post-training_quantization_for_large_vision_language_models_with_qu/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.17809](https://arxiv.org/abs/2603.17809)  
 **代码**: [https://github.com/ucas-xiang/QIG](https://github.com/ucas-xiang/QIG)  

@@ -13,8 +13,12 @@ tags:
   - "内核优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/loquetier_a_virtualized_multi-lora_framework_for_unified_llm_fine-tuning_and_ser/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Loquetier: A Virtualized Multi-LoRA Framework for Unified LLM Fine-tuning and Serving
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/loquetier_a_virtualized_multi-lora_framework_for_unified_llm_fine-tuning_and_ser/](https://papernotes.org/NeurIPS2025/model_compression/loquetier_a_virtualized_multi-lora_framework_for_unified_llm_fine-tuning_and_ser/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2511.00101](https://arxiv.org/abs/2511.00101)

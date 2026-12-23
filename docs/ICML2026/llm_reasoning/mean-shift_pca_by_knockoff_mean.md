@@ -13,8 +13,12 @@ tags:
   - "谱不变性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/mean-shift_pca_by_knockoff_mean/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mean-Shift PCA by Knockoff Mean
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/mean-shift_pca_by_knockoff_mean/](https://papernotes.org/ICML2026/llm_reasoning/mean-shift_pca_by_knockoff_mean/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25460](https://arxiv.org/abs/2605.25460)  
 **代码**: 无  

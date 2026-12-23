@@ -13,8 +13,12 @@ tags:
   - "共享编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/solve_synergy_of_language-vision_and_end-to-end_networks_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOLVE: Synergy of Language-Vision and End-to-End Networks for Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/solve_synergy_of_language-vision_and_end-to-end_networks_for_autonomous_driving/](https://papernotes.org/CVPR2025/autonomous_driving/solve_synergy_of_language-vision_and_end-to-end_networks_for_autonomous_driving/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.16805](https://arxiv.org/abs/2505.16805)  
 **代码**: 无  

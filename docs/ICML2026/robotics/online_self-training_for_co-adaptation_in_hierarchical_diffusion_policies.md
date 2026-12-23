@@ -13,8 +13,12 @@ tags:
   - "语言条件操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/online_self-training_for_co-adaptation_in_hierarchical_diffusion_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Self-Training for Co-Adaptation in Hierarchical Diffusion Policies
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/online_self-training_for_co-adaptation_in_hierarchical_diffusion_policies/](https://papernotes.org/ICML2026/robotics/online_self-training_for_co-adaptation_in_hierarchical_diffusion_policies/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.05291](https://arxiv.org/abs/2603.05291)  
 **代码**: https://github.com/clemgris/ORCHID.git  

@@ -13,8 +13,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/ultrahr-100k_enhancing_uhr_image_synthesis_with_a_large-scale_high-quality_datas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UltraHR-100K: Enhancing UHR Image Synthesis with A Large-Scale High-Quality Dataset
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/ultrahr-100k_enhancing_uhr_image_synthesis_with_a_large-scale_high-quality_datas/](https://papernotes.org/NeurIPS2025/image_generation/ultrahr-100k_enhancing_uhr_image_synthesis_with_a_large-scale_high-quality_datas/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20661](https://arxiv.org/abs/2510.20661)  
 **代码**: 有（论文中标注 code available）  

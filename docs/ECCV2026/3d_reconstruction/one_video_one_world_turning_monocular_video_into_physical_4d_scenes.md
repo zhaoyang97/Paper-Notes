@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/one_video_one_world_turning_monocular_video_into_physical_4d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Video, One World: Turning Monocular Video into Physical 4D Scenes
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/one_video_one_world_turning_monocular_video_into_physical_4d_scenes/](https://papernotes.org/ECCV2026/3d_reconstruction/one_video_one_world_turning_monocular_video_into_physical_4d_scenes/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31388](https://arxiv.org/abs/2606.31388)  
 **项目主页**: [https://OneVideoOneWorld.github.io](https://OneVideoOneWorld.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/interpretable_cross-domain_few-shot_learning_with_rectified_target-domain_local_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Cross-Domain Few-Shot Learning with Rectified Target-Domain Local Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/interpretable_cross-domain_few-shot_learning_with_rectified_target-domain_local_/](https://papernotes.org/CVPR2026/medical_imaging/interpretable_cross-domain_few-shot_learning_with_rectified_target-domain_local_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.17655](https://arxiv.org/abs/2603.17655)  
 **代码**: [CC-CDFSL](https://github.com/zyaz/CC-CDFSL)  

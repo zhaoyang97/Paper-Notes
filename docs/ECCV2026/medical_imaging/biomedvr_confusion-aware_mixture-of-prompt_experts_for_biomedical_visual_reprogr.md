@@ -13,8 +13,12 @@ tags:
   - "少样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/biomedvr_confusion-aware_mixture-of-prompt_experts_for_biomedical_visual_reprogr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioMedVR: Confusion-Aware Mixture-of-Prompt Experts for Biomedical Visual Reprogramming
 
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/biomedvr_confusion-aware_mixture-of-prompt_experts_for_biomedical_visual_reprogr/](https://papernotes.org/ECCV2026/medical_imaging/biomedvr_confusion-aware_mixture-of-prompt_experts_for_biomedical_visual_reprogr/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.24740](https://arxiv.org/abs/2606.24740)  
 **领域**: 医学图像  

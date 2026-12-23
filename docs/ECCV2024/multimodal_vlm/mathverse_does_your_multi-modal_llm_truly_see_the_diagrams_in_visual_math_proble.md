@@ -13,8 +13,12 @@ tags:
   - "文本冗余"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MathVerse: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems?
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/](https://papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14624](https://arxiv.org/abs/2403.14624)  
 **代码**: [Project Page](https://mathverse-cuhk.github.io)  

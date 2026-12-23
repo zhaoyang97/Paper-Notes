@@ -13,8 +13,12 @@ tags:
   - "材质-光照解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/recap_better_gaussian_relighting_with_cross-environment_captures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCap: Better Gaussian Relighting with Cross-Environment Captures
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/recap_better_gaussian_relighting_with_cross-environment_captures/](https://papernotes.org/CVPR2025/3d_reconstruction/recap_better_gaussian_relighting_with_cross-environment_captures/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.07534](https://arxiv.org/abs/2412.07534)  
 **代码**: [GitHub](https://github.com/TRI-ML/recap)  

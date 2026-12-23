@@ -15,8 +15,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/fari_robust_one-step_inversion_for_watermarking_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FARI: Robust One-Step Inversion for Watermarking in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/fari_robust_one-step_inversion_for_watermarking_in_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/fari_robust_one-step_inversion_for_watermarking_in_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YiGdNowqj6](https://openreview.net/forum?id=YiGdNowqj6)  
 **代码**: 见补充材料（论文 Reproducibility Statement 承诺开源）  

@@ -12,8 +12,12 @@ tags:
   - "形状-纹理解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/modeling_the_visual_ambiguity_of_human_sketches/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling the Visual Ambiguity of Human Sketches
 
+**网页版**: [https://papernotes.org/CVPR2026/others/modeling_the_visual_ambiguity_of_human_sketches/](https://papernotes.org/CVPR2026/others/modeling_the_visual_ambiguity_of_human_sketches/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Modeling_the_Visual_Ambiguity_of_Human_Sketches_CVPR_2026_paper.html)  
 **代码**: 待确认  

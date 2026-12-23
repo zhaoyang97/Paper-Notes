@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/are_vlms_seeing_or_just_saying_uncovering_the_illusion_of_visual_re-examination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are VLMs Seeing or Just Saying? Uncovering the Illusion of Visual Re-examination
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/are_vlms_seeing_or_just_saying_uncovering_the_illusion_of_visual_re-examination/](https://papernotes.org/ICML2026/multimodal_vlm/are_vlms_seeing_or_just_saying_uncovering_the_illusion_of_visual_re-examination/)  
 **会议**: ICML2026 Oral  
 **arXiv**: [2605.15864](https://arxiv.org/abs/2605.15864)  
 **代码**: https://visualswap.github.io/  

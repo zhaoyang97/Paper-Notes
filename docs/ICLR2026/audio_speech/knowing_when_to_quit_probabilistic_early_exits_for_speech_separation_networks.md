@@ -14,8 +14,12 @@ tags:
   - "TasNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/knowing_when_to_quit_probabilistic_early_exits_for_speech_separation_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowing When to Quit: Probabilistic Early Exits for Speech Separation Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/knowing_when_to_quit_probabilistic_early_exits_for_speech_separation_networks/](https://papernotes.org/ICLR2026/audio_speech/knowing_when_to_quit_probabilistic_early_exits_for_speech_separation_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RKzBRfV6J8](https://openreview.net/forum?id=RKzBRfV6J8)  
 **代码**: 待确认  

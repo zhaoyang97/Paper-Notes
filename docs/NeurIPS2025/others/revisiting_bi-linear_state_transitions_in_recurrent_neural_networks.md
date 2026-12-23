@@ -12,8 +12,12 @@ tags:
   - "Parity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/revisiting_bi-linear_state_transitions_in_recurrent_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Bi-Linear State Transitions in Recurrent Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/revisiting_bi-linear_state_transitions_in_recurrent_neural_networks/](https://papernotes.org/NeurIPS2025/others/revisiting_bi-linear_state_transitions_in_recurrent_neural_networks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21749](https://arxiv.org/abs/2505.21749)  
 **代码**: 无  

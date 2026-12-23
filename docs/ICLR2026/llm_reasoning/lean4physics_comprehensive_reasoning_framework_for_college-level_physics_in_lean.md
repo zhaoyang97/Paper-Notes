@@ -13,8 +13,12 @@ tags:
   - "大学物理 Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/lean4physics_comprehensive_reasoning_framework_for_college-level_physics_in_lean/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lean4PHYS: Comprehensive Reasoning Framework for College-level Physics in Lean4
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/lean4physics_comprehensive_reasoning_framework_for_college-level_physics_in_lean/](https://papernotes.org/ICLR2026/llm_reasoning/lean4physics_comprehensive_reasoning_framework_for_college-level_physics_in_lean/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wQ2jyFz18H](https://openreview.net/forum?id=wQ2jyFz18H)  
 **代码**: https://github.com/ShirleyLIYuxin/Lean4PHYS (即将开源)  

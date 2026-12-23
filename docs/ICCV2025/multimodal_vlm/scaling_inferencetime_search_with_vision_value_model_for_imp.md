@@ -13,8 +13,12 @@ tags:
   - "视觉语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/scaling_inferencetime_search_with_vision_value_model_for_imp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Inference-Time Search with Vision Value Model for Improved Visual Comprehension
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/scaling_inferencetime_search_with_vision_value_model_for_imp/](https://papernotes.org/ICCV2025/multimodal_vlm/scaling_inferencetime_search_with_vision_value_model_for_imp/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.03704](https://arxiv.org/abs/2412.03704)  
 **代码**: 无  

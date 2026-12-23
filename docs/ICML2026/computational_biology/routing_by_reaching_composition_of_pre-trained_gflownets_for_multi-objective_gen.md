@@ -13,8 +13,12 @@ tags:
   - "分子设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/routing_by_reaching_composition_of_pre-trained_gflownets_for_multi-objective_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Routing by Reaching: Composition of Pre-trained GFlowNets for Multi-Objective Generation
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/routing_by_reaching_composition_of_pre-trained_gflownets_for_multi-objective_gen/](https://papernotes.org/ICML2026/computational_biology/routing_by_reaching_composition_of_pre-trained_gflownets_for_multi-objective_gen/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.21565](https://arxiv.org/abs/2602.21565)  
 **代码**: https://github.com/ml-postech/gflownet-composition (有)  

@@ -13,8 +13,12 @@ tags:
   - "超越准确率评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/medical_thinking_with_multiple_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Medical Thinking with Multiple Images
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/medical_thinking_with_multiple_images/](https://papernotes.org/ICLR2026/vlm_reasoning/medical_thinking_with_multiple_images/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=h2p5eOFpcF](https://openreview.net/forum?id=h2p5eOFpcF)  
 **代码**: [https://github.com/benluwang/MedThinkVQA](https://github.com/benluwang/MedThinkVQA)  

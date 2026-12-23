@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/egogazevqa_egocentric_gaze_guided_video_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoGazeVQA: Egocentric Gaze-Guided Video Question Answering Benchmark
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/egogazevqa_egocentric_gaze_guided_video_question_answering/](https://papernotes.org/NeurIPS2025/video_understanding/egogazevqa_egocentric_gaze_guided_video_question_answering/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.07447](https://arxiv.org/abs/2509.07447)  
 **代码**: [https://taiyi98.github.io/projects/EgoGazeVQA](https://taiyi98.github.io/projects/EgoGazeVQA)  

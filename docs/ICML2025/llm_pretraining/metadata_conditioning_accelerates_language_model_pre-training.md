@@ -13,8 +13,12 @@ tags:
   - "语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/metadata_conditioning_accelerates_language_model_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metadata Conditioning Accelerates Language Model Pre-training
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/metadata_conditioning_accelerates_language_model_pre-training/](https://papernotes.org/ICML2025/llm_pretraining/metadata_conditioning_accelerates_language_model_pre-training/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.01956](https://arxiv.org/abs/2501.01956)  
 **代码**: [princeton-pli/MeCo](https://github.com/princeton-pli/MeCo)  

@@ -14,8 +14,12 @@ tags:
   - "Pythia"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/low-perplexity_llm-generated_sequences_and_where_to_find_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Perplexity LLM-Generated Sequences and Where To Find Them
 
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/low-perplexity_llm-generated_sequences_and_where_to_find_them/](https://papernotes.org/ACL2025/aigc_detection/low-perplexity_llm-generated_sequences_and_where_to_find_them/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.01844](https://arxiv.org/abs/2507.01844)  
 **代码**: [GitHub](https://github.com/Reliable-Information-Lab-HEVS/HAIDI-Graphs)  

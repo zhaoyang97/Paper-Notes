@@ -13,8 +13,12 @@ tags:
   - "特征可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/ensembling_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ensembling Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/ensembling_sparse_autoencoders/](https://papernotes.org/ICML2026/interpretability/ensembling_sparse_autoencoders/)  
 **会议**: ICML2026  
 **arXiv**: [2505.16077](https://arxiv.org/abs/2505.16077)  
 **代码**: 随补充材料提交（论文脚注说明）  

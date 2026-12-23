@@ -13,8 +13,12 @@ tags:
   - "扩散蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mrt_masked_region_transformer_for_layered_image_generation_and_editing_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MRT: Masked Region Transformer for Layered Image Generation and Editing at Scale
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mrt_masked_region_transformer_for_layered_image_generation_and_editing_at_scale/](https://papernotes.org/CVPR2026/image_generation/mrt_masked_region_transformer_for_layered_image_generation_and_editing_at_scale/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.27235](https://arxiv.org/abs/2605.27235)  
 **代码**: 无（Canva Research，未公开）  

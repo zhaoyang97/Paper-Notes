@@ -12,8 +12,12 @@ tags:
   - "风险预算触发"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/from_uncertainty_to_action_learning_to_steer_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Uncertainty to Action: Learning to Steer LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/from_uncertainty_to_action_learning_to_steer_llm_agents/](https://papernotes.org/ICLR2027/llm_agent/from_uncertainty_to_action_learning_to_steer_llm_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.09115](https://arxiv.org/abs/2610.09115)  
 **OpenReview**: [https://openreview.net/forum?id=Dfse4Co8tA](https://openreview.net/forum?id=Dfse4Co8tA)  

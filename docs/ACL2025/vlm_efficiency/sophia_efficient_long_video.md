@@ -13,8 +13,12 @@ tags:
   - "稀疏注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_efficiency/sophia_efficient_long_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharper and Faster mean Better: Towards More Efficient Vision-Language Model for Hour-scale Long Video Understanding
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_efficiency/sophia_efficient_long_video/](https://papernotes.org/ACL2025/vlm_efficiency/sophia_efficient_long_video/)  
 **会议**: ACL 2025 (Long Paper)  
 **代码**: [HuggingFace](https://huggingface.co/Tao-tse/Sophia)  
 **领域**: 多模态VLM / 视频理解 / 高效推理  

@@ -13,8 +13,12 @@ tags:
   - "可持续数据中心"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/lc-opt_benchmarking_reinforcement_learning_and_agentic_ai_for_end-to-end_liquid_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LC-Opt: Benchmarking Reinforcement Learning and Agentic AI for End-to-End Liquid Cooling Optimization in Data Centers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/lc-opt_benchmarking_reinforcement_learning_and_agentic_ai_for_end-to-end_liquid_/](https://papernotes.org/NeurIPS2025/llm_agent/lc-opt_benchmarking_reinforcement_learning_and_agentic_ai_for_end-to-end_liquid_/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2511.00116](https://arxiv.org/abs/2511.00116)

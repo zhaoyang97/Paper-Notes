@@ -13,8 +13,12 @@ tags:
   - "注意力汇"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Mechanistic Analysis of Looped Reasoning Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/](https://papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.11791](https://arxiv.org/abs/2604.11791)  
 **代码**: [https://github.com/TrelisResearch/nanochat/tree/recursive](https://github.com/TrelisResearch/nanochat/tree/recursive)  

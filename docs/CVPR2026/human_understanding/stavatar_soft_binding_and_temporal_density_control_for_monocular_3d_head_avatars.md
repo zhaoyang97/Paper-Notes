@@ -13,8 +13,12 @@ tags:
   - "Monocular Reconstruction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAvatar: Soft Binding and Temporal Density Control for Monocular 3D Head Avatars Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/](https://papernotes.org/CVPR2026/human_understanding/stavatar_soft_binding_and_temporal_density_control_for_monocular_3d_head_avatars/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.19854](https://arxiv.org/abs/2511.19854)  
 **代码**: [项目主页](https://jiankuozhao.github.io/STAvatar/)  

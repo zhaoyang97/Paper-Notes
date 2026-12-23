@@ -13,8 +13,12 @@ tags:
   - "Pythia"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/fine-grained_analysis_of_shared_syntactic_mechanisms_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Analysis of Shared Syntactic Mechanisms in Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/fine-grained_analysis_of_shared_syntactic_mechanisms_in_language_models/](https://papernotes.org/ACL2026/interpretability/fine-grained_analysis_of_shared_syntactic_mechanisms_in_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.22166](https://arxiv.org/abs/2604.22166)  
 **代码**: https://github.com/ynklab/shared_syntactic_mechanism (有)  

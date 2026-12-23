@@ -13,8 +13,12 @@ tags:
   - "脑机接口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/eegrexfernet_a_lightweight_gen-ai_framework_for_eeg_subspace_reconstruction_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EEGReXferNet: A Lightweight Gen-AI Framework for EEG Subspace Reconstruction via Cross-Subject Transfer Learning and Channel-Aware Embedding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/eegrexfernet_a_lightweight_gen-ai_framework_for_eeg_subspace_reconstruction_via_/](https://papernotes.org/NeurIPS2025/medical_imaging/eegrexfernet_a_lightweight_gen-ai_framework_for_eeg_subspace_reconstruction_via_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02848](https://arxiv.org/abs/2511.02848)  
 **代码**: [https://github.com/ShanSarkar75/EEGReXferNet](https://github.com/ShanSarkar75/EEGReXferNet)  

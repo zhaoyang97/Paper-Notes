@@ -13,8 +13,12 @@ tags:
   - "可微渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/lighting_in_motion_spatiotemporal_hdr_lighting_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lighting in Motion: Spatiotemporal HDR Lighting Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/lighting_in_motion_spatiotemporal_hdr_lighting_estimation/](https://papernotes.org/CVPR2026/3d_reconstruction/lighting_in_motion_spatiotemporal_hdr_lighting_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bolduc_Lighting_in_Motion_Spatiotemporal_HDR_Lighting_Estimation_CVPR_2026_paper.html)  
 **代码**: 待确认  

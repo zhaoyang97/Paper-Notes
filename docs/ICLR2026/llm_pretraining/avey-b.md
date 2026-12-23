@@ -13,8 +13,12 @@ tags:
   - "长上下文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/avey-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Avey-B：把无注意力架构改造成双向编码器
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/avey-b/](https://papernotes.org/ICLR2026/llm_pretraining/avey-b/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kQ9j5RY8ff](https://openreview.net/forum?id=kQ9j5RY8ff)  
 **代码**: 待确认（论文称已开源全部实现与预训练 checkpoint）  

@@ -14,8 +14,12 @@ tags:
   - "Communication Efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/federated_lora_heterogeneous/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust and Efficient Federated Low-Rank Adaptation with Heterogeneous Clients
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/federated_lora_heterogeneous/](https://papernotes.org/ACL2025/model_compression/federated_lora_heterogeneous/)  
 **会议**: ACL 2025 (Long Paper, pp. 416–429)  
 **arXiv**: [2410.22815](https://arxiv.org/abs/2410.22815)  
 **作者**: Jabin Koo, Minwoo Jang, Jungseul Ok (POSTECH, 韩国)

@@ -14,8 +14,12 @@ tags:
   - "物理建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/representation_learning_for_spatiotemporal_physical_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation Learning for Spatiotemporal Physical Systems
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/representation_learning_for_spatiotemporal_physical_systems/](https://papernotes.org/CVPR2025/self_supervised/representation_learning_for_spatiotemporal_physical_systems/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.13227](https://arxiv.org/abs/2603.13227)  
 **代码**: [GitHub](https://github.com/helenqu/physical-representation-learning)  

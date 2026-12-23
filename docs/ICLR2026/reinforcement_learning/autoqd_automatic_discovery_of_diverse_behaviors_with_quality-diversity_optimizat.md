@@ -13,8 +13,12 @@ tags:
   - "CMA-MAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/autoqd_automatic_discovery_of_diverse_behaviors_with_quality-diversity_optimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoQD: Automatic Discovery of Diverse Behaviors with Quality-Diversity Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/autoqd_automatic_discovery_of_diverse_behaviors_with_quality-diversity_optimizat/](https://papernotes.org/ICLR2026/reinforcement_learning/autoqd_automatic_discovery_of_diverse_behaviors_with_quality-diversity_optimizat/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.05634](https://arxiv.org/abs/2506.05634)  
 **代码**: [conflictednerd/autoqd-code](https://github.com/conflictednerd/autoqd-code)  

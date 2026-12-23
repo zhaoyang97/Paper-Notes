@@ -13,8 +13,12 @@ tags:
   - "推理时优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/vga_empowering_aerial-ground_localization_by_visual_geometry_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGA: Empowering Aerial-Ground Localization by Visual Geometry Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/vga_empowering_aerial-ground_localization_by_visual_geometry_alignment/](https://papernotes.org/CVPR2026/localization_slam/vga_empowering_aerial-ground_localization_by_visual_geometry_alignment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_VGA_Empowering_Aerial-Ground_Localization_by_Visual_Geometry_Alignment_CVPR_2026_paper.html)  
 **领域**: 几何匹配与定位  

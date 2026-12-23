@@ -13,8 +13,12 @@ tags:
   - "临床预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/reprompt_recurrent_prompt_tuning_for_integrating_structured_ehr_encoders_with_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RePrompT: Recurrent Prompt Tuning for Integrating Structured EHR Encoders with Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/reprompt_recurrent_prompt_tuning_for_integrating_structured_ehr_encoders_with_la/](https://papernotes.org/ACL2026/medical_nlp/reprompt_recurrent_prompt_tuning_for_integrating_structured_ehr_encoders_with_la/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17725](https://arxiv.org/abs/2604.17725)  
 **代码**: [https://github.com/KU-AI4H/RePrompT](https://github.com/KU-AI4H/RePrompT)  

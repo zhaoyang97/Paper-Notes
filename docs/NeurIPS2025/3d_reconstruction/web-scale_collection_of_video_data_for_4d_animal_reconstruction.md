@@ -13,8 +13,12 @@ tags:
   - "单视图重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/web-scale_collection_of_video_data_for_4d_animal_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Web-Scale Collection of Video Data for 4D Animal Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/web-scale_collection_of_video_data_for_4d_animal_reconstruction/](https://papernotes.org/NeurIPS2025/3d_reconstruction/web-scale_collection_of_video_data_for_4d_animal_reconstruction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01169](https://arxiv.org/abs/2511.01169)  
 **代码**: [https://github.com/briannlongzhao/Animal-in-Motion](https://github.com/briannlongzhao/Animal-in-Motion)  

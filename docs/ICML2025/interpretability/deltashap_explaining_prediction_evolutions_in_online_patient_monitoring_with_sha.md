@@ -7,8 +7,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/deltashap_explaining_prediction_evolutions_in_online_patient_monitoring_with_sha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeltaSHAP: Explaining Prediction Evolutions in Online Patient Monitoring with Shapley Values
 
+- **网页版**: [https://papernotes.org/ICML2025/interpretability/deltashap_explaining_prediction_evolutions_in_online_patient_monitoring_with_sha/](https://papernotes.org/ICML2025/interpretability/deltashap_explaining_prediction_evolutions_in_online_patient_monitoring_with_sha/)
 - **会议**: ICML 2025
 - **arXiv**: [2507.02342](https://arxiv.org/abs/2507.02342)
 - **代码**: [https://github.com/AITRICS/DeltaSHAP](https://github.com/AITRICS/DeltaSHAP)

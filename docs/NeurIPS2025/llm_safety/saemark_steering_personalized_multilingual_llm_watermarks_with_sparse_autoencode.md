@@ -13,8 +13,12 @@ tags:
   - "个性化归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/saemark_steering_personalized_multilingual_llm_watermarks_with_sparse_autoencode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAEMark: Steering Personalized Multilingual LLM Watermarks with Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/saemark_steering_personalized_multilingual_llm_watermarks_with_sparse_autoencode/](https://papernotes.org/NeurIPS2025/llm_safety/saemark_steering_personalized_multilingual_llm_watermarks_with_sparse_autoencode/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.08211](https://arxiv.org/abs/2508.08211)  
 **代码**: [项目页面](https://zhuohaoyu.github.io/SAEMark)  

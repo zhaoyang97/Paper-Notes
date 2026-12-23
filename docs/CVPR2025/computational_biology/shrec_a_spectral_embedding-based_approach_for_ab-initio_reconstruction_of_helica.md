@@ -13,8 +13,12 @@ tags:
   - "ab-initio"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/computational_biology/shrec_a_spectral_embedding-based_approach_for_ab-initio_reconstruction_of_helica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHREC: A Spectral Embedding-Based Approach for Ab-Initio Reconstruction of Helical Molecules
 
+**网页版**: [https://papernotes.org/CVPR2025/computational_biology/shrec_a_spectral_embedding-based_approach_for_ab-initio_reconstruction_of_helica/](https://papernotes.org/CVPR2025/computational_biology/shrec_a_spectral_embedding-based_approach_for_ab-initio_reconstruction_of_helica/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12307](https://arxiv.org/abs/2603.12307)  
 **代码**: 无  

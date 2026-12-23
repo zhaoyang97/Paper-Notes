@@ -13,8 +13,12 @@ tags:
   - "导航策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/urbanverse_scaling_urban_simulation_by_watching_city-tour_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UrbanVerse: Scaling Urban Simulation by Watching City-Tour Videos
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/urbanverse_scaling_urban_simulation_by_watching_city-tour_videos/](https://papernotes.org/ICLR2026/robotics/urbanverse_scaling_urban_simulation_by_watching_city-tour_videos/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.15018](https://arxiv.org/abs/2510.15018)  
 **代码**: [urbanverseproject.github.io](https://urbanverseproject.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "槽注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/hierarchical_spatial_and_channel_aggregation_for_cross-domain_few-shot_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Spatial and Channel Aggregation for Cross-domain Few-shot Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/hierarchical_spatial_and_channel_aggregation_for_cross-domain_few-shot_segmentat/](https://papernotes.org/ECCV2026/segmentation/hierarchical_spatial_and_channel_aggregation_for_cross-domain_few-shot_segmentat/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.24296](https://arxiv.org/abs/2606.24296)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Aha Moment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/glimprouter_efficient_collaborative_inference_by_glimpsing_one_token_of_thoughts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GlimpRouter: Efficient Collaborative Inference by Glimpsing One Token of Thoughts
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/glimprouter_efficient_collaborative_inference_by_glimpsing_one_token_of_thoughts/](https://papernotes.org/ACL2026/model_compression/glimprouter_efficient_collaborative_inference_by_glimpsing_one_token_of_thoughts/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.05110](https://arxiv.org/abs/2601.05110)  
 **代码**: https://github.com/Zengwh02/GlimpRouter  

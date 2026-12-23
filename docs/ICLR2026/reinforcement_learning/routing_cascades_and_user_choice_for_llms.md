@@ -13,8 +13,12 @@ tags:
   - "throttling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/routing_cascades_and_user_choice_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Routing, Cascades, and User Choice for LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/routing_cascades_and_user_choice_for_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/routing_cascades_and_user_choice_for_llms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.09902](https://arxiv.org/abs/2602.09902)  
 **代码**: 无  

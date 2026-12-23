@@ -13,8 +13,12 @@ tags:
   - "高精度分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/lawdis_language-window-based_controllable_dichotomous_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LawDIS: Language-Window-based Controllable Dichotomous Image Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/lawdis_language-window-based_controllable_dichotomous_image_segmentation/](https://papernotes.org/ICCV2025/segmentation/lawdis_language-window-based_controllable_dichotomous_image_segmentation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.01152](https://arxiv.org/abs/2508.01152)  
 **代码**: [GitHub](https://github.com/XinyuYanTJU/LawDIS)  

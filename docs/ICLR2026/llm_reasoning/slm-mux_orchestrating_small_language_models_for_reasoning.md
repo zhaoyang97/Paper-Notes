@@ -13,8 +13,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/slm-mux_orchestrating_small_language_models_for_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLM-MUX: Orchestrating Small Language Models for Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/slm-mux_orchestrating_small_language_models_for_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/slm-mux_orchestrating_small_language_models_for_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=317bcKF4zv](https://openreview.net/forum?id=317bcKF4zv)  
 **代码**: 无  

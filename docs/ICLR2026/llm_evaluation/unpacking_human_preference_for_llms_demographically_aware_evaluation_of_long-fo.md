@@ -14,8 +14,12 @@ tags:
   - "psychometrics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/unpacking_human_preference_for_llms_demographically_aware_evaluation_of_long-fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unpacking Human Preference for LLMs: Demographically Aware Evaluation with the HUMAINE Framework
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/unpacking_human_preference_for_llms_demographically_aware_evaluation_of_long-fo/](https://papernotes.org/ICLR2026/llm_evaluation/unpacking_human_preference_for_llms_demographically_aware_evaluation_of_long-fo/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.04409](https://arxiv.org/abs/2603.04409)  
 **代码**: [Leaderboard](https://huggingface.co/spaces/ProlificAI/humaine-leaderboard) / [Dataset](https://huggingface.co/datasets/ProlificAI/humaine-evaluation-dataset)  

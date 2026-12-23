@@ -13,8 +13,12 @@ tags:
   - "时空逆问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/hb-arfm_history-bootstrapped_flow_matching_for_inverse_boiling_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # (HB-ARFM) History-Bootstrapped Flow Matching for Inverse Boiling Reconstruction
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/hb-arfm_history-bootstrapped_flow_matching_for_inverse_boiling_reconstruction/](https://papernotes.org/ICML2026/image_generation/hb-arfm_history-bootstrapped_flow_matching_for_inverse_boiling_reconstruction/)  
 **会议**: ICML2026  
 **arXiv**: [2606.00349](https://arxiv.org/abs/2606.00349)  
 **代码**: 待确认  

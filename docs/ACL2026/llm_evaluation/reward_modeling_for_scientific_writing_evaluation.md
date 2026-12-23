@@ -13,8 +13,12 @@ tags:
   - "推理增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/reward_modeling_for_scientific_writing_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Modeling for Scientific Writing Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/reward_modeling_for_scientific_writing_evaluation/](https://papernotes.org/ACL2026/llm_evaluation/reward_modeling_for_scientific_writing_evaluation/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.11374](https://arxiv.org/abs/2601.11374)  
 **代码**: [https://github.com/UKPLab/acl2026-expert-rm](https://github.com/UKPLab/acl2026-expert-rm)  

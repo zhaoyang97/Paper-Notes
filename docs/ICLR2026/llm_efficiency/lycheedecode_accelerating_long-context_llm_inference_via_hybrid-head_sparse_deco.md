@@ -13,8 +13,12 @@ tags:
   - "HardKuma分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LycheeDecode: Accelerating Long-Context LLM Inference via Hybrid-Head Sparse Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco/](https://papernotes.org/ICLR2026/llm_efficiency/lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.04541](https://arxiv.org/abs/2602.04541)  
 **代码**: [https://github.com/（论文提及有代码）](https://github.com/（论文提及有代码）)  

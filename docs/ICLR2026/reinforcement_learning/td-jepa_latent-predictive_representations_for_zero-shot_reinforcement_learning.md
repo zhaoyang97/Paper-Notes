@@ -13,8 +13,12 @@ tags:
   - "reward-free offline RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TD-JEPA: Latent-predictive Representations for Zero-Shot Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/td-jepa_latent-predictive_representations_for_zero-shot_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SzXDuBN8M1](https://openreview.net/forum?id=SzXDuBN8M1)  
 **代码**: https://github.com/facebookresearch/td_jepa  

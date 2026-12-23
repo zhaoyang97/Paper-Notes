@@ -13,8 +13,12 @@ tags:
   - "人类专家校验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/poemetric_the_last_stanza_of_humanity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POEMetric: The Last Stanza of Humanity
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/poemetric_the_last_stanza_of_humanity/](https://papernotes.org/ICLR2026/llm_evaluation/poemetric_the_last_stanza_of_humanity/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9VkJ058cTa](https://openreview.net/forum?id=9VkJ058cTa)  
 **代码**: https://github.com/Bingru-Li/POEMetric  

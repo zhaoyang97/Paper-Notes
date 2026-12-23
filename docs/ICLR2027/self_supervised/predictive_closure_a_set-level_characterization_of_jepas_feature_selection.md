@@ -13,8 +13,12 @@ tags:
   - "间接表征引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive Closure: A Set-Level Characterization of JEPA’s Feature Selection
 
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/](https://papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.27364](https://arxiv.org/abs/2610.27364)  
 **OpenReview**: [https://openreview.net/forum?id=8rftN5ad3o](https://openreview.net/forum?id=8rftN5ad3o)  

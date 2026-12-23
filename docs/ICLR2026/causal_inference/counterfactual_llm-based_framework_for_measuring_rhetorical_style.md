@@ -13,8 +13,12 @@ tags:
   - "科学写作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/counterfactual_llm-based_framework_for_measuring_rhetorical_style/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual LLM-based Framework for Measuring Rhetorical Style
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/counterfactual_llm-based_framework_for_measuring_rhetorical_style/](https://papernotes.org/ICLR2026/causal_inference/counterfactual_llm-based_framework_for_measuring_rhetorical_style/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fiohEI16sf](https://openreview.net/forum?id=fiohEI16sf)  
 **代码**: 无  

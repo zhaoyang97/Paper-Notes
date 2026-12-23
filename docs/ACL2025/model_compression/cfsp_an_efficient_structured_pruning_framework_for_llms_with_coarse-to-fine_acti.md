@@ -13,8 +13,12 @@ tags:
   - "稀疏性分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/cfsp_an_efficient_structured_pruning_framework_for_llms_with_coarse-to-fine_acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CFSP: An Efficient Structured Pruning Framework for LLMs with Coarse-to-Fine Activation Information
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/cfsp_an_efficient_structured_pruning_framework_for_llms_with_coarse-to-fine_acti/](https://papernotes.org/ACL2025/model_compression/cfsp_an_efficient_structured_pruning_framework_for_llms_with_coarse-to-fine_acti/)  
 **会议**: ACL 2025 (COLING 2025)  
 **领域**: 模型压缩  
 **关键词**: 结构化剪枝, LLM加速, 激活信息, 粗粒度-细粒度, 稀疏性分配

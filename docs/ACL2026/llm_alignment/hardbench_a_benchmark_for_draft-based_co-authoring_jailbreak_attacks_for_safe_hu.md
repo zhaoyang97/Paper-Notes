@@ -13,8 +13,12 @@ tags:
   - "红队基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/hardbench_a_benchmark_for_draft-based_co-authoring_jailbreak_attacks_for_safe_hu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HarDBench: A Benchmark for Draft-Based Co-Authoring Jailbreak Attacks for Safe Human–LLM Collaborative Writing
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/hardbench_a_benchmark_for_draft-based_co-authoring_jailbreak_attacks_for_safe_hu/](https://papernotes.org/ACL2026/llm_alignment/hardbench_a_benchmark_for_draft-based_co-authoring_jailbreak_attacks_for_safe_hu/)  
 **会议**: ACL2026  
 **arXiv**: [2604.19274](https://arxiv.org/abs/2604.19274)  
 **代码**: https://github.com/untae0122/HarDBench  

@@ -13,8 +13,12 @@ tags:
   - "光圈形状控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/generative_refocusing_flexible_defocus_control_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Refocusing: Flexible Defocus Control from a Single Image
 
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/generative_refocusing_flexible_defocus_control_from_a_single_image/](https://papernotes.org/ICLR2027/image_restoration/generative_refocusing_flexible_defocus_control_from_a_single_image/)  
 **会议**: ICLR 2027  
 **arXiv**: [2512.16923](https://arxiv.org/abs/2512.16923)  
 **OpenReview**: [https://openreview.net/forum?id=zEc0veD3LJ](https://openreview.net/forum?id=zEc0veD3LJ)  

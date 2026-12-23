@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/tempocontrol_temporal_attention_guidance_for_text-to-video_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TempoControl: Temporal Attention Guidance for Text-to-Video Models
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/tempocontrol_temporal_attention_guidance_for_text-to-video_models/](https://papernotes.org/CVPR2026/video_generation/tempocontrol_temporal_attention_guidance_for_text-to-video_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Schiber_TempoControl_Temporal_Attention_Guidance_for_Text-to-Video_Models_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://shiraschiber.github.io/TempoControl/）  

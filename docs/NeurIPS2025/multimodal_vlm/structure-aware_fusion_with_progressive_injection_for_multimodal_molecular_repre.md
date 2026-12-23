@@ -13,8 +13,12 @@ tags:
   - "渐进注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/structure-aware_fusion_with_progressive_injection_for_multimodal_molecular_repre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Aware Fusion with Progressive Injection for Multimodal Molecular Representation Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/structure-aware_fusion_with_progressive_injection_for_multimodal_molecular_repre/](https://papernotes.org/NeurIPS2025/multimodal_vlm/structure-aware_fusion_with_progressive_injection_for_multimodal_molecular_repre/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23640](https://arxiv.org/abs/2510.23640)  
 **代码**: [有](https://github.com/selmiss/MuMo)  

@@ -13,8 +13,12 @@ tags:
   - "依赖度量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/a_study_of_posterior_stability_in_time-series_latent_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Study of Posterior Stability in Time-Series Latent Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/a_study_of_posterior_stability_in_time-series_latent_diffusion/](https://papernotes.org/ICLR2026/time_series/a_study_of_posterior_stability_in_time-series_latent_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UbL2Fo0IvV](https://openreview.net/forum?id=UbL2Fo0IvV)  
 **代码**: 待确认  

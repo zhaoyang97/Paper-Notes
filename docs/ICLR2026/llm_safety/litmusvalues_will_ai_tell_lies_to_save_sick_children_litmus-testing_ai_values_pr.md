@@ -14,8 +14,12 @@ tags:
   - "Elo 排名"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/litmusvalues_will_ai_tell_lies_to_save_sick_children_litmus-testing_ai_values_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LitmusValues: Will AI Tell Lies to Save Sick Children? Litmus-Testing AI Values Prioritization with AIRiskDilemmas
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/litmusvalues_will_ai_tell_lies_to_save_sick_children_litmus-testing_ai_values_pr/](https://papernotes.org/ICLR2026/llm_safety/litmusvalues_will_ai_tell_lies_to_save_sick_children_litmus-testing_ai_values_pr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BIHsM6SZ3f](https://openreview.net/forum?id=BIHsM6SZ3f)  
 **代码**: [https://github.com/kellycyy/LitmusValues](https://github.com/kellycyy/LitmusValues)（数据集 [AIRiskDilemmas](https://hf.co/datasets/kellycyy/AIRiskDilemmas)）  

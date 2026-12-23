@@ -13,8 +13,12 @@ tags:
   - "因果注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DetAny4D: Detect Anything 4D Temporally in a Streaming RGB Video
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/](https://papernotes.org/CVPR2026/3d_understanding/detany4d_detect_anything_4d_temporally_in_a_streaming_rgb_video/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hou_DetAny4D_Detect_Anything_4D_Temporally_in_a_Streaming_RGB_Video_CVPR_2026_paper.html)  
 **代码**: 待发布（论文称接收后开源数据与代码）  

@@ -13,8 +13,12 @@ tags:
   - "VLM 解码加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/wsvd_weighted_low-rank_approximation_for_fast_and_efficient_execution_of_low-pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WSVD: Weighted Low-Rank Approximation for Fast and Efficient Execution of Low-Precision Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/wsvd_weighted_low-rank_approximation_for_fast_and_efficient_execution_of_low-pre/](https://papernotes.org/ICLR2026/model_compression/wsvd_weighted_low-rank_approximation_for_fast_and_efficient_execution_of_low-pre/)  
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: https://github.com/SAI-Lab-NYU/WSVD (有)  

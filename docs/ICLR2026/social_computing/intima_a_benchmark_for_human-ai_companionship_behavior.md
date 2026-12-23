@@ -13,8 +13,12 @@ tags:
   - "行为基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/intima_a_benchmark_for_human-ai_companionship_behavior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INTIMA: A Benchmark for Human-AI Companionship Behavior
 
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/intima_a_benchmark_for_human-ai_companionship_behavior/](https://papernotes.org/ICLR2026/social_computing/intima_a_benchmark_for_human-ai_companionship_behavior/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cZGh1iXdq6](https://openreview.net/forum?id=cZGh1iXdq6)  
 **代码**: https://huggingface.co/AI-companionship (数据集与评测代码全部开源)  

@@ -12,8 +12,12 @@ tags:
   - "异质数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/unifying_value_alignment_and_assignment_in_cross-domain_offline_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 跨域离线强化学习中统一值对齐与值分配
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/unifying_value_alignment_and_assignment_in_cross-domain_offline_reinforcement_le/](https://papernotes.org/ICML2026/reinforcement_learning/unifying_value_alignment_and_assignment_in_cross-domain_offline_reinforcement_le/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24862](https://arxiv.org/abs/2605.24862)  
 **代码**: https://github.com/zq2r/V2A.git  

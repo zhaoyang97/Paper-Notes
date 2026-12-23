@@ -13,8 +13,12 @@ tags:
   - "自然语言引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/geminio_language-guided_gradient_inversion_attacks_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geminio: Language-Guided Gradient Inversion Attacks in Federated Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/geminio_language-guided_gradient_inversion_attacks_in_federated_learning/](https://papernotes.org/ICCV2025/llm_safety/geminio_language-guided_gradient_inversion_attacks_in_federated_learning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.14937](https://arxiv.org/abs/2411.14937)  
 **代码**: [GitHub](https://github.com/HKU-TASR/Geminio)  

@@ -14,8 +14,12 @@ tags:
   - "计算高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/forget_forgetting_continual_learning_in_a_world_of_abundant_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forget Forgetting: Continual Learning in a World of Abundant Memory
 
+**网页版**: [https://papernotes.org/ICLR2026/others/forget_forgetting_continual_learning_in_a_world_of_abundant_memory/](https://papernotes.org/ICLR2026/others/forget_forgetting_continual_learning_in_a_world_of_abundant_memory/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fvL8IIEPxG](https://openreview.net/forum?id=fvL8IIEPxG)  
 **代码**: 待确认  

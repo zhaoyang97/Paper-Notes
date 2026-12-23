@@ -13,8 +13,12 @@ tags:
   - "序数约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/vt-intrinsic_physics-based_decomposition_of_reflectance_and_shading_using_a_sing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VT-Intrinsic: Physics-Based Decomposition of Reflectance and Shading using a Single Visible-Thermal Image Pair
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/vt-intrinsic_physics-based_decomposition_of_reflectance_and_shading_using_a_sing/](https://papernotes.org/CVPR2026/self_supervised/vt-intrinsic_physics-based_decomposition_of_reflectance_and_shading_using_a_sing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.10388](https://arxiv.org/abs/2509.10388)  
 **代码**: [https://vt-intrinsic.github.io](https://vt-intrinsic.github.io)  

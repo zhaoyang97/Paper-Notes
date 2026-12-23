@@ -13,8 +13,12 @@ tags:
   - "Coarse-to-Fine Refinement"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OccGen: Generative Multi-modal 3D Occupancy Prediction for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/](https://papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.15014](https://arxiv.org/abs/2404.15014)  
 **代码**: [https://occgen-ad.github.io/](https://occgen-ad.github.io/)  

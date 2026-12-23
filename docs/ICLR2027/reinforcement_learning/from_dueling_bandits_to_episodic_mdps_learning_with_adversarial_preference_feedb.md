@@ -13,8 +13,12 @@ tags:
   - "极小极大遗憾界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Dueling Bandits to Episodic MDPs: Learning with Adversarial Preference Feedback
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/](https://papernotes.org/ICLR2027/reinforcement_learning/from_dueling_bandits_to_episodic_mdps_learning_with_adversarial_preference_feedb/)  
 **会议**: ICLR 2027  
 **arXiv**: [2507.11706](https://arxiv.org/abs/2507.11706)  
 **OpenReview**: [https://openreview.net/forum?id=DTySOElXfw](https://openreview.net/forum?id=DTySOElXfw)  

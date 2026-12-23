@@ -13,8 +13,12 @@ tags:
   - "LLM 推理框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/arclight_a_lightweight_llm_inference_architecture_for_many-core_cpus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArcLight: A Lightweight LLM Inference Architecture for Many-Core CPUs
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/arclight_a_lightweight_llm_inference_architecture_for_many-core_cpus/](https://papernotes.org/ACL2026/model_compression/arclight_a_lightweight_llm_inference_architecture_for_many-core_cpus/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.07770](https://arxiv.org/abs/2603.07770)  
 **代码**: https://github.com/OpenBMB/ArcLight  

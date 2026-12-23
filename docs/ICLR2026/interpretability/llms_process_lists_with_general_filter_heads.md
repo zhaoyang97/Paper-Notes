@@ -14,8 +14,12 @@ tags:
   - "谓词表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/llms_process_lists_with_general_filter_heads/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Process Lists With General Filter Heads
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/llms_process_lists_with_general_filter_heads/](https://papernotes.org/ICLR2026/interpretability/llms_process_lists_with_general_filter_heads/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iPFlJESrsh](https://openreview.net/forum?id=iPFlJESrsh)  
 **代码**: [filter.baulab.info](https://filter.baulab.info)  

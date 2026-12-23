@@ -14,8 +14,12 @@ tags:
   - "收敛分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/florg_federated_fine-tuning_with_low-rank_gram_matrices_and_procrustes_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLoRG: Federated Fine-tuning with Low-rank Gram Matrices and Procrustes Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/florg_federated_fine-tuning_with_low-rank_gram_matrices_and_procrustes_alignment/](https://papernotes.org/ICLR2026/llm_efficiency/florg_federated_fine-tuning_with_low-rank_gram_matrices_and_procrustes_alignment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kntrZOm2AQ](https://openreview.net/forum?id=kntrZOm2AQ)  
 **代码**: 待确认  

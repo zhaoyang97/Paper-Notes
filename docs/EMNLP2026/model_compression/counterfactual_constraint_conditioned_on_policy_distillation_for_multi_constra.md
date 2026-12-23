@@ -14,8 +14,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Constraint-Conditioned On-Policy Distillation for Multi-Constraint Instruction Following
 
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/](https://papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1037/)  
 **领域**: 模型压缩  

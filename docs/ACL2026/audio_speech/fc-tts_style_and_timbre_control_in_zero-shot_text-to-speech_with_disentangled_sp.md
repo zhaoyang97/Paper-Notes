@@ -13,8 +13,12 @@ tags:
   - "flow matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/fc-tts_style_and_timbre_control_in_zero-shot_text-to-speech_with_disentangled_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FC-TTS: Style and Timbre Control in Zero-Shot Text-to-Speech with Disentangled Speech Representations
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/fc-tts_style_and_timbre_control_in_zero-shot_text-to-speech_with_disentangled_sp/](https://papernotes.org/ACL2026/audio_speech/fc-tts_style_and_timbre_control_in_zero-shot_text-to-speech_with_disentangled_sp/)  
 **会议**: ACL2026  
 **arXiv**: [2605.24618](https://arxiv.org/abs/2605.24618)  
 **代码**: Audio demo: https://qualcomm-ai-research.github.io/fc-tts  

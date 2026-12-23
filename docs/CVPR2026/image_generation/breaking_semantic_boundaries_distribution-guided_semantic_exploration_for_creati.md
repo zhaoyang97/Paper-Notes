@@ -13,8 +13,12 @@ tags:
   - "编码器-解码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/breaking_semantic_boundaries_distribution-guided_semantic_exploration_for_creati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Semantic Boundaries: Distribution-Guided Semantic Exploration for Creative Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/breaking_semantic_boundaries_distribution-guided_semantic_exploration_for_creati/](https://papernotes.org/CVPR2026/image_generation/breaking_semantic_boundaries_distribution-guided_semantic_exploration_for_creati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_Breaking_Semantic_Boundaries_Distribution-Guided_Semantic_Exploration_for_Creative_Generation_CVPR_2026_paper.html)  
 **代码**: 未公开  

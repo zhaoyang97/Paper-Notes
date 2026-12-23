@@ -13,8 +13,12 @@ tags:
   - "预测增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/near-optimal_consistency-robustness_trade-offs_for_learning-augmented_online_kna/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Near-Optimal Consistency-Robustness Trade-Offs for Learning-Augmented Online Knapsack Problems
 
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/near-optimal_consistency-robustness_trade-offs_for_learning-augmented_online_kna/](https://papernotes.org/ICML2025/learning_theory/near-optimal_consistency-robustness_trade-offs_for_learning-augmented_online_kna/)  
 **会议**: ICML2025  
 **arXiv**: [2406.18752](https://arxiv.org/abs/2406.18752)  
 **代码**: 无  

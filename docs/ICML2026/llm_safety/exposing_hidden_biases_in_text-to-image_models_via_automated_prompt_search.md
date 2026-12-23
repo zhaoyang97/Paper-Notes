@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/exposing_hidden_biases_in_text-to-image_models_via_automated_prompt_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing Hidden Biases in Text-to-Image Models via Automated Prompt Search
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/exposing_hidden_biases_in_text-to-image_models_via_automated_prompt_search/](https://papernotes.org/ICML2026/llm_safety/exposing_hidden_biases_in_text-to-image_models_via_automated_prompt_search/)  
 **会议**: ICML2026  
 **arXiv**: [2512.08724](https://arxiv.org/abs/2512.08724)  
 **代码**: 待确认  

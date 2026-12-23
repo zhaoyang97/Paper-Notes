@@ -15,8 +15,12 @@ tags:
   - "数据感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/data-aware_and_scalable_sensitivity_analysis_for_decision_tree_ensembles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-Aware and Scalable Sensitivity Analysis for Decision Tree Ensembles
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/data-aware_and_scalable_sensitivity_analysis_for_decision_tree_ensembles/](https://papernotes.org/ICLR2026/learning_theory/data-aware_and_scalable_sensitivity_analysis_for_decision_tree_ensembles/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q8KqAvdfZK](https://openreview.net/forum?id=q8KqAvdfZK)
 **代码**: https://github.com/formal-trust-AI/ensense  

@@ -13,8 +13,12 @@ tags:
   - "指代图像分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/know_no_better_a_data-driven_approach_for_enhancing_negation_awareness_in_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Know "No" Better: A Data-Driven Approach for Enhancing Negation Awareness in CLIP
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/know_no_better_a_data-driven_approach_for_enhancing_negation_awareness_in_clip/](https://papernotes.org/ICCV2025/segmentation/know_no_better_a_data-driven_approach_for_enhancing_negation_awareness_in_clip/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.10913](https://arxiv.org/abs/2501.10913)  
 **代码**: [GitHub](https://github.com/parkquasar/NegationCLIP)  

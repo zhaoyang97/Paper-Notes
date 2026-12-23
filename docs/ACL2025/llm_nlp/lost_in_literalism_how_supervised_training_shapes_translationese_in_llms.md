@@ -13,8 +13,12 @@ tags:
   - "自然度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/lost_in_literalism_how_supervised_training_shapes_translationese_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Literalism: How Supervised Training Shapes Translationese in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/lost_in_literalism_how_supervised_training_shapes_translationese_in_llms/](https://papernotes.org/ACL2025/llm_nlp/lost_in_literalism_how_supervised_training_shapes_translationese_in_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04369](https://arxiv.org/abs/2503.04369)  
 **代码**: [github](https://github.com/yafuly/LLM_Translationese)  

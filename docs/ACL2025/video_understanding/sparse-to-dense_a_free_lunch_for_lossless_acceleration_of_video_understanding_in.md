@@ -13,8 +13,12 @@ tags:
   - "无损加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/video_understanding/sparse-to-dense_a_free_lunch_for_lossless_acceleration_of_video_understanding_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse-to-Dense: A Free Lunch for Lossless Acceleration of Video Understanding in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/video_understanding/sparse-to-dense_a_free_lunch_for_lossless_acceleration_of_video_understanding_in/](https://papernotes.org/ACL2025/video_understanding/sparse-to-dense_a_free_lunch_for_lossless_acceleration_of_video_understanding_in/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19155](https://arxiv.org/abs/2505.19155)  
 **代码**: 无  

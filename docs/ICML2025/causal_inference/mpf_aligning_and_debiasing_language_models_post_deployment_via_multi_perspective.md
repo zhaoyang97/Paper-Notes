@@ -14,8 +14,12 @@ tags:
   - "校准误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/mpf_aligning_and_debiasing_language_models_post_deployment_via_multi_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPF: Aligning and Debiasing Language Models post Deployment via Multi Perspective Fusion
 
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/mpf_aligning_and_debiasing_language_models_post_deployment_via_multi_perspective/](https://papernotes.org/ICML2025/causal_inference/mpf_aligning_and_debiasing_language_models_post_deployment_via_multi_perspective/)  
 **会议**: ICML 2025 (AIW Workshop)
 
 **arXiv**: [2507.02595](https://arxiv.org/abs/2507.02595)

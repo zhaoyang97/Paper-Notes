@@ -7,8 +7,12 @@ tags:
   - "ACL 2025"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/tuna_temporal_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tuna: Comprehensive Fine-grained Temporal Understanding Evaluation on Dense Dynamic Videos
 
+**网页版**: [https://papernotes.org/ACL2025/others/tuna_temporal_understanding/](https://papernotes.org/ACL2025/others/tuna_temporal_understanding/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.20124](https://arxiv.org/abs/2505.20124)  
 **代码**: [https://friedrichor.github.io/projects/TUNA](https://friedrichor.github.io/projects/TUNA)  

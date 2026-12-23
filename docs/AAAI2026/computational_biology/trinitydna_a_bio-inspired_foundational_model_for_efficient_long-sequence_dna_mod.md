@@ -14,8 +14,12 @@ tags:
   - "进化训练策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrinityDNA: A Bio-Inspired Foundational Model for Efficient Long-Sequence DNA Modeling
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod/](https://papernotes.org/AAAI2026/computational_biology/trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.19229](https://arxiv.org/abs/2507.19229)  
 **代码**: 未公开  

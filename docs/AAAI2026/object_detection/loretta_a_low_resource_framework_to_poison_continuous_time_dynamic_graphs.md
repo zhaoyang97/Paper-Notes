@@ -14,8 +14,12 @@ tags:
   - "时序 PageRank"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/loretta_a_low_resource_framework_to_poison_continuous_time_dynamic_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoReTTA: A Low Resource Framework To Poison Continuous Time Dynamic Graphs
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/loretta_a_low_resource_framework_to_poison_continuous_time_dynamic_graphs/](https://papernotes.org/AAAI2026/object_detection/loretta_a_low_resource_framework_to_poison_continuous_time_dynamic_graphs/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07379](https://arxiv.org/abs/2511.07379)  
 **代码**: [https://github.com/ansh997/LoReTTA](https://github.com/ansh997/LoReTTA)  

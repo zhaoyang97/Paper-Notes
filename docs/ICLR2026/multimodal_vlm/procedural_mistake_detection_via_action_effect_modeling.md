@@ -13,8 +13,12 @@ tags:
   - "多模态监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/procedural_mistake_detection_via_action_effect_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Procedural Mistake Detection via Action Effect Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/procedural_mistake_detection_via_action_effect_modeling/](https://papernotes.org/ICLR2026/multimodal_vlm/procedural_mistake_detection_via_action_effect_modeling/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.03474](https://arxiv.org/abs/2512.03474)  
 **代码**: [https://wenliangguo.github.io/Mistake_Detection](https://wenliangguo.github.io/Mistake_Detection) (项目页)  

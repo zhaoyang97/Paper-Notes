@@ -13,8 +13,12 @@ tags:
   - "室内场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/splatssc_decoupled_depth-guided_gaussian_splatting_for_semantic_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplatSSC: Decoupled Depth-Guided Gaussian Splatting for Semantic Scene Completion
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/splatssc_decoupled_depth-guided_gaussian_splatting_for_semantic_scene_completion/](https://papernotes.org/AAAI2026/3d_understanding/splatssc_decoupled_depth-guided_gaussian_splatting_for_semantic_scene_completion/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.02261](https://arxiv.org/abs/2508.02261)  
 **代码**: [GitHub](https://github.com/Made-Gpt/SplatSSC)  

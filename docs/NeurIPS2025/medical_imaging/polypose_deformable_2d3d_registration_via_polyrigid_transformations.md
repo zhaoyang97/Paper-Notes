@@ -13,8 +13,12 @@ tags:
   - "稀疏视角"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/polypose_deformable_2d3d_registration_via_polyrigid_transformations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolyPose: Deformable 2D/3D Registration via Polyrigid Transformations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/polypose_deformable_2d3d_registration_via_polyrigid_transformations/](https://papernotes.org/NeurIPS2025/medical_imaging/polypose_deformable_2d3d_registration_via_polyrigid_transformations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19256](https://arxiv.org/abs/2505.19256)  
 **代码**: [项目主页](https://polypose.csail.mit.edu)  

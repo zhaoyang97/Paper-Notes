@@ -13,8 +13,12 @@ tags:
   - "parameter-efficient fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/state_offset_tuning_ssm_peft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # State-offset Tuning: State-based Parameter-Efficient Fine-Tuning for State Space Models
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/state_offset_tuning_ssm_peft/](https://papernotes.org/ACL2025/model_compression/state_offset_tuning_ssm_peft/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.03499](https://arxiv.org/abs/2503.03499)  
 **代码**: [https://github.com/furiosa-ai/ssm-state-tuning](https://github.com/furiosa-ai/ssm-state-tuning)  

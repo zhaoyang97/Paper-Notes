@@ -13,8 +13,12 @@ tags:
   - "视觉退化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/seeing_is_believing_mitigating_ocr_hallucinations_in_multimodal_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing is Believing? Mitigating OCR Hallucinations in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/seeing_is_believing_mitigating_ocr_hallucinations_in_multimodal_large_language_m/](https://papernotes.org/NeurIPS2025/hallucination/seeing_is_believing_mitigating_ocr_hallucinations_in_multimodal_large_language_m/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.20168](https://arxiv.org/abs/2506.20168)  
 **代码**: [https://huggingface.co/datasets/bytedance-research/KIE-HVQA](https://huggingface.co/datasets/bytedance-research/KIE-HVQA) (数据集公开)  

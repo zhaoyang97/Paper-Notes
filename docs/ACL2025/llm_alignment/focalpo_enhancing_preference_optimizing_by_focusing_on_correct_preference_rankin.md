@@ -12,8 +12,12 @@ tags:
   - "排序学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/focalpo_enhancing_preference_optimizing_by_focusing_on_correct_preference_rankin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FocalPO: Enhancing Preference Optimizing by Focusing on Correct Preference Rankings
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/focalpo_enhancing_preference_optimizing_by_focusing_on_correct_preference_rankin/](https://papernotes.org/ACL2025/llm_alignment/focalpo_enhancing_preference_optimizing_by_focusing_on_correct_preference_rankin/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.06645](https://arxiv.org/abs/2501.06645)  
 **代码**: 无  

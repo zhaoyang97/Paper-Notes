@@ -13,8 +13,12 @@ tags:
   - "回音室效应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/iagent_llm_agent_as_a_shield_between_user_and_recommender_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iAgent: LLM Agent as a Shield between User and Recommender Systems
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/iagent_llm_agent_as_a_shield_between_user_and_recommender_systems/](https://papernotes.org/ACL2025/llm_agent/iagent_llm_agent_as_a_shield_between_user_and_recommender_systems/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14662](https://arxiv.org/abs/2502.14662)  
 **代码**: [https://github.com/agiresearch/iAgent](https://github.com/agiresearch/iAgent)  

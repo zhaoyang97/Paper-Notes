@@ -13,8 +13,12 @@ tags:
   - "高斯列表缩短"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/speeding_up_the_learning_of_3d_gaussians_with_much_shorter_gaussian_lists/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speeding Up the Learning of 3D Gaussians with Much Shorter Gaussian Lists
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/speeding_up_the_learning_of_3d_gaussians_with_much_shorter_gaussian_lists/](https://papernotes.org/CVPR2026/3d_reconstruction/speeding_up_the_learning_of_3d_gaussians_with_much_shorter_gaussian_lists/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.09277](https://arxiv.org/abs/2603.09277)  
 **代码**: [MachinePerceptionLab/ShorterSplatting](https://github.com/MachinePerceptionLab/ShorterSplatting)  

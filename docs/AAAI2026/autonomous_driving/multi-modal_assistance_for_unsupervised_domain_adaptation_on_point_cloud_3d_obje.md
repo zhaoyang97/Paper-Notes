@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/multi-modal_assistance_for_unsupervised_domain_adaptation_on_point_cloud_3d_obje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Modal Assistance for Unsupervised Domain Adaptation on Point Cloud 3D Object Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/multi-modal_assistance_for_unsupervised_domain_adaptation_on_point_cloud_3d_obje/](https://papernotes.org/AAAI2026/autonomous_driving/multi-modal_assistance_for_unsupervised_domain_adaptation_on_point_cloud_3d_obje/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07966](https://arxiv.org/abs/2511.07966)  
 **代码**: [github.com/liangp/MMAssist](https://github.com/liangp/MMAssist)  

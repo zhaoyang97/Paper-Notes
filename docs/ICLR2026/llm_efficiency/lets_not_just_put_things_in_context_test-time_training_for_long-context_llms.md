@@ -14,8 +14,12 @@ tags:
   - "query-only TTT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/lets_not_just_put_things_in_context_test-time_training_for_long-context_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let's (not) just put things in Context: Test-time Training for Long-context LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/lets_not_just_put_things_in_context_test-time_training_for_long-context_llms/](https://papernotes.org/ICLR2026/llm_efficiency/lets_not_just_put_things_in_context_test-time_training_for_long-context_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H0bcEdPCoc](https://openreview.net/forum?id=H0bcEdPCoc)  
 **代码**: 待确认  

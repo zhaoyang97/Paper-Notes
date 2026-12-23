@@ -13,8 +13,12 @@ tags:
   - "稀疏激活"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_efficiency/moee_mixture_expert_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Data Driven Mixture-of-Expert Extraction from Trained Networks
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_efficiency/moee_mixture_expert_extraction/](https://papernotes.org/CVPR2025/llm_efficiency/moee_mixture_expert_extraction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.15414](https://arxiv.org/abs/2505.15414)  
 **代码**: 无  

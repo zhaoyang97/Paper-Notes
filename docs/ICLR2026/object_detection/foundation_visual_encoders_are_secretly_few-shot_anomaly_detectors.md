@@ -13,8 +13,12 @@ tags:
   - "流形投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Visual Encoders Are Secretly Few-Shot Anomaly Detectors
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/](https://papernotes.org/ICLR2026/object_detection/foundation_visual_encoders_are_secretly_few-shot_anomaly_detectors/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YRrlJ8oVEH](https://openreview.net/forum?id=YRrlJ8oVEH)  
 **代码**: [https://github.com/ymxlzgy/FoundAD](https://github.com/ymxlzgy/FoundAD)  

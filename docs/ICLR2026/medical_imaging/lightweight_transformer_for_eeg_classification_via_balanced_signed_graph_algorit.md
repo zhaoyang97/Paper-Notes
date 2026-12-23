@@ -14,8 +14,12 @@ tags:
   - "轻量模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/lightweight_transformer_for_eeg_classification_via_balanced_signed_graph_algorit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lightweight Transformer for EEG Classification via Balanced Signed Graph Algorithm Unrolling
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/lightweight_transformer_for_eeg_classification_via_balanced_signed_graph_algorit/](https://papernotes.org/ICLR2026/medical_imaging/lightweight_transformer_for_eeg_classification_via_balanced_signed_graph_algorit/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zxsLio384j](https://openreview.net/forum?id=zxsLio384j)  
 **代码**: 待确认  

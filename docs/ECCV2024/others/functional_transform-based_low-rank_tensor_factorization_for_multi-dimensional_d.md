@@ -12,8 +12,12 @@ tags:
   - "连续变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/functional_transform-based_low-rank_tensor_factorization_for_multi-dimensional_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functional Transform-Based Low-Rank Tensor Factorization for Multi-Dimensional Data Recovery
 
+**网页版**: [https://papernotes.org/ECCV2024/others/functional_transform-based_low-rank_tensor_factorization_for_multi-dimensional_d/](https://papernotes.org/ECCV2024/others/functional_transform-based_low-rank_tensor_factorization_for_multi-dimensional_d/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 底层视觉 / 数据恢复  

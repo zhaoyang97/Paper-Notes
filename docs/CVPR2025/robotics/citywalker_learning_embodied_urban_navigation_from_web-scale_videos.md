@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/citywalker_learning_embodied_urban_navigation_from_web-scale_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CityWalker: Learning Embodied Urban Navigation from Web-Scale Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/citywalker_learning_embodied_urban_navigation_from_web-scale_videos/](https://papernotes.org/CVPR2025/robotics/citywalker_learning_embodied_urban_navigation_from_web-scale_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17820](https://arxiv.org/abs/2411.17820)  
 **代码**: [https://ai4ce.github.io/CityWalker/](https://ai4ce.github.io/CityWalker/)  

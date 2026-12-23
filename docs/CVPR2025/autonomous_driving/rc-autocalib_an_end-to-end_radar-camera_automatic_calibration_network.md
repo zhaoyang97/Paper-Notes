@@ -13,8 +13,12 @@ tags:
   - "噪声抗性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/rc-autocalib_an_end-to-end_radar-camera_automatic_calibration_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RC-AutoCalib: An End-to-End Radar-Camera Automatic Calibration Network
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/rc-autocalib_an_end-to-end_radar-camera_automatic_calibration_network/](https://papernotes.org/CVPR2025/autonomous_driving/rc-autocalib_an_end-to-end_radar-camera_automatic_calibration_network/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.22427](https://arxiv.org/abs/2505.22427)  
 **代码**: [https://github.com/nycu-acm/RC-AutoCalib](https://github.com/nycu-acm/RC-AutoCalib)  

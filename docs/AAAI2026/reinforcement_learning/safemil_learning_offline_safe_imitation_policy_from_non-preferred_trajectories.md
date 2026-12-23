@@ -13,8 +13,12 @@ tags:
   - "代价函数学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/safemil_learning_offline_safe_imitation_policy_from_non-preferred_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeMIL: Learning Offline Safe Imitation Policy from Non-Preferred Trajectories
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/safemil_learning_offline_safe_imitation_policy_from_non-preferred_trajectories/](https://papernotes.org/AAAI2026/reinforcement_learning/safemil_learning_offline_safe_imitation_policy_from_non-preferred_trajectories/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08136](https://arxiv.org/abs/2511.08136)  
 **代码**: 无  

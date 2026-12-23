@@ -12,8 +12,12 @@ tags:
   - "分类器校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/open_set_label_shift_with_test_time_out-of-distribution_reference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open Set Label Shift with Test Time Out-of-Distribution Reference
 
+**网页版**: [https://papernotes.org/CVPR2025/others/open_set_label_shift_with_test_time_out-of-distribution_reference/](https://papernotes.org/CVPR2025/others/open_set_label_shift_with_test_time_out-of-distribution_reference/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.05868](https://arxiv.org/abs/2505.05868)  
 **代码**: [GitHub](https://github.com/ChangkunYe/OpenSetLabelShift)  

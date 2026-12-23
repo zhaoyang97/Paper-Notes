@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/parse_part-aware_relational_spatial_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARSE: Part-Aware Relational Spatial Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/parse_part-aware_relational_spatial_modeling/](https://papernotes.org/CVPR2026/3d_generation/parse_part-aware_relational_spatial_modeling/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_PARSE_Part-Aware_Relational_Spatial_Modeling_CVPR_2026_paper.html)  
 **代码**: 无  

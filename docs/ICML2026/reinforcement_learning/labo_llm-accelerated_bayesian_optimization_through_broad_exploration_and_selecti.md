@@ -13,8 +13,12 @@ tags:
   - "门控准则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/labo_llm-accelerated_bayesian_optimization_through_broad_exploration_and_selecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LABO: LLM-Accelerated Bayesian Optimization through Broad Exploration and Selective Experimentation
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/labo_llm-accelerated_bayesian_optimization_through_broad_exploration_and_selecti/](https://papernotes.org/ICML2026/reinforcement_learning/labo_llm-accelerated_bayesian_optimization_through_broad_exploration_and_selecti/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.22054](https://arxiv.org/abs/2605.22054)  
 **代码**: 未公开  

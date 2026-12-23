@@ -13,8 +13,12 @@ tags:
   - "投机解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/reasoning_language_model_inference_serving_unveiled_an_empirical_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Language Model Inference Serving Unveiled: An Empirical Study
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/reasoning_language_model_inference_serving_unveiled_an_empirical_study/](https://papernotes.org/ICLR2026/llm_efficiency/reasoning_language_model_inference_serving_unveiled_an_empirical_study/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6CGjZYp6ft](https://openreview.net/forum?id=6CGjZYp6ft)  
 **代码**: https://github.com/lqinfdim/RLMServing  

@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/temporal_score_rescaling_for_temperature_sampling_in_diffusion_and_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Score Rescaling for Temperature Sampling in Diffusion and Flow Models
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/temporal_score_rescaling_for_temperature_sampling_in_diffusion_and_flow_models/](https://papernotes.org/ICML2026/computational_biology/temporal_score_rescaling_for_temperature_sampling_in_diffusion_and_flow_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.01184](https://arxiv.org/abs/2510.01184)  
 **代码**: https://temporalscorerescaling.github.io  

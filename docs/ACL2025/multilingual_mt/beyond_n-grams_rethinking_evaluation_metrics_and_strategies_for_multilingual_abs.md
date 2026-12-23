@@ -13,8 +13,12 @@ tags:
   - "summarization metrics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/beyond_n-grams_rethinking_evaluation_metrics_and_strategies_for_multilingual_abs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond N-Grams: Rethinking Evaluation Metrics and Strategies for Multilingual Abstractive Summarization
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/beyond_n-grams_rethinking_evaluation_metrics_and_strategies_for_multilingual_abs/](https://papernotes.org/ACL2025/multilingual_mt/beyond_n-grams_rethinking_evaluation_metrics_and_strategies_for_multilingual_abs/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.08342](https://arxiv.org/abs/2507.08342)  
 **代码**: [https://github.com/itaimondshine/Beyond_ngrams](https://github.com/itaimondshine/Beyond_ngrams)  

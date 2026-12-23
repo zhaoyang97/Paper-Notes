@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/texture-gs_disentangling_the_geometry_and_texture_for_3d_gaussian_splatting_edit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Texture-GS: Disentangling the Geometry and Texture for 3D Gaussian Splatting Editing
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/texture-gs_disentangling_the_geometry_and_texture_for_3d_gaussian_splatting_edit/](https://papernotes.org/ECCV2024/3d_reconstruction/texture-gs_disentangling_the_geometry_and_texture_for_3d_gaussian_splatting_edit/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.10050](https://arxiv.org/abs/2403.10050)  
 **代码**: 无  

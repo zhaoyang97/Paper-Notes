@@ -13,8 +13,12 @@ tags:
   - "定向进化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/lineageflow_flow_matching_for_high-fidelity_family-aware_protein_sequence_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LineageFlow: Flow Matching for High-Fidelity Family-Aware Protein Sequence Generation
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/lineageflow_flow_matching_for_high-fidelity_family-aware_protein_sequence_genera/](https://papernotes.org/ICML2026/computational_biology/lineageflow_flow_matching_for_high-fidelity_family-aware_protein_sequence_genera/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.22252](https://arxiv.org/abs/2605.22252)  
 **代码**: https://github.com/Jinx-byebye/LineageFlow (有)  

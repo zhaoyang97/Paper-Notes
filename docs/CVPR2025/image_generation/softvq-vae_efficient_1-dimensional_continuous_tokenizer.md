@@ -13,8 +13,12 @@ tags:
   - "生成效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/softvq-vae_efficient_1-dimensional_continuous_tokenizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoftVQ-VAE: Efficient 1-Dimensional Continuous Tokenizer
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/softvq-vae_efficient_1-dimensional_continuous_tokenizer/](https://papernotes.org/CVPR2025/image_generation/softvq-vae_efficient_1-dimensional_continuous_tokenizer/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.10958](https://arxiv.org/abs/2412.10958)  
 **代码**: [https://github.com/Hhhhhhao/continuous_tokenizer](https://github.com/Hhhhhhao/continuous_tokenizer)  

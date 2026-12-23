@@ -13,8 +13,12 @@ tags:
   - "遥感分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/disciple_learning_interpretable_programs_for_scientific_visual_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiSciPLE: Learning Interpretable Programs for Scientific Visual Discovery
 
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/disciple_learning_interpretable_programs_for_scientific_visual_discovery/](https://papernotes.org/CVPR2025/remote_sensing/disciple_learning_interpretable_programs_for_scientific_visual_discovery/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.10060](https://arxiv.org/abs/2502.10060)  
 **代码**: [https://disciple.cs.columbia.edu](https://disciple.cs.columbia.edu)  

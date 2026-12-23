@@ -13,8 +13,12 @@ tags:
   - "域偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/topotta_topology-enhanced_test-time_adaptation_for_tubular_structure_segmentatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoTTA: Topology-Enhanced Test-Time Adaptation for Tubular Structure Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/topotta_topology-enhanced_test-time_adaptation_for_tubular_structure_segmentatio/](https://papernotes.org/ICCV2025/segmentation/topotta_topology-enhanced_test-time_adaptation_for_tubular_structure_segmentatio/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00442](https://arxiv.org/abs/2508.00442)  
 **代码**: 无  

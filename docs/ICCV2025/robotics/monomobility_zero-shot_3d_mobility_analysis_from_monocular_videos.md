@@ -13,8 +13,12 @@ tags:
   - "2D高斯泼溅"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/monomobility_zero-shot_3d_mobility_analysis_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MonoMobility: Zero-Shot 3D Mobility Analysis from Monocular Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/monomobility_zero-shot_3d_mobility_analysis_from_monocular_videos/](https://papernotes.org/ICCV2025/robotics/monomobility_zero-shot_3d_mobility_analysis_from_monocular_videos/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.11868](https://arxiv.org/abs/2505.11868)  
 **代码**: [https://monomobility.github.io/MonoMobility](https://monomobility.github.io/MonoMobility) (项目页)  

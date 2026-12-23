@@ -12,8 +12,12 @@ tags:
   - "工具使用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/agentgl_towards_agentic_graph_learning_with_llms_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentGL: Towards Agentic Graph Learning with LLMs via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/agentgl_towards_agentic_graph_learning_with_llms_via_reinforcement_learning/](https://papernotes.org/ACL2026/graph_learning/agentgl_towards_agentic_graph_learning_with_llms_via_reinforcement_learning/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05846](https://arxiv.org/abs/2604.05846)  
 **代码**: [https://github.com/sunyuanfu/AgentGL](https://github.com/sunyuanfu/AgentGL)  

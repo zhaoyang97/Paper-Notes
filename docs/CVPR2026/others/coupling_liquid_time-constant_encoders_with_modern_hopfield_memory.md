@@ -12,8 +12,12 @@ tags:
   - "损失曲面"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/coupling_liquid_time-constant_encoders_with_modern_hopfield_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coupling Liquid Time-Constant Encoders with Modern Hopfield Memory
 
+**网页版**: [https://papernotes.org/CVPR2026/others/coupling_liquid_time-constant_encoders_with_modern_hopfield_memory/](https://papernotes.org/CVPR2026/others/coupling_liquid_time-constant_encoders_with_modern_hopfield_memory/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Swain_Coupling_Liquid_Time-Constant_Encoders_with_Modern_Hopfield_Memory_CVPR_2026_paper.html)  
 **代码**: 无（作者称将在发表后开源）  

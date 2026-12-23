@@ -13,8 +13,12 @@ tags:
   - "Vector Neurons"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/veni_variational_encoder_for_natural_illumination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VENI: Variational Encoder for Natural Illumination
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/veni_variational_encoder_for_natural_illumination/](https://papernotes.org/CVPR2026/3d_reconstruction/veni_variational_encoder_for_natural_illumination/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Walker_VENI_Variational_Encoder_for_Natural_Illumination_CVPR_2026_paper.html)  
 **项目页**: https://paul-pw.github.io/veni  

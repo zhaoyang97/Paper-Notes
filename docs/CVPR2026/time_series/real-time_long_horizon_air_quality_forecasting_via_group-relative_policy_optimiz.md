@@ -13,8 +13,12 @@ tags:
   - "课程式 rollout"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/real-time_long_horizon_air_quality_forecasting_via_group-relative_policy_optimiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Long Horizon Air Quality Forecasting via Group-Relative Policy Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/time_series/real-time_long_horizon_air_quality_forecasting_via_group-relative_policy_optimiz/](https://papernotes.org/CVPR2026/time_series/real-time_long_horizon_air_quality_forecasting_via_group-relative_policy_optimiz/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_Real-Time_Long_Horizon_Air_Quality_Forecasting_via_Group-Relative_Policy_Optimization_CVPR_2026_paper.html)  
 **代码**: https://github.com/kaist-cvml/FAKER-Air  

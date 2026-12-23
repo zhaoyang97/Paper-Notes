@@ -13,8 +13,12 @@ tags:
   - "冻结VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/noovd_novel_category_discovery_and_embedding_for_open-vocabulary_object_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NoOVD: Novel Category Discovery and Embedding for Open-Vocabulary Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/noovd_novel_category_discovery_and_embedding_for_open-vocabulary_object_detectio/](https://papernotes.org/CVPR2026/object_detection/noovd_novel_category_discovery_and_embedding_for_open-vocabulary_object_detectio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21069](https://arxiv.org/abs/2603.21069)  
 **代码**: 无  

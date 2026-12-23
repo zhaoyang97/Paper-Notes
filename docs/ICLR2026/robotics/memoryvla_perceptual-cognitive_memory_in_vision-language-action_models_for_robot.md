@@ -13,8 +13,12 @@ tags:
   - "认知科学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/memoryvla_perceptual-cognitive_memory_in_vision-language-action_models_for_robot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemoryVLA: Perceptual-Cognitive Memory in Vision-Language-Action Models for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/memoryvla_perceptual-cognitive_memory_in_vision-language-action_models_for_robot/](https://papernotes.org/ICLR2026/robotics/memoryvla_perceptual-cognitive_memory_in_vision-language-action_models_for_robot/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.19236](https://arxiv.org/abs/2508.19236)  
 **代码**: [项目页面](https://shihao1895.github.io/MemoryVLA)  

@@ -13,8 +13,12 @@ tags:
   - "双向评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/realunify_do_unified_models_truly_benefit_from_unification_a_comprehensive_bench/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealUnify: Do Unified Models Truly Benefit from Unification? A Comprehensive Benchmark
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/realunify_do_unified_models_truly_benefit_from_unification_a_comprehensive_bench/](https://papernotes.org/CVPR2026/image_generation/realunify_do_unified_models_truly_benefit_from_unification_a_comprehensive_bench/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.24897](https://arxiv.org/abs/2509.24897)  
 **代码**: [https://github.com/FrankYang-17/RealUnify](https://github.com/FrankYang-17/RealUnify)  

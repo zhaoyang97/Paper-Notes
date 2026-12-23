@@ -13,8 +13,12 @@ tags:
   - "在线梯度引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/vla-corrector_lightweight_detect-and-correct_inference_for_adaptive_action_horiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/vla-corrector_lightweight_detect-and-correct_inference_for_adaptive_action_horiz/](https://papernotes.org/NeurIPS2026/multimodal_vlm/vla-corrector_lightweight_detect-and-correct_inference_for_adaptive_action_horiz/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.01804](https://arxiv.org/abs/2607.01804)  
 **OpenReview**: [https://openreview.net/forum?id=ro5UbANNbJ](https://openreview.net/forum?id=ro5UbANNbJ)  

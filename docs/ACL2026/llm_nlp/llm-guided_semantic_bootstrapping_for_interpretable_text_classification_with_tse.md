@@ -13,8 +13,12 @@ tags:
   - "可解释分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/llm-guided_semantic_bootstrapping_for_interpretable_text_classification_with_tse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Guided Semantic Bootstrapping for Interpretable Text Classification with Tsetlin Machines
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/llm-guided_semantic_bootstrapping_for_interpretable_text_classification_with_tse/](https://papernotes.org/ACL2026/llm_nlp/llm-guided_semantic_bootstrapping_for_interpretable_text_classification_with_tse/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12223](https://arxiv.org/abs/2604.12223)  
 **代码**: 无  

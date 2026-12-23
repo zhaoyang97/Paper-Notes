@@ -13,8 +13,12 @@ tags:
   - "过程奖励强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/a_causal_marriage_between_vlm_and_irm_from_understanding_to_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Causal Marriage between VLM and IRM from Understanding to Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/a_causal_marriage_between_vlm_and_irm_from_understanding_to_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/a_causal_marriage_between_vlm_and_irm_from_understanding_to_reasoning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_A_Causal_Marriage_between_VLM_and_IRM_from_Understanding_to_CVPR_2026_paper.html)  
 **代码**: 待确认  

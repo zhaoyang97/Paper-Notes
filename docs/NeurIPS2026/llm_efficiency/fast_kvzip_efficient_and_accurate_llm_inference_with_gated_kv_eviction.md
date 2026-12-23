@@ -13,8 +13,12 @@ tags:
   - "线性注意力门控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast KVzip: Efficient and Accurate LLM Inference with Gated KV Eviction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/](https://papernotes.org/NeurIPS2026/llm_efficiency/fast_kvzip_efficient_and_accurate_llm_inference_with_gated_kv_eviction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.17668](https://arxiv.org/abs/2601.17668)  
 **OpenReview**: [https://openreview.net/forum?id=hbemMJsy3u](https://openreview.net/forum?id=hbemMJsy3u)  

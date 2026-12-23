@@ -13,8 +13,12 @@ tags:
   - "对角传输映射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/polynomial_neural_sheaf_diffusion_a_spectral_filtering_approach_on_cellular_shea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polynomial Neural Sheaf Diffusion: A Spectral Filtering Approach on Cellular Sheaves
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/polynomial_neural_sheaf_diffusion_a_spectral_filtering_approach_on_cellular_shea/](https://papernotes.org/ICML2026/graph_learning/polynomial_neural_sheaf_diffusion_a_spectral_filtering_approach_on_cellular_shea/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.00242](https://arxiv.org/abs/2512.00242)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "KV Injection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/follow-your-shape_shape-aware_image_editing_via_trajectory-guided_region_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Follow-Your-Shape: Shape-Aware Image Editing via Trajectory-Guided Region Control
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/follow-your-shape_shape-aware_image_editing_via_trajectory-guided_region_control/](https://papernotes.org/ICLR2026/image_generation/follow-your-shape_shape-aware_image_editing_via_trajectory-guided_region_control/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.08134](https://arxiv.org/abs/2508.08134)  
 **代码**: [项目页](https://follow-your-shape.github.io/)  

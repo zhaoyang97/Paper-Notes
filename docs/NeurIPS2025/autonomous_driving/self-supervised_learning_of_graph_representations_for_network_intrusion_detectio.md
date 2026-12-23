@@ -13,8 +13,12 @@ tags:
   - "异常检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/self-supervised_learning_of_graph_representations_for_network_intrusion_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Learning of Graph Representations for Network Intrusion Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/self-supervised_learning_of_graph_representations_for_network_intrusion_detectio/](https://papernotes.org/NeurIPS2025/autonomous_driving/self-supervised_learning_of_graph_representations_for_network_intrusion_detectio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16625](https://arxiv.org/abs/2509.16625)  
 **代码**: 无  

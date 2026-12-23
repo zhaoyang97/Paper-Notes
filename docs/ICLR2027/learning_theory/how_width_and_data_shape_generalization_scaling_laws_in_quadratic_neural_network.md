@@ -13,8 +13,12 @@ tags:
   - "近似消息传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Width and Data Shape Generalization Scaling Laws in Quadratic Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/](https://papernotes.org/ICLR2027/learning_theory/how_width_and_data_shape_generalization_scaling_laws_in_quadratic_neural_network/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.28242](https://arxiv.org/abs/2606.28242)  
 **OpenReview**: [https://openreview.net/forum?id=BspLB4V0W5](https://openreview.net/forum?id=BspLB4V0W5)  

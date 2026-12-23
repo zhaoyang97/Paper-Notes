@@ -13,8 +13,12 @@ tags:
   - "扩散编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/cot-edit_let_cot_guide_instruction_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-Edit: Let CoT Guide Instruction Video Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/cot-edit_let_cot_guide_instruction_video_editing/](https://papernotes.org/CVPR2026/video_generation/cot-edit_let_cot_guide_instruction_video_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_CoT-Edit_Let_CoT_Guide_Instruction_Video_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/flying-sky999/CoTEdit  

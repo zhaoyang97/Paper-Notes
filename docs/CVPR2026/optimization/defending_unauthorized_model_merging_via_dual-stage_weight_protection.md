@@ -13,8 +13,12 @@ tags:
   - "模型安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/defending_unauthorized_model_merging_via_dual-stage_weight_protection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Defending Unauthorized Model Merging via Dual-Stage Weight Protection
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/defending_unauthorized_model_merging_via_dual-stage_weight_protection/](https://papernotes.org/CVPR2026/optimization/defending_unauthorized_model_merging_via_dual-stage_weight_protection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.11851](https://arxiv.org/abs/2511.11851)  
 **代码**: 无（暂未开源）  

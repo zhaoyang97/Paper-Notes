@@ -13,8 +13,12 @@ tags:
   - "气候仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/counterfactual_predictions_in_scientific_emulators_without_controlled_experiment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Predictions in Scientific Emulators Without Controlled Experiments
 
+**网页版**: [https://papernotes.org/ICLR2027/causal_inference/counterfactual_predictions_in_scientific_emulators_without_controlled_experiment/](https://papernotes.org/ICLR2027/causal_inference/counterfactual_predictions_in_scientific_emulators_without_controlled_experiment/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02252](https://arxiv.org/abs/2610.02252)  
 **OpenReview**: [https://openreview.net/forum?id=4WswWFZt6y](https://openreview.net/forum?id=4WswWFZt6y)  

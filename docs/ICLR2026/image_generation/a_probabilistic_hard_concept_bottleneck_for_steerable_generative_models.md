@@ -13,8 +13,12 @@ tags:
   - "生成模型评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/a_probabilistic_hard_concept_bottleneck_for_steerable_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Probabilistic Hard Concept Bottleneck for Steerable Generative Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/a_probabilistic_hard_concept_bottleneck_for_steerable_generative_models/](https://papernotes.org/ICLR2026/image_generation/a_probabilistic_hard_concept_bottleneck_for_steerable_generative_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Kcb6WufAco](https://openreview.net/forum?id=Kcb6WufAco)  
 **代码**: https://github.com/mariamartinezgarcia/vhcb  

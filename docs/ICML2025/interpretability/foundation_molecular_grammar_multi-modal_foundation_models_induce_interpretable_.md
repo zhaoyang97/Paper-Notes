@@ -12,8 +12,12 @@ tags:
   - "分子生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/foundation_molecular_grammar_multi-modal_foundation_models_induce_interpretable_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Molecular Grammar: Multi-Modal Foundation Models Induce Interpretable Molecular Grammar
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/foundation_molecular_grammar_multi-modal_foundation_models_induce_interpretable_/](https://papernotes.org/ICML2025/interpretability/foundation_molecular_grammar_multi-modal_foundation_models_induce_interpretable_/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.22948](https://arxiv.org/abs/2505.22948)  
 **代码**: [https://github.com/shiningsunnyday/induction](https://github.com/shiningsunnyday/induction)  

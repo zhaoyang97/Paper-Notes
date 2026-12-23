@@ -13,8 +13,12 @@ tags:
   - "零样本定制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/echogen_generating_visual_echoes_in_any_scene_via_feed-forward_subject-driven_au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoGen: Generating Visual Echoes in Any Scene via Feed-Forward Subject-Driven Auto-Regressive Model
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/echogen_generating_visual_echoes_in_any_scene_via_feed-forward_subject-driven_au/](https://papernotes.org/ICLR2026/image_generation/echogen_generating_visual_echoes_in_any_scene_via_feed-forward_subject-driven_au/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ctmyCjo18u](https://openreview.net/forum?id=ctmyCjo18u)  
 **代码**: 待确认  

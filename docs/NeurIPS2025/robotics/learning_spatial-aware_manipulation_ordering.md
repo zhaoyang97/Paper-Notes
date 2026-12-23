@@ -13,8 +13,12 @@ tags:
   - "real-time inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Spatial-Aware Manipulation Ordering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/](https://papernotes.org/NeurIPS2025/robotics/learning_spatial-aware_manipulation_ordering/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25138](https://arxiv.org/abs/2510.25138)  
 **作者**: Yuxiang Yan, Zhiyuan Zhou, Xin Gao, Guanghao Li, Shenglin Li, Jiaqi Chen, Qunyan Pu, Jian Pu (Fudan University, Stanford University)

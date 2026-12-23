@@ -13,8 +13,12 @@ tags:
   - "特征重构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/adversarial_attacks_already_tell_the_answer_directional_bias-guided_test-time_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Attacks Already Tell the Answer: Directional Bias-Guided Test-time Defense for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/adversarial_attacks_already_tell_the_answer_directional_bias-guided_test-time_de/](https://papernotes.org/ICLR2026/llm_safety/adversarial_attacks_already_tell_the_answer_directional_bias-guided_test-time_de/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UqC2oFRRyc](https://openreview.net/forum?id=UqC2oFRRyc)  
 **代码**: https://github.com/liuls2002/DBD  

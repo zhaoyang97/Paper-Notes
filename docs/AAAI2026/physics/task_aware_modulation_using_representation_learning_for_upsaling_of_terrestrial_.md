@@ -13,8 +13,12 @@ tags:
   - "零样本迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/task_aware_modulation_using_representation_learning_for_upsaling_of_terrestrial_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task Aware Modulation Using Representation Learning for Upscaling of Terrestrial Carbon Fluxes
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/task_aware_modulation_using_representation_learning_for_upsaling_of_terrestrial_/](https://papernotes.org/AAAI2026/physics/task_aware_modulation_using_representation_learning_for_upsaling_of_terrestrial_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.09974](https://arxiv.org/abs/2603.09974)  
 **代码**: 待确认  

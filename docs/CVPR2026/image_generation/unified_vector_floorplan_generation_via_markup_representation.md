@@ -13,8 +13,12 @@ tags:
   - "向量化表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/unified_vector_floorplan_generation_via_markup_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Vector Floorplan Generation via Markup Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/unified_vector_floorplan_generation_via_markup_representation/](https://papernotes.org/CVPR2026/image_generation/unified_vector_floorplan_generation_via_markup_representation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04859](https://arxiv.org/abs/2604.04859)  
 **代码**: [https://mapooon.github.io/FMLPage](https://mapooon.github.io/FMLPage)  

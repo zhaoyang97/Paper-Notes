@@ -14,8 +14,12 @@ tags:
   - "分布锐化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/expo_unlocking_hard_reasoning_with_self-explanation-guided_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExPO: Unlocking Hard Reasoning with Self-Explanation-Guided Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/expo_unlocking_hard_reasoning_with_self-explanation-guided_reinforcement_learnin/](https://papernotes.org/NeurIPS2025/llm_reasoning/expo_unlocking_hard_reasoning_with_self-explanation-guided_reinforcement_learnin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.02834](https://arxiv.org/abs/2507.02834)  
 **代码**: [GitHub](https://github.com/HumainLab/ExPO_rl_reasoning_by_explanation)  

@@ -13,8 +13,12 @@ tags:
   - "细粒度对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/garmentaligner_text-to-garment_generation_via_retrieval-augmented_multi-level_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GarmentAligner: Text-to-Garment Generation via Retrieval-augmented Multi-level Corrections
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/garmentaligner_text-to-garment_generation_via_retrieval-augmented_multi-level_co/](https://papernotes.org/ECCV2024/image_generation/garmentaligner_text-to-garment_generation_via_retrieval-augmented_multi-level_co/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.12352](https://arxiv.org/abs/2408.12352)  
 **代码**: 无  

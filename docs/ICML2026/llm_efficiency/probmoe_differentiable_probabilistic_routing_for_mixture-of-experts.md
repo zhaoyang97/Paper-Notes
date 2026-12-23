@@ -13,8 +13,12 @@ tags:
   - "动态专家分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/probmoe_differentiable_probabilistic_routing_for_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProbMoE: Differentiable Probabilistic Routing for Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/probmoe_differentiable_probabilistic_routing_for_mixture-of-experts/](https://papernotes.org/ICML2026/llm_efficiency/probmoe_differentiable_probabilistic_routing_for_mixture-of-experts/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01509](https://arxiv.org/abs/2606.01509)  
 **代码**: https://github.com/HengHugoZhao/ProbMoE.git (有)  

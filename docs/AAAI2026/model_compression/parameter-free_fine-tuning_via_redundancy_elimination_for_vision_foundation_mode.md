@@ -13,8 +13,12 @@ tags:
   - "特征选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/parameter-free_fine-tuning_via_redundancy_elimination_for_vision_foundation_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-Free Fine-tuning via Redundancy Elimination for Vision Foundation Models
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/parameter-free_fine-tuning_via_redundancy_elimination_for_vision_foundation_mode/](https://papernotes.org/AAAI2026/model_compression/parameter-free_fine-tuning_via_redundancy_elimination_for_vision_foundation_mode/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.08915](https://arxiv.org/abs/2504.08915)  
 **代码**: 无  

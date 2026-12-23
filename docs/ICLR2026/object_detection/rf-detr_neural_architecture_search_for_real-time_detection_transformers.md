@@ -13,8 +13,12 @@ tags:
   - "精度-延迟权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/rf-detr_neural_architecture_search_for_real-time_detection_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RF-DETR: Neural Architecture Search for Real-Time Detection Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/rf-detr_neural_architecture_search_for_real-time_detection_transformers/](https://papernotes.org/ICLR2026/object_detection/rf-detr_neural_architecture_search_for_real-time_detection_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qHm5GePxTh](https://openreview.net/forum?id=qHm5GePxTh)  
 **代码**: https://github.com/roboflow/rf-detr (有)  

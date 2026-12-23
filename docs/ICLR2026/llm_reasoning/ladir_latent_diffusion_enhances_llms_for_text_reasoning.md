@@ -15,8 +15,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/ladir_latent_diffusion_enhances_llms_for_text_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaDiR: Latent Diffusion Enhances LLMs for Text Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/ladir_latent_diffusion_enhances_llms_for_text_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/ladir_latent_diffusion_enhances_llms_for_text_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z5cPEZ4n6i](https://openreview.net/forum?id=z5cPEZ4n6i)  
 **代码**: 待确认  

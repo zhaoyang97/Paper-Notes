@@ -13,8 +13,12 @@ tags:
   - "可进化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/degenerate_knowledge_neurons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cracking Factual Knowledge: A Comprehensive Analysis of Degenerate Knowledge Neurons in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/degenerate_knowledge_neurons/](https://papernotes.org/ACL2025/interpretability/degenerate_knowledge_neurons/)  
 **会议**: ACL 2025  
 **arXiv**: [2402.13731](https://arxiv.org/abs/2402.13731)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/improving_and_accelerating_offline_rl_in_large_discrete_action_spaces_with_struc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving and Accelerating Offline RL in Large Discrete Action Spaces with Structured Policy Initialization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/improving_and_accelerating_offline_rl_in_large_discrete_action_spaces_with_struc/](https://papernotes.org/ICLR2026/reinforcement_learning/improving_and_accelerating_offline_rl_in_large_discrete_action_spaces_with_struc/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rPrNaDJrLx](https://openreview.net/forum?id=rPrNaDJrLx)  
 **代码**: [https://github.com/matthewlanders/SPIN](https://github.com/matthewlanders/SPIN)  

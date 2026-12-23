@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/tpa_next_token_probability_attribution_for_detecting_hallucinations_in_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TPA: Next Token Probability Attribution for Detecting Hallucinations in RAG
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/tpa_next_token_probability_attribution_for_detecting_hallucinations_in_rag/](https://papernotes.org/ACL2026/hallucination/tpa_next_token_probability_attribution_for_detecting_hallucinations_in_rag/)  
 **会议**: ACL 2026  
 **arXiv**: [2512.07515](https://arxiv.org/abs/2512.07515)  
 **代码**: 无  

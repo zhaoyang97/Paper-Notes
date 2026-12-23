@@ -13,8 +13,12 @@ tags:
   - "Fisher 信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/shapo_sharpness-aware_policy_optimization_for_safe_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHAPO: Sharpness-Aware Policy Optimization for Safe Exploration
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/shapo_sharpness-aware_policy_optimization_for_safe_exploration/](https://papernotes.org/ICLR2026/reinforcement_learning/shapo_sharpness-aware_policy_optimization_for_safe_exploration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7cUxi8LbKD](https://openreview.net/forum?id=7cUxi8LbKD)  
 **代码**: https://anonymous.4open.science/r/Safe-Policy-Optimization-813E (有)  

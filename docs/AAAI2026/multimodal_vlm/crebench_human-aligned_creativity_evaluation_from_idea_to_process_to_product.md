@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/crebench_human-aligned_creativity_evaluation_from_idea_to_process_to_product/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CreBench: Human-Aligned Creativity Evaluation from Idea to Process to Product
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/crebench_human-aligned_creativity_evaluation_from_idea_to_process_to_product/](https://papernotes.org/AAAI2026/multimodal_vlm/crebench_human-aligned_creativity_evaluation_from_idea_to_process_to_product/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13626](https://arxiv.org/abs/2511.13626)  
 **代码**: [项目主页](https://kaixuewen.github.io/Crebench)  

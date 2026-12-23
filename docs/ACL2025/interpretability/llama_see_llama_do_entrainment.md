@@ -13,8 +13,12 @@ tags:
   - "differentiable masking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/llama_see_llama_do_entrainment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Llama See, Llama Do: A Mechanistic Perspective on Contextual Entrainment and Distraction in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/llama_see_llama_do_entrainment/](https://papernotes.org/ACL2025/interpretability/llama_see_llama_do_entrainment/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.09338](https://arxiv.org/abs/2505.09338)  
 **代码**: [https://github.com/frankniujc/entrainment](https://github.com/frankniujc/entrainment)  

@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/towards_all-in-one_medical_image_re-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards All-in-One Medical Image Re-Identification
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/towards_all-in-one_medical_image_re-identification/](https://papernotes.org/CVPR2025/llm_safety/towards_all-in-one_medical_image_re-identification/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08173](https://arxiv.org/abs/2503.08173)  
 **代码**: [GitHub](https://github.com/tianyuan168326/All-in-One-MedReID-Pytorch)  

@@ -13,8 +13,12 @@ tags:
   - "条件依赖建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/z-magic_zero-shot_multiple_attributes_guided_image_creator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Z-Magic: Zero-shot Multiple Attributes Guided Image Creator
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/z-magic_zero-shot_multiple_attributes_guided_image_creator/](https://papernotes.org/CVPR2025/image_generation/z-magic_zero-shot_multiple_attributes_guided_image_creator/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12124](https://arxiv.org/abs/2503.12124)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "时空建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/training-free_detection_of_generated_videos_via_spatial-temporal_likelihoods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-free Detection of Generated Videos via Spatial-Temporal Likelihoods
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/training-free_detection_of_generated_videos_via_spatial-temporal_likelihoods/](https://papernotes.org/CVPR2026/image_generation/training-free_detection_of_generated_videos_via_spatial-temporal_likelihoods/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.15026](https://arxiv.org/abs/2603.15026)  
 **代码**: 有  

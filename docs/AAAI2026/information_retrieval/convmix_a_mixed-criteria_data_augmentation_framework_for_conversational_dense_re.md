@@ -13,8 +13,12 @@ tags:
   - "Fisher信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/convmix_a_mixed-criteria_data_augmentation_framework_for_conversational_dense_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConvMix: A Mixed-Criteria Data Augmentation Framework for Conversational Dense Retrieval
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/convmix_a_mixed-criteria_data_augmentation_framework_for_conversational_dense_re/](https://papernotes.org/AAAI2026/information_retrieval/convmix_a_mixed-criteria_data_augmentation_framework_for_conversational_dense_re/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.04001](https://arxiv.org/abs/2508.04001)  
 **代码**: 无  

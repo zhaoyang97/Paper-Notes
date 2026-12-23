@@ -13,8 +13,12 @@ tags:
   - "grokking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Solve Layerwise Linear Models First to Understand Neural Dynamical Phenomena
 
+**网页版**: [https://papernotes.org/ICML2025/others/position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen/](https://papernotes.org/ICML2025/others/position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen/)  
 **会议**: ICML2025  
 **arXiv**: [2502.21009](https://arxiv.org/abs/2502.21009)  
 **代码**: 无（理论/立场论文）  

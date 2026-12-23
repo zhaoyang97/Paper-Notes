@@ -13,8 +13,12 @@ tags:
   - "可变形注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/decoupling_common_and_unique_representations_for_multimodal_self-supervised_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Common and Unique Representations for Multimodal Self-supervised Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/decoupling_common_and_unique_representations_for_multimodal_self-supervised_lear/](https://papernotes.org/ECCV2024/multimodal_vlm/decoupling_common_and_unique_representations_for_multimodal_self-supervised_lear/)  
 **会议**: ECCV2024  
 **arXiv**: [2309.05300](https://arxiv.org/abs/2309.05300)  
 **代码**: [zhu-xlab/DeCUR](https://github.com/zhu-xlab/DeCUR)  

@@ -13,8 +13,12 @@ tags:
   - "长上下文建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/long-short_alignment_for_effective_long-context_modeling_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Short Alignment for Effective Long-Context Modeling in LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/long-short_alignment_for_effective_long-context_modeling_in_llms/](https://papernotes.org/ICML2025/llm_efficiency/long-short_alignment_for_effective_long-context_modeling_in_llms/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.11769](https://arxiv.org/abs/2506.11769)  
 **代码**: [https://github.com/PKU-ML/LongShortAlignment](https://github.com/PKU-ML/LongShortAlignment)  

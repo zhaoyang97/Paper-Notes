@@ -13,8 +13,12 @@ tags:
   - "实时调色"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/hist2style_histogram-guided_stylization_with_bilateral_grids/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hist2Style: Histogram-Guided Stylization with Bilateral Grids
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/hist2style_histogram-guided_stylization_with_bilateral_grids/](https://papernotes.org/CVPR2026/image_generation/hist2style_histogram-guided_stylization_with_bilateral_grids/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Galor_Hist2Style_Histogram-Guided_Stylization_with_Bilateral_Grids_CVPR_2026_paper.html)  
 **代码**: 项目页 dgalor.github.io/hist2style/（论文未给出明确仓库链接）  

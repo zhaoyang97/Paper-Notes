@@ -13,8 +13,12 @@ tags:
   - "Set-of-Marks"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/chartlens_fine-grained_visual_attribution_in_charts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartLens: Fine-Grained Visual Attribution in Charts
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/chartlens_fine-grained_visual_attribution_in_charts/](https://papernotes.org/ACL2025/llm_nlp/chartlens_fine-grained_visual_attribution_in_charts/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19360](https://arxiv.org/abs/2505.19360)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/efficient_hyperparameter_optimization_for_llm_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Hyperparameter Optimization for LLM Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/efficient_hyperparameter_optimization_for_llm_reinforcement_learning/](https://papernotes.org/ACL2026/reinforcement_learning/efficient_hyperparameter_optimization_for_llm_reinforcement_learning/)  
 **会议**: ACL2026  
 **arXiv**: [2606.03073](https://arxiv.org/abs/2606.03073)  
 **代码**: 无  

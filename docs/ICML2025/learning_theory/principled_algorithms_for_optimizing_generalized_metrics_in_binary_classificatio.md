@@ -13,8 +13,12 @@ tags:
   - "cost-sensitive learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/principled_algorithms_for_optimizing_generalized_metrics_in_binary_classificatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled Algorithms for Optimizing Generalized Metrics in Binary Classification
 
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/principled_algorithms_for_optimizing_generalized_metrics_in_binary_classificatio/](https://papernotes.org/ICML2025/learning_theory/principled_algorithms_for_optimizing_generalized_metrics_in_binary_classificatio/)  
 **会议**: ICML 2025  
 **arXiv**: [2512.23133](https://arxiv.org/abs/2512.23133)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "UV Gaussian"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/tera_rethinking_text-guided_realistic_3d_avatar_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeRA: Rethinking Text-guided Realistic 3D Avatar Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/tera_rethinking_text-guided_realistic_3d_avatar_generation/](https://papernotes.org/ICCV2025/image_generation/tera_rethinking_text-guided_realistic_3d_avatar_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.02466](https://arxiv.org/abs/2509.02466)  
 **代码**: [有](https://yanwen-w.github.io/TeRA-Page/)  

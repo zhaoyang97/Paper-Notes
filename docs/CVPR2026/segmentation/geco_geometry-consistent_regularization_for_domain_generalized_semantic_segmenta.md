@@ -13,8 +13,12 @@ tags:
   - "测地正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeCo: Geometry-Consistent Regularization for Domain Generalized Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/](https://papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zang_GeCo_Geometry-Consistent_Regularization_for_Domain_Generalized_Semantic_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/DZhaoXd/GeCo  

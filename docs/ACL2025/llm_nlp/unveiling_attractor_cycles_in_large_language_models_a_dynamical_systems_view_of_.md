@@ -13,8 +13,12 @@ tags:
   - "2-周期性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/unveiling_attractor_cycles_in_large_language_models_a_dynamical_systems_view_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Attractor Cycles in Large Language Models: A Dynamical Systems View of Successive Paraphrasing
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/unveiling_attractor_cycles_in_large_language_models_a_dynamical_systems_view_of_/](https://papernotes.org/ACL2025/llm_nlp/unveiling_attractor_cycles_in_large_language_models_a_dynamical_systems_view_of_/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.15208](https://arxiv.org/abs/2502.15208)  
 **代码**: 无（论文提到将在匿名期后公开）  

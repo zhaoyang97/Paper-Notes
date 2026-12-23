@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/hoigen-1m_a_large-scale_dataset_for_human-object_interaction_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOIGen-1M: A Large-Scale Dataset for Human-Object Interaction Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/hoigen-1m_a_large-scale_dataset_for_human-object_interaction_video_generation/](https://papernotes.org/CVPR2025/video_generation/hoigen-1m_a_large-scale_dataset_for_human-object_interaction_video_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23715](https://arxiv.org/abs/2503.23715)  
 **代码**: [https://liuqi-creat.github.io/HOIGen.github.io](https://liuqi-creat.github.io/HOIGen.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "Neuroscience"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/neurons_emulating_the_human_visual_cortex_improves_fidelity_and_interpretability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NEURONS: Emulating the Human Visual Cortex Improves Fidelity and Interpretability in fMRI-to-Video Reconstruction
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/neurons_emulating_the_human_visual_cortex_improves_fidelity_and_interpretability/](https://papernotes.org/ICCV2025/medical_imaging/neurons_emulating_the_human_visual_cortex_improves_fidelity_and_interpretability/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.11167](https://arxiv.org/abs/2503.11167)  
 **代码**: [https://github.com/xmed-lab/NEURONS](https://github.com/xmed-lab/NEURONS)  

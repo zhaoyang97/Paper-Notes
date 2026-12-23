@@ -14,8 +14,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/cost-sensitive_freeze-thaw_bayesian_optimization_for_efficient_hyperparameter_tu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cost-Sensitive Freeze-thaw Bayesian Optimization for Efficient Hyperparameter Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/cost-sensitive_freeze-thaw_bayesian_optimization_for_efficient_hyperparameter_tu/](https://papernotes.org/NeurIPS2025/optimization/cost-sensitive_freeze-thaw_bayesian_optimization_for_efficient_hyperparameter_tu/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21379](https://arxiv.org/abs/2510.21379)  
 **代码**: [GitHub](https://github.com/db-Lee/CFBO)  

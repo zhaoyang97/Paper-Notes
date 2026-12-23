@@ -14,8 +14,12 @@ tags:
   - "分类器自由引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/interedit_navigating_text-guided_multi-human_3d_motion_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterEdit: Navigating Text-Guided Multi-Human 3D Motion Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/interedit_navigating_text-guided_multi-human_3d_motion_editing/](https://papernotes.org/CVPR2025/image_generation/interedit_navigating_text-guided_multi-human_3d_motion_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13082](https://arxiv.org/abs/2603.13082)  
 **代码**: 待确认  

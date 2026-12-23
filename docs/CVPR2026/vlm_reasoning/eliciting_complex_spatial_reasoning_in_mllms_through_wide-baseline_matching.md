@@ -13,8 +13,12 @@ tags:
   - "空间推理 benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/eliciting_complex_spatial_reasoning_in_mllms_through_wide-baseline_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eliciting Complex Spatial Reasoning in MLLMs through Wide-Baseline Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/eliciting_complex_spatial_reasoning_in_mllms_through_wide-baseline_matching/](https://papernotes.org/CVPR2026/vlm_reasoning/eliciting_complex_spatial_reasoning_in_mllms_through_wide-baseline_matching/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.03577](https://arxiv.org/abs/2606.03577)  
 **代码**: 无（论文未提供）  

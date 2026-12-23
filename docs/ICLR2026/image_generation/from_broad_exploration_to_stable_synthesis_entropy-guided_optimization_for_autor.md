@@ -13,8 +13,12 @@ tags:
   - "Chain-of-Thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/from_broad_exploration_to_stable_synthesis_entropy-guided_optimization_for_autor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Broad Exploration to Stable Synthesis: Entropy-Guided Optimization for Autoregressive Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/from_broad_exploration_to_stable_synthesis_entropy-guided_optimization_for_autor/](https://papernotes.org/ICLR2026/image_generation/from_broad_exploration_to_stable_synthesis_entropy-guided_optimization_for_autor/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NCLjpR2MDq](https://openreview.net/forum?id=NCLjpR2MDq)  
 **代码**: https://github.com/minebetter/EG-GRPO  

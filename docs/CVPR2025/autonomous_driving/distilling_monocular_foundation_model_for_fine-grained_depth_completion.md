@@ -13,8 +13,12 @@ tags:
   - "尺度不变损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/distilling_monocular_foundation_model_for_fine-grained_depth_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Monocular Foundation Model for Fine-grained Depth Completion
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/distilling_monocular_foundation_model_for_fine-grained_depth_completion/](https://papernotes.org/CVPR2025/autonomous_driving/distilling_monocular_foundation_model_for_fine-grained_depth_completion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16970](https://arxiv.org/abs/2503.16970)  
 **代码**: [Sharpiless/DMD3C](https://github.com/Sharpiless/DMD3C)  

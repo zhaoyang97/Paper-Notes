@@ -13,8 +13,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating 3D-Consistent Videos from Unposed Internet Photos
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/](https://papernotes.org/CVPR2025/video_generation/generating_3d-consistent_videos_from_unposed_internet_photos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.13549](https://arxiv.org/abs/2411.13549)  
 **代码**: 无（项目网页有demo）  

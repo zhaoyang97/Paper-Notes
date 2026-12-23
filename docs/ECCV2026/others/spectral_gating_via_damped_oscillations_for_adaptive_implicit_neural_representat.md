@@ -12,8 +12,12 @@ tags:
   - "粗到细学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/spectral_gating_via_damped_oscillations_for_adaptive_implicit_neural_representat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Gating via Damped Oscillations for Adaptive Implicit Neural Representations
 
+**网页版**: [https://papernotes.org/ECCV2026/others/spectral_gating_via_damped_oscillations_for_adaptive_implicit_neural_representat/](https://papernotes.org/ECCV2026/others/spectral_gating_via_damped_oscillations_for_adaptive_implicit_neural_representat/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.23129](https://arxiv.org/abs/2606.23129)  
 **代码**: [https://alex-costanzino.github.io/fdho/](https://alex-costanzino.github.io/fdho/) (有)  

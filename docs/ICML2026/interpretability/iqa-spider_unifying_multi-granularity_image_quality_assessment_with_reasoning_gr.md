@@ -13,8 +13,12 @@ tags:
   - "训练自由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/iqa-spider_unifying_multi-granularity_image_quality_assessment_with_reasoning_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IQA-Spider: Unifying Multi-Granularity Image Quality Assessment with Reasoning, Grounding and Referring
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/iqa-spider_unifying_multi-granularity_image_quality_assessment_with_reasoning_gr/](https://papernotes.org/ICML2026/interpretability/iqa-spider_unifying_multi-granularity_image_quality_assessment_with_reasoning_gr/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24553](https://arxiv.org/abs/2605.24553)  
 **代码**: https://github.com/Helen1p/IQA-Spider.git (有)  

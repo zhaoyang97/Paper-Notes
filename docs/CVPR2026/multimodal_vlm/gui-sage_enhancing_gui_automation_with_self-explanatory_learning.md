@@ -13,8 +13,12 @@ tags:
   - "分布兼容性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/gui-sage_enhancing_gui_automation_with_self-explanatory_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUI-SAGE: Enhancing GUI Automation with Self-Explanatory Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/gui-sage_enhancing_gui_automation_with_self-explanatory_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/gui-sage_enhancing_gui_automation_with_self-explanatory_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_GUI-SAGE_Enhancing_GUI_Automation_with_Self-Explanatory_Learning_CVPR_2026_paper.html)  
 **代码**: 无  

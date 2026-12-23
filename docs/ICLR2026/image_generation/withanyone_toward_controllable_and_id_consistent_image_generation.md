@@ -13,8 +13,12 @@ tags:
   - "FLUX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/withanyone_toward_controllable_and_id_consistent_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WithAnyone: Toward Controllable and ID Consistent Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/withanyone_toward_controllable_and_id_consistent_image_generation/](https://papernotes.org/ICLR2026/image_generation/withanyone_toward_controllable_and_id_consistent_image_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xFo13SaHQm](https://openreview.net/forum?id=xFo13SaHQm)  
 **代码**: https://doby-xu.github.io/WithAnyone/ (有)  

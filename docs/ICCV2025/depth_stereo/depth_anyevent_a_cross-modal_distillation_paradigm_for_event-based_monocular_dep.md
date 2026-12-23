@@ -7,7 +7,12 @@ tags:
   - "深度、法线与立体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth AnyEvent: A Cross-Modal Distillation Paradigm for Event-Based Monocular Depth Estimation
+
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/](https://papernotes.org/ICCV2025/depth_stereo/depth_anyevent_a_cross-modal_distillation_paradigm_for_event-based_monocular_dep/)  
 
 ## 元信息
 - **会议**: ICCV 2025

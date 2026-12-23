@@ -13,8 +13,12 @@ tags:
   - "敏感度感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/outlier-aware_post-training_quantization_for_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Outlier-Aware Post-Training Quantization for Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/outlier-aware_post-training_quantization_for_image_super-resolution/](https://papernotes.org/ICCV2025/image_restoration/outlier-aware_post-training_quantization_for_image_super-resolution/)  
 **会议**: ICCV 2025  
 **arXiv**: [2511.00682](https://arxiv.org/abs/2511.00682)  
 **代码**: 无  

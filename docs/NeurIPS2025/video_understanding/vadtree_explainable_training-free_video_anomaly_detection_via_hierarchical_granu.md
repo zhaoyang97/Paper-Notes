@@ -13,8 +13,12 @@ tags:
   - "多粒度推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/vadtree_explainable_training-free_video_anomaly_detection_via_hierarchical_granu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VADTree: Explainable Training-Free Video Anomaly Detection via Hierarchical Granularity
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/vadtree_explainable_training-free_video_anomaly_detection_via_hierarchical_granu/](https://papernotes.org/NeurIPS2025/video_understanding/vadtree_explainable_training-free_video_anomaly_detection_via_hierarchical_granu/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22693](https://arxiv.org/abs/2510.22693)  
 **代码**: [GitHub](https://github.com/wenlongli10/VADTree)  

@@ -13,8 +13,12 @@ tags:
   - "VGGT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/spatialstack_layered_geometry-language_fusion_for_3d_vlm_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialStack: Layered Geometry-Language Fusion for 3D VLM Spatial Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/spatialstack_layered_geometry-language_fusion_for_3d_vlm_spatial_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/spatialstack_layered_geometry-language_fusion_for_3d_vlm_spatial_reasoning/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.27437](https://arxiv.org/abs/2603.27437)  
 **代码**: [https://spatial-stack.github.io/](https://spatial-stack.github.io/)  

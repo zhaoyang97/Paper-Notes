@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust-Wide: Robust Watermarking against Instruction-driven Image Editing
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/](https://papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/)  
 **会议**: ECCV 2024  
 **arXiv**: [2402.12688](https://arxiv.org/abs/2402.12688)  
 **代码**: [https://github.com/hurunyi/Robust-Wide](https://github.com/hurunyi/Robust-Wide)  

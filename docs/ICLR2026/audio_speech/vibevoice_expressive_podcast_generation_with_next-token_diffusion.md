@@ -13,8 +13,12 @@ tags:
   - "多说话人 TTS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/vibevoice_expressive_podcast_generation_with_next-token_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VibeVoice: Expressive Podcast Generation with Next-Token Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/vibevoice_expressive_podcast_generation_with_next-token_diffusion/](https://papernotes.org/ICLR2026/audio_speech/vibevoice_expressive_podcast_generation_with_next-token_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FihSkzyxdv](https://openreview.net/forum?id=FihSkzyxdv)  
 **代码**: https://github.com/microsoft/VibeVoice  

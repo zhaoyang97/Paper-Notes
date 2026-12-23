@@ -13,8 +13,12 @@ tags:
   - "reasoning framework"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/atom_of_thoughts_for_markov_llm_testtime_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Atom of Thoughts for Markov LLM Test-Time Scaling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/atom_of_thoughts_for_markov_llm_testtime_scaling/](https://papernotes.org/NeurIPS2025/llm_reasoning/atom_of_thoughts_for_markov_llm_testtime_scaling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.12018](https://arxiv.org/abs/2502.12018)  
 **代码**: 随论文提交（将公开）  

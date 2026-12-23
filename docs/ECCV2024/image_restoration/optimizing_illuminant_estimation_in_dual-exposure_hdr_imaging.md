@@ -13,8 +13,12 @@ tags:
   - "色彩恒常性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Illuminant Estimation in Dual-Exposure HDR Imaging
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/](https://papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 图像恢复  

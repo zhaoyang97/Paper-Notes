@@ -13,8 +13,12 @@ tags:
   - "自合成训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/unifit_towards_universal_virtual_try-on_with_mllm-guided_semantic_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniFit: Towards Universal Virtual Try-on with MLLM-Guided Semantic Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/unifit_towards_universal_virtual_try-on_with_mllm-guided_semantic_alignment/](https://papernotes.org/AAAI2026/multimodal_vlm/unifit_towards_universal_virtual_try-on_with_mllm-guided_semantic_alignment/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.15831](https://arxiv.org/abs/2511.15831)  
 **代码**: [github.com/zwplus/UniFit](https://github.com/zwplus/UniFit)  

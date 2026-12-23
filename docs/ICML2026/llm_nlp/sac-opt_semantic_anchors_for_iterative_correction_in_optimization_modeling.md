@@ -13,8 +13,12 @@ tags:
   - "LLM Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/sac-opt_semantic_anchors_for_iterative_correction_in_optimization_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAC-Opt: Semantic Anchors for Iterative Correction in Optimization Modeling
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/sac-opt_semantic_anchors_for_iterative_correction_in_optimization_modeling/](https://papernotes.org/ICML2026/llm_nlp/sac-opt_semantic_anchors_for_iterative_correction_in_optimization_modeling/)  
 **会议**: ICML2026  
 **arXiv**: [2510.05115](https://arxiv.org/abs/2510.05115)  
 **代码**: https://github.com/Forrest-Stone/SAC-Opt  

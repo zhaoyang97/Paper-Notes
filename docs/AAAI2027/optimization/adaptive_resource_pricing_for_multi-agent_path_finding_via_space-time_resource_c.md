@@ -13,8 +13,12 @@ tags:
   - "大邻域搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/adaptive_resource_pricing_for_multi-agent_path_finding_via_space-time_resource_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Resource Pricing for Multi-Agent Path Finding via Space-Time Resource Competition
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/adaptive_resource_pricing_for_multi-agent_path_finding_via_space-time_resource_c/](https://papernotes.org/AAAI2027/optimization/adaptive_resource_pricing_for_multi-agent_path_finding_via_space-time_resource_c/)  
 **会议**: AAAI 2027（录用据作者声明）  
 **arXiv**: [2612.01756](https://arxiv.org/abs/2612.01756)  
 **领域**: 优化/理论  

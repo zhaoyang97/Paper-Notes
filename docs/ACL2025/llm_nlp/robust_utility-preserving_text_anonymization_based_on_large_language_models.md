@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/robust_utility-preserving_text_anonymization_based_on_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Utility-Preserving Text Anonymization Based on Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/robust_utility-preserving_text_anonymization_based_on_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/robust_utility-preserving_text_anonymization_based_on_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.11770](https://arxiv.org/abs/2407.11770)  
 **代码**: [https://github.com/UKPLab/acl2025-rupta](https://github.com/UKPLab/acl2025-rupta)  

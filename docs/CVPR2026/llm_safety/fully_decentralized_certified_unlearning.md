@@ -13,8 +13,12 @@ tags:
   - "删除容量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fully Decentralized Certified Unlearning
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/](https://papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lamri_Fully_Decentralized_Certified_Unlearning_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称已开源）  

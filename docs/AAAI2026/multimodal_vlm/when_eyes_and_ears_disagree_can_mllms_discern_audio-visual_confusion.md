@@ -13,8 +13,12 @@ tags:
   - "协作式多模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/when_eyes_and_ears_disagree_can_mllms_discern_audio-visual_confusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Eyes and Ears Disagree: Can MLLMs Discern Audio-Visual Confusion?
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/when_eyes_and_ears_disagree_can_mllms_discern_audio-visual_confusion/](https://papernotes.org/AAAI2026/multimodal_vlm/when_eyes_and_ears_disagree_can_mllms_discern_audio-visual_confusion/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10059](https://arxiv.org/abs/2511.10059)  
 **代码**: [https://github.com/rikeilong/AVConfusion](https://github.com/rikeilong/AVConfusion)  

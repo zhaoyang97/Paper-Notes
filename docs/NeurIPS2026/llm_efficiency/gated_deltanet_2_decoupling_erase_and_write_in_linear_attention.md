@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/gated_deltanet_2_decoupling_erase_and_write_in_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/gated_deltanet_2_decoupling_erase_and_write_in_linear_attention/](https://papernotes.org/NeurIPS2026/llm_efficiency/gated_deltanet_2_decoupling_erase_and_write_in_linear_attention/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22791](https://arxiv.org/abs/2605.22791)  
 **代码**: [https://github.com/NVlabs/GatedDeltaNet-2](https://github.com/NVlabs/GatedDeltaNet-2)  

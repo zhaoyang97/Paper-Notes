@@ -13,8 +13,12 @@ tags:
   - "无图知识库"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/beyond_chunks_and_graphs_retrieval-augmented_generation_through_triplet-driven_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Chunks and Graphs: Retrieval-Augmented Generation through Triplet-Driven Thinking
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/beyond_chunks_and_graphs_retrieval-augmented_generation_through_triplet-driven_t/](https://papernotes.org/ACL2026/information_retrieval/beyond_chunks_and_graphs_retrieval-augmented_generation_through_triplet-driven_t/)  
 **会议**: ACL2026  
 **arXiv**: [2508.02435](https://arxiv.org/abs/2508.02435)  
 **代码**: https://github.com/Emory-Melody/T2RAG  

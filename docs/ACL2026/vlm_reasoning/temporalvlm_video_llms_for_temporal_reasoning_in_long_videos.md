@@ -13,8 +13,12 @@ tags:
   - "工业装配数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/temporalvlm_video_llms_for_temporal_reasoning_in_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TemporalVLM: Video LLMs for Temporal Reasoning in Long Videos
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/temporalvlm_video_llms_for_temporal_reasoning_in_long_videos/](https://papernotes.org/ACL2026/vlm_reasoning/temporalvlm_video_llms_for_temporal_reasoning_in_long_videos/)  
 **会议**: ACL 2026  
 **arXiv**: [2412.02930](https://arxiv.org/abs/2412.02930)  
 **代码**: 无  

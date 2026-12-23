@@ -13,8 +13,12 @@ tags:
   - "监督微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/self-improving_vision-language-action_models_with_data_generation_via_residual_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Improving Vision-Language-Action Models with Data Generation via Residual RL
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/self-improving_vision-language-action_models_with_data_generation_via_residual_r/](https://papernotes.org/ICLR2026/robotics/self-improving_vision-language-action_models_with_data_generation_via_residual_r/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eUGoqrZ6Ea](https://openreview.net/forum?id=eUGoqrZ6Ea)  
 **代码**: 项目页 https://www.wenlixiao.com/self-improve-VLA-PLD  

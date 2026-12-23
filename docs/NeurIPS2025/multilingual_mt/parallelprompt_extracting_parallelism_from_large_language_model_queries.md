@@ -13,8 +13,12 @@ tags:
   - "语义保真度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/parallelprompt_extracting_parallelism_from_large_language_model_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParallelPrompt: Extracting Parallelism from Large Language Model Queries
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/parallelprompt_extracting_parallelism_from_large_language_model_queries/](https://papernotes.org/NeurIPS2025/multilingual_mt/parallelprompt_extracting_parallelism_from_large_language_model_queries/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.18728](https://arxiv.org/abs/2506.18728)  
 **代码**: 有（开源benchmark + C++执行框架）  

@@ -13,8 +13,12 @@ tags:
   - "表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/causal_abstraction_inference_under_lossy_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Abstraction Inference under Lossy Representations
 
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/causal_abstraction_inference_under_lossy_representations/](https://papernotes.org/ICML2025/causal_inference/causal_abstraction_inference_under_lossy_representations/)  
 **会议**: ICML 2025  
 **arXiv**: [2509.21607](https://arxiv.org/abs/2509.21607)  
 **代码**: [CausalAILab/ProjectedCausalAbstractions](https://github.com/CausalAILab/ProjectedCausalAbstractions)  

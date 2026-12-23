@@ -13,8 +13,12 @@ tags:
   - "adversarial evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/hpsu_a_benchmark_for_human-level_perception_in_real-world_spoken_speech_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HPSU: A Benchmark for Human-Level Perception in Real-World Spoken Speech Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/hpsu_a_benchmark_for_human-level_perception_in_real-world_spoken_speech_understa/](https://papernotes.org/AAAI2026/audio_speech/hpsu_a_benchmark_for_human-level_perception_in_real-world_spoken_speech_understa/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.23178](https://arxiv.org/abs/2511.23178)  
 **代码**: [Ichen12/HPSU-Benchmark](https://github.com/Ichen12/HPSU-Benchmark)  

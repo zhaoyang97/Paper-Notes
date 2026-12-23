@@ -12,8 +12,12 @@ tags:
   - "语义预测偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/processing_and_acquisition_traces_in_visual_encoders_what_does_clip_know_about_y/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Processing and Acquisition Traces in Visual Encoders: What Does CLIP Know About Your Camera?
 
+**网页版**: [https://papernotes.org/ICCV2025/others/processing_and_acquisition_traces_in_visual_encoders_what_does_clip_know_about_y/](https://papernotes.org/ICCV2025/others/processing_and_acquisition_traces_in_visual_encoders_what_does_clip_know_about_y/)  
 **会议**: ICCV 2025 (Highlight)  
 **arXiv**: [2508.10637](https://arxiv.org/abs/2508.10637)  
 **代码**: [https://github.com/ryan-caesar-ramos/visual-encoder-traces](https://github.com/ryan-caesar-ramos/visual-encoder-traces)  

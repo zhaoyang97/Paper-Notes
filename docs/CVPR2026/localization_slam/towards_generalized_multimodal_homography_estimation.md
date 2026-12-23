@@ -13,8 +13,12 @@ tags:
   - "风格迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Generalized Multimodal Homography Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/](https://papernotes.org/CVPR2026/localization_slam/towards_generalized_multimodal_homography_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/You_Towards_Generalized_Multimodal_Homography_Estimation_CVPR_2026_paper.html)  
 **领域**: 几何匹配与定位  

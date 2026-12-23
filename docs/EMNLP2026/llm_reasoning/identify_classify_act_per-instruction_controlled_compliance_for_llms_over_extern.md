@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/identify_classify_act_per-instruction_controlled_compliance_for_llms_over_extern/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identify, Classify, Act: Per-Instruction Controlled Compliance for LLMs over External Data
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/identify_classify_act_per-instruction_controlled_compliance_for_llms_over_extern/](https://papernotes.org/EMNLP2026/llm_reasoning/identify_classify_act_per-instruction_controlled_compliance_for_llms_over_extern/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1092/)  
 **领域**: LLM 推理  

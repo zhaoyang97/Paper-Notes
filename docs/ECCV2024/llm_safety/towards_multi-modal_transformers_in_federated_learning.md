@@ -13,8 +13,12 @@ tags:
   - "Mixture of Experts"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/towards_multi-modal_transformers_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Multi-modal Transformers in Federated Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/towards_multi-modal_transformers_in_federated_learning/](https://papernotes.org/ECCV2024/llm_safety/towards_multi-modal_transformers_in_federated_learning/)  
 **会议**: ECCV2024  
 **arXiv**: [2404.12467](https://arxiv.org/abs/2404.12467)  
 **代码**: [imguangyu/FedCola](https://github.com/imguangyu/FedCola)  

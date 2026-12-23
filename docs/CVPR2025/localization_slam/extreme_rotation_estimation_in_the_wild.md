@@ -13,8 +13,12 @@ tags:
   - "渐进式学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/extreme_rotation_estimation_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extreme Rotation Estimation in the Wild
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/extreme_rotation_estimation_in_the_wild/](https://papernotes.org/CVPR2025/localization_slam/extreme_rotation_estimation_in_the_wild/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.07096](https://arxiv.org/abs/2411.07096)  
 **代码**: [https://tau-vailab.github.io/ExtremeRotationsInTheWild/](https://tau-vailab.github.io/ExtremeRotationsInTheWild/)  

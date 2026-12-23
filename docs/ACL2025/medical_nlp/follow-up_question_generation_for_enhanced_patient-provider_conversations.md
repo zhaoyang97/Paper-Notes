@@ -13,8 +13,12 @@ tags:
   - "鉴别诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/follow-up_question_generation_for_enhanced_patient-provider_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Follow-up Question Generation for Enhanced Patient-Provider Conversations
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/follow-up_question_generation_for_enhanced_patient-provider_conversations/](https://papernotes.org/ACL2025/medical_nlp/follow-up_question_generation_for_enhanced_patient-provider_conversations/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.17509](https://arxiv.org/abs/2503.17509)  
 **代码**: 未公开（数据集 FollowupBench 公开）  

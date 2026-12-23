@@ -13,8 +13,12 @@ tags:
   - "value gradient iteration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/continuous-time_value_iteration_for_multi-agent_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous-Time Value Iteration for Multi-Agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/continuous-time_value_iteration_for_multi-agent_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/continuous-time_value_iteration_for_multi-agent_reinforcement_learning/)  
 **会议**: ICLR 2026  \n  
 **arXiv**: [2509.09135](https://arxiv.org/abs/2509.09135)  
 **代码**: 有（GitHub 链接）  

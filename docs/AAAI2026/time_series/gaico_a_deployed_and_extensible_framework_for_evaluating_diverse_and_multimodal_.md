@@ -13,8 +13,12 @@ tags:
   - "复合AI系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/gaico_a_deployed_and_extensible_framework_for_evaluating_diverse_and_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAICo: A Deployed and Extensible Framework for Evaluating Diverse and Multimodal Generative AI Outputs
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/gaico_a_deployed_and_extensible_framework_for_evaluating_diverse_and_multimodal_/](https://papernotes.org/AAAI2026/time_series/gaico_a_deployed_and_extensible_framework_for_evaluating_diverse_and_multimodal_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.16753](https://arxiv.org/abs/2508.16753)  
 **代码**: [github.com/ai4society/GenAIResultsComparator](https://github.com/ai4society/GenAIResultsComparator)  

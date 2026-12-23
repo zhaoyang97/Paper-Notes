@@ -13,8 +13,12 @@ tags:
   - "跨模态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/avion_aerial_visionlanguage_instruction_from_offli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVION: Aerial Vision-Language Instruction from Offline Teacher to Prompt-Tuned Network
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/avion_aerial_visionlanguage_instruction_from_offli/](https://papernotes.org/CVPR2026/remote_sensing/avion_aerial_visionlanguage_instruction_from_offli/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12659](https://arxiv.org/abs/2603.12659)  
 **代码**: [https://github.com/yuhu990424/AVION](https://github.com/yuhu990424/AVION)  

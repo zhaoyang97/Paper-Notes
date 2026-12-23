@@ -13,8 +13,12 @@ tags:
   - "图基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphVec: Cross-Domain Graph Vectorization for Graph-Level Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/](https://papernotes.org/ICLR2027/graph_learning/graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.04244](https://arxiv.org/abs/2602.04244)  
 **OpenReview**: [https://openreview.net/forum?id=2lFqeLZcwb](https://openreview.net/forum?id=2lFqeLZcwb)  

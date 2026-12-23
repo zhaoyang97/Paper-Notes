@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/a_mismatched_benchmark_for_scientific_natural_language_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MisMatched: A Benchmark for Scientific Natural Language Inference
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/a_mismatched_benchmark_for_scientific_natural_language_inference/](https://papernotes.org/ACL2025/llm_evaluation/a_mismatched_benchmark_for_scientific_natural_language_inference/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04603](https://arxiv.org/abs/2506.04603)  
 **代码**: [https://github.com/fshaik8/MisMatched](https://github.com/fshaik8/MisMatched)  

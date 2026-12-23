@@ -13,8 +13,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo/](https://papernotes.org/ICLR2027/llm_safety/safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.10625](https://arxiv.org/abs/2610.10625)  
 **领域**: LLM 安全  

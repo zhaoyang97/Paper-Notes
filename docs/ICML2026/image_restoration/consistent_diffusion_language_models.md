@@ -13,8 +13,12 @@ tags:
   - "CDLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/consistent_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/consistent_diffusion_language_models/](https://papernotes.org/ICML2026/image_restoration/consistent_diffusion_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00161](https://arxiv.org/abs/2605.00161)  
 **代码**: 无（论文中未公开仓库）  

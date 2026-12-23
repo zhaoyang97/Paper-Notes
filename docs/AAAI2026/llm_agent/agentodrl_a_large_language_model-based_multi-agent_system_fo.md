@@ -13,8 +13,12 @@ tags:
   - "Orchestrator-Workers"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/agentodrl_a_large_language_model-based_multi-agent_system_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentODRL: A Large Language Model-based Multi-agent System for ODRL Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/agentodrl_a_large_language_model-based_multi-agent_system_fo/](https://papernotes.org/AAAI2026/llm_agent/agentodrl_a_large_language_model-based_multi-agent_system_fo/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.00602v1](https://arxiv.org/abs/2512.00602v1)  
 **代码**: [https://github.com/RUC-MAS/AgentODRL](https://github.com/RUC-MAS/AgentODRL)  

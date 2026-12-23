@@ -14,8 +14,12 @@ tags:
   - "脑疾病计算建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/inducing_dyslexia_in_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inducing Dyslexia in Vision Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/inducing_dyslexia_in_vision_language_models/](https://papernotes.org/ICLR2026/interpretability/inducing_dyslexia_in_vision_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AQhpxQ1xfa](https://openreview.net/forum?id=AQhpxQ1xfa)  
 **代码**: 待确认（论文称 Code available via GitHub）  

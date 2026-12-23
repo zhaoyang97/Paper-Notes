@@ -13,8 +13,12 @@ tags:
   - "序列处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/why_are_positional_encodings_nonessential_for_deep_autoregressive_transformers_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Are Positional Encodings Nonessential for Deep Autoregressive Transformers? Revisiting a Petroglyph
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/why_are_positional_encodings_nonessential_for_deep_autoregressive_transformers_r/](https://papernotes.org/ACL2025/llm_nlp/why_are_positional_encodings_nonessential_for_deep_autoregressive_transformers_r/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.00659](https://arxiv.org/abs/2501.00659)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "SE(3)-等变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/empower_structure-based_molecule_optimization_with_gradient_guided_bayesian_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empower Structure-Based Molecule Optimization with Gradient Guided Bayesian Flow Networks
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/empower_structure-based_molecule_optimization_with_gradient_guided_bayesian_flow/](https://papernotes.org/ICML2025/computational_biology/empower_structure-based_molecule_optimization_with_gradient_guided_bayesian_flow/)  
 **会议**: ICML2025  
 **arXiv**: [2411.13280](https://arxiv.org/abs/2411.13280)  
 **代码**: [AlgoMole/MolCRAFT](https://github.com/AlgoMole/MolCRAFT)  

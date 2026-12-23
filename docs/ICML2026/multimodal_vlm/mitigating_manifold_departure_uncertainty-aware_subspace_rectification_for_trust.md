@@ -13,8 +13,12 @@ tags:
   - "流形偏离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/mitigating_manifold_departure_uncertainty-aware_subspace_rectification_for_trust/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Manifold Departure: Uncertainty-Aware Subspace Rectification for Trustworthy MLLM Decoding
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/mitigating_manifold_departure_uncertainty-aware_subspace_rectification_for_trust/](https://papernotes.org/ICML2026/multimodal_vlm/mitigating_manifold_departure_uncertainty-aware_subspace_rectification_for_trust/)  
 **会议**: ICML2026  
 **arXiv**: [2606.09859](https://arxiv.org/abs/2606.09859)  
 **代码**: 待确认  

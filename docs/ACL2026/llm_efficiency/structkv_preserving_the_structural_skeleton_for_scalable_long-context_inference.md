@@ -13,8 +13,12 @@ tags:
   - "结构性传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/structkv_preserving_the_structural_skeleton_for_scalable_long-context_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StructKV: Preserving the Structural Skeleton for Scalable Long-Context Inference
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/structkv_preserving_the_structural_skeleton_for_scalable_long-context_inference/](https://papernotes.org/ACL2026/llm_efficiency/structkv_preserving_the_structural_skeleton_for_scalable_long-context_inference/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.06746](https://arxiv.org/abs/2604.06746)  
 **代码**: 无  

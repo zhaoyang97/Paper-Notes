@@ -13,8 +13,12 @@ tags:
   - "扩展情感"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/cross-modal_emotion_transfer_for_emotion_editing_in_talking_face_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Emotion Transfer for Emotion Editing in Talking Face Video
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/cross-modal_emotion_transfer_for_emotion_editing_in_talking_face_video/](https://papernotes.org/CVPR2026/image_generation/cross-modal_emotion_transfer_for_emotion_editing_in_talking_face_video/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.07786](https://arxiv.org/abs/2604.07786)  
 **代码**: [https://chanhyeok-choi.github.io/C-MET/](https://chanhyeok-choi.github.io/C-MET/)  

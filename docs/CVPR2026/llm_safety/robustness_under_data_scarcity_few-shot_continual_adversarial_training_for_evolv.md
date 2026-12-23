@@ -13,8 +13,12 @@ tags:
   - "对抗边界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/robustness_under_data_scarcity_few-shot_continual_adversarial_training_for_evolv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustness Under Data Scarcity: Few-Shot Continual Adversarial Training for Evolving Threats
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/robustness_under_data_scarcity_few-shot_continual_adversarial_training_for_evolv/](https://papernotes.org/CVPR2026/llm_safety/robustness_under_data_scarcity_few-shot_continual_adversarial_training_for_evolv/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Robustness_Under_Data_Scarcity_Few-Shot_Continual_Adversarial_Training_for_Evolving_CVPR_2026_paper.html)  
 **代码**: https://github.com/aup520/FS_CAT  

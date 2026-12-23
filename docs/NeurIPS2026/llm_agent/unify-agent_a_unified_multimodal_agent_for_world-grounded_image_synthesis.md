@@ -13,8 +13,12 @@ tags:
   - "知识密集型生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/unify-agent_a_unified_multimodal_agent_for_world-grounded_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unify-Agent: A Unified Multimodal Agent for World-Grounded Image Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/unify-agent_a_unified_multimodal_agent_for_world-grounded_image_synthesis/](https://papernotes.org/NeurIPS2026/llm_agent/unify-agent_a_unified_multimodal_agent_for_world-grounded_image_synthesis/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.29620](https://arxiv.org/abs/2603.29620)  
 **领域**: LLM Agent  

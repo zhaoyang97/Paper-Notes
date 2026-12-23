@@ -13,8 +13,12 @@ tags:
   - "LoRA微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/conceptguard_continual_personalized_text-to-image_generation_with_forgetting_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConceptGuard: Continual Personalized Text-to-Image Generation with Forgetting and Confusion Mitigation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/conceptguard_continual_personalized_text-to-image_generation_with_forgetting_and/](https://papernotes.org/CVPR2025/image_generation/conceptguard_continual_personalized_text-to-image_generation_with_forgetting_and/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.10358](https://arxiv.org/abs/2503.10358)  
 **代码**: 无（未提及）  

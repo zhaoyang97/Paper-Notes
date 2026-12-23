@@ -13,8 +13,12 @@ tags:
   - "模拟博弈环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/newsinterview_a_dataset_and_a_playground_to_evaluate_llms_grounding_gap_via_info/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NewsInterview: a Dataset and a Playground to Evaluate LLMs' Grounding Gap via Informational Interviews
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/newsinterview_a_dataset_and_a_playground_to_evaluate_llms_grounding_gap_via_info/](https://papernotes.org/ACL2025/llm_nlp/newsinterview_a_dataset_and_a_playground_to_evaluate_llms_grounding_gap_via_info/)  
 **会议**: ACL2025  
 **arXiv**: [2411.13779](https://arxiv.org/abs/2411.13779)  
 **代码**: [GitHub](https://github.com/alex2awesome/news-interview-question-generation)  

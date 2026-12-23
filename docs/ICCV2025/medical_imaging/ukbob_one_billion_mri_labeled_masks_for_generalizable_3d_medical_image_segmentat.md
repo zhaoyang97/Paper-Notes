@@ -13,8 +13,12 @@ tags:
   - "测试时适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/ukbob_one_billion_mri_labeled_masks_for_generalizable_3d_medical_image_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UKBOB: One Billion MRI Labeled Masks for Generalizable 3D Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/ukbob_one_billion_mri_labeled_masks_for_generalizable_3d_medical_image_segmentat/](https://papernotes.org/ICCV2025/medical_imaging/ukbob_one_billion_mri_labeled_masks_for_generalizable_3d_medical_image_segmentat/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.06908](https://arxiv.org/abs/2504.06908)  
 **代码**: [https://emmanuelleb985.github.io/ukbob](https://emmanuelleb985.github.io/ukbob)  

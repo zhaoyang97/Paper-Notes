@@ -13,8 +13,12 @@ tags:
   - "压缩视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/color-encoded_illumination_for_high-speed_volumetric_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Color-Encoded Illumination for High-Speed Volumetric Scene Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/color-encoded_illumination_for_high-speed_volumetric_scene_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/color-encoded_illumination_for_high-speed_volumetric_scene_reconstruction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.26920](https://arxiv.org/abs/2604.26920)  
 **代码**: https://davidnovikov.github.io/color-encoded-illumination-website/ (项目主页，含视频结果)  

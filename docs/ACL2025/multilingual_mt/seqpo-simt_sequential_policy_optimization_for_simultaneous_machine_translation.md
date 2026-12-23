@@ -13,8 +13,12 @@ tags:
   - "延迟-质量权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeqPO-SiMT: Sequential Policy Optimization for Simultaneous Machine Translation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/](https://papernotes.org/ACL2025/multilingual_mt/seqpo-simt_sequential_policy_optimization_for_simultaneous_machine_translation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.20622](https://arxiv.org/abs/2505.20622)  
 **代码**: 无  

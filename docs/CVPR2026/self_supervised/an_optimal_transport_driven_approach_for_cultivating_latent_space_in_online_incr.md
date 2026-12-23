@@ -13,8 +13,12 @@ tags:
   - "潜在空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/an_optimal_transport_driven_approach_for_cultivating_latent_space_in_online_incr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Optimal Transport-driven Approach for Cultivating Latent Space in Online Incremental Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/an_optimal_transport_driven_approach_for_cultivating_latent_space_in_online_incr/](https://papernotes.org/CVPR2026/self_supervised/an_optimal_transport_driven_approach_for_cultivating_latent_space_in_online_incr/)  
 **会议**: CVPR 2026  
 **arXiv**: [2211.16780](https://arxiv.org/abs/2211.16780)  
 **代码**: 无  

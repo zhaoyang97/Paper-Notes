@@ -13,8 +13,12 @@ tags:
   - "VQ-VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/mega_masked_generative_autoencoder_for_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEGA: Masked Generative Autoencoder for Human Mesh Recovery
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/mega_masked_generative_autoencoder_for_human_mesh_recovery/](https://papernotes.org/CVPR2025/human_understanding/mega_masked_generative_autoencoder_for_human_mesh_recovery/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.18839](https://arxiv.org/abs/2405.18839)  
 **代码**: [https://g-fiche.github.io/research-pages/mega/](https://g-fiche.github.io/research-pages/mega/) (项目页)  

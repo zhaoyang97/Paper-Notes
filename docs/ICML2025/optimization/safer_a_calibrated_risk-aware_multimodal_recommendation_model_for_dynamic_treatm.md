@@ -14,8 +14,12 @@ tags:
   - "EHR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/safer_a_calibrated_risk-aware_multimodal_recommendation_model_for_dynamic_treatm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAFER: A Calibrated Risk-Aware Multimodal Recommendation Model for Dynamic Treatment Regimes
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/safer_a_calibrated_risk-aware_multimodal_recommendation_model_for_dynamic_treatm/](https://papernotes.org/ICML2025/optimization/safer_a_calibrated_risk-aware_multimodal_recommendation_model_for_dynamic_treatm/)  
 **会议**: ICML2025  
 **arXiv**: [2506.06649](https://arxiv.org/abs/2506.06649)  
 **代码**: [yishanssss/SAFER](https://github.com/yishanssss/SAFER)  

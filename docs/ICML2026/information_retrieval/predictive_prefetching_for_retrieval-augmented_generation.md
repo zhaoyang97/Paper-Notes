@@ -13,8 +13,12 @@ tags:
   - "延迟优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/predictive_prefetching_for_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive Prefetching for Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/predictive_prefetching_for_retrieval-augmented_generation/](https://papernotes.org/ICML2026/information_retrieval/predictive_prefetching_for_retrieval-augmented_generation/)  
 **会议**: ICML2026  
 **arXiv**: [2605.17989](https://arxiv.org/abs/2605.17989)  
 **代码**: 待确认  

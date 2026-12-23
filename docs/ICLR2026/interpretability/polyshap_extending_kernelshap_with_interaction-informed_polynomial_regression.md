@@ -13,8 +13,12 @@ tags:
   - "KernelSHAP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/polyshap_extending_kernelshap_with_interaction-informed_polynomial_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolySHAP: Extending KernelSHAP with Interaction-Informed Polynomial Regression
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/polyshap_extending_kernelshap_with_interaction-informed_polynomial_regression/](https://papernotes.org/ICLR2026/interpretability/polyshap_extending_kernelshap_with_interaction-informed_polynomial_regression/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.18608](https://arxiv.org/abs/2601.18608)  
 **代码**: [GitHub](https://github.com/FFmgll/PolySHAP)  

@@ -13,8 +13,12 @@ tags:
   - "多粒度伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffuse2Seg: Diffusion Models Can Segment Anything Without Supervision
 
+**网页版**: [https://papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/](https://papernotes.org/ICLR2027/segmentation/diffuse2seg_diffusion_models_can_segment_anything_without_supervision/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.06491](https://arxiv.org/abs/2609.06491)  
 **OpenReview**: [https://openreview.net/forum?id=JOTNFTxGnP](https://openreview.net/forum?id=JOTNFTxGnP)  

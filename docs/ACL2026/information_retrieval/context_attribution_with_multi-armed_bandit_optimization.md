@@ -13,8 +13,12 @@ tags:
   - "查询效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/context_attribution_with_multi-armed_bandit_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context Attribution with Multi-Armed Bandit Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/context_attribution_with_multi-armed_bandit_optimization/](https://papernotes.org/ACL2026/information_retrieval/context_attribution_with_multi-armed_bandit_optimization/)  
 **会议**: ACL 2026 (Findings)  
 **arXiv**: [2506.19977](https://arxiv.org/abs/2506.19977)  
 **代码**: [https://github.com/pd90506/camab](https://github.com/pd90506/camab)  

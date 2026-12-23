@@ -13,8 +13,12 @@ tags:
   - "矢量图形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/starvector_generating_scalable_vector_graphics_code_from_images_and_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StarVector: Generating Scalable Vector Graphics Code from Images and Text
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/starvector_generating_scalable_vector_graphics_code_from_images_and_text/](https://papernotes.org/CVPR2025/multimodal_vlm/starvector_generating_scalable_vector_graphics_code_from_images_and_text/)  
 **会议**: CVPR 2025  
 **arXiv**: [2312.11556](https://arxiv.org/abs/2312.11556)  
 **代码**: [https://github.com/joanrod/star-vector](https://github.com/joanrod/star-vector)  

@@ -7,7 +7,12 @@ tags:
   - "预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/fr_spec_speculative_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FR-Spec: Accelerating Large-Vocabulary Language Models via Frequency-Ranked Speculative Sampling
+
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/fr_spec_speculative_sampling/](https://papernotes.org/ACL2025/llm_pretraining/fr_spec_speculative_sampling/)  
 
 ## 论文信息
 

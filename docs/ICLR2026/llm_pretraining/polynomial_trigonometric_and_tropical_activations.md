@@ -13,8 +13,12 @@ tags:
   - "方差保持初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/polynomial_trigonometric_and_tropical_activations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polynomial, trigonometric, and tropical activations
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/polynomial_trigonometric_and_tropical_activations/](https://papernotes.org/ICLR2026/llm_pretraining/polynomial_trigonometric_and_tropical_activations/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.01247](https://arxiv.org/abs/2502.01247)  
 **代码**: [K-H-Ismail/torchortho](https://github.com/K-H-Ismail/torchortho)  

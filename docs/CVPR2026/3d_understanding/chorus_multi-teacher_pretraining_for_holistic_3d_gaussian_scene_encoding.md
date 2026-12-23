@@ -13,8 +13,12 @@ tags:
   - "跨模态蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chorus: Multi-Teacher Pretraining for Holistic 3D Gaussian Scene Encoding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/](https://papernotes.org/CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Chorus_Multi-Teacher_Pretraining_for_Holistic_3D_Gaussian_Scene_Encoding_CVPR_2026_paper.html)  
 **代码**: 有（原文称 code 与 model 已开源，具体 URL 以 CVF 论文页为准 ⚠️）  

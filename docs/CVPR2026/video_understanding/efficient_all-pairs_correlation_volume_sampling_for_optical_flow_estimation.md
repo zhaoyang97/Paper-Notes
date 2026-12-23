@@ -14,8 +14,12 @@ tags:
   - "超高分辨率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/efficient_all-pairs_correlation_volume_sampling_for_optical_flow_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient All-Pairs Correlation Volume Sampling for Optical Flow Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/efficient_all-pairs_correlation_volume_sampling_for_optical_flow_estimation/](https://papernotes.org/CVPR2026/video_understanding/efficient_all-pairs_correlation_volume_sampling_for_optical_flow_estimation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2505.16942](https://arxiv.org/abs/2505.16942)  
 **代码**: 未在正文给出（DisneyResearch｜Studios + ETH Zürich）  

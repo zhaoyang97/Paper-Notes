@@ -13,8 +13,12 @@ tags:
   - "零数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/stablevla_towards_robust_vision-language-action_models_without_extra_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StableVLA: Towards Robust Vision-Language-Action Models without Extra Data
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/stablevla_towards_robust_vision-language-action_models_without_extra_data/](https://papernotes.org/ICML2026/robotics/stablevla_towards_robust_vision-language-action_models_without_extra_data/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.18287](https://arxiv.org/abs/2605.18287)  
 **代码**: https://github.com/DAGroup-PKU/HumanNet/tree/main/src/model/StableVLA (有)  

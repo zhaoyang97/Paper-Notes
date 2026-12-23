@@ -13,8 +13,12 @@ tags:
   - "假说迭代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking
 
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/](https://papernotes.org/NeurIPS2026/physics/discoverphysics_benchmarking_llms_for_out-of-the-box_scientific_thinking/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26087](https://arxiv.org/abs/2605.26087)  
 **领域**: 物理/科学计算  

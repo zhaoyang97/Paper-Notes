@@ -13,8 +13,12 @@ tags:
   - "subsample-and-aggregate"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/differentially_private_synthetic_text_generation_for_retrieval-augmented_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private Synthetic Text Generation for Retrieval-Augmented Generation (RAG)
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/differentially_private_synthetic_text_generation_for_retrieval-augmented_generat/](https://papernotes.org/ACL2026/llm_safety/differentially_private_synthetic_text_generation_for_retrieval-augmented_generat/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.06719](https://arxiv.org/abs/2510.06719)  
 **代码**: 基于 https://github.com/sarus-tech/dp-rag 扩展  

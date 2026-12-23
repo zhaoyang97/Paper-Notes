@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/spotedit_selective_region_editing_in_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpotEdit: Selective Region Editing in Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/spotedit_selective_region_editing_in_diffusion_transformers/](https://papernotes.org/CVPR2026/image_generation/spotedit_selective_region_editing_in_diffusion_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_SpotEdit_Selective_Region_Editing_in_Diffusion_Transformers_CVPR_2026_paper.html)  
 **代码**: https://biangbiang0321.github.io/SpotEdit.github.io/ （项目页）  

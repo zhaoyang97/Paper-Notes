@@ -13,8 +13,12 @@ tags:
   - "视觉运动策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/](https://papernotes.org/ICLR2027/robotics/discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.32093](https://arxiv.org/abs/2610.32093)  
 **OpenReview**: [https://openreview.net/forum?id=LclbQDEggR](https://openreview.net/forum?id=LclbQDEggR)  

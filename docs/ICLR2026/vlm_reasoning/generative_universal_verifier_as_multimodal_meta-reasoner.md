@@ -13,8 +13,12 @@ tags:
   - "图像自修正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/generative_universal_verifier_as_multimodal_meta-reasoner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Universal Verifier as Multimodal Meta-Reasoner
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/generative_universal_verifier_as_multimodal_meta-reasoner/](https://papernotes.org/ICLR2026/vlm_reasoning/generative_universal_verifier_as_multimodal_meta-reasoner/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DM0Y0oL33T](https://openreview.net/forum?id=DM0Y0oL33T)  
 **论文**: [Project Page](https://omniverifier.github.io/)  

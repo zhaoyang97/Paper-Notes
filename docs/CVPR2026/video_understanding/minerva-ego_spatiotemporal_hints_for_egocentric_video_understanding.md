@@ -13,8 +13,12 @@ tags:
   - "视觉提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/minerva-ego_spatiotemporal_hints_for_egocentric_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minerva-Ego: Spatiotemporal Hints for Egocentric Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/minerva-ego_spatiotemporal_hints_for_egocentric_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/minerva-ego_spatiotemporal_hints_for_egocentric_video_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nagrani_Minerva-Ego_Spatiotemporal_Hints_for_Egocentric_Video_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/google-deepmind/neptune (有)  

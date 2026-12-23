@@ -13,8 +13,12 @@ tags:
   - "泛化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/stronger_normalization-free_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stronger Normalization-Free Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/stronger_normalization-free_transformers/](https://papernotes.org/CVPR2026/computational_biology/stronger_normalization-free_transformers/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.10938](https://arxiv.org/abs/2512.10938)  
 **代码**: 有 (论文中提供链接)  

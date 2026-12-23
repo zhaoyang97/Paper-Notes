@@ -13,8 +13,12 @@ tags:
   - "噪声鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/flowfm_advancing_dark_optical_flow_estimation_with_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowFM: Advancing Dark Optical Flow Estimation with Flow Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/flowfm_advancing_dark_optical_flow_estimation_with_flow_matching/](https://papernotes.org/CVPR2026/video_understanding/flowfm_advancing_dark_optical_flow_estimation_with_flow_matching/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_FlowFM_Advancing_Dark_Optical_Flow_Estimation_with_Flow_Matching_CVPR_2026_paper.html)  
 **代码**: 待确认  

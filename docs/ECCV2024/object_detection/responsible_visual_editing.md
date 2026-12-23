@@ -13,8 +13,12 @@ tags:
   - "安全AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/responsible_visual_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Responsible Visual Editing
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/responsible_visual_editing/](https://papernotes.org/ECCV2024/object_detection/responsible_visual_editing/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.05580](https://arxiv.org/abs/2404.05580)  
 **代码**: 有  

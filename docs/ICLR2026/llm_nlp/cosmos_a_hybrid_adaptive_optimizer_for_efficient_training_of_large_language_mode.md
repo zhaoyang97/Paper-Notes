@@ -13,8 +13,12 @@ tags:
   - "MUON"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/cosmos_a_hybrid_adaptive_optimizer_for_efficient_training_of_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COSMOS: A Hybrid Adaptive Optimizer for Efficient Training of Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/cosmos_a_hybrid_adaptive_optimizer_for_efficient_training_of_large_language_mode/](https://papernotes.org/ICLR2026/llm_nlp/cosmos_a_hybrid_adaptive_optimizer_for_efficient_training_of_large_language_mode/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=j2QTOOtM8R](https://openreview.net/forum?id=j2QTOOtM8R)  
 **代码**: 待确认  

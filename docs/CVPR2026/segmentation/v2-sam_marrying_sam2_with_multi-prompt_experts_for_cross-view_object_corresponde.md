@@ -13,8 +13,12 @@ tags:
   - "多专家MoE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/v2-sam_marrying_sam2_with_multi-prompt_experts_for_cross-view_object_corresponde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V²-SAM: Marrying SAM2 with Multi-Prompt Experts for Cross-View Object Correspondence
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/v2-sam_marrying_sam2_with_multi-prompt_experts_for_cross-view_object_corresponde/](https://papernotes.org/CVPR2026/segmentation/v2-sam_marrying_sam2_with_multi-prompt_experts_for_cross-view_object_corresponde/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_V2-SAM_Marrying_SAM2_with_Multi-Prompt_Experts_for_Cross-View_Object_Correspondence_CVPR_2026_paper.html)  
 **代码**: 待发布（论文承诺 release）  

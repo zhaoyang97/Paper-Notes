@@ -13,8 +13,12 @@ tags:
   - "自扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffusionDepth: Diffusion Denoising Approach for Monocular Depth Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/](https://papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2303.05021](https://arxiv.org/abs/2303.05021)  
 **代码**: [https://github.com/duanyiqun/DiffusionDepth](https://github.com/duanyiqun/DiffusionDepth)  

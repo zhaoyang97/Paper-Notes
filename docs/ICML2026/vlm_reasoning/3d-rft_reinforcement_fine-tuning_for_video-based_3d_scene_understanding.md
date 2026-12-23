@@ -13,8 +13,12 @@ tags:
   - "空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/3d-rft_reinforcement_fine-tuning_for_video-based_3d_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-RFT: Reinforcement Fine-Tuning for Video-based 3D Scene Understanding
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/3d-rft_reinforcement_fine-tuning_for_video-based_3d_scene_understanding/](https://papernotes.org/ICML2026/vlm_reasoning/3d-rft_reinforcement_fine-tuning_for_video-based_3d_scene_understanding/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.04976](https://arxiv.org/abs/2603.04976)  
 **代码**: 见项目主页（论文称 Code is available on project page）  

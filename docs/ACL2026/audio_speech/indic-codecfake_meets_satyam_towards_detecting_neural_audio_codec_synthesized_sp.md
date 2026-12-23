@@ -13,8 +13,12 @@ tags:
   - "CodecFake"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/indic-codecfake_meets_satyam_towards_detecting_neural_audio_codec_synthesized_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Indic-CodecFake meets SATYAM: Towards Detecting Neural Audio Codec Synthesized Speech Deepfakes in Indic Languages
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/indic-codecfake_meets_satyam_towards_detecting_neural_audio_codec_synthesized_sp/](https://papernotes.org/ACL2026/audio_speech/indic-codecfake_meets_satyam_towards_detecting_neural_audio_codec_synthesized_sp/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.19949](https://arxiv.org/abs/2604.19949)  
 **代码**: [https://helixometry.github.io/IndicFake/](https://helixometry.github.io/IndicFake/)  

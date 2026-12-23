@@ -13,8 +13,12 @@ tags:
   - "效率优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/random_wins_all_rethinking_grouping_strategies_for_vision_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Wins All: Rethinking Grouping Strategies for Vision Tokens
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/random_wins_all_rethinking_grouping_strategies_for_vision_tokens/](https://papernotes.org/CVPR2026/self_supervised/random_wins_all_rethinking_grouping_strategies_for_vision_tokens/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00486](https://arxiv.org/abs/2603.00486)  
 **作者**: Qihang Fan, Yuang Ai, Huaibo Huang, Ran He (中科院自动化所)

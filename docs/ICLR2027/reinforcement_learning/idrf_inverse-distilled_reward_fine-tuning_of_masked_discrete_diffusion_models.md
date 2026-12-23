@@ -13,8 +13,12 @@ tags:
   - "策略梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDRF: Inverse-Distilled Reward Fine-Tuning of Masked Discrete Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/](https://papernotes.org/ICLR2027/reinforcement_learning/idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.03641](https://arxiv.org/abs/2610.03641)  
 **OpenReview**: [https://openreview.net/forum?id=SfJkTpXA6p](https://openreview.net/forum?id=SfJkTpXA6p)  

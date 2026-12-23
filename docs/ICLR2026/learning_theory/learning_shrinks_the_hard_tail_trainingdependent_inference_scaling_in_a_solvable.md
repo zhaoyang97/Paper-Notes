@@ -14,8 +14,12 @@ tags:
   - "算力分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_shrinks_the_hard_tail_trainingdependent_inference_scaling_in_a_solvable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Shrinks the Hard Tail: Training-Dependent Inference Scaling in a Solvable Linear Model
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_shrinks_the_hard_tail_trainingdependent_inference_scaling_in_a_solvable/](https://papernotes.org/ICLR2026/learning_theory/learning_shrinks_the_hard_tail_trainingdependent_inference_scaling_in_a_solvable/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KUNywR7nQx](https://openreview.net/forum?id=KUNywR7nQx)  
 **代码**: 待确认  

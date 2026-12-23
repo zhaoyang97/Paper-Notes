@@ -13,8 +13,12 @@ tags:
   - "LoD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/clod-gs_continuous_level-of-detail_via_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLoD-GS: Continuous Level-of-Detail via 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/clod-gs_continuous_level-of-detail_via_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/clod-gs_continuous_level-of-detail_via_3d_gaussian_splatting/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zgs0L72R4c](https://openreview.net/forum?id=zgs0L72R4c)  
 **代码**: 待确认  

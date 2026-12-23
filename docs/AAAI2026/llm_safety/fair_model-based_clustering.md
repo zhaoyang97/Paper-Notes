@@ -13,8 +13,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/fair_model-based_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Model-Based Clustering
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/fair_model-based_clustering/](https://papernotes.org/AAAI2026/llm_safety/fair_model-based_clustering/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2602.21509](https://arxiv.org/abs/2602.21509)  
 **代码**: 无  

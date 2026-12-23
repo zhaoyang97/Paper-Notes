@@ -13,8 +13,12 @@ tags:
   - "空间控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/unicombine_unified_multi-conditional_combination_with_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCombine: Unified Multi-Conditional Combination with Diffusion Transformer
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/unicombine_unified_multi-conditional_combination_with_diffusion_transformer/](https://papernotes.org/ICCV2025/image_generation/unicombine_unified_multi-conditional_combination_with_diffusion_transformer/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.09277](https://arxiv.org/abs/2503.09277)  
 **代码**: [https://github.com/Xuan-World/UniCombine](https://github.com/Xuan-World/UniCombine)  

@@ -13,8 +13,12 @@ tags:
   - "备用回路"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/pathways_of_visual_information_flow_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pathways of Visual Information Flow in Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/pathways_of_visual_information_flow_in_vision-language_models/](https://papernotes.org/NeurIPS2026/multimodal_vlm/pathways_of_visual_information_flow_in_vision-language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.03358](https://arxiv.org/abs/2607.03358)  
 **代码**: [https://github.com/israfelsr/vlm-pathways](https://github.com/israfelsr/vlm-pathways)  

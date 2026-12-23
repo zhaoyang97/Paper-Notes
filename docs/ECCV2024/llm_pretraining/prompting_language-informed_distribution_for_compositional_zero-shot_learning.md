@@ -13,8 +13,12 @@ tags:
   - "Primitive Decomposition"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_pretraining/prompting_language-informed_distribution_for_compositional_zero-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompting Language-Informed Distribution for Compositional Zero-Shot Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_pretraining/prompting_language-informed_distribution_for_compositional_zero-shot_learning/](https://papernotes.org/ECCV2024/llm_pretraining/prompting_language-informed_distribution_for_compositional_zero-shot_learning/)  
 **会议**: ECCV 2024  
 **arXiv**: [2305.14428](https://arxiv.org/abs/2305.14428)  
 **代码**: [https://github.com/Cogito2012/PLID](https://github.com/Cogito2012/PLID)  

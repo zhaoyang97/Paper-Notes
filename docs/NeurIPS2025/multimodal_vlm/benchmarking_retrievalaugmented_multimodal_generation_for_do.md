@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/benchmarking_retrievalaugmented_multimodal_generation_for_do/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Retrieval-Augmented Multimodal Generation for Document Question Answering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/benchmarking_retrievalaugmented_multimodal_generation_for_do/](https://papernotes.org/NeurIPS2025/multimodal_vlm/benchmarking_retrievalaugmented_multimodal_generation_for_do/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16470](https://arxiv.org/abs/2505.16470)  
 **代码**: [https://github.com/MMDocRAG/MMDocRAG](https://github.com/MMDocRAG/MMDocRAG)  

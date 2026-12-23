@@ -13,8 +13,12 @@ tags:
   - "GGX SVBRDF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/differentiable_adaptive_4d_structured_illumination_for_joint_capture_of_shape_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Adaptive 4D Structured Illumination for Joint Capture of Shape and Reflectance
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/differentiable_adaptive_4d_structured_illumination_for_joint_capture_of_shape_an/](https://papernotes.org/CVPR2026/depth_stereo/differentiable_adaptive_4d_structured_illumination_for_joint_capture_of_shape_an/)  
 **会议**: CVPR2026  
 **arXiv**: [2605.06214](https://arxiv.org/abs/2605.06214)  
 **代码**: 待确认  

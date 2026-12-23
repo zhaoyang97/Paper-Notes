@@ -13,8 +13,12 @@ tags:
   - "同比增长率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/simulation-augmented_multi-step_split_conformal_prediction_for_aggregated_foreca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simulation-Augmented Multi-Step Split Conformal Prediction for Aggregated Forecasts
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/simulation-augmented_multi-step_split_conformal_prediction_for_aggregated_foreca/](https://papernotes.org/ICML2026/time_series/simulation-augmented_multi-step_split_conformal_prediction_for_aggregated_foreca/)  
 **会议**: ICML2026  
 **arXiv**: [2606.16356](https://arxiv.org/abs/2606.16356)  
 **代码**: 待确认  

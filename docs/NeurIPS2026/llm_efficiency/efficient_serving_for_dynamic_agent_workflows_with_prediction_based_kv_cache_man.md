@@ -13,8 +13,12 @@ tags:
   - "预取机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Serving for Dynamic Agent Workflows with Prediction-based KV-Cache Management
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/](https://papernotes.org/NeurIPS2026/llm_efficiency/efficient_serving_for_dynamic_agent_workflows_with_prediction_based_kv_cache_man/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06472](https://arxiv.org/abs/2605.06472)  
 **领域**: LLM效率  

@@ -13,8 +13,12 @@ tags:
   - "选择性梯度损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/sogs_second-order_anchor_for_advanced_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOGS: Second-Order Anchor for Advanced 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/sogs_second-order_anchor_for_advanced_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/sogs_second-order_anchor_for_advanced_3d_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.07476](https://arxiv.org/abs/2503.07476)  
 **代码**: 无  

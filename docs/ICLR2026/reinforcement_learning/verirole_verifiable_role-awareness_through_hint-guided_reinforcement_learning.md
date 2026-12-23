@@ -13,8 +13,12 @@ tags:
   - "role-awareness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/verirole_verifiable_role-awareness_through_hint-guided_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VeriRole: Verifiable Role-Awareness through Hint-Guided Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/verirole_verifiable_role-awareness_through_hint-guided_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/verirole_verifiable_role-awareness_through_hint-guided_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lW7kMpMj9K](https://openreview.net/forum?id=lW7kMpMj9K)  
 **代码**: https://github.com/FrontierLabs/VeriRole  

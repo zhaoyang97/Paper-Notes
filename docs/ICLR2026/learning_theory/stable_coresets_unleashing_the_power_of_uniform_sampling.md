@@ -14,8 +14,12 @@ tags:
   - "VC 维"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/stable_coresets_unleashing_the_power_of_uniform_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Coresets: Unleashing the Power of Uniform Sampling
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/stable_coresets_unleashing_the_power_of_uniform_sampling/](https://papernotes.org/ICLR2026/learning_theory/stable_coresets_unleashing_the_power_of_uniform_sampling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sOpAa8iR0A](https://openreview.net/forum?id=sOpAa8iR0A)  
 **代码**: https://github.com/amircarmel-lab/StableCoresets  

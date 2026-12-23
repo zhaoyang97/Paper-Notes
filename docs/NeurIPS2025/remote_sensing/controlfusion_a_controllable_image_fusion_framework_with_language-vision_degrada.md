@@ -13,8 +13,12 @@ tags:
   - "可控融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/controlfusion_a_controllable_image_fusion_framework_with_language-vision_degrada/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ControlFusion: A Controllable Image Fusion Framework with Language-Vision Degradation Prompts
 
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/controlfusion_a_controllable_image_fusion_framework_with_language-vision_degrada/](https://papernotes.org/NeurIPS2025/remote_sensing/controlfusion_a_controllable_image_fusion_framework_with_language-vision_degrada/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.23356](https://arxiv.org/abs/2503.23356)  
 **代码**: [https://github.com/Linfeng-Tang/ControlFusion](https://github.com/Linfeng-Tang/ControlFusion)  

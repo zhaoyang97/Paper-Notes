@@ -13,8 +13,12 @@ tags:
   - "主成分梯度下降"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/sampling_innovation-based_adaptive_compressive_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sampling Innovation-Based Adaptive Compressive Sensing
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/sampling_innovation-based_adaptive_compressive_sensing/](https://papernotes.org/CVPR2025/model_compression/sampling_innovation-based_adaptive_compressive_sensing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.13241](https://arxiv.org/abs/2503.13241)  
 **代码**: [GitHub](https://github.com/giant-pandada/SIB-ACS_CVPR2025)  

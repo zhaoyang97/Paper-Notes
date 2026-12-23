@@ -13,8 +13,12 @@ tags:
   - "记忆模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/onlinesplatter_pose-free_online_3d_reconstruction_for_free-moving_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OnlineSplatter: Pose-Free Online 3D Reconstruction for Free-Moving Objects
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/onlinesplatter_pose-free_online_3d_reconstruction_for_free-moving_objects/](https://papernotes.org/NeurIPS2025/3d_reconstruction/onlinesplatter_pose-free_online_3d_reconstruction_for_free-moving_objects/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.20605](https://arxiv.org/abs/2510.20605)  
 **代码**: [https://markhh.com/OnlineSplatter](https://markhh.com/OnlineSplatter)  

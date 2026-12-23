@@ -13,8 +13,12 @@ tags:
   - "负标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/synthesizing_near-boundary_ood_samples_for_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthesizing Near-Boundary OOD Samples for Out-of-Distribution Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/synthesizing_near-boundary_ood_samples_for_out-of-distribution_detection/](https://papernotes.org/ICCV2025/image_generation/synthesizing_near-boundary_ood_samples_for_out-of-distribution_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.10225](https://arxiv.org/abs/2507.10225)  
 **代码**: [https://github.com/Jarvisgivemeasuit/SynOOD](https://github.com/Jarvisgivemeasuit/SynOOD)  

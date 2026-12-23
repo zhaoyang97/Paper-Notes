@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HEDP: A Hybrid Energy-Distance Prompt-based Framework for Domain Incremental Learning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/](https://papernotes.org/ICML2026/llm_safety/hedp_a_hybrid_energy-distance_prompt-based_framework_for_domain_incremental_lear/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05776](https://arxiv.org/abs/2605.05776)  
 **代码**: 有 (论文末附公开仓库)  

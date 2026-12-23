@@ -13,8 +13,12 @@ tags:
   - "潜在状态估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/urban_incident_prediction_with_graph_neural_networks_integrating_government_rati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Urban Incident Prediction with Graph Neural Networks: Integrating Government Ratings and Crowdsourced Reports
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/urban_incident_prediction_with_graph_neural_networks_integrating_government_rati/](https://papernotes.org/AAAI2026/time_series/urban_incident_prediction_with_graph_neural_networks_integrating_government_rati/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.08740](https://arxiv.org/abs/2506.08740)  
 **代码**: [GitHub](https://github.com/sidhikabalachandar/nyc_urban_incident_model)  

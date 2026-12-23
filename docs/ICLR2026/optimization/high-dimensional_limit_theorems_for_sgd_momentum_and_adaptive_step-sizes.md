@@ -14,8 +14,12 @@ tags:
   - "单指标模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/high-dimensional_limit_theorems_for_sgd_momentum_and_adaptive_step-sizes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-dimensional limit theorems for SGD: Momentum and Adaptive Step-sizes
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/high-dimensional_limit_theorems_for_sgd_momentum_and_adaptive_step-sizes/](https://papernotes.org/ICLR2026/optimization/high-dimensional_limit_theorems_for_sgd_momentum_and_adaptive_step-sizes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5OJLOwwXV4](https://openreview.net/forum?id=5OJLOwwXV4)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "VGGT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArchSym: Detecting 3D-Grounded Architectural Symmetries in the Wild
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/](https://papernotes.org/CVPR2026/3d_understanding/archsym_detecting_3d-grounded_architectural_symmetries_in_the_wild/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_ArchSym_Detecting_3D-Grounded_Architectural_Symmetries_in_the_Wild_CVPR_2026_paper.html)  
 **代码**: 无  

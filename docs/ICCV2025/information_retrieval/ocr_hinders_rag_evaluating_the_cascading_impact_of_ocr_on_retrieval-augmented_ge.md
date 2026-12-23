@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/information_retrieval/ocr_hinders_rag_evaluating_the_cascading_impact_of_ocr_on_retrieval-augmented_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OCR Hinders RAG: Evaluating the Cascading Impact of OCR on Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/information_retrieval/ocr_hinders_rag_evaluating_the_cascading_impact_of_ocr_on_retrieval-augmented_ge/](https://papernotes.org/ICCV2025/information_retrieval/ocr_hinders_rag_evaluating_the_cascading_impact_of_ocr_on_retrieval-augmented_ge/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.02592](https://arxiv.org/abs/2412.02592)  
 **代码**: [GitHub](https://github.com/opendatalab/OHR-Bench)  

@@ -13,8 +13,12 @@ tags:
   - "guidance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/error_as_signal_stiffness-aware_diffusion_sampling_via_embedded_runge-kutta_guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Error as Signal: Stiffness-Aware Diffusion Sampling via Embedded Runge-Kutta Guidance
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/error_as_signal_stiffness-aware_diffusion_sampling_via_embedded_runge-kutta_guid/](https://papernotes.org/ICLR2026/image_generation/error_as_signal_stiffness-aware_diffusion_sampling_via_embedded_runge-kutta_guid/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.03692](https://arxiv.org/abs/2603.03692)  
 **代码**: [mlvlab/ERK-Guid](https://github.com/mlvlab/ERK-Guid)  

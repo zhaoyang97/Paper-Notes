@@ -13,8 +13,12 @@ tags:
   - "有限样本保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/conformal_robustness_control_a_new_strategy_for_robust_decision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Robustness Control: A New Strategy for Robust Decision
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/conformal_robustness_control_a_new_strategy_for_robust_decision/](https://papernotes.org/ICLR2026/optimization/conformal_robustness_control_a_new_strategy_for_robust_decision/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bt4Ahpemmi](https://openreview.net/forum?id=bt4Ahpemmi)  
 **代码**: 待确认  

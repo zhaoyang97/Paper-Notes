@@ -13,8 +13,12 @@ tags:
   - "自监督光照对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/relightanyone_a_generalized_relightable_3d_gaussian_head_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RelightAnyone: A Generalized Relightable 3D Gaussian Head Model
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/relightanyone_a_generalized_relightable_3d_gaussian_head_model/](https://papernotes.org/CVPR2026/human_understanding/relightanyone_a_generalized_relightable_3d_gaussian_head_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_RelightAnyone_A_Generalized_Relightable_3D_Gaussian_Head_Model_CVPR_2026_paper.html)  
 **代码**: 待确认  

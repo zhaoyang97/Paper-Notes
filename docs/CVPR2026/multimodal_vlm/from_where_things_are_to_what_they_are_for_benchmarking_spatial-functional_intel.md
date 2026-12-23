@@ -13,8 +13,12 @@ tags:
   - "知识接地推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/from_where_things_are_to_what_they_are_for_benchmarking_spatial-functional_intel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Where Things Are to What They Are For: Benchmarking Spatial–Functional Intelligence in Multimodal LLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/from_where_things_are_to_what_they_are_for_benchmarking_spatial-functional_intel/](https://papernotes.org/CVPR2026/multimodal_vlm/from_where_things_are_to_what_they_are_for_benchmarking_spatial-functional_intel/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.02130](https://arxiv.org/abs/2605.02130)  
 **代码**: 有（项目主页 SFI-Bench，Apple × Mila × NYU）  

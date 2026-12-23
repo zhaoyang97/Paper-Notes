@@ -13,8 +13,12 @@ tags:
   - "Top-K 注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/adacluster_adaptive_query-key_clustering_for_sparse_attention_in_video_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaCluster: Adaptive Query-Key Clustering for Sparse Attention in Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/adacluster_adaptive_query-key_clustering_for_sparse_attention_in_video_generatio/](https://papernotes.org/CVPR2026/video_generation/adacluster_adaptive_query-key_clustering_for_sparse_attention_in_video_generatio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.18348](https://arxiv.org/abs/2604.18348)  
 **代码**: https://github.com/USTC-MLSys-Team/Adacluster (有)  

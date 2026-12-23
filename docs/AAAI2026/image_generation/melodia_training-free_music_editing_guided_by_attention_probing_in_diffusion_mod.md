@@ -13,8 +13,12 @@ tags:
   - "自注意力操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/melodia_training-free_music_editing_guided_by_attention_probing_in_diffusion_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Melodia: Training-Free Music Editing Guided by Attention Probing in Diffusion Models
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/melodia_training-free_music_editing_guided_by_attention_probing_in_diffusion_mod/](https://papernotes.org/AAAI2026/image_generation/melodia_training-free_music_editing_guided_by_attention_probing_in_diffusion_mod/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.08252](https://arxiv.org/abs/2511.08252)  
 **代码**: 无  

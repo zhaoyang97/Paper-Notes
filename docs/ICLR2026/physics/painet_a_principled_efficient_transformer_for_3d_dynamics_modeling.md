@@ -13,8 +13,12 @@ tags:
   - "多体系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAINET: A Principled Efficient Transformer for 3D Dynamics Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/](https://papernotes.org/ICLR2026/physics/painet_a_principled_efficient_transformer_for_3d_dynamics_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=haQ0QIor4J](https://openreview.net/forum?id=haQ0QIor4J)  
 **代码**: https://github.com/Icarus1411/PAINET  

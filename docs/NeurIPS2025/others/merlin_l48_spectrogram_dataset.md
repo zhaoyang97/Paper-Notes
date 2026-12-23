@@ -12,8 +12,12 @@ tags:
   - "生态先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/merlin_l48_spectrogram_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Merlin L48 Spectrogram Dataset
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/merlin_l48_spectrogram_dataset/](https://papernotes.org/NeurIPS2025/others/merlin_l48_spectrogram_dataset/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00252](https://arxiv.org/abs/2511.00252)  
 **代码**: [https://github.com/cvl-umass/l48-benchmarking](https://github.com/cvl-umass/l48-benchmarking)  

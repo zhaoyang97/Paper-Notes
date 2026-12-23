@@ -14,8 +14,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/floe_on-the-fly_moe_inference_on_memory-constrained_gpu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FloE: On-the-Fly MoE Inference on Memory-constrained GPU
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/floe_on-the-fly_moe_inference_on_memory-constrained_gpu/](https://papernotes.org/ICML2025/model_compression/floe_on-the-fly_moe_inference_on_memory-constrained_gpu/)  
 **会议**: ICML2025  
 **arXiv**: [2505.05950](https://arxiv.org/abs/2505.05950)  
 **代码**: 待确认  

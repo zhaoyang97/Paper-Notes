@@ -13,8 +13,12 @@ tags:
   - "激活约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/preventing_safety_drift_in_large_language_models_via_coupled_weight_and_activati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preventing Safety Drift in Large Language Models via Coupled Weight and Activation Constraints
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/preventing_safety_drift_in_large_language_models_via_coupled_weight_and_activati/](https://papernotes.org/ACL2026/llm_safety/preventing_safety_drift_in_large_language_models_via_coupled_weight_and_activati/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.12384](https://arxiv.org/abs/2604.12384)  
 **代码**: 无公开代码  

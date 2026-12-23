@@ -13,8 +13,12 @@ tags:
   - "NashConv"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/asymmetric_perturbation_in_solving_bilinear_saddle-point_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asymmetric Perturbation in Solving Bilinear Saddle-Point Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/asymmetric_perturbation_in_solving_bilinear_saddle-point_optimization/](https://papernotes.org/ICML2026/optimization/asymmetric_perturbation_in_solving_bilinear_saddle-point_optimization/)  
 **会议**: ICML2026  
 **arXiv**: [2506.05747](https://arxiv.org/abs/2506.05747)  
 **代码**: https://github.com/CyberAgentAILab/asymmetrically-perturbed-gda  

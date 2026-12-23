@@ -13,8 +13,12 @@ tags:
   - "语义层级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/skysense-vita_towards_universal_in-context_segmentation_of_multi-modal_remote_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkySense-VITA: Towards Universal In-context Segmentation of Multi-modal Remote Sensing Imagery
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/skysense-vita_towards_universal_in-context_segmentation_of_multi-modal_remote_se/](https://papernotes.org/CVPR2026/remote_sensing/skysense-vita_towards_universal_in-context_segmentation_of_multi-modal_remote_se/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.html)  
 **代码**: https://kang-wu.github.io/SkySense-VITA （项目页）  

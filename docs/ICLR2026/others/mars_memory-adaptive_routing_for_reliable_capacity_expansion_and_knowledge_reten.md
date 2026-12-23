@@ -12,8 +12,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/mars_memory-adaptive_routing_for_reliable_capacity_expansion_and_knowledge_reten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaRS: Memory-Adaptive Routing for Reliable Capacity Expansion and Knowledge Retention
 
+**网页版**: [https://papernotes.org/ICLR2026/others/mars_memory-adaptive_routing_for_reliable_capacity_expansion_and_knowledge_reten/](https://papernotes.org/ICLR2026/others/mars_memory-adaptive_routing_for_reliable_capacity_expansion_and_knowledge_reten/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GGrLeik2qo](https://openreview.net/forum?id=GGrLeik2qo)  
 **代码**: 待确认  

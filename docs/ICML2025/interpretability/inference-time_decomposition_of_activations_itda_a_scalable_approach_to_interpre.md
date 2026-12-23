@@ -12,8 +12,12 @@ tags:
   - "表示相似性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/inference-time_decomposition_of_activations_itda_a_scalable_approach_to_interpre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Decomposition of Activations (ITDA): A Scalable Approach to Interpreting Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/inference-time_decomposition_of_activations_itda_a_scalable_approach_to_interpre/](https://papernotes.org/ICML2025/interpretability/inference-time_decomposition_of_activations_itda_a_scalable_approach_to_interpre/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.17769](https://arxiv.org/abs/2505.17769)  
 **代码**: [github.com/pleask/itda](https://github.com/pleask/itda)  

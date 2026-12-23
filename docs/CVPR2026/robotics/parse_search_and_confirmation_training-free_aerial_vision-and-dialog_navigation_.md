@@ -13,8 +13,12 @@ tags:
   - "空间记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/parse_search_and_confirmation_training-free_aerial_vision-and-dialog_navigation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parse, Search, and Confirmation: Training-Free Aerial Vision-and-Dialog Navigation with Chain-of-Thought Reasoning and Structured Spatial Memory
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/parse_search_and_confirmation_training-free_aerial_vision-and-dialog_navigation_/](https://papernotes.org/CVPR2026/robotics/parse_search_and_confirmation_training-free_aerial_vision-and-dialog_navigation_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Parse_Search_and_Confirmation_Training-Free_Aerial_Vision-and-Dialog_Navigation_with_Chain-of-Thought_CVPR_2026_paper.html)  
 **代码**: https://github.com/QY6616/PSC-AVDN （待开源）  

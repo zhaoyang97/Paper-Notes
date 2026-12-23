@@ -18,8 +18,12 @@ tags:
 - 分位数预测
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/tempopfn_synthetic_pre_training_of_linear_rnns_for_zero_shot_time_series_forecas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TempoPFN: Synthetic Pre-training of Linear RNNs for Zero-shot Time Series Forecasting
 
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/tempopfn_synthetic_pre_training_of_linear_rnns_for_zero_shot_time_series_forecas/](https://papernotes.org/NeurIPS2026/time_series/tempopfn_synthetic_pre_training_of_linear_rnns_for_zero_shot_time_series_forecas/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.25502](https://arxiv.org/abs/2510.25502)  
 **代码**: [https://github.com/automl/TempoPFN](https://github.com/automl/TempoPFN)  

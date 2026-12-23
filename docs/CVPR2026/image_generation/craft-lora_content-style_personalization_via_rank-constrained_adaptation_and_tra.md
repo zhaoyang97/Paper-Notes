@@ -13,8 +13,12 @@ tags:
   - "低秩约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/craft-lora_content-style_personalization_via_rank-constrained_adaptation_and_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRAFT-LoRA: Content-Style Personalization via Rank-Constrained Adaptation and Training-Free Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/craft-lora_content-style_personalization_via_rank-constrained_adaptation_and_tra/](https://papernotes.org/CVPR2026/image_generation/craft-lora_content-style_personalization_via_rank-constrained_adaptation_and_tra/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_CRAFT-LoRA_Content-Style_Personalization_via_Rank-Constrained_Adaptation_and_Training-Free_Fusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/Skylanding/CraftLoRA （有）  

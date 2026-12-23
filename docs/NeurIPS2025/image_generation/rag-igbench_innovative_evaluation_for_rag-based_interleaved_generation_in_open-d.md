@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/rag-igbench_innovative_evaluation_for_rag-based_interleaved_generation_in_open-d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAG-IGBench: Innovative Evaluation for RAG-based Interleaved Generation in Open-domain Question Answering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/rag-igbench_innovative_evaluation_for_rag-based_interleaved_generation_in_open-d/](https://papernotes.org/NeurIPS2025/image_generation/rag-igbench_innovative_evaluation_for_rag-based_interleaved_generation_in_open-d/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.05119](https://arxiv.org/abs/2512.05119)  
 **代码**: [https://github.com/USTC-StarTeam/RAG-IGBench](https://github.com/USTC-StarTeam/RAG-IGBench)  

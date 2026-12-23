@@ -13,8 +13,12 @@ tags:
   - "语义偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/vanish_into_thin_air_cross-prompt_universal_adversarial_attacks_for_sam2/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vanish into Thin Air: Cross-prompt Universal Adversarial Attacks for SAM2
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/vanish_into_thin_air_cross-prompt_universal_adversarial_attacks_for_sam2/](https://papernotes.org/NeurIPS2025/segmentation/vanish_into_thin_air_cross-prompt_universal_adversarial_attacks_for_sam2/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24195](https://arxiv.org/abs/2510.24195)  
 **代码**: [GitHub](https://github.com/CGCL-codes/UAP-SAM2)  

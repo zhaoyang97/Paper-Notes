@@ -13,8 +13,12 @@ tags:
   - "模型安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/distil_data-free_inversion_of_suspicious_trojan_inputs_via_latent_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISTIL: Data-Free Inversion of Suspicious Trojan Inputs via Latent Diffusion
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/distil_data-free_inversion_of_suspicious_trojan_inputs_via_latent_diffusion/](https://papernotes.org/ICCV2025/object_detection/distil_data-free_inversion_of_suspicious_trojan_inputs_via_latent_diffusion/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22813](https://arxiv.org/abs/2507.22813)  
 **代码**: [https://github.com/AdaptiveMotorControlLab/DISTIL](https://github.com/AdaptiveMotorControlLab/DISTIL)  

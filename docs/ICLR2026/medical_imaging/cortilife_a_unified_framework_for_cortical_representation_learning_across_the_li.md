@@ -13,8 +13,12 @@ tags:
   - "元数据提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/cortilife_a_unified_framework_for_cortical_representation_learning_across_the_li/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CortiLife: A Unified Framework for Cortical Representation Learning across the Lifespan
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/cortilife_a_unified_framework_for_cortical_representation_learning_across_the_li/](https://papernotes.org/ICLR2026/medical_imaging/cortilife_a_unified_framework_for_cortical_representation_learning_across_the_li/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aHFqIC86Ya](https://openreview.net/forum?id=aHFqIC86Ya)  
 **代码**: 待确认  

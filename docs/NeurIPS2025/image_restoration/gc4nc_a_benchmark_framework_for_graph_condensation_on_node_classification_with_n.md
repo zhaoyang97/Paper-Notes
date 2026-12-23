@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/gc4nc_a_benchmark_framework_for_graph_condensation_on_node_classification_with_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GC4NC: A Benchmark Framework for Graph Condensation on Node Classification with New Insights
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/gc4nc_a_benchmark_framework_for_graph_condensation_on_node_classification_with_n/](https://papernotes.org/NeurIPS2025/image_restoration/gc4nc_a_benchmark_framework_for_graph_condensation_on_node_classification_with_n/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2406.16715](https://arxiv.org/abs/2406.16715)  
 **代码**: [https://github.com/Emory-Melody/GraphSlim](https://github.com/Emory-Melody/GraphSlim)  

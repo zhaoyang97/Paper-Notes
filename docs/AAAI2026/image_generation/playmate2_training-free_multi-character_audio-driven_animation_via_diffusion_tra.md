@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/playmate2_training-free_multi-character_audio-driven_animation_via_diffusion_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Playmate2: Training-Free Multi-Character Audio-Driven Animation via Diffusion Transformer with Reward Feedback
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/playmate2_training-free_multi-character_audio-driven_animation_via_diffusion_tra/](https://papernotes.org/AAAI2026/image_generation/playmate2_training-free_multi-character_audio-driven_animation_via_diffusion_tra/)  
 **会议**: AAAI 2026  
 **arXiv**: [2510.12089](https://arxiv.org/abs/2510.12089)  
 **代码**: [https://playmate111.github.io/Playmate2/](https://playmate111.github.io/Playmate2/)  

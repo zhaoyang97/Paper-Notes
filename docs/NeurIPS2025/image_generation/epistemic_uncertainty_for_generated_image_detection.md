@@ -13,8 +13,12 @@ tags:
   - "分布外检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/epistemic_uncertainty_for_generated_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Epistemic Uncertainty for Generated Image Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/epistemic_uncertainty_for_generated_image_detection/](https://papernotes.org/NeurIPS2025/image_generation/epistemic_uncertainty_for_generated_image_detection/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.05897](https://arxiv.org/abs/2412.05897)  
 **代码**: [tmlr-group/WePe](https://github.com/tmlr-group/WePe)  

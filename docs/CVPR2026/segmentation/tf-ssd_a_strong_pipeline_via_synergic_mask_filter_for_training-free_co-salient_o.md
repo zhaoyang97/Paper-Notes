@@ -13,8 +13,12 @@ tags:
   - "掩码筛选"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/tf-ssd_a_strong_pipeline_via_synergic_mask_filter_for_training-free_co-salient_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TF-SSD: A Strong Pipeline via Synergic Mask Filter for Training-free Co-salient Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/tf-ssd_a_strong_pipeline_via_synergic_mask_filter_for_training-free_co-salient_o/](https://papernotes.org/CVPR2026/segmentation/tf-ssd_a_strong_pipeline_via_synergic_mask_filter_for_training-free_co-salient_o/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_TF-SSD_A_Strong_Pipeline_via_Synergic_Mask_Filter_for_Training-free_CVPR_2026_paper.html)  
 **代码**: https://github.com/hzz-yy/TF-SSD  

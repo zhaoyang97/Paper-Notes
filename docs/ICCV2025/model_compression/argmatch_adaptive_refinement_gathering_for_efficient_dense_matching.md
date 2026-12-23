@@ -13,8 +13,12 @@ tags:
   - "高效特征匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/argmatch_adaptive_refinement_gathering_for_efficient_dense_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARGMatch: Adaptive Refinement Gathering for Efficient Dense Matching
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/argmatch_adaptive_refinement_gathering_for_efficient_dense_matching/](https://papernotes.org/ICCV2025/model_compression/argmatch_adaptive_refinement_gathering_for_efficient_dense_matching/)  
 **会议**: ICCV 2025  
 **代码**: [https://github.com/ACuOoOoO/argmatch](https://github.com/ACuOoOoO/argmatch)  
 **领域**: 模型压缩  

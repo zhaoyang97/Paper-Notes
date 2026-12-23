@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/omnidiff_a_comprehensive_benchmark_for_fine-grained_image_difference_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniDiff: A Comprehensive Benchmark for Fine-grained Image Difference Captioning
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/omnidiff_a_comprehensive_benchmark_for_fine-grained_image_difference_captioning/](https://papernotes.org/ICCV2025/llm_evaluation/omnidiff_a_comprehensive_benchmark_for_fine-grained_image_difference_captioning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.11093](https://arxiv.org/abs/2503.11093)  
 **代码**: [yuan-liu-omnidiff.github.io](https://yuan-liu-omnidiff.github.io)  

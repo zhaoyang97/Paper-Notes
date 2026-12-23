@@ -13,8 +13,12 @@ tags:
   - "视频问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/an_empirical_study_on_how_video-llms_answer_video_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Study on How Video-LLMs Answer Video Questions
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/an_empirical_study_on_how_video-llms_answer_video_questions/](https://papernotes.org/CVPR2026/video_understanding/an_empirical_study_on_how_video-llms_answer_video_questions/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gou_An_Empirical_Study_on_How_Video-LLMs_Answer_Video_Questions_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "有界周长"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/matroid_algorithms_under_size-sensitive_independence_oracles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matroid Algorithms Under Size-Sensitive Independence Oracles
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/matroid_algorithms_under_size-sensitive_independence_oracles/](https://papernotes.org/ICML2026/learning_theory/matroid_algorithms_under_size-sensitive_independence_oracles/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.00201](https://arxiv.org/abs/2605.00201)  
 **代码**: 无（理论论文）  

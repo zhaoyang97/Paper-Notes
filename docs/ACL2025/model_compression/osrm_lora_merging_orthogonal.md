@@ -13,8 +13,12 @@ tags:
   - "task interference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/osrm_lora_merging_orthogonal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unraveling LoRA Interference: Orthogonal Subspaces for Robust Model Merging
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/osrm_lora_merging_orthogonal/](https://papernotes.org/ACL2025/model_compression/osrm_lora_merging_orthogonal/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.22934](https://arxiv.org/abs/2505.22934)  
 **代码**: 无  

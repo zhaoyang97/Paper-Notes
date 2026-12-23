@@ -13,8 +13,12 @@ tags:
   - "高动态范围"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ae2vid_event-based_video_reconstruction_via_aperture_modulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AE2VID: Event-based Video Reconstruction via Aperture Modulation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ae2vid_event-based_video_reconstruction_via_aperture_modulation/](https://papernotes.org/CVPR2026/image_generation/ae2vid_event-based_video_reconstruction_via_aperture_modulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_AE2VID_Event-based_Video_Reconstruction_via_Aperture_Modulation_CVPR_2026_paper.html)  
 **代码**: https://github.com/a1henu/AE2VID/ （有，待开源）  

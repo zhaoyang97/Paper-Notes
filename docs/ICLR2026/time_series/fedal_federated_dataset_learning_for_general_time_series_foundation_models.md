@@ -13,8 +13,12 @@ tags:
   - "Cross-domain Generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/fedal_federated_dataset_learning_for_general_time_series_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FeDaL: Federated Dataset Learning for General Time Series Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/fedal_federated_dataset_learning_for_general_time_series_foundation_models/](https://papernotes.org/ICLR2026/time_series/fedal_federated_dataset_learning_for_general_time_series_foundation_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.04045](https://arxiv.org/abs/2508.04045)  
 **代码**: [GitHub](https://github.com/shengchaochen82/FeDaL)  

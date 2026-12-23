@@ -13,8 +13,12 @@ tags:
   - "贪心策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/are_greedy_task_orderings_better_than_random_in_continual_linear_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Greedy Task Orderings Better Than Random in Continual Linear Regression?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/are_greedy_task_orderings_better_than_random_in_continual_linear_regression/](https://papernotes.org/NeurIPS2025/interpretability/are_greedy_task_orderings_better_than_random_in_continual_linear_regression/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19941](https://arxiv.org/abs/2510.19941)  
 **代码**: 无  

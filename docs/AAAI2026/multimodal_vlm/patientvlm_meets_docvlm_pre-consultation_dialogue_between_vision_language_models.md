@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/patientvlm_meets_docvlm_pre-consultation_dialogue_between_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PatientVLM Meets DocVLM: Pre-Consultation Dialogue Between Vision-Language Models for Efficient Diagnosis
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/patientvlm_meets_docvlm_pre-consultation_dialogue_between_vision_language_models/](https://papernotes.org/AAAI2026/multimodal_vlm/patientvlm_meets_docvlm_pre-consultation_dialogue_between_vision_language_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.10945](https://arxiv.org/abs/2601.10945)  
 **代码**: [https://vl2g.github.io/projects/pcdf](https://vl2g.github.io/projects/pcdf)  

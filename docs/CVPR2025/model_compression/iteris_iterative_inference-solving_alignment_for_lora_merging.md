@@ -13,8 +13,12 @@ tags:
   - "多概念定制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/iteris_iterative_inference-solving_alignment_for_lora_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IterIS: Iterative Inference-Solving Alignment for LoRA Merging
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/iteris_iterative_inference-solving_alignment_for_lora_merging/](https://papernotes.org/CVPR2025/model_compression/iteris_iterative_inference-solving_alignment_for_lora_merging/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15231](https://arxiv.org/abs/2411.15231)  
 **代码**: [https://github.com/HKUST-LongGroup/IterIS-merging](https://github.com/HKUST-LongGroup/IterIS-merging)  

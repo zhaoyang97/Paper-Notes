@@ -13,8 +13,12 @@ tags:
   - "自动架构搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/hiap_a_multi-granular_stochastic_auto-pruning_framework_for_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiAP: A Multi-Granular Stochastic Auto-Pruning Framework for Vision Transformers
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/hiap_a_multi-granular_stochastic_auto-pruning_framework_for_vision_transformers/](https://papernotes.org/CVPR2025/model_compression/hiap_a_multi-granular_stochastic_auto-pruning_framework_for_vision_transformers/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12222](https://arxiv.org/abs/2603.12222)  
 **代码**: 待确认  

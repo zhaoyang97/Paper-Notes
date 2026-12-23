@@ -13,8 +13,12 @@ tags:
   - "规则约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/teaching_llm_to_be_persuasive_reward-enhanced_policy_optimization_for_alignment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching LLM to be Persuasive: Reward-Enhanced Policy Optimization for Alignment from Heterogeneous Rewards
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/teaching_llm_to_be_persuasive_reward-enhanced_policy_optimization_for_alignment_/](https://papernotes.org/ACL2026/llm_alignment/teaching_llm_to_be_persuasive_reward-enhanced_policy_optimization_for_alignment_/)  
 **会议**: ACL2026  
 **arXiv**: [2510.04214](https://arxiv.org/abs/2510.04214)  
 **代码**: 无  

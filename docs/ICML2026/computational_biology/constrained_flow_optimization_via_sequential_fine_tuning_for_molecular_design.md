@@ -13,8 +13,12 @@ tags:
   - "KL 正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/constrained_flow_optimization_via_sequential_fine_tuning_for_molecular_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Flow Optimization via Sequential Fine-Tuning for Molecular Design
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/constrained_flow_optimization_via_sequential_fine_tuning_for_molecular_design/](https://papernotes.org/ICML2026/computational_biology/constrained_flow_optimization_via_sequential_fine_tuning_for_molecular_design/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30610](https://arxiv.org/abs/2605.30610)  
 **代码**: 待确认  

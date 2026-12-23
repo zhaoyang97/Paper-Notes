@@ -14,8 +14,12 @@ tags:
   - "PIADv2 dataset"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/great_geometry-intention_collaborative_inference_for_open-vocabulary_3d_object_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GREAT: Geometry-Intention Collaborative Inference for Open-Vocabulary 3D Object Affordance Grounding
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/great_geometry-intention_collaborative_inference_for_open-vocabulary_3d_object_a/](https://papernotes.org/CVPR2025/3d_understanding/great_geometry-intention_collaborative_inference_for_open-vocabulary_3d_object_a/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19626](https://arxiv.org/abs/2411.19626)  
 **代码**: [项目页面](https://yawen-shao.github.io/GREAT/)  

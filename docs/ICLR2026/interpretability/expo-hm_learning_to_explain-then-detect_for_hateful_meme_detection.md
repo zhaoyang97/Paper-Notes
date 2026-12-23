@@ -13,8 +13,12 @@ tags:
   - "条件决策熵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/expo-hm_learning_to_explain-then-detect_for_hateful_meme_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExPO-HM: Learning to Explain-then-Detect for Hateful Meme Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/expo-hm_learning_to_explain-then-detect_for_hateful_meme_detection/](https://papernotes.org/ICLR2026/interpretability/expo-hm_learning_to_explain-then-detect_for_hateful_meme_detection/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.08630](https://arxiv.org/abs/2510.08630)  
 **代码**: [GitHub](https://github.com/JingbiaoMei/ExPO-HM)  

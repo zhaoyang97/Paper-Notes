@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/](https://papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.24885](https://arxiv.org/abs/2608.24885)  
 **OpenReview**: [https://openreview.net/forum?id=7J91hd103b](https://openreview.net/forum?id=7J91hd103b)  

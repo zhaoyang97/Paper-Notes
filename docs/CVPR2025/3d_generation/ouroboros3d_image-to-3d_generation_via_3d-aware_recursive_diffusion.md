@@ -13,8 +13,12 @@ tags:
   - "联合训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/ouroboros3d_image-to-3d_generation_via_3d-aware_recursive_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ouroboros3D: Image-to-3D Generation via 3D-aware Recursive Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/ouroboros3d_image-to-3d_generation_via_3d-aware_recursive_diffusion/](https://papernotes.org/CVPR2025/3d_generation/ouroboros3d_image-to-3d_generation_via_3d-aware_recursive_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.03184](https://arxiv.org/abs/2406.03184)  
 **代码**: [项目页面](https://costwen.github.io/Ouroboros3D/)  

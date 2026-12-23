@@ -13,8 +13,12 @@ tags:
   - "强化学习推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/computational_biology/aroma_augmented_reasoning_over_a_multimodal_architecture_for_virtual_cell_geneti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AROMA: Augmented Reasoning Over a Multimodal Architecture for Virtual Cell Genetic Perturbation Modeling
 
+**网页版**: [https://papernotes.org/ACL2026/computational_biology/aroma_augmented_reasoning_over_a_multimodal_architecture_for_virtual_cell_geneti/](https://papernotes.org/ACL2026/computational_biology/aroma_augmented_reasoning_over_a_multimodal_architecture_for_virtual_cell_geneti/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.20263](https://arxiv.org/abs/2604.20263)  
 **代码**: [github](https://github.com/blazerye/AROMA)  

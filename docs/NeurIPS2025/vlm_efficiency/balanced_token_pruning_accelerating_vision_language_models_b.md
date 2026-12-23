@@ -13,8 +13,12 @@ tags:
   - "LVLM推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_efficiency/balanced_token_pruning_accelerating_vision_language_models_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balanced Token Pruning: Accelerating Vision Language Models Beyond Local Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_efficiency/balanced_token_pruning_accelerating_vision_language_models_b/](https://papernotes.org/NeurIPS2025/vlm_efficiency/balanced_token_pruning_accelerating_vision_language_models_b/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22038](https://arxiv.org/abs/2505.22038)  
 **代码**: [https://github.com/EmbodiedCity/NeurIPS2025-Balanced-Token-Pruning](https://github.com/EmbodiedCity/NeurIPS2025-Balanced-Token-Pruning)  

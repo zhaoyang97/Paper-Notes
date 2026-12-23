@@ -13,8 +13,12 @@ tags:
   - "evaluation benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/is_your_llm-based_multi-agent_a_reliable_real-world_planner_exploring_fraud_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Your LLM-Based Multi-Agent a Reliable Real-World Planner? Exploring Fraud Detection in Travel Planning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/is_your_llm-based_multi-agent_a_reliable_real-world_planner_exploring_fraud_dete/](https://papernotes.org/ICML2025/llm_agent/is_your_llm-based_multi-agent_a_reliable_real-world_planner_exploring_fraud_dete/)  
 **会议**: ICML 2025 (Workshop MAS)  
 **arXiv**: [2505.16557](https://arxiv.org/abs/2505.16557)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "快速适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/capturing_individual_human_preferences_with_reward_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capturing Individual Human Preferences with Reward Features
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/capturing_individual_human_preferences_with_reward_features/](https://papernotes.org/NeurIPS2025/llm_alignment/capturing_individual_human_preferences_with_reward_features/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.17338](https://arxiv.org/abs/2503.17338)  
 **代码**: 无  

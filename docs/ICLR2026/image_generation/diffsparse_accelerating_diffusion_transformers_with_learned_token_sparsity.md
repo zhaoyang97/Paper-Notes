@@ -13,8 +13,12 @@ tags:
   - "感知蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffsparse_accelerating_diffusion_transformers_with_learned_token_sparsity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffSparse: Accelerating Diffusion Transformers with Learned Token Sparsity
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffsparse_accelerating_diffusion_transformers_with_learned_token_sparsity/](https://papernotes.org/ICLR2026/image_generation/diffsparse_accelerating_diffusion_transformers_with_learned_token_sparsity/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=V3eUas3VCL](https://openreview.net/forum?id=V3eUas3VCL)  
 **代码**: 待确认  

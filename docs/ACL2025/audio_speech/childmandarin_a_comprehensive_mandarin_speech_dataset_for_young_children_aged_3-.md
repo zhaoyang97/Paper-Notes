@@ -7,7 +7,12 @@ tags:
   - "音频/语音"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/childmandarin_a_comprehensive_mandarin_speech_dataset_for_young_children_aged_3-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChildMandarin: A Comprehensive Mandarin Speech Dataset for Young Children Aged 3-5
+
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/childmandarin_a_comprehensive_mandarin_speech_dataset_for_young_children_aged_3-/](https://papernotes.org/ACL2025/audio_speech/childmandarin_a_comprehensive_mandarin_speech_dataset_for_young_children_aged_3-/)  
 
 ## 基本信息
 

@@ -13,8 +13,12 @@ tags:
   - "不均等影响"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/mitigating_disparate_impact_of_differentially_private_learning_through_bounded_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Disparate Impact of Differentially Private Learning through Bounded Adaptive Clipping
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/mitigating_disparate_impact_of_differentially_private_learning_through_bounded_a/](https://papernotes.org/NeurIPS2025/llm_safety/mitigating_disparate_impact_of_differentially_private_learning_through_bounded_a/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01396](https://arxiv.org/abs/2506.01396)  
 **代码**: 预计公开  

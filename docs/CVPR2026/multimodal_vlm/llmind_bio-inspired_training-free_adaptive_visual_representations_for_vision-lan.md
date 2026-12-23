@@ -13,8 +13,12 @@ tags:
   - "VQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/llmind_bio-inspired_training-free_adaptive_visual_representations_for_vision-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMind: Bio-inspired Training-free Adaptive Visual Representations for Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/llmind_bio-inspired_training-free_adaptive_visual_representations_for_vision-lan/](https://papernotes.org/CVPR2026/multimodal_vlm/llmind_bio-inspired_training-free_adaptive_visual_representations_for_vision-lan/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.14882](https://arxiv.org/abs/2603.14882)  
 **代码**: [https://empactlab.github.io/LLMind-CVPR-2026/](https://empactlab.github.io/LLMind-CVPR-2026/)  

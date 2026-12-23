@@ -13,8 +13,12 @@ tags:
   - "影响分数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/explaind_unifying_model_data_and_training_attribution_to_study_model_behavior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExPLAIND: Unifying Model, Data, and Training Attribution to Study Model Behavior
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/explaind_unifying_model_data_and_training_attribution_to_study_model_behavior/](https://papernotes.org/ICML2026/interpretability/explaind_unifying_model_data_and_training_attribution_to_study_model_behavior/)  
 **会议**: ICML2026  
 **arXiv**: [2505.20076](https://arxiv.org/abs/2505.20076)  
 **代码**: https://github.com/mainlp/explaind  

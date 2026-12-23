@@ -13,8 +13,12 @@ tags:
   - "多语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDIT-Bench: Evaluating LLM Abilities to Perform Real-World Instructed Code Edits
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits/](https://papernotes.org/ICLR2026/code_intelligence/edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FtL9eEmU6v](https://openreview.net/forum?id=FtL9eEmU6v)  
 **代码**: [https://github.com/waynchi/editbench](https://github.com/waynchi/editbench)（Leaderboard: [https://waynechi.com/edit-bench/](https://waynechi.com/edit-bench/)）  

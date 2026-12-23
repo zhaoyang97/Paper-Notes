@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedGRPO: Privately Optimizing Foundation Models with Group-Relative Rewards from Domain Clients
 
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_/](https://papernotes.org/AAAI2026/self_supervised/fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2602.12014](https://arxiv.org/abs/2602.12014)  
 **代码**: [https://github.com/Liar-Mask/FedGRPO](https://github.com/Liar-Mask/FedGRPO)  

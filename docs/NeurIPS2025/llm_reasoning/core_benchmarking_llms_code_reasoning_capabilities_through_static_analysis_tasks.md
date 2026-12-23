@@ -14,8 +14,12 @@ tags:
   - "information flow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/core_benchmarking_llms_code_reasoning_capabilities_through_static_analysis_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoRe: Benchmarking LLMs' Code Reasoning Capabilities through Static Analysis Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/core_benchmarking_llms_code_reasoning_capabilities_through_static_analysis_tasks/](https://papernotes.org/NeurIPS2025/llm_reasoning/core_benchmarking_llms_code_reasoning_capabilities_through_static_analysis_tasks/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2507.05269](https://arxiv.org/abs/2507.05269)  
 **代码**: [corebench.github.io](https://corebench.github.io/) (Apache-2.0)  

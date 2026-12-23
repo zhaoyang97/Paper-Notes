@@ -13,8 +13,12 @@ tags:
   - "低秩投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llm_braces_straightening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Braces: Straightening Out LLM Predictions with Relevant Sub-Updates
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llm_braces_straightening/](https://papernotes.org/ACL2025/llm_nlp/llm_braces_straightening/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.16334](https://arxiv.org/abs/2503.16334)  
 **领域**: LLM NLP / 模型可解释性与参数高效微调  

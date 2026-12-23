@@ -13,8 +13,12 @@ tags:
   - "内存高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/optimization/zeroth-order_fine-tuning_of_llms_in_random_subspaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zeroth-Order Fine-Tuning of LLMs in Random Subspaces
 
+**网页版**: [https://papernotes.org/ICCV2025/optimization/zeroth-order_fine-tuning_of_llms_in_random_subspaces/](https://papernotes.org/ICCV2025/optimization/zeroth-order_fine-tuning_of_llms_in_random_subspaces/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.08989](https://arxiv.org/abs/2410.08989)  
 **代码**: [https://github.com/zimingyy/SubZero](https://github.com/zimingyy/SubZero)  

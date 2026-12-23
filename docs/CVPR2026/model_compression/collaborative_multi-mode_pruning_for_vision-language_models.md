@@ -13,8 +13,12 @@ tags:
   - "渐进式压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/collaborative_multi-mode_pruning_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative Multi-Mode Pruning for Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/collaborative_multi-mode_pruning_for_vision-language_models/](https://papernotes.org/CVPR2026/model_compression/collaborative_multi-mode_pruning_for_vision-language_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Collaborative_Multi-Mode_Pruning_for_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/Wuzimeng/CoMP.git  

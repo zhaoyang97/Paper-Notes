@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_semi-supervised_scalable_unified_framework_for_e-commerce_query_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSUF: A Semi-supervised Scalable Unified Framework for E-commerce Query Classification
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_semi-supervised_scalable_unified_framework_for_e-commerce_query_classification/](https://papernotes.org/ACL2025/llm_nlp/a_semi-supervised_scalable_unified_framework_for_e-commerce_query_classification/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.21049](https://arxiv.org/abs/2506.21049)  
 **代码**: 无  

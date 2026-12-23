@@ -13,8 +13,12 @@ tags:
   - "球谐函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-driven 3D Gaussian Splatting Active Mapping via Anisotropic Visibility Field
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/](https://papernotes.org/CVPR2026/robotics/uncertainty-driven_3d_gaussian_splatting_active_mapping_via_anisotropic_visibili/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.30342](https://arxiv.org/abs/2605.30342)  
 **代码**: 有项目主页（论文标注 Project page，URL 见原文）  

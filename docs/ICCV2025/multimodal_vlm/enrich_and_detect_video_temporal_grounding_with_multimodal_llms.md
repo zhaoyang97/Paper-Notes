@@ -13,8 +13,12 @@ tags:
   - "时序检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/enrich_and_detect_video_temporal_grounding_with_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enrich and Detect: Video Temporal Grounding with Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/enrich_and_detect_video_temporal_grounding_with_multimodal_llms/](https://papernotes.org/ICCV2025/multimodal_vlm/enrich_and_detect_video_temporal_grounding_with_multimodal_llms/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.17023](https://arxiv.org/abs/2510.17023)  
 **代码**: [项目页面](https://shramanpramanick.github.io/ED-VTG/)  

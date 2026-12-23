@@ -13,8 +13,12 @@ tags:
   - "动态秩分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/energy-structured_low-rank_adaptation_for_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy-Structured Low-Rank Adaptation for Continual Learning
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/energy-structured_low-rank_adaptation_for_continual_learning/](https://papernotes.org/ICML2026/model_compression/energy-structured_low-rank_adaptation_for_continual_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.27482](https://arxiv.org/abs/2605.27482)  
 **代码**: 暂未公开  

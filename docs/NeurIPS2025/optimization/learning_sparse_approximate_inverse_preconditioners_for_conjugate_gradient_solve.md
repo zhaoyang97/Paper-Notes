@@ -13,8 +13,12 @@ tags:
   - "稀疏近似逆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/learning_sparse_approximate_inverse_preconditioners_for_conjugate_gradient_solve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Sparse Approximate Inverse Preconditioners for Conjugate Gradient Solvers on GPUs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/learning_sparse_approximate_inverse_preconditioners_for_conjugate_gradient_solve/](https://papernotes.org/NeurIPS2025/optimization/learning_sparse_approximate_inverse_preconditioners_for_conjugate_gradient_solve/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.27517](https://arxiv.org/abs/2510.27517)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "收敛分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/arbitrary-order_block_signsgd_for_memory-efficient_llm_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Arbitrary-Order Block SignSGD for Memory-Efficient LLM Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/arbitrary-order_block_signsgd_for_memory-efficient_llm_fine-tuning/](https://papernotes.org/ICLR2026/optimization/arbitrary-order_block_signsgd_for_memory-efficient_llm_fine-tuning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NQsdnYkCar](https://openreview.net/forum?id=NQsdnYkCar)  
 **代码**: https://github.com/yijiezcn/ABSignSGD  

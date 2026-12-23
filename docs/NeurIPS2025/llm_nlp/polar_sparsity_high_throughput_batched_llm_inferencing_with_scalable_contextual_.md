@@ -13,8 +13,12 @@ tags:
   - "GPU kernel"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/polar_sparsity_high_throughput_batched_llm_inferencing_with_scalable_contextual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polar Sparsity: High Throughput Batched LLM Inferencing with Scalable Contextual Sparsity
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/polar_sparsity_high_throughput_batched_llm_inferencing_with_scalable_contextual_/](https://papernotes.org/NeurIPS2025/llm_nlp/polar_sparsity_high_throughput_batched_llm_inferencing_with_scalable_contextual_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14884](https://arxiv.org/abs/2505.14884)  
 **代码**: [susavlsh10/Polar-Sparsity](https://github.com/susavlsh10/Polar-Sparsity)  

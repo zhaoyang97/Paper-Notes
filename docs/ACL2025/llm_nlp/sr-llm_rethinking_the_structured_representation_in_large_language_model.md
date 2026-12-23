@@ -13,8 +13,12 @@ tags:
   - "微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sr-llm_rethinking_the_structured_representation_in_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SR-LLM: Rethinking the Structured Representation in Large Language Model
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sr-llm_rethinking_the_structured_representation_in_large_language_model/](https://papernotes.org/ACL2025/llm_nlp/sr-llm_rethinking_the_structured_representation_in_large_language_model/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14352](https://arxiv.org/abs/2502.14352)  
 **代码**: 无  

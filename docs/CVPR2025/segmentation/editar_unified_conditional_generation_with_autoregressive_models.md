@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/editar_unified_conditional_generation_with_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditAR: Unified Conditional Generation with Autoregressive Models
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/editar_unified_conditional_generation_with_autoregressive_models/](https://papernotes.org/CVPR2025/segmentation/editar_unified_conditional_generation_with_autoregressive_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.04699](https://arxiv.org/abs/2501.04699)  
 **代码**: [https://jitengmu.github.io/EditAR/](https://jitengmu.github.io/EditAR/)  

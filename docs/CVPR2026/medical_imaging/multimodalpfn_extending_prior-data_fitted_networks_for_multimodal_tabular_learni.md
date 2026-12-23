@@ -13,8 +13,12 @@ tags:
   - "模态投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/multimodalpfn_extending_prior-data_fitted_networks_for_multimodal_tabular_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiModalPFN: Extending Prior-Data Fitted Networks for Multimodal Tabular Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/multimodalpfn_extending_prior-data_fitted_networks_for_multimodal_tabular_learni/](https://papernotes.org/CVPR2026/medical_imaging/multimodalpfn_extending_prior-data_fitted_networks_for_multimodal_tabular_learni/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20223](https://arxiv.org/abs/2602.20223)  
 **代码**: [有](https://github.com/too-z/MultiModalPFN)  

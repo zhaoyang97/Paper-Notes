@@ -13,8 +13,12 @@ tags:
   - "纹理网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/3dtopia-xl_scaling_high-quality_3d_asset_generation_via_primitive_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DTopia-XL: Scaling High-Quality 3D Asset Generation via Primitive Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/3dtopia-xl_scaling_high-quality_3d_asset_generation_via_primitive_diffusion/](https://papernotes.org/CVPR2025/image_generation/3dtopia-xl_scaling_high-quality_3d_asset_generation_via_primitive_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.12957](https://arxiv.org/abs/2409.12957)  
 **代码**: [https://github.com/3DTopia/3DTopia-XL](https://github.com/3DTopia/3DTopia-XL)  

@@ -12,8 +12,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoSSVH: Exploring Automated Frame Sampling for Efficient Self-Supervised Video Hashing
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_h/](https://papernotes.org/CVPR2025/model_compression/autossvh_exploring_automated_frame_sampling_for_efficient_self-supervised_video_h/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.03587](https://arxiv.org/abs/2504.03587)  
 **作者**: Niu Lian, Jun Li, et al.

@@ -13,8 +13,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/wmpo_world_model-based_policy_optimization_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WMPO: World Model-based Policy Optimization for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/wmpo_world_model-based_policy_optimization_for_vision-language-action_models/](https://papernotes.org/ICLR2026/robotics/wmpo_world_model-based_policy_optimization_for_vision-language-action_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qE2FyvRvuF](https://openreview.net/forum?id=qE2FyvRvuF)  
 **项目页**: [https://wm-po.github.io/](https://wm-po.github.io/)  

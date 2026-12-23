@@ -13,8 +13,12 @@ tags:
   - "数据自动生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/egosound_benchmarking_sound_understanding_in_egocentric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoSound: Benchmarking Sound Understanding in Egocentric Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/egosound_benchmarking_sound_understanding_in_egocentric_videos/](https://papernotes.org/CVPR2026/multimodal_vlm/egosound_benchmarking_sound_understanding_in_egocentric_videos/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.14122](https://arxiv.org/abs/2602.14122)  
 **代码**: https://groolegend.github.io/EgoSound/ (项目主页)  

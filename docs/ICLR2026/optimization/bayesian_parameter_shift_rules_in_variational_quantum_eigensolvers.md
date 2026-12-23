@@ -13,8 +13,12 @@ tags:
   - "量子优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/bayesian_parameter_shift_rules_in_variational_quantum_eigensolvers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Parameter Shift Rules in Variational Quantum Eigensolvers
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/bayesian_parameter_shift_rules_in_variational_quantum_eigensolvers/](https://papernotes.org/ICLR2026/optimization/bayesian_parameter_shift_rules_in_variational_quantum_eigensolvers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cS0L2kj0lj](https://openreview.net/forum?id=cS0L2kj0lj)  
 **代码**: 待确认（论文称 Qiskit 实现随补充材料附带）  

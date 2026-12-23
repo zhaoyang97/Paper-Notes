@@ -13,8 +13,12 @@ tags:
   - "证据记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/deepscan_a_training-free_framework_for_visually_grounded_reasoning_in_large_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepScan: A Training-Free Framework for Visually Grounded Reasoning in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/deepscan_a_training-free_framework_for_visually_grounded_reasoning_in_large_visi/](https://papernotes.org/CVPR2026/vlm_reasoning/deepscan_a_training-free_framework_for_visually_grounded_reasoning_in_large_visi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DeepScan_A_Training-Free_Framework_for_Visually_Grounded_Reasoning_in_Large_CVPR_2026_paper.html)  
 **代码**: https://github.com/YChenL/DeepScan  

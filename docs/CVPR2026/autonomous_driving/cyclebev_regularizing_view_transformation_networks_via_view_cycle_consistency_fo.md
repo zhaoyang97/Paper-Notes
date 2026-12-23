@@ -13,8 +13,12 @@ tags:
   - "正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/cyclebev_regularizing_view_transformation_networks_via_view_cycle_consistency_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CycleBEV: Regularizing View Transformation Networks via View Cycle Consistency for Bird's-Eye-View Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/cyclebev_regularizing_view_transformation_networks_via_view_cycle_consistency_fo/](https://papernotes.org/CVPR2026/autonomous_driving/cyclebev_regularizing_view_transformation_networks_via_view_cycle_consistency_fo/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.23575](https://arxiv.org/abs/2602.23575)  
 **代码**: [JeongbinHong/CycleBEV](https://github.com/JeongbinHong/CycleBEV)  

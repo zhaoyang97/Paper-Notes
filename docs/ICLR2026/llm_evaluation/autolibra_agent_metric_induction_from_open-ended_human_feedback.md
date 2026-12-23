@@ -13,8 +13,12 @@ tags:
   - "自我调节优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/autolibra_agent_metric_induction_from_open-ended_human_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoLibra: Agent Metric Induction from Open-Ended Human Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/autolibra_agent_metric_induction_from_open-ended_human_feedback/](https://papernotes.org/ICLR2026/llm_evaluation/autolibra_agent_metric_induction_from_open-ended_human_feedback/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4BjGVZ7Bxn](https://openreview.net/forum?id=4BjGVZ7Bxn)  
 **代码**: https://autolibra.org （有）  

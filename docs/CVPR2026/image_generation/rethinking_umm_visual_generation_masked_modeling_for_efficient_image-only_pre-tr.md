@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/rethinking_umm_visual_generation_masked_modeling_for_efficient_image-only_pre-tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking UMM Visual Generation: Masked Modeling for Efficient Image-Only Pre-training
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/rethinking_umm_visual_generation_masked_modeling_for_efficient_image-only_pre-tr/](https://papernotes.org/CVPR2026/image_generation/rethinking_umm_visual_generation_masked_modeling_for_efficient_image-only_pre-tr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Rethinking_UMM_Visual_Generation_Masked_Modeling_for_Efficient_Image-Only_Pre-training_CVPR_2026_paper.html)  
 **代码**: https://github.com/LINs-lab/IOMM  

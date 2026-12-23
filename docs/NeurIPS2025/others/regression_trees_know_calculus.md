@@ -12,8 +12,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/regression_trees_know_calculus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regression Trees Know Calculus
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/regression_trees_know_calculus/](https://papernotes.org/NeurIPS2025/others/regression_trees_know_calculus/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2405.13846](https://arxiv.org/abs/2405.13846)  
 **代码**: 暂无  

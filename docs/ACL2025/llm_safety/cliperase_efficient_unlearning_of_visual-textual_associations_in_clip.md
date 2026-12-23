@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/cliperase_efficient_unlearning_of_visual-textual_associations_in_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIPErase: Efficient Unlearning of Visual-Textual Associations in CLIP
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/cliperase_efficient_unlearning_of_visual-textual_associations_in_clip/](https://papernotes.org/ACL2025/llm_safety/cliperase_efficient_unlearning_of_visual-textual_associations_in_clip/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.23330](https://arxiv.org/abs/2410.23330)  
 **代码**: [https://tianyu-yang-anna.github.io/ClipErase-ACL/](https://tianyu-yang-anna.github.io/ClipErase-ACL/)  

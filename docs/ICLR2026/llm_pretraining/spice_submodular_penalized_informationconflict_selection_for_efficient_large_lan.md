@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/spice_submodular_penalized_informationconflict_selection_for_efficient_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPICE: Submodular Penalized Information–Conflict Selection for Efficient Large Language Model Training
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/spice_submodular_penalized_informationconflict_selection_for_efficient_large_lan/](https://papernotes.org/ICLR2026/llm_pretraining/spice_submodular_penalized_informationconflict_selection_for_efficient_large_lan/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9rCRy58TPF](https://openreview.net/forum?id=9rCRy58TPF)  
 **代码**: 有（论文标注 code，链接占位待补）  

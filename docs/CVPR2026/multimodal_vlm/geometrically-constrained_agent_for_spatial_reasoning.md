@@ -13,8 +13,12 @@ tags:
   - "工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/geometrically-constrained_agent_for_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometrically-Constrained Agent for Spatial Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/geometrically-constrained_agent_for_spatial_reasoning/](https://papernotes.org/CVPR2026/multimodal_vlm/geometrically-constrained_agent_for_spatial_reasoning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Geometrically-Constrained_Agent_for_Spatial_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://gca-spatial-reasoning.github.io （项目主页）  

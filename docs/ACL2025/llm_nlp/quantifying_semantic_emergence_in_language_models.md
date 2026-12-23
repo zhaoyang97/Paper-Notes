@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/quantifying_semantic_emergence_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying Semantic Emergence in Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/quantifying_semantic_emergence_in_language_models/](https://papernotes.org/ACL2025/llm_nlp/quantifying_semantic_emergence_in_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2405.12617](https://arxiv.org/abs/2405.12617)  
 **代码**: [github](https://github.com/Zodiark-ch/Emergence-of-LLMs)  

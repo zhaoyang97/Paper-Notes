@@ -12,8 +12,12 @@ tags:
   - "NAVSIM基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveFuture: Future-Aware Latent World Models for Autonomous Driving
 
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/](https://papernotes.org/NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09701](https://arxiv.org/abs/2605.09701)  
 **OpenReview**: [https://openreview.net/forum?id=tITD5xFjY8](https://openreview.net/forum?id=tITD5xFjY8)  

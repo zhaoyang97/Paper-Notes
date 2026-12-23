@@ -13,8 +13,12 @@ tags:
   - "元素级VQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sea_evaluating_sketch_abstraction_efficiency_via_element-level_commonsense_visua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEA: Evaluating Sketch Abstraction Efficiency via Element-level Commonsense Visual Question Answering
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sea_evaluating_sketch_abstraction_efficiency_via_element-level_commonsense_visua/](https://papernotes.org/CVPR2026/multimodal_vlm/sea_evaluating_sketch_abstraction_efficiency_via_element-level_commonsense_visua/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_SEA_Evaluating_Sketch_Abstraction_Efficiency_via_Element-level_Commonsense_Visual_Question_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://zihos.github.io/SEA/）  

@@ -13,8 +13,12 @@ tags:
   - "图像分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/transformer-based_multi-region_segmentation_and_radiomic_analysis_of_hr-pqct_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformer-Based Multi-Region Segmentation and Radiomic Analysis of HR-pQCT Imaging for Osteoporosis Classification
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/transformer-based_multi-region_segmentation_and_radiomic_analysis_of_hr-pqct_ima/](https://papernotes.org/CVPR2025/medical_imaging/transformer-based_multi-region_segmentation_and_radiomic_analysis_of_hr-pqct_ima/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.09137](https://arxiv.org/abs/2603.09137)  
 **代码**: 待确认  

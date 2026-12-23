@@ -13,8 +13,12 @@ tags:
   - "DPO/RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/differentially_private_preference_data_synthesis_for_large_language_model_alignm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private Preference Data Synthesis for Large Language Model Alignment
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/differentially_private_preference_data_synthesis_for_large_language_model_alignm/](https://papernotes.org/ICML2026/llm_safety/differentially_private_preference_data_synthesis_for_large_language_model_alignm/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30808](https://arxiv.org/abs/2605.30808)  
 **代码**: https://github.com/gfengyu/Differentially-Private-Preference-Data-Synthesis  

@@ -13,8 +13,12 @@ tags:
   - "MPPI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/model_predictive_adversarial_imitation_learning_for_planning_from_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Predictive Adversarial Imitation Learning for Planning from Observation
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/model_predictive_adversarial_imitation_learning_for_planning_from_observation/](https://papernotes.org/ICLR2026/reinforcement_learning/model_predictive_adversarial_imitation_learning_for_planning_from_observation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.21533](https://arxiv.org/abs/2507.21533)  
 **代码**: 无  

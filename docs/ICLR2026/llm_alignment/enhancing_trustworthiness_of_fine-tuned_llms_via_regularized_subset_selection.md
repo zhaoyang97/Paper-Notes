@@ -13,8 +13,12 @@ tags:
   - "Proximal Bregman Response Function"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/enhancing_trustworthiness_of_fine-tuned_llms_via_regularized_subset_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Trustworthiness of Fine-Tuned LLMs via Regularized Subset Selection
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/enhancing_trustworthiness_of_fine-tuned_llms_via_regularized_subset_selection/](https://papernotes.org/ICLR2026/llm_alignment/enhancing_trustworthiness_of_fine-tuned_llms_via_regularized_subset_selection/)  
 **会议**: ICLR 2026  
 **代码**: [kyrs/tracing-llm-trust](https://github.com/kyrs/tracing-llm-trust)  
 **领域**: LLM 对齐 / 模型修复  

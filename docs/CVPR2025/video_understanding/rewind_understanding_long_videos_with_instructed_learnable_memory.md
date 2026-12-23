@@ -13,8 +13,12 @@ tags:
   - "视频问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/rewind_understanding_long_videos_with_instructed_learnable_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReWind: Understanding Long Videos with Instructed Learnable Memory
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/rewind_understanding_long_videos_with_instructed_learnable_memory/](https://papernotes.org/CVPR2025/video_understanding/rewind_understanding_long_videos_with_instructed_learnable_memory/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15556](https://arxiv.org/abs/2411.15556)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "自回归解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/advancing_wordart-oriented_scene_text_recognition_datasets_and_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing WordArt-Oriented Scene Text Recognition: Datasets and Methods
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/advancing_wordart-oriented_scene_text_recognition_datasets_and_methods/](https://papernotes.org/ECCV2026/image_generation/advancing_wordart-oriented_scene_text_recognition_datasets_and_methods/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.24484](https://arxiv.org/abs/2606.24484)  
 **代码**: [https://github.com/YesianRohn/WATER](https://github.com/YesianRohn/WATER)  

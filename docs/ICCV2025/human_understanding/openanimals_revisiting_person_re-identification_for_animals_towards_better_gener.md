@@ -7,8 +7,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/openanimals_revisiting_person_re-identification_for_animals_towards_better_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenAnimals: Revisiting Person Re-Identification for Animals Towards Better Generalization
 
+- **网页版**: [https://papernotes.org/ICCV2025/human_understanding/openanimals_revisiting_person_re-identification_for_animals_towards_better_gener/](https://papernotes.org/ICCV2025/human_understanding/openanimals_revisiting_person_re-identification_for_animals_towards_better_gener/)
 - **会议**: ICCV 2025
 - **arXiv**: 2410.00204
 - **代码**: 随论文提交（OpenAnimals 代码库）

@@ -13,8 +13,12 @@ tags:
   - "因果三平面"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/seeing_the_wind_from_a_falling_leaf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing the Wind from a Falling Leaf
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/seeing_the_wind_from_a_falling_leaf/](https://papernotes.org/NeurIPS2025/video_generation/seeing_the_wind_from_a_falling_leaf/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00762](https://arxiv.org/abs/2512.00762)  
 **代码**: [项目页面](https://chaoren2357.github.io/seeingthewind/)  

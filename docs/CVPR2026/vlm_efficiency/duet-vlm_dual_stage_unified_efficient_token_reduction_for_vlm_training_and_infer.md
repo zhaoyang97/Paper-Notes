@@ -13,8 +13,12 @@ tags:
   - "剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/duet-vlm_dual_stage_unified_efficient_token_reduction_for_vlm_training_and_infer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DUET-VLM: Dual Stage Unified Efficient Token Reduction for VLM Training and Inference
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/duet-vlm_dual_stage_unified_efficient_token_reduction_for_vlm_training_and_infer/](https://papernotes.org/CVPR2026/vlm_efficiency/duet-vlm_dual_stage_unified_efficient_token_reduction_for_vlm_training_and_infer/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.18846](https://arxiv.org/abs/2602.18846)  
 **代码**: [https://github.com/AMD-AGI/DUET-VLM](https://github.com/AMD-AGI/DUET-VLM)  

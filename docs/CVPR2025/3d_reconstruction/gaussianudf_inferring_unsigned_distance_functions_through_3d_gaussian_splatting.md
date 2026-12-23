@@ -13,8 +13,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gaussianudf_inferring_unsigned_distance_functions_through_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianUDF: Inferring Unsigned Distance Functions through 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gaussianudf_inferring_unsigned_distance_functions_through_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/gaussianudf_inferring_unsigned_distance_functions_through_3d_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19458](https://arxiv.org/abs/2503.19458)  
 **代码**: [https://lisj575.github.io/GaussianUDF/](https://lisj575.github.io/GaussianUDF/)  

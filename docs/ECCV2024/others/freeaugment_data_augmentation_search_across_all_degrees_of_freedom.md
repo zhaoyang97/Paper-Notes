@@ -12,8 +12,12 @@ tags:
   - "双层优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeAugment: Data Augmentation Search Across All Degrees of Freedom
 
+**网页版**: [https://papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/](https://papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.04820](https://arxiv.org/abs/2409.04820)  
 **代码**: [https://tombekor.github.io/FreeAugment-web](https://tombekor.github.io/FreeAugment-web)  

@@ -13,8 +13,12 @@ tags:
   - "容错检验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/product_distribution_learning_with_imperfect_advice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Product Distribution Learning with Imperfect Advice
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/product_distribution_learning_with_imperfect_advice/](https://papernotes.org/NeurIPS2025/learning_theory/product_distribution_learning_with_imperfect_advice/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10366](https://arxiv.org/abs/2511.10366)  
 **代码**: 无  

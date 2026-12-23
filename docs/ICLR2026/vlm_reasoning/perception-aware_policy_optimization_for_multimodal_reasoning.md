@@ -13,8 +13,12 @@ tags:
   - "训练稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/perception-aware_policy_optimization_for_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perception-Aware Policy Optimization for Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/perception-aware_policy_optimization_for_multimodal_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/perception-aware_policy_optimization_for_multimodal_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=izbBqTL8vb](https://openreview.net/forum?id=izbBqTL8vb)  
 **代码**: 待确认  

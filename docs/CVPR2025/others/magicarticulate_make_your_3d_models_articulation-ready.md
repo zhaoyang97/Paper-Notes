@@ -13,8 +13,12 @@ tags:
   - "Articulation-XL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/magicarticulate_make_your_3d_models_articulation-ready/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagicArticulate: Make Your 3D Models Articulation-Ready
 
+**网页版**: [https://papernotes.org/CVPR2025/others/magicarticulate_make_your_3d_models_articulation-ready/](https://papernotes.org/CVPR2025/others/magicarticulate_make_your_3d_models_articulation-ready/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.12135](https://arxiv.org/abs/2502.12135)  
 **代码**: [GitHub](https://chaoyuesong.github.io/MagicArticulate)  

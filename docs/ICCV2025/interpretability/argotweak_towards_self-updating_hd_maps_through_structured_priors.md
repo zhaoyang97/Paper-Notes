@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/interpretability/argotweak_towards_self-updating_hd_maps_through_structured_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArgoTweak: Towards Self-Updating HD Maps through Structured Priors
 
+**网页版**: [https://papernotes.org/ICCV2025/interpretability/argotweak_towards_self-updating_hd_maps_through_structured_priors/](https://papernotes.org/ICCV2025/interpretability/argotweak_towards_self-updating_hd_maps_through_structured_priors/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.08764](https://arxiv.org/abs/2509.08764)  
 **代码**: [https://KTH-RPL.github.io/ArgoTweak/](https://KTH-RPL.github.io/ArgoTweak/)  

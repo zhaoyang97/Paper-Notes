@@ -13,8 +13,12 @@ tags:
   - "指数凹损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/universal_online_convex_optimization_with_delayed_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Online Convex Optimization With Delayed Feedback
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/universal_online_convex_optimization_with_delayed_feedback/](https://papernotes.org/ICLR2027/learning_theory/universal_online_convex_optimization_with_delayed_feedback/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.28058](https://arxiv.org/abs/2610.28058)  
 **OpenReview**: [https://openreview.net/forum?id=zUJXO6EKSo](https://openreview.net/forum?id=zUJXO6EKSo)  

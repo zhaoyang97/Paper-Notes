@@ -13,8 +13,12 @@ tags:
   - "长程工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARISE: Adapting to Evolving Capability Gaps in Agentic Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning/](https://papernotes.org/ICLR2027/llm_agent/arise_adapting_to_evolving_capability_gaps_in_agentic_reinforcement_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35532](https://arxiv.org/abs/2609.35532)  
 **OpenReview**: [https://openreview.net/forum?id=ALHjqZW9ak](https://openreview.net/forum?id=ALHjqZW9ak)  

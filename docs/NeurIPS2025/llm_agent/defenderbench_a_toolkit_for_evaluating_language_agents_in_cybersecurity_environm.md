@@ -12,8 +12,12 @@ tags:
   - "网络入侵模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/defenderbench_a_toolkit_for_evaluating_language_agents_in_cybersecurity_environm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DefenderBench: A Toolkit for Evaluating Language Agents in Cybersecurity Environments
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/defenderbench_a_toolkit_for_evaluating_language_agents_in_cybersecurity_environm/](https://papernotes.org/NeurIPS2025/llm_agent/defenderbench_a_toolkit_for_evaluating_language_agents_in_cybersecurity_environm/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.00739](https://arxiv.org/abs/2506.00739)  
 **代码**: [https://github.com/microsoft/DefenderBench](https://github.com/microsoft/DefenderBench)  

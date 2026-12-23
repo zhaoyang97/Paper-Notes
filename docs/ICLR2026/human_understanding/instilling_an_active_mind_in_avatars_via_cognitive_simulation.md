@@ -14,8 +14,12 @@ tags:
   - "Pseudo Last Frame"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/instilling_an_active_mind_in_avatars_via_cognitive_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instilling an Active Mind in Avatars via Cognitive Simulation
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/instilling_an_active_mind_in_avatars_via_cognitive_simulation/](https://papernotes.org/ICLR2026/human_understanding/instilling_an_active_mind_in_avatars_via_cognitive_simulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=80JylHgQn1](https://openreview.net/forum?id=80JylHgQn1)  
 **代码**: 项目主页（论文中以链接形式给出，待确认仓库）  

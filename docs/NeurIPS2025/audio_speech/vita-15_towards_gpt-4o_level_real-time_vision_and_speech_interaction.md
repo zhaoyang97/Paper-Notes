@@ -13,8 +13,12 @@ tags:
   - "omni model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/vita-15_towards_gpt-4o_level_real-time_vision_and_speech_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VITA-1.5: Towards GPT-4o Level Real-Time Vision and Speech Interaction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/vita-15_towards_gpt-4o_level_real-time_vision_and_speech_interaction/](https://papernotes.org/NeurIPS2025/audio_speech/vita-15_towards_gpt-4o_level_real-time_vision_and_speech_interaction/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2501.01957](https://arxiv.org/abs/2501.01957)  
 **代码**: [https://github.com/VITA-MLLM/VITA](https://github.com/VITA-MLLM/VITA)  

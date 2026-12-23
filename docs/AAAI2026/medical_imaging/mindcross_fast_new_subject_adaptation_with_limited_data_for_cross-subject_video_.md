@@ -15,8 +15,12 @@ tags:
   - "Top-K协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/mindcross_fast_new_subject_adaptation_with_limited_data_for_cross-subject_video_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindCross: Fast New Subject Adaptation with Limited Data for Cross-subject Video Reconstruction from Brain Signals
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/mindcross_fast_new_subject_adaptation_with_limited_data_for_cross-subject_video_/](https://papernotes.org/AAAI2026/medical_imaging/mindcross_fast_new_subject_adaptation_with_limited_data_for_cross-subject_video_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14196](https://arxiv.org/abs/2511.14196)  
 **代码**: [GitHub](https://github.com/XuanhaoLiu/MindCross)  

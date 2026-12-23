@@ -13,8 +13,12 @@ tags:
   - "自博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/visplay_self-evolving_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisPlay: Self-Evolving Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/visplay_self-evolving_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/visplay_self-evolving_vision-language_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_VisPlay_Self-Evolving_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/bruno686/VisPlay (有)  

@@ -13,8 +13,12 @@ tags:
   - "白化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/td-moe_tensor_decomposition_for_moe_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TD-MoE: Tensor Decomposition for MoE Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/td-moe_tensor_decomposition_for_moe_models/](https://papernotes.org/ICLR2026/model_compression/td-moe_tensor_decomposition_for_moe_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=D9cnZNZfxX](https://openreview.net/forum?id=D9cnZNZfxX)  
 **代码**: 无  

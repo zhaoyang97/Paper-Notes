@@ -14,8 +14,12 @@ tags:
   - "重复问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/self_supervised/magnet_augmenting_generative_decoders_with_representation_learning_and_infilling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Magnet: Augmenting Generative Decoders with Representation Learning and Infilling Capabilities
 
+**网页版**: [https://papernotes.org/ACL2025/self_supervised/magnet_augmenting_generative_decoders_with_representation_learning_and_infilling/](https://papernotes.org/ACL2025/self_supervised/magnet_augmenting_generative_decoders_with_representation_learning_and_infilling/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.08648](https://arxiv.org/abs/2501.08648)  
 **代码**: 未公开  

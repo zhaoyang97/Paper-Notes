@@ -13,8 +13,12 @@ tags:
   - "法律 NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/appsi-139_a_parallel_corpus_of_english_application_privacy_policy_summarization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APPSI-139: A Parallel Corpus of English Application Privacy Policy Summarization and Interpretation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/appsi-139_a_parallel_corpus_of_english_application_privacy_policy_summarization_/](https://papernotes.org/ACL2026/llm_safety/appsi-139_a_parallel_corpus_of_english_application_privacy_policy_summarization_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.27550](https://arxiv.org/abs/2604.27550)  
 **代码**: https://github.com/EnlightenedAI/APPSI-139  

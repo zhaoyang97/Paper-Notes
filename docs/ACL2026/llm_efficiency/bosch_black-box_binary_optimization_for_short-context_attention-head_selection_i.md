@@ -13,8 +13,12 @@ tags:
   - "KV-Cache"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/bosch_black-box_binary_optimization_for_short-context_attention-head_selection_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BOSCH: Black-Box Binary Optimization for Short-Context Attention-Head Selection in LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/bosch_black-box_binary_optimization_for_short-context_attention-head_selection_i/](https://papernotes.org/ACL2026/llm_efficiency/bosch_black-box_binary_optimization_for_short-context_attention-head_selection_i/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05942](https://arxiv.org/abs/2604.05942)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "跨模态语义一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/focal-general_diffusion_model_with_semantic_consistent_guidance_for_sign_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focal–General Diffusion Model with Semantic Consistent Guidance for Sign Language Production
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/focal-general_diffusion_model_with_semantic_consistent_guidance_for_sign_languag/](https://papernotes.org/CVPR2026/human_understanding/focal-general_diffusion_model_with_semantic_consistent_guidance_for_sign_languag/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Focal-General_Diffusion_Model_with_Semantic_Consistent_Guidance_for_Sign_Language_CVPR_2026_paper.html)  
 **代码**: 项目页见论文（未给出明确 GitHub 仓库）⚠️ 以原文为准  

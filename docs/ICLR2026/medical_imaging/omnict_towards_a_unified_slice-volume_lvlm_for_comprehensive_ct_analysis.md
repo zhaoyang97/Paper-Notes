@@ -13,8 +13,12 @@ tags:
   - "医学评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/omnict_towards_a_unified_slice-volume_lvlm_for_comprehensive_ct_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniCT: Towards a Unified Slice-Volume LVLM for Comprehensive CT Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/omnict_towards_a_unified_slice-volume_lvlm_for_comprehensive_ct_analysis/](https://papernotes.org/ICLR2026/medical_imaging/omnict_towards_a_unified_slice-volume_lvlm_for_comprehensive_ct_analysis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nrZI64gTvC](https://openreview.net/forum?id=nrZI64gTvC)  
 **代码**: https://github.com/ZJU4HealthCare/OmniCT  

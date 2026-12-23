@@ -13,8 +13,12 @@ tags:
   - "梯度优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/semalign3d_semantic_correspondence_between_rgb-images_through_aligning_3d_object/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemAlign3D: Semantic Correspondence Between RGB-Images Through Aligning 3D Object-Class Representations
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/semalign3d_semantic_correspondence_between_rgb-images_through_aligning_3d_object/](https://papernotes.org/CVPR2025/3d_understanding/semalign3d_semantic_correspondence_between_rgb-images_through_aligning_3d_object/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.22462](https://arxiv.org/abs/2503.22462)  
 **代码**: [https://dub.sh/semalign3d](https://dub.sh/semalign3d)  

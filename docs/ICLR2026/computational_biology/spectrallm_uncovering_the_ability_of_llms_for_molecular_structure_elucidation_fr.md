@@ -13,8 +13,12 @@ tags:
   - "SMILES 生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/spectrallm_uncovering_the_ability_of_llms_for_molecular_structure_elucidation_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpectraLLM: Uncovering the Ability of LLMs for Molecular Structure Elucidation from Multi-Spectral Data
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/spectrallm_uncovering_the_ability_of_llms_for_molecular_structure_elucidation_fr/](https://papernotes.org/ICLR2026/computational_biology/spectrallm_uncovering_the_ability_of_llms_for_molecular_structure_elucidation_fr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=J5XUzUW8o3](https://openreview.net/forum?id=J5XUzUW8o3)  
 **代码**: https://github.com/OPilgrim/SpectraLLM  

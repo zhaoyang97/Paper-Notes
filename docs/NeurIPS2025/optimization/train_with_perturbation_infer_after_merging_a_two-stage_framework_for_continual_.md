@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/train_with_perturbation_infer_after_merging_a_two-stage_framework_for_continual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Train with Perturbation, Infer after Merging: A Two-Stage Framework for Continual Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/train_with_perturbation_infer_after_merging_a_two-stage_framework_for_continual_/](https://papernotes.org/NeurIPS2025/optimization/train_with_perturbation_infer_after_merging_a_two-stage_framework_for_continual_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22389](https://arxiv.org/abs/2505.22389)  
 **代码**: [github.com/qhmiao/P-M-for-Continual-Learning](https://github.com/qhmiao/P-M-for-Continual-Learning)  

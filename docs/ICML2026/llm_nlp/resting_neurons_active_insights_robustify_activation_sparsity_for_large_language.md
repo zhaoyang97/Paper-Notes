@@ -13,8 +13,12 @@ tags:
   - "知识保留"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/resting_neurons_active_insights_robustify_activation_sparsity_for_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resting Neurons, Active Insights: Robustify Activation Sparsity for Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/resting_neurons_active_insights_robustify_activation_sparsity_for_large_language/](https://papernotes.org/ICML2026/llm_nlp/resting_neurons_active_insights_robustify_activation_sparsity_for_large_language/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.12744](https://arxiv.org/abs/2512.12744)  
 **代码**: https://github.com/hxu105/SPON (有)  

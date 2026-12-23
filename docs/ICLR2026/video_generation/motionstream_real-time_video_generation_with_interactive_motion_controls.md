@@ -14,8 +14,12 @@ tags:
   - "real-time interaction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/motionstream_real-time_video_generation_with_interactive_motion_controls/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionStream: Real-Time Video Generation with Interactive Motion Controls
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/motionstream_real-time_video_generation_with_interactive_motion_controls/](https://papernotes.org/ICLR2026/video_generation/motionstream_real-time_video_generation_with_interactive_motion_controls/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.01266](https://arxiv.org/abs/2511.01266)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "低资源训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/slamming_training_a_speech_language_model_on_one_gpu_in_a_day/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Slamming: Training a Speech Language Model on One GPU in a Day
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/slamming_training_a_speech_language_model_on_one_gpu_in_a_day/](https://papernotes.org/ACL2025/audio_speech/slamming_training_a_speech_language_model_on_one_gpu_in_a_day/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.15814](https://arxiv.org/abs/2502.15814)  
 **代码**: [https://pages.cs.huji.ac.il/adiyoss-lab/slamming](https://pages.cs.huji.ac.il/adiyoss-lab/slamming)  

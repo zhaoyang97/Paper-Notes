@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/mome_mixture_of_matryoshka_experts_for_audio-visual_speech_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoME: Mixture of Matryoshka Experts for Audio-Visual Speech Recognition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/mome_mixture_of_matryoshka_experts_for_audio-visual_speech_recognition/](https://papernotes.org/NeurIPS2025/audio_speech/mome_mixture_of_matryoshka_experts_for_audio-visual_speech_recognition/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04136](https://arxiv.org/abs/2510.04136)  
 **代码**: 无  

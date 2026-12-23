@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/plug-and-play_versatile_compressed_video_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Versatile Compressed Video Enhancement
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/plug-and-play_versatile_compressed_video_enhancement/](https://papernotes.org/CVPR2025/model_compression/plug-and-play_versatile_compressed_video_enhancement/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.15380](https://arxiv.org/abs/2504.15380)  
 **代码**: [https://huimin-zeng.github.io/PnP-VCVE/](https://huimin-zeng.github.io/PnP-VCVE/)  

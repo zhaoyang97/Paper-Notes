@@ -13,8 +13,12 @@ tags:
   - "运动估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/affordbot_3d_fine-grained_embodied_reasoning_via_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AffordBot: 3D Fine-grained Embodied Reasoning via Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/affordbot_3d_fine-grained_embodied_reasoning_via_multimodal_large_language_model/](https://papernotes.org/NeurIPS2025/vlm_reasoning/affordbot_3d_fine-grained_embodied_reasoning_via_multimodal_large_language_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10017](https://arxiv.org/abs/2511.10017)  
 **代码**: 待确认  

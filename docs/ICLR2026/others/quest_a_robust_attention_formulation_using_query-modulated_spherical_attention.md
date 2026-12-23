@@ -12,8 +12,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/quest_a_robust_attention_formulation_using_query-modulated_spherical_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QUEST: A Robust Attention Formulation Using Query-Modulated Spherical Attention
 
+**网页版**: [https://papernotes.org/ICLR2026/others/quest_a_robust_attention_formulation_using_query-modulated_spherical_attention/](https://papernotes.org/ICLR2026/others/quest_a_robust_attention_formulation_using_query-modulated_spherical_attention/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HkztQWZfl2](https://openreview.net/forum?id=HkztQWZfl2)  
 **代码**: 待确认  

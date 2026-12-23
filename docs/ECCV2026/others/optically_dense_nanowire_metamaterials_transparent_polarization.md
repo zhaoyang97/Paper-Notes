@@ -12,8 +12,12 @@ tags:
   - "米氏散射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 光密纳米线超材料：多重散射下的偏振保持
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29019](https://arxiv.org/abs/2606.29019)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "服务机器人"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/graspall_adaptive_structural_compensation_from_illumination_variation_for_roboti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraspALL: Adaptive Structural Compensation from Illumination Variation for Robotic Garment Grasping in Any Low-Light Conditions
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/graspall_adaptive_structural_compensation_from_illumination_variation_for_roboti/](https://papernotes.org/CVPR2026/robotics/graspall_adaptive_structural_compensation_from_illumination_variation_for_roboti/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_GraspALL_Adaptive_Structural_Compensation_from_Illumination_Variation_for_Robotic_Garment_CVPR_2026_paper.html)  
 **代码**: https://github.com/Zhonghaifeng6/GraspALL （有）  

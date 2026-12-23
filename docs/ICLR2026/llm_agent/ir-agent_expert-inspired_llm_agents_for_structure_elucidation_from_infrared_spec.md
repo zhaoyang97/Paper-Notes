@@ -14,8 +14,12 @@ tags:
   - "专家工作流模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/ir-agent_expert-inspired_llm_agents_for_structure_elucidation_from_infrared_spec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IR-Agent: Expert-Inspired LLM Agents for Structure Elucidation from Infrared Spectra
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/ir-agent_expert-inspired_llm_agents_for_structure_elucidation_from_infrared_spec/](https://papernotes.org/ICLR2026/llm_agent/ir-agent_expert-inspired_llm_agents_for_structure_elucidation_from_infrared_spec/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6bthH14pD8](https://openreview.net/forum?id=6bthH14pD8)  
 **代码**: [https://github.com/HeewoongNoh/IR-Agent](https://github.com/HeewoongNoh/IR-Agent)  

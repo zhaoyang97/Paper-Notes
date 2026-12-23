@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/federated_clip_for_resource-efficient_heterogeneous_medical_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated CLIP for Resource-Efficient Heterogeneous Medical Image Classification
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/federated_clip_for_resource-efficient_heterogeneous_medical_image_classification/](https://papernotes.org/AAAI2026/llm_safety/federated_clip_for_resource-efficient_heterogeneous_medical_image_classification/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07929](https://arxiv.org/abs/2511.07929)  
 **代码**: [github](https://github.com/AIPMLab/FedMedCLIP)  

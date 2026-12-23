@@ -13,8 +13,12 @@ tags:
   - "前门/后门调整"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/progressive_cross-modal_causal_intervention_for_long-term_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Cross-Modal Causal Intervention for Long-Term Action Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/progressive_cross-modal_causal_intervention_for_long-term_action_recognition/](https://papernotes.org/CVPR2026/video_understanding/progressive_cross-modal_causal_intervention_for_long-term_action_recognition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Progressive_Cross-Modal_Causal_Intervention_for_Long-Term_Action_Recognition_CVPR_2026_paper.html)  
 **代码**: https://github.com/xushaowu/PCMCI  

@@ -13,8 +13,12 @@ tags:
   - "模型编排"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/bel_esprit_multi-agent_framework_for_building_ai_model_pipelines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bel Esprit: Multi-Agent Framework for Building AI Model Pipelines
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/bel_esprit_multi-agent_framework_for_building_ai_model_pipelines/](https://papernotes.org/ACL2025/llm_agent/bel_esprit_multi-agent_framework_for_building_ai_model_pipelines/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.14684](https://arxiv.org/abs/2412.14684)  
 **代码**: [https://belesprit.aixplain.com](https://belesprit.aixplain.com)  

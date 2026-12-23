@@ -13,8 +13,12 @@ tags:
   - "指令引导编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction-guided_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADIEE: Automatic Dataset Creation and Scorer for Instruction-Guided Image Editing Evaluation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction-guided_image_editing/](https://papernotes.org/ICCV2025/image_generation/adiee_automatic_dataset_creation_and_scorer_for_instruction-guided_image_editing/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.07317](https://arxiv.org/abs/2507.07317)  
 **代码**: [https://github.com/SherryXTChen/ADIEE.git](https://github.com/SherryXTChen/ADIEE.git)  

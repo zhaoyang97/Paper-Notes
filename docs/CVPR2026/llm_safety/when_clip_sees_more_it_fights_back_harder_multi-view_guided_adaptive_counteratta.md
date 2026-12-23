@@ -13,8 +13,12 @@ tags:
   - "腐蚀感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/when_clip_sees_more_it_fights_back_harder_multi-view_guided_adaptive_counteratta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When CLIP Sees More, It Fights Back Harder: Multi-View Guided Adaptive Counterattacks for Test-Time Adversarial Robustness
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/when_clip_sees_more_it_fights_back_harder_multi-view_guided_adaptive_counteratta/](https://papernotes.org/CVPR2026/llm_safety/when_clip_sees_more_it_fights_back_harder_multi-view_guided_adaptive_counteratta/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_When_CLIP_Sees_More_It_Fights_Back_Harder_Multi-View_Guided_CVPR_2026_paper.html)  
 **代码**: https://github.com/sunoh-kim/MAC  

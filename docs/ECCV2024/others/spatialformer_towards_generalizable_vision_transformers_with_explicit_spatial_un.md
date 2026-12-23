@@ -12,8 +12,12 @@ tags:
   - "可迁移表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/spatialformer_towards_generalizable_vision_transformers_with_explicit_spatial_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialFormer: Towards Generalizable Vision Transformers with Explicit Spatial Understanding
 
+**网页版**: [https://papernotes.org/ECCV2024/others/spatialformer_towards_generalizable_vision_transformers_with_explicit_spatial_un/](https://papernotes.org/ECCV2024/others/spatialformer_towards_generalizable_vision_transformers_with_explicit_spatial_un/)  
 **会议**: ECCV 2024  
 **机构**: 清华大学
 **代码**: [https://github.com/Euphoria16/SpatialFormer](https://github.com/Euphoria16/SpatialFormer)  

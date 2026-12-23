@@ -12,8 +12,12 @@ tags:
   - "样本复用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Agent Collaborative Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/](https://papernotes.org/NeurIPS2026/reinforcement_learning/heterogeneous_agent_collaborative_reinforcement_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.02604](https://arxiv.org/abs/2603.02604)  
 **代码**: [https://zzx-peter.github.io/hacrl/](https://zzx-peter.github.io/hacrl/)  

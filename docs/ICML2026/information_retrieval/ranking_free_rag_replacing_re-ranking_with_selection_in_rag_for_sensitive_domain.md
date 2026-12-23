@@ -13,8 +13,12 @@ tags:
   - "语料投毒防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/ranking_free_rag_replacing_re-ranking_with_selection_in_rag_for_sensitive_domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ranking-Free RAG: Replacing Re-Ranking with Selection in RAG for Sensitive Domains
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/ranking_free_rag_replacing_re-ranking_with_selection_in_rag_for_sensitive_domain/](https://papernotes.org/ICML2026/information_retrieval/ranking_free_rag_replacing_re-ranking_with_selection_in_rag_for_sensitive_domain/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.16014](https://arxiv.org/abs/2505.16014)  
 **代码**: https://github.com/YashSaxena21/METEORA  

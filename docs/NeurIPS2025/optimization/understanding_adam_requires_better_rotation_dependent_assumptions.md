@@ -13,8 +13,12 @@ tags:
   - "自适应优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/understanding_adam_requires_better_rotation_dependent_assumptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Adam Requires Better Rotation Dependent Assumptions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/understanding_adam_requires_better_rotation_dependent_assumptions/](https://papernotes.org/NeurIPS2025/optimization/understanding_adam_requires_better_rotation_dependent_assumptions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.19964](https://arxiv.org/abs/2410.19964)  
 **代码**: 暂无  

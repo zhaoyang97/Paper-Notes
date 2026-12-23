@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/hierarchical_dual-change_collaborative_learning_for_uav_scene_change_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Dual-Change Collaborative Learning for UAV Scene Change Captioning
 
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/hierarchical_dual-change_collaborative_learning_for_uav_scene_change_captioning/](https://papernotes.org/CVPR2025/remote_sensing/hierarchical_dual-change_collaborative_learning_for_uav_scene_change_captioning/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12832](https://arxiv.org/abs/2603.12832)  
 **代码**: 无  

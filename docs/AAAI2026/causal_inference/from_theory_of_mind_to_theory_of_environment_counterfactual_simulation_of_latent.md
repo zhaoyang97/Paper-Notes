@@ -13,8 +13,12 @@ tags:
   - "行为创新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/causal_inference/from_theory_of_mind_to_theory_of_environment_counterfactual_simulation_of_latent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Theory of Mind to Theory of Environment: Counterfactual Simulation of Latent Environmental Dynamics
 
+**网页版**: [https://papernotes.org/AAAI2026/causal_inference/from_theory_of_mind_to_theory_of_environment_counterfactual_simulation_of_latent/](https://papernotes.org/AAAI2026/causal_inference/from_theory_of_mind_to_theory_of_environment_counterfactual_simulation_of_latent/)  
 **会议**: AAAI 2026 (Workshop: ToM4AI)  
 **arXiv**: [2601.01599](https://arxiv.org/abs/2601.01599)  
 **代码**: 无  

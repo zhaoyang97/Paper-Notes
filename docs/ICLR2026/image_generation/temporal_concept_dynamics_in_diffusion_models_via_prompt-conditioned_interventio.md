@@ -13,8 +13,12 @@ tags:
   - "训练免费编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/temporal_concept_dynamics_in_diffusion_models_via_prompt-conditioned_interventio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Concept Dynamics in Diffusion Models via Prompt-Conditioned Interventions
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/temporal_concept_dynamics_in_diffusion_models_via_prompt-conditioned_interventio/](https://papernotes.org/ICLR2026/image_generation/temporal_concept_dynamics_in_diffusion_models_via_prompt-conditioned_interventio/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.08486](https://arxiv.org/abs/2512.08486)  
 **代码**: [PCI Framework](https://github.com/agoerguen/PCI)  

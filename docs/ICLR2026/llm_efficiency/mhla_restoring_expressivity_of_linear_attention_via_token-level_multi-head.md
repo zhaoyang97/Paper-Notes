@@ -13,8 +13,12 @@ tags:
   - "Linear Complexity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/mhla_restoring_expressivity_of_linear_attention_via_token-level_multi-head/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MHLA: Restoring Expressivity of Linear Attention via Token-Level Multi-Head
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/mhla_restoring_expressivity_of_linear_attention_via_token-level_multi-head/](https://papernotes.org/ICLR2026/llm_efficiency/mhla_restoring_expressivity_of_linear_attention_via_token-level_multi-head/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=340QjF3jJP](https://openreview.net/forum?id=340QjF3jJP)  
 **代码**: [dagroup-pku.github.io/MHLA](https://dagroup-pku.github.io/MHLA)（Project Page）  

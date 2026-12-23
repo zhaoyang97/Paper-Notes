@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/chat-based_person_retrieval_via_dialogue-refined_cross-modal_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chat-based Person Retrieval via Dialogue-Refined Cross-Modal Alignment
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/chat-based_person_retrieval_via_dialogue-refined_cross-modal_alignment/](https://papernotes.org/CVPR2025/llm_nlp/chat-based_person_retrieval_via_dialogue-refined_cross-modal_alignment/)  
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: LLM/NLP  

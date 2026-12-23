@@ -13,8 +13,12 @@ tags:
   - "越狱攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/som_directions_are_better_than_one_multi-directional_refusal_suppression_in_lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOM Directions are Better than One: Multi-Directional Refusal Suppression in Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/som_directions_are_better_than_one_multi-directional_refusal_suppression_in_lang/](https://papernotes.org/AAAI2026/interpretability/som_directions_are_better_than_one_multi-directional_refusal_suppression_in_lang/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08379](https://arxiv.org/abs/2511.08379)  
 **代码**: [GitHub](https://github.com/pralab/som-refusal-directions)  

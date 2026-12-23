@@ -13,8 +13,12 @@ tags:
   - "修辞分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/rhetorical_questions_in_llm_representations_a_linear_probing_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rhetorical Questions in LLM Representations: A Linear Probing Study
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/rhetorical_questions_in_llm_representations_a_linear_probing_study/](https://papernotes.org/ACL2026/interpretability/rhetorical_questions_in_llm_representations_a_linear_probing_study/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.14128](https://arxiv.org/abs/2604.14128)  
 **代码**: [GitHub](https://github.com/ruyi101/rq-representation-probing)  

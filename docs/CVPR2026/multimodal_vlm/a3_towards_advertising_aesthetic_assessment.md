@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/a3_towards_advertising_aesthetic_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A3: Towards Advertising Aesthetic Assessment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/a3_towards_advertising_aesthetic_assessment/](https://papernotes.org/CVPR2026/multimodal_vlm/a3_towards_advertising_aesthetic_assessment/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24037](https://arxiv.org/abs/2603.24037)  
 **代码**: [https://github.com/euleryuan/A3-Align](https://github.com/euleryuan/A3-Align)  

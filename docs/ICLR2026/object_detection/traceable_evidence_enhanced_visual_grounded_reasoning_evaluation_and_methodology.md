@@ -14,8 +14,12 @@ tags:
   - "Dual IoU"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/traceable_evidence_enhanced_visual_grounded_reasoning_evaluation_and_methodology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Traceable Evidence Enhanced Visual Grounded Reasoning: Evaluation and Method
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/traceable_evidence_enhanced_visual_grounded_reasoning_evaluation_and_methodology/](https://papernotes.org/ICLR2026/object_detection/traceable_evidence_enhanced_visual_grounded_reasoning_evaluation_and_methodology/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.07999](https://arxiv.org/abs/2507.07999)  
 **代码**: [GitHub](https://github.com/Haochen-Wang409/TreeVGR)  

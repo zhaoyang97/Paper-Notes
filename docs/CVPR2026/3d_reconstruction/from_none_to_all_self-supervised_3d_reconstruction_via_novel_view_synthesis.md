@@ -13,8 +13,12 @@ tags:
   - "光度BA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/from_none_to_all_self-supervised_3d_reconstruction_via_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From None to All: Self-Supervised 3D Reconstruction via Novel View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/from_none_to_all_self-supervised_3d_reconstruction_via_novel_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/from_none_to_all_self-supervised_3d_reconstruction_via_novel_view_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_From_None_to_All_Self-Supervised_3D_Reconstruction_via_Novel_View_CVPR_2026_paper.html)  
 **代码**: https://ranrhuang.github.io/nas3r/  

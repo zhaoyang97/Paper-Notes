@@ -14,8 +14,12 @@ tags:
   - "test-time scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/boosting_llms_molecular_structure_elucidation_with_knowledge_enhanced_tree_searc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting LLM's Molecular Structure Elucidation with Knowledge Enhanced Tree Search Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/boosting_llms_molecular_structure_elucidation_with_knowledge_enhanced_tree_searc/](https://papernotes.org/ACL2025/llm_nlp/boosting_llms_molecular_structure_elucidation_with_knowledge_enhanced_tree_searc/)  
 **会议**: ACL 2025  
 **作者**: Xiang Zhuang, Bin Wu, Jiyu Cui, Kehua Feng, Xiaotong Li, Huabin Xing, Keyan Ding, Qiang Zhang, Huajun Chen (浙江大学, UCL)  
 **arXiv**: [2506.23056](https://arxiv.org/abs/2506.23056)  

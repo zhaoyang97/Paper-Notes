@@ -13,8 +13,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/probing_neural_tsp_representations_for_prescriptive_decision_support/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Neural TSP Representations for Prescriptive Decision Support
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/probing_neural_tsp_representations_for_prescriptive_decision_support/](https://papernotes.org/ICML2026/optimization/probing_neural_tsp_representations_for_prescriptive_decision_support/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.07216](https://arxiv.org/abs/2602.07216)  
 **代码**: https://github.com/ReubenNarad/tsp_prescriptive_probe  

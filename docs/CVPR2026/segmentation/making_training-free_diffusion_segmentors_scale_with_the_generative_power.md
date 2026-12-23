@@ -14,8 +14,12 @@ tags:
   - "生成能力扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/making_training-free_diffusion_segmentors_scale_with_the_generative_power/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making Training-Free Diffusion Segmentors Scale with the Generative Power
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/making_training-free_diffusion_segmentors_scale_with_the_generative_power/](https://papernotes.org/CVPR2026/segmentation/making_training-free_diffusion_segmentors_scale_with_the_generative_power/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.06178](https://arxiv.org/abs/2603.06178)  
 **代码**: [有](https://github.com/MengBenyuan/GoCA)  

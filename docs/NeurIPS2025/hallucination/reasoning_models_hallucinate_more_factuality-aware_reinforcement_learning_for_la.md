@@ -14,8 +14,12 @@ tags:
   - "步级奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/reasoning_models_hallucinate_more_factuality-aware_reinforcement_learning_for_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Models Hallucinate More: Factuality-Aware Reinforcement Learning for Large Reasoning Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/reasoning_models_hallucinate_more_factuality-aware_reinforcement_learning_for_la/](https://papernotes.org/NeurIPS2025/hallucination/reasoning_models_hallucinate_more_factuality-aware_reinforcement_learning_for_la/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24630](https://arxiv.org/abs/2505.24630)  
 **代码**: [GitHub](https://github.com/nusnlp/FSPO)  

@@ -13,8 +13,12 @@ tags:
   - "数据集审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/data_leakage_detection_and_de-duplication_in_large_scale_geospatial_image_datase/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Leakage Detection and De-duplication in Large Scale Geospatial Image Datasets
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/data_leakage_detection_and_de-duplication_in_large_scale_geospatial_image_datase/](https://papernotes.org/CVPR2026/remote_sensing/data_leakage_detection_and_de-duplication_in_large_scale_geospatial_image_datase/)  
 **会议**: CVPR2026  
 **arXiv**: [2304.02296](https://arxiv.org/abs/2304.02296)  
 **代码**: https://github.com/yeshwanth95/Hash_and_search  

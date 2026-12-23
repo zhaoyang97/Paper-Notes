@@ -13,8 +13,12 @@ tags:
   - "code security"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/teaching_an_old_llm_secure_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching an Old LLM Secure Coding: Localized Preference Optimization on Distilled Preferences
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/teaching_an_old_llm_secure_coding/](https://papernotes.org/ACL2025/llm_alignment/teaching_an_old_llm_secure_coding/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00419](https://arxiv.org/abs/2506.00419)  
 **代码**: [https://github.com/StonyBrookNLP/disco-lpo](https://github.com/StonyBrookNLP/disco-lpo)  

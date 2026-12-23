@@ -13,8 +13,12 @@ tags:
   - "命题逻辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/reforming_the_mechanism_editing_reasoning_patterns_in_llms_with_circuit_reshapin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reforming the Mechanism: Editing Reasoning Patterns in LLMs with Circuit Reshaping
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/reforming_the_mechanism_editing_reasoning_patterns_in_llms_with_circuit_reshapin/](https://papernotes.org/ICLR2026/interpretability/reforming_the_mechanism_editing_reasoning_patterns_in_llms_with_circuit_reshapin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Af16P0ODP6](https://openreview.net/forum?id=Af16P0ODP6)  
 **代码**: https://github.com/LzyFischer/REdit  

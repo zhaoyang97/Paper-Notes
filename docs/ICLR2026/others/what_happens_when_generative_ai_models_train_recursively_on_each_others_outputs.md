@@ -12,8 +12,12 @@ tags:
   - "模型同质化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/what_happens_when_generative_ai_models_train_recursively_on_each_others_outputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What happens when generative AI models train recursively on each others' outputs?
 
+**网页版**: [https://papernotes.org/ICLR2026/others/what_happens_when_generative_ai_models_train_recursively_on_each_others_outputs/](https://papernotes.org/ICLR2026/others/what_happens_when_generative_ai_models_train_recursively_on_each_others_outputs/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JEU4PBaX85](https://openreview.net/forum?id=JEU4PBaX85)  
 **代码**: https://github.com/arguslab-duke/multi_models_interaction  

@@ -13,8 +13,12 @@ tags:
   - "自编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/cellstream_dynamical_optimal_transport_informed_embeddings_for_reconstructing_ce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CellStream: Dynamical Optimal Transport Informed Embeddings for Reconstructing Cellular Trajectories from Snapshots Data
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/cellstream_dynamical_optimal_transport_informed_embeddings_for_reconstructing_ce/](https://papernotes.org/AAAI2026/computational_biology/cellstream_dynamical_optimal_transport_informed_embeddings_for_reconstructing_ce/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13786](https://arxiv.org/abs/2511.13786)  
 **代码**: [github.com/PQ-Zhang/CellStream](https://github.com/PQ-Zhang/CellStream)  

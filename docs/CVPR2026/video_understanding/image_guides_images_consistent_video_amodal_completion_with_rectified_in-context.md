@@ -13,8 +13,12 @@ tags:
   - "扩散补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/image_guides_images_consistent_video_amodal_completion_with_rectified_in-context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Guides Images: Consistent Video Amodal Completion with Rectified In-Context Exemplar Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/image_guides_images_consistent_video_amodal_completion_with_rectified_in-context/](https://papernotes.org/CVPR2026/video_understanding/image_guides_images_consistent_video_amodal_completion_with_rectified_in-context/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kong_Image_Guides_Images_Consistent_Video_Amodal_Completion_with_Rectified_In-Context_CVPR_2026_paper.html)  
 **代码**: https://github.com/xxyCSCV/IC-Amodal （有）  

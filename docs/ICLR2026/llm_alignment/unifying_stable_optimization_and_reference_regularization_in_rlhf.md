@@ -13,8 +13,12 @@ tags:
   - "奖励黑客"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/unifying_stable_optimization_and_reference_regularization_in_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Stable Optimization and Reference Regularization in RLHF (DAR)
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/unifying_stable_optimization_and_reference_regularization_in_rlhf/](https://papernotes.org/ICLR2026/llm_alignment/unifying_stable_optimization_and_reference_regularization_in_rlhf/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.11523](https://arxiv.org/abs/2602.11523)  
 **代码**: [https://github.com/tmllab/2026_ICLR_DAR](https://github.com/tmllab/2026_ICLR_DAR)  

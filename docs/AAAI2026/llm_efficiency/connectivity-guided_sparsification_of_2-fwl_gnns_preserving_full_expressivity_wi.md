@@ -13,8 +13,12 @@ tags:
   - "表达力保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Connectivity-Guided Sparsification of 2-FWL GNNs Preserving Full Expressivity
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi/](https://papernotes.org/AAAI2026/llm_efficiency/connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12838](https://arxiv.org/abs/2511.12838)  
 **代码**: [有](https://github.com/RongqinChen/HOGNN-Sparsify)  

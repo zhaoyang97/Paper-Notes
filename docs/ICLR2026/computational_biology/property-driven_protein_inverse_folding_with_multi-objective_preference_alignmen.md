@@ -13,8 +13,12 @@ tags:
   - "可开发性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/property-driven_protein_inverse_folding_with_multi-objective_preference_alignmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Property-Driven Protein Inverse Folding with Multi-Objective Preference Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/property-driven_protein_inverse_folding_with_multi-objective_preference_alignmen/](https://papernotes.org/ICLR2026/computational_biology/property-driven_protein_inverse_folding_with_multi-objective_preference_alignmen/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m826DekCpp](https://openreview.net/forum?id=m826DekCpp)  
 **代码**: https://github.com/Qivon7/MoMPNN  

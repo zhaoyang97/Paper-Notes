@@ -13,8 +13,12 @@ tags:
   - "协方差收缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/adaptive_gaussian_expansion_for_on-the-fly_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Gaussian Expansion for On-the-fly Category Discovery
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/adaptive_gaussian_expansion_for_on-the-fly_category_discovery/](https://papernotes.org/ICLR2026/self_supervised/adaptive_gaussian_expansion_for_on-the-fly_category_discovery/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Y59JeAbM3j](https://openreview.net/forum?id=Y59JeAbM3j)  
 **代码**: https://github.com/Ashengl/AGE  

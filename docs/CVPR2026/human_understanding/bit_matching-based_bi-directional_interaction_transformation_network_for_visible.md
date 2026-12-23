@@ -13,8 +13,12 @@ tags:
   - "查询感知打分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/bit_matching-based_bi-directional_interaction_transformation_network_for_visible/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BIT: Matching-based Bi-directional Interaction Transformation Network for Visible-Infrared Person Re-Identification
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/bit_matching-based_bi-directional_interaction_transformation_network_for_visible/](https://papernotes.org/CVPR2026/human_understanding/bit_matching-based_bi-directional_interaction_transformation_network_for_visible/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_BIT_Matching-based_Bi-directional_Interaction_Transformation_Network_for_Visible-Infrared_Person_Re-Identification_CVPR_2026_paper.html)  
 **代码**: https://github.com/Xuan266/BIT  

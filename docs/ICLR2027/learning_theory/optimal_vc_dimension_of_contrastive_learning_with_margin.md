@@ -13,8 +13,12 @@ tags:
   - "样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal VC Dimension of Contrastive Learning With Margin
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/](https://papernotes.org/ICLR2027/learning_theory/optimal_vc_dimension_of_contrastive_learning_with_margin/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38834](https://arxiv.org/abs/2609.38834)  
 **OpenReview**: [https://openreview.net/forum?id=cRvwvthrBO](https://openreview.net/forum?id=cRvwvthrBO)  

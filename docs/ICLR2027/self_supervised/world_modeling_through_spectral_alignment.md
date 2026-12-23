@@ -13,8 +13,12 @@ tags:
   - "视觉规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/world_modeling_through_spectral_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World Modeling Through Spectral Alignment
 
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/world_modeling_through_spectral_alignment/](https://papernotes.org/ICLR2027/self_supervised/world_modeling_through_spectral_alignment/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.15429](https://arxiv.org/abs/2610.15429)  
 **OpenReview**: [https://openreview.net/forum?id=OYNwdjRvQZ](https://openreview.net/forum?id=OYNwdjRvQZ)  

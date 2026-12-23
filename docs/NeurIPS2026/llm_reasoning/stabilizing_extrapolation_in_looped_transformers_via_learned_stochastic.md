@@ -12,8 +12,12 @@ tags:
   - "外推稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/stabilizing_extrapolation_in_looped_transformers_via_learned_stochastic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/stabilizing_extrapolation_in_looped_transformers_via_learned_stochastic/](https://papernotes.org/NeurIPS2026/llm_reasoning/stabilizing_extrapolation_in_looped_transformers_via_learned_stochastic/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.29983](https://arxiv.org/abs/2606.29983)  
 **代码**: [https://github.com/Hsun-Yu/looped_stopping](https://github.com/Hsun-Yu/looped_stopping)  

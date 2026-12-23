@@ -15,8 +15,12 @@ tags:
   - "实时"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time 3D Object Detection with Inference-Aligned Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/](https://papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.16140](https://arxiv.org/abs/2511.16140)  
 **代码**: [GitHub](https://github.com/zhaocy-ai/sr3d)  

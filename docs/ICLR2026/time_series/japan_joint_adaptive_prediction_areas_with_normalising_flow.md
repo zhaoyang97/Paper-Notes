@@ -14,8 +14,12 @@ tags:
   - "预测区域"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/japan_joint_adaptive_prediction_areas_with_normalising_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JAPAN: Joint Adaptive Prediction Areas with Normalising-Flows
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/japan_joint_adaptive_prediction_areas_with_normalising_flow/](https://papernotes.org/ICLR2026/time_series/japan_joint_adaptive_prediction_areas_with_normalising_flow/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4SxAu9zMVC](https://openreview.net/forum?id=4SxAu9zMVC)  
 **代码**: 待确认  

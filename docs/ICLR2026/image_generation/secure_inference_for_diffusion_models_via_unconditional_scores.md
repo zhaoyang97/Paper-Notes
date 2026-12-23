@@ -13,8 +13,12 @@ tags:
   - "无条件生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/secure_inference_for_diffusion_models_via_unconditional_scores/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Secure Inference for Diffusion Models via Unconditional Scores
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/secure_inference_for_diffusion_models_via_unconditional_scores/](https://papernotes.org/ICLR2026/image_generation/secure_inference_for_diffusion_models_via_unconditional_scores/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6t9YPOZH0w](https://openreview.net/forum?id=6t9YPOZH0w)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "思维链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/echo_towards_advanced_audio_comprehension_via_audio-interleaved_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Echo: Towards Advanced Audio Comprehension via Audio-Interleaved Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/echo_towards_advanced_audio_comprehension_via_audio-interleaved_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/echo_towards_advanced_audio_comprehension_via_audio-interleaved_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.11909](https://arxiv.org/abs/2602.11909)  
 **代码**: [GitHub](https://github.com/wdqqdw/Echo)  

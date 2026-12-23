@@ -13,8 +13,12 @@ tags:
   - "不确定性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/multi-task_learning_of_conditional_mean_operators_applications_to_dynamical_syst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Task Learning of Conditional Mean Operators: applications to dynamical systems and uncertainty quantification
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/multi-task_learning_of_conditional_mean_operators_applications_to_dynamical_syst/](https://papernotes.org/ICLR2027/learning_theory/multi-task_learning_of_conditional_mean_operators_applications_to_dynamical_syst/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35429](https://arxiv.org/abs/2609.35429)  
 **OpenReview**: [https://openreview.net/forum?id=amp4csaVmS](https://openreview.net/forum?id=amp4csaVmS)  

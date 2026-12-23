@@ -13,8 +13,12 @@ tags:
   - "探针评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feat2GS: Probing Visual Foundation Models with Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/](https://papernotes.org/CVPR2025/interpretability/feat2gs_probing_visual_foundation_models_with_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09606](https://arxiv.org/abs/2412.09606)  
 **代码**: [https://github.com/fanegg/Feat2GS](https://github.com/fanegg/Feat2GS)  

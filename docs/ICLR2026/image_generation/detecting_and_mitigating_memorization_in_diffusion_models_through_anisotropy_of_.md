@@ -13,8 +13,12 @@ tags:
   - "无去噪检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/detecting_and_mitigating_memorization_in_diffusion_models_through_anisotropy_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting and Mitigating Memorization in Diffusion Models through Anisotropy of the Log-Probability
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/detecting_and_mitigating_memorization_in_diffusion_models_through_anisotropy_of_/](https://papernotes.org/ICLR2026/image_generation/detecting_and_mitigating_memorization_in_diffusion_models_through_anisotropy_of_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.20642](https://arxiv.org/abs/2601.20642)  
 **代码**: [GitHub](https://github.com/rohanasthana/memorization-anisotropy)  

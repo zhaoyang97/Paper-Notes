@@ -13,8 +13,12 @@ tags:
   - "2D convolution"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/gaitsnippet_gait_recognition_beyond_unordered_sets_and_ordered_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaitSnippet: Gait Recognition Beyond Unordered Sets and Ordered Sequences
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/gaitsnippet_gait_recognition_beyond_unordered_sets_and_ordered_sequences/](https://papernotes.org/ICLR2026/human_understanding/gaitsnippet_gait_recognition_beyond_unordered_sets_and_ordered_sequences/)  
 **会议**: ICLR2026  
 **arXiv**: [2508.07782](https://arxiv.org/abs/2508.07782)  
 **代码**: 待确认  

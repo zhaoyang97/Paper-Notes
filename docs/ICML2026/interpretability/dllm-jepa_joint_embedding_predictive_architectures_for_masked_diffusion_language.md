@@ -13,8 +13,12 @@ tags:
   - "EMA 目标编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/dllm-jepa_joint_embedding_predictive_architectures_for_masked_diffusion_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DLLM-JEPA: Joint Embedding Predictive Architectures for Masked Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/dllm-jepa_joint_embedding_predictive_architectures_for_masked_diffusion_language/](https://papernotes.org/ICML2026/interpretability/dllm-jepa_joint_embedding_predictive_architectures_for_masked_diffusion_language/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00091](https://arxiv.org/abs/2606.00091)  
 **代码**: 待确认  

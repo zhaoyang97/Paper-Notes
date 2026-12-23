@@ -13,8 +13,12 @@ tags:
   - "实时跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/fast_spatial_tracking_with_visual_geometry_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Spatial Tracking with Visual Geometry Transformer
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/fast_spatial_tracking_with_visual_geometry_transformer/](https://papernotes.org/CVPR2026/localization_slam/fast_spatial_tracking_with_visual_geometry_transformer/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Fast_Spatial_Tracking_with_Visual_Geometry_Transformer_CVPR_2026_paper.html)  
 **代码**: 未公开  

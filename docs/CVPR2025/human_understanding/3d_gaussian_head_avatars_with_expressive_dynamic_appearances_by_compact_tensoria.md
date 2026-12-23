@@ -14,8 +14,12 @@ tags:
   - "Compact"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Gaussian Head Avatars with Expressive Dynamic Appearances by Compact Tensorial Representations
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/](https://papernotes.org/CVPR2025/human_understanding/3d_gaussian_head_avatars_with_expressive_dynamic_appearances_by_compact_tensoria/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.14967](https://arxiv.org/abs/2504.14967)  
 **代码**: 未公开  

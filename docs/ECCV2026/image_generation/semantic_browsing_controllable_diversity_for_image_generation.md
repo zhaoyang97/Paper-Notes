@@ -13,8 +13,12 @@ tags:
   - "层级探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/semantic_browsing_controllable_diversity_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Browsing: Controllable Diversity for Image Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/semantic_browsing_controllable_diversity_for_image_generation/](https://papernotes.org/ECCV2026/image_generation/semantic_browsing_controllable_diversity_for_image_generation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.23679](https://arxiv.org/abs/2606.23679)  
 **项目页**: [https://saradorfman1.github.io/SemanticBrowsing-webpage/](https://saradorfman1.github.io/SemanticBrowsing-webpage/)  

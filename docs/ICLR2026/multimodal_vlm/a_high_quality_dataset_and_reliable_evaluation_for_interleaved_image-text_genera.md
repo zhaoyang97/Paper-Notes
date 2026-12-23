@@ -13,8 +13,12 @@ tags:
   - "图文协同"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/a_high_quality_dataset_and_reliable_evaluation_for_interleaved_image-text_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A High Quality Dataset and Reliable Evaluation for Interleaved Image-Text Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/a_high_quality_dataset_and_reliable_evaluation_for_interleaved_image-text_genera/](https://papernotes.org/ICLR2026/multimodal_vlm/a_high_quality_dataset_and_reliable_evaluation_for_interleaved_image-text_genera/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qBORZkk28r](https://openreview.net/forum?id=qBORZkk28r)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "心脏图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Correspondence Scoring for Unsupervised Medical Image Registration
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/](https://papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.00837](https://arxiv.org/abs/2312.00837)  
 **代码**: [https://voldemort108x.github.io/AdaCS/](https://voldemort108x.github.io/AdaCS/)  

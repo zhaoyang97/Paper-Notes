@@ -13,8 +13,12 @@ tags:
   - "逆向SDE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Domain Shift in Diffusion Models for Cross-Modality Image Translation
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation/](https://papernotes.org/ICLR2026/medical_imaging/adaptive_domain_shift_in_diffusion_models_for_cross-modality_image_translation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.18623](https://arxiv.org/abs/2601.18623)  
 **代码**: [https://github.com/LaplaceCenter/CDTSDE](https://github.com/LaplaceCenter/CDTSDE)  

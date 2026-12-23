@@ -13,8 +13,12 @@ tags:
   - "representation alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/multi_attribute_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Attribute Steering of Language Models via Targeted Intervention
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/multi_attribute_steering/](https://papernotes.org/ACL2025/llm_nlp/multi_attribute_steering/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12446](https://arxiv.org/abs/2502.12446)  
 **代码**: [https://github.com/duykhuongnguyen/MAT-Steer](https://github.com/duykhuongnguyen/MAT-Steer)  

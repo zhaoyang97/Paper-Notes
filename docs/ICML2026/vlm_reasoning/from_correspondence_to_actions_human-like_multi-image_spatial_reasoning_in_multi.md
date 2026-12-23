@@ -13,8 +13,12 @@ tags:
   - "几何监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/from_correspondence_to_actions_human-like_multi-image_spatial_reasoning_in_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Correspondence to Actions: Human-Like Multi-Image Spatial Reasoning in Multi-modal Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/from_correspondence_to_actions_human-like_multi-image_spatial_reasoning_in_multi/](https://papernotes.org/ICML2026/vlm_reasoning/from_correspondence_to_actions_human-like_multi-image_spatial_reasoning_in_multi/)  
 **会议**: ICML2026  
 **arXiv**: [2602.08735](https://arxiv.org/abs/2602.08735)  
 **代码**: https://stjohn2007.github.io/HATCH_project/ (项目页)  

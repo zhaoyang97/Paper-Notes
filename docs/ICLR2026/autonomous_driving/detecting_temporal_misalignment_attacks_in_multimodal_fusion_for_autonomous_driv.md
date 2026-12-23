@@ -13,8 +13,12 @@ tags:
   - "自动驾驶安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/detecting_temporal_misalignment_attacks_in_multimodal_fusion_for_autonomous_driv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Temporal Misalignment Attacks in Multimodal Fusion for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/detecting_temporal_misalignment_attacks_in_multimodal_fusion_for_autonomous_driv/](https://papernotes.org/ICLR2026/autonomous_driving/detecting_temporal_misalignment_attacks_in_multimodal_fusion_for_autonomous_driv/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=SWlCJab9gZ](https://openreview.net/forum?id=SWlCJab9gZ)  
 **代码**: https://github.com/shahriar0651/AION  

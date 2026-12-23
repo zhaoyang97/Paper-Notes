@@ -13,8 +13,12 @@ tags:
   - "Agentic AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/videosearch-r1_iterative_video_retrieval_and_reasoning_via_soft_query_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoSearch-R1: Iterative Video Retrieval and Reasoning via Soft Query Refinement
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/videosearch-r1_iterative_video_retrieval_and_reasoning_via_soft_query_refinement/](https://papernotes.org/ECCV2026/vlm_reasoning/videosearch-r1_iterative_video_retrieval_and_reasoning_via_soft_query_refinement/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00446](https://arxiv.org/abs/2607.00446)  
 **代码**: [https://mlvlab.github.io/VideoSearch-R1/](https://mlvlab.github.io/VideoSearch-R1/) (已开源)  

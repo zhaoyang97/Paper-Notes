@@ -13,8 +13,12 @@ tags:
   - "Greedy Traversal Clustering"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/mtr-suite_a_framework_for_evaluating_and_synthesizing_conversational_retrieval_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTR-Suite: A Framework for Evaluating and Synthesizing Conversational Retrieval Benchmarks
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/mtr-suite_a_framework_for_evaluating_and_synthesizing_conversational_retrieval_b/](https://papernotes.org/ACL2026/information_retrieval/mtr-suite_a_framework_for_evaluating_and_synthesizing_conversational_retrieval_b/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.20729](https://arxiv.org/abs/2605.20729)  
 **代码**: https://github.com/rangehow/mtr-suite  

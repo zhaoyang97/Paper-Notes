@@ -13,8 +13,12 @@ tags:
   - "语义粒度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/semantic_granularity_navigation_in_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Granularity Navigation in Image Editing
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/semantic_granularity_navigation_in_image_editing/](https://papernotes.org/ICML2026/image_generation/semantic_granularity_navigation_in_image_editing/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21190](https://arxiv.org/abs/2605.21190)  
 **代码**: 待确认  

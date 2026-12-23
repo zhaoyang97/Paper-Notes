@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/sculptor_empowering_llms_with_cognitive_agency_via_active_context_management/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sculptor: Empowering LLMs with Cognitive Agency via Active Context Management
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/sculptor_empowering_llms_with_cognitive_agency_via_active_context_management/](https://papernotes.org/ICLR2026/llm_agent/sculptor_empowering_llms_with_cognitive_agency_via_active_context_management/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HPeiH7da0Z](https://openreview.net/forum?id=HPeiH7da0Z)  
 **代码**: 待确认  

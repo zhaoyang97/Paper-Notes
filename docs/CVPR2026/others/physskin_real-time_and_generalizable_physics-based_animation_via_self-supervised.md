@@ -12,8 +12,12 @@ tags:
   - "线性混合蒙皮"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/physskin_real-time_and_generalizable_physics-based_animation_via_self-supervised/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysSkin: Real-Time and Generalizable Physics-Based Skin Simulation
 
+**网页版**: [https://papernotes.org/CVPR2026/others/physskin_real-time_and_generalizable_physics-based_animation_via_self-supervised/](https://papernotes.org/CVPR2026/others/physskin_real-time_and_generalizable_physics-based_animation_via_self-supervised/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.23194](https://arxiv.org/abs/2603.23194)  
 **代码**: [项目页](https://zju3dv.github.io/PhysSkin/)  

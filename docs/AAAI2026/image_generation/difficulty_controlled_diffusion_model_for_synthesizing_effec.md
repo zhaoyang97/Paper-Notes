@@ -13,8 +13,12 @@ tags:
   - "难度编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/difficulty_controlled_diffusion_model_for_synthesizing_effec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Difficulty Controlled Diffusion Model for Synthesizing Effective Training Data
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/difficulty_controlled_diffusion_model_for_synthesizing_effec/](https://papernotes.org/AAAI2026/image_generation/difficulty_controlled_diffusion_model_for_synthesizing_effec/)  
 **会议**: AAAI 2026  
 **arXiv**: [2411.18109](https://arxiv.org/abs/2411.18109)  
 **代码**: [https://github.com/komejisatori/Difficulty-Aware-Synthesis](https://github.com/komejisatori/Difficulty-Aware-Synthesis)  

@@ -13,8 +13,12 @@ tags:
   - "概率融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/c-genreg_training-free_3d_point_cloud_registration_by_multi-view-consistent_geom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-GenReg: Training-Free 3D Point Cloud Registration by Multi-View-Consistent Geometry-to-Image Generation with Probabilistic Modalities Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/c-genreg_training-free_3d_point_cloud_registration_by_multi-view-consistent_geom/](https://papernotes.org/CVPR2026/localization_slam/c-genreg_training-free_3d_point_cloud_registration_by_multi-view-consistent_geom/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.16680](https://arxiv.org/abs/2604.16680)  
 **代码**: https://github.com/yuvalH9/CGenReg （有）  

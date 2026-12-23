@@ -13,8 +13,12 @@ tags:
   - "用户偏好"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/perfit_exploring_personalization_shifts_in_representation_space_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PerFit: Exploring Personalization Shifts in Representation Space of LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/perfit_exploring_personalization_shifts_in_representation_space_of_llms/](https://papernotes.org/ICLR2026/llm_nlp/perfit_exploring_personalization_shifts_in_representation_space_of_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Lwn67fk9e1](https://openreview.net/forum?id=Lwn67fk9e1)  
 **代码**: 论文称已提供项目主页代码，缓存中未给出具体 URL  

@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/forcevla_enhancing_vla_models_with_a_force-aware_moe_for_contact-rich_manipulati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForceVLA: Enhancing VLA Models with a Force-aware MoE for Contact-rich Manipulation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/forcevla_enhancing_vla_models_with_a_force-aware_moe_for_contact-rich_manipulati/](https://papernotes.org/NeurIPS2025/multimodal_vlm/forcevla_enhancing_vla_models_with_a_force-aware_moe_for_contact-rich_manipulati/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22159](https://arxiv.org/abs/2505.22159)  
 **代码**: 待开源  

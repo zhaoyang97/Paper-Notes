@@ -13,8 +13,12 @@ tags:
   - "LLM多语言能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/causal_inference/parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallel Universes, Parallel Languages: A Comprehensive Study on LLM-based Multilingual Counterfactual Example Generation
 
+**网页版**: [https://papernotes.org/ACL2026/causal_inference/parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili/](https://papernotes.org/ACL2026/causal_inference/parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.00263](https://arxiv.org/abs/2601.00263)  
 **代码**: [GitHub](https://github.com/qiaw99/multicfe)  

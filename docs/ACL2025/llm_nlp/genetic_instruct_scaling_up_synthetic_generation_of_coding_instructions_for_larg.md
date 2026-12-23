@@ -13,8 +13,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/genetic_instruct_scaling_up_synthetic_generation_of_coding_instructions_for_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Genetic Instruct: Scaling up Synthetic Generation of Coding Instructions for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/genetic_instruct_scaling_up_synthetic_generation_of_coding_instructions_for_larg/](https://papernotes.org/ACL2025/llm_nlp/genetic_instruct_scaling_up_synthetic_generation_of_coding_instructions_for_larg/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.21077](https://arxiv.org/abs/2407.21077)  
 **代码**: [https://huggingface.co/datasets/nvidia/OpenCodeGeneticInstruct](https://huggingface.co/datasets/nvidia/OpenCodeGeneticInstruct)  

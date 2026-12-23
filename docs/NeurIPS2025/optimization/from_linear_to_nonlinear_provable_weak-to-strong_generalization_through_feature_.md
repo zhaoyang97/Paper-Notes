@@ -13,8 +13,12 @@ tags:
   - "CNN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/from_linear_to_nonlinear_provable_weak-to-strong_generalization_through_feature_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Linear to Nonlinear: Provable Weak-to-Strong Generalization through Feature Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/from_linear_to_nonlinear_provable_weak-to-strong_generalization_through_feature_/](https://papernotes.org/NeurIPS2025/optimization/from_linear_to_nonlinear_provable_weak-to-strong_generalization_through_feature_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24812](https://arxiv.org/abs/2510.24812)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Dreamer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/mind_dreamer_untethering_imagination_via_active_causal_intervention_on_latent_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind Dreamer: Untethering Imagination via Active Causal Intervention on Latent Manifolds
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/mind_dreamer_untethering_imagination_via_active_causal_intervention_on_latent_ma/](https://papernotes.org/ICML2026/reinforcement_learning/mind_dreamer_untethering_imagination_via_active_causal_intervention_on_latent_ma/)  
 **会议**: ICML2026  
 **arXiv**: [2605.16030](https://arxiv.org/abs/2605.16030)  
 **代码**: 待确认  

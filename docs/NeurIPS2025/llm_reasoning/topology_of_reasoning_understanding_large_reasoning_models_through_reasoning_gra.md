@@ -13,8 +13,12 @@ tags:
   - "chain-of-thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/topology_of_reasoning_understanding_large_reasoning_models_through_reasoning_gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topology of Reasoning: Understanding Large Reasoning Models through Reasoning Graph Properties
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/topology_of_reasoning_understanding_large_reasoning_models_through_reasoning_gra/](https://papernotes.org/NeurIPS2025/llm_reasoning/topology_of_reasoning_understanding_large_reasoning_models_through_reasoning_gra/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05744](https://arxiv.org/abs/2506.05744)  
 **代码**: [GitHub](https://github.com/gouki510/Topology_of_Reasoning)  

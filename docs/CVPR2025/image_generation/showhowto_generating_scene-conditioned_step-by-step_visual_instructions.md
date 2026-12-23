@@ -13,8 +13,12 @@ tags:
   - "分步生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/showhowto_generating_scene-conditioned_step-by-step_visual_instructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShowHowTo: Generating Scene-Conditioned Step-by-Step Visual Instructions
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/showhowto_generating_scene-conditioned_step-by-step_visual_instructions/](https://papernotes.org/CVPR2025/image_generation/showhowto_generating_scene-conditioned_step-by-step_visual_instructions/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01987](https://arxiv.org/abs/2412.01987)  
 **代码**: [https://soczech.github.io/showhowto/](https://soczech.github.io/showhowto/)  

@@ -13,8 +13,12 @@ tags:
   - "指令层级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/prompt_injection_as_role_confusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt Injection as Role Confusion
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/prompt_injection_as_role_confusion/](https://papernotes.org/ICML2026/llm_reasoning/prompt_injection_as_role_confusion/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.12277](https://arxiv.org/abs/2603.12277)  
 **代码**: https://role-confusion.github.io  

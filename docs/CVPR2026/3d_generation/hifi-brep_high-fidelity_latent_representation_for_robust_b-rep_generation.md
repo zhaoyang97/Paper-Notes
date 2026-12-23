@@ -13,8 +13,12 @@ tags:
   - "可微有效性约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiFi-BRep: High-Fidelity Latent Representation for Robust B-Rep Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/](https://papernotes.org/CVPR2026/3d_generation/hifi-brep_high-fidelity_latent_representation_for_robust_b-rep_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hou_HiFi-BRep_High-Fidelity_Latent_Representation_for_Robust_B-Rep_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/1nnoh/HiFi-BRep  

@@ -13,8 +13,12 @@ tags:
   - "MRI重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Selection of Sampling-Reconstruction in Fourier Compressed Sensing
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/](https://papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.11738](https://arxiv.org/abs/2409.11738)  
 **代码**: [https://smhongok.github.io/ada-sel.html](https://smhongok.github.io/ada-sel.html) (有项目页)  

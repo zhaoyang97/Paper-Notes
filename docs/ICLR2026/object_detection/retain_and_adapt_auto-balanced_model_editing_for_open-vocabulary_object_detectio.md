@@ -13,8 +13,12 @@ tags:
   - "顺序无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/retain_and_adapt_auto-balanced_model_editing_for_open-vocabulary_object_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retain and Adapt: Auto-Balanced Model Editing for Open-Vocabulary Object Detection under Domain Shifts
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/retain_and_adapt_auto-balanced_model_editing_for_open-vocabulary_object_detectio/](https://papernotes.org/ICLR2026/object_detection/retain_and_adapt_auto-balanced_model_editing_for_open-vocabulary_object_detectio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4fOGZWupMM](https://openreview.net/forum?id=4fOGZWupMM)  
 **代码**: 项目页（论文提及，待确认）  

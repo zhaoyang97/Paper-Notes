@@ -13,8 +13,12 @@ tags:
   - "神经形态计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/else_efficient_deep_neural_network_inference_through_line-based_sparsity_explora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELSE: Efficient Deep Neural Network Inference through Line-based Sparsity Exploration
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/else_efficient_deep_neural_network_inference_through_line-based_sparsity_explora/](https://papernotes.org/ECCV2024/model_compression/else_efficient_deep_neural_network_inference_through_line-based_sparsity_explora/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 模型压缩  

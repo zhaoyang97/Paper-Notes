@@ -12,8 +12,12 @@ tags:
   - "逻辑推理图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/who_you_are_matters_bridging_topics_and_social_roles_via_llm-enhanced_logical_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who You Are Matters: Bridging Topics and Social Roles via LLM-Enhanced Logical Recommendation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/who_you_are_matters_bridging_topics_and_social_roles_via_llm-enhanced_logical_re/](https://papernotes.org/NeurIPS2025/recommender/who_you_are_matters_bridging_topics_and_social_roles_via_llm-enhanced_logical_re/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.10940](https://arxiv.org/abs/2505.10940)  
 **代码**: [https://github.com/Code2Q/TagCF](https://github.com/Code2Q/TagCF)  

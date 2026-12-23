@@ -13,8 +13,12 @@ tags:
   - "前馈推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/flm-occ_feed-forward_likelihood_maximization_for_efficient_indoor_occupancy_pred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLM-Occ: Feed-forward Likelihood Maximization for Efficient Indoor Occupancy Prediction
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/flm-occ_feed-forward_likelihood_maximization_for_efficient_indoor_occupancy_pred/](https://papernotes.org/ECCV2026/autonomous_driving/flm-occ_feed-forward_likelihood_maximization_for_efficient_indoor_occupancy_pred/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.21373](https://arxiv.org/abs/2606.21373)  
 **代码**: [https://github.com/GCChen97/flm-occ](https://github.com/GCChen97/flm-occ)  

@@ -13,8 +13,12 @@ tags:
   - "场景流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GauSTAR: Gaussian Surface Tracking and Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/gaustar_gaussian_surface_tracking_and_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.10283](https://arxiv.org/abs/2501.10283)  
 **代码**: [https://eth-ait.github.io/GauSTAR/](https://eth-ait.github.io/GauSTAR/)  

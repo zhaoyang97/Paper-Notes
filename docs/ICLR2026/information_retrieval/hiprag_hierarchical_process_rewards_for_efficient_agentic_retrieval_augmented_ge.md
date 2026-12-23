@@ -14,8 +14,12 @@ tags:
   - "搜索效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/hiprag_hierarchical_process_rewards_for_efficient_agentic_retrieval_augmented_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiPRAG: Hierarchical Process Rewards for Efficient Agentic Retrieval Augmented Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/hiprag_hierarchical_process_rewards_for_efficient_agentic_retrieval_augmented_ge/](https://papernotes.org/ICLR2026/information_retrieval/hiprag_hierarchical_process_rewards_for_efficient_agentic_retrieval_augmented_ge/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Gt4v9WBPzm](https://openreview.net/forum?id=Gt4v9WBPzm)  
 **代码**: [https://github.com/qualidea1217/HiPRAG](https://github.com/qualidea1217/HiPRAG)  

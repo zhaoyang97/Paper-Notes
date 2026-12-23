@@ -13,8 +13,12 @@ tags:
   - "定理证明"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/entailment-preserving_first-order_logic_representations_in_natural_language_enta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entailment-Preserving First-order Logic Representations in Natural Language Entailment
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/entailment-preserving_first-order_logic_representations_in_natural_language_enta/](https://papernotes.org/ACL2025/llm_efficiency/entailment-preserving_first-order_logic_representations_in_natural_language_enta/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.16757](https://arxiv.org/abs/2502.16757)  
 **代码**: 无  

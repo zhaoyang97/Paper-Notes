@@ -13,8 +13,12 @@ tags:
   - "映射缺陷"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/on_the_out-of-distribution_generalization_of_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Out-of-Distribution Generalization of Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/on_the_out-of-distribution_generalization_of_large_multimodal_models/](https://papernotes.org/CVPR2025/multimodal_vlm/on_the_out-of-distribution_generalization_of_large_multimodal_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2402.06599](https://arxiv.org/abs/2402.06599)  
 **代码**: 无  

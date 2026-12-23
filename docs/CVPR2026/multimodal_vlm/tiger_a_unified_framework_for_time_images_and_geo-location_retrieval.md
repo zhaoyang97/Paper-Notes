@@ -13,8 +13,12 @@ tags:
   - "摄像头数据清洗"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/tiger_a_unified_framework_for_time_images_and_geo-location_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIGeR: A Unified Framework for Time, Images and Geo-location Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/tiger_a_unified_framework_for_time_images_and_geo-location_retrieval/](https://papernotes.org/CVPR2026/multimodal_vlm/tiger_a_unified_framework_for_time_images_and_geo-location_retrieval/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.24749](https://arxiv.org/abs/2603.24749)  
 **代码**: 无  

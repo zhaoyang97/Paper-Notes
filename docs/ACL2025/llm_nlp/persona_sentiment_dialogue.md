@@ -7,8 +7,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Persona Sentiment Sensitivity in Personalized Dialogue Generation
 
+- **网页版**: [https://papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/](https://papernotes.org/ACL2025/llm_nlp/persona_sentiment_dialogue/)
 - **会议**: ACL 2025
 - **arXiv**: [2502.11423](https://arxiv.org/abs/2502.11423)
 - **代码**: [GitHub](https://github.com/imsongpasimin/PesonaSensitivity)

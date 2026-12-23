@@ -13,8 +13,12 @@ tags:
   - "低秩分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/masquant_modality-aware_smoothing_quantization_for_multimodal_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASQuant: Modality-Aware Smoothing Quantization for Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/masquant_modality-aware_smoothing_quantization_for_multimodal_large_language_mod/](https://papernotes.org/CVPR2026/vlm_efficiency/masquant_modality-aware_smoothing_quantization_for_multimodal_large_language_mod/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.04800](https://arxiv.org/abs/2603.04800)  
 **代码**: [https://github.com/alibaba/EfficientAI](https://github.com/alibaba/EfficientAI)  

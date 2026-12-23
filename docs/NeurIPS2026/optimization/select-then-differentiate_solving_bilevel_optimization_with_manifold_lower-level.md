@@ -13,8 +13,12 @@ tags:
   - "数据重加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Select-then-differentiate: Solving Bilevel Optimization with Manifold Lower-level Solution Sets
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/](https://papernotes.org/NeurIPS2026/optimization/select-then-differentiate_solving_bilevel_optimization_with_manifold_lower-level/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09209](https://arxiv.org/abs/2605.09209)  
 **OpenReview**: [https://openreview.net/forum?id=NLXLf4kGZu](https://openreview.net/forum?id=NLXLf4kGZu)  

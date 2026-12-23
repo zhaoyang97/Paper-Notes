@@ -13,8 +13,12 @@ tags:
   - "层排布蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/multilingual_mt/multilinguality_in_hybrid_attention_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multilinguality in Hybrid Attention LLMs
 
+**网页版**: [https://papernotes.org/ICLR2027/multilingual_mt/multilinguality_in_hybrid_attention_llms/](https://papernotes.org/ICLR2027/multilingual_mt/multilinguality_in_hybrid_attention_llms/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35378](https://arxiv.org/abs/2609.35378)  
 **OpenReview**: [https://openreview.net/forum?id=xT5agIyCVG](https://openreview.net/forum?id=xT5agIyCVG)  

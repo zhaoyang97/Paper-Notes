@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/rksc_reasoning-aware_kv_cache_sharing_and_confident_early_exit_for_multi-step_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RKSC: Reasoning-Aware KV Cache Sharing and Confident Early Exit for Multi-Step LLM Inference
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/rksc_reasoning-aware_kv_cache_sharing_and_confident_early_exit_for_multi-step_ll/](https://papernotes.org/ICML2026/llm_efficiency/rksc_reasoning-aware_kv_cache_sharing_and_confident_early_exit_for_multi-step_ll/)  
 **会议**: ICML2026  
 **arXiv**: [2606.09937](https://arxiv.org/abs/2606.09937)  
 **代码**: https://github.com/AnirudhSekar/RKSC  

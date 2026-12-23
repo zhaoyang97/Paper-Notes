@@ -13,8 +13,12 @@ tags:
   - "信息增益"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/enhancing_multimodal_misinformation_detection_by_replaying_the_whole_story_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Multimodal Misinformation Detection by Replaying the Whole Story from Image Modality Perspective
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/enhancing_multimodal_misinformation_detection_by_replaying_the_whole_story_from_/](https://papernotes.org/AAAI2026/image_generation/enhancing_multimodal_misinformation_detection_by_replaying_the_whole_story_from_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06284](https://arxiv.org/abs/2511.06284)  
 **代码**: [https://github.com/wangbing1416/RETSIMD](https://github.com/wangbing1416/RETSIMD)  

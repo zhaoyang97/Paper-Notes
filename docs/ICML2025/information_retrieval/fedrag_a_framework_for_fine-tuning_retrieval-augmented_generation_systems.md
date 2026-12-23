@@ -8,8 +8,12 @@ tags:
   - "信息检索/RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/information_retrieval/fedrag_a_framework_for_fine-tuning_retrieval-augmented_generation_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedRAG: A Framework for Fine-Tuning Retrieval-Augmented Generation Systems
 
+**网页版**: [https://papernotes.org/ICML2025/information_retrieval/fedrag_a_framework_for_fine-tuning_retrieval-augmented_generation_systems/](https://papernotes.org/ICML2025/information_retrieval/fedrag_a_framework_for_fine-tuning_retrieval-augmented_generation_systems/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.09200](https://arxiv.org/abs/2506.09200)  
 **领域**: 信息检索  

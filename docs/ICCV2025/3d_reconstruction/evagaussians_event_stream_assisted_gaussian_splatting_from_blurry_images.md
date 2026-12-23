@@ -13,8 +13,12 @@ tags:
   - "捆绑调整"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/evagaussians_event_stream_assisted_gaussian_splatting_from_blurry_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvaGaussians: Event Stream Assisted Gaussian Splatting from Blurry Images
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/evagaussians_event_stream_assisted_gaussian_splatting_from_blurry_images/](https://papernotes.org/ICCV2025/3d_reconstruction/evagaussians_event_stream_assisted_gaussian_splatting_from_blurry_images/)  
 **会议**: ICCV 2025  
 **arXiv**: [2405.20224](https://arxiv.org/abs/2405.20224)  
 **代码**: 有（项目页面发布）  

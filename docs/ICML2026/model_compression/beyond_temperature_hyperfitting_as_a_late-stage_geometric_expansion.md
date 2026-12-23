@@ -13,8 +13,12 @@ tags:
   - "贪心解码退化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/beyond_temperature_hyperfitting_as_a_late-stage_geometric_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Temperature: Hyperfitting as a Late-Stage Geometric Expansion
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/beyond_temperature_hyperfitting_as_a_late-stage_geometric_expansion/](https://papernotes.org/ICML2026/model_compression/beyond_temperature_hyperfitting_as_a_late-stage_geometric_expansion/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.22579](https://arxiv.org/abs/2605.22579)  
 **代码**: 无  

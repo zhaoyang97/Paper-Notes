@@ -13,8 +13,12 @@ tags:
   - "数据高效对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/reasoned_safety_alignment_ensuring_jailbreak_defense_via_answer-then-check/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoned Safety Alignment: Ensuring Jailbreak Defense via Answer-Then-Check
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/reasoned_safety_alignment_ensuring_jailbreak_defense_via_answer-then-check/](https://papernotes.org/ICLR2026/llm_alignment/reasoned_safety_alignment_ensuring_jailbreak_defense_via_answer-then-check/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.11629](https://arxiv.org/abs/2509.11629)  
 **代码**: [https://huggingface.co/datasets/ByteDance-Seed/ReSA](https://huggingface.co/datasets/ByteDance-Seed/ReSA)  

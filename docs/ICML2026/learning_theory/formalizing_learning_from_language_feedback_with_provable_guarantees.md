@@ -15,8 +15,12 @@ tags:
   - "推理时探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/formalizing_learning_from_language_feedback_with_provable_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Formalizing Learning from Language Feedback with Provable Guarantees
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/formalizing_learning_from_language_feedback_with_provable_guarantees/](https://papernotes.org/ICML2026/learning_theory/formalizing_learning_from_language_feedback_with_provable_guarantees/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.10341](https://arxiv.org/abs/2506.10341)  
 **代码**: 待确认  

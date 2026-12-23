@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LagerNVS: Latent Geometry for Fully Neural Real-time Novel View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/lagernvs_latent_geometry_for_fully_neural_real-time_novel_view_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Szymanowicz_LagerNVS_Latent_Geometry_for_Fully_Neural_Real-time_Novel_View_Synthesis_CVPR_2026_paper.html)  
 **代码**: https://szymanowiczs.github.io/lagernvs （项目页，含代码/模型）  

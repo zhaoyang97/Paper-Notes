@@ -13,8 +13,12 @@ tags:
   - "Spider benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/agentiql_an_agent-inspired_multi-expert_framework_for_text-to-sql_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentiQL: An Agent-Inspired Multi-Expert Framework for Text-to-SQL Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/agentiql_an_agent-inspired_multi-expert_framework_for_text-to-sql_generation/](https://papernotes.org/NeurIPS2025/interpretability/agentiql_an_agent-inspired_multi-expert_framework_for_text-to-sql_generation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10661](https://arxiv.org/abs/2510.10661)  
 **代码**: 将公开  

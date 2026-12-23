@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/dropping_anchor_and_spherical_harmonics_for_sparse-view_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DropAnSH-GS: Dropping Anchor and Spherical Harmonics for Sparse-view Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/dropping_anchor_and_spherical_harmonics_for_sparse-view_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/dropping_anchor_and_spherical_harmonics_for_sparse-view_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20933](https://arxiv.org/abs/2602.20933)  
 **代码**: [项目页](https://sk-fun.fun/DropAnSH-GS)  

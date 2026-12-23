@@ -14,8 +14,12 @@ tags:
   - "LLM 预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/moss_efficient_and_accurate_fp8_llm_training_with_microscaling_and_automatic_sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOSS: Efficient and Accurate FP8 LLM Training with Microscaling and Automatic Scaling
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/moss_efficient_and_accurate_fp8_llm_training_with_microscaling_and_automatic_sca/](https://papernotes.org/ICLR2026/model_compression/moss_efficient_and_accurate_fp8_llm_training_with_microscaling_and_automatic_sca/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uvgJM9RQ6T](https://openreview.net/forum?id=uvgJM9RQ6T)  
 **代码**: 待确认  

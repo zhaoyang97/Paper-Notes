@@ -13,8 +13,12 @@ tags:
   - "视频扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/versecrafter_dynamic_realistic_video_world_model_with_4d_geometric_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VerseCrafter: Dynamic Realistic Video World Model with 4D Geometric Control
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/versecrafter_dynamic_realistic_video_world_model_with_4d_geometric_control/](https://papernotes.org/CVPR2026/video_generation/versecrafter_dynamic_realistic_video_world_model_with_4d_geometric_control/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.05138](https://arxiv.org/abs/2601.05138)  
 **代码**: [https://sixiaozheng.github.io/VerseCrafter_page/](https://sixiaozheng.github.io/VerseCrafter_page/)  

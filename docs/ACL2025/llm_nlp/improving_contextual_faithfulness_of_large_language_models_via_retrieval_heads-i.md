@@ -13,8 +13,12 @@ tags:
   - "长文本问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/improving_contextual_faithfulness_of_large_language_models_via_retrieval_heads-i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Contextual Faithfulness of Large Language Models via Retrieval Heads-Induced Optimization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/improving_contextual_faithfulness_of_large_language_models_via_retrieval_heads-i/](https://papernotes.org/ACL2025/llm_nlp/improving_contextual_faithfulness_of_large_language_models_via_retrieval_heads-i/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.13573](https://arxiv.org/abs/2501.13573)  
 **代码**: [github](https://github.com/LuckyyySTA/faithful-LFQA)  

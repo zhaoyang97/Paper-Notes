@@ -13,8 +13,12 @@ tags:
   - "动态规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/an_approximation_algorithm_for_graph_label_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Approximation Algorithm for Graph Label Selection
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/an_approximation_algorithm_for_graph_label_selection/](https://papernotes.org/ICML2026/graph_learning/an_approximation_algorithm_for_graph_label_selection/)  
 **会议**: ICML2026  
 **arXiv**: [2605.18623](https://arxiv.org/abs/2605.18623)  
 **代码**: https://github.com/josia-john/icml2026-graph-label-selection  

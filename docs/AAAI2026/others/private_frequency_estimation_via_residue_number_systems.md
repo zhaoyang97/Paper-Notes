@@ -12,8 +12,12 @@ tags:
   - "数据重建攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/private_frequency_estimation_via_residue_number_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Private Frequency Estimation via Residue Number Systems
 
+**网页版**: [https://papernotes.org/AAAI2026/others/private_frequency_estimation_via_residue_number_systems/](https://papernotes.org/AAAI2026/others/private_frequency_estimation_via_residue_number_systems/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11569](https://arxiv.org/abs/2511.11569)  
 **代码**: [GitHub](https://github.com/hharcolezi/private-frequency-oracle-rns)  

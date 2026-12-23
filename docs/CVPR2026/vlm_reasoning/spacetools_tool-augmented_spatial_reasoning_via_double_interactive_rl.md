@@ -13,8 +13,12 @@ tags:
   - "具身操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/spacetools_tool-augmented_spatial_reasoning_via_double_interactive_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaceTools: Tool-Augmented Spatial Reasoning via Double Interactive RL
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/spacetools_tool-augmented_spatial_reasoning_via_double_interactive_rl/](https://papernotes.org/CVPR2026/vlm_reasoning/spacetools_tool-augmented_spatial_reasoning_via_double_interactive_rl/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.04069](https://arxiv.org/abs/2512.04069)  
 **代码**: 有（Project Page / Code，论文标注开源 Toolshed）  

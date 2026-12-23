@@ -12,8 +12,12 @@ tags:
   - "广义 JS 散度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/black-box_detection_of_llm-generated_text_using_generalized_jensen-shannon_diver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Black-Box Detection of LLM-Generated Text Using Generalized Jensen-Shannon Divergence
 
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/black-box_detection_of_llm-generated_text_using_generalized_jensen-shannon_diver/](https://papernotes.org/ICML2026/aigc_detection/black-box_detection_of_llm-generated_text_using_generalized_jensen-shannon_diver/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.07500](https://arxiv.org/abs/2510.07500)  
 **代码**: 暂无公开  

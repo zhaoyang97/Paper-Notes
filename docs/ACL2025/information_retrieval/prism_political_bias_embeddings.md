@@ -13,8 +13,12 @@ tags:
   - "多样化检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/prism_political_bias_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: A Framework for Producing Interpretable Political Bias Embeddings with Political-Aware Cross-Encoder
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/prism_political_bias_embeddings/](https://papernotes.org/ACL2025/information_retrieval/prism_political_bias_embeddings/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24646](https://arxiv.org/abs/2505.24646)  
 **代码**: [https://github.com/dukesun99/ACL-PRISM](https://github.com/dukesun99/ACL-PRISM)  

@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/emergence_and_evolution_of_interpretable_concepts_in_diffusi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergence and Evolution of Interpretable Concepts in Diffusion Models
+
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/emergence_and_evolution_of_interpretable_concepts_in_diffusi/](https://papernotes.org/NeurIPS2025/image_generation/emergence_and_evolution_of_interpretable_concepts_in_diffusi/)  
 
 ## 基本信息
 - **arXiv**: 2504.15473

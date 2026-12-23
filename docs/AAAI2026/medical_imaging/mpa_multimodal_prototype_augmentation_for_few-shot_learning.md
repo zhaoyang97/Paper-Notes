@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/mpa_multimodal_prototype_augmentation_for_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPA: Multimodal Prototype Augmentation for Few-Shot Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/mpa_multimodal_prototype_augmentation_for_few-shot_learning/](https://papernotes.org/AAAI2026/medical_imaging/mpa_multimodal_prototype_augmentation_for_few-shot_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.10143](https://arxiv.org/abs/2602.10143)  
 **代码**: [GitHub](https://github.com/ww36user/MPA)  

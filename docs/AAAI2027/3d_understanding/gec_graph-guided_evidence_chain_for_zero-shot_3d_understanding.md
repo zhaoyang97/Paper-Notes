@@ -13,8 +13,12 @@ tags:
   - "证据链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/3d_understanding/gec_graph-guided_evidence_chain_for_zero-shot_3d_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEC: Graph-Guided Evidence Chain for Zero-Shot 3D Understanding
 
+**网页版**: [https://papernotes.org/AAAI2027/3d_understanding/gec_graph-guided_evidence_chain_for_zero-shot_3d_understanding/](https://papernotes.org/AAAI2027/3d_understanding/gec_graph-guided_evidence_chain_for_zero-shot_3d_understanding/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.08437](https://arxiv.org/abs/2612.08437)  
 **论文**: [项目页](https://yjw1805.github.io/GEC-Chain/)  

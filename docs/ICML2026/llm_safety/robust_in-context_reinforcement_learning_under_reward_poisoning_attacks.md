@@ -13,8 +13,12 @@ tags:
   - "元强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust In-Context Reinforcement Learning Under Reward Poisoning Attacks
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/](https://papernotes.org/ICML2026/llm_safety/robust_in-context_reinforcement_learning_under_reward_poisoning_attacks/)  
 **会议**: ICML2026  
 **arXiv**: [2506.06891](https://arxiv.org/abs/2506.06891)  
 **代码**: 待确认  

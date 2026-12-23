@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/latte_collaborative_test-time_adaptation_of_vision-language_models_in_federated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LATTE: Collaborative Test-Time Adaptation of Vision-Language Models in Federated Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/latte_collaborative_test-time_adaptation_of_vision-language_models_in_federated_/](https://papernotes.org/ICCV2025/llm_safety/latte_collaborative_test-time_adaptation_of_vision-language_models_in_federated_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.21494](https://arxiv.org/abs/2507.21494)  
 **代码**: [GitHub](https://github.com/baowenxuan/Latte)  

@@ -13,8 +13,12 @@ tags:
   - "幻觉检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/on_synthesizing_data_for_context_attribution_in_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Synthesizing Data for Context Attribution in Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/on_synthesizing_data_for_context_attribution_in_question_answering/](https://papernotes.org/ACL2025/llm_nlp/on_synthesizing_data_for_context_attribution_in_question_answering/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.05317](https://arxiv.org/abs/2504.05317)  
 **代码**: 无  

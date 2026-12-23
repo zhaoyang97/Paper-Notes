@@ -13,8 +13,12 @@ tags:
   - "结构化网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/dualprim_compact_3d_reconstruction_with_positive_and_negative_primitives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualPrim: Compact 3D Reconstruction with Positive and Negative Primitives
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/dualprim_compact_3d_reconstruction_with_positive_and_negative_primitives/](https://papernotes.org/CVPR2026/3d_reconstruction/dualprim_compact_3d_reconstruction_with_positive_and_negative_primitives/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_DualPrim_Compact_3D_Reconstruction_with_Positive_and_Negative_Primitives_CVPR_2026_paper.html)  
 **代码**: 无  

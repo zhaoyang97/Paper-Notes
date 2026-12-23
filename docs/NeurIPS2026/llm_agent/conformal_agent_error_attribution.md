@@ -13,8 +13,12 @@ tags:
   - "自动化状态回滚"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/conformal_agent_error_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Agent Error Attribution
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/conformal_agent_error_attribution/](https://papernotes.org/NeurIPS2026/llm_agent/conformal_agent_error_attribution/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06788](https://arxiv.org/abs/2605.06788)  
 **OpenReview**: [https://openreview.net/forum?id=fvwWOlglCS](https://openreview.net/forum?id=fvwWOlglCS)  

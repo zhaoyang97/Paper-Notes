@@ -13,8 +13,12 @@ tags:
   - "空间-焦距双约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualFocus: Depth from Focus with Spatio-Focal Dual Variational Constraints
 
+**网页版**: [https://papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/](https://papernotes.org/NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.21992](https://arxiv.org/abs/2509.21992)  
 **代码**: 未开源  

@@ -14,8 +14,12 @@ tags:
   - "敏捷规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/bilevel_mcts_for_amortized_o1_node_selection_in_classical_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilevel MCTS for Amortized O(1) Node Selection in Classical Planning
 
+**网页版**: [https://papernotes.org/AAAI2026/others/bilevel_mcts_for_amortized_o1_node_selection_in_classical_planning/](https://papernotes.org/AAAI2026/others/bilevel_mcts_for_amortized_o1_node_selection_in_classical_planning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.08385](https://arxiv.org/abs/2508.08385)  
 **代码**: [https://github.com/guicho271828/downward-mcts](https://github.com/guicho271828/downward-mcts)  

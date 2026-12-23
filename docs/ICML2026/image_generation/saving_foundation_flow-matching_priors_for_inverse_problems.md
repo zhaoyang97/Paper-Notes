@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/saving_foundation_flow-matching_priors_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saving Foundation Flow-Matching Priors for Inverse Problems
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/saving_foundation_flow-matching_priors_for_inverse_problems/](https://papernotes.org/ICML2026/image_generation/saving_foundation_flow-matching_priors_for_inverse_problems/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.16520](https://arxiv.org/abs/2511.16520)  
 **代码**: https://sun-umn.github.io/xm-plug/ (项目页)  

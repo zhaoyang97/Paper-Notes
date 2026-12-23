@@ -13,8 +13,12 @@ tags:
   - "文生图后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/designing_instance-level_sampling_schedules_via_reinforce_with_james-stein_shrin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Designing Instance-Level Sampling Schedules via REINFORCE with James-Stein Shrinkage
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/designing_instance-level_sampling_schedules_via_reinforce_with_james-stein_shrin/](https://papernotes.org/CVPR2026/image_generation/designing_instance-level_sampling_schedules_via_reinforce_with_james-stein_shrin/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.22177](https://arxiv.org/abs/2511.22177)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "解码动态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/a_statistical_and_multi-perspective_revisiting_of_the_membership_inference_attac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Statistical and Multi-Perspective Revisiting of the Membership Inference Attack in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/a_statistical_and_multi-perspective_revisiting_of_the_membership_inference_attac/](https://papernotes.org/ACL2025/llm_safety/a_statistical_and_multi-perspective_revisiting_of_the_membership_inference_attac/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.13475](https://arxiv.org/abs/2412.13475)  
 **代码**: 无  

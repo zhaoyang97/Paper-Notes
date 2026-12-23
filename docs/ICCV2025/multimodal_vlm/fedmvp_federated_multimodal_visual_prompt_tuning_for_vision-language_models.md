@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/fedmvp_federated_multimodal_visual_prompt_tuning_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedMVP: Federated Multimodal Visual Prompt Tuning for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/fedmvp_federated_multimodal_visual_prompt_tuning_for_vision-language_models/](https://papernotes.org/ICCV2025/multimodal_vlm/fedmvp_federated_multimodal_visual_prompt_tuning_for_vision-language_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.20860](https://arxiv.org/abs/2504.20860)  
 **代码**: [https://github.com/mainaksingha01/FedMVP](https://github.com/mainaksingha01/FedMVP)  

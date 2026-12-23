@@ -13,8 +13,12 @@ tags:
   - "神经风格迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/capacity-controlled_multi-view_stylization_of_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capacity-Controlled Multi-View Stylization of 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/capacity-controlled_multi-view_stylization_of_3d_gaussian_splatting/](https://papernotes.org/ECCV2026/3d_generation/capacity-controlled_multi-view_stylization_of_3d_gaussian_splatting/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.26754](https://arxiv.org/abs/2606.26754)  
 **项目页**: [https://vcc2310.github.io/SceneStyler/](https://vcc2310.github.io/SceneStyler/)  

@@ -13,8 +13,12 @@ tags:
   - "因果干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/can_saes_reveal_and_mitigate_racial_biases_of_llms_in_healthcare/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can SAEs Reveal and Mitigate Racial Biases of LLMs in Healthcare?
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/can_saes_reveal_and_mitigate_racial_biases_of_llms_in_healthcare/](https://papernotes.org/ICLR2026/medical_nlp/can_saes_reveal_and_mitigate_racial_biases_of_llms_in_healthcare/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.00177](https://arxiv.org/abs/2511.00177)  
 **代码**: [https://github.com/hibaahsan/sae_bias/](https://github.com/hibaahsan/sae_bias/)  

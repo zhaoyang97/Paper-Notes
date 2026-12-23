@@ -13,8 +13,12 @@ tags:
   - "文本控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/touch_text-guided_controllable_generation_of_free-form_hand-object_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TOUCH: Text-guided Controllable Generation of Free-Form Hand-Object Interactions
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/touch_text-guided_controllable_generation_of_free-form_hand-object_interactions/](https://papernotes.org/ICLR2026/human_understanding/touch_text-guided_controllable_generation_of_free-form_hand-object_interactions/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4VW9HVCRw0](https://openreview.net/forum?id=4VW9HVCRw0)  
 **项目页**: [https://guangyid.github.io/hoi123touch/](https://guangyid.github.io/hoi123touch/)  

@@ -13,8 +13,12 @@ tags:
   - "DINOv2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/block_recurrent_dynamics_in_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Block Recurrent Dynamics in Vision Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/block_recurrent_dynamics_in_vision_transformers/](https://papernotes.org/ICLR2026/interpretability/block_recurrent_dynamics_in_vision_transformers/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gH3HhnfWLC](https://openreview.net/forum?id=gH3HhnfWLC)  
 **代码**: https://kempnerinstitute.github.io/raptor  

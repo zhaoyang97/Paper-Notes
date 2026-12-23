@@ -13,8 +13,12 @@ tags:
   - "情节记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/mango_multi-agent_web_navigation_via_global-view_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mango: Multi-Agent Web Navigation via Global-View Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/robotics/mango_multi-agent_web_navigation_via_global-view_optimization/](https://papernotes.org/ACL2026/robotics/mango_multi-agent_web_navigation_via_global-view_optimization/)  
 **会议**: ACL2026  
 **arXiv**: [2604.18779](https://arxiv.org/abs/2604.18779)  
 **代码**: https://github.com/VichyTong/Mango  

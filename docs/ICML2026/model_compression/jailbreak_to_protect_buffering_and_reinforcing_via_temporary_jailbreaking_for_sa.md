@@ -13,8 +13,12 @@ tags:
   - "QR 正交合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/jailbreak_to_protect_buffering_and_reinforcing_via_temporary_jailbreaking_for_sa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreak to Protect: Buffering and Reinforcing via Temporary Jailbreaking for Safe Fine-Tuning in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/jailbreak_to_protect_buffering_and_reinforcing_via_temporary_jailbreaking_for_sa/](https://papernotes.org/ICML2026/model_compression/jailbreak_to_protect_buffering_and_reinforcing_via_temporary_jailbreaking_for_sa/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.24550](https://arxiv.org/abs/2605.24550)  
 **代码**: 待确认  

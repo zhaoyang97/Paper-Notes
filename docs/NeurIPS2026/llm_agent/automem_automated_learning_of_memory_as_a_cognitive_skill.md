@@ -13,8 +13,12 @@ tags:
   - "长程决策智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/automem_automated_learning_of_memory_as_a_cognitive_skill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoMem: Automated Learning of Memory as a Cognitive Skill
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/automem_automated_learning_of_memory_as_a_cognitive_skill/](https://papernotes.org/NeurIPS2026/llm_agent/automem_automated_learning_of_memory_as_a_cognitive_skill/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.01224](https://arxiv.org/abs/2607.01224)  
 **OpenReview**: [https://openreview.net/forum?id=gOtWoYZuUo](https://openreview.net/forum?id=gOtWoYZuUo)  

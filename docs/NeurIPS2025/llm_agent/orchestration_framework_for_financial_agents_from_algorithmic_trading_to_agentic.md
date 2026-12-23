@@ -13,8 +13,12 @@ tags:
   - "量化交易"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/orchestration_framework_for_financial_agents_from_algorithmic_trading_to_agentic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Orchestration Framework for Financial Agents: From Algorithmic Trading to Agentic Trading
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/orchestration_framework_for_financial_agents_from_algorithmic_trading_to_agentic/](https://papernotes.org/NeurIPS2025/llm_agent/orchestration_framework_for_financial_agents_from_algorithmic_trading_to_agentic/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.02227](https://arxiv.org/abs/2512.02227)  
 **代码**: [GitHub](https://github.com/)  

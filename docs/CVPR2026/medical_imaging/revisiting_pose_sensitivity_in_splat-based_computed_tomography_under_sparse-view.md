@@ -13,8 +13,12 @@ tags:
   - "位姿优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/revisiting_pose_sensitivity_in_splat-based_computed_tomography_under_sparse-view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Pose Sensitivity in Splat-based Computed Tomography under Sparse-view Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/revisiting_pose_sensitivity_in_splat-based_computed_tomography_under_sparse-view/](https://papernotes.org/CVPR2026/medical_imaging/revisiting_pose_sensitivity_in_splat-based_computed_tomography_under_sparse-view/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Revisiting_Pose_Sensitivity_in_Splat-based_Computed_Tomography_under_Sparse-view_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 待确认  

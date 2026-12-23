@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/rethinking_table_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Table Instruction Tuning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/rethinking_table_instruction_tuning/](https://papernotes.org/ACL2025/llm_alignment/rethinking_table_instruction_tuning/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.14693](https://arxiv.org/abs/2501.14693)  
 **代码**: [MichiganNLP/TAMA](https://github.com/MichiganNLP/TAMA)  

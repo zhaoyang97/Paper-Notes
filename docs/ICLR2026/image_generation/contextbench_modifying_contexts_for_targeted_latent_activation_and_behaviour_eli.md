@@ -13,8 +13,12 @@ tags:
   - "流畅度-激活权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/contextbench_modifying_contexts_for_targeted_latent_activation_and_behaviour_eli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ContextBench: Modifying Contexts for Targeted Latent Activation and Behaviour Elicitation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/contextbench_modifying_contexts_for_targeted_latent_activation_and_behaviour_eli/](https://papernotes.org/ICLR2026/image_generation/contextbench_modifying_contexts_for_targeted_latent_activation_and_behaviour_eli/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xYNZ5swfJG](https://openreview.net/forum?id=xYNZ5swfJG)  
 **代码**: https://github.com/lasr-eliciting-contexts/ContextBench  

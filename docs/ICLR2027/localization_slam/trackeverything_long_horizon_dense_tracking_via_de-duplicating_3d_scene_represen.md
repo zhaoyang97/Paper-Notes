@@ -13,8 +13,12 @@ tags:
   - "动态场景表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations
 
+**网页版**: [https://papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/](https://papernotes.org/ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.30222](https://arxiv.org/abs/2609.30222)  
 **OpenReview**: [https://openreview.net/forum?id=DmqCKGPSvS](https://openreview.net/forum?id=DmqCKGPSvS)  

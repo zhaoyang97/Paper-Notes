@@ -13,8 +13,12 @@ tags:
   - "相机不变性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/co-evo_co-evolving_semantic_anchoring_and_style_diversification_for_federated_dg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CO-EVO: Co-evolving Semantic Anchoring and Style Diversification for Federated DG-ReID
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/co-evo_co-evolving_semantic_anchoring_and_style_diversification_for_federated_dg/](https://papernotes.org/ACL2026/multimodal_vlm/co-evo_co-evolving_semantic_anchoring_and_style_diversification_for_federated_dg/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.26363](https://arxiv.org/abs/2604.26363)  
 **代码**: https://github.com/NanYiyuzurn/ACL-LGPS-2026  

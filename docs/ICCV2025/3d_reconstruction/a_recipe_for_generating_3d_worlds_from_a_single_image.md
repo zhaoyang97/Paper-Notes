@@ -13,8 +13,12 @@ tags:
   - "VR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/a_recipe_for_generating_3d_worlds_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Recipe for Generating 3D Worlds from a Single Image
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/a_recipe_for_generating_3d_worlds_from_a_single_image/](https://papernotes.org/ICCV2025/3d_reconstruction/a_recipe_for_generating_3d_worlds_from_a_single_image/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.16611](https://arxiv.org/abs/2503.16611)  
 **代码**: [https://katjaschwarz.github.io/worlds/](https://katjaschwarz.github.io/worlds/) (项目页)  

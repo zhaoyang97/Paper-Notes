@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Graph Condensation via Classification Complexity Mitigation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/](https://papernotes.org/NeurIPS2025/llm_safety/robust_graph_condensation_via_classification_complexity_mitigation/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.26451](https://arxiv.org/abs/2510.26451)  
 **代码**: [GitHub](https://github.com/RingBDStack/MRGC)  

@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_surface_enhancing_llm-as-a-judge_alignment_with_human_via_internal_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Surface: Enhancing LLM-as-a-Judge Alignment with Human via Internal Representations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_surface_enhancing_llm-as-a-judge_alignment_with_human_via_internal_re/](https://papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_surface_enhancing_llm-as-a-judge_alignment_with_human_via_internal_re/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.03550](https://arxiv.org/abs/2508.03550)  
 **代码**: [https://github.com/sustech-nlp/LAGER](https://github.com/sustech-nlp/LAGER)  

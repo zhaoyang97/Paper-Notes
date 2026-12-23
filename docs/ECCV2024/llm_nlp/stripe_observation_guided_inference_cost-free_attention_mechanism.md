@@ -13,8 +13,12 @@ tags:
   - "结构化注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/stripe_observation_guided_inference_cost-free_attention_mechanism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stripe Observation Guided Inference Cost-Free Attention Mechanism
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/stripe_observation_guided_inference_cost-free_attention_mechanism/](https://papernotes.org/ECCV2024/llm_nlp/stripe_observation_guided_inference_cost-free_attention_mechanism/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **DOI**: [10.1007/978-3-031-72691-0_6](https://doi.org/10.1007/978-3-031-72691-0_6)  

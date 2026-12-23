@@ -13,8 +13,12 @@ tags:
   - "分布偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RingID: Rethinking Tree-Ring Watermarking for Enhanced Multi-Key Identification
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/](https://papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.14055](https://arxiv.org/abs/2404.14055)  
 **代码**: [https://github.com/showlab/RingID](https://github.com/showlab/RingID)  

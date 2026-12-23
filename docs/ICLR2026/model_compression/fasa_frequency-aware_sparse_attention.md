@@ -13,8 +13,12 @@ tags:
   - "长上下文推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/fasa_frequency-aware_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FASA: Frequency-Aware Sparse Attention
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/fasa_frequency-aware_sparse_attention/](https://papernotes.org/ICLR2026/model_compression/fasa_frequency-aware_sparse_attention/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.03152](https://arxiv.org/abs/2602.03152)  
 **代码**: [GitHub](https://github.com/AMAP-ML/FASA-ICLR2026)  

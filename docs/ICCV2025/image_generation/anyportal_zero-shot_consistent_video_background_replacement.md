@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/anyportal_zero-shot_consistent_video_background_replacement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyPortal: Zero-Shot Consistent Video Background Replacement
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/anyportal_zero-shot_consistent_video_background_replacement/](https://papernotes.org/ICCV2025/image_generation/anyportal_zero-shot_consistent_video_background_replacement/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.07472](https://arxiv.org/abs/2509.07472)  
 **代码**: 待发布  

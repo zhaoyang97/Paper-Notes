@@ -13,8 +13,12 @@ tags:
   - "逆噪声校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/fine-tuning_diffusion_models_via_intermediate_distribution_shaping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Tuning Diffusion Models via Intermediate Distribution Shaping
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/fine-tuning_diffusion_models_via_intermediate_distribution_shaping/](https://papernotes.org/ICLR2026/computational_biology/fine-tuning_diffusion_models_via_intermediate_distribution_shaping/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.02692](https://arxiv.org/abs/2510.02692)  
 **代码**: 无  

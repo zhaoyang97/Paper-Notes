@@ -13,8 +13,12 @@ tags:
   - "梯度投影记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/low-rank_adaptation_in_multilinear_operator_networks_for_security-preserving_inc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Rank Adaptation in Multilinear Operator Networks for Security-Preserving Incremental Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/low-rank_adaptation_in_multilinear_operator_networks_for_security-preserving_inc/](https://papernotes.org/CVPR2025/llm_safety/low-rank_adaptation_in_multilinear_operator_networks_for_security-preserving_inc/)  
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: 安全增量学习  

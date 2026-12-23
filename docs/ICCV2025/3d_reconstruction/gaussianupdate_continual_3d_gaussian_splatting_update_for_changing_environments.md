@@ -13,8 +13,12 @@ tags:
   - "生成式回放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/gaussianupdate_continual_3d_gaussian_splatting_update_for_changing_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianUpdate: Continual 3D Gaussian Splatting Update for Changing Environments
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/gaussianupdate_continual_3d_gaussian_splatting_update_for_changing_environments/](https://papernotes.org/ICCV2025/3d_reconstruction/gaussianupdate_continual_3d_gaussian_splatting_update_for_changing_environments/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.08867](https://arxiv.org/abs/2508.08867)  
 **代码**: [项目页](https://zju3dv.github.io/GaussianUpdate)  

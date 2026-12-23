@@ -13,8 +13,12 @@ tags:
   - "世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/dyna-mind_learning_to_simulate_from_experience_for_better_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dyna-Mind: Learning to Simulate from Experience for Better AI Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/dyna-mind_learning_to_simulate_from_experience_for_better_ai_agents/](https://papernotes.org/ICLR2026/llm_agent/dyna-mind_learning_to_simulate_from_experience_for_better_ai_agents/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=F848aPzCJy](https://openreview.net/forum?id=F848aPzCJy)  
 **代码**: https://github.com/jasonyux/Dyna-Mind  

@@ -13,8 +13,12 @@ tags:
   - "训练数据重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vlm_model_inversion_adaptive_token_weight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Vision-Language Models Leak What They Learn? Adaptive Token-Weighted Model Inversion Attacks
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vlm_model_inversion_adaptive_token_weight/](https://papernotes.org/CVPR2026/multimodal_vlm/vlm_model_inversion_adaptive_token_weight/)  
 **会议**: CVPR 2026  
 **arXiv**: [2508.04097](https://arxiv.org/abs/2508.04097)  
 **代码**: [https://ngoc-nguyen-0.github.io/SMI_AW/](https://ngoc-nguyen-0.github.io/SMI_AW/)  

@@ -16,8 +16,12 @@ tags:
   - "局部平滑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/geometric_and_stochastic_analysis_of_discontinuities_in_sparse_mixture-of-expert/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric and Stochastic Analysis of Discontinuities in Sparse Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/geometric_and_stochastic_analysis_of_discontinuities_in_sparse_mixture-of-expert/](https://papernotes.org/ICML2026/learning_theory/geometric_and_stochastic_analysis_of_discontinuities_in_sparse_mixture-of-expert/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.19036](https://arxiv.org/abs/2606.19036)  
 **代码**: https://github.com/thotranhuu99/Smooth_SMoE  

@@ -13,8 +13,12 @@ tags:
   - "可解释 summary"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/interpretable_neural_marked_statistics_for_cosmological_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Equivariant Marks for Contrastive Cosmological Inference
 
+**网页版**: [https://papernotes.org/ICML2026/physics/interpretable_neural_marked_statistics_for_cosmological_inference/](https://papernotes.org/ICML2026/physics/interpretable_neural_marked_statistics_for_cosmological_inference/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.11295](https://arxiv.org/abs/2606.11295)  
 **代码**: 论文中提供（"The code developed for this analysis can be found here"，链接以原文为准）  

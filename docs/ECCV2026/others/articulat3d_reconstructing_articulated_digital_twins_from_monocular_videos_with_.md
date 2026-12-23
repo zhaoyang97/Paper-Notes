@@ -12,8 +12,12 @@ tags:
   - "3D高斯溅射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/articulat3d_reconstructing_articulated_digital_twins_from_monocular_videos_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Articulat3D: Reconstructing Articulated Digital Twins From Monocular Videos with Geometric and Motion Constraints
 
+**网页版**: [https://papernotes.org/ECCV2026/others/articulat3d_reconstructing_articulated_digital_twins_from_monocular_videos_with_/](https://papernotes.org/ECCV2026/others/articulat3d_reconstructing_articulated_digital_twins_from_monocular_videos_with_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.11606](https://arxiv.org/abs/2603.11606)  
 **代码**: 未开源  

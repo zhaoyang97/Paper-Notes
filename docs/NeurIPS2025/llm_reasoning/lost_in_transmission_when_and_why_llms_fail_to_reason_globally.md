@@ -13,8 +13,12 @@ tags:
   - "computational framework"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/lost_in_transmission_when_and_why_llms_fail_to_reason_globally/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Transmission: When and Why LLMs Fail to Reason Globally
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/lost_in_transmission_when_and_why_llms_fail_to_reason_globally/](https://papernotes.org/NeurIPS2025/llm_reasoning/lost_in_transmission_when_and_why_llms_fail_to_reason_globally/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2505.08140](https://arxiv.org/abs/2505.08140)  
 **代码**: 无  

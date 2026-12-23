@@ -14,8 +14,12 @@ tags:
   - "REPA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/janusflow_harmonizing_autoregression_and_rectified_flow_for_unified_multimodal_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JanusFlow: Harmonizing Autoregression and Rectified Flow for Unified Multimodal Understanding and Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/janusflow_harmonizing_autoregression_and_rectified_flow_for_unified_multimodal_u/](https://papernotes.org/CVPR2025/image_generation/janusflow_harmonizing_autoregression_and_rectified_flow_for_unified_multimodal_u/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.07975](https://arxiv.org/abs/2411.07975)  
 **代码**: [deepseek-ai/Janus](https://github.com/deepseek-ai/Janus)  

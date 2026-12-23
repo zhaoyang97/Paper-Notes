@@ -13,8 +13,12 @@ tags:
   - "Foley"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/audio_speech/step-by-step_video-to-audio_synthesis_via_negative_audio_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Step-by-Step Video-to-Audio Synthesis via Negative Audio Guidance
 
+**网页版**: [https://papernotes.org/ECCV2026/audio_speech/step-by-step_video-to-audio_synthesis_via_negative_audio_guidance/](https://papernotes.org/ECCV2026/audio_speech/step-by-step_video-to-audio_synthesis_via_negative_audio_guidance/)  
 **会议**: ECCV 2026  
 **arXiv**: [2506.20995](https://arxiv.org/abs/2506.20995)  
 **代码**: 项目页 [https://ahykw.github.io/sbsv2a/](https://ahykw.github.io/sbsv2a/)  

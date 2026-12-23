@@ -13,8 +13,12 @@ tags:
   - "Waymo"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Agent Behaviors with RL Fine-tuning for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/](https://papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.18343](https://arxiv.org/abs/2409.18343)  
 **代码**: 无  

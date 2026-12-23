@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/search_and_detect_training-free_long_tail_object_detection_via_web-image_retriev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Search and Detect: Training-Free Long Tail Object Detection via Web-Image Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/search_and_detect_training-free_long_tail_object_detection_via_web-image_retriev/](https://papernotes.org/CVPR2025/object_detection/search_and_detect_training-free_long_tail_object_detection_via_web-image_retriev/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.18733](https://arxiv.org/abs/2409.18733)  
 **代码**: 无  

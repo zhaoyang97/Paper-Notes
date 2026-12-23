@@ -13,8 +13,12 @@ tags:
   - "港哈密顿系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/latent_laplace_diffusion_for_irregular_multivariate_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Laplace Diffusion for Irregular Multivariate Time Series
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/latent_laplace_diffusion_for_irregular_multivariate_time_series/](https://papernotes.org/ICML2026/time_series/latent_laplace_diffusion_for_irregular_multivariate_time_series/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.19805](https://arxiv.org/abs/2605.19805)  
 **代码**: 待确认  

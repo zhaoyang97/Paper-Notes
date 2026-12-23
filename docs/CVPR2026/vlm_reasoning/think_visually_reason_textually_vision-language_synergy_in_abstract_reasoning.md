@@ -13,8 +13,12 @@ tags:
   - "自我纠错"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/think_visually_reason_textually_vision-language_synergy_in_abstract_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Visually, Reason Textually: Vision-Language Synergy in Abstract Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/think_visually_reason_textually_vision-language_synergy_in_abstract_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/think_visually_reason_textually_vision-language_synergy_in_abstract_reasoning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Think_Visually_Reason_Textually_Vision-Language_Synergy_in_Abstract_Reasoning_CVPR_2026_paper.html)  
 **代码**: 无  

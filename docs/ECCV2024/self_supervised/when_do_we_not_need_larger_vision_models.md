@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Do We Not Need Larger Vision Models?
 
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/](https://papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/)  
 **会议**: ECCV2024  
 **arXiv**: [2403.13043](https://arxiv.org/abs/2403.13043)  
 **代码**: [https://github.com/bfshi/scaling_on_scales](https://github.com/bfshi/scaling_on_scales)  

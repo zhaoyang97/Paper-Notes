@@ -13,8 +13,12 @@ tags:
   - "跨语言检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/all_languages_matter_understanding_and_mitigating_language_bias_in_multilingual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Languages Matter: Understanding and Mitigating Language Bias in Multilingual RAG
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/all_languages_matter_understanding_and_mitigating_language_bias_in_multilingual_/](https://papernotes.org/ACL2026/information_retrieval/all_languages_matter_understanding_and_mitigating_language_bias_in_multilingual_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.20199](https://arxiv.org/abs/2604.20199)  
 **代码**: 无  

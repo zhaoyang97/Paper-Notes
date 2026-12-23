@@ -16,8 +16,12 @@ tags:
   - "指数时间假设"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/parameterized_hardness_of_zonotope_containment_and_neural_network_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameterized Hardness of Zonotope Containment and Neural Network Verification
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/parameterized_hardness_of_zonotope_containment_and_neural_network_verification/](https://papernotes.org/ICLR2026/learning_theory/parameterized_hardness_of_zonotope_containment_and_neural_network_verification/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y8N45EEW05](https://openreview.net/forum?id=y8N45EEW05)  
 **代码**: 无（纯理论论文）  

@@ -13,8 +13,12 @@ tags:
   - "MoE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dnd_boosting_large_language_models_with_dynamic_nested_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DND: Boosting Large Language Models with Dynamic Nested Depth
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dnd_boosting_large_language_models_with_dynamic_nested_depth/](https://papernotes.org/ICLR2026/llm_efficiency/dnd_boosting_large_language_models_with_dynamic_nested_depth/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.11001](https://arxiv.org/abs/2510.11001)  
 **代码**: 无  

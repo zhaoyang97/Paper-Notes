@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/core-fed_bridging_collaborative_and_representation_fairness_via_federated_embedd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoRe-Fed: Bridging Collaborative and Representation Fairness via Federated Embedding Distillation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/core-fed_bridging_collaborative_and_representation_fairness_via_federated_embedd/](https://papernotes.org/AAAI2026/llm_safety/core-fed_bridging_collaborative_and_representation_fairness_via_federated_embedd/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.00647](https://arxiv.org/abs/2602.00647)  
 **代码**: [有](https://github.com/Noorain1/CoRe-Fed)  

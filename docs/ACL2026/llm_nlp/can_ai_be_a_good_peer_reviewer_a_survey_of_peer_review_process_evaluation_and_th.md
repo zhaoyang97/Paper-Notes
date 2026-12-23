@@ -13,8 +13,12 @@ tags:
   - "AI4Research"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/can_ai_be_a_good_peer_reviewer_a_survey_of_peer_review_process_evaluation_and_th/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can AI Be a Good Peer Reviewer? A Survey of Peer Review Process, Evaluation, and the Future
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/can_ai_be_a_good_peer_reviewer_a_survey_of_peer_review_process_evaluation_and_th/](https://papernotes.org/ACL2026/llm_nlp/can_ai_be_a_good_peer_reviewer_a_survey_of_peer_review_process_evaluation_and_th/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.27924](https://arxiv.org/abs/2604.27924)  
 **代码**: https://github.com/formula12/Awesome-Peer-Review (有, 论文清单)  

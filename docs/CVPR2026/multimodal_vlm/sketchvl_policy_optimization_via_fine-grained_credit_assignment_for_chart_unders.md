@@ -13,8 +13,12 @@ tags:
   - "Reasoning on Image"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sketchvl_policy_optimization_via_fine-grained_credit_assignment_for_chart_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchVL: Policy Optimization via Fine-Grained Credit Assignment for Chart Understanding and More
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sketchvl_policy_optimization_via_fine-grained_credit_assignment_for_chart_unders/](https://papernotes.org/CVPR2026/multimodal_vlm/sketchvl_policy_optimization_via_fine-grained_credit_assignment_for_chart_unders/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SketchVL_Policy_Optimization_via_Fine-Grained_Credit_Assignment_for_Chart_Understanding_CVPR_2026_paper.html)  
 **代码**: 无  

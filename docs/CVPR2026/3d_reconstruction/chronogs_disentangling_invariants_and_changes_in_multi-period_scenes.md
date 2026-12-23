@@ -13,8 +13,12 @@ tags:
   - "几何激活"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/chronogs_disentangling_invariants_and_changes_in_multi-period_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChronoGS: Disentangling Invariants and Changes in Multi-Period Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/chronogs_disentangling_invariants_and_changes_in_multi-period_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/chronogs_disentangling_invariants_and_changes_in_multi-period_scenes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_ChronoGS_Disentangling_Invariants_and_Changes_in_Multi-Period_Scenes_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZhongtaoWang/ChronoGS  

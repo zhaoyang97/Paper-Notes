@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/from_verbatim_to_gist_distilling_pyramidal_multimodal_memory_via_semantic_inform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Verbatim to Gist: Distilling Pyramidal Multimodal Memory via Semantic Information Bottleneck
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/from_verbatim_to_gist_distilling_pyramidal_multimodal_memory_via_semantic_inform/](https://papernotes.org/ACL2026/multimodal_vlm/from_verbatim_to_gist_distilling_pyramidal_multimodal_memory_via_semantic_inform/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.01455](https://arxiv.org/abs/2603.01455)  
 **代码**: [GitHub](https://github.com/EliSpectre/MM-Mem)  

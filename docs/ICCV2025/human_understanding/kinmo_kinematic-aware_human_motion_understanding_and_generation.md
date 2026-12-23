@@ -13,8 +13,12 @@ tags:
   - "细粒度控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/kinmo_kinematic-aware_human_motion_understanding_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KinMo: Kinematic-Aware Human Motion Understanding and Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/kinmo_kinematic-aware_human_motion_understanding_and_generation/](https://papernotes.org/ICCV2025/human_understanding/kinmo_kinematic-aware_human_motion_understanding_and_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.15472](https://arxiv.org/abs/2411.15472)  
 **代码**: [https://andypinxinliu.github.io/KinMo](https://andypinxinliu.github.io/KinMo)  

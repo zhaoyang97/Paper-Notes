@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/kvcomm_enabling_efficient_llm_communication_through_selective_kv_sharing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KVComm: Enabling Efficient LLM Communication through Selective KV Sharing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/kvcomm_enabling_efficient_llm_communication_through_selective_kv_sharing/](https://papernotes.org/ICLR2026/llm_agent/kvcomm_enabling_efficient_llm_communication_through_selective_kv_sharing/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.03346](https://arxiv.org/abs/2510.03346)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Label-only Loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/quantile-free_uncertainty_quantification_in_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantile-Free Uncertainty Quantification in Graph Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/quantile-free_uncertainty_quantification_in_graph_neural_networks/](https://papernotes.org/ICML2026/graph_learning/quantile-free_uncertainty_quantification_in_graph_neural_networks/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.04847](https://arxiv.org/abs/2605.04847)  
 **代码**: 有（论文标 anonymous.4open.science/r/QpiGNN-30808）  

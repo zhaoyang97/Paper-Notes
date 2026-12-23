@@ -13,8 +13,12 @@ tags:
   - "authorship analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/llm_vs_human_formal_syntax/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparing LLM-generated and human-authored news text using formal syntactic theory
 
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/llm_vs_human_formal_syntax/](https://papernotes.org/ACL2025/aigc_detection/llm_vs_human_formal_syntax/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01407](https://arxiv.org/abs/2506.01407)  
 **代码**: [https://github.com/olzama/llm-syntax](https://github.com/olzama/llm-syntax/releases/tag/1.0.0)  

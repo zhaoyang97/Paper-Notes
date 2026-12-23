@@ -13,8 +13,12 @@ tags:
   - "LoRA slider"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/creward_a_type-specific_creativity_reward_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CREward: A Type-Specific Creativity Reward Model
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/creward_a_type-specific_creativity_reward_model/](https://papernotes.org/CVPR2026/interpretability/creward_a_type-specific_creativity_reward_model/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.19995](https://arxiv.org/abs/2511.19995)  
 **代码**: https://han-j-y.github.io/creward_prj/ (有)  

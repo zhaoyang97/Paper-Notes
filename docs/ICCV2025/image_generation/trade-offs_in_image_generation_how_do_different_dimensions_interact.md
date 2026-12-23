@@ -13,8 +13,12 @@ tags:
   - "文本到图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/trade-offs_in_image_generation_how_do_different_dimensions_interact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trade-offs in Image Generation: How Do Different Dimensions Interact?
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/trade-offs_in_image_generation_how_do_different_dimensions_interact/](https://papernotes.org/ICCV2025/image_generation/trade-offs_in_image_generation_how_do_different_dimensions_interact/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22100](https://arxiv.org/abs/2507.22100)  
 **代码**: [https://github.com/fesvhtr/TRIG](https://github.com/fesvhtr/TRIG)  

@@ -13,8 +13,12 @@ tags:
   - "模型评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/language_model_developers_should_report_train-test_overlap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Model Developers Should Report Train-Test Overlap
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/language_model_developers_should_report_train-test_overlap/](https://papernotes.org/ICML2025/llm_pretraining/language_model_developers_should_report_train-test_overlap/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2410.08385](https://arxiv.org/abs/2410.08385)  
 **代码**: 无  

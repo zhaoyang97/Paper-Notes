@@ -15,8 +15,12 @@ tags:
   - "边缘推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/tinynav_end-to-end_tinyml_for_real-time_autonomous_navigation_on_microcontroller/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TinyNav: End-to-End TinyML for Real-Time Autonomous Navigation on Microcontrollers
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/tinynav_end-to-end_tinyml_for_real-time_autonomous_navigation_on_microcontroller/](https://papernotes.org/CVPR2025/robotics/tinynav_end-to-end_tinyml_for_real-time_autonomous_navigation_on_microcontroller/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.11071](https://arxiv.org/abs/2603.11071)  
 **代码**: [regularpooria/TinyNav](https://github.com/regularpooria/TinyNav)  

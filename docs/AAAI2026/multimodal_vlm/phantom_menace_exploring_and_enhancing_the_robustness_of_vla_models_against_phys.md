@@ -13,8 +13,12 @@ tags:
   - "机器人安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/phantom_menace_exploring_and_enhancing_the_robustness_of_vla_models_against_phys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phantom Menace: Exploring and Enhancing the Robustness of VLA Models Against Physical Sensor Attacks
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/phantom_menace_exploring_and_enhancing_the_robustness_of_vla_models_against_phys/](https://papernotes.org/AAAI2026/multimodal_vlm/phantom_menace_exploring_and_enhancing_the_robustness_of_vla_models_against_phys/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10008](https://arxiv.org/abs/2511.10008)  
 **代码**: [https://github.com/ZJUshine/Phantom-Menace](https://github.com/ZJUshine/Phantom-Menace)  

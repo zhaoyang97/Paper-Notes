@@ -15,8 +15,12 @@ tags:
   - "可辨识性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/decoding_rewards_in_competitive_games_inverse_game_theory_with_entropy_regulariz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding Rewards in Competitive Games: Inverse Game Theory with Entropy Regularization
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/decoding_rewards_in_competitive_games_inverse_game_theory_with_entropy_regulariz/](https://papernotes.org/ICML2025/reinforcement_learning/decoding_rewards_in_competitive_games_inverse_game_theory_with_entropy_regulariz/)  
 **会议**: ICML2025  
 **arXiv**: [2601.12707](https://arxiv.org/abs/2601.12707)  
 **代码**: 无  

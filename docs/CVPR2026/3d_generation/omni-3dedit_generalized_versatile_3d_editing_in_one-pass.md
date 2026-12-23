@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/omni-3dedit_generalized_versatile_3d_editing_in_one-pass/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-3DEdit: Generalized Versatile 3D Editing in One-Pass
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/omni-3dedit_generalized_versatile_3d_editing_in_one-pass/](https://papernotes.org/CVPR2026/3d_generation/omni-3dedit_generalized_versatile_3d_editing_in_one-pass/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Omni-3DEdit_Generalized_Versatile_3D_Editing_in_One-Pass_CVPR_2026_paper.html)  
 **代码**: https://github.com/mt-cly/Omni3DEdit  

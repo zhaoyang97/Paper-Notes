@@ -13,8 +13,12 @@ tags:
   - "muP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/scaling_depth_capacity_via_zeroone-layer_model_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Depth Capacity via Zero/One-Layer Model Expansion
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/scaling_depth_capacity_via_zeroone-layer_model_expansion/](https://papernotes.org/ICML2026/llm_pretraining/scaling_depth_capacity_via_zeroone-layer_model_expansion/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.04981](https://arxiv.org/abs/2511.04981)  
 **代码**: 无  

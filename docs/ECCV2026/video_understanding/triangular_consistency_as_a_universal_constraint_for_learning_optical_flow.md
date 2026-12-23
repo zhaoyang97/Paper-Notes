@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/triangular_consistency_as_a_universal_constraint_for_learning_optical_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Triangular Consistency as a Universal Constraint for Learning Optical Flow
 
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/triangular_consistency_as_a_universal_constraint_for_learning_optical_flow/](https://papernotes.org/ECCV2026/video_understanding/triangular_consistency_as_a_universal_constraint_for_learning_optical_flow/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.19938](https://arxiv.org/abs/2606.19938)  
 **代码**: [https://github.com/lsuvision/tri-flow](https://github.com/lsuvision/tri-flow)  

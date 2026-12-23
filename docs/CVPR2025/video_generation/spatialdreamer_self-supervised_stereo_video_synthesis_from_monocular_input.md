@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/spatialdreamer_self-supervised_stereo_video_synthesis_from_monocular_input/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialDreamer: Self-supervised Stereo Video Synthesis from Monocular Input
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/spatialdreamer_self-supervised_stereo_video_synthesis_from_monocular_input/](https://papernotes.org/CVPR2025/video_generation/spatialdreamer_self-supervised_stereo_video_synthesis_from_monocular_input/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.11934](https://arxiv.org/abs/2411.11934)  
 **代码**: 无  

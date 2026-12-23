@@ -12,8 +12,12 @@ tags:
   - "extrapolation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/extrapolated_urban_view_synthesis_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extrapolated Urban View Synthesis Benchmark
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/extrapolated_urban_view_synthesis_benchmark/](https://papernotes.org/ICCV2025/autonomous_driving/extrapolated_urban_view_synthesis_benchmark/)  
 **会议**: ICCV2025  
 **arXiv**: [2412.05256](https://arxiv.org/abs/2412.05256)  
 **代码**: [项目主页](https://ai4ce.github.io/EUVS-Benchmark)  

@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/thinking_with_imagination_agentic_visual_spatial_reasoning_with_world_simulators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking with Imagination: Agentic Visual-Spatial Reasoning with World Simulators
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/thinking_with_imagination_agentic_visual_spatial_reasoning_with_world_simulators/](https://papernotes.org/NeurIPS2026/vlm_reasoning/thinking_with_imagination_agentic_visual_spatial_reasoning_with_world_simulators/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.06476](https://arxiv.org/abs/2606.06476)  
 **OpenReview**: [https://openreview.net/forum?id=wYAS2pbniI](https://openreview.net/forum?id=wYAS2pbniI)  

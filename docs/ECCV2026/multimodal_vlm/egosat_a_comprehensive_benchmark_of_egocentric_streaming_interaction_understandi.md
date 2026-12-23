@@ -13,8 +13,12 @@ tags:
   - "置信度校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/egosat_a_comprehensive_benchmark_of_egocentric_streaming_interaction_understandi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoSAT: A Comprehensive Benchmark of Egocentric Streaming Interaction Understanding
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/egosat_a_comprehensive_benchmark_of_egocentric_streaming_interaction_understandi/](https://papernotes.org/ECCV2026/multimodal_vlm/egosat_a_comprehensive_benchmark_of_egocentric_streaming_interaction_understandi/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.24422](https://arxiv.org/abs/2606.24422)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "动态邻接"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/graph_learning/hypergraph_vision_transformers_images_are_more_than_nodes_more_than_edges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hypergraph Vision Transformers: Images are More than Nodes, More than Edges
 
+**网页版**: [https://papernotes.org/CVPR2025/graph_learning/hypergraph_vision_transformers_images_are_more_than_nodes_more_than_edges/](https://papernotes.org/CVPR2025/graph_learning/hypergraph_vision_transformers_images_are_more_than_nodes_more_than_edges/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.08710](https://arxiv.org/abs/2504.08710)  
 **代码**: 无  

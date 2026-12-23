@@ -13,8 +13,12 @@ tags:
   - "自主进化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skillmaster_toward_autonomous_skill_mastery_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillMaster: Toward Autonomous Skill Mastery in LLM Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skillmaster_toward_autonomous_skill_mastery_in_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/skillmaster_toward_autonomous_skill_mastery_in_llm_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08693](https://arxiv.org/abs/2605.08693)  
 **OpenReview**: [https://openreview.net/forum?id=kB6WL1V53t](https://openreview.net/forum?id=kB6WL1V53t)  

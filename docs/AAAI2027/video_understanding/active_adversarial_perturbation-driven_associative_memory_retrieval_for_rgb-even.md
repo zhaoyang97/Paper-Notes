@@ -13,8 +13,12 @@ tags:
   - "Hopfield 检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Adversarial Perturbation-driven Associative Memory Retrieval for RGB-Event Visual Object Tracking
 
+**网页版**: [https://papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/](https://papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/)  
 **会议**: AAAI 2027（录用据作者声明）  
 **arXiv**: [2606.26455](https://arxiv.org/abs/2606.26455)  
 **领域**: 视频理解  

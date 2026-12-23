@@ -13,8 +13,12 @@ tags:
   - "用户建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynGraph: A Dynamic Graph-LLM Synthesis Framework for Sparse Streaming User Sentiment Analysis
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/](https://papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04619](https://arxiv.org/abs/2503.04619)  
 **作者**: Xin Zhang (Manchester), Qiyu Wei (Manchester), Yingjie Zhu (HIT), Linhai Zhang (KCL), Deyu Zhou (SEU), Sophia Ananiadou (Manchester)

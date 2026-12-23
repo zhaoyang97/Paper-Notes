@@ -13,8 +13,12 @@ tags:
   - "场景语言化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/from_woofs_to_words_towards_intelligent_robotic_guide_dogs_with_verbal_communica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Woofs to Words: Towards Intelligent Robotic Guide Dogs with Verbal Communication
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/from_woofs_to_words_towards_intelligent_robotic_guide_dogs_with_verbal_communica/](https://papernotes.org/AAAI2026/robotics/from_woofs_to_words_towards_intelligent_robotic_guide_dogs_with_verbal_communica/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.12574](https://arxiv.org/abs/2603.12574)  
 **代码**: [项目主页](https://sites.google.com/view/woofs-words)  

@@ -13,8 +13,12 @@ tags:
   - "衣物变化鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Denoising Walking Videos for Gait Recognition
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/](https://papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.18582](https://arxiv.org/abs/2505.18582)  
 **代码**: [https://github.com/ShiqiYu/OpenGait](https://github.com/ShiqiYu/OpenGait)  

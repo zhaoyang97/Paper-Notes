@@ -13,8 +13,12 @@ tags:
   - "多轮交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/matryoshka_pilot_learning_to_drive_black-box_llms_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matryoshka Pilot: Learning to Drive Black-Box LLMs with LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/matryoshka_pilot_learning_to_drive_black-box_llms_with_llms/](https://papernotes.org/NeurIPS2025/model_compression/matryoshka_pilot_learning_to_drive_black-box_llms_with_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.20749](https://arxiv.org/abs/2410.20749)  
 **代码**: [GitHub](https://github.com/lichangh20/Matryoshka)  

@@ -13,8 +13,12 @@ tags:
   - "开放域问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/coca_criterion-aware_credit_assignment_for_rubric-based_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCA: Criterion-Aware Credit Assignment for Rubric-Based Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/coca_criterion-aware_credit_assignment_for_rubric-based_reinforcement_learning/](https://papernotes.org/ICLR2027/llm_alignment/coca_criterion-aware_credit_assignment_for_rubric-based_reinforcement_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17733](https://arxiv.org/abs/2610.17733)  
 **OpenReview**: [https://openreview.net/forum?id=BzSjz4MgZ3](https://openreview.net/forum?id=BzSjz4MgZ3)  

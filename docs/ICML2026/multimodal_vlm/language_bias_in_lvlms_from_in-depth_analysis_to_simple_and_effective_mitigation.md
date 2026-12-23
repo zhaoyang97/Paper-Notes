@@ -13,8 +13,12 @@ tags:
   - "训练即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/language_bias_in_lvlms_from_in-depth_analysis_to_simple_and_effective_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LBR/LBP: Language Bias in LVLMs — From In-Depth Analysis to Simple and Effective Mitigation
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/language_bias_in_lvlms_from_in-depth_analysis_to_simple_and_effective_mitigation/](https://papernotes.org/ICML2026/multimodal_vlm/language_bias_in_lvlms_from_in-depth_analysis_to_simple_and_effective_mitigation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25036](https://arxiv.org/abs/2605.25036)  
 **代码**: https://github.com/lab-klc/LVLM-Language-Bias  

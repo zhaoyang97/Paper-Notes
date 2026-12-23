@@ -13,8 +13,12 @@ tags:
   - "零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/srt_super-resolution_for_time_series_via_disentangled_rectified_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRT: Super-Resolution for Time Series via Disentangled Rectified Flow
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/srt_super-resolution_for_time_series_via_disentangled_rectified_flow/](https://papernotes.org/ICLR2026/time_series/srt_super-resolution_for_time_series_via_disentangled_rectified_flow/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I94Eg6cu7P](https://openreview.net/forum?id=I94Eg6cu7P)  
 **代码**: 待确认  

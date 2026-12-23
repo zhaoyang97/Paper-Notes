@@ -13,8 +13,12 @@ tags:
   - "在线推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/groce_graph-guided_online_concept_erasure_for_text-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GrOCE: Graph-Guided Online Concept Erasure for Text-to-Image Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/groce_graph-guided_online_concept_erasure_for_text-to-image_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/groce_graph-guided_online_concept_erasure_for_text-to-image_diffusion_models/)  
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2511.12968](https://arxiv.org/abs/2511.12968)  
 **代码**: 有  

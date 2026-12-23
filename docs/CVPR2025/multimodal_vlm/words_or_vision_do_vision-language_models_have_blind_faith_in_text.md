@@ -13,8 +13,12 @@ tags:
   - "安全风险"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/words_or_vision_do_vision-language_models_have_blind_faith_in_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Words or Vision: Do Vision-Language Models Have Blind Faith in Text?
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/words_or_vision_do_vision-language_models_have_blind_faith_in_text/](https://papernotes.org/CVPR2025/multimodal_vlm/words_or_vision_do_vision-language_models_have_blind_faith_in_text/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.02199](https://arxiv.org/abs/2503.02199)  
 **代码**: [https://github.com/d-ailin/blind-faith-in-text](https://github.com/d-ailin/blind-faith-in-text)  

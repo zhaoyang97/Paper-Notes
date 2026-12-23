@@ -13,8 +13,12 @@ tags:
   - "Blender"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/3dcodebench_benchmarking_agentic_procedural_3d_modeling_via_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/3dcodebench_benchmarking_agentic_procedural_3d_modeling_via_code/](https://papernotes.org/NeurIPS2026/llm_agent/3dcodebench_benchmarking_agentic_procedural_3d_modeling_via_code/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.01057](https://arxiv.org/abs/2606.01057)  
 **OpenReview**: [https://openreview.net/forum?id=P7NuAH00OC](https://openreview.net/forum?id=P7NuAH00OC)  

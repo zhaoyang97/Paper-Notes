@@ -14,8 +14,12 @@ tags:
   - "指令编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/charts_are_not_images_on_the_challenges_of_scientific_chart_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Charts Are Not Images: On the Challenges of Scientific Chart Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/charts_are_not_images_on_the_challenges_of_scientific_chart_editing/](https://papernotes.org/ICLR2026/image_generation/charts_are_not_images_on_the_challenges_of_scientific_chart_editing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=259xBeNyDV](https://openreview.net/forum?id=259xBeNyDV)  
 **代码**: [https://github.com/adobe-research/figure-editing](https://github.com/adobe-research/figure-editing)  

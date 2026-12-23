@@ -13,8 +13,12 @@ tags:
   - "迭代优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/depth_hypothesis_guided_iterative_refinement_for_event-image_monocular_depth_est/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth Hypothesis Guided Iterative Refinement for Event-Image Monocular Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/depth_hypothesis_guided_iterative_refinement_for_event-image_monocular_depth_est/](https://papernotes.org/CVPR2026/depth_stereo/depth_hypothesis_guided_iterative_refinement_for_event-image_monocular_depth_est/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Depth_Hypothesis_Guided_Iterative_Refinement_for_Event-Image_Monocular_Depth_Estimation_CVPR_2026_paper.html)  
 **代码**: 未公开  

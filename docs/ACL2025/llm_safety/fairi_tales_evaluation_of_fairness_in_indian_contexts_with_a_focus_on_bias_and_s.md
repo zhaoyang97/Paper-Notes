@@ -13,8 +13,12 @@ tags:
   - "印度社会"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/fairi_tales_evaluation_of_fairness_in_indian_contexts_with_a_focus_on_bias_and_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FairI Tales: Evaluation of Fairness in Indian Contexts with a Focus on Bias and Stereotypes
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/fairi_tales_evaluation_of_fairness_in_indian_contexts_with_a_focus_on_bias_and_s/](https://papernotes.org/ACL2025/llm_safety/fairi_tales_evaluation_of_fairness_in_indian_contexts_with_a_focus_on_bias_and_s/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.23111](https://arxiv.org/abs/2506.23111)  
 **代码**: [https://github.com/AI4Bharat/indic-bias](https://github.com/AI4Bharat/indic-bias)  

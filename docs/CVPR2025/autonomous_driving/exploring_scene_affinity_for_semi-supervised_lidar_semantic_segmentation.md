@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/exploring_scene_affinity_for_semi-supervised_lidar_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Scene Affinity for Semi-Supervised LiDAR Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/exploring_scene_affinity_for_semi-supervised_lidar_semantic_segmentation/](https://papernotes.org/CVPR2025/autonomous_driving/exploring_scene_affinity_for_semi-supervised_lidar_semantic_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.11280](https://arxiv.org/abs/2408.11280)  
 **代码**: [https://github.com/azhuantou/AIScene](https://github.com/azhuantou/AIScene)  

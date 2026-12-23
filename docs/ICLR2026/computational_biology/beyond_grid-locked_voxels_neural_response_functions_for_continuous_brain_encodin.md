@@ -13,8 +13,12 @@ tags:
   - "数据高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/beyond_grid-locked_voxels_neural_response_functions_for_continuous_brain_encodin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Grid-Locked Voxels: Neural Response Functions for Continuous Brain Encoding
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/beyond_grid-locked_voxels_neural_response_functions_for_continuous_brain_encodin/](https://papernotes.org/ICLR2026/computational_biology/beyond_grid-locked_voxels_neural_response_functions_for_continuous_brain_encodin/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wBKXuuLZbc](https://openreview.net/forum?id=wBKXuuLZbc)  
 **代码**: https://github.com/haomiao8/NRF  

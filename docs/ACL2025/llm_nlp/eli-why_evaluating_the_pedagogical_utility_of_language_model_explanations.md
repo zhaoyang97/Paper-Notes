@@ -13,8 +13,12 @@ tags:
   - "可读性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/eli-why_evaluating_the_pedagogical_utility_of_language_model_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELI-Why: Evaluating the Pedagogical Utility of Language Model Explanations
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/eli-why_evaluating_the_pedagogical_utility_of_language_model_explanations/](https://papernotes.org/ACL2025/llm_nlp/eli-why_evaluating_the_pedagogical_utility_of_language_model_explanations/)  
 **会议**: ACL2025  
 **arXiv**: [2506.14200](https://arxiv.org/abs/2506.14200)  
 **代码**: [inklab.usc.edu/eli-why](https://inklab.usc.edu/eli-why)  

@@ -12,8 +12,12 @@ tags:
   - "Matchability-Aware损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/deim_detr_with_improved_matching_for_fast_convergence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEIM: DETR with Improved Matching for Fast Convergence
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/deim_detr_with_improved_matching_for_fast_convergence/](https://papernotes.org/CVPR2025/object_detection/deim_detr_with_improved_matching_for_fast_convergence/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04234](https://arxiv.org/abs/2412.04234)  
 **代码**: [https://www.shihuahuang.cn/DEIM/](https://www.shihuahuang.cn/DEIM/)  

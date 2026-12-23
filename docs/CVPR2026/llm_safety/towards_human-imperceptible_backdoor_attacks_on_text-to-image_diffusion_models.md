@@ -13,8 +13,12 @@ tags:
   - "复合触发器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Human-Imperceptible Backdoor Attacks on Text-to-Image Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/](https://papernotes.org/CVPR2026/llm_safety/towards_human-imperceptible_backdoor_attacks_on_text-to-image_diffusion_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Towards_Human-Imperceptible_Backdoor_Attacks_on_Text-to-Image_Diffusion_Models_CVPR_2026_paper.html)  
 **领域**: 安全  

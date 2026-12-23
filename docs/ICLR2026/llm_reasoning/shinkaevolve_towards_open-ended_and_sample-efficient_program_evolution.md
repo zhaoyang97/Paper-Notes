@@ -13,8 +13,12 @@ tags:
   - "开放式发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/shinkaevolve_towards_open-ended_and_sample-efficient_program_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShinkaEvolve: Towards Open-Ended and Sample-Efficient Program Evolution
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/shinkaevolve_towards_open-ended_and_sample-efficient_program_evolution/](https://papernotes.org/ICLR2026/llm_reasoning/shinkaevolve_towards_open-ended_and_sample-efficient_program_evolution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lKEdGCoDNC](https://openreview.net/forum?id=lKEdGCoDNC)  
 **代码**: https://github.com/SakanaAI/ShinkaEvolve  

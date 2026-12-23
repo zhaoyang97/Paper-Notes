@@ -13,8 +13,12 @@ tags:
   - "原始感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/avi-bench_toward_human-like_audio-visual_intelligence_of_omni-mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVI-Bench: Toward Human-like Audio-Visual Intelligence of Omni-MLLMs
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/avi-bench_toward_human-like_audio-visual_intelligence_of_omni-mllms/](https://papernotes.org/ICML2026/multimodal_vlm/avi-bench_toward_human-like_audio-visual_intelligence_of_omni-mllms/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07643](https://arxiv.org/abs/2606.07643)  
 **代码**: [项目主页](https://fudancvl.github.io/AVI-Bench/)  

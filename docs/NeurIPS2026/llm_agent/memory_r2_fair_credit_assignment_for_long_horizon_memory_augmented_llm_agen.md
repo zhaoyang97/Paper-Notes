@@ -13,8 +13,12 @@ tags:
   - "多会话交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/memory_r2_fair_credit_assignment_for_long_horizon_memory_augmented_llm_agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-R2: Fair Credit Assignment for Long-Horizon Memory-Augmented LLM Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/memory_r2_fair_credit_assignment_for_long_horizon_memory_augmented_llm_agen/](https://papernotes.org/NeurIPS2026/llm_agent/memory_r2_fair_credit_assignment_for_long_horizon_memory_augmented_llm_agen/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21768](https://arxiv.org/abs/2605.21768)  
 **代码**: [https://github.com/SikuanYan/Memory-R2](https://github.com/SikuanYan/Memory-R2)  

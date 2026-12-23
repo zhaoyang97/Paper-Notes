@@ -13,8 +13,12 @@ tags:
   - "无参数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/you_can_trust_your_clustering_model_a_parameter-free_self-boosting_plug-in_for_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Can Trust Your Clustering Model: A Parameter-free Self-Boosting Plug-in for Deep Clustering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/you_can_trust_your_clustering_model_a_parameter-free_self-boosting_plug-in_for_d/](https://papernotes.org/NeurIPS2025/self_supervised/you_can_trust_your_clustering_model_a_parameter-free_self-boosting_plug-in_for_d/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.21193](https://arxiv.org/abs/2511.21193)  
 **代码**: [有](https://github.com/l-h-y168/DCBoost)  

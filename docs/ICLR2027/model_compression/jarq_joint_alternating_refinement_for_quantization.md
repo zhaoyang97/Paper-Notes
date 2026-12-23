@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JARQ: Joint Alternating Refinement for Quantization
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/](https://papernotes.org/ICLR2027/model_compression/jarq_joint_alternating_refinement_for_quantization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38599](https://arxiv.org/abs/2609.38599)  
 **代码**: [https://github.com/Euphoria040201/JARQ](https://github.com/Euphoria040201/JARQ)  

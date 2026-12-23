@@ -13,8 +13,12 @@ tags:
   - "酶学与反应机理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Petri flows for chemical reactions
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/](https://papernotes.org/ICLR2027/computational_biology/neural_petri_flows_for_chemical_reactions/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.08750](https://arxiv.org/abs/2610.08750)  
 **OpenReview**: [https://openreview.net/forum?id=5hq5jNF4Bv](https://openreview.net/forum?id=5hq5jNF4Bv)  

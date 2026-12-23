@@ -13,8 +13,12 @@ tags:
   - "单图交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/wonderplay_dynamic_3d_scene_generation_from_a_single_image_and_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WonderPlay: Dynamic 3D Scene Generation from a Single Image and Actions
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/wonderplay_dynamic_3d_scene_generation_from_a_single_image_and_actions/](https://papernotes.org/ICCV2025/3d_generation/wonderplay_dynamic_3d_scene_generation_from_a_single_image_and_actions/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.18151](https://arxiv.org/abs/2505.18151)  
 **代码**: [https://kyleleey.github.io/WonderPlay/](https://kyleleey.github.io/WonderPlay/) (即将公开)  

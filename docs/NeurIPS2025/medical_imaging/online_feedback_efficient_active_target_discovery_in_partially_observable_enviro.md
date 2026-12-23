@@ -13,8 +13,12 @@ tags:
   - "贝叶斯实验设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/online_feedback_efficient_active_target_discovery_in_partially_observable_enviro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Feedback Efficient Active Target Discovery in Partially Observable Environments
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/online_feedback_efficient_active_target_discovery_in_partially_observable_enviro/](https://papernotes.org/NeurIPS2025/medical_imaging/online_feedback_efficient_active_target_discovery_in_partially_observable_enviro/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.06535](https://arxiv.org/abs/2505.06535)  
 **代码**: [GitHub](https://github.com/AnindyaSarkar/DiffATD)  

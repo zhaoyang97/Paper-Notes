@@ -14,8 +14,12 @@ tags:
   - "形式语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/probability_distributions_computed_by_autoregressive_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probability Distributions Computed by Autoregressive Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/probability_distributions_computed_by_autoregressive_transformers/](https://papernotes.org/ICLR2026/learning_theory/probability_distributions_computed_by_autoregressive_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gZIcyx1tQY](https://openreview.net/forum?id=gZIcyx1tQY)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "排版设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/posteriq_a_design_perspective_benchmark_for_poster_understanding_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PosterIQ: A Design Perspective Benchmark for Poster Understanding and Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/posteriq_a_design_perspective_benchmark_for_poster_understanding_and_generation/](https://papernotes.org/CVPR2026/multimodal_vlm/posteriq_a_design_perspective_benchmark_for_poster_understanding_and_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24078](https://arxiv.org/abs/2603.24078)  
 **代码**: [https://github.com/ArtmeScienceLab/PosterIQ-Benchmark](https://github.com/ArtmeScienceLab/PosterIQ-Benchmark)  

@@ -14,8 +14,12 @@ tags:
   - "No Go Zone"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RENEW: Risk- and Energy-Aware Navigation in Dynamic Waterways
 
+**网页版**: [https://papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/](https://papernotes.org/AAAI2026/remote_sensing/renew_risk-_and_energy-aware_navigation_in_dynamic_waterways/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2601.16424](https://arxiv.org/abs/2601.16424)  
 **代码**: [https://github.com/dartmouthrobotics/RENEW.git](https://github.com/dartmouthrobotics/RENEW.git)  

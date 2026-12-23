@@ -13,8 +13,12 @@ tags:
   - "Eikonal 约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/hineus_high-fidelity_neural_surface_mitigating_low-texture_and_reflective_ambigu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiNeuS: High-fidelity Neural Surface Mitigating Low-texture and Reflective Ambiguity
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/hineus_high-fidelity_neural_surface_mitigating_low-texture_and_reflective_ambigu/](https://papernotes.org/ICCV2025/3d_reconstruction/hineus_high-fidelity_neural_surface_mitigating_low-texture_and_reflective_ambigu/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23854](https://arxiv.org/abs/2506.23854)  
 **代码**: 即将开源  

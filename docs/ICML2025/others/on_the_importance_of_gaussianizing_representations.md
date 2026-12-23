@@ -13,8 +13,12 @@ tags:
   - "information theory"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/on_the_importance_of_gaussianizing_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Importance of Gaussianizing Representations
 
+**网页版**: [https://papernotes.org/ICML2025/others/on_the_importance_of_gaussianizing_representations/](https://papernotes.org/ICML2025/others/on_the_importance_of_gaussianizing_representations/)  
 **会议**: ICML2025  
 **arXiv**: [2505.00685](https://arxiv.org/abs/2505.00685)  
 **代码**: [GitHub](https://github.com/DanielEftekhari/normality-normalization)  

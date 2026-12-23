@@ -13,8 +13,12 @@ tags:
   - "类感知加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/improved_balanced_classification_with_theoretically_grounded_loss_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Balanced Classification with Theoretically Grounded Loss Functions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/improved_balanced_classification_with_theoretically_grounded_loss_functions/](https://papernotes.org/NeurIPS2025/llm_safety/improved_balanced_classification_with_theoretically_grounded_loss_functions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.23947](https://arxiv.org/abs/2512.23947)  
 **作者**: Corinna Cortes, Mehryar Mohri, Yutao Zhong

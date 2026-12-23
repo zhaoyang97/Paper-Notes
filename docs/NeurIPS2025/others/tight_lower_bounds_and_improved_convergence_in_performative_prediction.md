@@ -12,8 +12,12 @@ tags:
   - "决策依赖分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/tight_lower_bounds_and_improved_convergence_in_performative_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tight Lower Bounds and Improved Convergence in Performative Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/tight_lower_bounds_and_improved_convergence_in_performative_prediction/](https://papernotes.org/NeurIPS2025/others/tight_lower_bounds_and_improved_convergence_in_performative_prediction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.03671](https://arxiv.org/abs/2412.03671)  
 **代码**: 暂无  

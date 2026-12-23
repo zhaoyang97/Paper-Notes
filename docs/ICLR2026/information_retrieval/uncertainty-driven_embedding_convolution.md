@@ -13,8 +13,12 @@ tags:
   - "检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/uncertainty-driven_embedding_convolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-driven Embedding Convolution
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/uncertainty-driven_embedding_convolution/](https://papernotes.org/ICLR2026/information_retrieval/uncertainty-driven_embedding_convolution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7fdcVi2fTJ](https://openreview.net/forum?id=7fdcVi2fTJ)  
 **代码**: https://github.com/MLAI-Yonsei/UEC  

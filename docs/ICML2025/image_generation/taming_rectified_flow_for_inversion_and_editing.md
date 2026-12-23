@@ -13,8 +13,12 @@ tags:
   - "Taylor展开"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/taming_rectified_flow_for_inversion_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Rectified Flow for Inversion and Editing
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/taming_rectified_flow_for_inversion_and_editing/](https://papernotes.org/ICML2025/image_generation/taming_rectified_flow_for_inversion_and_editing/)  
 **会议**: ICML 2025  
 **arXiv**: [2411.04746](https://arxiv.org/abs/2411.04746)  
 **代码**: [https://github.com/wangjiangshan0725/RF-Solver-Edit](https://github.com/wangjiangshan0725/RF-Solver-Edit)  

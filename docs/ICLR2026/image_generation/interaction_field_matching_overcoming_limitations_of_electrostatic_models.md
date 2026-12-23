@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/interaction_field_matching_overcoming_limitations_of_electrostatic_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interaction Field Matching: Overcoming Limitations of Electrostatic Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/interaction_field_matching_overcoming_limitations_of_electrostatic_models/](https://papernotes.org/ICLR2026/image_generation/interaction_field_matching_overcoming_limitations_of_electrostatic_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GEsTLuJy1q](https://openreview.net/forum?id=GEsTLuJy1q)  
 **代码**: [https://github.com/justkolesov/InteractionFieldMatching](https://github.com/justkolesov/InteractionFieldMatching)  

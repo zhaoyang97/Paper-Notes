@@ -13,8 +13,12 @@ tags:
   - "脉冲神经 SLAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/localization_slam/geodesic_flow_matching_for_denoising_high-dimensional_structured_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geodesic Flow Matching for Denoising High-Dimensional Structured Representations
 
+**网页版**: [https://papernotes.org/ICML2026/localization_slam/geodesic_flow_matching_for_denoising_high-dimensional_structured_representations/](https://papernotes.org/ICML2026/localization_slam/geodesic_flow_matching_for_denoising_high-dimensional_structured_representations/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00248](https://arxiv.org/abs/2606.00248)  
 **代码**: https://github.com/kremHabashy/CleanupSSP  

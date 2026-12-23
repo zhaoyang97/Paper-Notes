@@ -14,8 +14,12 @@ tags:
   - "一致性偏好"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/more_than_what_was_chosen_llm-based_explainable_recommendation_beyond_noisy_user/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Than What Was Chosen: LLM-based Explainable Recommendation Beyond Noisy User Preferences
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/more_than_what_was_chosen_llm-based_explainable_recommendation_beyond_noisy_user/](https://papernotes.org/ICLR2026/recommender/more_than_what_was_chosen_llm-based_explainable_recommendation_beyond_noisy_user/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WYfDoB44xy](https://openreview.net/forum?id=WYfDoB44xy)  
 **代码**: [https://github.com/cpark88/C-APO](https://github.com/cpark88/C-APO)  

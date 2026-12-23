@@ -14,8 +14,12 @@ tags:
   - "检索增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/in-context_compositional_q-learning_for_offline_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Compositional Q-Learning for Offline Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/in-context_compositional_q-learning_for_offline_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/in-context_compositional_q-learning_for_offline_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZBbKLvH0w4](https://openreview.net/forum?id=ZBbKLvH0w4)  
 **代码**: 待确认  

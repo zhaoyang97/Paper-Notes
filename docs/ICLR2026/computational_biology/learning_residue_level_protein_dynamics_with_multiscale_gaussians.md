@@ -14,8 +14,12 @@ tags:
   - "构象集成生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/learning_residue_level_protein_dynamics_with_multiscale_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Residue Level Protein Dynamics with Multiscale Gaussians
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/learning_residue_level_protein_dynamics_with_multiscale_gaussians/](https://papernotes.org/ICLR2026/computational_biology/learning_residue_level_protein_dynamics_with_multiscale_gaussians/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uKn9PdREBA](https://openreview.net/forum?id=uKn9PdREBA)  
 **代码**: 待确认  

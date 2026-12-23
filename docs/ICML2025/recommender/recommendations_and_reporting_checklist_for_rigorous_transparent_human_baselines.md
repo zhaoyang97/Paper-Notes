@@ -13,8 +13,12 @@ tags:
   - "报告规范"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/recommendations_and_reporting_checklist_for_rigorous_transparent_human_baselines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recommendations and Reporting Checklist for Rigorous & Transparent Human Baselines in Model Evaluations
 
+**网页版**: [https://papernotes.org/ICML2025/recommender/recommendations_and_reporting_checklist_for_rigorous_transparent_human_baselines/](https://papernotes.org/ICML2025/recommender/recommendations_and_reporting_checklist_for_rigorous_transparent_human_baselines/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2506.13776](https://arxiv.org/abs/2506.13776)  
 **代码**: [https://github.com/kevinlwei/human-baselines](https://github.com/kevinlwei/human-baselines)  

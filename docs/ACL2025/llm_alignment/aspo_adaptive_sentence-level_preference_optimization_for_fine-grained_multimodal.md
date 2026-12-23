@@ -13,8 +13,12 @@ tags:
   - "幻觉缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/aspo_adaptive_sentence-level_preference_optimization_for_fine-grained_multimodal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASPO: Adaptive Sentence-Level Preference Optimization for Fine-Grained Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/aspo_adaptive_sentence-level_preference_optimization_for_fine-grained_multimodal/](https://papernotes.org/ACL2025/llm_alignment/aspo_adaptive_sentence-level_preference_optimization_for_fine-grained_multimodal/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19100](https://arxiv.org/abs/2505.19100)  
 **代码**: 无  

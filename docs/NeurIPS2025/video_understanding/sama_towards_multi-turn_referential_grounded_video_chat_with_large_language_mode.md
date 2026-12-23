@@ -13,8 +13,12 @@ tags:
   - "视频LMM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/sama_towards_multi-turn_referential_grounded_video_chat_with_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAMA: Towards Multi-Turn Referential Grounded Video Chat with Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/sama_towards_multi-turn_referential_grounded_video_chat_with_large_language_mode/](https://papernotes.org/NeurIPS2025/video_understanding/sama_towards_multi-turn_referential_grounded_video_chat_with_large_language_mode/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18812](https://arxiv.org/abs/2505.18812)  
 **作者**: Ye Sun, Hao Zhang, Henghui Ding, Tiehua Zhang, Xingjun Ma, Yu-Gang Jiang

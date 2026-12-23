@@ -13,8 +13,12 @@ tags:
   - "拒绝采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/provable_benefit_of_curriculum_in_transformer_tree-reasoning_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable Benefit of Curriculum in Transformer Tree-Reasoning Post-Training
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/provable_benefit_of_curriculum_in_transformer_tree-reasoning_post-training/](https://papernotes.org/ICML2026/reinforcement_learning/provable_benefit_of_curriculum_in_transformer_tree-reasoning_post-training/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.07372](https://arxiv.org/abs/2511.07372)  
 **代码**: https://github.com/DakeBU/Curriculum-Post-training (有)  

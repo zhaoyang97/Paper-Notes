@@ -14,8 +14,12 @@ tags:
   - "CalScore"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/grace_a_granular_benchmark_for_evaluating_model_calibration_against_human_calibr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRACE: A Granular Benchmark for Evaluating Model Calibration Against Human Calibration
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/grace_a_granular_benchmark_for_evaluating_model_calibration_against_human_calibr/](https://papernotes.org/ACL2025/llm_evaluation/grace_a_granular_benchmark_for_evaluating_model_calibration_against_human_calibr/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.19684](https://arxiv.org/abs/2502.19684)  
 **代码**: [GitHub](https://github.com/yysung/advcalibration)  

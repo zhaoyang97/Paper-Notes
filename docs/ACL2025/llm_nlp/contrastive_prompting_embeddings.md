@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/contrastive_prompting_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Prompting Enhances Sentence Embeddings in LLMs through Inference-Time Steering
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/contrastive_prompting_embeddings/](https://papernotes.org/ACL2025/llm_nlp/contrastive_prompting_embeddings/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.12831](https://arxiv.org/abs/2505.12831)  
 **代码**: [GitHub](https://github.com/zifengcheng/CP)  

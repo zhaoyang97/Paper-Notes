@@ -13,8 +13,12 @@ tags:
   - "多工具编排"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/beyond_react_a_planner-centric_framework_for_complex_tool-au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond ReAct: A Planner-Centric Framework for Complex Tool-Augmented LLM Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/beyond_react_a_planner-centric_framework_for_complex_tool-au/](https://papernotes.org/AAAI2026/llm_reasoning/beyond_react_a_planner-centric_framework_for_complex_tool-au/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10037](https://arxiv.org/abs/2511.10037)  
 **代码**: [https://github.com/weixiaolong94-hub/Beyond-React](https://github.com/weixiaolong94-hub/Beyond-React)  

@@ -13,8 +13,12 @@ tags:
   - "跨模型攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/jailbreaking_one_step_is_enough/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreaking? One Step Is Enough!
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/jailbreaking_one_step_is_enough/](https://papernotes.org/ACL2025/llm_alignment/jailbreaking_one_step_is_enough/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.12621](https://arxiv.org/abs/2412.12621)  
 **代码**: 无  

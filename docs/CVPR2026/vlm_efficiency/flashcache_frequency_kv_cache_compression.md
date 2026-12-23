@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/flashcache_frequency_kv_cache_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashCache: Frequency-Domain-Guided Outlier-KV-Aware Multimodal KV Cache Compression
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/flashcache_frequency_kv_cache_compression/](https://papernotes.org/CVPR2026/vlm_efficiency/flashcache_frequency_kv_cache_compression/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.16786](https://arxiv.org/abs/2511.16786)  
 **代码**: 无  

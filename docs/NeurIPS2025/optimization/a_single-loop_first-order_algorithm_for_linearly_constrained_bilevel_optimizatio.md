@@ -13,8 +13,12 @@ tags:
   - "single-loop algorithm"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/a_single-loop_first-order_algorithm_for_linearly_constrained_bilevel_optimizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Single-Loop First-Order Algorithm for Linearly Constrained Bilevel Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/a_single-loop_first-order_algorithm_for_linearly_constrained_bilevel_optimizatio/](https://papernotes.org/NeurIPS2025/optimization/a_single-loop_first-order_algorithm_for_linearly_constrained_bilevel_optimizatio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24710](https://arxiv.org/abs/2510.24710)  
 **代码**: [ShenGroup/SFLCB](https://github.com/ShenGroup/SFLCB)  

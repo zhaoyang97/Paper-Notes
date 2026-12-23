@@ -13,8 +13,12 @@ tags:
   - "Sotopia"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/also_adversarial_online_strategy_optimization_for_social_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALSO: Adversarial Online Strategy Optimization for Social Agents
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/also_adversarial_online_strategy_optimization_for_social_agents/](https://papernotes.org/ICML2026/reinforcement_learning/also_adversarial_online_strategy_optimization_for_social_agents/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.15768](https://arxiv.org/abs/2605.15768)  
 **代码**: https://github.com/Babylonehy/ALSO  

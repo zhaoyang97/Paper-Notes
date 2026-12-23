@@ -13,8 +13,12 @@ tags:
   - "Thompson Sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/why_keep_your_doubts_to_yourself_trading_visual_uncertainties_among_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Keep Your Doubts to Yourself? Trading Visual Uncertainties among Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/why_keep_your_doubts_to_yourself_trading_visual_uncertainties_among_vision-langu/](https://papernotes.org/ICLR2026/multimodal_vlm/why_keep_your_doubts_to_yourself_trading_visual_uncertainties_among_vision-langu/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zeqCjGQB4U](https://openreview.net/forum?id=zeqCjGQB4U)  
 **领域**: 多模态VLM / 多智能体系统  

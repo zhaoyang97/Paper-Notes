@@ -13,8 +13,12 @@ tags:
   - "位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/vilearn_accelerating_training_convergence_of_image-to-3d_generation_via_visibili/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViLearn: Accelerating Training Convergence of Image-to-3D Generation via Visibility Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/vilearn_accelerating_training_convergence_of_image-to-3d_generation_via_visibili/](https://papernotes.org/CVPR2026/vlm_efficiency/vilearn_accelerating_training_convergence_of_image-to-3d_generation_via_visibili/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_ViLearn_Accelerating_Training_Convergence_of_Image-to-3D_Generation_via_Visibility_Learning_CVPR_2026_paper.html)  
 **关键词**: 单图到3D生成、VecSet潜在扩散、可见性学习、收敛加速、位置编码

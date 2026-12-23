@@ -13,8 +13,12 @@ tags:
   - "自底向上"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide and Fuse: Body Part Mesh Recovery from Partially Visible Human Images
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/](https://papernotes.org/ECCV2024/human_understanding/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.09694](https://arxiv.org/abs/2407.09694)  
 **代码**: 无  

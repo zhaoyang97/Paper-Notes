@@ -14,8 +14,12 @@ tags:
   - "physics-guided ML"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/physics-guided_machine_learning_for_uncertainty_quantification_in_turbulence_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Guided Machine Learning for Uncertainty Quantification in Turbulence Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/physics-guided_machine_learning_for_uncertainty_quantification_in_turbulence_mod/](https://papernotes.org/NeurIPS2025/physics/physics-guided_machine_learning_for_uncertainty_quantification_in_turbulence_mod/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2511.05633](https://arxiv.org/abs/2511.05633)  
 **代码**: 待确认  

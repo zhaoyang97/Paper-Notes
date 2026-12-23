@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/curly_flow_matching_for_learning_non-gradient_field_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curly Flow Matching for Learning Non-gradient Field Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/curly_flow_matching_for_learning_non-gradient_field_dynamics/](https://papernotes.org/NeurIPS2025/computational_biology/curly_flow_matching_for_learning_non-gradient_field_dynamics/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26645](https://arxiv.org/abs/2510.26645)  
 **代码**: [GitHub](https://github.com/kpetrovicc/curly-flow-matching)  

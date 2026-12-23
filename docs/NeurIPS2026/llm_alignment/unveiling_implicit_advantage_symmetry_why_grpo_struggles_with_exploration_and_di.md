@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_alignment/unveiling_implicit_advantage_symmetry_why_grpo_struggles_with_exploration_and_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Implicit Advantage Symmetry: Why GRPO Struggles with Exploration and Difficulty Adaptation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_alignment/unveiling_implicit_advantage_symmetry_why_grpo_struggles_with_exploration_and_di/](https://papernotes.org/NeurIPS2026/llm_alignment/unveiling_implicit_advantage_symmetry_why_grpo_struggles_with_exploration_and_di/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.05548](https://arxiv.org/abs/2602.05548)  
 **OpenReview**: [https://openreview.net/forum?id=L7H48b3yB6](https://openreview.net/forum?id=L7H48b3yB6)  

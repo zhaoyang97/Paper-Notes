@@ -12,8 +12,12 @@ tags:
   - "特征函数距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/lost_in_the_tail_addressing_geographic_imbalance_in_urban_visual_place_recogniti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in the Tail: Addressing Geographic Imbalance in Urban Visual Place Recognition
 
+**网页版**: [https://papernotes.org/ECCV2026/others/lost_in_the_tail_addressing_geographic_imbalance_in_urban_visual_place_recogniti/](https://papernotes.org/ECCV2026/others/lost_in_the_tail_addressing_geographic_imbalance_in_urban_visual_place_recogniti/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00090](https://arxiv.org/abs/2607.00090)  
 **代码**: 待确认（Lambda 提供算力，代码准备中）  

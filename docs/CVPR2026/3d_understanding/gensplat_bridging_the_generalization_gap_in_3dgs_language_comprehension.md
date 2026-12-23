@@ -13,8 +13,12 @@ tags:
   - "跨场景泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenSplat: Bridging the Generalization Gap in 3DGS Language Comprehension
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/](https://papernotes.org/CVPR2026/3d_understanding/gensplat_bridging_the_generalization_gap_in_3dgs_language_comprehension/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_GenSplat_Bridging_the_Generalization_Gap_in_3DGS_Language_Comprehension_CVPR_2026_paper.html)  
 **代码**: https://github.com/fawnliu/GenSplat （作者承诺开源，截稿时尚未放出）  

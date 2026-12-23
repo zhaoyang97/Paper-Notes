@@ -13,8 +13,12 @@ tags:
   - "ReAct 替代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/memsearcher_training_llms_to_reason_search_and_manage_memory_via_end-to-end_rein/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemSearcher: Training LLMs to Reason, Search and Manage Memory via End-to-End RL
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/memsearcher_training_llms_to_reason_search_and_manage_memory_via_end-to-end_rein/](https://papernotes.org/ACL2026/llm_agent/memsearcher_training_llms_to_reason_search_and_manage_memory_via_end-to-end_rein/)  
 **会议**: ACL 2026  
 **arXiv**: [2511.02805](https://arxiv.org/abs/2511.02805)  
 **代码**: https://github.com/icip-cas/MemSearcher (有)  

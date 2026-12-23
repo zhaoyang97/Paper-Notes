@@ -13,8 +13,12 @@ tags:
   - "美学评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/seeing_through_words_controlling_visual_retrieval_quality_with_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Through Words: Controlling Visual Retrieval Quality with Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/seeing_through_words_controlling_visual_retrieval_quality_with_language_models/](https://papernotes.org/ICLR2026/information_retrieval/seeing_through_words_controlling_visual_retrieval_quality_with_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yOEmEXmbV8](https://openreview.net/forum?id=yOEmEXmbV8)  
 **代码**: https://github.com/Jianglin954/QCQC  

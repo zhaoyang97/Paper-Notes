@@ -13,8 +13,12 @@ tags:
   - "上下文适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/masfactory_a_graph-centric_framework_for_orchestrating_llm-based_multi-agent_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASFactory: A Graph-centric Framework for Orchestrating LLM-Based Multi-Agent Systems with Vibe Graphing
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/masfactory_a_graph-centric_framework_for_orchestrating_llm-based_multi-agent_sys/](https://papernotes.org/ACL2026/llm_agent/masfactory_a_graph-centric_framework_for_orchestrating_llm-based_multi-agent_sys/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.06007](https://arxiv.org/abs/2603.06007)  
 **代码**: https://github.com/BUPT-GAMMA/MASFactory (有)  

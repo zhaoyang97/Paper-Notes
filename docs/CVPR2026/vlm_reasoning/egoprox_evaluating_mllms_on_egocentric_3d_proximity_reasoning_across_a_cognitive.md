@@ -13,8 +13,12 @@ tags:
   - "空间VQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/egoprox_evaluating_mllms_on_egocentric_3d_proximity_reasoning_across_a_cognitive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoProx: Evaluating MLLMs on Egocentric 3D Proximity Reasoning Across a Cognitive Hierarchy
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/egoprox_evaluating_mllms_on_egocentric_3d_proximity_reasoning_across_a_cognitive/](https://papernotes.org/CVPR2026/vlm_reasoning/egoprox_evaluating_mllms_on_egocentric_3d_proximity_reasoning_across_a_cognitive/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.24456](https://arxiv.org/abs/2605.24456)  
 **代码**: https://lijinzhao30.github.io/Egoprox/ (项目主页)  

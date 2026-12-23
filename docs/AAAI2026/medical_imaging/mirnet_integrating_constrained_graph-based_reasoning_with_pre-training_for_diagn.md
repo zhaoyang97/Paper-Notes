@@ -13,8 +13,12 @@ tags:
   - "多标签分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/mirnet_integrating_constrained_graph-based_reasoning_with_pre-training_for_diagn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRNet: Integrating Constrained Graph-Based Reasoning with Pre-training for Diagnostic Medical Imaging
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/mirnet_integrating_constrained_graph-based_reasoning_with_pre-training_for_diagn/](https://papernotes.org/AAAI2026/medical_imaging/mirnet_integrating_constrained_graph-based_reasoning_with_pre-training_for_diagn/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10013](https://arxiv.org/abs/2511.10013)  
 **代码**: [GitHub](https://github.com/zijie8247/MIRNet)  

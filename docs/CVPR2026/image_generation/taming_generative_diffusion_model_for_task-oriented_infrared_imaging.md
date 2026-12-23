@@ -13,8 +13,12 @@ tags:
   - "光谱正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/taming_generative_diffusion_model_for_task-oriented_infrared_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Generative Diffusion Model for Task-Oriented Infrared Imaging
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/taming_generative_diffusion_model_for_task-oriented_infrared_imaging/](https://papernotes.org/CVPR2026/image_generation/taming_generative_diffusion_model_for_task-oriented_infrared_imaging/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Taming_Generative_Diffusion_Model_for_Task-Oriented_Infrared_Imaging_CVPR_2026_paper.html)  
 **代码**: https://github.com/csmty/InfraredIR  

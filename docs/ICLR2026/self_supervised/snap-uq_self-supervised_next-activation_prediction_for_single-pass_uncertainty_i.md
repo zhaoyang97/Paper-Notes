@@ -14,8 +14,12 @@ tags:
   - "OOD 检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/snap-uq_self-supervised_next-activation_prediction_for_single-pass_uncertainty_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SNAP-UQ: Self-supervised Next-Activation Prediction for Single-Pass Uncertainty
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/snap-uq_self-supervised_next-activation_prediction_for_single-pass_uncertainty_i/](https://papernotes.org/ICLR2026/self_supervised/snap-uq_self-supervised_next-activation_prediction_for_single-pass_uncertainty_i/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.12907](https://arxiv.org/abs/2508.12907)  
 **代码**: 无  

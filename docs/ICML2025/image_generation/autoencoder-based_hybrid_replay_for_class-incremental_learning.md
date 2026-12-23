@@ -13,8 +13,12 @@ tags:
   - "潜空间压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/autoencoder-based_hybrid_replay_for_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoencoder-Based Hybrid Replay for Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/autoencoder-based_hybrid_replay_for_class-incremental_learning/](https://papernotes.org/ICML2025/image_generation/autoencoder-based_hybrid_replay_for_class-incremental_learning/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.05926](https://arxiv.org/abs/2505.05926)  
 **代码**: 论文附带源码，将开源  

@@ -12,8 +12,12 @@ tags:
   - "in-context learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/using_maximal_information_auxiliary_variables_to_improve_synthetic_data_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Using maximal information auxiliary variables to improve synthetic data generation based on TabPFN foundation models
 
+**网页版**: [https://papernotes.org/ICLR2026/others/using_maximal_information_auxiliary_variables_to_improve_synthetic_data_generati/](https://papernotes.org/ICLR2026/others/using_maximal_information_auxiliary_variables_to_improve_synthetic_data_generati/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6PkiUAcTWF](https://openreview.net/forum?id=6PkiUAcTWF)  
 **代码**: https://github.com/echaibub/MIAV  

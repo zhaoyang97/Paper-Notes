@@ -13,8 +13,12 @@ tags:
   - "重光照数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/structure-guided_diffusion_models_for_high-fidelity_portrait_shadow_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Guided Diffusion Models for High-Fidelity Portrait Shadow Removal
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/structure-guided_diffusion_models_for_high-fidelity_portrait_shadow_removal/](https://papernotes.org/ICCV2025/image_generation/structure-guided_diffusion_models_for_high-fidelity_portrait_shadow_removal/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04692](https://arxiv.org/abs/2507.04692)  
 **代码**: [https://github.com/wanchang-yu/Structure-Guided-Diffusion-for-Portrait-Shadow-Removal](https://github.com/wanchang-yu/Structure-Guided-Diffusion-for-Portrait-Shadow-Removal)  

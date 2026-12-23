@@ -13,8 +13,12 @@ tags:
   - "几何一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Rays to Projections: Better Inputs for Feed-Forward View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/](https://papernotes.org/CVPR2026/image_generation/from_rays_to_projections_better_inputs_for_feed-forward_view_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_From_Rays_to_Projections_Better_Inputs_for_Feed-Forward_View_Synthesis_CVPR_2026_paper.html)  
 **代码**: 项目页 https://wuzirui.github.io/pvsm-web （代码、数据、模型承诺开源）  

@@ -13,8 +13,12 @@ tags:
   - "多轮推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/chatr1_reinforcement_learning_for_conversational_reasoning_and_retrieval_augment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChatR1: Reinforcement Learning for Conversational Reasoning and Retrieval Augmented Question Answering
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/chatr1_reinforcement_learning_for_conversational_reasoning_and_retrieval_augment/](https://papernotes.org/ACL2026/information_retrieval/chatr1_reinforcement_learning_for_conversational_reasoning_and_retrieval_augment/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.13312](https://arxiv.org/abs/2510.13312)  
 **代码**: https://github.com/SimonLupart/ChatR1  

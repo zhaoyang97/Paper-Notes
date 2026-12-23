@@ -13,8 +13,12 @@ tags:
   - "理论证明"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/a_universal_compression_theory_for_lottery_ticket_hypothesis_and_neural_scaling_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A universal compression theory for lottery ticket hypothesis and neural scaling laws
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/a_universal_compression_theory_for_lottery_ticket_hypothesis_and_neural_scaling_/](https://papernotes.org/ICLR2026/model_compression/a_universal_compression_theory_for_lottery_ticket_hypothesis_and_neural_scaling_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00504](https://arxiv.org/abs/2510.00504)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instruction Lens Score: Your Instruction Contributes a Powerful Object Hallucination Detector for Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/hallucination/instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat/](https://papernotes.org/ICML2026/hallucination/instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.12258](https://arxiv.org/abs/2605.12258)  
 **代码**: https://github.com/Fraserlairh/Instruction-Lens-Score (有)  

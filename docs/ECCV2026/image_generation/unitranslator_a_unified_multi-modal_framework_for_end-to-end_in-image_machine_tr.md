@@ -13,8 +13,12 @@ tags:
   - "场景文字编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/unitranslator_a_unified_multi-modal_framework_for_end-to-end_in-image_machine_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniTranslator: A Unified Multi-modal Framework for End-to-end In-Image Machine Translation
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/unitranslator_a_unified_multi-modal_framework_for_end-to-end_in-image_machine_tr/](https://papernotes.org/ECCV2026/image_generation/unitranslator_a_unified_multi-modal_framework_for_end-to-end_in-image_machine_tr/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.24333](https://arxiv.org/abs/2606.24333)  
 **代码**: 待确认（论文摘要声称开源）  

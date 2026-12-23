@@ -14,8 +14,12 @@ tags:
   - "推理时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/model_already_knows_the_best_noise_bayesian_active_noise_selection_via_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Already Knows the Best Noise: Bayesian Active Noise Selection via Attention in Video Diffusion Model
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/model_already_knows_the_best_noise_bayesian_active_noise_selection_via_attention/](https://papernotes.org/ICLR2026/video_generation/model_already_knows_the_best_noise_bayesian_active_noise_selection_via_attention/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=11dzFZ2UM1](https://openreview.net/forum?id=11dzFZ2UM1)  
 **代码/项目页**: [https://anse-project.github.io/anse-project/](https://anse-project.github.io/anse-project/)  

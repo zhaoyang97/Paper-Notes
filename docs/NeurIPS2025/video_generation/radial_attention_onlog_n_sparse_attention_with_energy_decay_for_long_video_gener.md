@@ -13,8 +13,12 @@ tags:
   - "LoRA 微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radial Attention: O(n log n) Sparse Attention with Energy Decay for Long Video Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener/](https://papernotes.org/NeurIPS2025/video_generation/radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.19852](https://arxiv.org/abs/2506.19852)  
 **代码**: [https://github.com/mit-han-lab/radial-attention](https://github.com/mit-han-lab/radial-attention)  

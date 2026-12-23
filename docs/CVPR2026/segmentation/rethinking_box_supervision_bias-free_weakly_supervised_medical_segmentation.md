@@ -13,8 +13,12 @@ tags:
   - "尺度一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/rethinking_box_supervision_bias-free_weakly_supervised_medical_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Box Supervision: Bias-Free Weakly Supervised Medical Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/rethinking_box_supervision_bias-free_weakly_supervised_medical_segmentation/](https://papernotes.org/CVPR2026/segmentation/rethinking_box_supervision_bias-free_weakly_supervised_medical_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Rethinking_Box_Supervision_Bias-Free_Weakly_Supervised_Medical_Segmentation_CVPR_2026_paper.html)  
 **代码**: 待确认  

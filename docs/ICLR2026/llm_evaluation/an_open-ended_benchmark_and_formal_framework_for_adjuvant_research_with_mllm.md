@@ -13,8 +13,12 @@ tags:
   - "MLLM 评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/an_open-ended_benchmark_and_formal_framework_for_adjuvant_research_with_mllm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Open-Ended Benchmark and Formal Framework for Adjuvant Research with MLLM
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/an_open-ended_benchmark_and_formal_framework_for_adjuvant_research_with_mllm/](https://papernotes.org/ICLR2026/llm_evaluation/an_open-ended_benchmark_and_formal_framework_for_adjuvant_research_with_mllm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=moeOrHkDg2](https://openreview.net/forum?id=moeOrHkDg2)  
 **代码**: [https://github.com/banjiuyufen/Adjuvant-Benchmark](https://github.com/banjiuyufen/Adjuvant-Benchmark)  

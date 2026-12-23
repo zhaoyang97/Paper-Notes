@@ -13,8 +13,12 @@ tags:
   - "MRR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/ranked_voting_based_self-consistency_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ranked Voting based Self-Consistency of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/ranked_voting_based_self-consistency_of_large_language_models/](https://papernotes.org/ACL2025/llm_reasoning/ranked_voting_based_self-consistency_of_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10772](https://arxiv.org/abs/2505.10772)  
 **代码**: [https://github.com/szu-tera/RankedVotingSC](https://github.com/szu-tera/RankedVotingSC)  

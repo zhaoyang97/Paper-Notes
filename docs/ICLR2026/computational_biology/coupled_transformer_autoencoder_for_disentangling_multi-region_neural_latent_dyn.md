@@ -13,8 +13,12 @@ tags:
   - "潜在动态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/coupled_transformer_autoencoder_for_disentangling_multi-region_neural_latent_dyn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coupled Transformer Autoencoder for Disentangling Multi-Region Neural Latent Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/coupled_transformer_autoencoder_for_disentangling_multi-region_neural_latent_dyn/](https://papernotes.org/ICLR2026/computational_biology/coupled_transformer_autoencoder_for_disentangling_multi-region_neural_latent_dyn/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oeoCgcYIyf](https://openreview.net/forum?id=oeoCgcYIyf)  
 **代码**: https://github.com/Mishne-Lab/ctae-multiregion （有）  

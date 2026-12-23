@@ -13,8 +13,12 @@ tags:
   - "自集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/learning_to_generalize_without_bias_for_open-vocabulary_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Generalize Without Bias for Open-Vocabulary Action Recognition
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/learning_to_generalize_without_bias_for_open-vocabulary_action_recognition/](https://papernotes.org/ICCV2025/video_understanding/learning_to_generalize_without_bias_for_open-vocabulary_action_recognition/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.20158](https://arxiv.org/abs/2502.20158)  
 **代码**: [GitHub](https://github.com/Mia-YatingYu/Open-MeDe)  

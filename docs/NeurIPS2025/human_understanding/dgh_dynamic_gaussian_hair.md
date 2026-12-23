@@ -13,8 +13,12 @@ tags:
   - "数字人"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/dgh_dynamic_gaussian_hair/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DGH: Dynamic Gaussian Hair
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/dgh_dynamic_gaussian_hair/](https://papernotes.org/NeurIPS2025/human_understanding/dgh_dynamic_gaussian_hair/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.17094](https://arxiv.org/abs/2512.17094)  
 **代码**: [项目页面](https://junyingw.github.io/paper/dgh)  

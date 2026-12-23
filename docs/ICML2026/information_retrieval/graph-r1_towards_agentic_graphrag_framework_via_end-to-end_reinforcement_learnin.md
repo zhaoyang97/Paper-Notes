@@ -13,8 +13,12 @@ tags:
   - "多轮推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-R1: Towards Agentic GraphRAG Framework via End-to-end Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin/](https://papernotes.org/ICML2026/information_retrieval/graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin/)  
 **会议**: ICML 2026  
 **arXiv**: [2507.21892](https://arxiv.org/abs/2507.21892)  
 **代码**: https://github.com/LHRLAB/Graph-R1 (有)  

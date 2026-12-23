@@ -14,8 +14,12 @@ tags:
   - "激活空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/preserving_llm_capabilities_through_calibration_data_curation_from_analysis_to_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserving LLM Capabilities through Calibration Data Curation: From Analysis to Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/preserving_llm_capabilities_through_calibration_data_curation_from_analysis_to_o/](https://papernotes.org/NeurIPS2025/code_intelligence/preserving_llm_capabilities_through_calibration_data_curation_from_analysis_to_o/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10618](https://arxiv.org/abs/2510.10618)  
 **作者**: Bowei He, Lihao Yin, Huiling Zhen, Shuqi Liu, Han Wu, Xiaokun Zhang, Mingxuan Yuan, Chen Ma (City University of Hong Kong, Huawei)  

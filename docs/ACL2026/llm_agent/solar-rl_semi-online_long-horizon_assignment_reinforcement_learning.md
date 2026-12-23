@@ -13,8 +13,12 @@ tags:
   - "奖励塑形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/solar-rl_semi-online_long-horizon_assignment_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOLAR-RL: Semi-Online Long-horizon Assignment Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/solar-rl_semi-online_long-horizon_assignment_reinforcement_learning/](https://papernotes.org/ACL2026/llm_agent/solar-rl_semi-online_long-horizon_assignment_reinforcement_learning/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.22558](https://arxiv.org/abs/2604.22558)  
 **代码**: 无公开代码（论文说明基于 verl 实现）  

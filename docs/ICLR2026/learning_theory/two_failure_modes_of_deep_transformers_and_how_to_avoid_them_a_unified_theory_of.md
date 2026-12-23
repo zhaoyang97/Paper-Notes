@@ -14,8 +14,12 @@ tags:
   - "随机能量模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/two_failure_modes_of_deep_transformers_and_how_to_avoid_them_a_unified_theory_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two Failure Modes of Deep Transformers and How to Avoid Them: A Unified Theory of Signal Propagation at Initialisation
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/two_failure_modes_of_deep_transformers_and_how_to_avoid_them_a_unified_theory_of/](https://papernotes.org/ICLR2026/learning_theory/two_failure_modes_of_deep_transformers_and_how_to_avoid_them_a_unified_theory_of/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=utSqpxQHXq](https://openreview.net/forum?id=utSqpxQHXq)  
 **领域**: 学习理论 / Transformer 信号传播  

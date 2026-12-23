@@ -13,8 +13,12 @@ tags:
   - "MMD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/anchor-guided_hypergraph_condensation_with_dual-level_discrimination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchor-guided Hypergraph Condensation with Dual-level Discrimination
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/anchor-guided_hypergraph_condensation_with_dual-level_discrimination/](https://papernotes.org/ICML2026/graph_learning/anchor-guided_hypergraph_condensation_with_dual-level_discrimination/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.10001](https://arxiv.org/abs/2605.10001)  
 **代码**: 未公开  

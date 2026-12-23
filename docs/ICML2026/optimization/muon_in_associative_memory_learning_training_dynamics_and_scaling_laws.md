@@ -13,8 +13,12 @@ tags:
   - "训练动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/muon_in_associative_memory_learning_training_dynamics_and_scaling_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Muon in Associative Memory Learning: Training Dynamics and Scaling Laws
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/muon_in_associative_memory_learning_training_dynamics_and_scaling_laws/](https://papernotes.org/ICML2026/optimization/muon_in_associative_memory_learning_training_dynamics_and_scaling_laws/)  
 **会议**: ICML2026  
 **arXiv**: [2602.05725](https://arxiv.org/abs/2602.05725)  
 **代码**: 未公开  

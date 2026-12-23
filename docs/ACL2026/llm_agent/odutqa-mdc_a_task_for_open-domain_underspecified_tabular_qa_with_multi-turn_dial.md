@@ -13,8 +13,12 @@ tags:
   - "Text-to-SQL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/odutqa-mdc_a_task_for_open-domain_underspecified_tabular_qa_with_multi-turn_dial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODUTQA-MDC: A Task for Open-Domain Underspecified Tabular QA with Multi-turn Dialogue-based Clarification
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/odutqa-mdc_a_task_for_open-domain_underspecified_tabular_qa_with_multi-turn_dial/](https://papernotes.org/ACL2026/llm_agent/odutqa-mdc_a_task_for_open-domain_underspecified_tabular_qa_with_multi-turn_dial/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10159](https://arxiv.org/abs/2604.10159)  
 **代码**: [GitHub](https://github.com/jensenw1/ODUTQA-MDC)  

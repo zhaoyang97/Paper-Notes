@@ -13,8 +13,12 @@ tags:
   - "机器人操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/mesatask_towards_task-driven_tabletop_scene_generation_via_3d_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MesaTask: Towards Task-Driven Tabletop Scene Generation via 3D Spatial Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/mesatask_towards_task-driven_tabletop_scene_generation_via_3d_spatial_reasoning/](https://papernotes.org/NeurIPS2025/robotics/mesatask_towards_task-driven_tabletop_scene_generation_via_3d_spatial_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.22281](https://arxiv.org/abs/2509.22281)  
 **代码**: 有  

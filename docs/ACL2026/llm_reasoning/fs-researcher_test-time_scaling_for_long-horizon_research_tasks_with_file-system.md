@@ -13,8 +13,12 @@ tags:
   - "双Agent框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/fs-researcher_test-time_scaling_for_long-horizon_research_tasks_with_file-system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FS-Researcher: Test-Time Scaling for Long-Horizon Research Tasks with File-System-Based Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/fs-researcher_test-time_scaling_for_long-horizon_research_tasks_with_file-system/](https://papernotes.org/ACL2026/llm_reasoning/fs-researcher_test-time_scaling_for_long-horizon_research_tasks_with_file-system/)  
 **会议**: ACL 2026  
 **arXiv**: [2602.01566](https://arxiv.org/abs/2602.01566)  
 **代码**: [https://github.com/Ignoramus0817/FS-Researcher](https://github.com/Ignoramus0817/FS-Researcher)  

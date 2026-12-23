@@ -13,8 +13,12 @@ tags:
   - "线性混合蒙皮"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SV-GS: Sparse View 4D Reconstruction with Skeleton-Driven Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/sv-gs_sparse_view_4d_reconstruction_with_skeleton-driven_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chao_SV-GS_Sparse_View_4D_Reconstruction_with_Skeleton-Driven_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: 待确认  

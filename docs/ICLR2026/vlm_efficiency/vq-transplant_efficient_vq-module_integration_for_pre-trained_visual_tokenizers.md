@@ -13,8 +13,12 @@ tags:
   - "高效训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/vq-transplant_efficient_vq-module_integration_for_pre-trained_visual_tokenizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VQ-Transplant: Efficient VQ-Module Integration for Pre-trained Visual Tokenizers
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/vq-transplant_efficient_vq-module_integration_for_pre-trained_visual_tokenizers/](https://papernotes.org/ICLR2026/vlm_efficiency/vq-transplant_efficient_vq-module_integration_for_pre-trained_visual_tokenizers/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eETr3lrOQB](https://openreview.net/forum?id=eETr3lrOQB)  
 **代码**: 待发布  

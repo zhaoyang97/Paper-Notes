@@ -13,9 +13,13 @@ tags:
   - "Long-Horizon Agents"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/boldsymbolf-opd_stabilizing_long-horizon_on-policy_distillation_with_freshness-a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 <!-- 由 src/gen_stubs.py 自动生成 -->
 # $\boldsymbol{f}$-OPD: Stabilizing Long-Horizon On-Policy Distillation with Freshness-Aware Control
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/boldsymbolf-opd_stabilizing_long-horizon_on-policy_distillation_with_freshness-a/](https://papernotes.org/NeurIPS2026/model_compression/boldsymbolf-opd_stabilizing_long-horizon_on-policy_distillation_with_freshness-a/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17862](https://arxiv.org/abs/2605.17862)  
 **论文**: [https://arxiv.org/abs/2605.17862](https://arxiv.org/abs/2605.17862) [https://openreview.net/forum?id=lN65pZRtXD](https://openreview.net/forum?id=lN65pZRtXD)  

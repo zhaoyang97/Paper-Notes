@@ -14,8 +14,12 @@ tags:
   - "MLLM蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/beyond_pixel_simulation_pathology_image_generation_via_diagnostic_semantic_token/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Pixel Simulation: Pathology Image Generation via Diagnostic Semantic Tokens and Prototype Control
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/beyond_pixel_simulation_pathology_image_generation_via_diagnostic_semantic_token/](https://papernotes.org/CVPR2026/image_generation/beyond_pixel_simulation_pathology_image_generation_via_diagnostic_semantic_token/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.21058](https://arxiv.org/abs/2512.21058)  
 **代码**: [Hanminghao/UniPath](https://github.com/Hanminghao/UniPath)  

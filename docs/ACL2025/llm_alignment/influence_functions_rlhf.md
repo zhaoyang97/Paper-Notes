@@ -14,8 +14,12 @@ tags:
   - "OPORP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/influence_functions_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Impact of Human Feedback via Influence Functions
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/influence_functions_rlhf/](https://papernotes.org/ACL2025/llm_alignment/influence_functions_rlhf/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.05790](https://arxiv.org/abs/2501.05790)  
 **代码**: [https://github.com/mintaywon/IF_RLHF](https://github.com/mintaywon/IF_RLHF)  

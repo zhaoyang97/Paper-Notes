@@ -13,8 +13,12 @@ tags:
   - "正负归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeSliver: Symbolic-Linear Decomposition for Explainable Time Series Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat/](https://papernotes.org/ICLR2026/time_series/timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.21289](https://arxiv.org/abs/2601.21289)  
 **代码**: [GitHub](https://github.com/pandeyakash23/TimeSliver)  

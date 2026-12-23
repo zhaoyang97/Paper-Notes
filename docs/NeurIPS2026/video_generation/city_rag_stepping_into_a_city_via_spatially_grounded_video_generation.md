@@ -14,8 +14,12 @@ tags:
   - "3D世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/city_rag_stepping_into_a_city_via_spatially_grounded_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # City-RAG: Stepping into a City via Spatially-Grounded Video Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/city_rag_stepping_into_a_city_via_spatially_grounded_video_generation/](https://papernotes.org/NeurIPS2026/video_generation/city_rag_stepping_into_a_city_via_spatially_grounded_video_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.19741](https://arxiv.org/abs/2604.19741)  
 **代码**: [https://city-rag.github.io/](https://city-rag.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "组合泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/visual_compositional_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Compositional Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/visual_compositional_tuning/](https://papernotes.org/ICLR2026/multimodal_vlm/visual_compositional_tuning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=073WQjmWKU](https://openreview.net/forum?id=073WQjmWKU)  
 **论文**: [https://princetonvisualai.github.io/compact/](https://princetonvisualai.github.io/compact/)  

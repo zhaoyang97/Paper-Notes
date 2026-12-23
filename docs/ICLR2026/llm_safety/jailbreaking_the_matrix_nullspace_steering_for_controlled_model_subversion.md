@@ -13,8 +13,12 @@ tags:
   - "闭环攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/jailbreaking_the_matrix_nullspace_steering_for_controlled_model_subversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreaking the Matrix: Nullspace Steering for Controlled Model Subversion
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/jailbreaking_the_matrix_nullspace_steering_for_controlled_model_subversion/](https://papernotes.org/ICLR2026/llm_safety/jailbreaking_the_matrix_nullspace_steering_for_controlled_model_subversion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qlf6y1A4Zu](https://openreview.net/forum?id=qlf6y1A4Zu)  
 **代码**: [https://github.com/VishalPramanik/Jailbreaking-the-Matrix.git](https://github.com/VishalPramanik/Jailbreaking-the-Matrix.git)  

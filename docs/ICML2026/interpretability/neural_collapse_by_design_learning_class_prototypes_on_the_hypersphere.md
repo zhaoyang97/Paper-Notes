@@ -13,8 +13,12 @@ tags:
   - "监督对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/neural_collapse_by_design_learning_class_prototypes_on_the_hypersphere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Collapse by Design: Learning Class Prototypes on the Hypersphere
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/neural_collapse_by_design_learning_class_prototypes_on_the_hypersphere/](https://papernotes.org/ICML2026/interpretability/neural_collapse_by_design_learning_class_prototypes_on_the_hypersphere/)  
 **会议**: ICML2026  
 **arXiv**: [2605.20302](https://arxiv.org/abs/2605.20302)  
 **代码**: https://github.com/pakoromilas/nc_by_design  

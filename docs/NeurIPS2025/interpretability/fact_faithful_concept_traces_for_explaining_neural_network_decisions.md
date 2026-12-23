@@ -13,8 +13,12 @@ tags:
   - "可解释模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/fact_faithful_concept_traces_for_explaining_neural_network_decisions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaCT: Faithful Concept Traces for Explaining Neural Network Decisions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/fact_faithful_concept_traces_for_explaining_neural_network_decisions/](https://papernotes.org/NeurIPS2025/interpretability/fact_faithful_concept_traces_for_explaining_neural_network_decisions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25512](https://arxiv.org/abs/2510.25512)  
 **代码**: [https://github.com/m-parchami/FaCT](https://github.com/m-parchami/FaCT)  

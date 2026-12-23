@@ -13,8 +13,12 @@ tags:
   - "3D生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/uncommon_objects_in_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnCommon Objects in 3D
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/uncommon_objects_in_3d/](https://papernotes.org/CVPR2025/3d_reconstruction/uncommon_objects_in_3d/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.07574](https://arxiv.org/abs/2501.07574)  
 **代码**: [https://github.com/facebookresearch/uco3d](https://github.com/facebookresearch/uco3d)  

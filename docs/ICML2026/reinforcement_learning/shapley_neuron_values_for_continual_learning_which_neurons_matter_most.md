@@ -13,8 +13,12 @@ tags:
   - "Buffer-Free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/shapley_neuron_values_for_continual_learning_which_neurons_matter_most/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shapley Neuron Values for Continual Learning: Which Neurons Matter Most?
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/shapley_neuron_values_for_continual_learning_which_neurons_matter_most/](https://papernotes.org/ICML2026/reinforcement_learning/shapley_neuron_values_for_continual_learning_which_neurons_matter_most/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.15877](https://arxiv.org/abs/2605.15877)  
 **代码**: GitHub（论文正文标注有 "GitHub Code" 链接，URL 待补）  

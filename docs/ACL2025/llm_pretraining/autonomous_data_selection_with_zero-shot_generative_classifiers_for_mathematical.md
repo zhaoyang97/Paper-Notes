@@ -13,8 +13,12 @@ tags:
   - "LM-Score"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/autonomous_data_selection_with_zero-shot_generative_classifiers_for_mathematical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoDS: Autonomous Data Selection with Zero-shot Generative Classifiers for Mathematical Texts
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/autonomous_data_selection_with_zero-shot_generative_classifiers_for_mathematical/](https://papernotes.org/ACL2025/llm_pretraining/autonomous_data_selection_with_zero-shot_generative_classifiers_for_mathematical/)  
 **会议**: ACL 2025  
 **arXiv**: [2402.07625](https://arxiv.org/abs/2402.07625)  
 **代码**: [GitHub](https://github.com/yifanzhang-pro/AutoMathText)  

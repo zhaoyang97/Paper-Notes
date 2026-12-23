@@ -13,8 +13,12 @@ tags:
   - "分布匹配蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/duo-vsr_dual-stream_distillation_for_one-step_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DUO-VSR: Dual-Stream Distillation for One-Step Video Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/duo-vsr_dual-stream_distillation_for_one-step_video_super-resolution/](https://papernotes.org/CVPR2026/image_generation/duo-vsr_dual-stream_distillation_for_one-step_video_super-resolution/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22271](https://arxiv.org/abs/2603.22271)  
 **代码**: [https://cszy98.github.io/DUO-VSR/](https://cszy98.github.io/DUO-VSR/)  

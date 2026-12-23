@@ -13,8 +13,12 @@ tags:
   - "ORACLE 基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/investigating_advanced_reasoning_of_large_language_models_via_black-box_environm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Advanced Reasoning of Large Language Models via Black-Box Environment Interaction
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/investigating_advanced_reasoning_of_large_language_models_via_black-box_environm/](https://papernotes.org/ICML2026/llm_evaluation/investigating_advanced_reasoning_of_large_language_models_via_black-box_environm/)  
 **会议**: ICML 2026  
 **arXiv**: [2508.19035](https://arxiv.org/abs/2508.19035)  
 **代码**: https://github.com/lemonsis/Oracle_Benchmark (有)  

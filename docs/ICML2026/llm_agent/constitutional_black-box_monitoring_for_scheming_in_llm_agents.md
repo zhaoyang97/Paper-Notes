@@ -13,8 +13,12 @@ tags:
   - "提示优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/constitutional_black-box_monitoring_for_scheming_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constitutional Black-Box Monitoring for Scheming in LLM Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/constitutional_black-box_monitoring_for_scheming_in_llm_agents/](https://papernotes.org/ICML2026/llm_agent/constitutional_black-box_monitoring_for_scheming_in_llm_agents/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.00829](https://arxiv.org/abs/2603.00829)  
 **代码**: 无  

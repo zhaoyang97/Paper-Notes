@@ -13,8 +13,12 @@ tags:
   - "下一token预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/illume_illuminating_your_llms_to_see_draw_and_self-enhance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ILLUME: Illuminating Your LLMs to See, Draw, and Self-Enhance
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/illume_illuminating_your_llms_to_see_draw_and_self-enhance/](https://papernotes.org/ICCV2025/image_generation/illume_illuminating_your_llms_to_see_draw_and_self-enhance/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.06673](https://arxiv.org/abs/2412.06673)  
 **代码**: 无公开  

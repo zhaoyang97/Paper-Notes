@@ -7,7 +7,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/rethinking_continual_learning_with_progressive_neural_collapse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Continual Learning with Progressive Neural Collapse
+
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/rethinking_continual_learning_with_progressive_neural_collapse/](https://papernotes.org/ICLR2026/model_compression/rethinking_continual_learning_with_progressive_neural_collapse/)  
 
 ## 基本信息
 

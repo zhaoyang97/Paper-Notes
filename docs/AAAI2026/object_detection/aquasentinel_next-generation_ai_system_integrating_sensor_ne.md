@@ -13,8 +13,12 @@ tags:
   - "MoE时空预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/aquasentinel_next-generation_ai_system_integrating_sensor_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AquaSentinel: Next-Generation AI System Integrating Sensor Networks for Urban Underground Water Pipeline Anomaly Detection via Collaborative MoE-LLM Agent Architecture
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/aquasentinel_next-generation_ai_system_integrating_sensor_ne/](https://papernotes.org/AAAI2026/object_detection/aquasentinel_next-generation_ai_system_integrating_sensor_ne/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.15870v1](https://arxiv.org/abs/2511.15870v1)  
 **代码**: [https://github.com/VV123/STEPS](https://github.com/VV123/STEPS) (数据集)  

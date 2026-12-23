@@ -13,8 +13,12 @@ tags:
   - "多目标强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/addressing_overthinking_in_large_vision-language_models_via_gated_perception-rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Addressing Overthinking in Large Vision-Language Models via Gated Perception-Reasoning Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/addressing_overthinking_in_large_vision-language_models_via_gated_perception-rea/](https://papernotes.org/ACL2026/vlm_reasoning/addressing_overthinking_in_large_vision-language_models_via_gated_perception-rea/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.04442](https://arxiv.org/abs/2601.04442)  
 **代码**: 无  
