@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/flexrag_a_flexible_and_comprehensive_framework_for_retrieval-augmented_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexRAG: A Flexible and Comprehensive Framework for Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/flexrag_a_flexible_and_comprehensive_framework_for_retrieval-augmented_generatio/](https://papernotes.org/ACL2025/information_retrieval/flexrag_a_flexible_and_comprehensive_framework_for_retrieval-augmented_generatio/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.12494](https://arxiv.org/abs/2506.12494)  
 **代码**: [ictnlp/FlexRAG](https://github.com/ictnlp/FlexRAG)  

@@ -15,8 +15,12 @@ tags:
   - "AI安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/preference_learning_with_lie_detectors_can_induce_honesty_or_evasion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Learning with Lie Detectors can Induce Honesty or Evasion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/preference_learning_with_lie_detectors_can_induce_honesty_or_evasion/](https://papernotes.org/NeurIPS2025/llm_alignment/preference_learning_with_lie_detectors_can_induce_honesty_or_evasion/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13787](https://arxiv.org/abs/2505.13787)  
 **作者**: Chris Cundy (FAR.AI), Adam Gleave (FAR.AI)  

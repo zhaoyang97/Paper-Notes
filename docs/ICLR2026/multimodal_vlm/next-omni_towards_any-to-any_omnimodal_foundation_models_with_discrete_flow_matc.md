@@ -13,8 +13,12 @@ tags:
   - "跨模态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/next-omni_towards_any-to-any_omnimodal_foundation_models_with_discrete_flow_matc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NExT-OMNI: Towards Any-to-Any Omnimodal Foundation Models with Discrete Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/next-omni_towards_any-to-any_omnimodal_foundation_models_with_discrete_flow_matc/](https://papernotes.org/ICLR2026/multimodal_vlm/next-omni_towards_any-to-any_omnimodal_foundation_models_with_discrete_flow_matc/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=odatOcBi61](https://openreview.net/forum?id=odatOcBi61)  
 **代码**: [https://github.com/ritzz-ai/Next-OMNI](https://github.com/ritzz-ai/Next-OMNI)  

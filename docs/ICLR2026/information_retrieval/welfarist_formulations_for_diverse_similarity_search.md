@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/welfarist_formulations_for_diverse_similarity_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Welfarist Formulations for Diverse Similarity Search
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/welfarist_formulations_for_diverse_similarity_search/](https://papernotes.org/ICLR2026/information_retrieval/welfarist_formulations_for_diverse_similarity_search/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=welfarist_formulations_for_diverse_similarity_search)（⚠️ 链接以原文为准）  
 **代码**: 无  

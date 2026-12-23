@@ -13,8 +13,12 @@ tags:
   - "LV-Haystack"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/re-thinking_temporal_search_for_long-form_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T*: Re-thinking Temporal Search for Long-Form Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/re-thinking_temporal_search_for_long-form_video_understanding/](https://papernotes.org/CVPR2025/video_understanding/re-thinking_temporal_search_for_long-form_video_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.02259](https://arxiv.org/abs/2504.02259)  
 **代码**: [https://github.com/longvideohaystack/tstar](https://github.com/longvideohaystack/tstar)  

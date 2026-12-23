@@ -15,8 +15,12 @@ tags:
   - "构建块表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/unimomo_unified_generative_modeling_of_3d_molecules_for_de_novo_binder_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniMoMo: Unified Generative Modeling of 3D Molecules for De Novo Binder Design
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/unimomo_unified_generative_modeling_of_3d_molecules_for_de_novo_binder_design/](https://papernotes.org/ICML2025/computational_biology/unimomo_unified_generative_modeling_of_3d_molecules_for_de_novo_binder_design/)  
 **会议**: ICML2025  
 **arXiv**: [2503.19300](https://arxiv.org/abs/2503.19300)  
 **代码**: 无  

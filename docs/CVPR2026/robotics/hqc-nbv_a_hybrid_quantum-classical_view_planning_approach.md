@@ -13,8 +13,12 @@ tags:
   - "机器人探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/hqc-nbv_a_hybrid_quantum-classical_view_planning_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HQC-NBV: A Hybrid Quantum-Classical View Planning Approach
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/hqc-nbv_a_hybrid_quantum-classical_view_planning_approach/](https://papernotes.org/CVPR2026/robotics/hqc-nbv_a_hybrid_quantum-classical_view_planning_approach/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_HQC-NBV_A_Hybrid_Quantum-Classical_View_Planning_Approach_CVPR_2026_paper.html)  
 **领域**: 机器人 / 主动感知（Next-Best-View 视点规划）  

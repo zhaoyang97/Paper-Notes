@@ -14,8 +14,12 @@ tags:
   - "不可解谜题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/hardcorelogic_challenging_large_reasoning_models_with_long-tail_logic_puzzle_gam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HardcoreLogic: Challenging Large Reasoning Models with Long-tail Logic Puzzle Games
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/hardcorelogic_challenging_large_reasoning_models_with_long-tail_logic_puzzle_gam/](https://papernotes.org/ICLR2026/llm_reasoning/hardcorelogic_challenging_large_reasoning_models_with_long-tail_logic_puzzle_gam/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8USxc43D3I](https://openreview.net/forum?id=8USxc43D3I)  
 **代码**: [https://github.com/ljcleo/hardcore-logic](https://github.com/ljcleo/hardcore-logic)  

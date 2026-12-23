@@ -14,8 +14,12 @@ tags:
   - "算力扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/floq_training_critics_via_flow-matching_for_scaling_compute_in_value-based_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # floq: Training Critics via Flow-Matching for Scaling Compute in Value-Based RL
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/floq_training_critics_via_flow-matching_for_scaling_compute_in_value-based_rl/](https://papernotes.org/ICLR2026/reinforcement_learning/floq_training_critics_via_flow-matching_for_scaling_compute_in_value-based_rl/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m14YNdmPAh](https://openreview.net/forum?id=m14YNdmPAh)  
 **代码**: [https://github.com/CMU-AIRe/floq](https://github.com/CMU-AIRe/floq)  

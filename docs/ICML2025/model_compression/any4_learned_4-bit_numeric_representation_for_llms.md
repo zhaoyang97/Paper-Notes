@@ -13,8 +13,12 @@ tags:
   - "查找表"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/any4_learned_4-bit_numeric_representation_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # any4: Learned 4-bit Numeric Representation for LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/any4_learned_4-bit_numeric_representation_for_llms/](https://papernotes.org/ICML2025/model_compression/any4_learned_4-bit_numeric_representation_for_llms/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.04610](https://arxiv.org/abs/2507.04610)  
 **代码**: [https://github.com/facebookresearch/any4](https://github.com/facebookresearch/any4)  

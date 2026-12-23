@@ -13,8 +13,12 @@ tags:
   - "continual learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/less_but_better_efficient_multilingual_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less, but Better: Efficient Multilingual Expansion for LLMs via Layer-wise Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/less_but_better_efficient_multilingual_expansion/](https://papernotes.org/ACL2025/multilingual_mt/less_but_better_efficient_multilingual_expansion/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.22582](https://arxiv.org/abs/2505.22582)  
 **代码**: [https://github.com/XZhang00/LayerMoE](https://github.com/XZhang00/LayerMoE)  

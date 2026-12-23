@@ -13,8 +13,12 @@ tags:
   - "端到端评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPDocBench-Parse: Benchmarking Practical Multi-Page Document Parsing
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mpdocbench_parse_benchmarking_practical_multi_page_document_parsing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22100](https://arxiv.org/abs/2605.22100)  
 **代码**: [https://github.com/Tongyi-Zhiwen/Qwen-Doc](https://github.com/Tongyi-Zhiwen/Qwen-Doc)  

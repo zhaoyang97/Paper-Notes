@@ -13,8 +13,12 @@ tags:
   - "VR渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/hardware-rasterized_ray-based_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hardware-Rasterized Ray-Based Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/hardware-rasterized_ray-based_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/hardware-rasterized_ray-based_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18682](https://arxiv.org/abs/2503.18682)  
 **代码**: [https://github.com/facebookresearch/vkraygs](https://github.com/facebookresearch/vkraygs)  

@@ -7,8 +7,12 @@ tags:
   - "遥感"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models
 
+- **网页版**: [https://papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/](https://papernotes.org/ICML2025/remote_sensing/mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/)
 - **会议**: ICML 2025 (Spotlight)
 - **arXiv**: [2501.00316](https://arxiv.org/abs/2501.00316)
 - **代码**: [GitHub - MapEval](https://github.com/MapEval)

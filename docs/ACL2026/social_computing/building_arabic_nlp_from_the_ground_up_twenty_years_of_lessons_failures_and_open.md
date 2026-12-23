@@ -13,8 +13,12 @@ tags:
   - "研究反思"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/building_arabic_nlp_from_the_ground_up_twenty_years_of_lessons_failures_and_open/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building Arabic NLP from the Ground Up: Twenty Years of Lessons, Failures, and Open Problems
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/building_arabic_nlp_from_the_ground_up_twenty_years_of_lessons_failures_and_open/](https://papernotes.org/ACL2026/social_computing/building_arabic_nlp_from_the_ground_up_twenty_years_of_lessons_failures_and_open/)  
 **会议**: ACL2026  
 **arXiv**: [2605.20786](https://arxiv.org/abs/2605.20786)  
 **代码**: 无  

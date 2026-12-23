@@ -13,8 +13,12 @@ tags:
   - "跨数据集泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/detail-preserving_latent_diffusion_for_stable_shadow_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detail-Preserving Latent Diffusion for Stable Shadow Removal
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/detail-preserving_latent_diffusion_for_stable_shadow_removal/](https://papernotes.org/CVPR2025/image_restoration/detail-preserving_latent_diffusion_for_stable_shadow_removal/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.17630](https://arxiv.org/abs/2412.17630)  
 **代码**: 无  

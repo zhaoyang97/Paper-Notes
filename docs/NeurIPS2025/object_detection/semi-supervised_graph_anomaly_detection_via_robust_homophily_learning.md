@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/semi-supervised_graph_anomaly_detection_via_robust_homophily_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-supervised Graph Anomaly Detection via Robust Homophily Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/semi-supervised_graph_anomaly_detection_via_robust_homophily_learning/](https://papernotes.org/NeurIPS2025/object_detection/semi-supervised_graph_anomaly_detection_via_robust_homophily_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.15448](https://arxiv.org/abs/2506.15448)  
 **代码**: [GitHub](https://github.com/mala-lab/RHO)  

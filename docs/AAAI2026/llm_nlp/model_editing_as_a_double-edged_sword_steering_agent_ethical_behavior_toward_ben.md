@@ -13,8 +13,12 @@ tags:
   - "BehaviorBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Editing as a Double-Edged Sword: Steering Agent Ethical Behavior
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/](https://papernotes.org/AAAI2026/llm_nlp/model_editing_as_a_double-edged_sword_steering_agent_ethical_behavior_toward_ben/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2506.20606](https://arxiv.org/abs/2506.20606)  
 **代码**: [GitHub](https://github.com/baixianghuang/behavior-edit)  

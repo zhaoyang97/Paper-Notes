@@ -9,7 +9,12 @@ arxiv: "2412.17811"
 code: "https://chatgarment.github.io/"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/chatgarment_garment_estimation_generation_and_editing_via_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChatGarment: Garment Estimation, Generation and Editing via Large Language Models
+
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/chatgarment_garment_estimation_generation_and_editing_via_large_language_models/](https://papernotes.org/CVPR2025/human_understanding/chatgarment_garment_estimation_generation_and_editing_via_large_language_models/)  
 
 ## 一句话总结
 

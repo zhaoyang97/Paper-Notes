@@ -13,8 +13,12 @@ tags:
   - "misinformation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/when_agents_misremember_collectively_exploring_the_mandela_effect_in_llm-based_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Agents "Misremember" Collectively: Exploring the Mandela Effect in LLM-based Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/when_agents_misremember_collectively_exploring_the_mandela_effect_in_llm-based_m/](https://papernotes.org/ICLR2026/llm_agent/when_agents_misremember_collectively_exploring_the_mandela_effect_in_llm-based_m/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.00428](https://arxiv.org/abs/2602.00428)  
 **代码**: [github.com/bluedream02/Mandela-Effect](https://github.com/bluedream02/Mandela-Effect)  

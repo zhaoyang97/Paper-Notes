@@ -15,8 +15,12 @@ tags:
   - "Mixture of Experts"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/tcsinger_2_customizable_multilingual_zero-shot_singing_voice_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TCSinger 2: Customizable Multilingual Zero-shot Singing Voice Synthesis
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/tcsinger_2_customizable_multilingual_zero-shot_singing_voice_synthesis/](https://papernotes.org/ACL2025/audio_speech/tcsinger_2_customizable_multilingual_zero-shot_singing_voice_synthesis/)  
 **会议**: ACL2025  
 **arXiv**: [2505.14910](https://arxiv.org/abs/2505.14910)  
 **代码**: [AaronZ345/TCSinger2](https://github.com/AaronZ345/TCSinger2)  

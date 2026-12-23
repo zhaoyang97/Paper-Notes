@@ -13,8 +13,12 @@ tags:
   - "统一模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/echoone_segmenting_multiple_echocardiography_planes_in_one_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoONE: Segmenting Multiple Echocardiography Planes in One Model
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/echoone_segmenting_multiple_echocardiography_planes_in_one_model/](https://papernotes.org/CVPR2025/medical_imaging/echoone_segmenting_multiple_echocardiography_planes_in_one_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.02993](https://arxiv.org/abs/2412.02993)  
 **代码**: [https://github.com/a2502503/EchoONE](https://github.com/a2502503/EchoONE)  

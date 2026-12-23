@@ -13,8 +13,12 @@ tags:
   - "LLM 对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/team-based_self-play_with_dual_adaptive_weighting_for_fine-tuning_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Team-Based Self-Play With Dual Adaptive Weighting for Fine-Tuning LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/team-based_self-play_with_dual_adaptive_weighting_for_fine-tuning_llms/](https://papernotes.org/ACL2026/llm_alignment/team-based_self-play_with_dual_adaptive_weighting_for_fine-tuning_llms/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.09922](https://arxiv.org/abs/2605.09922)  
 **代码**: https://github.com/lab-klc/TPAW  

@@ -13,8 +13,12 @@ tags:
   - "大气建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/adaptive_online_emulation_for_accelerating_complex_physical_simulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Online Emulation for Accelerating Complex Physical Simulations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/adaptive_online_emulation_for_accelerating_complex_physical_simulations/](https://papernotes.org/NeurIPS2025/remote_sensing/adaptive_online_emulation_for_accelerating_complex_physical_simulations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.08012](https://arxiv.org/abs/2508.08012)  
 **代码**: 即将开源 (GitHub)  

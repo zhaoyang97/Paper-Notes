@@ -13,8 +13,12 @@ tags:
   - "模式平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/are_tools_always_beneficial_learning_to_invoke_tools_adaptively_for_dual-mode_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Tools Always Beneficial? Learning to Invoke Tools Adaptively for Dual-Mode Multimodal LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/are_tools_always_beneficial_learning_to_invoke_tools_adaptively_for_dual-mode_mu/](https://papernotes.org/ICML2026/llm_reasoning/are_tools_always_beneficial_learning_to_invoke_tools_adaptively_for_dual-mode_mu/)  
 **会议**: ICML2026  
 **arXiv**: [2605.19852](https://arxiv.org/abs/2605.19852)  
 **代码**: https://github.com/MQinghe/AutoTool  

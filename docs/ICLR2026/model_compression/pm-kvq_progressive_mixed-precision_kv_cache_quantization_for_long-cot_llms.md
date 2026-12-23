@@ -13,8 +13,12 @@ tags:
   - "累积误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/pm-kvq_progressive_mixed-precision_kv_cache_quantization_for_long-cot_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PM-KVQ: Progressive Mixed-Precision KV Cache Quantization for Long-CoT LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/pm-kvq_progressive_mixed-precision_kv_cache_quantization_for_long-cot_llms/](https://papernotes.org/ICLR2026/model_compression/pm-kvq_progressive_mixed-precision_kv_cache_quantization_for_long-cot_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vem6FQvRvq](https://openreview.net/forum?id=Vem6FQvRvq)  
 **代码**: https://github.com/thu-nics/PM-KVQ  

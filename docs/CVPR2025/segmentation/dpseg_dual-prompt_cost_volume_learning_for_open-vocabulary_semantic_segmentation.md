@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/dpseg_dual-prompt_cost_volume_learning_for_open-vocabulary_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPSeg: Dual-Prompt Cost Volume Learning for Open-Vocabulary Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/dpseg_dual-prompt_cost_volume_learning_for_open-vocabulary_semantic_segmentation/](https://papernotes.org/CVPR2025/segmentation/dpseg_dual-prompt_cost_volume_learning_for_open-vocabulary_semantic_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.11676](https://arxiv.org/abs/2505.11676)  
 **代码**: 无  

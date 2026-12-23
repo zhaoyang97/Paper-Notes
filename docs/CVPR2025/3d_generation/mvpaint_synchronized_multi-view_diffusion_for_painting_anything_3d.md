@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/mvpaint_synchronized_multi-view_diffusion_for_painting_anything_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVPaint: Synchronized Multi-View Diffusion for Painting Anything 3D
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/mvpaint_synchronized_multi-view_diffusion_for_painting_anything_3d/](https://papernotes.org/CVPR2025/3d_generation/mvpaint_synchronized_multi-view_diffusion_for_painting_anything_3d/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.02336](https://arxiv.org/abs/2411.02336)  
 **代码**: [http://mvpaint.github.io](http://mvpaint.github.io)  

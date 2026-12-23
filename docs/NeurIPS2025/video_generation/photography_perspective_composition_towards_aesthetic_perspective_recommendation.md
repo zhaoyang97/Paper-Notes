@@ -12,8 +12,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/photography_perspective_composition_towards_aesthetic_perspective_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Photography Perspective Composition: Towards Aesthetic Perspective Recommendation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/photography_perspective_composition_towards_aesthetic_perspective_recommendation/](https://papernotes.org/NeurIPS2025/video_generation/photography_perspective_composition_towards_aesthetic_perspective_recommendation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20655](https://arxiv.org/abs/2505.20655)  
 **代码**: [项目页面](https://vivocameraresearch.github.io/ppc)  

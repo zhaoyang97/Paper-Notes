@@ -13,8 +13,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/reliable_evaluation_of_mri_motion_correction_dataset_and_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Evaluation of MRI Motion Correction: Dataset and Insights
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/reliable_evaluation_of_mri_motion_correction_dataset_and_insights/](https://papernotes.org/ICLR2026/medical_imaging/reliable_evaluation_of_mri_motion_correction_dataset_and_insights/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5PY8HR2Zz6](https://openreview.net/forum?id=5PY8HR2Zz6)  
 **代码**: https://github.com/MLI-lab/PMoC3D （数据集 https://huggingface.co/datasets/mli-lab/PMoC3D）  

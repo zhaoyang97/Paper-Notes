@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/zero-shot_4d_lidar_panoptic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot 4D Lidar Panoptic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/zero-shot_4d_lidar_panoptic_segmentation/](https://papernotes.org/CVPR2025/autonomous_driving/zero-shot_4d_lidar_panoptic_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.00848](https://arxiv.org/abs/2504.00848)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "多模态大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/avatar_reinforcement_learning_to_see_hear_and_reason_over_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVATAR: Reinforcement Learning to See, Hear, and Reason Over Video
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/avatar_reinforcement_learning_to_see_hear_and_reason_over_video/](https://papernotes.org/CVPR2026/human_understanding/avatar_reinforcement_learning_to_see_hear_and_reason_over_video/)  
 **会议**: CVPR 2026  
 **arXiv**: [2508.03100](https://arxiv.org/abs/2508.03100)  
 **代码**: [https://people-robots.github.io/AVATAR/](https://people-robots.github.io/AVATAR/)  

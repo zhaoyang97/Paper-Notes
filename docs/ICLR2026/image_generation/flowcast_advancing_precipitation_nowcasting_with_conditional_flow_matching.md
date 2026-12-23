@@ -13,8 +13,12 @@ tags:
   - "时空预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flowcast_advancing_precipitation_nowcasting_with_conditional_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowCast: Advancing Precipitation Nowcasting with Conditional Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flowcast_advancing_precipitation_nowcasting_with_conditional_flow_matching/](https://papernotes.org/ICLR2026/image_generation/flowcast_advancing_precipitation_nowcasting_with_conditional_flow_matching/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.09731](https://arxiv.org/abs/2511.09731)  
 **代码**: [GitHub](https://github.com/b-rbmp/FlowCast)  

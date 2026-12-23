@@ -13,8 +13,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TiRex-2: Generalizing TiRex to Multivariate Data and Streaming
 
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/](https://papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.01204](https://arxiv.org/abs/2607.01204)  
 **OpenReview**: [https://openreview.net/forum?id=YgN3LimhOJ](https://openreview.net/forum?id=YgN3LimhOJ)  

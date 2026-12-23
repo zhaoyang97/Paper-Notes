@@ -14,8 +14,12 @@ tags:
   - "小语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/mentor_reinforcement_learning_via_flexible_teacher_guidance_for_llm_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MENTOR: Reinforcement Learning via Flexible Teacher Guidance for LLM Reasoning
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/mentor_reinforcement_learning_via_flexible_teacher_guidance_for_llm_reason/](https://papernotes.org/EMNLP2026/llm_agent/mentor_reinforcement_learning_via_flexible_teacher_guidance_for_llm_reason/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1286/)  
 **代码**: [https://github.com/choics2623/MENTOR-RL/](https://github.com/choics2623/MENTOR-RL/)  

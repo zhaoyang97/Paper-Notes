@@ -12,8 +12,12 @@ tags:
   - "时空搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/local_guidance_for_configuration-based_multi-agent_pathfinding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Guidance for Configuration-Based Multi-Agent Pathfinding
 
+**网页版**: [https://papernotes.org/AAAI2026/others/local_guidance_for_configuration-based_multi-agent_pathfinding/](https://papernotes.org/AAAI2026/others/local_guidance_for_configuration-based_multi-agent_pathfinding/)  
 **会议**: AAAI 2026  
 **arXiv**: [2510.19072](https://arxiv.org/abs/2510.19072)  
 **代码**: [https://github.com/allegorywrite/lg_lacam](https://github.com/allegorywrite/lg_lacam)  

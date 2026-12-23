@@ -13,8 +13,12 @@ tags:
   - "参数冲突"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/omniactor_a_generalist_gui_and_embodied_agent_for_2d3d_worlds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniActor: A Generalist GUI and Embodied Agent for 2D&3D Worlds
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/omniactor_a_generalist_gui_and_embodied_agent_for_2d3d_worlds/](https://papernotes.org/ICLR2026/llm_agent/omniactor_a_generalist_gui_and_embodied_agent_for_2d3d_worlds/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oJAIjUDxkZ](https://openreview.net/forum?id=oJAIjUDxkZ)  
 **代码**: 无  

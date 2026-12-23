@@ -13,8 +13,12 @@ tags:
   - "Boundary Preserving"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/3d_dental_model_segmentation_with_geometrical_boundary_preserving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Dental Model Segmentation with Geometrical Boundary Preserving
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/3d_dental_model_segmentation_with_geometrical_boundary_preserving/](https://papernotes.org/CVPR2025/medical_imaging/3d_dental_model_segmentation_with_geometrical_boundary_preserving/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23702](https://arxiv.org/abs/2503.23702)  
 **代码**: [https://github.com/XiShuFan/CrossTooth_CVPR2025](https://github.com/XiShuFan/CrossTooth_CVPR2025)  

@@ -13,8 +13,12 @@ tags:
   - "代码执行"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_social_science_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REPRO-Bench: Can Agentic AI Systems Assess the Reproducibility of Social Science?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_social_science_/](https://papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_social_science_/)  
 **会议**: ACL2025  
 **arXiv**: [2507.18901](https://arxiv.org/abs/2507.18901)  
 **代码**: [GitHub](https://github.com/uiuc-kang-lab/REPRO-Bench)  

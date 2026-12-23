@@ -13,8 +13,12 @@ tags:
   - "单循环"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/problem-parameter-free_decentralized_bilevel_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Problem-Parameter-Free Decentralized Bilevel Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/problem-parameter-free_decentralized_bilevel_optimization/](https://papernotes.org/NeurIPS2025/optimization/problem-parameter-free_decentralized_bilevel_optimization/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2510.24288](https://arxiv.org/abs/2510.24288)

@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elevating All Zero-Shot Sketch-Based Image Retrieval Through Multimodal Prompt Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/](https://papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.04207](https://arxiv.org/abs/2407.04207)  
 **代码**: [Project Page](https://mainaksingha01.github.io/SpLIP/)  

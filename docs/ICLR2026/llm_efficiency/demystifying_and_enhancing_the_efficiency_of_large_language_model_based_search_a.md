@@ -13,8 +13,12 @@ tags:
   - "优先级调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/demystifying_and_enhancing_the_efficiency_of_large_language_model_based_search_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying and Enhancing the Efficiency of Large Language Model Based Search Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/demystifying_and_enhancing_the_efficiency_of_large_language_model_based_search_a/](https://papernotes.org/ICLR2026/llm_efficiency/demystifying_and_enhancing_the_efficiency_of_large_language_model_based_search_a/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BtWBi17eVi](https://openreview.net/forum?id=BtWBi17eVi)  
 **代码**: https://github.com/tiannuo-yang/SearchAgent-X  

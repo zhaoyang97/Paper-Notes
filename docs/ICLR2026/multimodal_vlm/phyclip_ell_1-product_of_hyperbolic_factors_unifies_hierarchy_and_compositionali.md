@@ -13,8 +13,12 @@ tags:
   - "层级结构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/phyclip_ell_1-product_of_hyperbolic_factors_unifies_hierarchy_and_compositionali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PHyCLIP: $\ell_1$-Product of Hyperbolic Factors Unifies Hierarchy and Compositionality in Vision-Language Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/phyclip_ell_1-product_of_hyperbolic_factors_unifies_hierarchy_and_compositionali/](https://papernotes.org/ICLR2026/multimodal_vlm/phyclip_ell_1-product_of_hyperbolic_factors_unifies_hierarchy_and_compositionali/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I3Ct1eDmVI](https://openreview.net/forum?id=I3Ct1eDmVI)  
 **代码**: https://github.com/tksmatsubara/PHyCLIP  

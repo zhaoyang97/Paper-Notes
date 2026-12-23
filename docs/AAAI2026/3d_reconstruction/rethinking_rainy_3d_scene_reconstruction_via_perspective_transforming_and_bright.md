@@ -13,8 +13,12 @@ tags:
   - "端到端框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/rethinking_rainy_3d_scene_reconstruction_via_perspective_transforming_and_bright/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Rainy 3D Scene Reconstruction via Perspective Transforming and Brightness Tuning
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/rethinking_rainy_3d_scene_reconstruction_via_perspective_transforming_and_bright/](https://papernotes.org/AAAI2026/3d_reconstruction/rethinking_rainy_3d_scene_reconstruction_via_perspective_transforming_and_bright/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.06734](https://arxiv.org/abs/2511.06734)  
 **代码**: [https://github.com/ncfjd/REVR-GSNet](https://github.com/ncfjd/REVR-GSNet)  

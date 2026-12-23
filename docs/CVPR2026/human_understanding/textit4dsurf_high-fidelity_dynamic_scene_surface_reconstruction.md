@@ -13,8 +13,12 @@ tags:
   - "大变形处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/textit4dsurf_high-fidelity_dynamic_scene_surface_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DSurf: High-Fidelity Dynamic Scene Surface Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/textit4dsurf_high-fidelity_dynamic_scene_surface_reconstruction/](https://papernotes.org/CVPR2026/human_understanding/textit4dsurf_high-fidelity_dynamic_scene_surface_reconstruction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.28064](https://arxiv.org/abs/2603.28064)  
 **代码**: 无  

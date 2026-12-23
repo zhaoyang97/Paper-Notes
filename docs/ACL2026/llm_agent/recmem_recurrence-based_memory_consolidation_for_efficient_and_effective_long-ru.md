@@ -13,8 +13,12 @@ tags:
   - "成本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/recmem_recurrence-based_memory_consolidation_for_efficient_and_effective_long-ru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RecMem: Recurrence-based Memory Consolidation for Efficient and Effective Long-Running LLM Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/recmem_recurrence-based_memory_consolidation_for_efficient_and_effective_long-ru/](https://papernotes.org/ACL2026/llm_agent/recmem_recurrence-based_memory_consolidation_for_efficient_and_effective_long-ru/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.16045](https://arxiv.org/abs/2605.16045)  
 **代码**: https://github.com/CaiusDai/RecMem  

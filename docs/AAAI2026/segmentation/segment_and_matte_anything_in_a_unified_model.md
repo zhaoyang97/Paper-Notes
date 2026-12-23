@@ -14,8 +14,12 @@ tags:
   - "Alpha Matting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/segment_and_matte_anything_in_a_unified_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment and Matte Anything in a Unified Model (SAMA)
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/segment_and_matte_anything_in_a_unified_model/](https://papernotes.org/AAAI2026/segmentation/segment_and_matte_anything_in_a_unified_model/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.12147](https://arxiv.org/abs/2601.12147)  
 **作者**: Zezhong Fan, Xiaohan Li, Topojoy Biswas, Kaushiki Nag, Kannan Achan  

@@ -13,8 +13,12 @@ tags:
   - "布局可控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/semantic_derivative_flow_graph-guided_diffusion_for_controllable_instance_intera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Derivative Flow: Graph-Guided Diffusion for Controllable Instance Interactions
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/semantic_derivative_flow_graph-guided_diffusion_for_controllable_instance_intera/](https://papernotes.org/CVPR2026/image_generation/semantic_derivative_flow_graph-guided_diffusion_for_controllable_instance_intera/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mei_Semantic_Derivative_Flow_Graph-Guided_Diffusion_for_Controllable_Instance_Interactions_CVPR_2026_paper.html)  
 **代码**: 无  

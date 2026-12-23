@@ -14,8 +14,12 @@ tags:
   - "RAGTruth"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/learning_to_reason_for_hallucination_span_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason for Hallucination Span Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/learning_to_reason_for_hallucination_span_detection/](https://papernotes.org/ICLR2026/hallucination/learning_to_reason_for_hallucination_span_detection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ECAK3P92eg](https://openreview.net/forum?id=ECAK3P92eg)  
 **代码**: 待确认  

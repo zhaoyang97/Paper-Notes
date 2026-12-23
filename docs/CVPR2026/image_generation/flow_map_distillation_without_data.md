@@ -13,8 +13,12 @@ tags:
   - "扩散加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flow_map_distillation_without_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Map Distillation Without Data
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flow_map_distillation_without_data/](https://papernotes.org/CVPR2026/image_generation/flow_map_distillation_without_data/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tong_Flow_Map_Distillation_Without_Data_CVPR_2026_paper.html)  
 **代码**: [data-free-flow-distill.github.io](https://data-free-flow-distill.github.io)（项目页）  

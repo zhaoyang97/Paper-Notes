@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/generalizable_real-time_neural_decoding_with_hybrid_state-space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable, Real-Time Neural Decoding with Hybrid State-Space Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/generalizable_real-time_neural_decoding_with_hybrid_state-space_models/](https://papernotes.org/NeurIPS2025/medical_imaging/generalizable_real-time_neural_decoding_with_hybrid_state-space_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05320](https://arxiv.org/abs/2506.05320)  
 **代码**: 有  

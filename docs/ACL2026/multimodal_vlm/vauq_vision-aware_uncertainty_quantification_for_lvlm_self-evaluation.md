@@ -13,8 +13,12 @@ tags:
   - "注意力遮蔽"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/vauq_vision-aware_uncertainty_quantification_for_lvlm_self-evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAUQ: Vision-Aware Uncertainty Quantification for LVLM Self-Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/vauq_vision-aware_uncertainty_quantification_for_lvlm_self-evaluation/](https://papernotes.org/ACL2026/multimodal_vlm/vauq_vision-aware_uncertainty_quantification_for_lvlm_self-evaluation/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2602.21054](https://arxiv.org/abs/2602.21054)  
 **代码**: https://github.com/deeplearning-wisc/vauq  

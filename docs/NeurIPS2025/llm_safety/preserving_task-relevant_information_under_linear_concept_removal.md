@@ -13,8 +13,12 @@ tags:
   - "偏见消除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/preserving_task-relevant_information_under_linear_concept_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserving Task-Relevant Information Under Linear Concept Removal
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/preserving_task-relevant_information_under_linear_concept_removal/](https://papernotes.org/NeurIPS2025/llm_safety/preserving_task-relevant_information_under_linear_concept_removal/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10703](https://arxiv.org/abs/2506.10703)  
 **代码**: [https://github.com/](https://github.com/) (有，论文脚注提供链接)  

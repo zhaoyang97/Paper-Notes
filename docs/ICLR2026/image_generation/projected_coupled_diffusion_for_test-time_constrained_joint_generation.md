@@ -13,8 +13,12 @@ tags:
   - "多模型协同"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/projected_coupled_diffusion_for_test-time_constrained_joint_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Projected Coupled Diffusion for Test-Time Constrained Joint Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/projected_coupled_diffusion_for_test-time_constrained_joint_generation/](https://papernotes.org/ICLR2026/image_generation/projected_coupled_diffusion_for_test-time_constrained_joint_generation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1FEm5JLpvg](https://openreview.net/forum?id=1FEm5JLpvg)
 **代码**: https://github.com/EdmundLuan/pcd  

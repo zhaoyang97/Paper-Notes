@@ -13,8 +13,12 @@ tags:
   - "开放词表"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FunFact: Building Probabilistic Functional 3D Scene Graphs via Factor-Graph Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/](https://papernotes.org/CVPR2026/3d_understanding/funfact_building_probabilistic_functional_3d_scene_graphs_via_factor-graph_reaso/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fu_FunFact_Building_Probabilistic_Functional_3D_Scene_Graphs_via_Factor-Graph_Reasoning_CVPR_2026_paper.html)  
 **代码**: 项目页 https://funfact-scenegraph.github.io/ （未见开源代码仓库）  

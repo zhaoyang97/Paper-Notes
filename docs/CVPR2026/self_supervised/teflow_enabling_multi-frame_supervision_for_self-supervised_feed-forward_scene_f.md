@@ -14,8 +14,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/teflow_enabling_multi-frame_supervision_for_self-supervised_feed-forward_scene_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeFlow: Enabling Multi-frame Supervision for Self-Supervised Feed-forward Scene Flow Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/teflow_enabling_multi-frame_supervision_for_self-supervised_feed-forward_scene_f/](https://papernotes.org/CVPR2026/self_supervised/teflow_enabling_multi-frame_supervision_for_self-supervised_feed-forward_scene_f/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19053](https://arxiv.org/abs/2602.19053)  
 **代码**: [github.com/KTH-RPL/OpenSceneFlow](https://github.com/KTH-RPL/OpenSceneFlow)  

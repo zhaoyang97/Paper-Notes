@@ -16,8 +16,12 @@ tags:
   - "在线学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/the_sample_complexity_of_online_strategic_decision_making_with_information_asymm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Sample Complexity of Online Strategic Decision Making with Information Asymmetry and Knowledge Transportability
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/the_sample_complexity_of_online_strategic_decision_making_with_information_asymm/](https://papernotes.org/ICML2025/reinforcement_learning/the_sample_complexity_of_online_strategic_decision_making_with_information_asymm/)  
 **会议**: ICML2025  
 **arXiv**: [2506.09940](https://arxiv.org/abs/2506.09940)  
 **代码**: 无  

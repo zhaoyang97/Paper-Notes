@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/golden_noise_for_diffusion_models_a_learning_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Golden Noise for Diffusion Models: A Learning Framework
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/golden_noise_for_diffusion_models_a_learning_framework/](https://papernotes.org/ICCV2025/image_generation/golden_noise_for_diffusion_models_a_learning_framework/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.09502](https://arxiv.org/abs/2411.09502)  
 **代码**: [GitHub](https://github.com/xie-lab-ml/Golden-Noise-for-Diffusion-Models)  

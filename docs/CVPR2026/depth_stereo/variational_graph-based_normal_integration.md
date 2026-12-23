@@ -13,8 +13,12 @@ tags:
   - "散乱点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/variational_graph-based_normal_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Graph-based Normal Integration
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/variational_graph-based_normal_integration/](https://papernotes.org/CVPR2026/depth_stereo/variational_graph-based_normal_integration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Variational_Graph-based_Normal_Integration_CVPR_2026_paper.html)  
 **领域**: 深度、法线与立体  

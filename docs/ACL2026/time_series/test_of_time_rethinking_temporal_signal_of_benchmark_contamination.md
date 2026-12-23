@@ -13,8 +13,12 @@ tags:
   - "影响函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/time_series/test_of_time_rethinking_temporal_signal_of_benchmark_contamination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test of Time: Rethinking Temporal Signal of Benchmark Contamination
 
+**网页版**: [https://papernotes.org/ACL2026/time_series/test_of_time_rethinking_temporal_signal_of_benchmark_contamination/](https://papernotes.org/ACL2026/time_series/test_of_time_rethinking_temporal_signal_of_benchmark_contamination/)  
 **会议**: ACL2026  
 **arXiv**: [2509.00072](https://arxiv.org/abs/2509.00072)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "LLM特征生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/trates_trait-specific_rubric-assisted_cross-prompt_essay_scoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRATES: Trait-Specific Rubric-Assisted Cross-Prompt Essay Scoring
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/trates_trait-specific_rubric-assisted_cross-prompt_essay_scoring/](https://papernotes.org/ACL2025/llm_nlp/trates_trait-specific_rubric-assisted_cross-prompt_essay_scoring/)  
 **会议**: ACL2025  
 **arXiv**: [2505.14577](https://arxiv.org/abs/2505.14577)  
 **代码**: [GitHub](https://github.com/Sohaila-se/TRATES)  

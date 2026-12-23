@@ -13,8 +13,12 @@ tags:
   - "layer recombining"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/xtransfer_modality-agnostic_few-shot_model_transfer_for_human_sensing_at_the_edg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XTransfer: Modality-Agnostic Few-Shot Model Transfer for Human Sensing at the Edge
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/xtransfer_modality-agnostic_few-shot_model_transfer_for_human_sensing_at_the_edg/](https://papernotes.org/ICML2026/llm_pretraining/xtransfer_modality-agnostic_few-shot_model_transfer_for_human_sensing_at_the_edg/)  
 **会议**: ICML2026  
 **arXiv**: [2506.22726](https://arxiv.org/abs/2506.22726)  
 **代码**: https://github.com/zhangy10/XTransfer  

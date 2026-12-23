@@ -13,8 +13,12 @@ tags:
   - "视觉证据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_reasoning/skill-routed_agentic_delegation_for_tool-integrated_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2027/vlm_reasoning/skill-routed_agentic_delegation_for_tool-integrated_visual_reasoning/](https://papernotes.org/AAAI2027/vlm_reasoning/skill-routed_agentic_delegation_for_tool-integrated_visual_reasoning/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.11154](https://arxiv.org/abs/2612.11154)  
 **领域**: VLM Reasoning  

@@ -13,8 +13,12 @@ tags:
   - "financial sentiment analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/interpreting_fedspeak_with_confidence_a_llm-based_uncertainty-aware_framework_gu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpreting Fedspeak with Confidence: A LLM-Based Uncertainty-Aware Framework Guided by Monetary Policy Transmission Paths
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/interpreting_fedspeak_with_confidence_a_llm-based_uncertainty-aware_framework_gu/](https://papernotes.org/AAAI2026/time_series/interpreting_fedspeak_with_confidence_a_llm-based_uncertainty-aware_framework_gu/)  
 **会议**: AAAI2026 Oral  
 **arXiv**: [2508.08001](https://arxiv.org/abs/2508.08001)  
 **代码**: [yuuki20001/FOMC-sentiment-path](https://github.com/yuuki20001/FOMC-sentiment-path)  

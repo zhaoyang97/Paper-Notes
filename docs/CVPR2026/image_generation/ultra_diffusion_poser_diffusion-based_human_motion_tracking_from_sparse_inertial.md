@@ -13,8 +13,12 @@ tags:
   - "分类器引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ultra_diffusion_poser_diffusion-based_human_motion_tracking_from_sparse_inertial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ultra Diffusion Poser: Diffusion-Based Human Motion Tracking From Sparse Inertial Sensors and Ranging-Based Between-Sensor Distances
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ultra_diffusion_poser_diffusion-based_human_motion_tracking_from_sparse_inertial/](https://papernotes.org/CVPR2026/image_generation/ultra_diffusion_poser_diffusion-based_human_motion_tracking_from_sparse_inertial/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.02153](https://arxiv.org/abs/2606.02153)  
 **代码**: https://github.com/eth-siplab/UltraDiffusionPoser (有)  

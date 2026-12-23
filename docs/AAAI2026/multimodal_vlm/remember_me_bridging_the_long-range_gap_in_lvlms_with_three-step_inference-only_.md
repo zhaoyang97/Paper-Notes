@@ -13,8 +13,12 @@ tags:
   - "推理时优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/remember_me_bridging_the_long-range_gap_in_lvlms_with_three-step_inference-only_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Remember Me: Bridging the Long-Range Gap in LVLMs with Three-Step Inference-Only Decay Resilience Strategies
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/remember_me_bridging_the_long-range_gap_in_lvlms_with_three-step_inference-only_/](https://papernotes.org/AAAI2026/multimodal_vlm/remember_me_bridging_the_long-range_gap_in_lvlms_with_three-step_inference-only_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09868](https://arxiv.org/abs/2511.09868)  
 **代码**: [https://github.com/labixiaoq-qq/Remember-me](https://github.com/labixiaoq-qq/Remember-me)  

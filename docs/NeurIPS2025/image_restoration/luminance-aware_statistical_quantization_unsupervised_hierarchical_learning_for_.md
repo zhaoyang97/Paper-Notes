@@ -13,8 +13,12 @@ tags:
   - "无监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/luminance-aware_statistical_quantization_unsupervised_hierarchical_learning_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Luminance-Aware Statistical Quantization: Unsupervised Hierarchical Learning for Illumination Enhancement
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/luminance-aware_statistical_quantization_unsupervised_hierarchical_learning_for_/](https://papernotes.org/NeurIPS2025/image_restoration/luminance-aware_statistical_quantization_unsupervised_hierarchical_learning_for_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01510](https://arxiv.org/abs/2511.01510)  
 **代码**: [GitHub](https://github.com/XYLGroup/LASQ)  

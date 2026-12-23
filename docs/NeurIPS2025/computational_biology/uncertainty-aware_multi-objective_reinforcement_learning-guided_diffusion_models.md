@@ -14,8 +14,12 @@ tags:
   - "药物发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-aware_multi-objective_reinforcement_learning-guided_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Aware Multi-Objective Reinforcement Learning-Guided Diffusion Models for 3D De Novo Molecular Design
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-aware_multi-objective_reinforcement_learning-guided_diffusion_models/](https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-aware_multi-objective_reinforcement_learning-guided_diffusion_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21153](https://arxiv.org/abs/2510.21153)  
 **代码**: [Kyle4490/RL-Diffusion](https://github.com/Kyle4490/RL-Diffusion)  

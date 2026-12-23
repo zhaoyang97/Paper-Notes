@@ -13,8 +13,12 @@ tags:
   - "Masked Next-Token Prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/generative_audio_language_modeling_with_continuous-valued_tokens_and_masked_next/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Audio Language Modeling with Continuous-Valued Tokens and Masked Next-Token Prediction
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/generative_audio_language_modeling_with_continuous-valued_tokens_and_masked_next/](https://papernotes.org/ICML2025/image_generation/generative_audio_language_modeling_with_continuous-valued_tokens_and_masked_next/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.09834](https://arxiv.org/abs/2507.09834)  
 **代码**: 有（项目页面）  

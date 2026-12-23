@@ -14,8 +14,12 @@ tags:
   - "三层优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/explainable_k_-means_neural_networks_for_multi-view_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explainable K-means Neural Networks for Multi-view Clustering
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/explainable_k_-means_neural_networks_for_multi-view_clustering/](https://papernotes.org/ICLR2026/interpretability/explainable_k_-means_neural_networks_for_multi-view_clustering/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ljM1HTSH9c](https://openreview.net/forum?id=ljM1HTSH9c)  
 **代码**: 待确认  

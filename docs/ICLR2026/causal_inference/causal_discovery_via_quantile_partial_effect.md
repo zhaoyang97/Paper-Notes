@@ -13,8 +13,12 @@ tags:
   - "观测分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/causal_discovery_via_quantile_partial_effect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Discovery via Quantile Partial Effect
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/causal_discovery_via_quantile_partial_effect/](https://papernotes.org/ICLR2026/causal_inference/causal_discovery_via_quantile_partial_effect/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=80vdaC5DsD](https://openreview.net/forum?id=80vdaC5DsD)  
 **代码**: 无  

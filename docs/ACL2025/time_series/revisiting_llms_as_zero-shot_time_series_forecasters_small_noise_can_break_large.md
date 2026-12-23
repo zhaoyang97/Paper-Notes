@@ -12,8 +12,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/time_series/revisiting_llms_as_zero-shot_time_series_forecasters_small_noise_can_break_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting LLMs as Zero-Shot Time-Series Forecasters: Small Noise Can Break Large Models
 
+**网页版**: [https://papernotes.org/ACL2025/time_series/revisiting_llms_as_zero-shot_time_series_forecasters_small_noise_can_break_large/](https://papernotes.org/ACL2025/time_series/revisiting_llms_as_zero-shot_time_series_forecasters_small_noise_can_break_large/)  
 **会议**: ACL 2025 (Short Paper)  
 **arXiv**: [2506.00457](https://arxiv.org/abs/2506.00457)  
 **代码**: [GitHub](https://github.com/junwoopark92/revisiting-LLMs-zeroshot-forecaster)  

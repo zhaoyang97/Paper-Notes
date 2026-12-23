@@ -14,8 +14,12 @@ tags:
   - "判别模型的生成能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/implicit_inversion_turns_clip_into_a_decoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Inversion turns CLIP into a Decoder
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/implicit_inversion_turns_clip_into_a_decoder/](https://papernotes.org/ICLR2026/image_generation/implicit_inversion_turns_clip_into_a_decoder/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/OmnAI-Lab/implicit-inversion](https://github.com/OmnAI-Lab/implicit-inversion)  
 **领域**: 图像生成 / Text-to-Image  

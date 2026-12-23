@@ -13,8 +13,12 @@ tags:
   - "对抗提示传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/agents_under_siege_breaking_pragmatic_multi-agent_llm_systems_with_optimized_pro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agents Under Siege: Breaking Pragmatic Multi-Agent LLM Systems with Optimized Prompt Attacks
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/agents_under_siege_breaking_pragmatic_multi-agent_llm_systems_with_optimized_pro/](https://papernotes.org/ACL2025/llm_agent/agents_under_siege_breaking_pragmatic_multi-agent_llm_systems_with_optimized_pro/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.00218](https://arxiv.org/abs/2504.00218)  
 **代码**: 无  

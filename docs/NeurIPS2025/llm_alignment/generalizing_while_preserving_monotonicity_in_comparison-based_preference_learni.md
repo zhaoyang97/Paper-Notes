@@ -13,8 +13,12 @@ tags:
   - "alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/generalizing_while_preserving_monotonicity_in_comparison-based_preference_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizing while Preserving Monotonicity in Comparison-based Preference Learning Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/generalizing_while_preserving_monotonicity_in_comparison-based_preference_learni/](https://papernotes.org/NeurIPS2025/llm_alignment/generalizing_while_preserving_monotonicity_in_comparison-based_preference_learni/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.08616](https://arxiv.org/abs/2506.08616)  
 **代码**: [github.com/pevab/gbtlab2](https://github.com/pevab/gbtlab2)  

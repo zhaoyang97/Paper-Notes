@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/infinityhuman_towards_long-term_audio-driven_human_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfinityHuman: Towards Long-Term Audio-Driven Human Animation
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/infinityhuman_towards_long-term_audio-driven_human_animation/](https://papernotes.org/CVPR2026/audio_speech/infinityhuman_towards_long-term_audio-driven_human_animation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_InfinityHuman_Towards_Long-Term_Audio-Driven_Human_Animation_CVPR_2026_paper.html)  
 **代码**: https://infinityhuman.github.io/ (项目页)  

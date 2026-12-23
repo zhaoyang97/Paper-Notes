@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/in-context_learning_for_pure_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Learning for Pure Exploration
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/in-context_learning_for_pure_exploration/](https://papernotes.org/ICLR2026/llm_evaluation/in-context_learning_for_pure_exploration/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.01876](https://arxiv.org/abs/2506.01876)  
 **代码**: 有（附论文）  

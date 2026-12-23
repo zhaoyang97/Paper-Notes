@@ -13,8 +13,12 @@ tags:
   - "数据高效对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/amuse_audio-visual_benchmark_and_alignment_framework_for_agentic_multi-speaker_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMUSE: Audio-Visual Benchmark and Alignment Framework for Agentic Multi-Speaker Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/amuse_audio-visual_benchmark_and_alignment_framework_for_agentic_multi-speaker_u/](https://papernotes.org/CVPR2026/audio_speech/amuse_audio-visual_benchmark_and_alignment_framework_for_agentic_multi-speaker_u/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chowdhury_AMusE_Audio-Visual_Benchmark_and_Alignment_Framework_for_Agentic_Multi-Speaker_Understanding_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  

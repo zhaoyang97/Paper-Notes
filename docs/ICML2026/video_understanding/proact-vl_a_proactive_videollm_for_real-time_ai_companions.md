@@ -13,8 +13,12 @@ tags:
   - "游戏解说"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/proact-vl_a_proactive_videollm_for_real-time_ai_companions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProAct-VL: A Proactive VideoLLM for Real-Time AI Companions
 
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/proact-vl_a_proactive_videollm_for_real-time_ai_companions/](https://papernotes.org/ICML2026/video_understanding/proact-vl_a_proactive_videollm_for_real-time_ai_companions/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.03447](https://arxiv.org/abs/2603.03447)  
 **代码**: 待确认  

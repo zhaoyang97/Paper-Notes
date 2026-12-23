@@ -13,8 +13,12 @@ tags:
   - "Legislator-Executor"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/mathagent_adversarial_evolution_of_constraint_graphs_for_mathematical_reasoning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MathAgent: Adversarial Evolution of Constraint Graphs for Mathematical Reasoning Data Synthesis
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/mathagent_adversarial_evolution_of_constraint_graphs_for_mathematical_reasoning_/](https://papernotes.org/ACL2026/llm_reasoning/mathagent_adversarial_evolution_of_constraint_graphs_for_mathematical_reasoning_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.11188](https://arxiv.org/abs/2604.11188)  
 **代码**: 无  

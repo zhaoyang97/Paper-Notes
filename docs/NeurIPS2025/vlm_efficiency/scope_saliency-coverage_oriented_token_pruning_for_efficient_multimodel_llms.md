@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_efficiency/scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCOPE: Saliency-Coverage Oriented Token Pruning for Efficient Multimodal LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_efficiency/scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms/](https://papernotes.org/NeurIPS2025/vlm_efficiency/scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24214](https://arxiv.org/abs/2510.24214)  
 **代码**: [https://github.com/kinredon/SCOPE](https://github.com/kinredon/SCOPE)  

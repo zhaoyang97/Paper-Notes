@@ -13,8 +13,12 @@ tags:
   - "泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/sprig_improving_large_language_model_performance_by_system_prompt_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPRIG: Improving Large Language Model Performance by System Prompt Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/sprig_improving_large_language_model_performance_by_system_prompt_optimization/](https://papernotes.org/ICLR2026/llm_nlp/sprig_improving_large_language_model_performance_by_system_prompt_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VdVV24KSWK](https://openreview.net/forum?id=VdVV24KSWK)  
 **代码**: https://github.com/orange0629/prompting  

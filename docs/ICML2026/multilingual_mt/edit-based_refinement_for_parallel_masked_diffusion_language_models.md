@@ -12,8 +12,12 @@ tags:
   - "parallel decoding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multilingual_mt/edit-based_refinement_for_parallel_masked_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit-Based Refinement for Parallel Masked Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/multilingual_mt/edit-based_refinement_for_parallel_masked_diffusion_language_models/](https://papernotes.org/ICML2026/multilingual_mt/edit-based_refinement_for_parallel_masked_diffusion_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09603](https://arxiv.org/abs/2605.09603)  
 **代码**: https://github.com/renhouxing/ME-DLM  

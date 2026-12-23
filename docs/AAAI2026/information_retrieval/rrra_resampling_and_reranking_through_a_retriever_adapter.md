@@ -13,8 +13,12 @@ tags:
   - "重排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/rrra_resampling_and_reranking_through_a_retriever_adapter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RRRA: Resampling and Reranking through a Retriever Adapter
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/rrra_resampling_and_reranking_through_a_retriever_adapter/](https://papernotes.org/AAAI2026/information_retrieval/rrra_resampling_and_reranking_through_a_retriever_adapter/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.11670](https://arxiv.org/abs/2508.11670)  
 **代码**: 无  

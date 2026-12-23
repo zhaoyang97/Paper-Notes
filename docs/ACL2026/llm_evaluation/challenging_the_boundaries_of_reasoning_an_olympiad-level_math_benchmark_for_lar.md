@@ -13,8 +13,12 @@ tags:
   - "双语评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/challenging_the_boundaries_of_reasoning_an_olympiad-level_math_benchmark_for_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Challenging the Boundaries of Reasoning: An Olympiad-Level Math Benchmark for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/challenging_the_boundaries_of_reasoning_an_olympiad-level_math_benchmark_for_lar/](https://papernotes.org/ACL2026/llm_evaluation/challenging_the_boundaries_of_reasoning_an_olympiad-level_math_benchmark_for_lar/)  
 **会议**: ACL 2026  
 **arXiv**: [2503.21380](https://arxiv.org/abs/2503.21380)  
 **代码**: [GitHub](https://github.com/RUCAIBox/OlymMATH)  

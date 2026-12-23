@@ -13,8 +13,12 @@ tags:
   - "少样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/latent_wasserstein_adversarial_imitation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Wasserstein Adversarial Imitation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/latent_wasserstein_adversarial_imitation_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/latent_wasserstein_adversarial_imitation_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.05440](https://arxiv.org/abs/2603.05440)  
 **代码**: [GitHub](https://github.com/JackyYang258/LWAIL)  

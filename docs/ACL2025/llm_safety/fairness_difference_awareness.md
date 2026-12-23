@@ -13,8 +13,12 @@ tags:
   - "语境意识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/fairness_difference_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fairness through Difference Awareness: Measuring Desired Group Discrimination in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/fairness_difference_awareness/](https://papernotes.org/ACL2025/llm_safety/fairness_difference_awareness/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.01926](https://arxiv.org/abs/2502.01926)  
 **代码**: [GitHub](https://github.com/Angelina-Wang/difference_awareness)  

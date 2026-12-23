@@ -13,8 +13,12 @@ tags:
   - "离线RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/hierarchical_reinforcement_learning_with_augmented_step-level_transitions_for_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Reinforcement Learning with Augmented Step-Level Transitions for LLM Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/hierarchical_reinforcement_learning_with_augmented_step-level_transitions_for_ll/](https://papernotes.org/ACL2026/llm_agent/hierarchical_reinforcement_learning_with_augmented_step-level_transitions_for_ll/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05808](https://arxiv.org/abs/2604.05808)  
 **代码**: [GitHub](https://github.com/TonyStark042/STEP-HRL)  

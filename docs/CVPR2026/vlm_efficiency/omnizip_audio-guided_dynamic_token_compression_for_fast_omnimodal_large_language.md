@@ -13,8 +13,12 @@ tags:
   - "音视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/omnizip_audio-guided_dynamic_token_compression_for_fast_omnimodal_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniZip: Audio-Guided Dynamic Token Compression for Fast Omnimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/omnizip_audio-guided_dynamic_token_compression_for_fast_omnimodal_large_language/](https://papernotes.org/CVPR2026/vlm_efficiency/omnizip_audio-guided_dynamic_token_compression_for_fast_omnimodal_large_language/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.14582](https://arxiv.org/abs/2511.14582)  
 **代码**: https://github.com/KD-TAO/OmniZip (有)  

@@ -14,8 +14,12 @@ tags:
   - "CAMEx"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/expert_merging_in_sparse_mixture_of_experts_with_nash_bargaining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expert Merging in Sparse Mixture of Experts with Nash Bargaining
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/expert_merging_in_sparse_mixture_of_experts_with_nash_bargaining/](https://papernotes.org/ICLR2026/llm_efficiency/expert_merging_in_sparse_mixture_of_experts_with_nash_bargaining/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JLe9xfd0ln](https://openreview.net/forum?id=JLe9xfd0ln)  
 **代码**: [https://github.com/anh147/NAMEx](https://github.com/anh147/NAMEx)  

@@ -13,8 +13,12 @@ tags:
   - "大语言模型推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KL for a KL: On-Policy Distillation with Control Variate Baseline
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/](https://papernotes.org/NeurIPS2026/model_compression/kl_for_a_kl_on_policy_distillation_with_control_variate_baseline/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07865](https://arxiv.org/abs/2605.07865)  
 **代码**: [https://github.com/holi-lab/vOPD](https://github.com/holi-lab/vOPD)  

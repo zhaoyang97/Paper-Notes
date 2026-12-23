@@ -13,8 +13,12 @@ tags:
   - "LLM Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/consistent_client_simulation_for_motivational_interviewing-based_counseling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Client Simulation for Motivational Interviewing-based Counseling
 
+**网页版**: [https://papernotes.org/ACL2025/others/consistent_client_simulation_for_motivational_interviewing-based_counseling/](https://papernotes.org/ACL2025/others/consistent_client_simulation_for_motivational_interviewing-based_counseling/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.02802](https://arxiv.org/abs/2502.02802)  
 **代码**: 无  

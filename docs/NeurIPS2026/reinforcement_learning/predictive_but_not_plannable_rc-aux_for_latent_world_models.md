@@ -13,8 +13,12 @@ tags:
   - "时间困难负样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/predictive_but_not_plannable_rc-aux_for_latent_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive but Not Plannable: RC-aux for Latent World Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/predictive_but_not_plannable_rc-aux_for_latent_world_models/](https://papernotes.org/NeurIPS2026/reinforcement_learning/predictive_but_not_plannable_rc-aux_for_latent_world_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07278](https://arxiv.org/abs/2605.07278)  
 **OpenReview**: [https://openreview.net/forum?id=dbTgKHgLeI](https://openreview.net/forum?id=dbTgKHgLeI)  

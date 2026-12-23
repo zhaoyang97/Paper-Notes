@@ -13,8 +13,12 @@ tags:
   - "数据集诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/rose_an_intent-centered_evaluation_metric_for_nl2sql/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROSE: An Intent-Centered Evaluation Metric for NL2SQL
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/rose_an_intent-centered_evaluation_metric_for_nl2sql/](https://papernotes.org/ACL2026/code_intelligence/rose_an_intent-centered_evaluation_metric_for_nl2sql/)  
 **会议**: ACL2026  
 **arXiv**: [2604.12988](https://arxiv.org/abs/2604.12988)  
 **代码**: https://github.com/CedricPei/ROSE  

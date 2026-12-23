@@ -13,8 +13,12 @@ tags:
   - "特征预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/beyond_fixed_formulas_data-driven_linear_predictor_for_efficient_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Fixed Formulas: Data-Driven Linear Predictor for Efficient Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/beyond_fixed_formulas_data-driven_linear_predictor_for_efficient_diffusion_model/](https://papernotes.org/CVPR2026/image_generation/beyond_fixed_formulas_data-driven_linear_predictor_for_efficient_diffusion_model/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.26365](https://arxiv.org/abs/2604.26365)  
 **代码**: https://github.com/Aredstone/L2P-Cache (有)  

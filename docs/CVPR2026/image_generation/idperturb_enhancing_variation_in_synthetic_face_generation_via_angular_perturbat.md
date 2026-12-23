@@ -13,8 +13,12 @@ tags:
   - "人脸识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/idperturb_enhancing_variation_in_synthetic_face_generation_via_angular_perturbat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDperturb: Enhancing Variation in Synthetic Face Generation via Angular Perturbations
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/idperturb_enhancing_variation_in_synthetic_face_generation_via_angular_perturbat/](https://papernotes.org/CVPR2026/image_generation/idperturb_enhancing_variation_in_synthetic_face_generation_via_angular_perturbat/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.18831](https://arxiv.org/abs/2602.18831)  
 **代码**: [GitHub](https://github.com/fdbtrs/IDiff-Face)（基于 IDiff-Face）  

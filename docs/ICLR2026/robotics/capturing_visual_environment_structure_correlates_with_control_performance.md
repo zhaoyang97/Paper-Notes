@@ -14,8 +14,12 @@ tags:
   - "世界状态建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/capturing_visual_environment_structure_correlates_with_control_performance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capturing Visual Environment Structure Correlates with Control Performance
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/capturing_visual_environment_structure_correlates_with_control_performance/](https://papernotes.org/ICLR2026/robotics/capturing_visual_environment_structure_correlates_with_control_performance/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AmczI1k3Yk](https://openreview.net/forum?id=AmczI1k3Yk)  
 **代码**: 项目主页（论文 abstract 注明 Code and models available）  

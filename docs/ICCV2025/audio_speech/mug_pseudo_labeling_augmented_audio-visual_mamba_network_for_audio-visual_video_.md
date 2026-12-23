@@ -13,8 +13,12 @@ tags:
   - "弱监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/mug_pseudo_labeling_augmented_audio-visual_mamba_network_for_audio-visual_video_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUG: Pseudo Labeling Augmented Audio-Visual Mamba Network for Audio-Visual Video Parsing
 
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/mug_pseudo_labeling_augmented_audio-visual_mamba_network_for_audio-visual_video_/](https://papernotes.org/ICCV2025/audio_speech/mug_pseudo_labeling_augmented_audio-visual_mamba_network_for_audio-visual_video_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.01384](https://arxiv.org/abs/2507.01384)  
 **代码**: [https://github.com/WangLY136/MUG](https://github.com/WangLY136/MUG)  

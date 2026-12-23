@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/a_graph_meta-network_for_learning_on_kolmogorovarnold_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Graph Meta-Network for Learning on Kolmogorov–Arnold Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/a_graph_meta-network_for_learning_on_kolmogorovarnold_networks/](https://papernotes.org/ICLR2026/graph_learning/a_graph_meta-network_for_learning_on_kolmogorovarnold_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ONpyYavBqR](https://openreview.net/forum?id=ONpyYavBqR)  
 **代码**: https://github.com/BarSGuy/KAN-Graph-Metanetwork  

@@ -13,8 +13,12 @@ tags:
   - "Hilbert 扫描"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/trajectory-aware_shifted_state_space_models_for_online_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trajectory-aware Shifted State Space Models for Online Video Super-Resolution
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/trajectory-aware_shifted_state_space_models_for_online_video_super-resolution/](https://papernotes.org/ICLR2026/image_restoration/trajectory-aware_shifted_state_space_models_for_online_video_super-resolution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RygnSGcV49](https://openreview.net/forum?id=RygnSGcV49)  
 **代码**: https://github.com/QZ1-boy/TS-Mamba (有)  

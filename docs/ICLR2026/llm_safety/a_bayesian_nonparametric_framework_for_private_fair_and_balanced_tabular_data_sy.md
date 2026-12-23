@@ -15,8 +15,12 @@ tags:
   - "互信息正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Bayesian Nonparametric Framework for Private, Fair, and Balanced Tabular Data Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/](https://papernotes.org/ICLR2026/llm_safety/a_bayesian_nonparametric_framework_for_private_fair_and_balanced_tabular_data_sy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j0czDrEnFc](https://openreview.net/forum?id=j0czDrEnFc)  
 **代码**: 待确认  

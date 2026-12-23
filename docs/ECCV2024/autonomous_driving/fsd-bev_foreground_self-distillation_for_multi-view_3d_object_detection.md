@@ -13,8 +13,12 @@ tags:
   - "多视图感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/fsd-bev_foreground_self-distillation_for_multi-view_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSD-BEV: Foreground Self-Distillation for Multi-View 3D Object Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/fsd-bev_foreground_self-distillation_for_multi-view_3d_object_detection/](https://papernotes.org/ECCV2024/autonomous_driving/fsd-bev_foreground_self-distillation_for_multi-view_3d_object_detection/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10135](https://arxiv.org/abs/2407.10135)  
 **代码**: [GitHub](https://github.com/CocoBoom/fsd-bev)  

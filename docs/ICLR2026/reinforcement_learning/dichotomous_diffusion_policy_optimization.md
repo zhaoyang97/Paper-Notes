@@ -15,8 +15,12 @@ tags:
   - "VLA 自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dichotomous_diffusion_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dichotomous Diffusion Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dichotomous_diffusion_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/dichotomous_diffusion_policy_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=R8y089OGoo](https://openreview.net/forum?id=R8y089OGoo)  
 **代码/主页**: [https://lrmbbj.github.io/DIPOLE/](https://lrmbbj.github.io/DIPOLE/)  

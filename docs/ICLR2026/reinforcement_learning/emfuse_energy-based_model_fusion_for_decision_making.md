@@ -13,8 +13,12 @@ tags:
   - "不确定性估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/emfuse_energy-based_model_fusion_for_decision_making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMFuse: Energy-based Model Fusion for Decision Making
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/emfuse_energy-based_model_fusion_for_decision_making/](https://papernotes.org/ICLR2026/reinforcement_learning/emfuse_energy-based_model_fusion_for_decision_making/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6wDp8XRmNI](https://openreview.net/forum?id=6wDp8XRmNI)  
 **代码**: https://github.com/LAMDA-RL/EMFuse  

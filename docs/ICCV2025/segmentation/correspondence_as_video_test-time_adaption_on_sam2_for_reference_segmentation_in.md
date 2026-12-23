@@ -13,8 +13,12 @@ tags:
   - "测试时自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/correspondence_as_video_test-time_adaption_on_sam2_for_reference_segmentation_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Correspondence as Video: Test-Time Adaption on SAM2 for Reference Segmentation in the Wild
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/correspondence_as_video_test-time_adaption_on_sam2_for_reference_segmentation_in/](https://papernotes.org/ICCV2025/segmentation/correspondence_as_video_test-time_adaption_on_sam2_for_reference_segmentation_in/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.07759](https://arxiv.org/abs/2508.07759)  
 **代码**: [https://github.com/wanghr64/cav-sam](https://github.com/wanghr64/cav-sam)  

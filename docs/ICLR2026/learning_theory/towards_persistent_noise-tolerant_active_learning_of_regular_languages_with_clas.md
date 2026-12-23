@@ -15,8 +15,12 @@ tags:
   - "LLM 作为 Oracle"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/towards_persistent_noise-tolerant_active_learning_of_regular_languages_with_clas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Persistent Noise-Tolerant Active Learning of Regular Languages with Class Query
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/towards_persistent_noise-tolerant_active_learning_of_regular_languages_with_clas/](https://papernotes.org/ICLR2026/learning_theory/towards_persistent_noise-tolerant_active_learning_of_regular_languages_with_clas/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1XMUe2dGRr](https://openreview.net/forum?id=1XMUe2dGRr)  
 **代码**: https://github.com/lkwargs/CAPAL  

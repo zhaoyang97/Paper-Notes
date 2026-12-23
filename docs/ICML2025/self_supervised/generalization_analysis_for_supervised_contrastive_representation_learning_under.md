@@ -13,8 +13,12 @@ tags:
   - "表征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/generalization_analysis_for_supervised_contrastive_representation_learning_under/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization Analysis for Supervised Contrastive Representation Learning under Non-IID Settings
 
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/generalization_analysis_for_supervised_contrastive_representation_learning_under/](https://papernotes.org/ICML2025/self_supervised/generalization_analysis_for_supervised_contrastive_representation_learning_under/)  
 **会议**: ICML2025  
 **arXiv**: [2505.04937](https://arxiv.org/abs/2505.04937)  
 **代码**: 未提供  

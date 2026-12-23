@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/think_360_evaluating_the_width-centric_reasoning_capability_of_mllms_beyond_dept/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think360: Evaluating the Width-centric Reasoning Capability of MLLMs Beyond Depth
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/think_360_evaluating_the_width-centric_reasoning_capability_of_mllms_beyond_dept/](https://papernotes.org/CVPR2026/vlm_reasoning/think_360_evaluating_the_width-centric_reasoning_capability_of_mllms_beyond_dept/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22689](https://arxiv.org/abs/2603.22689)  
 **代码**: [Think360](https://github.com/Think360-Benchmark/Think360)  

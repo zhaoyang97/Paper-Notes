@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/hybrid_reinforcement_when_reward_is_sparse_better_to_be_dense/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Reinforcement: When Reward Is Sparse, Better to Be Dense
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/hybrid_reinforcement_when_reward_is_sparse_better_to_be_dense/](https://papernotes.org/ICLR2026/llm_reasoning/hybrid_reinforcement_when_reward_is_sparse_better_to_be_dense/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0CajQNVKyB](https://openreview.net/forum?id=0CajQNVKyB)  
 **代码**: 待确认  

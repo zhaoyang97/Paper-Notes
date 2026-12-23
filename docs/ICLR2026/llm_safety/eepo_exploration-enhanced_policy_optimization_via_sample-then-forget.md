@@ -13,8 +13,12 @@ tags:
   - "熵崩溃"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/eepo_exploration-enhanced_policy_optimization_via_sample-then-forget/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EEPO: Exploration-Enhanced Policy Optimization via Sample-then-Forget
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/eepo_exploration-enhanced_policy_optimization_via_sample-then-forget/](https://papernotes.org/ICLR2026/llm_safety/eepo_exploration-enhanced_policy_optimization_via_sample-then-forget/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ObF4WIMkY6](https://openreview.net/forum?id=ObF4WIMkY6)  
 **论文**: OpenReview 录用（未挂 arXiv）  

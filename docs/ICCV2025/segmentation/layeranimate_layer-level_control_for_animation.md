@@ -13,8 +13,12 @@ tags:
   - "ControlNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/layeranimate_layer-level_control_for_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayerAnimate: Layer-level Control for Animation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/layeranimate_layer-level_control_for_animation/](https://papernotes.org/ICCV2025/segmentation/layeranimate_layer-level_control_for_animation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.08295](https://arxiv.org/abs/2501.08295)  
 **代码**: [https://layeranimate.github.io](https://layeranimate.github.io)  

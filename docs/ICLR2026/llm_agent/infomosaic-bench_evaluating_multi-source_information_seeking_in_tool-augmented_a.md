@@ -13,8 +13,12 @@ tags:
   - "Agentic 数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/infomosaic-bench_evaluating_multi-source_information_seeking_in_tool-augmented_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoMosaic-Bench: Evaluating Multi-Source Information Seeking in Tool-Augmented Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/infomosaic-bench_evaluating_multi-source_information_seeking_in_tool-augmented_a/](https://papernotes.org/ICLR2026/llm_agent/infomosaic-bench_evaluating_multi-source_information_seeking_in_tool-augmented_a/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/DorothyDUUU/Info-Mosaic](https://github.com/DorothyDUUU/Info-Mosaic)  
 **领域**: LLM Agent / 工具增强 / 信息检索基准  

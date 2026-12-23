@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models/](https://papernotes.org/ICLR2026/llm_efficiency/thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=M3CeHnZKNC](https://openreview.net/forum?id=M3CeHnZKNC)  
 **代码**: 无  

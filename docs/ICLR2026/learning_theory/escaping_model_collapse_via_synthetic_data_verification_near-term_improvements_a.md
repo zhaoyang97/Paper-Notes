@@ -13,8 +13,12 @@ tags:
   - "迭代再训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/escaping_model_collapse_via_synthetic_data_verification_near-term_improvements_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Escaping Model Collapse via Synthetic Data Verification: Near-term Improvements and Long-term Convergence
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/escaping_model_collapse_via_synthetic_data_verification_near-term_improvements_a/](https://papernotes.org/ICLR2026/learning_theory/escaping_model_collapse_via_synthetic_data_verification_near-term_improvements_a/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yfk6c39omW](https://openreview.net/forum?id=yfk6c39omW)  
 **代码**: [liuqiyuanhhh/Verified-Synthetic-Data](https://github.com/liuqiyuanhhh/Verified-Synthetic-Data)  

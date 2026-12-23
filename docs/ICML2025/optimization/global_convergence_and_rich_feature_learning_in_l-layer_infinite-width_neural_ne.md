@@ -15,8 +15,12 @@ tags:
   - "线性独立性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/global_convergence_and_rich_feature_learning_in_l-layer_infinite-width_neural_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Convergence and Rich Feature Learning in $L$-Layer Infinite-Width Neural Networks under $\mu$P Parametrization
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/global_convergence_and_rich_feature_learning_in_l-layer_infinite-width_neural_ne/](https://papernotes.org/ICML2025/optimization/global_convergence_and_rich_feature_learning_in_l-layer_infinite-width_neural_ne/)  
 **会议**: ICML2025  
 **arXiv**: [2503.09565](https://arxiv.org/abs/2503.09565)  
 **代码**: 无  

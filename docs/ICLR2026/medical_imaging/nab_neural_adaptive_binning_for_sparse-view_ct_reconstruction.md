@@ -14,8 +14,12 @@ tags:
   - "工业 CT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/nab_neural_adaptive_binning_for_sparse-view_ct_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NAB: Neural Adaptive Binning for Sparse-View CT Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/nab_neural_adaptive_binning_for_sparse-view_ct_reconstruction/](https://papernotes.org/ICLR2026/medical_imaging/nab_neural_adaptive_binning_for_sparse-view_ct_reconstruction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ARXIoso9D3](https://openreview.net/forum?id=ARXIoso9D3)  
 **代码**: [https://github.com/Wangduo-Xie/NAB_CT_reconstruction](https://github.com/Wangduo-Xie/NAB_CT_reconstruction)  

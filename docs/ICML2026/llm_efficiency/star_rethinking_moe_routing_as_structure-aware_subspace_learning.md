@@ -13,8 +13,12 @@ tags:
   - "专家特化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/star_rethinking_moe_routing_as_structure-aware_subspace_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAR: Rethinking MoE Routing as Structure-Aware Subspace Learning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/star_rethinking_moe_routing_as_structure-aware_subspace_learning/](https://papernotes.org/ICML2026/llm_efficiency/star_rethinking_moe_routing_as_structure-aware_subspace_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.08814](https://arxiv.org/abs/2606.08814)  
 **代码**: https://github.com/psmiz/STAR  

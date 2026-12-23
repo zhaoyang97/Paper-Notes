@@ -13,8 +13,12 @@ tags:
   - "半范数收缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/finite-sample_analysis_of_policy_evaluation_for_robust_average_reward_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finite-Sample Analysis of Policy Evaluation for Robust Average Reward Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/finite-sample_analysis_of_policy_evaluation_for_robust_average_reward_reinforcem/](https://papernotes.org/NeurIPS2025/reinforcement_learning/finite-sample_analysis_of_policy_evaluation_for_robust_average_reward_reinforcem/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.16816](https://arxiv.org/abs/2502.16816)  
 **代码**: 无  

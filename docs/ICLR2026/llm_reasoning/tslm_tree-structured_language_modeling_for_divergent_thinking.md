@@ -13,8 +13,12 @@ tags:
   - "系统化探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/tslm_tree-structured_language_modeling_for_divergent_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TSLM: Tree-Structured Language Modeling for Divergent Thinking
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/tslm_tree-structured_language_modeling_for_divergent_thinking/](https://papernotes.org/ICLR2026/llm_reasoning/tslm_tree-structured_language_modeling_for_divergent_thinking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PV5Dy4lW3t](https://openreview.net/forum?id=PV5Dy4lW3t)  
 **领域**: LLM推理  

@@ -12,8 +12,12 @@ tags:
   - "知识产权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/rethinking_data_bias_dataset_copyright_protection_via_embedding_class-wise_hidde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Data Bias: Dataset Copyright Protection via Embedding Class-Wise Hidden Bias
 
+**网页版**: [https://papernotes.org/ECCV2024/others/rethinking_data_bias_dataset_copyright_protection_via_embedding_class-wise_hidde/](https://papernotes.org/ECCV2024/others/rethinking_data_bias_dataset_copyright_protection_via_embedding_class-wise_hidde/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/jjh6297/UndercoverBias](https://github.com/jjh6297/UndercoverBias)  
 **领域**: 其他  

@@ -13,8 +13,12 @@ tags:
   - "焦距泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/towards_intrinsic-aware_monocular_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Intrinsic-Aware Monocular 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/towards_intrinsic-aware_monocular_3d_object_detection/](https://papernotes.org/CVPR2026/autonomous_driving/towards_intrinsic-aware_monocular_3d_object_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27059](https://arxiv.org/abs/2603.27059)  
 **代码**: [https://github.com/alanzhangcs/MonoIA](https://github.com/alanzhangcs/MonoIA)  

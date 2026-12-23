@@ -13,8 +13,12 @@ tags:
   - "视频跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/sam_3_segment_anything_with_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM 3: Segment Anything with Concepts
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/sam_3_segment_anything_with_concepts/](https://papernotes.org/ICLR2026/segmentation/sam_3_segment_anything_with_concepts/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r35clVtGzw](https://openreview.net/forum?id=r35clVtGzw)  
 **论文**: [Meta AI SAM 3](https://ai.meta.com/sam3)  

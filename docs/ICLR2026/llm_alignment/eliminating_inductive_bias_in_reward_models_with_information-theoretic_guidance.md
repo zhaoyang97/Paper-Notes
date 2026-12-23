@@ -15,8 +15,12 @@ tags:
   - "去偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/eliminating_inductive_bias_in_reward_models_with_information-theoretic_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eliminating Inductive Bias in Reward Models with Information-Theoretic Guidance
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/eliminating_inductive_bias_in_reward_models_with_information-theoretic_guidance/](https://papernotes.org/ICLR2026/llm_alignment/eliminating_inductive_bias_in_reward_models_with_information-theoretic_guidance/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/Qwen-Applications/DIR](https://github.com/Qwen-Applications/DIR)  
 **领域**: llm_alignment  

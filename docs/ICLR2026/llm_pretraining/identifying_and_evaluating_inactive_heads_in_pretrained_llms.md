@@ -12,8 +12,12 @@ tags:
   - "Head Output Norm"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/identifying_and_evaluating_inactive_heads_in_pretrained_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying and Evaluating Inactive Heads in Pretrained LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/identifying_and_evaluating_inactive_heads_in_pretrained_llms/](https://papernotes.org/ICLR2026/llm_pretraining/identifying_and_evaluating_inactive_heads_in_pretrained_llms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2504.03889](https://arxiv.org/abs/2504.03889)  
 **代码**: [GitHub](https://github.com/psandovalsegura/inactive-heads)  

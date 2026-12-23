@@ -12,8 +12,12 @@ tags:
   - "模型家族"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/boomerang_distillation_enables_zero-shot_model_size_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boomerang Distillation Enables Zero-Shot Model Size Interpolation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/boomerang_distillation_enables_zero-shot_model_size_interpolation/](https://papernotes.org/ICLR2026/model_compression/boomerang_distillation_enables_zero-shot_model_size_interpolation/)  
 **会议**: ICLR2026  
 **arXiv**: [2510.05064](https://arxiv.org/abs/2510.05064)  
 **代码**: [https://github.com/dcml-lab/boomerang-distillation](https://github.com/dcml-lab/boomerang-distillation)  

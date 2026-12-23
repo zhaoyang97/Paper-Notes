@@ -13,8 +13,12 @@ tags:
   - "后门调整"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/beyond_objects_contextual_synthetic_data_generation_for_fine-grained_classificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Objects: Contextual Synthetic Data Generation for Fine-Grained Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/beyond_objects_contextual_synthetic_data_generation_for_fine-grained_classificat/](https://papernotes.org/CVPR2026/image_generation/beyond_objects_contextual_synthetic_data_generation_for_fine-grained_classificat/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.24078](https://arxiv.org/abs/2510.24078)  
 **代码**: 无  

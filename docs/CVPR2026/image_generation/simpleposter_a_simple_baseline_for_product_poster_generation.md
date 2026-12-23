@@ -13,8 +13,12 @@ tags:
   - "字符级位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/simpleposter_a_simple_baseline_for_product_poster_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimplePoster: A Simple Baseline for Product Poster Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/simpleposter_a_simple_baseline_for_product_poster_generation/](https://papernotes.org/CVPR2026/image_generation/simpleposter_a_simple_baseline_for_product_poster_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.08784](https://arxiv.org/abs/2605.08784)  
 **代码**: https://github.com/Alibaba-YuFeng/SIMPLEPOSTER (有)  

@@ -13,8 +13,12 @@ tags:
   - "隐私合规"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlearning without Forgetting: Securely Removing Targeted Concepts from Large-Scale Vision-Language Open-Vocabulary Detectors
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/](https://papernotes.org/CVPR2026/llm_safety/unlearning_without_forgetting_securely_removing_targeted_concepts_from_large-sca/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Unlearning_without_Forgetting_Securely_Removing_Targeted_Concepts_from_Large-Scale_Vision-Language_CVPR_2026_paper.html)  
 **领域**: 安全  

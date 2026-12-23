@@ -13,8 +13,12 @@ tags:
   - "并行验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/speculative_sampling_for_faster_molecular_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speculative Sampling for Faster Molecular Dynamics
 
+**网页版**: [https://papernotes.org/ICML2026/physics/speculative_sampling_for_faster_molecular_dynamics/](https://papernotes.org/ICML2026/physics/speculative_sampling_for_faster_molecular_dynamics/)  
 **会议**: ICML2026  
 **arXiv**: [2606.02455](https://arxiv.org/abs/2606.02455)  
 **代码**: https://github.com/facebookresearch/LSD  

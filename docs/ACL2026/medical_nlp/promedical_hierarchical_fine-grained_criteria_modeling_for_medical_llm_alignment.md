@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/promedical_hierarchical_fine-grained_criteria_modeling_for_medical_llm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProMedical: Hierarchical Fine-Grained Criteria Modeling for Medical LLM Alignment via Explicit Injection
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/promedical_hierarchical_fine-grained_criteria_modeling_for_medical_llm_alignment/](https://papernotes.org/ACL2026/medical_nlp/promedical_hierarchical_fine-grained_criteria_modeling_for_medical_llm_alignment/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.08326](https://arxiv.org/abs/2604.08326)  
 **代码**: 论文称公开数据、奖励模型与 benchmark，缓存中未给出具体 URL  

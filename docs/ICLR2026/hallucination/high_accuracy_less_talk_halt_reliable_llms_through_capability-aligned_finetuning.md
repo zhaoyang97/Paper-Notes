@@ -14,8 +14,12 @@ tags:
   - "部分弃答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/high_accuracy_less_talk_halt_reliable_llms_through_capability-aligned_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High Accuracy, Less Talk (HALT): Reliable LLMs through Capability-Aligned Finetuning
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/high_accuracy_less_talk_halt_reliable_llms_through_capability-aligned_finetuning/](https://papernotes.org/ICLR2026/hallucination/high_accuracy_less_talk_halt_reliable_llms_through_capability-aligned_finetuning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LYqBnNVaXD](https://openreview.net/forum?id=LYqBnNVaXD)  
 **代码**: 待确认  

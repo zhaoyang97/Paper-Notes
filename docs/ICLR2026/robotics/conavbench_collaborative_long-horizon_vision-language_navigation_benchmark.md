@@ -13,8 +13,12 @@ tags:
   - "数据生成平台"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/conavbench_collaborative_long-horizon_vision-language_navigation_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoNavBench: Collaborative Long-Horizon Vision-Language Navigation Benchmark
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/conavbench_collaborative_long-horizon_vision-language_navigation_benchmark/](https://papernotes.org/ICLR2026/robotics/conavbench_collaborative_long-horizon_vision-language_navigation_benchmark/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bMrH2PFMsi](https://openreview.net/forum?id=bMrH2PFMsi)  
 **代码**: 待确认  

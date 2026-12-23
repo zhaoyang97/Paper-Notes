@@ -13,8 +13,12 @@ tags:
   - "跨被试泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/reading_your_actions_learning_generalizable_action_representations_via_pre-train/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reading Your Actions: Learning Generalizable Action Representations via Pre-training AEMG
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/reading_your_actions_learning_generalizable_action_representations_via_pre-train/](https://papernotes.org/CVPR2026/self_supervised/reading_your_actions_learning_generalizable_action_representations_via_pre-train/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Reading_Your_Actions_Learning_Generalizable_Action_Representations_via_Pre-training_AEMG_CVPR_2026_paper.html)  
 **代码**: https://github.com/AEMG-series/AEMG  

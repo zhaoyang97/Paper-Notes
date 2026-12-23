@@ -13,8 +13,12 @@ tags:
   - "视频分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/visual_surface_wave_elastography_revealing_subsurface_physical_properties_via_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Surface Wave Elastography: Revealing Subsurface Physical Properties via Visible Surface Waves
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/visual_surface_wave_elastography_revealing_subsurface_physical_properties_via_vi/](https://papernotes.org/ICCV2025/medical_imaging/visual_surface_wave_elastography_revealing_subsurface_physical_properties_via_vi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.09207](https://arxiv.org/abs/2507.09207)  
 **代码**: 即将公开  

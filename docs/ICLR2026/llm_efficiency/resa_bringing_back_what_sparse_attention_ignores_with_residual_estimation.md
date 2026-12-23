@@ -13,8 +13,12 @@ tags:
   - "长文本推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/resa_bringing_back_what_sparse_attention_ignores_with_residual_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESA: Bringing Back What Sparse Attention Ignores with Residual Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/resa_bringing_back_what_sparse_attention_ignores_with_residual_estimation/](https://papernotes.org/ICLR2026/llm_efficiency/resa_bringing_back_what_sparse_attention_ignores_with_residual_estimation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ktcq26hMCH](https://openreview.net/forum?id=ktcq26hMCH)  
 **领域**: LLM效率  

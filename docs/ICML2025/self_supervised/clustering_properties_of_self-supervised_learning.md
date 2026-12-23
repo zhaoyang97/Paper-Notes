@@ -12,8 +12,12 @@ tags:
   - "Sinkhorn-Knopp"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/clustering_properties_of_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReSA: Clustering Properties of Self-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/clustering_properties_of_self-supervised_learning/](https://papernotes.org/ICML2025/self_supervised/clustering_properties_of_self-supervised_learning/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.18452](https://arxiv.org/abs/2501.18452)  
 **代码**: 无  

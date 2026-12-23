@@ -13,8 +13,12 @@ tags:
   - "轻量模型初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/inheriting_generalizable_knowledge_from_llms_to_diverse_vertical_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inheriting Generalizable Knowledge from LLMs to Diverse Vertical Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/inheriting_generalizable_knowledge_from_llms_to_diverse_vertical_tasks/](https://papernotes.org/ICLR2026/model_compression/inheriting_generalizable_knowledge_from_llms_to_diverse_vertical_tasks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m38vyzeoO0](https://openreview.net/forum?id=m38vyzeoO0)  
 **代码**: 无  

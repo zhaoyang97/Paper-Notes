@@ -13,8 +13,12 @@ tags:
   - "不透明基元"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshSplatting: Differentiable Rendering with Opaque Meshes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/](https://papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Held_MeshSplatting_Differentiable_Rendering_with_Opaque_Meshes_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 https://meshsplatting.github.io/）  

@@ -13,8 +13,12 @@ tags:
   - "DINOv3"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking 3D Affordance Segmentation with 2D Semantic Knowledge
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/](https://papernotes.org/CVPR2026/3d_understanding/unlocking_3d_affordance_segmentation_with_2d_semantic_knowledge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Unlocking_3D_Affordance_Segmentation_with_2D_Semantic_Knowledge_CVPR_2026_paper.html)  
 **代码**: 待确认  

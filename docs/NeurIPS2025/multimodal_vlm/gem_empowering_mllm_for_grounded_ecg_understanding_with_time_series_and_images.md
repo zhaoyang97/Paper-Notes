@@ -13,8 +13,12 @@ tags:
   - "心电图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/gem_empowering_mllm_for_grounded_ecg_understanding_with_time_series_and_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEM: Empowering MLLM for Grounded ECG Understanding with Time Series and Images
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/gem_empowering_mllm_for_grounded_ecg_understanding_with_time_series_and_images/](https://papernotes.org/NeurIPS2025/multimodal_vlm/gem_empowering_mllm_for_grounded_ecg_understanding_with_time_series_and_images/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.06073](https://arxiv.org/abs/2503.06073)  
 **代码**: [https://github.com/lanxiang1017/GEM](https://github.com/lanxiang1017/GEM)  

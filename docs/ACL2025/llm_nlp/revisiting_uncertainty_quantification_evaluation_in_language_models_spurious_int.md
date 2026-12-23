@@ -13,8 +13,12 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/revisiting_uncertainty_quantification_evaluation_in_language_models_spurious_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Uncertainty Quantification Evaluation in Language Models: Spurious Interactions with Response Length Bias Results
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/revisiting_uncertainty_quantification_evaluation_in_language_models_spurious_int/](https://papernotes.org/ACL2025/llm_nlp/revisiting_uncertainty_quantification_evaluation_in_language_models_spurious_int/)  
 **会议**: ACL 2025 (Main)  
 **arXiv**: [2504.13677](https://arxiv.org/abs/2504.13677)  
 **代码**: 无  

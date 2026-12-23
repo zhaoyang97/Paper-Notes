@@ -13,8 +13,12 @@ tags:
   - "注意力门控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/chartist_generating_pictorial_charts_with_unified_spatial_and_subject_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChArtist: Generating Pictorial Charts with Unified Spatial and Subject Control
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/chartist_generating_pictorial_charts_with_unified_spatial_and_subject_control/](https://papernotes.org/CVPR2026/image_generation/chartist_generating_pictorial_charts_with_unified_spatial_and_subject_control/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_ChArtist_Generating_Pictorial_Charts_with_Unified_Spatial_and_Subject_Control_CVPR_2026_paper.html)  
 **代码**: 项目页 https://chartist-ai.github.io/ （代码未明确开源，⚠️ 以项目页为准）  

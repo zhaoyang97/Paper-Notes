@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/collaborative_multi-agent_scripts_generation_for_enhancing_imperfect-information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative Multi-Agent Scripts Generation for Enhancing Imperfect-Information Reasoning in Murder Mystery Games
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/collaborative_multi-agent_scripts_generation_for_enhancing_imperfect-information/](https://papernotes.org/ACL2026/llm_agent/collaborative_multi-agent_scripts_generation_for_enhancing_imperfect-information/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.11741](https://arxiv.org/abs/2604.11741)  
 **代码**: 无  

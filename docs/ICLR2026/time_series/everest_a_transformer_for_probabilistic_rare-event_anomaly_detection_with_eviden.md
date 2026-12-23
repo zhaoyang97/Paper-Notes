@@ -13,8 +13,12 @@ tags:
   - "太阳耀斑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/everest_a_transformer_for_probabilistic_rare-event_anomaly_detection_with_eviden/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVEREST: A Transformer for Probabilistic Rare-Event Anomaly Detection with Evidential and Tail-Aware Uncertainty
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/everest_a_transformer_for_probabilistic_rare-event_anomaly_detection_with_eviden/](https://papernotes.org/ICLR2026/time_series/everest_a_transformer_for_probabilistic_rare-event_anomaly_detection_with_eviden/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ScpCaOVGw1](https://openreview.net/forum?id=ScpCaOVGw1)  
 **代码**: 待确认  

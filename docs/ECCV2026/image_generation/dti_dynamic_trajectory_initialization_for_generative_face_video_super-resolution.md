@@ -13,8 +13,12 @@ tags:
   - "保真度-感知质量权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/dti_dynamic_trajectory_initialization_for_generative_face_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DTI: Dynamic Trajectory Initialization for Generative Face Video Super-Resolution
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/dti_dynamic_trajectory_initialization_for_generative_face_video_super-resolution/](https://papernotes.org/ECCV2026/image_generation/dti_dynamic_trajectory_initialization_for_generative_face_video_super-resolution/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.29198](https://arxiv.org/abs/2606.29198)  
 **代码**: [https://github.com/MediaX-SJTU/DTI](https://github.com/MediaX-SJTU/DTI)  

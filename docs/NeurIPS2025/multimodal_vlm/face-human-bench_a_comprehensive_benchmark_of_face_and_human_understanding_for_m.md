@@ -14,8 +14,12 @@ tags:
   - "能力分级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/face-human-bench_a_comprehensive_benchmark_of_face_and_human_understanding_for_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Face-Human-Bench: A Comprehensive Benchmark of Face and Human Understanding for Multi-modal Assistants
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/face-human-bench_a_comprehensive_benchmark_of_face_and_human_understanding_for_m/](https://papernotes.org/NeurIPS2025/multimodal_vlm/face-human-bench_a_comprehensive_benchmark_of_face_and_human_understanding_for_m/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.01243](https://arxiv.org/abs/2501.01243)  
 **代码**: [项目主页](https://face-human-bench.github.io/)  

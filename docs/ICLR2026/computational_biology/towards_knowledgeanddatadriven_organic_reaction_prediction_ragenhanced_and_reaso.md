@@ -13,8 +13,12 @@ tags:
   - "逆合成验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/towards_knowledgeanddatadriven_organic_reaction_prediction_ragenhanced_and_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Knowledge-and-Data-Driven Organic Reaction Prediction: RAG-Enhanced and Reasoning-Powered Hybrid System with LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/towards_knowledgeanddatadriven_organic_reaction_prediction_ragenhanced_and_reaso/](https://papernotes.org/ICLR2026/computational_biology/towards_knowledgeanddatadriven_organic_reaction_prediction_ragenhanced_and_reaso/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gmHCxj1fYI](https://openreview.net/forum?id=gmHCxj1fYI)  
 **领域**: 计算生物与化学 / LLM 推理 / 检索增强生成  

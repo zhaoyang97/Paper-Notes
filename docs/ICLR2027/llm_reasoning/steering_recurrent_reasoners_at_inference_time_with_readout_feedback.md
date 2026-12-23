@@ -13,8 +13,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Recurrent Reasoners at Inference Time with Readout Feedback
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/](https://papernotes.org/ICLR2027/llm_reasoning/steering_recurrent_reasoners_at_inference_time_with_readout_feedback/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.24136](https://arxiv.org/abs/2608.24136)  
 **OpenReview**: [https://openreview.net/forum?id=uGG2zuJPp4](https://openreview.net/forum?id=uGG2zuJPp4)  

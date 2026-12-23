@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/domain_generalizable_portrait_style_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain Generalizable Portrait Style Transfer
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/domain_generalizable_portrait_style_transfer/](https://papernotes.org/ICCV2025/image_generation/domain_generalizable_portrait_style_transfer/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04243](https://arxiv.org/abs/2507.04243)  
 **代码**: [https://github.com/wangxb29/DGPST](https://github.com/wangxb29/DGPST)  

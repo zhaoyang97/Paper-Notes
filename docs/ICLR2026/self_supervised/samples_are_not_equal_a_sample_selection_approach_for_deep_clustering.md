@@ -13,8 +13,12 @@ tags:
   - "训练效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/samples_are_not_equal_a_sample_selection_approach_for_deep_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Samples Are Not Equal: A Sample Selection Approach for Deep Clustering
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/samples_are_not_equal_a_sample_selection_approach_for_deep_clustering/](https://papernotes.org/ICLR2026/self_supervised/samples_are_not_equal_a_sample_selection_approach_for_deep_clustering/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=SpsmpVo349](https://openreview.net/forum?id=SpsmpVo349)  
 **论文**: [OpenReview](https://openreview.net/forum?id=SpsmpVo349)  

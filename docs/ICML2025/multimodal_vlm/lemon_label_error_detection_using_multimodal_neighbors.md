@@ -13,8 +13,12 @@ tags:
   - "图像描述"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/lemon_label_error_detection_using_multimodal_neighbors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEMoN: Label Error Detection using Multimodal Neighbors
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/lemon_label_error_detection_using_multimodal_neighbors/](https://papernotes.org/ICML2025/multimodal_vlm/lemon_label_error_detection_using_multimodal_neighbors/)  
 **会议**: ICML 2025  
 **arXiv**: [2407.18941](https://arxiv.org/abs/2407.18941)  
 **代码**: 有（未公开链接）  

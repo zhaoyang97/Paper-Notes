@@ -13,8 +13,12 @@ tags:
   - "偏置自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/taming_polysemanticity_in_llms_theory-grounded_feature_recovery_via_sparse_autoe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Polysemanticity in LLMs: Theory-Grounded Feature Recovery via Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/taming_polysemanticity_in_llms_theory-grounded_feature_recovery_via_sparse_autoe/](https://papernotes.org/ICLR2026/interpretability/taming_polysemanticity_in_llms_theory-grounded_feature_recovery_via_sparse_autoe/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VtWkPIbAQ8](https://openreview.net/forum?id=VtWkPIbAQ8)  
 **代码**: https://github.com/FFishy-git/TamingSAE_GBA  

@@ -13,8 +13,12 @@ tags:
   - "无分类器引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_wasserstein_gradient_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Generative Modeling via Wasserstein Gradient Flows
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_wasserstein_gradient_flows/](https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_wasserstein_gradient_flows/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.11755](https://arxiv.org/abs/2605.11755)  
 **OpenReview**: [https://openreview.net/forum?id=8OOcB31XYc](https://openreview.net/forum?id=8OOcB31XYc)  

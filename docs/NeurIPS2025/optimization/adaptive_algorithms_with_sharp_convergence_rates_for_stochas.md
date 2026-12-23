@@ -13,8 +13,12 @@ tags:
   - "convergence rate"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/adaptive_algorithms_with_sharp_convergence_rates_for_stochas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Algorithms with Sharp Convergence Rates for Stochastic Hierarchical Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/adaptive_algorithms_with_sharp_convergence_rates_for_stochas/](https://papernotes.org/NeurIPS2025/optimization/adaptive_algorithms_with_sharp_convergence_rates_for_stochas/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15399](https://arxiv.org/abs/2509.15399)  
 **代码**: 有（随论文附录提交）  

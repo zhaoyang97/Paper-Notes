@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/do_audio_llms_listen_or_read_analyzing_and_mitigating_paralinguistic_failures_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Audio LLMs Listen or Read? Analyzing and Mitigating Paralinguistic Failures with VoxParadox
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/do_audio_llms_listen_or_read_analyzing_and_mitigating_paralinguistic_failures_wi/](https://papernotes.org/ICML2026/audio_speech/do_audio_llms_listen_or_read_analyzing_and_mitigating_paralinguistic_failures_wi/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.27772](https://arxiv.org/abs/2605.27772)  
 **代码**: https://voxparadox.github.io/ (项目主页)  

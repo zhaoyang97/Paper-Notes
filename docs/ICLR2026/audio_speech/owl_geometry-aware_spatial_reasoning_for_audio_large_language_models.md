@@ -13,8 +13,12 @@ tags:
   - "声音事件定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/owl_geometry-aware_spatial_reasoning_for_audio_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OWL: Geometry-Aware Spatial Reasoning for Audio Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/owl_geometry-aware_spatial_reasoning_for_audio_large_language_models/](https://papernotes.org/ICLR2026/audio_speech/owl_geometry-aware_spatial_reasoning_for_audio_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zPv46YKv3w](https://openreview.net/forum?id=zPv46YKv3w)  
 **代码**: https://github.com/BASHLab/OWL  

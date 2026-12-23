@@ -13,8 +13,12 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/finsearchcomp_towards_a_realistic_expert-level_evaluation_of_financial_search_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinSearchComp: Towards a Realistic, Expert-Level Evaluation of Financial Search and Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/finsearchcomp_towards_a_realistic_expert-level_evaluation_of_financial_search_an/](https://papernotes.org/ICLR2026/llm_evaluation/finsearchcomp_towards_a_realistic_expert-level_evaluation_of_financial_search_an/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8AJbbbe2ni](https://openreview.net/forum?id=8AJbbbe2ni)  
 **代码**: GitHub / HuggingFace 开源（论文中提供）  

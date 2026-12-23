@@ -13,8 +13,12 @@ tags:
   - "3D目标检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/infocom_kilobyte-scale_communication-efficient_collaborative_perception_with_inf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoCom: Kilobyte-Scale Communication-Efficient Collaborative Perception with Information-Aware Feature Compression
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/infocom_kilobyte-scale_communication-efficient_collaborative_perception_with_inf/](https://papernotes.org/AAAI2026/model_compression/infocom_kilobyte-scale_communication-efficient_collaborative_perception_with_inf/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.10305](https://arxiv.org/abs/2512.10305)  
 **代码**: [GitHub](https://weiquanmin.github.io/infocom)  

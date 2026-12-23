@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/dissecting_representation_misalignment_in_contrastive_learning_via_influence_fun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dissecting Representation Misalignment in Contrastive Learning via Influence Function
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/dissecting_representation_misalignment_in_contrastive_learning_via_influence_fun/](https://papernotes.org/ICLR2026/interpretability/dissecting_representation_misalignment_in_contrastive_learning_via_influence_fun/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=uDCCSXyqBE](https://openreview.net/forum?id=uDCCSXyqBE)  
 **代码**: 待确认  

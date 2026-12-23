@@ -13,8 +13,12 @@ tags:
   - "即插即用防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRAP-ViT: Segregated Tokens with Randomized Transformations for Defense against Adversarial Patches in ViTs
 
+**网页版**: [https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/](https://papernotes.org/CVPR2025/others/strap-vit_segregated_tokens_with_randomized_--_transformations_for_defense_again/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12688](https://arxiv.org/abs/2603.12688)  
 **代码**: 无  

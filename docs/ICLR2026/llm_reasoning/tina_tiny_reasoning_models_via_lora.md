@@ -13,8 +13,12 @@ tags:
   - "成本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/tina_tiny_reasoning_models_via_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tina: Tiny Reasoning Models via LoRA
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/tina_tiny_reasoning_models_via_lora/](https://papernotes.org/ICLR2026/llm_reasoning/tina_tiny_reasoning_models_via_lora/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P2OXYO3bEe](https://openreview.net/forum?id=P2OXYO3bEe)  
 **代码**: https://github.com/shangshang-wang/Tina  

@@ -12,8 +12,12 @@ tags:
   - "时序稀疏动作攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoSeRL: Formal Sequential Robustness Certification for Reinforcement Learning Policies
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/](https://papernotes.org/ICLR2027/reinforcement_learning/foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04754](https://arxiv.org/abs/2610.04754)  
 **OpenReview**: [https://openreview.net/forum?id=w2r3YhsbXj](https://openreview.net/forum?id=w2r3YhsbXj)  

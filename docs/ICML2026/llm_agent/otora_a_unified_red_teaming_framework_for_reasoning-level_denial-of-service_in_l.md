@@ -13,8 +13,12 @@ tags:
   - "ICL 遗传搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/otora_a_unified_red_teaming_framework_for_reasoning-level_denial-of-service_in_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OTora: A Unified Red Teaming Framework for Reasoning-Level Denial-of-Service in LLM Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/otora_a_unified_red_teaming_framework_for_reasoning-level_denial-of-service_in_l/](https://papernotes.org/ICML2026/llm_agent/otora_a_unified_red_teaming_framework_for_reasoning-level_denial-of-service_in_l/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.08876](https://arxiv.org/abs/2605.08876)  
 **代码**: https://github.com/llm2409/OTora  

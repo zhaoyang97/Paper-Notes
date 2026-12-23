@@ -13,8 +13,12 @@ tags:
   - "VLA 规划器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/reflectdrive-2_reinforcement-learning-aligned_self-editing_for_discrete_diffusio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReflectDrive-2: Reinforcement-Learning-Aligned Self-Editing for Discrete Diffusion Driving
 
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/reflectdrive-2_reinforcement-learning-aligned_self-editing_for_discrete_diffusio/](https://papernotes.org/NeurIPS2026/autonomous_driving/reflectdrive-2_reinforcement-learning-aligned_self-editing_for_discrete_diffusio/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.04647](https://arxiv.org/abs/2605.04647)  
 **论文**: [https://arxiv.org/abs/2605.04647](https://arxiv.org/abs/2605.04647)  

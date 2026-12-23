@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/stat_skill-targeted_adaptive_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAT: Skill-Targeted Adaptive Training
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/stat_skill-targeted_adaptive_training/](https://papernotes.org/ICLR2026/llm_reasoning/stat_skill-targeted_adaptive_training/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m3jG3GaNIj](https://openreview.net/forum?id=m3jG3GaNIj)  
 **代码**: https://github.com/princeton-pli/STAT  

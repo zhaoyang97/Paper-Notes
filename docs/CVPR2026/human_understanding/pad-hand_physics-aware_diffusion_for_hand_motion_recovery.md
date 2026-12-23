@@ -13,8 +13,12 @@ tags:
   - "不确定性估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/pad-hand_physics-aware_diffusion_for_hand_motion_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAD-Hand: Physics-Aware Diffusion for Hand Motion Recovery
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/pad-hand_physics-aware_diffusion_for_hand_motion_recovery/](https://papernotes.org/CVPR2026/human_understanding/pad-hand_physics-aware_diffusion_for_hand_motion_recovery/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26068](https://arxiv.org/abs/2603.26068)  
 **代码**: 无  

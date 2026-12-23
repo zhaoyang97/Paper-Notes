@@ -14,8 +14,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/polaris_a_high-contrast_polarimetric_imaging_benchmark_dataset_for_exoplanetary_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POLARIS: A High-contrast Polarimetric Imaging Benchmark Dataset for Exoplanetary Disk Representation Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/polaris_a_high-contrast_polarimetric_imaging_benchmark_dataset_for_exoplanetary_/](https://papernotes.org/NeurIPS2025/physics/polaris_a_high-contrast_polarimetric_imaging_benchmark_dataset_for_exoplanetary_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03511](https://arxiv.org/abs/2506.03511)  
 **代码**: [Zenodo](https://zenodo.org/) (数据集+代码开源)  

@@ -14,8 +14,12 @@ tags:
   - "human preferences"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/artificial_hivemind_the_open-ended_homogeneity_of_language_models_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/artificial_hivemind_the_open-ended_homogeneity_of_language_models_and_beyond/](https://papernotes.org/NeurIPS2025/llm_alignment/artificial_hivemind_the_open-ended_homogeneity_of_language_models_and_beyond/)  
 **会议**: NeurIPS 2025 (D&B Oral)  
 **arXiv**: [2510.22954](https://arxiv.org/abs/2510.22954)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "波前像差校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/coordinate-based_speed_of_sound_recovery_for_aberration-corrected_photoacoustic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coordinate-based Speed of Sound Recovery for Aberration-Corrected Photoacoustic Computed Tomography
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/coordinate-based_speed_of_sound_recovery_for_aberration-corrected_photoacoustic_/](https://papernotes.org/ICCV2025/medical_imaging/coordinate-based_speed_of_sound_recovery_for_aberration-corrected_photoacoustic_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2409.10876](https://arxiv.org/abs/2409.10876)  
 **代码**: [https://lukeli0425.github.io/Coord-SoS-PACT/](https://lukeli0425.github.io/Coord-SoS-PACT/)  

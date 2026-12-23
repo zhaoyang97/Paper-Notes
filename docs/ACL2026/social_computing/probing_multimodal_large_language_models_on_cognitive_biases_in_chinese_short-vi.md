@@ -13,8 +13,12 @@ tags:
   - "权威偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/probing_multimodal_large_language_models_on_cognitive_biases_in_chinese_short-vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Multimodal Large Language Models on Cognitive Biases in Chinese Short-Video Misinformation
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/probing_multimodal_large_language_models_on_cognitive_biases_in_chinese_short-vi/](https://papernotes.org/ACL2026/social_computing/probing_multimodal_large_language_models_on_cognitive_biases_in_chinese_short-vi/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.06600](https://arxiv.org/abs/2601.06600)  
 **代码**: [GitHub](https://github.com/penguinnnnn/Fine-VDK)  

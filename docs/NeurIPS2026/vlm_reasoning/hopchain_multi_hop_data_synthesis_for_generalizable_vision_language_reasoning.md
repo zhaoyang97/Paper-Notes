@@ -13,8 +13,12 @@ tags:
   - "视觉重定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/hopchain_multi_hop_data_synthesis_for_generalizable_vision_language_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HopChain: Multi-Hop Data Synthesis for Generalizable Vision-Language Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/hopchain_multi_hop_data_synthesis_for_generalizable_vision_language_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/hopchain_multi_hop_data_synthesis_for_generalizable_vision_language_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.17024](https://arxiv.org/abs/2603.17024)  
 **领域**: VLM Reasoning  

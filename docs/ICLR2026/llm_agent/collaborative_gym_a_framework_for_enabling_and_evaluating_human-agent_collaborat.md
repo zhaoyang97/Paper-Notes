@@ -13,8 +13,12 @@ tags:
   - "混合主动系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/collaborative_gym_a_framework_for_enabling_and_evaluating_human-agent_collaborat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/collaborative_gym_a_framework_for_enabling_and_evaluating_human-agent_collaborat/](https://papernotes.org/ICLR2026/llm_agent/collaborative_gym_a_framework_for_enabling_and_evaluating_human-agent_collaborat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GDYueXtKXT](https://openreview.net/forum?id=GDYueXtKXT)  
 **代码**: [https://github.com/SALT-NLP/collaborative-gym](https://github.com/SALT-NLP/collaborative-gym)  

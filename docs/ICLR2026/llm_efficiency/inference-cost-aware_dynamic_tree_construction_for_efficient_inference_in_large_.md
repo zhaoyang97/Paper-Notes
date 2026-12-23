@@ -13,8 +13,12 @@ tags:
   - "批处理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/inference-cost-aware_dynamic_tree_construction_for_efficient_inference_in_large_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Cost-Aware Dynamic Tree Construction for Efficient Inference in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/inference-cost-aware_dynamic_tree_construction_for_efficient_inference_in_large_/](https://papernotes.org/ICLR2026/llm_efficiency/inference-cost-aware_dynamic_tree_construction_for_efficient_inference_in_large_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iaWyRYthFf](https://openreview.net/forum?id=iaWyRYthFf)  
 **代码**: [https://github.com/EAGLE-Research/sglang-eagle4](https://github.com/EAGLE-Research/sglang-eagle4)  

@@ -13,8 +13,12 @@ tags:
   - "双链预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/cross-domain_few-shot_segmentation_via_multi-view_progressive_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Domain Few-Shot Segmentation via Multi-view Progressive Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/cross-domain_few-shot_segmentation_via_multi-view_progressive_adaptation/](https://papernotes.org/CVPR2026/segmentation/cross-domain_few-shot_segmentation_via_multi-view_progressive_adaptation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.05217](https://arxiv.org/abs/2602.05217)  
 **代码**: https://github.com/niejiahao1998/MPA (有)  

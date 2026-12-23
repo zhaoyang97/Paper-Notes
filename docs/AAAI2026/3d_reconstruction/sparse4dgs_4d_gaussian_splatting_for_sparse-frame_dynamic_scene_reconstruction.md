@@ -13,8 +13,12 @@ tags:
   - "随机梯度朗之万动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/sparse4dgs_4d_gaussian_splatting_for_sparse-frame_dynamic_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse4DGS: 4D Gaussian Splatting for Sparse-Frame Dynamic Scene Reconstruction
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/sparse4dgs_4d_gaussian_splatting_for_sparse-frame_dynamic_scene_reconstruction/](https://papernotes.org/AAAI2026/3d_reconstruction/sparse4dgs_4d_gaussian_splatting_for_sparse-frame_dynamic_scene_reconstruction/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07122](https://arxiv.org/abs/2511.07122)  
 **代码**: [项目页面](https://ChangyueShi.github.io/Sparse4DGS)  

@@ -13,8 +13,12 @@ tags:
   - "多视图一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VDFE: Difference-Aware 3D Scene Editing with Non-Intrusive Video Diffusion Priors for Multi-View Consistency and Efficiency
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/](https://papernotes.org/CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors/)  
 **会议**: CVPR 2026  
 **代码**: 待确认  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_VDFE_Difference-Aware_3D_Scene_Editing_with_Non-Intrusive_Video_Diffusion_Priors_CVPR_2026_paper.html)  

@@ -13,8 +13,12 @@ tags:
   - "隐式神经表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CryoHype: Reconstructing a Thousand Cryo-EM Structures with Transformer-Based Hypernetworks
 
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp/](https://papernotes.org/CVPR2026/computational_biology/cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.06332](https://arxiv.org/abs/2512.06332)  
 **代码**: [https://cryohype.cs.princeton.edu/](https://cryohype.cs.princeton.edu/)  

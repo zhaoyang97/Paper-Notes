@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sparse_spectral_lora_routed_experts_for_medical_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Spectral LoRA: Routed Experts for Medical VLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sparse_spectral_lora_routed_experts_for_medical_vlms/](https://papernotes.org/CVPR2026/multimodal_vlm/sparse_spectral_lora_routed_experts_for_medical_vlms/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nejatimanzari_Sparse_Spectral_LoRA_Routed_Experts_for_Medical_VLMs_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "数据采集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/beyond_synthetic_priors_context-aware_learning_curve_extrapolation_for_data_coll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Synthetic Priors: Context-Aware Learning Curve Extrapolation for Data Collection
 
+**网页版**: [https://papernotes.org/AAAI2027/time_series/beyond_synthetic_priors_context-aware_learning_curve_extrapolation_for_data_coll/](https://papernotes.org/AAAI2027/time_series/beyond_synthetic_priors_context-aware_learning_curve_extrapolation_for_data_coll/)  
 **会议**: AAAI 2027（作者自报录用）  
 **arXiv**: [2612.07730](https://arxiv.org/abs/2612.07730)  
 **代码**: [https://github.com/learning-curve-research/CTX-LC-PFN](https://github.com/learning-curve-research/CTX-LC-PFN)  

@@ -13,8 +13,12 @@ tags:
   - "开放词汇"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussLite: Online Task-Conditioned 3D Gaussian Splatting for Real-Time Robotic Mapping
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30809](https://arxiv.org/abs/2606.30809)  
 **代码**: [https://github.com/annikathomas/gausslite](https://github.com/annikathomas/gausslite) (有)  

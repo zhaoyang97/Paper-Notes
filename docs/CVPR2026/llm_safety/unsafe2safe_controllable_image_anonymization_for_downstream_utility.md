@@ -13,8 +13,12 @@ tags:
   - "下游任务保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsafe2Safe: Controllable Image Anonymization for Downstream Utility
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/](https://papernotes.org/CVPR2026/llm_safety/unsafe2safe_controllable_image_anonymization_for_downstream_utility/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.28605](https://arxiv.org/abs/2603.28605)  
 **代码**: [https://see-ai-lab.github.io/unsafe2safe/](https://see-ai-lab.github.io/unsafe2safe/)  

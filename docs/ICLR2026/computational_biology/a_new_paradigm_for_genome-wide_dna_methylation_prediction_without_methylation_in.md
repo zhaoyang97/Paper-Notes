@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_new_paradigm_for_genome-wide_dna_methylation_prediction_without_methylation_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A New Paradigm for Genome-wide DNA Methylation Prediction Without Methylation Input
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_new_paradigm_for_genome-wide_dna_methylation_prediction_without_methylation_in/](https://papernotes.org/ICLR2026/computational_biology/a_new_paradigm_for_genome-wide_dna_methylation_prediction_without_methylation_in/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8wQ7Oc08vo](https://openreview.net/forum?id=8wQ7Oc08vo)  
 **代码**: 待确认  

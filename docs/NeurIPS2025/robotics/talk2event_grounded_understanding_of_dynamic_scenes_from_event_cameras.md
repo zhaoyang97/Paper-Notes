@@ -14,8 +14,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/talk2event_grounded_understanding_of_dynamic_scenes_from_event_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Talk2Event: Grounded Understanding of Dynamic Scenes from Event Cameras
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/talk2event_grounded_understanding_of_dynamic_scenes_from_event_cameras/](https://papernotes.org/NeurIPS2025/robotics/talk2event_grounded_understanding_of_dynamic_scenes_from_event_cameras/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2507.17664](https://arxiv.org/abs/2507.17664)  
 **代码**: 无  

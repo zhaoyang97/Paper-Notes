@@ -14,8 +14,12 @@ tags:
   - "Deep Research"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/an_information_theoretic_perspective_on_agentic_system_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Information Theoretic Perspective on Agentic System Design
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/an_information_theoretic_perspective_on_agentic_system_design/](https://papernotes.org/ICLR2026/llm_agent/an_information_theoretic_perspective_on_agentic_system_design/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=isFHz8qf20](https://openreview.net/forum?id=isFHz8qf20)  
 **代码**: 待确认  

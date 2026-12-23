@@ -13,8 +13,12 @@ tags:
   - "unsupervised adaptation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/fed-ade_adaptive_learning_rate_for_federated_post-adaptation_under_distribution_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fed-ADE: Adaptive Learning Rate for Federated Post-adaptation under Distribution Shift
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/fed-ade_adaptive_learning_rate_for_federated_post-adaptation_under_distribution_/](https://papernotes.org/CVPR2026/optimization/fed-ade_adaptive_learning_rate_for_federated_post-adaptation_under_distribution_/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.01040](https://arxiv.org/abs/2603.01040)  
 **代码**: [h2w1/Fed-ADE](https://github.com/h2w1/Fed-ADE)  

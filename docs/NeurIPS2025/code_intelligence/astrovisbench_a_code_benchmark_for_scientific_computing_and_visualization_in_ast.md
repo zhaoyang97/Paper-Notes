@@ -13,8 +13,12 @@ tags:
   - "Jupyter Notebook"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AstroVisBench: A Code Benchmark for Scientific Computing and Visualization in Astronomy
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast/](https://papernotes.org/NeurIPS2025/code_intelligence/astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20538](https://arxiv.org/abs/2505.20538)  
 **代码**: [https://astrovisbench.github.io](https://astrovisbench.github.io)  

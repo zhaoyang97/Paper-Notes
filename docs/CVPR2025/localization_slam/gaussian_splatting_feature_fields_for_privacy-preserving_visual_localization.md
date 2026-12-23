@@ -13,8 +13,12 @@ tags:
   - "姿态优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/gaussian_splatting_feature_fields_for_privacy-preserving_visual_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Splatting Feature Fields for Privacy-Preserving Visual Localization
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/gaussian_splatting_feature_fields_for_privacy-preserving_visual_localization/](https://papernotes.org/CVPR2025/localization_slam/gaussian_splatting_feature_fields_for_privacy-preserving_visual_localization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2507.23569](https://arxiv.org/abs/2507.23569)  
 **代码**: 无  

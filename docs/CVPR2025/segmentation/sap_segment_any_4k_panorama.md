@@ -14,8 +14,12 @@ tags:
   - "数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/sap_segment_any_4k_panorama/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAP: Segment Any 4K Panorama
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/sap_segment_any_4k_panorama/](https://papernotes.org/CVPR2025/segmentation/sap_segment_any_4k_panorama/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12759](https://arxiv.org/abs/2603.12759)  
 **代码**: 无  

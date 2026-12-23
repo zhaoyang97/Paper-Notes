@@ -13,8 +13,12 @@ tags:
   - "隐式概念计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/histlens_mapping_idea_change_across_concepts_and_corpora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HistLens: Mapping Idea Change across Concepts and Corpora
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/histlens_mapping_idea_change_across_concepts_and_corpora/](https://papernotes.org/ACL2026/interpretability/histlens_mapping_idea_change_across_concepts_and_corpora/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.11749](https://arxiv.org/abs/2604.11749)  
 **代码**: [https://github.com/LeoJ-xy/HistLens](https://github.com/LeoJ-xy/HistLens)  

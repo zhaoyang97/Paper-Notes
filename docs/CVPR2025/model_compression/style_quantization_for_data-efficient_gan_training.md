@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/style_quantization_for_data-efficient_gan_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Style Quantization for Data-Efficient GAN Training
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/style_quantization_for_data-efficient_gan_training/](https://papernotes.org/CVPR2025/model_compression/style_quantization_for_data-efficient_gan_training/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.24282](https://arxiv.org/abs/2503.24282)  
 **代码**: 无  

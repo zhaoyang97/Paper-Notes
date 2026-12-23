@@ -12,8 +12,12 @@ tags:
   - "Feature Grid"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/refine_now_query_fast_a_decoupled_refinement_paradigm_for_implicit_neural_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refine Now, Query Fast: A Decoupled Refinement Paradigm for Implicit Neural Fields
 
+**网页版**: [https://papernotes.org/ICLR2026/others/refine_now_query_fast_a_decoupled_refinement_paradigm_for_implicit_neural_fields/](https://papernotes.org/ICLR2026/others/refine_now_query_fast_a_decoupled_refinement_paradigm_for_implicit_neural_fields/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.15155](https://arxiv.org/abs/2602.15155)  
 **代码**: [GitHub](https://github.com/xtyinzz/DRR-INR)  

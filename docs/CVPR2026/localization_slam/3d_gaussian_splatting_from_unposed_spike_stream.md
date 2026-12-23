@@ -13,8 +13,12 @@ tags:
   - "神经渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/3d_gaussian_splatting_from_unposed_spike_stream/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nope-SGS：从无位姿脉冲流重建 3D 高斯
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/3d_gaussian_splatting_from_unposed_spike_stream/](https://papernotes.org/CVPR2026/localization_slam/3d_gaussian_splatting_from_unposed_spike_stream/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_3D_Gaussian_Splatting_from_Unposed_Spike_Stream_CVPR_2026_paper.html)  
 **代码**: 待确认  

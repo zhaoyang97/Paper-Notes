@@ -13,8 +13,12 @@ tags:
   - "MMCoIR基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/codemmr_bridging_natural_language_code_and_image_for_unified_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeMMR: Bridging Natural Language, Code, and Image for Unified Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/codemmr_bridging_natural_language_code_and_image_for_unified_retrieval/](https://papernotes.org/CVPR2026/multimodal_vlm/codemmr_bridging_natural_language_code_and_image_for_unified_retrieval/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Geng_CodeMMR_Bridging_Natural_Language_Code_and_Image_for_Unified_Retrieval_CVPR_2026_paper.html)  
 **代码**: 未提供（论文未给出公开仓库链接）  

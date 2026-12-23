@@ -12,8 +12,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/dance_across_shifts_forward-facilitation_continual_test-time_adaptation_through_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dance Across Shifts: Forward-Facilitation Continual Test-Time Adaptation through Dynamic Style Bridging
 
+**网页版**: [https://papernotes.org/CVPR2026/others/dance_across_shifts_forward-facilitation_continual_test-time_adaptation_through_/](https://papernotes.org/CVPR2026/others/dance_across_shifts_forward-facilitation_continual_test-time_adaptation_through_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.18608](https://arxiv.org/abs/2605.18608)  
 **代码**: https://github.com/z1358/DAS (有)  

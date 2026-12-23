@@ -13,8 +13,12 @@ tags:
   - "自适应推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/aligning_language_models_with_real-time_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Language Models with Real-time Knowledge Editing
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/aligning_language_models_with_real-time_knowledge_editing/](https://papernotes.org/ACL2026/llm_nlp/aligning_language_models_with_real-time_knowledge_editing/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.01302](https://arxiv.org/abs/2508.01302)  
 **代码**: [GitHub](https://github.com/JamyDon/CRAFT-KEDAS)  

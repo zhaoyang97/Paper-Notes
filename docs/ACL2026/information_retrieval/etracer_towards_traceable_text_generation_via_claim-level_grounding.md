@@ -13,8 +13,12 @@ tags:
   - "引用粒度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/etracer_towards_traceable_text_generation_via_claim-level_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # eTracer: Towards Traceable Text Generation via Claim-Level Grounding
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/etracer_towards_traceable_text_generation_via_claim-level_grounding/](https://papernotes.org/ACL2026/information_retrieval/etracer_towards_traceable_text_generation_via_claim-level_grounding/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.03669](https://arxiv.org/abs/2601.03669)  
 **代码**: https://github.com/chubohao/eTracer  

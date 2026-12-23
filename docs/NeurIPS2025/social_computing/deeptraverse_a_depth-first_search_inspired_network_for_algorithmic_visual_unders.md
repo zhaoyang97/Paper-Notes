@@ -13,8 +13,12 @@ tags:
   - "parameter efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepTraverse: A Depth-First Search Inspired Network for Algorithmic Visual Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders/](https://papernotes.org/NeurIPS2025/social_computing/deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10084](https://arxiv.org/abs/2506.10084)  
 **代码**: 无  

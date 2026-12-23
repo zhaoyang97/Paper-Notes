@@ -13,8 +13,12 @@ tags:
   - "服装对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inverse Virtual Try-On: Generating Multi-Category Product-Style Images from Clothed Individuals
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth/](https://papernotes.org/ICLR2026/human_understanding/inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.21062](https://arxiv.org/abs/2505.21062)
 

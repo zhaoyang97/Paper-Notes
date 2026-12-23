@@ -13,8 +13,12 @@ tags:
   - "因果探针"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/more_than_meets_the_eye_uncovering_the_reasoning-planning_disconnect_in_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Than Meets the Eye? Uncovering the Reasoning-Planning Disconnect in Training Vision-Language Driving Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/more_than_meets_the_eye_uncovering_the_reasoning-planning_disconnect_in_training/](https://papernotes.org/NeurIPS2026/vlm_reasoning/more_than_meets_the_eye_uncovering_the_reasoning-planning_disconnect_in_training/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.04532](https://arxiv.org/abs/2510.04532)  
 **领域**: 多模态推理  

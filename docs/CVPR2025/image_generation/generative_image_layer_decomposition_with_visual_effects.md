@@ -13,8 +13,12 @@ tags:
   - "图像合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/generative_image_layer_decomposition_with_visual_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Image Layer Decomposition with Visual Effects
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/generative_image_layer_decomposition_with_visual_effects/](https://papernotes.org/CVPR2025/image_generation/generative_image_layer_decomposition_with_visual_effects/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17864](https://arxiv.org/abs/2411.17864)  
 **代码**: [https://rayjryang.github.io/LayerDecomp](https://rayjryang.github.io/LayerDecomp) (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "多源分离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/cinematic_audio_source_separation_using_visual_cues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cinematic Audio Source Separation Using Visual Cues
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/cinematic_audio_source_separation_using_visual_cues/](https://papernotes.org/CVPR2026/image_generation/cinematic_audio_source_separation_using_visual_cues/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26113](https://arxiv.org/abs/2603.26113)  
 **代码**: [项目页](https://cass-flowmatching.github.io)  

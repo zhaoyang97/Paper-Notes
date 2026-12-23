@@ -13,8 +13,12 @@ tags:
   - "多轨迹条件生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/syncsde_a_probabilistic_framework_for_diffusion_synchronization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SyncSDE: A Probabilistic Framework for Diffusion Synchronization
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/syncsde_a_probabilistic_framework_for_diffusion_synchronization/](https://papernotes.org/CVPR2025/image_generation/syncsde_a_probabilistic_framework_for_diffusion_synchronization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21555](https://arxiv.org/abs/2503.21555)  
 **代码**: 无  

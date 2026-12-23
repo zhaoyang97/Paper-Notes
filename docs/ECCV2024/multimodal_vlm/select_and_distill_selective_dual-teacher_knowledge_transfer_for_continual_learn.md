@@ -13,8 +13,12 @@ tags:
   - "零样本迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Select and Distill: Selective Dual-Teacher Knowledge Transfer for Continual Learning on Vision-Language Models
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/](https://papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.09296](https://arxiv.org/abs/2403.09296)  
 **代码**: [项目页面](https://chuyu.org/research/snd)  

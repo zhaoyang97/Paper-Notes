@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/understanding_generalization_and_forgetting_in_in-context_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 理解上下文连续学习中的泛化与遗忘
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/understanding_generalization_and_forgetting_in_in-context_continual_learning/](https://papernotes.org/ICML2026/llm_safety/understanding_generalization_and_forgetting_in_in-context_continual_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28705](https://arxiv.org/abs/2605.28705)  
 **代码**: 待确认  

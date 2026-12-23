@@ -13,8 +13,12 @@ tags:
   - "自生成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/marge_improving_math_reasoning_for_llms_with_guided_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARGE: Improving Math Reasoning for LLMs with Guided Exploration
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/marge_improving_math_reasoning_for_llms_with_guided_exploration/](https://papernotes.org/ICML2025/llm_reasoning/marge_improving_math_reasoning_for_llms_with_guided_exploration/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.12500](https://arxiv.org/abs/2505.12500)  
 **代码**: [https://github.com/georgao35/MARGE](https://github.com/georgao35/MARGE)  

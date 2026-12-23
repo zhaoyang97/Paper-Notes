@@ -13,8 +13,12 @@ tags:
   - "分层推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/actions_as_language_fine-tuning_vlms_into_vlas_without_catastrophic_forgetting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Actions as Language: Fine-Tuning VLMs into VLAs Without Catastrophic Forgetting
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/actions_as_language_fine-tuning_vlms_into_vlas_without_catastrophic_forgetting/](https://papernotes.org/ICLR2026/robotics/actions_as_language_fine-tuning_vlms_into_vlas_without_catastrophic_forgetting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sFO9d6XSlf](https://openreview.net/forum?id=sFO9d6XSlf)  
 **代码**: 无  

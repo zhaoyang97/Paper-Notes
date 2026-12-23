@@ -13,8 +13,12 @@ tags:
   - "扰动测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/engibench_a_benchmark_for_evaluating_large_language_models_on_engineering_proble/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EngiBench: A Benchmark for Evaluating Large Language Models on Engineering Problem Solving
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/engibench_a_benchmark_for_evaluating_large_language_models_on_engineering_proble/](https://papernotes.org/ACL2026/llm_evaluation/engibench_a_benchmark_for_evaluating_large_language_models_on_engineering_proble/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.17677](https://arxiv.org/abs/2509.17677)  
 **代码**: https://github.com/AI4Engi/EngiBench  

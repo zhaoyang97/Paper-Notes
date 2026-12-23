@@ -13,8 +13,12 @@ tags:
   - "水印可检测性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Watermark: A Selective Watermarking Framework for Large Language Models via Multi-Objective Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/](https://papernotes.org/NeurIPS2025/llm_safety/learning_to_watermark_a_selective_watermarking_framework_for_large_language_mode/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.15976](https://arxiv.org/abs/2510.15976)  
 **代码**: [https://github.com/fattyray/learning-to-watermark](https://github.com/fattyray/learning-to-watermark)  

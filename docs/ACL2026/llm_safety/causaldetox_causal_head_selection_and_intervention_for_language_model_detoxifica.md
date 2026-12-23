@@ -13,8 +13,12 @@ tags:
   - "PNS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/causaldetox_causal_head_selection_and_intervention_for_language_model_detoxifica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CausalDetox: Causal Head Selection and Intervention for Language Model Detoxification
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/causaldetox_causal_head_selection_and_intervention_for_language_model_detoxifica/](https://papernotes.org/ACL2026/llm_safety/causaldetox_causal_head_selection_and_intervention_for_language_model_detoxifica/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.14602](https://arxiv.org/abs/2604.14602)  
 **代码**: 无  

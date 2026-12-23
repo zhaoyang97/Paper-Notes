@@ -13,8 +13,12 @@ tags:
   - "推理时优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/aligning_generative_music_ai_with_human_preferences_methods_and_challenges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Generative Music AI with Human Preferences: Methods and Challenges
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/aligning_generative_music_ai_with_human_preferences_methods_and_challenges/](https://papernotes.org/AAAI2026/audio_speech/aligning_generative_music_ai_with_human_preferences_methods_and_challenges/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.15038](https://arxiv.org/abs/2511.15038)  
 **代码**: 无  

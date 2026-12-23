@@ -13,8 +13,12 @@ tags:
   - "survey"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/recent_advances_in_speech_language_models_a_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recent Advances in Speech Language Models: A Survey
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/recent_advances_in_speech_language_models_a_survey/](https://papernotes.org/ACL2025/llm_nlp/recent_advances_in_speech_language_models_a_survey/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.03751](https://arxiv.org/abs/2410.03751)  
 **代码**: [GitHub](https://github.com/dreamtheater123/Awesome-SpeechLM-Survey)  

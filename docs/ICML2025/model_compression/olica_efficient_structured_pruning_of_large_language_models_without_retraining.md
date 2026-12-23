@@ -15,8 +15,12 @@ tags:
   - "SVD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/olica_efficient_structured_pruning_of_large_language_models_without_retraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Olica: Efficient Structured Pruning of Large Language Models without Retraining
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/olica_efficient_structured_pruning_of_large_language_models_without_retraining/](https://papernotes.org/ICML2025/model_compression/olica_efficient_structured_pruning_of_large_language_models_without_retraining/)  
 **会议**: ICML2025  
 **arXiv**: [2506.08436](https://arxiv.org/abs/2506.08436)  
 **代码**: [BetterTMrR/LLM-Olica](https://github.com/BetterTMrR/LLM-Olica)  

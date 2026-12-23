@@ -12,8 +12,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/cross-modal_identity_mapping_minimizing_information_loss_in_modality_conversion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-modal Identity Mapping: Minimizing Information Loss in Modality Conversion via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/cross-modal_identity_mapping_minimizing_information_loss_in_modality_conversion_/](https://papernotes.org/CVPR2026/reinforcement_learning/cross-modal_identity_mapping_minimizing_information_loss_in_modality_conversion_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01696](https://arxiv.org/abs/2603.01696)  
 **代码**: 待发布（论文接收后公开）  

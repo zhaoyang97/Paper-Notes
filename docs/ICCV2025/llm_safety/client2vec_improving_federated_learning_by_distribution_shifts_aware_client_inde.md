@@ -13,8 +13,12 @@ tags:
   - "非IID数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Client2Vec: Improving Federated Learning by Distribution Shifts Aware Client Indexing
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/](https://papernotes.org/ICCV2025/llm_safety/client2vec_improving_federated_learning_by_distribution_shifts_aware_client_inde/)  
 **会议**: ICCV 2025  
 **arXiv**: [2405.16233](https://arxiv.org/abs/2405.16233)  
 **代码**: [https://github.com/LINs-lab/client2vec](https://github.com/LINs-lab/client2vec)  

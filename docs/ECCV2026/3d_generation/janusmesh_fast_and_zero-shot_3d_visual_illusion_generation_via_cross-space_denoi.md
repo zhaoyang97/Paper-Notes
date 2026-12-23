@@ -13,8 +13,12 @@ tags:
   - "视角约束纹理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/janusmesh_fast_and_zero-shot_3d_visual_illusion_generation_via_cross-space_denoi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JanusMesh: Fast and Zero-Shot 3D Visual Illusion Generation via Cross-Space Denoising
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/janusmesh_fast_and_zero-shot_3d_visual_illusion_generation_via_cross-space_denoi/](https://papernotes.org/ECCV2026/3d_generation/janusmesh_fast_and_zero-shot_3d_visual_illusion_generation_via_cross-space_denoi/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.20563](https://arxiv.org/abs/2606.20563)  
 **项目页面**: https://siang1105.github.io/JanusMesh.github.io/  

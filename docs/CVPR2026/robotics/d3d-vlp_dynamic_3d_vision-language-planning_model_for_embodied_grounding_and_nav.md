@@ -13,8 +13,12 @@ tags:
   - "碎片化监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/d3d-vlp_dynamic_3d_vision-language-planning_model_for_embodied_grounding_and_nav/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D3D-VLP: Dynamic 3D Vision-Language-Planning Model for Embodied Grounding and Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/d3d-vlp_dynamic_3d_vision-language-planning_model_for_embodied_grounding_and_nav/](https://papernotes.org/CVPR2026/robotics/d3d-vlp_dynamic_3d_vision-language-planning_model_for_embodied_grounding_and_nav/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_D3D-VLP_Dynamic_3D_Vision-Language-Planning_Model_for_Embodied_Grounding_and_Navigation_CVPR_2026_paper.html)  
 **代码**: https://github.com/MrZihan/D3D-VLP (有)  

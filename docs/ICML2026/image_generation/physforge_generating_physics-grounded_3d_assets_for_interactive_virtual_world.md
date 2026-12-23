@@ -13,8 +13,12 @@ tags:
   - "可交互资产"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/physforge_generating_physics-grounded_3d_assets_for_interactive_virtual_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysForge: Generating Physics-Grounded 3D Assets for Interactive Virtual World
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/physforge_generating_physics-grounded_3d_assets_for_interactive_virtual_world/](https://papernotes.org/ICML2026/image_generation/physforge_generating_physics-grounded_3d_assets_for_interactive_virtual_world/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05163](https://arxiv.org/abs/2605.05163)  
 **代码**: [hku-mmlab.github.io/PhysForge](https://hku-mmlab.github.io/PhysForge/)  

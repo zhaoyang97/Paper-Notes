@@ -13,8 +13,12 @@ tags:
   - "语义编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/omgtex_one-stage_multi-style_facial_texture_reconstruction_without_geometry_guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMGTex: One-stage Multi-style Facial Texture Reconstruction without Geometry Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/omgtex_one-stage_multi-style_facial_texture_reconstruction_without_geometry_guid/](https://papernotes.org/CVPR2026/human_understanding/omgtex_one-stage_multi-style_facial_texture_reconstruction_without_geometry_guid/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.25778](https://arxiv.org/abs/2605.25778)  
 **代码**: https://github.com/xxx (待发布)  

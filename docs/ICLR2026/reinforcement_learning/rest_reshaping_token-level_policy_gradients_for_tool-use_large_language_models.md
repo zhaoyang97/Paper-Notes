@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rest_reshaping_token-level_policy_gradients_for_tool-use_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResT: Reshaping Token-Level Policy Gradients for Tool-Use Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rest_reshaping_token-level_policy_gradients_for_tool-use_large_language_models/](https://papernotes.org/ICLR2026/reinforcement_learning/rest_reshaping_token-level_policy_gradients_for_tool-use_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gNZlaKRWki](https://openreview.net/forum?id=gNZlaKRWki)  
 **代码**: https://github.com/1229095296/ResT_Tool_use_LLM  

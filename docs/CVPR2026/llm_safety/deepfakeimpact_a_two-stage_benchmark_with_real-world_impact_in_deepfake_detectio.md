@@ -13,8 +13,12 @@ tags:
   - "代价敏感学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepfakeImpact: A Two-Stage Benchmark with Real-World Impact in Deepfake Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/](https://papernotes.org/CVPR2026/llm_safety/deepfakeimpact_a_two-stage_benchmark_with_real-world_impact_in_deepfake_detectio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_DeepfakeImpact_A_Two-Stage_Benchmark_with_Real-World_Impact_in_Deepfake_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/explorerZH/DeepfakeImpact-Stage1 (有，Stage I)  

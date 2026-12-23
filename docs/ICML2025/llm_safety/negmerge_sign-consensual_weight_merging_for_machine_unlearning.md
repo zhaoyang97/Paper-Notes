@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/negmerge_sign-consensual_weight_merging_for_machine_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NegMerge: Sign-Consensual Weight Merging for Machine Unlearning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/negmerge_sign-consensual_weight_merging_for_machine_unlearning/](https://papernotes.org/ICML2025/llm_safety/negmerge_sign-consensual_weight_merging_for_machine_unlearning/)  
 **会议**: ICML2025  
 **arXiv**: [2410.05583](https://arxiv.org/abs/2410.05583)  
 **代码**: [naver-ai/negmerge](https://github.com/naver-ai/negmerge)  

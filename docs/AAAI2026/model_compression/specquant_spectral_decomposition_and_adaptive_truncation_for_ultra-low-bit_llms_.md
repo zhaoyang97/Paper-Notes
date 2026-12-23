@@ -13,8 +13,12 @@ tags:
   - "傅里叶截断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/specquant_spectral_decomposition_and_adaptive_truncation_for_ultra-low-bit_llms_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpecQuant: Spectral Decomposition and Adaptive Truncation for Ultra-Low-Bit LLMs Quantization
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/specquant_spectral_decomposition_and_adaptive_truncation_for_ultra-low-bit_llms_/](https://papernotes.org/AAAI2026/model_compression/specquant_spectral_decomposition_and_adaptive_truncation_for_ultra-low-bit_llms_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11663](https://arxiv.org/abs/2511.11663)  
 **代码**: 无  

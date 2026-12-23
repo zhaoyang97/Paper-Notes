@@ -13,8 +13,12 @@ tags:
   - "无训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/feat_fashion_editing_and_try-on_from_any_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FEAT: Fashion Editing and Try-On from Any Design
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/feat_fashion_editing_and_try-on_from_any_design/](https://papernotes.org/CVPR2026/image_generation/feat_fashion_editing_and_try-on_from_any_design/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kwon_FEAT_Fashion_Editing_and_Try-On_from_Any_Design_CVPR_2026_paper.html)  
 **代码**: 作者声明公开（含代码、生成结果与新数据集），具体仓库地址待确认 ⚠️  

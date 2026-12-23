@@ -13,8 +13,12 @@ tags:
   - "三元组生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/collm_a_large_language_model_for_composed_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLLM: A Large Language Model for Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/collm_a_large_language_model_for_composed_image_retrieval/](https://papernotes.org/CVPR2025/multimodal_vlm/collm_a_large_language_model_for_composed_image_retrieval/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19910](https://arxiv.org/abs/2503.19910)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "检索增强生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/a_survey_on_mllm-based_visually_rich_document_understanding_methods_challenges_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey on MLLM-based Visually Rich Document Understanding: Methods, Challenges, and Emerging Trends
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/a_survey_on_mllm-based_visually_rich_document_understanding_methods_challenges_a/](https://papernotes.org/ACL2026/multimodal_vlm/a_survey_on_mllm-based_visually_rich_document_understanding_methods_challenges_a/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2507.09861](https://arxiv.org/abs/2507.09861)  
 **代码**: 无  

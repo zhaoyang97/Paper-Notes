@@ -13,8 +13,12 @@ tags:
   - "视觉语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/pathology-knowledge_enhanced_multi-instance_prompt_learning_for_few-shot_whole_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pathology-knowledge Enhanced Multi-instance Prompt Learning for Few-shot Whole Slide Image Classification
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/pathology-knowledge_enhanced_multi-instance_prompt_learning_for_few-shot_whole_s/](https://papernotes.org/ECCV2024/medical_imaging/pathology-knowledge_enhanced_multi-instance_prompt_learning_for_few-shot_whole_s/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10814](https://arxiv.org/abs/2407.10814)  
 **代码**: 无  

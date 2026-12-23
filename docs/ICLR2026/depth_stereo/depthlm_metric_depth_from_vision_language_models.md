@@ -13,8 +13,12 @@ tags:
   - "3D理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/depthlm_metric_depth_from_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DepthLM: Metric Depth from Vision Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/depthlm_metric_depth_from_vision_language_models/](https://papernotes.org/ICLR2026/depth_stereo/depthlm_metric_depth_from_vision_language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ObFVZGnSFN](https://openreview.net/forum?id=ObFVZGnSFN)  
 **代码**: https://github.com/facebookresearch/DepthLM_Official  

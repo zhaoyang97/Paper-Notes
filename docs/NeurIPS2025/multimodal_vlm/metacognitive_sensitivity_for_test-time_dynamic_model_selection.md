@@ -13,8 +13,12 @@ tags:
   - "signal detection theory"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/metacognitive_sensitivity_for_test-time_dynamic_model_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metacognitive Sensitivity for Test-Time Dynamic Model Selection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/metacognitive_sensitivity_for_test-time_dynamic_model_selection/](https://papernotes.org/NeurIPS2025/multimodal_vlm/metacognitive_sensitivity_for_test-time_dynamic_model_selection/)  
 **会议**: NeurIPS 2025 (CogInterp Workshop)  
 **arXiv**: [2512.10451](https://arxiv.org/abs/2512.10451)  
 **代码**: 待确认  

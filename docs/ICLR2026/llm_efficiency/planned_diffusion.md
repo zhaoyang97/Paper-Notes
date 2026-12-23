@@ -13,8 +13,12 @@ tags:
   - "质量-延迟权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/planned_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Planned Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/planned_diffusion/](https://papernotes.org/ICLR2026/llm_efficiency/planned_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wZN8debH4W](https://openreview.net/forum?id=wZN8debH4W)  
 **代码**: 待确认  

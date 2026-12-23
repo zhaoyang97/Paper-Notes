@@ -12,8 +12,12 @@ tags:
   - "LLM 集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/social_computing/mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIND: Multi-Rationale Integrated Discriminative Reasoning Framework for Multi-Modal Fake News
 
+**网页版**: [https://papernotes.org/ICML2026/social_computing/mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod/](https://papernotes.org/ICML2026/social_computing/mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29117](https://arxiv.org/abs/2605.29117)  
 **代码**: 待确认  

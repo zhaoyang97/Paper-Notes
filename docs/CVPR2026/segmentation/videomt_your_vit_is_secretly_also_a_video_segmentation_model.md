@@ -15,8 +15,12 @@ tags:
   - "DINOv2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/videomt_your_vit_is_secretly_also_a_video_segmentation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VidEoMT: Your ViT is Secretly Also a Video Segmentation Model
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/videomt_your_vit_is_secretly_also_a_video_segmentation_model/](https://papernotes.org/CVPR2026/segmentation/videomt_your_vit_is_secretly_also_a_video_segmentation_model/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.17807](https://arxiv.org/abs/2602.17807)  
 **代码**: [tue-mps.org/videomt](https://www.tue-mps.org/videomt/)  

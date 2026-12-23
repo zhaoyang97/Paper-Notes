@@ -13,8 +13,12 @@ tags:
   - "线性回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/robust_estimation_under_heterogeneous_corruption_rates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Estimation Under Heterogeneous Corruption Rates
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/robust_estimation_under_heterogeneous_corruption_rates/](https://papernotes.org/NeurIPS2025/optimization/robust_estimation_under_heterogeneous_corruption_rates/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.15051](https://arxiv.org/abs/2508.15051)  
 **代码**: 暂无  

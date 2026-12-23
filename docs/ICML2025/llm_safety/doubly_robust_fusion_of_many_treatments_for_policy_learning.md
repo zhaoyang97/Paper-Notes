@@ -14,8 +14,12 @@ tags:
   - "策略树"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doubly Robust Fusion of Many Treatments for Policy Learning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/](https://papernotes.org/ICML2025/llm_safety/doubly_robust_fusion_of_many_treatments_for_policy_learning/)  
 **会议**: ICML2025  
 **arXiv**: [2505.08092](https://arxiv.org/abs/2505.08092)  
 **代码**: 待确认  

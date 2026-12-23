@@ -13,8 +13,12 @@ tags:
   - "external memory"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/memeic_a_step_toward_continual_and_compositional_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemEIC: A Step Toward Continual and Compositional Knowledge Editing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/memeic_a_step_toward_continual_and_compositional_knowledge_editing/](https://papernotes.org/NeurIPS2025/llm_pretraining/memeic_a_step_toward_continual_and_compositional_knowledge_editing/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2510.25798](https://arxiv.org/abs/2510.25798)  
 **代码**: [MemEIC/MemEIC](https://github.com/MemEIC/MemEIC)  

@@ -12,8 +12,12 @@ tags:
   - "正交基"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/hera_high_effective_rank_adaptation_via_kronecker-structured_bases_for_parameter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HERA: High Effective Rank Adaptation via Kronecker-Structured Bases for Parameter-Efficient Fine-Tuning
 
+**网页版**: [https://papernotes.org/AAAI2027/model_compression/hera_high_effective_rank_adaptation_via_kronecker-structured_bases_for_parameter/](https://papernotes.org/AAAI2027/model_compression/hera_high_effective_rank_adaptation_via_kronecker-structured_bases_for_parameter/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.10249](https://arxiv.org/abs/2612.10249)  
 **领域**: 模型压缩  

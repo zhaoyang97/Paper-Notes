@@ -13,8 +13,12 @@ tags:
   - "点云数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/towards_scalable_spatial_intelligence_via_2d-to-3d_data_lifting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Scalable Spatial Intelligence via 2D-to-3D Data Lifting
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/towards_scalable_spatial_intelligence_via_2d-to-3d_data_lifting/](https://papernotes.org/ICCV2025/3d_reconstruction/towards_scalable_spatial_intelligence_via_2d-to-3d_data_lifting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.18678](https://arxiv.org/abs/2507.18678)  
 **代码**: [Project Page](https://ZhangGongjie.github.io/TowardsSSI-page/)  

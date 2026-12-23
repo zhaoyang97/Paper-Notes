@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/vlogger_multimodal_diffusion_for_embodied_avatar_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLOGGER: Multimodal Diffusion for Embodied Avatar Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/vlogger_multimodal_diffusion_for_embodied_avatar_synthesis/](https://papernotes.org/CVPR2025/image_generation/vlogger_multimodal_diffusion_for_embodied_avatar_synthesis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2403.08764](https://arxiv.org/abs/2403.08764)  
 **代码**: 无（项目页面 [https://enriccorona.github.io/vlogger/](https://enriccorona.github.io/vlogger/)）  

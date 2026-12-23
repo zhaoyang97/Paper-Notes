@@ -13,8 +13,12 @@ tags:
   - "高速场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Robustly Reconstruct Dynamic Scenes from Low-Light Spike Streams
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/](https://papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/)  
 **会议**: ECCV 2024  
 **arXiv**: [2401.10461](https://arxiv.org/abs/2401.10461)  
 **代码**: [GitHub](https://github.com/Acnext/Learning-to-Robustly-Reconstruct-Dynamic-Scenes-from-Low-light-Spike-Streams/)  

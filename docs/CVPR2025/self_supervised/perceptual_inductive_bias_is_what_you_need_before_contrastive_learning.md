@@ -13,8 +13,12 @@ tags:
   - "预预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/perceptual_inductive_bias_is_what_you_need_before_contrastive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perceptual Inductive Bias is What You Need Before Contrastive Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/perceptual_inductive_bias_is_what_you_need_before_contrastive_learning/](https://papernotes.org/CVPR2025/self_supervised/perceptual_inductive_bias_is_what_you_need_before_contrastive_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.01201](https://arxiv.org/abs/2506.01201)  
 **代码**: 无  

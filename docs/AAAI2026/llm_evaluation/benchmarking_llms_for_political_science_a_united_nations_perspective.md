@@ -13,8 +13,12 @@ tags:
   - "外交文本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/benchmarking_llms_for_political_science_a_united_nations_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking LLMs for Political Science: A United Nations Perspective
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/benchmarking_llms_for_political_science_a_united_nations_perspective/](https://papernotes.org/AAAI2026/llm_evaluation/benchmarking_llms_for_political_science_a_united_nations_perspective/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2502.14122](https://arxiv.org/abs/2502.14122)  
 **代码**: [GitHub](https://github.com/yueqingliang1/UNBench)  

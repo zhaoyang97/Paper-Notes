@@ -13,8 +13,12 @@ tags:
   - "多模态评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/ava-bench_atomic_visual_ability_benchmark_for_vision_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVA-Bench: Atomic Visual Ability Benchmark for Vision Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/ava-bench_atomic_visual_ability_benchmark_for_vision_foundation_models/](https://papernotes.org/CVPR2026/multimodal_vlm/ava-bench_atomic_visual_ability_benchmark_for_vision_foundation_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.09082](https://arxiv.org/abs/2506.09082)  
 **代码**: [项目主页](https://zheda-mai.github.io/AVA-Bench/)  

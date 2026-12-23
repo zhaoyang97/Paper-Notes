@@ -13,8 +13,12 @@ tags:
   - "高通量3D成像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/free-running_vs_synchronous_single-photon_lidar_for_high-flux_3d_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free-running vs. Synchronous: Single-Photon Lidar for High-flux 3D Imaging
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/free-running_vs_synchronous_single-photon_lidar_for_high-flux_3d_imaging/](https://papernotes.org/ICCV2025/autonomous_driving/free-running_vs_synchronous_single-photon_lidar_for_high-flux_3d_imaging/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.09386](https://arxiv.org/abs/2507.09386)  
 **代码**: 无  

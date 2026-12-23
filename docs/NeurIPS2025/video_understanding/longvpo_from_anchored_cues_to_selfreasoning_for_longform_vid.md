@@ -13,8 +13,12 @@ tags:
   - "短到长迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/longvpo_from_anchored_cues_to_selfreasoning_for_longform_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongVPO: From Anchored Cues to Self-Reasoning for Long-Form Video Preference Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/longvpo_from_anchored_cues_to_selfreasoning_for_longform_vid/](https://papernotes.org/NeurIPS2025/video_understanding/longvpo_from_anchored_cues_to_selfreasoning_for_longform_vid/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.02341](https://arxiv.org/abs/2602.02341)  
 **代码**: [GitHub](https://github.com/MCG-NJU/LongVPO)  

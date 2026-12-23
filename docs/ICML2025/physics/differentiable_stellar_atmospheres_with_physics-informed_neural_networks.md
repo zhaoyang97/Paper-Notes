@@ -8,8 +8,12 @@ tags:
   - "物理/科学计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/differentiable_stellar_atmospheres_with_physics-informed_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Stellar Atmospheres with Physics-Informed Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2025/physics/differentiable_stellar_atmospheres_with_physics-informed_neural_networks/](https://papernotes.org/ICML2025/physics/differentiable_stellar_atmospheres_with_physics-informed_neural_networks/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.06357](https://arxiv.org/abs/2507.06357)  
 **代码**: 无  

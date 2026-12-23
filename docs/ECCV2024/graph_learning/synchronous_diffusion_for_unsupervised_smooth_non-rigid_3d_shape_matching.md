@@ -13,8 +13,12 @@ tags:
   - "无监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synchronous Diffusion for Unsupervised Smooth Non-Rigid 3D Shape Matching
 
+**网页版**: [https://papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/](https://papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.08244](https://arxiv.org/abs/2407.08244)  
 **代码**: 无  

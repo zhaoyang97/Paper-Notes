@@ -13,8 +13,12 @@ tags:
   - "精确收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/pcm_picard_consistency_model_for_fast_parallel_sampling_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCM: Picard Consistency Model for Fast Parallel Sampling of Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/pcm_picard_consistency_model_for_fast_parallel_sampling_of_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/pcm_picard_consistency_model_for_fast_parallel_sampling_of_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19731](https://arxiv.org/abs/2503.19731)  
 **代码**: 无  

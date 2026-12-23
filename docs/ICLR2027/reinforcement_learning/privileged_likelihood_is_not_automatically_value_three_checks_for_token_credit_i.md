@@ -12,8 +12,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Privileged Likelihood is not Automatically Value: Three Checks for Token Credit in On-Policy Self-Distillation
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/](https://papernotes.org/ICLR2027/reinforcement_learning/privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.09263](https://arxiv.org/abs/2608.09263)  
 **OpenReview**: [https://openreview.net/forum?id=vhGIb7G58i](https://openreview.net/forum?id=vhGIb7G58i)  

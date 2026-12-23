@@ -12,8 +12,12 @@ tags:
   - "开集识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/exposing_mixture_and_annotating_confusion_for_active_universal_test-time_adaptat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exposing Mixture and Annotating Confusion for Active Universal Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/others/exposing_mixture_and_annotating_confusion_for_active_universal_test-time_adaptat/](https://papernotes.org/ICLR2026/others/exposing_mixture_and_annotating_confusion_for_active_universal_test-time_adaptat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=89gxHJkCXk](https://openreview.net/forum?id=89gxHJkCXk)  
 **代码**: 待确认  

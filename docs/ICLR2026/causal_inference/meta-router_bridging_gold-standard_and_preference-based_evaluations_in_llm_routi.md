@@ -14,8 +14,12 @@ tags:
   - "Data Integration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/meta-router_bridging_gold-standard_and_preference-based_evaluations_in_llm_routi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Router: Bridging Gold-standard and Preference-based Evaluations in LLM Routing
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/meta-router_bridging_gold-standard_and_preference-based_evaluations_in_llm_routi/](https://papernotes.org/ICLR2026/causal_inference/meta-router_bridging_gold-standard_and_preference-based_evaluations_in_llm_routi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r0BFucF2dH](https://openreview.net/forum?id=r0BFucF2dH)  
 **代码**: [https://github.com/yichistat/Meta-router](https://github.com/yichistat/Meta-router)  

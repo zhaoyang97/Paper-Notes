@@ -13,8 +13,12 @@ tags:
   - "多答案生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/infigui-g1_advancing_gui_grounding_with_adaptive_exploration_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfiGUI-G1: Advancing GUI Grounding with Adaptive Exploration Policy Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/infigui-g1_advancing_gui_grounding_with_adaptive_exploration_policy_optimization/](https://papernotes.org/AAAI2026/reinforcement_learning/infigui-g1_advancing_gui_grounding_with_adaptive_exploration_policy_optimization/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.05731](https://arxiv.org/abs/2508.05731)  
 **代码**: [github.com/InfiXAI/InfiGUI-G1](https://github.com/InfiXAI/InfiGUI-G1)  

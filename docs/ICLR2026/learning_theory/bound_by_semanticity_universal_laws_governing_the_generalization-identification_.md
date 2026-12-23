@@ -16,8 +16,12 @@ tags:
   - "多目标处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/bound_by_semanticity_universal_laws_governing_the_generalization-identification_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bound by Semanticity: Universal Laws Governing the Generalization-Identification Tradeoff
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/bound_by_semanticity_universal_laws_governing_the_generalization-identification_/](https://papernotes.org/ICLR2026/learning_theory/bound_by_semanticity_universal_laws_governing_the_generalization-identification_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZF0xRAdsuY](https://openreview.net/forum?id=ZF0xRAdsuY)  
 **代码**: [https://github.com/nplresearch/generalization](https://github.com/nplresearch/generalization)  

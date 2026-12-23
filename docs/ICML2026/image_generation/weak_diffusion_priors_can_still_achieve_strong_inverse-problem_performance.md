@@ -13,8 +13,12 @@ tags:
   - "初始噪声优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/weak_diffusion_priors_can_still_achieve_strong_inverse-problem_performance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weak Diffusion Priors Can Still Achieve Strong Inverse-Problem Performance
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/weak_diffusion_priors_can_still_achieve_strong_inverse-problem_performance/](https://papernotes.org/ICML2026/image_generation/weak_diffusion_priors_can_still_achieve_strong_inverse-problem_performance/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2601.22443](https://arxiv.org/abs/2601.22443)  
 **代码**: 待确认  

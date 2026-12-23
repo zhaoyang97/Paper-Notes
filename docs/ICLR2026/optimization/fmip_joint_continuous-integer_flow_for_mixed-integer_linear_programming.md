@@ -13,8 +13,12 @@ tags:
   - "学习型启发式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fmip_joint_continuous-integer_flow_for_mixed-integer_linear_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FMIP: Joint Continuous-Integer Flow for Mixed-Integer Linear Programming
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fmip_joint_continuous-integer_flow_for_mixed-integer_linear_programming/](https://papernotes.org/ICLR2026/optimization/fmip_joint_continuous-integer_flow_for_mixed-integer_linear_programming/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kyvW6S0u3z](https://openreview.net/forum?id=kyvW6S0u3z)  
 **代码**: https://github.com/Lhongpei/FMIP  

@@ -13,8 +13,12 @@ tags:
   - "去鬼影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/afunet_crossiterative_alignmentfusion_synergy_for_hdr_recons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AFUNet: Cross-Iterative Alignment-Fusion Synergy for HDR Reconstruction via Deep Unfolding Paradigm
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/afunet_crossiterative_alignmentfusion_synergy_for_hdr_recons/](https://papernotes.org/ICCV2025/image_restoration/afunet_crossiterative_alignmentfusion_synergy_for_hdr_recons/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23537](https://arxiv.org/abs/2506.23537)  
 **代码**: [https://github.com/eezkni/AFUNet](https://github.com/eezkni/AFUNet)  

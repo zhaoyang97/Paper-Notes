@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/softcfg_uncertainty-guided_stable_guidance_for_visual_autoregressive_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoftCFG: Uncertainty-guided Stable Guidance for Visual Autoregressive Model
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/softcfg_uncertainty-guided_stable_guidance_for_visual_autoregressive_model/](https://papernotes.org/ICLR2026/image_generation/softcfg_uncertainty-guided_stable_guidance_for_visual_autoregressive_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G7tqQ5Upcs](https://openreview.net/forum?id=G7tqQ5Upcs)  
 **代码**: 有（论文称已开源核心代码）  

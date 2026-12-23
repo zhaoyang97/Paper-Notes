@@ -13,8 +13,12 @@ tags:
   - "Beam Search"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/toolprm_fine-grained_inference_scaling_of_structured_outputs_for_function_callin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolPRM: Fine-Grained Inference Scaling of Structured Outputs for Function Calling
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/toolprm_fine-grained_inference_scaling_of_structured_outputs_for_function_callin/](https://papernotes.org/ACL2026/llm_reasoning/toolprm_fine-grained_inference_scaling_of_structured_outputs_for_function_callin/)  
 **会议**: ACL2026  
 **arXiv**: [2510.14703](https://arxiv.org/abs/2510.14703)  
 **代码**: 待确认  

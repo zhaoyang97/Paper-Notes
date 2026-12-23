@@ -13,8 +13,12 @@ tags:
   - "B3IT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/token-efficient_change_detection_in_llm_apis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token-Efficient Change Detection in LLM APIs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/token-efficient_change_detection_in_llm_apis/](https://papernotes.org/ICML2026/llm_nlp/token-efficient_change_detection_in_llm_apis/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.11083](https://arxiv.org/abs/2602.11083)  
 **代码**: https://github.com/timothee-chauvin/token-efficient-change-detection-llm-apis  

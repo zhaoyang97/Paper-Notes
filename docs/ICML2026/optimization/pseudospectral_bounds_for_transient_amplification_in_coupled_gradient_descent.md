@@ -13,8 +13,12 @@ tags:
   - "双时间尺度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/pseudospectral_bounds_for_transient_amplification_in_coupled_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pseudospectral Bounds for Transient Amplification in Coupled Gradient Descent
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/pseudospectral_bounds_for_transient_amplification_in_coupled_gradient_descent/](https://papernotes.org/ICML2026/optimization/pseudospectral_bounds_for_transient_amplification_in_coupled_gradient_descent/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.04031](https://arxiv.org/abs/2606.04031)  
 **代码**: 待确认  

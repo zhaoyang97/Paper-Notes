@@ -13,8 +13,12 @@ tags:
   - "2D 高斯泼溅"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/super-resolving_unseen_hyperspectral_sensors_at_any_scale_via_spatial_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Super-Resolving Unseen Hyperspectral Sensors at Any Scale via Spatial Operators
 
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/super-resolving_unseen_hyperspectral_sensors_at_any_scale_via_spatial_operators/](https://papernotes.org/ICLR2027/image_restoration/super-resolving_unseen_hyperspectral_sensors_at_any_scale_via_spatial_operators/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39926](https://arxiv.org/abs/2609.39926)  
 **OpenReview**: [https://openreview.net/forum?id=7X5bkYR9dA](https://openreview.net/forum?id=7X5bkYR9dA)  

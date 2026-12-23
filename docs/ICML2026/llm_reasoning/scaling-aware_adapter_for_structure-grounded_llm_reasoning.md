@@ -14,8 +14,12 @@ tags:
   - "Q-Former 替代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/scaling-aware_adapter_for_structure-grounded_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling-Aware Adapter for Structure-Grounded LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/scaling-aware_adapter_for_structure-grounded_llm_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/scaling-aware_adapter_for_structure-grounded_llm_reasoning/)  
 **会议**: ICML2026  
 **arXiv**: [2602.02780](https://arxiv.org/abs/2602.02780)  
 **代码**: https://github.com/zihao-jing/Cuttlefish  

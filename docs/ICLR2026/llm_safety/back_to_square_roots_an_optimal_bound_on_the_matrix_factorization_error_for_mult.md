@@ -14,8 +14,12 @@ tags:
   - "optimal error bounds"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/back_to_square_roots_an_optimal_bound_on_the_matrix_factorization_error_for_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Back to Square Roots: An Optimal Bound on the Matrix Factorization Error for Multi-Epoch Differentially Private SGD
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/back_to_square_roots_an_optimal_bound_on_the_matrix_factorization_error_for_mult/](https://papernotes.org/ICLR2026/llm_safety/back_to_square_roots_an_optimal_bound_on_the_matrix_factorization_error_for_mult/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.12128](https://arxiv.org/abs/2505.12128)  
 **代码**: 无（使用 jax-privacy 库进行基线比较）  

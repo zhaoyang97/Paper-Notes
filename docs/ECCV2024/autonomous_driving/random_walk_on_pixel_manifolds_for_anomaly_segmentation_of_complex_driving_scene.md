@@ -12,8 +12,12 @@ tags:
   - "像素嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Walk on Pixel Manifolds for Anomaly Segmentation of Complex Driving Scenes
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/](https://papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/)  
 **会议**: ECCV 2024  
 **arXiv**: 2404.17961 (https://arxiv.org/abs/2404.17961)  
 **代码**: [https://github.com/ZelongZeng/RWPM](https://github.com/ZelongZeng/RWPM)  

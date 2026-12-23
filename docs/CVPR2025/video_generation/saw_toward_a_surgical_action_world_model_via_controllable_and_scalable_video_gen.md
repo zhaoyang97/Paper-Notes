@@ -14,8 +14,12 @@ tags:
   - "surgical simulation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/saw_toward_a_surgical_action_world_model_via_controllable_and_scalable_video_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAW: Toward a Surgical Action World Model via Controllable and Scalable Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/saw_toward_a_surgical_action_world_model_via_controllable_and_scalable_video_gen/](https://papernotes.org/CVPR2025/video_generation/saw_toward_a_surgical_action_world_model_via_controllable_and_scalable_video_gen/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.13024](https://arxiv.org/abs/2603.13024)  
 **代码**: 待确认  

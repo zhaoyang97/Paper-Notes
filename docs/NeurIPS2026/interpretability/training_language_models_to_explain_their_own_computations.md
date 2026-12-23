@@ -13,8 +13,12 @@ tags:
   - "输入消融"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/training_language_models_to_explain_their_own_computations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Language Models to Explain Their Own Computations
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/training_language_models_to_explain_their_own_computations/](https://papernotes.org/NeurIPS2026/interpretability/training_language_models_to_explain_their_own_computations/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.08579](https://arxiv.org/abs/2511.08579)  
 **代码**: [https://github.com/TransluceAI/introspective-interp](https://github.com/TransluceAI/introspective-interp)  

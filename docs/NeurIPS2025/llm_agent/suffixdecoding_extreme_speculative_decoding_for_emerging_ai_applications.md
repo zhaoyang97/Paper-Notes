@@ -13,8 +13,12 @@ tags:
   - "无训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/suffixdecoding_extreme_speculative_decoding_for_emerging_ai_applications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SuffixDecoding: Extreme Speculative Decoding for Emerging AI Applications
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/suffixdecoding_extreme_speculative_decoding_for_emerging_ai_applications/](https://papernotes.org/NeurIPS2025/llm_agent/suffixdecoding_extreme_speculative_decoding_for_emerging_ai_applications/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2411.04975](https://arxiv.org/abs/2411.04975)  
 **代码**: [https://github.com/snowflakedb/ArcticInference](https://github.com/snowflakedb/ArcticInference)  

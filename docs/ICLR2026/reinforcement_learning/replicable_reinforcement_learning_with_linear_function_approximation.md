@@ -13,8 +13,12 @@ tags:
   - "随机舍入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/replicable_reinforcement_learning_with_linear_function_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Replicable Reinforcement Learning with Linear Function Approximation
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/replicable_reinforcement_learning_with_linear_function_approximation/](https://papernotes.org/ICLR2026/reinforcement_learning/replicable_reinforcement_learning_with_linear_function_approximation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ccflf8sqjF](https://openreview.net/forum?id=Ccflf8sqjF)  
 **代码**: 无  

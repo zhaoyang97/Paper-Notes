@@ -13,8 +13,12 @@ tags:
   - "VLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/robocerebra_a_large-scale_benchmark_for_long-horizon_robotic_manipulation_evalua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/robocerebra_a_large-scale_benchmark_for_long-horizon_robotic_manipulation_evalua/](https://papernotes.org/NeurIPS2025/robotics/robocerebra_a_large-scale_benchmark_for_long-horizon_robotic_manipulation_evalua/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06677](https://arxiv.org/abs/2506.06677)  
 **代码**: [robocerebra.github.io](https://robocerebra.github.io)  

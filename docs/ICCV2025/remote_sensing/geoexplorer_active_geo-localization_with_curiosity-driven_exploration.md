@@ -13,8 +13,12 @@ tags:
   - "多模态目标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/geoexplorer_active_geo-localization_with_curiosity-driven_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoExplorer: Active Geo-Localization with Curiosity-Driven Exploration
 
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/geoexplorer_active_geo-localization_with_curiosity-driven_exploration/](https://papernotes.org/ICCV2025/remote_sensing/geoexplorer_active_geo-localization_with_curiosity-driven_exploration/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00152](https://arxiv.org/abs/2508.00152)  
 **代码**: [项目主页](https://limirs.github.io/GeoExplorer/)  

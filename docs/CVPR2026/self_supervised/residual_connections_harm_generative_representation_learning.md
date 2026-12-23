@@ -13,8 +13,12 @@ tags:
   - "有效秩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/residual_connections_harm_generative_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Connections Harm Generative Representation Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/residual_connections_harm_generative_representation_learning/](https://papernotes.org/CVPR2026/self_supervised/residual_connections_harm_generative_representation_learning/)  
 **会议**: CVPR2026  
 **arXiv**: [2404.10947](https://arxiv.org/abs/2404.10947)  
 **代码**: https://github.com/xiao7199/decayed_Identity_shortcuts  

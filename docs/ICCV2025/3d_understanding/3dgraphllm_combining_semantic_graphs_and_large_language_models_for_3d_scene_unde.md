@@ -13,8 +13,12 @@ tags:
   - "语义关系"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/3dgraphllm_combining_semantic_graphs_and_large_language_models_for_3d_scene_unde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DGraphLLM: Combining Semantic Graphs and Large Language Models for 3D Scene Understanding
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/3dgraphllm_combining_semantic_graphs_and_large_language_models_for_3d_scene_unde/](https://papernotes.org/ICCV2025/3d_understanding/3dgraphllm_combining_semantic_graphs_and_large_language_models_for_3d_scene_unde/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.18450](https://arxiv.org/abs/2412.18450)  
 **代码**: [https://github.com/CognitiveAISystems/3DGraphLLM](https://github.com/CognitiveAISystems/3DGraphLLM)  

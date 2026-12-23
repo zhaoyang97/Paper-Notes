@@ -13,8 +13,12 @@ tags:
   - "脑机接口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/heegnet_hyperbolic_embeddings_for_eeg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HEEGNet: Hyperbolic Embeddings for EEG
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/heegnet_hyperbolic_embeddings_for_eeg/](https://papernotes.org/ICLR2026/medical_imaging/heegnet_hyperbolic_embeddings_for_eeg/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.03322](https://arxiv.org/abs/2601.03322)  
 **代码**: [GitHub](https://github.com/fightlesliefigt/HEEGNet)  

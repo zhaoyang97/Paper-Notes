@@ -13,8 +13,12 @@ tags:
   - "速度场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/adaptive_morph-patch_transformer_for_aortic_vessel_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Morph-Patch Transformer for Aortic Vessel Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/adaptive_morph-patch_transformer_for_aortic_vessel_segmentat/](https://papernotes.org/AAAI2026/segmentation/adaptive_morph-patch_transformer_for_aortic_vessel_segmentat/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06897](https://arxiv.org/abs/2511.06897)  
 **代码**: [https://github.com/iCherishxixixi/MPTransformer](https://github.com/iCherishxixixi/MPTransformer)  

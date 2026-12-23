@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/ditask_multi-task_fine-tuning_with_diffeomorphic_transformations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiTASK: Multi-Task Fine-Tuning with Diffeomorphic Transformations
 
+**网页版**: [https://papernotes.org/CVPR2025/physics/ditask_multi-task_fine-tuning_with_diffeomorphic_transformations/](https://papernotes.org/CVPR2025/physics/ditask_multi-task_fine-tuning_with_diffeomorphic_transformations/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.06029](https://arxiv.org/abs/2502.06029)  
 **代码**: 有（见论文）  

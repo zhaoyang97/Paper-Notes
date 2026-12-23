@@ -13,8 +13,12 @@ tags:
   - "特征归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/derivative-free_diffusion_manifold-constrained_gradient_for_unified_xai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Derivative-Free Diffusion Manifold-Constrained Gradient for Unified XAI
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/derivative-free_diffusion_manifold-constrained_gradient_for_unified_xai/](https://papernotes.org/CVPR2025/image_generation/derivative-free_diffusion_manifold-constrained_gradient_for_unified_xai/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15265](https://arxiv.org/abs/2411.15265)  
 **代码**: 无  

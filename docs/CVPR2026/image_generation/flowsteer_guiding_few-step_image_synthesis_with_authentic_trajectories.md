@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flowsteer_guiding_few-step_image_synthesis_with_authentic_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowSteer: Guiding Few-Step Image Synthesis with Authentic Trajectories
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flowsteer_guiding_few-step_image_synthesis_with_authentic_trajectories/](https://papernotes.org/CVPR2026/image_generation/flowsteer_guiding_few-step_image_synthesis_with_authentic_trajectories/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ke_FlowSteer_Guiding_Few-Step_Image_Synthesis_with_Authentic_Trajectories_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_efficiency/token_pruning_in_multimodal_large_language_models_are_we_solving_the_right_probl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token Pruning in Multimodal Large Language Models: Are We Solving the Right Problem?
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_efficiency/token_pruning_in_multimodal_large_language_models_are_we_solving_the_right_probl/](https://papernotes.org/ACL2025/vlm_efficiency/token_pruning_in_multimodal_large_language_models_are_we_solving_the_right_probl/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11501](https://arxiv.org/abs/2502.11501)  
 **作者**: Zichen Wen, Yifeng Gao (SJTU), Weijia Li (中山大学), Conghui He (上海AI Lab), Linfeng Zhang (SJTU)

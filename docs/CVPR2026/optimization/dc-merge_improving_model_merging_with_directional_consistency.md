@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/dc-merge_improving_model_merging_with_directional_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DC-Merge: Improving Model Merging with Directional Consistency
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/dc-merge_improving_model_merging_with_directional_consistency/](https://papernotes.org/CVPR2026/optimization/dc-merge_improving_model_merging_with_directional_consistency/)  
 **会议**: CVPR 2026 (Main Track)  
 **arXiv**: [2603.06242](https://arxiv.org/abs/2603.06242)  
 **代码**: [https://github.com/Tobeginwith/DC-Merge](https://github.com/Tobeginwith/DC-Merge)  

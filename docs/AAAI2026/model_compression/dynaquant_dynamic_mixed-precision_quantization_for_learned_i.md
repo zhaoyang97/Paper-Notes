@@ -13,8 +13,12 @@ tags:
   - "学习图像压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/dynaquant_dynamic_mixed-precision_quantization_for_learned_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynaQuant: Dynamic Mixed-Precision Quantization for Learned Image Compression
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/dynaquant_dynamic_mixed-precision_quantization_for_learned_i/](https://papernotes.org/AAAI2026/model_compression/dynaquant_dynamic_mixed-precision_quantization_for_learned_i/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07903](https://arxiv.org/abs/2511.07903)  
 **代码**: [https://github.com/baoyu2020/DynaQuant](https://github.com/baoyu2020/DynaQuant)  

@@ -13,8 +13,12 @@ tags:
   - "遗忘问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/tic-lm_a_web-scale_benchmark_for_time-continual_llm_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TiC-LM: A Web-Scale Benchmark for Time-Continual LLM Pretraining
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/tic-lm_a_web-scale_benchmark_for_time-continual_llm_pretraining/](https://papernotes.org/ACL2025/llm_evaluation/tic-lm_a_web-scale_benchmark_for_time-continual_llm_pretraining/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.02107](https://arxiv.org/abs/2504.02107)  
 **代码**: [GitHub](https://github.com/apple/ml-tic-lm)  

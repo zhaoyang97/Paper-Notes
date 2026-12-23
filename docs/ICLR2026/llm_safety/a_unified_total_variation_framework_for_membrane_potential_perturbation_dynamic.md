@@ -13,8 +13,12 @@ tags:
   - "Coarea Formula"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Total Variation Framework for Membrane Potential Perturbation Dynamic
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/](https://papernotes.org/ICLR2026/llm_safety/a_unified_total_variation_framework_for_membrane_potential_perturbation_dynamic/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LDo9numrx6](https://openreview.net/forum?id=LDo9numrx6)  
 **代码**: [https://github.com/laizhr/MPPD-TV](https://github.com/laizhr/MPPD-TV)  

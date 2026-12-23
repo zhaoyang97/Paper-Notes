@@ -13,8 +13,12 @@ tags:
   - "动名词解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/prototypical_action_reasoning_facilitated_by_vision-language_alignment_for_egoce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prototypical Action Reasoning Facilitated by Vision-Language Alignment for Egocentric Action Anticipation
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/prototypical_action_reasoning_facilitated_by_vision-language_alignment_for_egoce/](https://papernotes.org/CVPR2026/vlm_reasoning/prototypical_action_reasoning_facilitated_by_vision-language_alignment_for_egoce/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_Prototypical_Action_Reasoning_Facilitated_by_Vision-Language_Alignment_for_Egocentric_Action_CVPR_2026_paper.html)  
 **代码**: 待确认  

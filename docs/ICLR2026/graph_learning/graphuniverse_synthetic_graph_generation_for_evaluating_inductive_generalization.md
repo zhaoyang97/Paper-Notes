@@ -13,8 +13,12 @@ tags:
   - "distribution shift"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphUniverse: Synthetic Graph Generation for Evaluating Inductive Generalization
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization/](https://papernotes.org/ICLR2026/graph_learning/graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.21097](https://arxiv.org/abs/2509.21097)  
 **代码**: [GitHub](https://github.com/LouisVanLangendonck/GraphUniverse)  

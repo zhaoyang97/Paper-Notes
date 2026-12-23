@@ -13,8 +13,12 @@ tags:
   - "协同推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/hypergraph-state_collaborative_reasoning_for_multi-object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hypergraph-State Collaborative Reasoning for Multi-Object Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/hypergraph-state_collaborative_reasoning_for_multi-object_tracking/](https://papernotes.org/CVPR2026/video_understanding/hypergraph-state_collaborative_reasoning_for_multi-object_tracking/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_Hypergraph-State_Collaborative_Reasoning_for_Multi-Object_Tracking_CVPR_2026_paper.html)  
 **代码**: https://github.com/SkyeSong38/HyperMOT （有）  

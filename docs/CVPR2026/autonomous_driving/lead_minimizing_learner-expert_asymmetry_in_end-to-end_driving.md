@@ -13,8 +13,12 @@ tags:
   - "闭环评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/lead_minimizing_learner-expert_asymmetry_in_end-to-end_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEAD: Minimizing Learner-Expert Asymmetry in End-to-End Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/lead_minimizing_learner-expert_asymmetry_in_end-to-end_driving/](https://papernotes.org/CVPR2026/autonomous_driving/lead_minimizing_learner-expert_asymmetry_in_end-to-end_driving/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.20563](https://arxiv.org/abs/2512.20563)  
 **代码**: https://github.com/kesai-labs/lead (有)  

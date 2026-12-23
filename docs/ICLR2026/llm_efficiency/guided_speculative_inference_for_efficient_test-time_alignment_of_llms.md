@@ -13,8 +13,12 @@ tags:
   - "分布保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/guided_speculative_inference_for_efficient_test-time_alignment_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guided Speculative Inference for Efficient Test-Time Alignment of LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/guided_speculative_inference_for_efficient_test-time_alignment_of_llms/](https://papernotes.org/ICLR2026/llm_efficiency/guided_speculative_inference_for_efficient_test-time_alignment_of_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=miNzDqDENd](https://openreview.net/forum?id=miNzDqDENd)  
 **代码**: https://github.com/j-geuter/GSI  

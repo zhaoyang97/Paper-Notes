@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/from_verifiable_dot_to_reward_chain_harnessing_verifiable_reference-based_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Verifiable Dot to Reward Chain: Harnessing Verifiable Reference-based Rewards for RL of Open-ended Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/from_verifiable_dot_to_reward_chain_harnessing_verifiable_reference-based_reward/](https://papernotes.org/ICLR2026/reinforcement_learning/from_verifiable_dot_to_reward_chain_harnessing_verifiable_reference-based_reward/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.18533](https://arxiv.org/abs/2601.18533)  
 **代码**: [https://github.com/YJiangcm/RLVRR](https://github.com/YJiangcm/RLVRR)  

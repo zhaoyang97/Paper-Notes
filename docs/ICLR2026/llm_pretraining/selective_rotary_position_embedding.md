@@ -13,8 +13,12 @@ tags:
   - "复数循环"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/selective_rotary_position_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selective Rotary Position Embedding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/selective_rotary_position_embedding/](https://papernotes.org/ICLR2026/llm_pretraining/selective_rotary_position_embedding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AQo1SEElNb](https://openreview.net/forum?id=AQo1SEElNb)  
 **代码**: 有（论文开源，集成进 flash-linear-attention）  

@@ -13,8 +13,12 @@ tags:
   - "最优传输路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/area_attribute_extraction_and_aggregation_for_clip-based_class-incremental_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AREA: Attribute Extraction and Aggregation for CLIP-Based Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/area_attribute_extraction_and_aggregation_for_clip-based_class-incremental_learn/](https://papernotes.org/ICML2026/model_compression/area_attribute_extraction_and_aggregation_for_clip-based_class-incremental_learn/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28809](https://arxiv.org/abs/2605.28809)  
 **代码**: https://github.com/LAMDA-CL/ICML2026-AREA  

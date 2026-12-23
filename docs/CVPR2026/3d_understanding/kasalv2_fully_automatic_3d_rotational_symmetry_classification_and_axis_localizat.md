@@ -13,8 +13,12 @@ tags:
   - "无参考分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/kasalv2_fully_automatic_3d_rotational_symmetry_classification_and_axis_localizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KASALv2: Fully Automatic 3D Rotational Symmetry Classification and Axis Localization
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/kasalv2_fully_automatic_3d_rotational_symmetry_classification_and_axis_localizat/](https://papernotes.org/CVPR2026/3d_understanding/kasalv2_fully_automatic_3d_rotational_symmetry_classification_and_axis_localizat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_KASALv2_Fully_Automatic_3D_Rotational_Symmetry_Classification_and_Axis_Localization_CVPR_2026_paper.html)  
 **代码**: https://github.com/WangYuLin-SEU/KASAL  

@@ -13,8 +13,12 @@ tags:
   - "材质解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/flashtex_fast_relightable_mesh_texturing_with_lightcontrolnet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashTex: Fast Relightable Mesh Texturing with LightControlNet
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/flashtex_fast_relightable_mesh_texturing_with_lightcontrolnet/](https://papernotes.org/ECCV2024/3d_generation/flashtex_fast_relightable_mesh_texturing_with_lightcontrolnet/)  
 **会议**: ECCV 2024  
 **arXiv**: [2402.13251](https://arxiv.org/abs/2402.13251)  
 **代码**: 无公开代码  

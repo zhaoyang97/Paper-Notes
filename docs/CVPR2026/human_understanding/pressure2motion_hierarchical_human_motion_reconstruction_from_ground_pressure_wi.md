@@ -13,8 +13,12 @@ tags:
   - "ControlNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/pressure2motion_hierarchical_human_motion_reconstruction_from_ground_pressure_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pressure2Motion: Hierarchical Human Motion Reconstruction from Ground Pressure with Text Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/pressure2motion_hierarchical_human_motion_reconstruction_from_ground_pressure_wi/](https://papernotes.org/CVPR2026/human_understanding/pressure2motion_hierarchical_human_motion_reconstruction_from_ground_pressure_wi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Pressure2Motion_Hierarchical_Human_Motion_Reconstruction_from_Ground_Pressure_with_Text_CVPR_2026_paper.html)  
 **代码**: 无（论文称发表后公开）  

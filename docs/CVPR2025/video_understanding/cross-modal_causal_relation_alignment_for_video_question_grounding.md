@@ -13,8 +13,12 @@ tags:
   - "前门干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/cross-modal_causal_relation_alignment_for_video_question_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-modal Causal Relation Alignment for Video Question Grounding
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/cross-modal_causal_relation_alignment_for_video_question_grounding/](https://papernotes.org/CVPR2025/video_understanding/cross-modal_causal_relation_alignment_for_video_question_grounding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.07635](https://arxiv.org/abs/2503.07635)  
 **代码**: [https://github.com/WissingChen/CRA-GQA](https://github.com/WissingChen/CRA-GQA)  

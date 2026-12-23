@@ -13,8 +13,12 @@ tags:
   - "选择性分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robust_llm_unlearning_via_post_judgment_and_multi-round_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust LLM Unlearning via Post Judgment and Multi-Round Thinking
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robust_llm_unlearning_via_post_judgment_and_multi-round_thinking/](https://papernotes.org/ICLR2026/llm_safety/robust_llm_unlearning_via_post_judgment_and_multi-round_thinking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GBTUVO9vkj](https://openreview.net/forum?id=GBTUVO9vkj)  
 **代码**: https://github.com/ChnIRuI/PoRT_LLM_Unlearning  

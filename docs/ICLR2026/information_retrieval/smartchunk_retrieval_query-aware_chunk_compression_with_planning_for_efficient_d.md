@@ -13,8 +13,12 @@ tags:
   - "长文档问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/smartchunk_retrieval_query-aware_chunk_compression_with_planning_for_efficient_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SmartChunk Retrieval: Query-Aware Chunk Compression with Planning for Efficient Document RAG
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/smartchunk_retrieval_query-aware_chunk_compression_with_planning_for_efficient_d/](https://papernotes.org/ICLR2026/information_retrieval/smartchunk_retrieval_query-aware_chunk_compression_with_planning_for_efficient_d/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Myti1QwL2t](https://openreview.net/forum?id=Myti1QwL2t)  
 **代码**: 无  

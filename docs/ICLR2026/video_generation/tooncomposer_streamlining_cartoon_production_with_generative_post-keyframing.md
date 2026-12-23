@@ -13,8 +13,12 @@ tags:
   - "低秩适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/tooncomposer_streamlining_cartoon_production_with_generative_post-keyframing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToonComposer: Streamlining Cartoon Production with Generative Post-Keyframing
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/tooncomposer_streamlining_cartoon_production_with_generative_post-keyframing/](https://papernotes.org/ICLR2026/video_generation/tooncomposer_streamlining_cartoon_production_with_generative_post-keyframing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=28VE0XXyAa](https://openreview.net/forum?id=28VE0XXyAa)  
 **论文**: [Project Page](https://lg-li.github.io/project/tooncomposer)  

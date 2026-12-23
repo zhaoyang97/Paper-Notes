@@ -13,8 +13,12 @@ tags:
   - "多步推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/webthinker_empowering_large_reasoning_models_with_deep_research_capability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebThinker: Empowering Large Reasoning Models with Deep Research Capability
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/webthinker_empowering_large_reasoning_models_with_deep_research_capability/](https://papernotes.org/NeurIPS2025/llm_reasoning/webthinker_empowering_large_reasoning_models_with_deep_research_capability/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.21776](https://arxiv.org/abs/2504.21776)  
 **代码**: [GitHub](https://github.com/RUC-NLPIR/WebThinker)  

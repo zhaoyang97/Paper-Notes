@@ -13,8 +13,12 @@ tags:
   - "representation learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/infonce_induces_gaussian_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoNCE Induces Gaussian Distribution
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/infonce_induces_gaussian_distribution/](https://papernotes.org/ICLR2026/self_supervised/infonce_induces_gaussian_distribution/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2602.24012](https://arxiv.org/abs/2602.24012)  
 **代码**: 无  

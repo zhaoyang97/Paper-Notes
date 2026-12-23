@@ -13,8 +13,12 @@ tags:
   - "world model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/from_generalist_to_specialist_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Generalist to Specialist Representation
 
+**网页版**: [https://papernotes.org/ICML2026/physics/from_generalist_to_specialist_representation/](https://papernotes.org/ICML2026/physics/from_generalist_to_specialist_representation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.12733](https://arxiv.org/abs/2605.12733)  
 **代码**: 无  

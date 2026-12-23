@@ -13,8 +13,12 @@ tags:
   - "GUARD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/you_dont_need_all_that_attention_surgical_memorization_mitigation_in_text-to-ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Don't Need All That Attention: Surgical Memorization Mitigation in Text-to-Image Diffusion Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/you_dont_need_all_that_attention_surgical_memorization_mitigation_in_text-to-ima/](https://papernotes.org/ICML2026/image_generation/you_dont_need_all_that_attention_surgical_memorization_mitigation_in_text-to-ima/)  
 **会议**: ICML2026  
 **arXiv**: [2603.00133](https://arxiv.org/abs/2603.00133)  
 **代码**: https://github.com/kairanzhao/GUARD  

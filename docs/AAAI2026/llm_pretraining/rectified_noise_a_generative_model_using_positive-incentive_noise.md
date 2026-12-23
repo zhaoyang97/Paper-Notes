@@ -13,8 +13,12 @@ tags:
   - "生成模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_pretraining/rectified_noise_a_generative_model_using_positive-incentive_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectified Noise: A Generative Model Using Positive-incentive Noise
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_pretraining/rectified_noise_a_generative_model_using_positive-incentive_noise/](https://papernotes.org/AAAI2026/llm_pretraining/rectified_noise_a_generative_model_using_positive-incentive_noise/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07911](https://arxiv.org/abs/2511.07911)  
 **代码**: [https://github.com/simulateuser538/Rectified-Noise](https://github.com/simulateuser538/Rectified-Noise)  

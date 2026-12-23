@@ -13,8 +13,12 @@ tags:
   - "大规模数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVGenMaster: Scaling Multi-View Generation from Any Image via 3D Priors Enhanced Diffusion Model
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/](https://papernotes.org/CVPR2025/image_generation/mvgenmaster_scaling_multi-view_generation_from_any_image_via_3d_priors_enhanced_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16157](https://arxiv.org/abs/2411.16157)  
 **代码**: [https://ewrfcas.github.io/MVGenMaster](https://ewrfcas.github.io/MVGenMaster) (含代码、模型和数据)  

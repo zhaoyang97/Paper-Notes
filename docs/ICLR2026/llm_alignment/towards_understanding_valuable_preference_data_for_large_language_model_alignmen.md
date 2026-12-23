@@ -13,8 +13,12 @@ tags:
   - "模型依赖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/towards_understanding_valuable_preference_data_for_large_language_model_alignmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding Valuable Preference Data for Large Language Model Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/towards_understanding_valuable_preference_data_for_large_language_model_alignmen/](https://papernotes.org/ICLR2026/llm_alignment/towards_understanding_valuable_preference_data_for_large_language_model_alignmen/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.13212](https://arxiv.org/abs/2510.13212)  
 **代码**: [GitHub](https://github.com/tmlr-group/TIF_LossDiff-IRM)  

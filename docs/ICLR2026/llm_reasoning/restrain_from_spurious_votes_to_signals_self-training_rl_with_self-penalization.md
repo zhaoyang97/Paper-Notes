@@ -13,8 +13,12 @@ tags:
   - "无标签推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/restrain_from_spurious_votes_to_signals_self-training_rl_with_self-penalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESTRAIN: From Spurious Votes to Signals — Self-Training RL with Self-Penalization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/restrain_from_spurious_votes_to_signals_self-training_rl_with_self-penalization/](https://papernotes.org/ICLR2026/llm_reasoning/restrain_from_spurious_votes_to_signals_self-training_rl_with_self-penalization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=87ySF7viys](https://openreview.net/forum?id=87ySF7viys)  
 **代码**: 待确认  

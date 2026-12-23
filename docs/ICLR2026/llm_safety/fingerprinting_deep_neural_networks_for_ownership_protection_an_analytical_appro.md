@@ -13,8 +13,12 @@ tags:
   - "模型修改攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fingerprinting Deep Neural Networks for Ownership Protection: An Analytical Approach
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/](https://papernotes.org/ICLR2026/llm_safety/fingerprinting_deep_neural_networks_for_ownership_protection_an_analytical_appro/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sg3UNWKVFt](https://openreview.net/forum?id=sg3UNWKVFt)  
 **论文**: OpenReview  

@@ -13,8 +13,12 @@ tags:
   - "长视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/video_scene_segmentation_with_genre_and_duration_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Scene Segmentation with Genre and Duration Signals
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/video_scene_segmentation_with_genre_and_duration_signals/](https://papernotes.org/ICLR2026/video_understanding/video_scene_segmentation_with_genre_and_duration_signals/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c8r3lzyVTS](https://openreview.net/forum?id=c8r3lzyVTS)  
 **代码**: 无  

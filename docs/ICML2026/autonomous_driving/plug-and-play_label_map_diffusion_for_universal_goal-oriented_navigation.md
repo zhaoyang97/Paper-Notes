@@ -14,8 +14,12 @@ tags:
   - "MP3D"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/autonomous_driving/plug-and-play_label_map_diffusion_for_universal_goal-oriented_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Label Map Diffusion for Universal Goal-Oriented Navigation
 
+**网页版**: [https://papernotes.org/ICML2026/autonomous_driving/plug-and-play_label_map_diffusion_for_universal_goal-oriented_navigation/](https://papernotes.org/ICML2026/autonomous_driving/plug-and-play_label_map_diffusion_for_universal_goal-oriented_navigation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05960](https://arxiv.org/abs/2605.05960)  
 **代码**: 未公开  

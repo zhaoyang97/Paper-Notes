@@ -13,8 +13,12 @@ tags:
   - "收敛速率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/beyond_short_steps_in_frank-wolfe_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Short Steps in Frank-Wolfe Algorithms
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/beyond_short_steps_in_frank-wolfe_algorithms/](https://papernotes.org/ICLR2026/optimization/beyond_short_steps_in_frank-wolfe_algorithms/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HBmZlcD8Ue](https://openreview.net/forum?id=HBmZlcD8Ue)  
 **代码**: 待确认（作者承诺发表后基于 FrankWolfe.jl 公开）  

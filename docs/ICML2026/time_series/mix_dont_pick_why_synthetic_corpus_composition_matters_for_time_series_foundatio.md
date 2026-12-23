@@ -13,8 +13,12 @@ tags:
   - "零样本预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/mix_dont_pick_why_synthetic_corpus_composition_matters_for_time_series_foundatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mix, Don't Pick: Why Synthetic Corpus Composition Matters for Time Series Foundation Model Pretraining
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/mix_dont_pick_why_synthetic_corpus_composition_matters_for_time_series_foundatio/](https://papernotes.org/ICML2026/time_series/mix_dont_pick_why_synthetic_corpus_composition_matters_for_time_series_foundatio/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.09912](https://arxiv.org/abs/2606.09912)  
 **代码**: 待确认  

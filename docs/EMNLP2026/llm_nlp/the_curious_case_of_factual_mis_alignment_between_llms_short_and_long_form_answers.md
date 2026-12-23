@@ -11,8 +11,12 @@ tags:
   - "机械可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Curious Case of Factual (Mis)Alignment between LLMs’ Short- and Long-Form Answers
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answers/](https://papernotes.org/EMNLP2026/llm_nlp/the_curious_case_of_factual_mis_alignment_between_llms_short_and_long_form_answers/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.143/)  
 **代码**: [https://github.com/WorldHellow/SLAQ](https://github.com/WorldHellow/SLAQ)  

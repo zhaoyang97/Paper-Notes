@@ -13,8 +13,12 @@ tags:
   - "跨模态对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/instap_instance-aware_vision-language_pre-train_for_spatial-temporal_understandi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InstAP: Instance-Aware Vision-Language Pre-Train for Spatial-Temporal Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/instap_instance-aware_vision-language_pre-train_for_spatial-temporal_understandi/](https://papernotes.org/CVPR2026/multimodal_vlm/instap_instance-aware_vision-language_pre-train_for_spatial-temporal_understandi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kumar_InstAP_Instance-Aware_Vision-Language_Pre-Train_for_Spatial-Temporal_Understanding_CVPR_2026_paper.html)  
 **代码**: 待确认  

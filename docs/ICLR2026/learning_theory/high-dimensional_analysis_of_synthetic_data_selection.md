@@ -14,8 +14,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_synthetic_data_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-dimensional Analysis of Synthetic Data Selection
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_synthetic_data_selection/](https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_synthetic_data_selection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Y54P2BBPPh](https://openreview.net/forum?id=Y54P2BBPPh)  
 **代码**: 待确认  

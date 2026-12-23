@@ -13,8 +13,12 @@ tags:
   - "自适应加权损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/beyond_strict_pairing_arbitrarily_paired_training_for_high-performance_infrared_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Strict Pairing: Arbitrarily Paired Training for High-Performance Infrared and Visible Image Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/beyond_strict_pairing_arbitrarily_paired_training_for_high-performance_infrared_/](https://papernotes.org/CVPR2026/image_restoration/beyond_strict_pairing_arbitrarily_paired_training_for_high-performance_infrared_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Beyond_Strict_Pairing_Arbitrarily_Paired_Training_for_High-Performance_Infrared_and_CVPR_2026_paper.html)  
 **代码**: https://github.com/yanglinDeng/IVIF_unpair （有）  

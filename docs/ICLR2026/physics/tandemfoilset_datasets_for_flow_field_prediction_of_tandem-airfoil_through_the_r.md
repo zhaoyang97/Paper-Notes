@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/tandemfoilset_datasets_for_flow_field_prediction_of_tandem-airfoil_through_the_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TandemFoilSet: Datasets for Flow Field Prediction of Tandem-Airfoil Through the Reuse of Single Airfoils
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/tandemfoilset_datasets_for_flow_field_prediction_of_tandem-airfoil_through_the_r/](https://papernotes.org/ICLR2026/physics/tandemfoilset_datasets_for_flow_field_prediction_of_tandem-airfoil_through_the_r/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4Z0P4Nbosn](https://openreview.net/forum?id=4Z0P4Nbosn)  
 **领域**: 科学机器学习 / CFD 流场预测 / 数据集  

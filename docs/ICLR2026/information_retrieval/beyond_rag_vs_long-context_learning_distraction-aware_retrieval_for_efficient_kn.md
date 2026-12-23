@@ -13,8 +13,12 @@ tags:
   - "知识密集型问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/beyond_rag_vs_long-context_learning_distraction-aware_retrieval_for_efficient_kn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond RAG vs. Long-Context: Learning Distraction-Aware Retrieval for Efficient Knowledge Grounding
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/beyond_rag_vs_long-context_learning_distraction-aware_retrieval_for_efficient_kn/](https://papernotes.org/ICLR2026/information_retrieval/beyond_rag_vs_long-context_learning_distraction-aware_retrieval_for_efficient_kn/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21865](https://arxiv.org/abs/2509.21865)  
 **代码**: [https://github.com/ku-dmlab/LDAR](https://github.com/ku-dmlab/LDAR)  

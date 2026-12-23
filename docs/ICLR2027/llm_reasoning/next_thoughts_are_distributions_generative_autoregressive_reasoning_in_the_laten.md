@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Next Thoughts Are Distributions: Generative Autoregressive Reasoning in the Latent Space
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten/](https://papernotes.org/ICLR2027/llm_reasoning/next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33271](https://arxiv.org/abs/2609.33271)  
 **OpenReview**: [https://openreview.net/forum?id=dPh6tE8IQm](https://openreview.net/forum?id=dPh6tE8IQm)  

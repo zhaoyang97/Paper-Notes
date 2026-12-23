@@ -13,8 +13,12 @@ tags:
   - "零样本迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/falcon_x_a_time_series_foundation_model_for_heterogeneous_multivariate_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Falcon-X: A Time Series Foundation Model for Heterogeneous Multivariate Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/falcon_x_a_time_series_foundation_model_for_heterogeneous_multivariate_modeling/](https://papernotes.org/NeurIPS2026/time_series/falcon_x_a_time_series_foundation_model_for_heterogeneous_multivariate_modeling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.27286](https://arxiv.org/abs/2605.27286)  
 **OpenReview**: [https://openreview.net/forum?id=ekOExPyuZS](https://openreview.net/forum?id=ekOExPyuZS)  

@@ -13,8 +13,12 @@ tags:
   - "工作记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/select_read_and_write_a_multi-agent_framework_of_full-text-based_related_work_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Select, Read, and Write: A Multi-Agent Framework of Full-Text-based Related Work Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/select_read_and_write_a_multi-agent_framework_of_full-text-based_related_work_ge/](https://papernotes.org/ACL2025/llm_agent/select_read_and_write_a_multi-agent_framework_of_full-text-based_related_work_ge/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19647](https://arxiv.org/abs/2505.19647)  
 **代码**: [https://github.com/1190200817/Full_Text_RWG](https://github.com/1190200817/Full_Text_RWG)  

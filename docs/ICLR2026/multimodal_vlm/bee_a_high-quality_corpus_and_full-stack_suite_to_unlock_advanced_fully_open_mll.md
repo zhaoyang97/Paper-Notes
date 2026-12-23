@@ -13,8 +13,12 @@ tags:
   - "数据质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/bee_a_high-quality_corpus_and_full-stack_suite_to_unlock_advanced_fully_open_mll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bee: A High-Quality Corpus and Full-Stack Suite to Unlock Advanced Fully Open MLLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/bee_a_high-quality_corpus_and_full-stack_suite_to_unlock_advanced_fully_open_mll/](https://papernotes.org/ICLR2026/multimodal_vlm/bee_a_high-quality_corpus_and_full-stack_suite_to_unlock_advanced_fully_open_mll/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IVluwK8q9q](https://openreview.net/forum?id=IVluwK8q9q)  
 **代码**: https://open-bee.github.io (有)  

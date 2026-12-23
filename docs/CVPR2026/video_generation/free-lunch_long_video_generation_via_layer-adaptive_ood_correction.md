@@ -13,8 +13,12 @@ tags:
   - "层自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/free-lunch_long_video_generation_via_layer-adaptive_ood_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free-Lunch Long Video Generation via Layer-Adaptive O.O.D Correction
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/free-lunch_long_video_generation_via_layer-adaptive_ood_correction/](https://papernotes.org/CVPR2026/video_generation/free-lunch_long_video_generation_via_layer-adaptive_ood_correction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25209](https://arxiv.org/abs/2603.25209)  
 **代码**: [https://github.com/Westlake-AGI-Lab/FreeLOC](https://github.com/Westlake-AGI-Lab/FreeLOC)  

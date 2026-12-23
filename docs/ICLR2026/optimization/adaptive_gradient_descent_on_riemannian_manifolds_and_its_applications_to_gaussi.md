@@ -13,8 +13,12 @@ tags:
   - "Bures-Wasserstein 几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/adaptive_gradient_descent_on_riemannian_manifolds_and_its_applications_to_gaussi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive gradient descent on Riemannian manifolds and its applications to Gaussian variational inference
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/adaptive_gradient_descent_on_riemannian_manifolds_and_its_applications_to_gaussi/](https://papernotes.org/ICLR2026/optimization/adaptive_gradient_descent_on_riemannian_manifolds_and_its_applications_to_gaussi/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2TTQjRkgFn](https://openreview.net/forum?id=2TTQjRkgFn)  
 **代码**: https://github.com/wldyddl5510/RAdaGD  

@@ -13,8 +13,12 @@ tags:
   - "computational efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/deltaflow_an_efficient_multi-frame_scene_flow_estimation_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeltaFlow: An Efficient Multi-frame Scene Flow Estimation Method
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/deltaflow_an_efficient_multi-frame_scene_flow_estimation_method/](https://papernotes.org/NeurIPS2025/model_compression/deltaflow_an_efficient_multi-frame_scene_flow_estimation_method/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2508.17054](https://arxiv.org/abs/2508.17054)  
 **代码**: [https://github.com/Kin-Zhang/DeltaFlow](https://github.com/Kin-Zhang/DeltaFlow)  

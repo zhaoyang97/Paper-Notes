@@ -13,8 +13,12 @@ tags:
   - "TD 学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dynamic_speculative_agent_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Speculative Agent Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dynamic_speculative_agent_planning/](https://papernotes.org/ICLR2026/llm_efficiency/dynamic_speculative_agent_planning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YZ5k2dVj6O](https://openreview.net/forum?id=YZ5k2dVj6O)  
 **代码**: https://github.com/guanyilin428/Dynamic-Speculative-Planning  

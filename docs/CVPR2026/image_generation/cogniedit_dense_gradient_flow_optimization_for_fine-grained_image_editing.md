@@ -13,8 +13,12 @@ tags:
   - "多模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/cogniedit_dense_gradient_flow_optimization_for_fine-grained_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogniEdit: Dense Gradient Flow Optimization for Fine-Grained Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/cogniedit_dense_gradient_flow_optimization_for_fine-grained_image_editing/](https://papernotes.org/CVPR2026/image_generation/cogniedit_dense_gradient_flow_optimization_for_fine-grained_image_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_CogniEdit_Dense_Gradient_Flow_Optimization_for_Fine-Grained_Image_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/yl4467/CogniEdit  

@@ -13,8 +13,12 @@ tags:
   - "Q引导策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/the_state_of_reinforcement_finetuning_for_transformer-based_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The State of Reinforcement Finetuning for Transformer-based Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/the_state_of_reinforcement_finetuning_for_transformer-based_agents/](https://papernotes.org/ICLR2026/reinforcement_learning/the_state_of_reinforcement_finetuning_for_transformer-based_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Cbg9MR6dR7](https://openreview.net/forum?id=Cbg9MR6dR7)  
 **代码**: 无  

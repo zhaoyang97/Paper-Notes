@@ -13,8 +13,12 @@ tags:
   - "图像增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/sigma_a_physics-based_benchmark_for_gas_chimney_understanding_in_seismic_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGMA: A Physics-Based Benchmark for Gas Chimney Understanding in Seismic Images
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/sigma_a_physics-based_benchmark_for_gas_chimney_understanding_in_seismic_images/](https://papernotes.org/CVPR2026/physics/sigma_a_physics-based_benchmark_for_gas_chimney_understanding_in_seismic_images/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Truong_SIGMA_A_Physics-Based_Benchmark_for_Gas_Chimney_Understanding_in_Seismic_CVPR_2026_paper.html)  
 **代码**: https://airvlab.github.io/sigma  

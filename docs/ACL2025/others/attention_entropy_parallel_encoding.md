@@ -7,8 +7,12 @@ tags:
   - "ACL 2025"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/attention_entropy_parallel_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Entropy is a Key Factor for Parallel Context Encoding
 
+**网页版**: [https://papernotes.org/ACL2025/others/attention_entropy_parallel_encoding/](https://papernotes.org/ACL2025/others/attention_entropy_parallel_encoding/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.16545](https://arxiv.org/abs/2412.16545)  
 **领域**: 其他  

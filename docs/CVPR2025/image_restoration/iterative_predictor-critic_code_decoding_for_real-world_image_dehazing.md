@@ -13,8 +13,12 @@ tags:
   - "Predictor-Critic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/iterative_predictor-critic_code_decoding_for_real-world_image_dehazing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iterative Predictor-Critic Code Decoding for Real-World Image Dehazing
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/iterative_predictor-critic_code_decoding_for_real-world_image_dehazing/](https://papernotes.org/CVPR2025/image_restoration/iterative_predictor-critic_code_decoding_for_real-world_image_dehazing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.13147](https://arxiv.org/abs/2503.13147)  
 **代码**: 有（论文标注 [Code] [Website]）  

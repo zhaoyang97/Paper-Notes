@@ -13,8 +13,12 @@ tags:
   - "开放词表检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/synthetic_object_compositions_for_scalable_and_accurate_learning_in_detection_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Object Compositions for Scalable and Accurate Learning in Detection, Segmentation, and Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/synthetic_object_compositions_for_scalable_and_accurate_learning_in_detection_se/](https://papernotes.org/CVPR2026/segmentation/synthetic_object_compositions_for_scalable_and_accurate_learning_in_detection_se/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Synthetic_Object_Compositions_for_Scalable_and_Accurate_Learning_in_Detection_CVPR_2026_paper.html)  
 **代码**: 无  

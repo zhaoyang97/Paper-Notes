@@ -13,8 +13,12 @@ tags:
   - "data contamination"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/phantomwiki_on-demand_datasets_for_reasoning_and_retrieval_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhantomWiki: On-Demand Datasets for Reasoning and Retrieval Evaluation
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/phantomwiki_on-demand_datasets_for_reasoning_and_retrieval_evaluation/](https://papernotes.org/ICML2025/llm_evaluation/phantomwiki_on-demand_datasets_for_reasoning_and_retrieval_evaluation/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.20377](https://arxiv.org/abs/2502.20377)  
 **代码**: [github.com/kilian-group/phantom-wiki](https://github.com/kilian-group/phantom-wiki)  

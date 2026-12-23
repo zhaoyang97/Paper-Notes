@@ -13,8 +13,12 @@ tags:
   - "多模态基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/counts_benchmarking_object_detectors_and_multimodal_large_language_models_under_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COUNTS: Benchmarking Object Detectors and Multimodal Large Language Models under Distribution Shifts
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/counts_benchmarking_object_detectors_and_multimodal_large_language_models_under_/](https://papernotes.org/CVPR2025/multimodal_vlm/counts_benchmarking_object_detectors_and_multimodal_large_language_models_under_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.10158](https://arxiv.org/abs/2504.10158)  
 **代码**: [GitHub](https://github.com/jiansheng-li/COUNTS_benchmark)  

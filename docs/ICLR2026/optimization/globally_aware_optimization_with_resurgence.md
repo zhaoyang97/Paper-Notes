@@ -14,8 +14,12 @@ tags:
   - "全局信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/globally_aware_optimization_with_resurgence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Globally Aware Optimization with Resurgence
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/globally_aware_optimization_with_resurgence/](https://papernotes.org/ICLR2026/optimization/globally_aware_optimization_with_resurgence/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dhnyoea2Qj](https://openreview.net/forum?id=dhnyoea2Qj)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "硬件感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/sssd_simply-scalable_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSSD: Simply-Scalable Speculative Decoding
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/sssd_simply-scalable_speculative_decoding/](https://papernotes.org/ACL2026/model_compression/sssd_simply-scalable_speculative_decoding/)  
 **会议**: ACL2026  
 **arXiv**: [2411.05894](https://arxiv.org/abs/2411.05894)  
 **代码**: [GitHub](https://github.com/huawei-csl/sssd_speculator)  

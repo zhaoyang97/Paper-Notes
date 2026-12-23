@@ -13,8 +13,12 @@ tags:
   - "偏差缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/bridging_fairness_and_explainability_can_input-based_explanations_promote_fairne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Fairness and Explainability: Can Input-Based Explanations Promote Fairness in Hate Speech Detection?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/bridging_fairness_and_explainability_can_input-based_explanations_promote_fairne/](https://papernotes.org/ICLR2026/llm_safety/bridging_fairness_and_explainability_can_input-based_explanations_promote_fairne/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.22291](https://arxiv.org/abs/2509.22291)  
 **代码**: [https://github.com/Ewanwong/fairness_x_explainability](https://github.com/Ewanwong/fairness_x_explainability)  

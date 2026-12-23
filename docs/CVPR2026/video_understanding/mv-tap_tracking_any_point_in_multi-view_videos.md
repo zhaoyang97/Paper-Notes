@@ -13,8 +13,12 @@ tags:
   - "遮挡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/mv-tap_tracking_any_point_in_multi-view_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MV-TAP: Tracking Any Point in Multi-View Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/mv-tap_tracking_any_point_in_multi-view_videos/](https://papernotes.org/CVPR2026/video_understanding/mv-tap_tracking_any_point_in_multi-view_videos/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Koo_MV-TAP_Tracking_Any_Point_in_Multi-View_Videos_CVPR_2026_paper.html)  
 **领域**: 视频理解 / 点跟踪 / 多视图几何  

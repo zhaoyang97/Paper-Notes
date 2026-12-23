@@ -13,8 +13,12 @@ tags:
   - "legal AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/eu-agent-bench_measuring_illegal_behavior_of_llm_agents_under_eu_law/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EU-Agent-Bench: Measuring Illegal Behavior of LLM Agents Under EU Law
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/eu-agent-bench_measuring_illegal_behavior_of_llm_agents_under_eu_law/](https://papernotes.org/NeurIPS2025/llm_agent/eu-agent-bench_measuring_illegal_behavior_of_llm_agents_under_eu_law/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21524](https://arxiv.org/abs/2510.21524)  
 **代码**: [待确认]  

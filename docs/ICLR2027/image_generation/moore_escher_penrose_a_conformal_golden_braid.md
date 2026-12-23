@@ -13,8 +13,12 @@ tags:
   - "零样本图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Moore, Escher, Penrose: A Conformal Golden Braid
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/](https://papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02210](https://arxiv.org/abs/2610.02210)  
 **OpenReview**: [https://openreview.net/forum?id=LHm0tOWX3c](https://openreview.net/forum?id=LHm0tOWX3c)  

@@ -13,8 +13,12 @@ tags:
   - "后处理检测器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fisher-rao_sensitivity_for_out-of-distribution_detection_in_deep_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fisher-Rao Sensitivity for Out-of-Distribution Detection in Deep Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fisher-rao_sensitivity_for_out-of-distribution_detection_in_deep_neural_networks/](https://papernotes.org/ICLR2026/llm_safety/fisher-rao_sensitivity_for_out-of-distribution_detection_in_deep_neural_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GEtOzC4MIi](https://openreview.net/forum?id=GEtOzC4MIi)  
 **领域**: 安全  

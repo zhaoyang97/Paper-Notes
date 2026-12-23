@@ -13,8 +13,12 @@ tags:
   - "无辅助评分网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/distribution_matching_distillation_without_fake_score_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution Matching Distillation without Fake Score Network
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/distribution_matching_distillation_without_fake_score_network/](https://papernotes.org/NeurIPS2026/model_compression/distribution_matching_distillation_without_fake_score_network/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.19256](https://arxiv.org/abs/2605.19256)  
 **OpenReview**: [https://openreview.net/forum?id=b7mPyu8rgW](https://openreview.net/forum?id=b7mPyu8rgW)  

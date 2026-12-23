@@ -13,8 +13,12 @@ tags:
   - "自训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/do_it_yourself_learning_semantic_correspondence_from_pseudo-labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do It Yourself: Learning Semantic Correspondence from Pseudo-Labels
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/do_it_yourself_learning_semantic_correspondence_from_pseudo-labels/](https://papernotes.org/ICCV2025/localization_slam/do_it_yourself_learning_semantic_correspondence_from_pseudo-labels/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.05312](https://arxiv.org/abs/2506.05312)  
 **代码**: [https://genintel.github.io/DIY-SC](https://genintel.github.io/DIY-SC)  

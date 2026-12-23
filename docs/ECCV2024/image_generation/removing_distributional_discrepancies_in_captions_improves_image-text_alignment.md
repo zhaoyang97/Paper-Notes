@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/removing_distributional_discrepancies_in_captions_improves_image-text_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Removing Distributional Discrepancies in Captions Improves Image-Text Alignment
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/removing_distributional_discrepancies_in_captions_improves_image-text_alignment/](https://papernotes.org/ECCV2024/image_generation/removing_distributional_discrepancies_in_captions_improves_image-text_alignment/)  
 **会议**: ECCV 2024  
 **arXiv**: [2410.00905](https://arxiv.org/abs/2410.00905)  
 **领域**: 图像生成

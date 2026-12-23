@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/anchorsplat_feed-forward_3d_gaussian_splatting_with_3d_geometric_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnchorSplat: Feed-Forward 3D Gaussian Splatting with 3D Geometric Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/anchorsplat_feed-forward_3d_gaussian_splatting_with_3d_geometric_priors/](https://papernotes.org/CVPR2026/3d_reconstruction/anchorsplat_feed-forward_3d_gaussian_splatting_with_3d_geometric_priors/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.07053](https://arxiv.org/abs/2604.07053)  
 **代码**: 即将开源  

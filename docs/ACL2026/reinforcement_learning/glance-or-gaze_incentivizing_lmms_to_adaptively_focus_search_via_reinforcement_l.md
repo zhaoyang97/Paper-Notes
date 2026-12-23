@@ -13,8 +13,12 @@ tags:
   - "复杂度自适应RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/glance-or-gaze_incentivizing_lmms_to_adaptively_focus_search_via_reinforcement_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Glance-or-Gaze: Incentivizing LMMs to Adaptively Focus Search via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/glance-or-gaze_incentivizing_lmms_to_adaptively_focus_search_via_reinforcement_l/](https://papernotes.org/ACL2026/reinforcement_learning/glance-or-gaze_incentivizing_lmms_to_adaptively_focus_search_via_reinforcement_l/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2601.13942](https://arxiv.org/abs/2601.13942)  
 **代码**: https://github.com/TOM-ZHOUch/Glance-or-Gaze  

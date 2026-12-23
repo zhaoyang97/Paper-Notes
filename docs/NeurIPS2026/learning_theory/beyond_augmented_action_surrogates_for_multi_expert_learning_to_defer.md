@@ -13,8 +13,12 @@ tags:
   - "consistency bound"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/beyond_augmented_action_surrogates_for_multi_expert_learning_to_defer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Augmented-Action Surrogates for Multi-Expert Learning-to-Defer
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/beyond_augmented_action_surrogates_for_multi_expert_learning_to_defer/](https://papernotes.org/NeurIPS2026/learning_theory/beyond_augmented_action_surrogates_for_multi_expert_learning_to_defer/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.09414](https://arxiv.org/abs/2604.09414)  
 **领域**: 学习理论  

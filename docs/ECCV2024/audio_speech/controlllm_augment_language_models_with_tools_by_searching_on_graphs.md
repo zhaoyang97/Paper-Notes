@@ -13,8 +13,12 @@ tags:
   - "Thoughts-on-Graph"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/audio_speech/controlllm_augment_language_models_with_tools_by_searching_on_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ControlLLM: Augment Language Models with Tools by Searching on Graphs
 
+**网页版**: [https://papernotes.org/ECCV2024/audio_speech/controlllm_augment_language_models_with_tools_by_searching_on_graphs/](https://papernotes.org/ECCV2024/audio_speech/controlllm_augment_language_models_with_tools_by_searching_on_graphs/)  
 **会议**: ECCV2024  
 **arXiv**: [2310.17796](https://arxiv.org/abs/2310.17796)  
 **代码**: [OpenGVLab/ControlLLM](https://github.com/OpenGVLab/ControlLLM)  

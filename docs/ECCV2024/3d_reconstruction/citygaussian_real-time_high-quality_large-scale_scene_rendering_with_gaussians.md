@@ -13,8 +13,12 @@ tags:
   - "novel view synthesis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/citygaussian_real-time_high-quality_large-scale_scene_rendering_with_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CityGaussian: Real-Time High-Quality Large-Scale Scene Rendering with Gaussians
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/citygaussian_real-time_high-quality_large-scale_scene_rendering_with_gaussians/](https://papernotes.org/ECCV2024/3d_reconstruction/citygaussian_real-time_high-quality_large-scale_scene_rendering_with_gaussians/)  
 **会议**: ECCV2024  
 **arXiv**: [2404.01133](https://arxiv.org/abs/2404.01133)  
 **代码**: [dekuliutesla/citygs](https://github.com/DekuLiuTesworworla/citygs)  

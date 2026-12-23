@@ -13,8 +13,12 @@ tags:
   - "LLM agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/simulating_diverse_students/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embracing Imperfection: Simulating Students with Diverse Cognitive Levels Using LLM-based Agents
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/simulating_diverse_students/](https://papernotes.org/ACL2025/llm_nlp/simulating_diverse_students/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19997](https://arxiv.org/abs/2505.19997)  
 **代码**: [https://mccartney01.github.io/student_sim](https://mccartney01.github.io/student_sim)  

@@ -13,8 +13,12 @@ tags:
   - "假设搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/discovering_ordinary_differential_equations_with_llm-based_qualitative_and_quant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Ordinary Differential Equations with LLM-Based Qualitative and Quantitative Evaluation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/discovering_ordinary_differential_equations_with_llm-based_qualitative_and_quant/](https://papernotes.org/ICML2026/llm_evaluation/discovering_ordinary_differential_equations_with_llm-based_qualitative_and_quant/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.07323](https://arxiv.org/abs/2605.07323)  
 **代码**: https://github.com/Bon99yun/DoLQ  

@@ -12,8 +12,12 @@ tags:
   - "对话式影响"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/stability_vs_manipulability_evaluating_robustness_under_post-decision_interactio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stability vs. Manipulability: Evaluating Robustness Under Post-Decision Interaction in LLM Judges
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/stability_vs_manipulability_evaluating_robustness_under_post-decision_interactio/](https://papernotes.org/ACL2026/llm_evaluation/stability_vs_manipulability_evaluating_robustness_under_post-decision_interactio/)  
 **会议**: ACL2026  
 **arXiv**: [2606.05384](https://arxiv.org/abs/2606.05384)  
 **代码**: 无  

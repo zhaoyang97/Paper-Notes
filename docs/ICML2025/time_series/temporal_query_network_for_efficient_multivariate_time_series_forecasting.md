@@ -14,8 +14,12 @@ tags:
   - "轻量模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/temporal_query_network_for_efficient_multivariate_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TQNet: Temporal Query Network for Efficient Multivariate Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/temporal_query_network_for_efficient_multivariate_time_series_forecasting/](https://papernotes.org/ICML2025/time_series/temporal_query_network_for_efficient_multivariate_time_series_forecasting/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.12917](https://arxiv.org/abs/2505.12917)  
 **代码**: [GitHub - TQNet](https://github.com/ACAT-SCUT/TQNet)  

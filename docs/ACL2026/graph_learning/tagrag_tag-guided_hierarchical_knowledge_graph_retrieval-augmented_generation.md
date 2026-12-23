@@ -13,8 +13,12 @@ tags:
   - "轻量 RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TagRAG: Tag-guided Hierarchical Knowledge Graph Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation/](https://papernotes.org/ACL2026/graph_learning/tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.05254](https://arxiv.org/abs/2601.05254)  
 **代码**: 无  

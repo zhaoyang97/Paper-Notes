@@ -13,8 +13,12 @@ tags:
   - "注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/time-specialized_event-image_alignment_for_blur-to-video_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-Specialized Event-Image Alignment for Blur-to-Video Decomposition
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/time-specialized_event-image_alignment_for_blur-to-video_decomposition/](https://papernotes.org/CVPR2026/image_restoration/time-specialized_event-image_alignment_for_blur-to-video_decomposition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Time-Specialized_Event-Image_Alignment_for_Blur-to-Video_Decomposition_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZhijingS/TSANet （有）  

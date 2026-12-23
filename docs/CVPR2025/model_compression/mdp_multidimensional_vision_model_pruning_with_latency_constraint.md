@@ -13,8 +13,12 @@ tags:
   - "硬件感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/mdp_multidimensional_vision_model_pruning_with_latency_constraint/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDP: Multidimensional Vision Model Pruning with Latency Constraint
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/mdp_multidimensional_vision_model_pruning_with_latency_constraint/](https://papernotes.org/CVPR2025/model_compression/mdp_multidimensional_vision_model_pruning_with_latency_constraint/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.02168](https://arxiv.org/abs/2504.02168)  
 **代码**: 无（论文提及 acceptance 后开源）  

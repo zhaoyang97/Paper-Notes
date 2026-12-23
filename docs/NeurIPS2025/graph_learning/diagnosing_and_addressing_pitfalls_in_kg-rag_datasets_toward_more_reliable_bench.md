@@ -13,8 +13,12 @@ tags:
   - "多跳推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/diagnosing_and_addressing_pitfalls_in_kg-rag_datasets_toward_more_reliable_bench/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing and Addressing Pitfalls in KG-RAG Datasets: Toward More Reliable Benchmarking
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/diagnosing_and_addressing_pitfalls_in_kg-rag_datasets_toward_more_reliable_bench/](https://papernotes.org/NeurIPS2025/graph_learning/diagnosing_and_addressing_pitfalls_in_kg-rag_datasets_toward_more_reliable_bench/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23495](https://arxiv.org/abs/2505.23495)  
 **代码**: [https://github.com/liangliang6v6/KGQAGen](https://github.com/liangliang6v6/KGQAGen)  

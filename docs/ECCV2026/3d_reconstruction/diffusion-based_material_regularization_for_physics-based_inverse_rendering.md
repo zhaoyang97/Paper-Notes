@@ -13,8 +13,12 @@ tags:
   - "联合双边滤波"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/diffusion-based_material_regularization_for_physics-based_inverse_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Based Material Regularization for Physics-Based Inverse Rendering
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/diffusion-based_material_regularization_for_physics-based_inverse_rendering/](https://papernotes.org/ECCV2026/3d_reconstruction/diffusion-based_material_regularization_for_physics-based_inverse_rendering/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31065](https://arxiv.org/abs/2606.31065)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "非归一化似然"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/type-compliant_adaptation_cascades/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Type-Compliant Adaptation Cascades: Adapting Programmatic LM Workflows to Data
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/type-compliant_adaptation_cascades/](https://papernotes.org/ICLR2026/llm_agent/type-compliant_adaptation_cascades/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aJmXct3igl](https://openreview.net/forum?id=aJmXct3igl)  
 **领域**: Agent / LLM 工作流  

@@ -13,8 +13,12 @@ tags:
   - "固定预算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/efficient_multi-objective_prompt_optimization_via_pure-exploration_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Multi-objective Prompt Optimization via Pure-exploration Bandits
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/efficient_multi-objective_prompt_optimization_via_pure-exploration_bandits/](https://papernotes.org/ICLR2026/llm_nlp/efficient_multi-objective_prompt_optimization_via_pure-exploration_bandits/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=M0n3gtwHNg](https://openreview.net/forum?id=M0n3gtwHNg)  
 **代码**: 无（论文未开源）  

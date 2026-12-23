@@ -13,8 +13,12 @@ tags:
   - "训练稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/curriculum_abductive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curriculum Abductive Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/curriculum_abductive_learning/](https://papernotes.org/NeurIPS2025/llm_reasoning/curriculum_abductive_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12275](https://arxiv.org/abs/2505.12275)  
 **代码**: 无  

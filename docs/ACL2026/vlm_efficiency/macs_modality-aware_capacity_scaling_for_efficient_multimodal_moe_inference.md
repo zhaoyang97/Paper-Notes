@@ -13,8 +13,12 @@ tags:
   - "训练无关推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_efficiency/macs_modality-aware_capacity_scaling_for_efficient_multimodal_moe_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MACS: Modality-Aware Capacity Scaling for Efficient Multimodal MoE Inference
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_efficiency/macs_modality-aware_capacity_scaling_for_efficient_multimodal_moe_inference/](https://papernotes.org/ACL2026/vlm_efficiency/macs_modality-aware_capacity_scaling_for_efficient_multimodal_moe_inference/)  
 **会议**: ACL2026  
 **arXiv**: [2605.05225](https://arxiv.org/abs/2605.05225)  
 **代码**: 待确认  

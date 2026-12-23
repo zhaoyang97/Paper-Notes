@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/towards_affordance-aware_robotic_dexterous_grasping_with_human-like_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Affordance-Aware Robotic Dexterous Grasping with Human-like Priors
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/towards_affordance-aware_robotic_dexterous_grasping_with_human-like_priors/](https://papernotes.org/AAAI2026/robotics/towards_affordance-aware_robotic_dexterous_grasping_with_human-like_priors/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.08896](https://arxiv.org/abs/2508.08896)  
 **代码**: [afforddex.github.io](https://afforddex.github.io/)  

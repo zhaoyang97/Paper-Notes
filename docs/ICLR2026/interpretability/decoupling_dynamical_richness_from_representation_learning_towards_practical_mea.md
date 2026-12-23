@@ -13,8 +13,12 @@ tags:
   - "CKA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/decoupling_dynamical_richness_from_representation_learning_towards_practical_mea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Dynamical Richness from Representation Learning: Towards Practical Measurement
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/decoupling_dynamical_richness_from_representation_learning_towards_practical_mea/](https://papernotes.org/ICLR2026/interpretability/decoupling_dynamical_richness_from_representation_learning_towards_practical_mea/)  
 **会议**: ICLR 2026  
 **arXiv**: [2410.04264](https://arxiv.org/abs/2410.04264)  
 **代码**: 有（附录提供）  

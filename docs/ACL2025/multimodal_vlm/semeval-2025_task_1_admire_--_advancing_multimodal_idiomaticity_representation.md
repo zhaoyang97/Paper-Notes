@@ -13,8 +13,12 @@ tags:
   - "混合专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/semeval-2025_task_1_admire_--_advancing_multimodal_idiomaticity_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemEval-2025 Task 1: AdMIRe -- Advancing Multimodal Idiomaticity Representation
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/semeval-2025_task_1_admire_--_advancing_multimodal_idiomaticity_representation/](https://papernotes.org/ACL2025/multimodal_vlm/semeval-2025_task_1_admire_--_advancing_multimodal_idiomaticity_representation/)  
 **会议**: ACL 2025 (SemEval Workshop)  
 **arXiv**: [2503.15358](https://arxiv.org/abs/2503.15358)  
 **代码**: 有 (数据集: doi.org/10.15131/shef.data.28436600.v1, CC-BY-4.0)  

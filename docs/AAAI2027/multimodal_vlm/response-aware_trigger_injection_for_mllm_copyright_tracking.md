@@ -12,8 +12,12 @@ tags:
   - "误判"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/response-aware_trigger_injection_for_mllm_copyright_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Response-Aware Trigger Injection for MLLM Copyright Tracking
 
+**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/response-aware_trigger_injection_for_mllm_copyright_tracking/](https://papernotes.org/AAAI2027/multimodal_vlm/response-aware_trigger_injection_for_mllm_copyright_tracking/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2612.01889](https://arxiv.org/abs/2612.01889)  
 **领域**: 多模态VLM  

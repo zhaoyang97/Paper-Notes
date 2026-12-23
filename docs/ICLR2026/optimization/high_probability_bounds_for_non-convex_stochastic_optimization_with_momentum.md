@@ -13,8 +13,12 @@ tags:
   - "重尾噪声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/high_probability_bounds_for_non-convex_stochastic_optimization_with_momentum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High Probability Bounds for Non-Convex Stochastic Optimization with Momentum
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/high_probability_bounds_for_non-convex_stochastic_optimization_with_momentum/](https://papernotes.org/ICLR2026/optimization/high_probability_bounds_for_non-convex_stochastic_optimization_with_momentum/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KirKWFPYJA](https://openreview.net/forum?id=KirKWFPYJA)  
 **代码**: 无（未公开）  

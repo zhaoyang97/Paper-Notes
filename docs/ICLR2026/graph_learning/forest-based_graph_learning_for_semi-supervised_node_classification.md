@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/forest-based_graph_learning_for_semi-supervised_node_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forest-Based Graph Learning for Semi-Supervised Node Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/forest-based_graph_learning_for_semi-supervised_node_classification/](https://papernotes.org/ICLR2026/graph_learning/forest-based_graph_learning_for_semi-supervised_node_classification/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5asbtzIVpS](https://openreview.net/forum?id=5asbtzIVpS)  
 **代码**: [https://anonymous.4open.science/r/FGL/](https://anonymous.4open.science/r/FGL/)  

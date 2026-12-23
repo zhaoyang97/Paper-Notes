@@ -13,8 +13,12 @@ tags:
   - "图像编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ctrl&Shift: High-Quality Geometry-Aware Object Manipulation in Visual Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/](https://papernotes.org/ICLR2026/image_generation/ctrlshift_high-quality_geometry-aware_object_manipulation_in_visual_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.11440](https://arxiv.org/abs/2602.11440)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "混沌动力系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/identifiability_guarantees_for_drivers_and_dynamics_of_delayed_physical_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifiability Guarantees for Drivers and Dynamics of Delayed Physical Systems
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/identifiability_guarantees_for_drivers_and_dynamics_of_delayed_physical_systems/](https://papernotes.org/ICLR2027/physics/identifiability_guarantees_for_drivers_and_dynamics_of_delayed_physical_systems/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.37944](https://arxiv.org/abs/2609.37944)  
 **OpenReview**: [https://openreview.net/forum?id=ky1FGkigql](https://openreview.net/forum?id=ky1FGkigql)  

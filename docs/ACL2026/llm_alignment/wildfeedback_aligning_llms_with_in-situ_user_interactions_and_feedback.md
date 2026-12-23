@@ -13,8 +13,12 @@ tags:
   - "checklist评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/wildfeedback_aligning_llms_with_in-situ_user_interactions_and_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildFeedback: Aligning LLMs With In-situ User Interactions And Feedback
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/wildfeedback_aligning_llms_with_in-situ_user_interactions_and_feedback/](https://papernotes.org/ACL2026/llm_alignment/wildfeedback_aligning_llms_with_in-situ_user_interactions_and_feedback/)  
 **会议**: ACL2026  
 **arXiv**: [2408.15549](https://arxiv.org/abs/2408.15549)  
 **代码**: 无公开训练代码；数据集: https://huggingface.co/datasets/microsoft/WildFeedback  

@@ -12,8 +12,12 @@ tags:
   - "Grad-CAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/wear_classification_of_abrasive_flap_wheels_using_a_hierarchical_deep_learning_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wear Classification of Abrasive Flap Wheels using a Hierarchical Deep Learning Approach
 
+**网页版**: [https://papernotes.org/CVPR2025/others/wear_classification_of_abrasive_flap_wheels_using_a_hierarchical_deep_learning_a/](https://papernotes.org/CVPR2025/others/wear_classification_of_abrasive_flap_wheels_using_a_hierarchical_deep_learning_a/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12852](https://arxiv.org/abs/2603.12852)  
 **代码**: 无  

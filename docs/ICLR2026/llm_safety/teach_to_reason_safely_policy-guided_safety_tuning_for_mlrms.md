@@ -13,8 +13,12 @@ tags:
   - "视觉注意力漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/teach_to_reason_safely_policy-guided_safety_tuning_for_mlrms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teach to Reason Safely: Policy-Guided Safety Tuning for MLRMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/teach_to_reason_safely_policy-guided_safety_tuning_for_mlrms/](https://papernotes.org/ICLR2026/llm_safety/teach_to_reason_safely_policy-guided_safety_tuning_for_mlrms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cgy4i74Dq7](https://openreview.net/forum?id=cgy4i74Dq7)  
 **领域**: 多模态安全对齐 / LLM 安全  

@@ -14,8 +14,12 @@ tags:
   - "non-linear reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/look_back_to_reason_forward_revisitable_memory_for_long-context_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Look Back to Reason Forward: Revisitable Memory for Long-Context LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/look_back_to_reason_forward_revisitable_memory_for_long-context_llm_agents/](https://papernotes.org/ICLR2026/llm_agent/look_back_to_reason_forward_revisitable_memory_for_long-context_llm_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1cymflI2Lh](https://openreview.net/forum?id=1cymflI2Lh)  
 **代码**: [https://github.com/syr-cn/ReMemR1](https://github.com/syr-cn/ReMemR1)  

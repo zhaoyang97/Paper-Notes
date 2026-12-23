@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/sightation_counts_leveraging_sighted_user_feedback_in_building_a_blv-aligned_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sightation Counts: Leveraging Sighted User Feedback in Building a BLV-aligned Dataset of Diagram Descriptions
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/sightation_counts_leveraging_sighted_user_feedback_in_building_a_blv-aligned_dat/](https://papernotes.org/ACL2025/multimodal_vlm/sightation_counts_leveraging_sighted_user_feedback_in_building_a_blv-aligned_dat/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.13369](https://arxiv.org/abs/2503.13369)  
 **代码**: [HuggingFace](https://hf.co/Sightation)  

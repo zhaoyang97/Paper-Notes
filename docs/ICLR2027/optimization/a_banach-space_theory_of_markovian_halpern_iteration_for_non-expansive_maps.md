@@ -13,8 +13,12 @@ tags:
   - "方差缩减"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/a_banach-space_theory_of_markovian_halpern_iteration_for_non-expansive_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Banach-Space Theory of Markovian Halpern Iteration for Non-Expansive Maps
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/a_banach-space_theory_of_markovian_halpern_iteration_for_non-expansive_maps/](https://papernotes.org/ICLR2027/optimization/a_banach-space_theory_of_markovian_halpern_iteration_for_non-expansive_maps/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.15966](https://arxiv.org/abs/2608.15966)  
 **OpenReview**: [https://openreview.net/forum?id=yDXgQtI0tf](https://openreview.net/forum?id=yDXgQtI0tf)  

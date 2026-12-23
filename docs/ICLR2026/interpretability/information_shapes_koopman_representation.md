@@ -1,5 +1,9 @@
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information Shapes Koopman Representation
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/](https://papernotes.org/ICLR2026/interpretability/information_shapes_koopman_representation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.13025](https://arxiv.org/abs/2510.13025)  
 **代码**: [https://github.com/Wenxuan52/InformationKoopman](https://github.com/Wenxuan52/InformationKoopman)  

@@ -13,8 +13,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/vmdt_decoding_the_trustworthiness_of_video_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VMDT: Decoding the Trustworthiness of Video Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/vmdt_decoding_the_trustworthiness_of_video_foundation_models/](https://papernotes.org/NeurIPS2025/llm_safety/vmdt_decoding_the_trustworthiness_of_video_foundation_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05682](https://arxiv.org/abs/2511.05682)  
 **代码**: [有](https://sunblaze-ucb.github.io/VMDT-page/)  

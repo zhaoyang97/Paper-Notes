@@ -13,8 +13,12 @@ tags:
   - "可验证奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/reference-guided_policy_optimization_for_molecular_optimization_via_llm_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reference-guided Policy Optimization for Molecular Optimization via LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/reference-guided_policy_optimization_for_molecular_optimization_via_llm_reasonin/](https://papernotes.org/ICLR2026/llm_reasoning/reference-guided_policy_optimization_for_molecular_optimization_via_llm_reasonin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m4nvqQkm4X](https://openreview.net/forum?id=m4nvqQkm4X)  
 **代码**: https://github.com/tmlr-group/RePO  

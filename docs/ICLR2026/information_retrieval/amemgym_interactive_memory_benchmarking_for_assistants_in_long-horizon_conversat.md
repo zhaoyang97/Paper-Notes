@@ -13,8 +13,12 @@ tags:
   - "模拟用户"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/amemgym_interactive_memory_benchmarking_for_assistants_in_long-horizon_conversat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMemGym: Interactive Memory Benchmarking for Assistants in Long-Horizon Conversations
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/amemgym_interactive_memory_benchmarking_for_assistants_in_long-horizon_conversat/](https://papernotes.org/ICLR2026/information_retrieval/amemgym_interactive_memory_benchmarking_for_assistants_in_long-horizon_conversat/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01966](https://arxiv.org/abs/2603.01966)  
 **代码**: [https://agi-eval-official.github.io/amemgym/](https://agi-eval-official.github.io/amemgym/)  

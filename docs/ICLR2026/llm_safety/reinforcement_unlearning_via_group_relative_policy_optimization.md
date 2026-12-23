@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/reinforcement_unlearning_via_group_relative_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PURGE: Reinforcement Unlearning via Group Relative Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/reinforcement_unlearning_via_group_relative_policy_optimization/](https://papernotes.org/ICLR2026/llm_safety/reinforcement_unlearning_via_group_relative_policy_optimization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.20568](https://arxiv.org/abs/2601.20568)  
 **代码**: 无  

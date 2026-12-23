@@ -13,8 +13,12 @@ tags:
   - "VLM 评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/fps-bench_a_benchmark_for_high_frame-rate_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FPS-Bench: A Benchmark for High Frame-Rate Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/fps-bench_a_benchmark_for_high_frame-rate_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/fps-bench_a_benchmark_for_high_frame-rate_video_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choudhury_FPS-Bench_A_Benchmark_for_High_Frame-Rate_Video_Understanding_CVPR_2026_paper.html)  
 **代码**: 无（论文称将发布数据与代码，地址以官方为准）  

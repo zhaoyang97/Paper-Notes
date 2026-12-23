@@ -13,8 +13,12 @@ tags:
   - "物理仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spring-Gaus: Reconstruction and Simulation of Elastic Objects with Spring-Mass 3D Gaussians
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/](https://papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.09434](https://arxiv.org/abs/2403.09434)  
 **代码**: [https://zlicheng.com/spring_gaus](https://zlicheng.com/spring_gaus)  

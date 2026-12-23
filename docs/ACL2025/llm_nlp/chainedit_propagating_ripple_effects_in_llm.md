@@ -12,8 +12,12 @@ tags:
   - "链式更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/chainedit_propagating_ripple_effects_in_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChainEdit: Propagating Ripple Effects in LLM Knowledge Editing through Logical Rule-Guided Chains
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/chainedit_propagating_ripple_effects_in_llm/](https://papernotes.org/ACL2025/llm_nlp/chainedit_propagating_ripple_effects_in_llm/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.08427](https://arxiv.org/abs/2507.08427)  
 **代码**: [https://github.com/NUSTM/ChainEdit](https://github.com/NUSTM/ChainEdit)  

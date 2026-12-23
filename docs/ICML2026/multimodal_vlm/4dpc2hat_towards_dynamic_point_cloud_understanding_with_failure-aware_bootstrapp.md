@@ -13,8 +13,12 @@ tags:
   - "失败感知自举"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/4dpc2hat_towards_dynamic_point_cloud_understanding_with_failure-aware_bootstrapp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DPC$^2$hat: Towards Dynamic Point Cloud Understanding with Failure-Aware Bootstrapping
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/4dpc2hat_towards_dynamic_point_cloud_understanding_with_failure-aware_bootstrapp/](https://papernotes.org/ICML2026/multimodal_vlm/4dpc2hat_towards_dynamic_point_cloud_understanding_with_failure-aware_bootstrapp/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.03890](https://arxiv.org/abs/2602.03890)  
 **代码**: 待确认  

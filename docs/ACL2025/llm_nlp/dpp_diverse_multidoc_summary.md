@@ -13,8 +13,12 @@ tags:
   - "personalized summary"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dpp_diverse_multidoc_summary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled Content Selection to Generate Diverse and Personalized Multi-Document Summaries
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dpp_diverse_multidoc_summary/](https://papernotes.org/ACL2025/llm_nlp/dpp_diverse_multidoc_summary/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21859](https://arxiv.org/abs/2505.21859)  
 **代码**: 未公开  

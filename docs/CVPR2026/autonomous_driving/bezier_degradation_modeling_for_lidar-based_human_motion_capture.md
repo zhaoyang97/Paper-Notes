@@ -13,8 +13,12 @@ tags:
   - "抗遮挡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/bezier_degradation_modeling_for_lidar-based_human_motion_capture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bezier Degradation Modeling for LiDAR-based Human Motion Capture
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/bezier_degradation_modeling_for_lidar-based_human_motion_capture/](https://papernotes.org/CVPR2026/autonomous_driving/bezier_degradation_modeling_for_lidar-based_human_motion_capture/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_Bezier_Degradation_Modeling_for_LiDAR-based_Human_Motion_Capture_CVPR_2026_paper.html)  
 **代码**: 无  
