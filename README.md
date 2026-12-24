@@ -82,9 +82,10 @@
 
 | 会议 | 录用通知时间 | 名单公布时间 | 会议召开时间 |
 |------|--------------|--------------|--------------|
-| [ICLR 2027](https://www.iclr.cc/Conferences/2027/Dates) | 2026-12-16 | 待定 | 2027-04-26 |
+| [NAACL 2027](https://2027.naacl.org/calls/main_conference_papers/) | 2027-02-10 | 待定 | 2027-06-01 |
 | [CVPR 2027](https://cvpr.thecvf.com/Conferences/2027/Dates) | 2027-02-25 | 待定 | 2027-06-20 |
 | [ICML 2027](https://icml.cc/Conferences/2027/Dates) | 2027-05-03 | 待定 | 2027-07-31 |
+| [IJCAI 2027](https://2027.ijcai.org/) | 2027-04-21 | 待定 | 2027-08-07 |
 | [ACL 2027](https://2027.aclweb.org/) | 2027-05-07 | 待定 | 2027-08-17 |
 | [ICCV 2027](https://iccv.thecvf.com/Conferences/2027/Dates) | 待定 | 待定 | 2027-10-03 |
 | [EMNLP 2027](https://www.sigdat.org/) | 待定 | 待定 | 待定 |
@@ -92,11 +93,9 @@
 
 <!--
 | [EACL 2027](https://2027.eacl.org/calls/papers/) | 2026-11-12 | 待定 | 2027-03-09 |
-| [NAACL 2027](https://2027.naacl.org/calls/main_conference_papers/) | 2027-02-10 | 待定 | 2027-06-01 |
 | [KDD 2027](https://kdd2027.kdd.org/) | 多轮，见官网 | 待定 | 2027-08-01 |
-| [IJCAI 2027](https://2027.ijcai.org/) | 2027-04-21 | 待定 | 2027-08-07 |
-
-IJCAI 另有 8 月 15–17 日横琴卫星活动。
+| [MICCAI 2027](https://conferences.miccai.org/2027/en/IMPORTANT-DATES.html) | 2027-06（待定具体日） | 待定 | 2027-09-27 |
+| [ACM MM 2027](https://2027.acmmm.org/) | 待定 | 待定 | 2027-11-08 |
 -->
 
 ## 🔍 研究领域
