@@ -100,70 +100,65 @@
 
 ## 🔍 研究领域
 
-| 文件夹 | 领域 | 笔记数 |
-|--------|------|-------:|
-| `3d_generation/` | [🪄 3D 生成与编辑](https://papernotes.org/topics/3d_generation/) | 4 |
-| `3d_reconstruction/` | [🧱 重建与渲染](https://papernotes.org/topics/3d_reconstruction/) | 15 |
-| `3d_understanding/` | [🗺️ 3D 表示与场景理解](https://papernotes.org/topics/3d_understanding/) | 7 |
-| `3d_vision/` | [🧊 3D 视觉](https://papernotes.org/topics/3d_vision/) | 2,069 |
-| `ai_for_science/` | [🔬 科学智能](https://papernotes.org/topics/science_interdisciplinary/) | 2 |
-| `ai_safety/` | [🛡️ AI 安全/隐私](https://papernotes.org/topics/ai_safety/) | 645 |
-| `aigc_detection/` | [🔎 AIGC 检测](https://papernotes.org/topics/aigc_detection/) | 105 |
-| `anomaly_detection/` | [🔍 异常检测](https://papernotes.org/topics/anomaly_detection/) | 25 |
-| `audio_speech/` | [🎵 音频/语音](https://papernotes.org/topics/audio_speech/) | 420 |
-| `autonomous_driving/` | [🚗 自动驾驶](https://papernotes.org/topics/autonomous_driving/) | 613 |
-| `causal_inference/` | [🔗 因果推理](https://papernotes.org/topics/causal_inference/) | 163 |
-| `code_intelligence/` | [💻 代码智能](https://papernotes.org/topics/code_intelligence/) | 227 |
-| `computational_biology/` | [🧬 计算生物](https://papernotes.org/topics/computational_biology/) | 407 |
-| `dialogue/` | [🗣️ 对话系统](https://papernotes.org/topics/dialogue/) | 78 |
-| `earth_science/` | [🌍 地球科学](https://papernotes.org/topics/earth_science/) | 21 |
-| `federated_learning/` | [🤝 联邦学习](https://papernotes.org/topics/federated_learning/) | 22 |
-| `generative_model/` | [🎨 生成模型](https://papernotes.org/topics/generative_models/) | 1 |
-| `generative_models/` | [🎨 生成模型](https://papernotes.org/topics/generative_models/) | 3 |
-| `graph_learning/` | [🕸️ 图学习](https://papernotes.org/topics/graph_learning/) | 356 |
-| `hallucination/` | [👻 幻觉检测](https://papernotes.org/topics/hallucination/) | 210 |
-| `human_understanding/` | [🧑 人体理解](https://papernotes.org/topics/human_understanding/) | 443 |
-| `image_generation/` | [🎨 图像生成](https://papernotes.org/topics/image_generation/) | 2,146 |
-| `image_restoration/` | [🖼️ 图像恢复](https://papernotes.org/topics/image_restoration/) | 384 |
-| `information_retrieval/` | [🔍 信息检索/RAG](https://papernotes.org/topics/information_retrieval/) | 362 |
-| `interpretability/` | [🔬 可解释性](https://papernotes.org/topics/interpretability/) | 622 |
-| `knowledge_editing/` | [✏️ 知识编辑](https://papernotes.org/topics/knowledge_editing/) | 68 |
-| `learning_theory/` | [📐 学习理论](https://papernotes.org/topics/learning_theory/) | 413 |
-| `llm_agent/` | [🦾 LLM Agent](https://papernotes.org/topics/llm_agent/) | 708 |
-| `llm_alignment/` | [⚖️ 对齐/RLHF](https://papernotes.org/topics/llm_alignment/) | 364 |
-| `llm_efficiency/` | [⚡ LLM 效率](https://papernotes.org/topics/llm_efficiency/) | 381 |
-| `llm_evaluation/` | [📊 LLM 评测](https://papernotes.org/topics/llm_evaluation/) | 531 |
-| `llm_nlp/` | [💬 LLM 其他](https://papernotes.org/topics/llm_nlp/) | 797 |
-| `llm_pretraining/` | [📚 预训练](https://papernotes.org/topics/llm_pretraining/) | 305 |
-| `llm_reasoning/` | [💡 LLM 推理](https://papernotes.org/topics/llm_reasoning/) | 744 |
-| `llm_safety/` | [🔒 LLM 安全](https://papernotes.org/topics/llm_safety/) | 642 |
-| `localization_slam/` | [🧭 几何匹配与定位](https://papernotes.org/topics/localization_slam/) | 4 |
-| `medical_imaging/` | [🏥 医学图像](https://papernotes.org/topics/medical_imaging/) | 624 |
-| `medical_nlp/` | [🩺 医疗 NLP](https://papernotes.org/topics/medical_nlp/) | 150 |
-| `model_compression/` | [📦 模型压缩](https://papernotes.org/topics/model_compression/) | 1,098 |
-| `multi_agent/` | [🤝 多智能体](https://papernotes.org/topics/llm_agent/) | 175 |
-| `multilingual_mt/` | [🌐 多语言/翻译](https://papernotes.org/topics/multilingual_mt/) | 186 |
-| `multimodal_vlm/` | [🧩 多模态 VLM](https://papernotes.org/topics/multimodal_vlm/) | 1,558 |
-| `nlp_generation/` | [✍️ 文本生成](https://papernotes.org/topics/nlp_generation/) | 68 |
-| `nlp_understanding/` | [📖 NLP 理解](https://papernotes.org/topics/nlp_understanding/) | 77 |
-| `object_detection/` | [🎯 目标检测](https://papernotes.org/topics/object_detection/) | 324 |
-| `optimization/` | [📐 优化/理论](https://papernotes.org/topics/optimization/) | 614 |
-| `physics/` | [⚛️ 物理/科学计算](https://papernotes.org/topics/physics/) | 221 |
-| `recommender/` | [🎁 推荐系统](https://papernotes.org/topics/recommender/) | 145 |
-| `reinforcement_learning/` | [🎮 强化学习](https://papernotes.org/topics/reinforcement_learning/) | 923 |
-| `remote_sensing/` | [🛰️ 遥感](https://papernotes.org/topics/remote_sensing/) | 139 |
-| `robotics/` | [🤖 具身智能](https://papernotes.org/topics/robotics/) | 672 |
-| `scientific_computing/` | [🧮 科学计算](https://papernotes.org/topics/scientific_computing/) | 3 |
-| `segmentation/` | [✂️ 语义分割](https://papernotes.org/topics/segmentation/) | 503 |
-| `self_supervised/` | [🔄 自监督](https://papernotes.org/topics/self_supervised/) | 349 |
-| `signal_comm/` | [📡 信号/通信](https://papernotes.org/topics/signal_comm/) | 38 |
-| `social_computing/` | [👥 社会计算](https://papernotes.org/topics/social_computing/) | 159 |
-| `time_series/` | [📈 时间序列](https://papernotes.org/topics/time_series/) | 331 |
-| `video_generation/` | [🎬 视频生成](https://papernotes.org/topics/video_generation/) | 567 |
-| `video_understanding/` | [📹 视频理解](https://papernotes.org/topics/video_understanding/) | 544 |
-| `vlm_efficiency/` | [⚡ VLM 效率](https://papernotes.org/topics/vlm_efficiency/) | 151 |
-| `vlm_reasoning/` | [💡 VLM 推理](https://papernotes.org/topics/vlm_reasoning/) | 475 |
-| `others/` | [📂 其他](https://papernotes.org/topics/others/) | 967 |
+按7个大领域顺序组织50个子领域，点击可跳转至 [papernotes.org/topics/](https://papernotes.org/topics/) 对应的跨会议 Top100 论文解读页：
+
+| 领域 | 文件夹 | 笔记数 |
+|------|--------|-------:|
+| **[大语言模型](https://papernotes.org/topics/llm/)** | | **7,154** |
+| ↳ [💡 LLM Reasoning](https://papernotes.org/topics/llm_reasoning/) | `llm_reasoning/` | 1,425 |
+| ↳ [🦾 LLM Agent](https://papernotes.org/topics/llm_agent/) | `llm_agent/` | 1,342 |
+| ↳ [⚖️ 对齐与后训练](https://papernotes.org/topics/llm_alignment/) | `llm_alignment/` | 453 |
+| ↳ [📚 预训练](https://papernotes.org/topics/llm_pretraining/) | `llm_pretraining/` | 393 |
+| ↳ [📊 LLM评测](https://papernotes.org/topics/llm_evaluation/) | `llm_evaluation/` | 722 |
+| ↳ [⚡ LLM效率](https://papernotes.org/topics/llm_efficiency/) | `llm_efficiency/` | 511 |
+| ↳ [🔍 信息检索/RAG](https://papernotes.org/topics/information_retrieval/) | `information_retrieval/` | 474 |
+| ↳ [💻 代码智能](https://papernotes.org/topics/code_intelligence/) | `code_intelligence/` | 294 |
+| ↳ [🌐 多语言/翻译](https://papernotes.org/topics/multilingual_mt/) | `multilingual_mt/` | 232 |
+| ↳ [💬 LLM 其他](https://papernotes.org/topics/llm_nlp/) | `llm_nlp/` | 1,308 |
+| **[生成与多模态](https://papernotes.org/topics/generation_multimodal/)** | | **7,166** |
+| ↳ [🎨 图像生成](https://papernotes.org/topics/image_generation/) | `image_generation/` | 2,752 |
+| ↳ [🎬 视频生成](https://papernotes.org/topics/video_generation/) | `video_generation/` | 817 |
+| ↳ [🧩 多模态VLM](https://papernotes.org/topics/multimodal_vlm/) | `multimodal_vlm/` | 2,115 |
+| ↳ [🧠 VLM Reasoning](https://papernotes.org/topics/vlm_reasoning/) | `vlm_reasoning/` | 717 |
+| ↳ [⚡ VLM Efficiency](https://papernotes.org/topics/vlm_efficiency/) | `vlm_efficiency/` | 226 |
+| ↳ [🎵 音频/语音](https://papernotes.org/topics/audio_speech/) | `audio_speech/` | 539 |
+| **[视觉、3D 与具身智能](https://papernotes.org/topics/vision_3d_embodied/)** | | **6,982** |
+| ↳ [🤖 具身智能](https://papernotes.org/topics/robotics/) | `robotics/` | 985 |
+| ↳ [🚗 自动驾驶](https://papernotes.org/topics/autonomous_driving/) | `autonomous_driving/` | 841 |
+| ↳ [🎯 目标检测](https://papernotes.org/topics/object_detection/) | `object_detection/` | 428 |
+| ↳ [✂️ 语义分割](https://papernotes.org/topics/segmentation/) | `segmentation/` | 625 |
+| ↳ [📹 视频理解](https://papernotes.org/topics/video_understanding/) | `video_understanding/` | 722 |
+| ↳ [🧑 人体理解](https://papernotes.org/topics/human_understanding/) | `human_understanding/` | 820 |
+| ↳ [🖼️ 图像恢复](https://papernotes.org/topics/image_restoration/) | `image_restoration/` | 526 |
+| ↳ [🧱 3D 重建与渲染](https://papernotes.org/topics/3d_reconstruction/) | `3d_reconstruction/` | 875 |
+| ↳ [🗺️ 3D 场景理解](https://papernotes.org/topics/3d_understanding/) | `3d_understanding/` | 363 |
+| ↳ [🪄 3D 生成与编辑](https://papernotes.org/topics/3d_generation/) | `3d_generation/` | 330 |
+| ↳ [🧭 3D 定位与 SLAM](https://papernotes.org/topics/localization_slam/) | `localization_slam/` | 307 |
+| ↳ [📏 3D 深度与立体](https://papernotes.org/topics/depth_stereo/) | `depth_stereo/` | 160 |
+| **[强化学习、压缩与理论](https://papernotes.org/topics/rl_compression_theory/)** | | **6,101** |
+| ↳ [🎮 强化学习](https://papernotes.org/topics/reinforcement_learning/) | `reinforcement_learning/` | 1,237 |
+| ↳ [📦 模型压缩](https://papernotes.org/topics/model_compression/) | `model_compression/` | 1,488 |
+| ↳ [📐 优化/理论](https://papernotes.org/topics/optimization/) | `optimization/` | 1,050 |
+| ↳ [📐 学习理论](https://papernotes.org/topics/learning_theory/) | `learning_theory/` | 726 |
+| ↳ [🔄 自监督](https://papernotes.org/topics/self_supervised/) | `self_supervised/` | 463 |
+| ↳ [🔗 因果推理](https://papernotes.org/topics/causal_inference/) | `causal_inference/` | 221 |
+| ↳ [🕸️ 图学习](https://papernotes.org/topics/graph_learning/) | `graph_learning/` | 454 |
+| ↳ [📈 时间序列](https://papernotes.org/topics/time_series/) | `time_series/` | 462 |
+| **[安全与可解释](https://papernotes.org/topics/safety_interpretability/)** | | **3,000** |
+| ↳ [🔒 安全](https://papernotes.org/topics/llm_safety/) | `llm_safety/` | 1,760 |
+| ↳ [🔬 可解释性](https://papernotes.org/topics/interpretability/) | `interpretability/` | 846 |
+| ↳ [👻 幻觉检测](https://papernotes.org/topics/hallucination/) | `hallucination/` | 263 |
+| ↳ [🔎 AIGC检测](https://papernotes.org/topics/aigc_detection/) | `aigc_detection/` | 131 |
+| **[科学与应用](https://papernotes.org/topics/ai_for_science_apps/)** | | **2,618** |
+| ↳ [🏥 医学图像](https://papernotes.org/topics/medical_imaging/) | `medical_imaging/` | 844 |
+| ↳ [🩺 医疗 LLM](https://papernotes.org/topics/medical_nlp/) | `medical_nlp/` | 220 |
+| ↳ [🧬 计算生物](https://papernotes.org/topics/computational_biology/) | `computational_biology/` | 516 |
+| ↳ [⚛️ 物理/科学计算](https://papernotes.org/topics/physics/) | `physics/` | 428 |
+| ↳ [🛰️ 遥感](https://papernotes.org/topics/remote_sensing/) | `remote_sensing/` | 208 |
+| ↳ [🎁 推荐系统](https://papernotes.org/topics/recommender/) | `recommender/` | 173 |
+| ↳ [👥 社会计算](https://papernotes.org/topics/social_computing/) | `social_computing/` | 229 |
+| **[其他](https://papernotes.org/topics/others_group/)** | | **1,156** |
+| ↳ [📂 其他](https://papernotes.org/topics/others/) | `others/` | 1,156 |
 
 ## 📂 目录结构
 
